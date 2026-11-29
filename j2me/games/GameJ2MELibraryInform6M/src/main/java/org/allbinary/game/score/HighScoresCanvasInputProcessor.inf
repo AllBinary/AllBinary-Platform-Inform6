@@ -1,0 +1,120 @@
+! jpackage org.allbinary.game.score
+! jclass HighScoresCanvasInputProcessor extends PlayerGameInput
+! jfield HighScoresCanvasInputProcessor highScoresCanvas
+Global HighScoresCanvasInputProcessor__sinit = 0;
+! jfn HighScoresCanvasInputProcessor__clinit 0
+[ HighScoresCanvasInputProcessor__clinit;
+    if ((HighScoresCanvasInputProcessor__sinit ~= 0)) {
+        return 0;
+    }
+    HighScoresCanvasInputProcessor__sinit = 1;
+    PlayerGameInput__clinit();
+    return 0;
+    return 0;
+];
+! jfn HighScoresCanvasInputProcessor__initFields 1
+[ HighScoresCanvasInputProcessor__initFields this;
+    return 0;
+    return 0;
+];
+! jfn HighScoresCanvasInputProcessor__init_1 2
+[ HighScoresCanvasInputProcessor__init_1 this p_highScoresCanvas l_highScoresCanvas;
+    l_highScoresCanvas = p_highScoresCanvas;
+    PlayerGameInput__init_3(this, BasicArrayListD__new_0(), BasicArrayListD__new_0(), ($FFFFFFFF));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    HighScoresCanvasInputProcessor__initFields(this);
+    HighScoresCanvasInputProcessor__uset_highScoresCanvas(this, l_highScoresCanvas);
+    return 0;
+    return 0;
+];
+! jfn HighScoresCanvasInputProcessor__new_1 1
+[ HighScoresCanvasInputProcessor__new_1 p_highScoresCanvas this;
+    HighScoresCanvasInputProcessor__clinit();
+    this = jnew(jcid_HighScoresCanvasInputProcessor, jsize_HighScoresCanvasInputProcessor);
+    HighScoresCanvasInputProcessor__init_1(this, p_highScoresCanvas);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn HighScoresCanvasInputProcessor__m_open_0 1
+[ HighScoresCanvasInputProcessor__m_open_0 this;
+    return 0;
+    return 0;
+];
+! jfn HighScoresCanvasInputProcessor__m_close_0 1
+[ HighScoresCanvasInputProcessor__m_close_0 this;
+    return 0;
+    return 0;
+];
+! jfn HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO 2
+[ HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO this p_gameKeyEvent l_gameKeyEvent;
+    l_gameKeyEvent = p_gameKeyEvent;
+    PlayerGameInput__m_onPressGameKeyEvent_1__hO(this, l_gameKeyEvent);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_update_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO 2
+[ HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO this p_gameKeyEvent l_gameKeyEvent;
+    l_gameKeyEvent = p_gameKeyEvent;
+    PlayerGameInput__m_onDownGameKeyEvent_1__hO(this, l_gameKeyEvent);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_update_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO 2
+[ HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO this p_gameKeyEvent l_gameKeyEvent;
+    l_gameKeyEvent = p_gameKeyEvent;
+    PlayerGameInput__m_onUpGameKeyEvent_1__hO(this, l_gameKeyEvent);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_update_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn HighScoresCanvasInputProcessor__m_paint_1__pO 2
+[ HighScoresCanvasInputProcessor__m_paint_1__pO this p_graphics l_graphics;
+    l_graphics = p_graphics;
+    return 0;
+    return 0;
+];
+! jfn HighScoresCanvasInputProcessor__m_getHighScoresCanvas_0 1
+[ HighScoresCanvasInputProcessor__m_getHighScoresCanvas_0 this;
+    return HighScoresCanvasInputProcessor__uget_highScoresCanvas(this);
+    return 0;
+    return 0;
+];
+! jcall BasicArrayListD__new_0 0
+! jcall HighScoresCanvasInputProcessor__clinit 0
+! jcall HighScoresCanvasInputProcessor__initFields 1
+! jcall HighScoresCanvasInputProcessor__init_1 2
+! jcall HighScoresCanvasInputProcessor__uget_highScoresCanvas 1
+! jcall HighScoresCanvasInputProcessor__uset_highScoresCanvas 2
+! jcall PlayerGameInput__clinit 0
+! jcall PlayerGameInput__init_3 4
+! jcall PlayerGameInput__m_onDownGameKeyEvent_1__hO 2
+! jcall PlayerGameInput__m_onPressGameKeyEvent_1__hO 2
+! jcall PlayerGameInput__m_onUpGameKeyEvent_1__hO 2
+! jcall jm_update_0 1
+! jcall jnew 2
+

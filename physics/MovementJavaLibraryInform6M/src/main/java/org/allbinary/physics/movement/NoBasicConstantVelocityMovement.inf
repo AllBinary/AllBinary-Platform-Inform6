@@ -1,0 +1,54 @@
+! jpackage org.allbinary.physics.movement
+! jclass NoBasicConstantVelocityMovement extends BasicConstantVelocityMovement
+Global NoBasicConstantVelocityMovement__sinit = 0;
+! jfn NoBasicConstantVelocityMovement__clinit 0
+[ NoBasicConstantVelocityMovement__clinit;
+    if ((NoBasicConstantVelocityMovement__sinit ~= 0)) {
+        return 0;
+    }
+    NoBasicConstantVelocityMovement__sinit = 1;
+    BasicConstantVelocityMovement__clinit();
+    return 0;
+    return 0;
+];
+! jfn NoBasicConstantVelocityMovement__initFields 1
+[ NoBasicConstantVelocityMovement__initFields this;
+    return 0;
+    return 0;
+];
+! jfn NoBasicConstantVelocityMovement__init_0 1
+[ NoBasicConstantVelocityMovement__init_0 this;
+    BasicConstantVelocityMovement__init_2(this, BasicDecimal__sget_ZERO_BIGDECIMAL(), BasicVelocityProperties__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    NoBasicConstantVelocityMovement__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn NoBasicConstantVelocityMovement__new_0 0
+[ NoBasicConstantVelocityMovement__new_0 this;
+    NoBasicConstantVelocityMovement__clinit();
+    this = jnew(jcid_NoBasicConstantVelocityMovement, jsize_NoBasicConstantVelocityMovement);
+    NoBasicConstantVelocityMovement__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn NoBasicConstantVelocityMovement__m_process_1__pO 2
+[ NoBasicConstantVelocityMovement__m_process_1__pO this p_layer l_layer;
+    l_layer = p_layer;
+    return 0;
+    return 0;
+];
+! jcall BasicConstantVelocityMovement__clinit 0
+! jcall BasicConstantVelocityMovement__init_2 3
+! jcall BasicDecimal__sget_ZERO_BIGDECIMAL 0
+! jcall BasicVelocityProperties__new_0 0
+! jcall NoBasicConstantVelocityMovement__clinit 0
+! jcall NoBasicConstantVelocityMovement__initFields 1
+! jcall NoBasicConstantVelocityMovement__init_0 1
+! jcall jnew 2
+

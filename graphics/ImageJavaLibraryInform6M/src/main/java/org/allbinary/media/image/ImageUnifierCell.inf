@@ -1,0 +1,89 @@
+! jpackage org.allbinary.media.image
+! jclass ImageUnifierCell extends Object
+! jfield ImageUnifierCell width height
+Global ImageUnifierCell__sinit = 0;
+! jfn ImageUnifierCell__clinit 0
+[ ImageUnifierCell__clinit;
+    if ((ImageUnifierCell__sinit ~= 0)) {
+        return 0;
+    }
+    ImageUnifierCell__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn ImageUnifierCell__initFields 1
+[ ImageUnifierCell__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ImageUnifierCell__init_2 3
+[ ImageUnifierCell__init_2 this p_width p_height l_width l_height;
+    l_width = p_width;
+    l_height = p_height;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ImageUnifierCell__initFields(this);
+    jm_setWidth_1__hO(this, l_width);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setHeight_1__hO(this, l_height);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ImageUnifierCell__new_2 2
+[ ImageUnifierCell__new_2 p_width p_height this;
+    ImageUnifierCell__clinit();
+    this = jnew(jcid_ImageUnifierCell, jsize_ImageUnifierCell);
+    ImageUnifierCell__init_2(this, p_width, p_height);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ImageUnifierCell__m_getWidth_0 1
+[ ImageUnifierCell__m_getWidth_0 this;
+    return ImageUnifierCell__uget_width(this);
+    return 0;
+    return 0;
+];
+! jfn ImageUnifierCell__m_setWidth_1__pO 2
+[ ImageUnifierCell__m_setWidth_1__pO this p_width l_width;
+    l_width = p_width;
+    ImageUnifierCell__uset_width(this, l_width);
+    return 0;
+    return 0;
+];
+! jfn ImageUnifierCell__m_getHeight_0 1
+[ ImageUnifierCell__m_getHeight_0 this;
+    return ImageUnifierCell__uget_height(this);
+    return 0;
+    return 0;
+];
+! jfn ImageUnifierCell__m_setHeight_1__pO 2
+[ ImageUnifierCell__m_setHeight_1__pO this p_height l_height;
+    l_height = p_height;
+    ImageUnifierCell__uset_height(this, l_height);
+    return 0;
+    return 0;
+];
+! jcall ImageUnifierCell__clinit 0
+! jcall ImageUnifierCell__initFields 1
+! jcall ImageUnifierCell__init_2 3
+! jcall ImageUnifierCell__uget_height 1
+! jcall ImageUnifierCell__uget_width 1
+! jcall ImageUnifierCell__uset_height 2
+! jcall ImageUnifierCell__uset_width 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jm_setHeight_1__hO 2
+! jcall jm_setWidth_1__hO 2
+! jcall jnew 2
+

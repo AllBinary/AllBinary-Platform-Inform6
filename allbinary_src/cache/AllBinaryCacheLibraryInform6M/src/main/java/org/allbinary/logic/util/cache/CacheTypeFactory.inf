@@ -1,0 +1,96 @@
+! jpackage org.allbinary.logic.util.cache
+! jclass CacheTypeFactory extends Object
+! jfield CacheTypeFactory NO_CACHE CACHE SET CACHE_VECTOR
+Global CacheTypeFactory__sinit = 0;
+Global CacheTypeFactory__sv_instance = 0;
+! jfn CacheTypeFactory__sget_instance 0
+[ CacheTypeFactory__sget_instance;
+    CacheTypeFactory__clinit();
+    return CacheTypeFactory__sv_instance;
+    return 0;
+];
+! jfn CacheTypeFactory__sset_instance 1
+[ CacheTypeFactory__sset_instance v;
+    CacheTypeFactory__clinit();
+    CacheTypeFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn CacheTypeFactory__clinit 0
+[ CacheTypeFactory__clinit;
+    if ((CacheTypeFactory__sinit ~= 0)) {
+        return 0;
+    }
+    CacheTypeFactory__sinit = 1;
+    Object__clinit();
+    CacheTypeFactory__sv_instance = CacheTypeFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn CacheTypeFactory__initFields 1
+[ CacheTypeFactory__initFields this;
+    CacheTypeFactory__uset_NO_CACHE(this, CacheType__new_2(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CacheTypeFactory__uset_CACHE(this, CacheType__new_2(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CacheTypeFactory__uset_SET(this, CacheType__new_2(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jr_str(jr_lit(jls_5d5b78699e57104f))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CacheTypeFactory__uset_CACHE_VECTOR(this, CacheType__new_2(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn CacheTypeFactory__init_0 1
+[ CacheTypeFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return CacheTypeFactory__initFields(this);
+    return 0;
+];
+! jfn CacheTypeFactory__new_0 0
+[ CacheTypeFactory__new_0 this;
+    CacheTypeFactory__clinit();
+    this = jnew(jcid_CacheTypeFactory, jsize_CacheTypeFactory);
+    CacheTypeFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn CacheTypeFactory__s_getInstance_0 0
+[ CacheTypeFactory__s_getInstance_0;
+    CacheTypeFactory__clinit();
+    return CacheTypeFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jstr jls_5d5b78699e57104f 83 101 116
+! jcall CacheTypeFactory__clinit 0
+! jcall CacheTypeFactory__initFields 1
+! jcall CacheTypeFactory__init_0 1
+! jcall CacheTypeFactory__new_0 0
+! jcall CacheTypeFactory__sget_instance 0
+! jcall CacheTypeFactory__uset_CACHE 2
+! jcall CacheTypeFactory__uset_CACHE_VECTOR 2
+! jcall CacheTypeFactory__uset_NO_CACHE 2
+! jcall CacheTypeFactory__uset_SET 2
+! jcall CacheType__new_2 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StringUtil__s_getInstance_0 0
+! jcall jgetf_EMPTY_STRING 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

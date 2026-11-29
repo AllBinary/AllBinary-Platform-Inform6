@@ -1,0 +1,85 @@
+! jpackage org.allbinary.graphics
+! jclass ItemColorFactory extends Object
+! jfield ItemColorFactory INVERT_PAINT PAINT TEXT_FIELD_NO_FOCUS
+Global ItemColorFactory__sinit = 0;
+Global ItemColorFactory__sv_instance = 0;
+! jfn ItemColorFactory__sget_instance 0
+[ ItemColorFactory__sget_instance;
+    ItemColorFactory__clinit();
+    return ItemColorFactory__sv_instance;
+    return 0;
+];
+! jfn ItemColorFactory__sset_instance 1
+[ ItemColorFactory__sset_instance v;
+    ItemColorFactory__clinit();
+    ItemColorFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn ItemColorFactory__clinit 0
+[ ItemColorFactory__clinit;
+    if ((ItemColorFactory__sinit ~= 0)) {
+        return 0;
+    }
+    ItemColorFactory__sinit = 1;
+    Object__clinit();
+    ItemColorFactory__sv_instance = ItemColorFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn ItemColorFactory__initFields 1
+[ ItemColorFactory__initFields this;
+    ItemColorFactory__uset_INVERT_PAINT(this, $FF000000);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ItemColorFactory__uset_PAINT(this, $FFE07718);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ItemColorFactory__uset_TEXT_FIELD_NO_FOCUS(this, 8355711);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ItemColorFactory__init_0 1
+[ ItemColorFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return ItemColorFactory__initFields(this);
+    return 0;
+];
+! jfn ItemColorFactory__new_0 0
+[ ItemColorFactory__new_0 this;
+    ItemColorFactory__clinit();
+    this = jnew(jcid_ItemColorFactory, jsize_ItemColorFactory);
+    ItemColorFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ItemColorFactory__s_getInstance_0 0
+[ ItemColorFactory__s_getInstance_0;
+    ItemColorFactory__clinit();
+    return ItemColorFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jcall ItemColorFactory__clinit 0
+! jcall ItemColorFactory__initFields 1
+! jcall ItemColorFactory__init_0 1
+! jcall ItemColorFactory__new_0 0
+! jcall ItemColorFactory__sget_instance 0
+! jcall ItemColorFactory__uset_INVERT_PAINT 2
+! jcall ItemColorFactory__uset_PAINT 2
+! jcall ItemColorFactory__uset_TEXT_FIELD_NO_FOCUS 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

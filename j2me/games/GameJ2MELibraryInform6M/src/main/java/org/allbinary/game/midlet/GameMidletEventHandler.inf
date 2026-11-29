@@ -1,0 +1,83 @@
+! jpackage org.allbinary.game.midlet
+! jclass GameMidletEventHandler extends BasicEventHandler
+Global GameMidletEventHandler__sinit = 0;
+Global GameMidletEventHandler__sv_gameKeyEventHandler = 0;
+! jfn GameMidletEventHandler__sget_gameKeyEventHandler 0
+[ GameMidletEventHandler__sget_gameKeyEventHandler;
+    GameMidletEventHandler__clinit();
+    return GameMidletEventHandler__sv_gameKeyEventHandler;
+    return 0;
+];
+! jfn GameMidletEventHandler__sset_gameKeyEventHandler 1
+[ GameMidletEventHandler__sset_gameKeyEventHandler v;
+    GameMidletEventHandler__clinit();
+    GameMidletEventHandler__sv_gameKeyEventHandler = v;
+    return v;
+    return 0;
+];
+! jfn GameMidletEventHandler__clinit 0
+[ GameMidletEventHandler__clinit;
+    if ((GameMidletEventHandler__sinit ~= 0)) {
+        return 0;
+    }
+    GameMidletEventHandler__sinit = 1;
+    BasicEventHandler__clinit();
+    GameMidletEventHandler__sv_gameKeyEventHandler = GameMidletEventHandler__new_0();
+    return 0;
+    return 0;
+];
+! jfn GameMidletEventHandler__initFields 1
+[ GameMidletEventHandler__initFields this;
+    return 0;
+    return 0;
+];
+! jfn GameMidletEventHandler__init_0 1
+[ GameMidletEventHandler__init_0 this;
+    BasicEventHandler__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GameMidletEventHandler__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn GameMidletEventHandler__new_0 0
+[ GameMidletEventHandler__new_0 this;
+    GameMidletEventHandler__clinit();
+    this = jnew(jcid_GameMidletEventHandler, jsize_GameMidletEventHandler);
+    GameMidletEventHandler__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn GameMidletEventHandler__s_getInstance_0 0
+[ GameMidletEventHandler__s_getInstance_0;
+    GameMidletEventHandler__clinit();
+    return GameMidletEventHandler__sget_gameKeyEventHandler();
+    return 0;
+    return 0;
+];
+! jfn GameMidletEventHandler__m_process_2__pOO 3
+[ GameMidletEventHandler__m_process_2__pOO this p_eventObject p_eventListenerInterface l_eventObject l_eventListenerInterface l_gameMidletEventListener;
+    l_eventObject = p_eventObject;
+    l_eventListenerInterface = p_eventListenerInterface;
+    l_gameMidletEventListener = l_eventListenerInterface;
+    jm_onGameEnd_1__hO(l_gameMidletEventListener, l_eventObject);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall BasicEventHandler__clinit 0
+! jcall BasicEventHandler__init_0 1
+! jcall GameMidletEventHandler__clinit 0
+! jcall GameMidletEventHandler__initFields 1
+! jcall GameMidletEventHandler__init_0 1
+! jcall GameMidletEventHandler__new_0 0
+! jcall GameMidletEventHandler__sget_gameKeyEventHandler 0
+! jcall jm_onGameEnd_1__hO 2
+! jcall jnew 2
+

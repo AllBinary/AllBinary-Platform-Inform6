@@ -1,0 +1,85 @@
+! jpackage org.allbinary.graphics.opengles
+! jclass OpenGLThreadUtil extends Object
+Global OpenGLThreadUtil__sinit = 0;
+Global OpenGLThreadUtil__sv_instance = 0;
+! jfn OpenGLThreadUtil__sget_instance 0
+[ OpenGLThreadUtil__sget_instance;
+    OpenGLThreadUtil__clinit();
+    return OpenGLThreadUtil__sv_instance;
+    return 0;
+];
+! jfn OpenGLThreadUtil__sset_instance 1
+[ OpenGLThreadUtil__sset_instance v;
+    OpenGLThreadUtil__clinit();
+    OpenGLThreadUtil__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn OpenGLThreadUtil__clinit 0
+[ OpenGLThreadUtil__clinit;
+    if ((OpenGLThreadUtil__sinit ~= 0)) {
+        return 0;
+    }
+    OpenGLThreadUtil__sinit = 1;
+    Object__clinit();
+    OpenGLThreadUtil__sv_instance = OpenGLThreadUtil__new_0();
+    return 0;
+    return 0;
+];
+! jfn OpenGLThreadUtil__initFields 1
+[ OpenGLThreadUtil__initFields this;
+    return 0;
+    return 0;
+];
+! jfn OpenGLThreadUtil__init_0 1
+[ OpenGLThreadUtil__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return OpenGLThreadUtil__initFields(this);
+    return 0;
+];
+! jfn OpenGLThreadUtil__new_0 0
+[ OpenGLThreadUtil__new_0 this;
+    OpenGLThreadUtil__clinit();
+    this = jnew(jcid_OpenGLThreadUtil, jsize_OpenGLThreadUtil);
+    OpenGLThreadUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn OpenGLThreadUtil__s_getInstance_0 0
+[ OpenGLThreadUtil__s_getInstance_0;
+    OpenGLThreadUtil__clinit();
+    return OpenGLThreadUtil__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn OpenGLThreadUtil__m_set_1__pO 2
+[ OpenGLThreadUtil__m_set_1__pO this p_glSurfaceView l_glSurfaceView;
+    l_glSurfaceView = p_glSurfaceView;
+    return 0;
+    return 0;
+];
+! jfn OpenGLThreadUtil__m_onPause_0 1
+[ OpenGLThreadUtil__m_onPause_0 this;
+    return 0;
+    return 0;
+];
+! jfn OpenGLThreadUtil__m_onResume_0 1
+[ OpenGLThreadUtil__m_onResume_0 this;
+    return 0;
+    return 0;
+];
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall OpenGLThreadUtil__clinit 0
+! jcall OpenGLThreadUtil__initFields 1
+! jcall OpenGLThreadUtil__init_0 1
+! jcall OpenGLThreadUtil__new_0 0
+! jcall OpenGLThreadUtil__sget_instance 0
+! jcall jnew 2
+

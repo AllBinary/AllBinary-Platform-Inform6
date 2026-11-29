@@ -1,0 +1,459 @@
+! jpackage org.allbinary.logic.io.file.directory
+! jclass Directory extends Object
+Global Directory__sinit = 0;
+Global Directory__sv_instance = 0;
+! jfn Directory__sget_instance 0
+[ Directory__sget_instance;
+    Directory__clinit();
+    return Directory__sv_instance;
+    return 0;
+];
+! jfn Directory__sset_instance 1
+[ Directory__sset_instance v;
+    Directory__clinit();
+    Directory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn Directory__clinit 0
+[ Directory__clinit;
+    if ((Directory__sinit ~= 0)) {
+        return 0;
+    }
+    Directory__sinit = 1;
+    Object__clinit();
+    Directory__sv_instance = Directory__new_0();
+    return 0;
+    return 0;
+];
+! jfn Directory__initFields 1
+[ Directory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn Directory__s_getInstance_0 0
+[ Directory__s_getInstance_0;
+    Directory__clinit();
+    return Directory__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn Directory__init_0 1
+[ Directory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    Directory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn Directory__new_0 0
+[ Directory__new_0 this;
+    Directory__clinit();
+    this = jnew(jcid_Directory, jsize_Directory);
+    Directory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn Directory__m_create_1__pO 2
+[ Directory__m_create_1__pO this p_directoryAbPath l_directoryAbPath;
+    l_directoryAbPath = p_directoryAbPath;
+    return jm_create_1__hS(this, jm_toFileSystemString_0(l_directoryAbPath));
+    return 0;
+    return 0;
+];
+! jfn Directory__m_remove_1__pO 2
+[ Directory__m_remove_1__pO this p_existingDirectoryAbPath l_existingDirectoryAbPath;
+    l_existingDirectoryAbPath = p_existingDirectoryAbPath;
+    jm_remove_1__hS(this, jm_toFileSystemString_0(l_existingDirectoryAbPath));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn Directory__m_create_1__pS 2
+[ Directory__m_create_1__pS this p_directory l_directory l_directoryFile l_e;
+    l_directory = p_directory;
+    while (1) {
+        l_directoryFile = jm_getInstance_1__hS(FileFactory__s_getInstance_0(), l_directory);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if ((~~ jm_isDirectory_0(l_directoryFile))) {
+            PreLogUtil__s_put_3__hSOS(jr_concat(jr_str(jr_lit(jls_cbbc956a4c1b1fdc)), l_directory), this, jr_str(jr_lit(jls_76ea0bebb3c22822)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+            if ((~~ jm_mkdirs_0(l_directoryFile))) {
+                return 0;
+            }
+        }
+        return 1;
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        PreLogUtil__s_putOE_4__hSOSU(jr_concat(jr_str(jr_lit(jls_63675474adeb0ba0)), l_directory), this, jr_str(jr_lit(jls_76ea0bebb3c22822)), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        return 0;
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn Directory__m_remove_1__pS 2
+[ Directory__m_remove_1__pS this p_existingDirectory l_existingDirectory l_existingDirectoryFile;
+    l_existingDirectory = p_existingDirectory;
+    l_existingDirectoryFile = jm_getInstance_1__hS(FileFactory__s_getInstance_0(), l_existingDirectory);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if (jm_isDirectory_0(l_existingDirectoryFile)) {
+        if ((jr_alen(jm_list_0(l_existingDirectoryFile)) > 0)) {
+            jthrow(Exception__new_1(jr_concat(jr_concat(jr_str(jr_lit(jls_185bb4e4de97efc1)), l_existingDirectory), jr_str(jr_lit(jls_667a467e3a0813d0)))));
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        else if (jm_delete_0(l_existingDirectoryFile)) {
+            PreLogUtil__s_put_3__hSSS(jr_concat(jr_str(jr_lit(jls_4f020ca05eed92be)), l_existingDirectory), jr_str(jr_lit(jls_e73cda510e8bb947)), jr_str(jr_lit(jls_0f6969d7052da926)));
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+    }
+    else {
+        jthrow(Exception__new_1(jr_concat(jr_str(jr_lit(jls_254b5e7eafa9c241)), l_existingDirectory)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn Directory__m_search_2__pOO 3
+[ Directory__m_search_2__pOO this p_fileFilter p_file l_fileFilter l_file;
+    l_fileFilter = p_fileFilter;
+    l_file = p_file;
+    return jm_search_3__hOOZ(this, l_fileFilter, l_file, 0);
+    return 0;
+    return 0;
+];
+! jfn Directory__m_search_3__pOOZ 4
+[ Directory__m_search_3__pOOZ this p_fileFilter p_file p_isRecursiveSearch l_fileFilter l_file l_isRecursiveSearch l_fileList l_recursiveFileList l_fileArray l_files l_size l_index jfirst_N69872;
+    l_fileFilter = p_fileFilter;
+    l_file = p_file;
+    l_isRecursiveSearch = p_isRecursiveSearch;
+    l_fileList = BasicArrayListD__new_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_recursiveFileList = 0;
+    if (jm_isDirectory_0(l_file)) {
+        l_fileArray = jm_listFilesFileFilter_1__hO(l_file, l_fileFilter);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        if ((l_fileArray == 0)) {
+            return l_fileList;
+        }
+        l_files = FileWrapperUtil__s_wrapFiles_1__hA(l_fileArray);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        if ((l_files == 0)) {
+            return l_fileList;
+        }
+        l_size = jr_alen(l_files);
+        l_index = 0;
+        jfirst_N69872 = 1;
+        while (1) {
+            if ((~~ jfirst_N69872)) {
+                l_index = (l_index + 1);
+            }
+            jfirst_N69872 = 0;
+            if ((~~ (l_index < l_size))) {
+                break;
+            }
+            jm_add_1__hO(l_fileList, jr_aget(l_files, l_index));
+            if ((jexc ~= 0)) {
+                break;
+            }
+            if (l_isRecursiveSearch) {
+                l_recursiveFileList = jm_search_3__hOOZ(this, l_fileFilter, jr_aget(l_files, l_index), l_isRecursiveSearch);
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                jm_addAllList_1__hO(l_fileList, l_recursiveFileList);
+                if ((jexc ~= 0)) {
+                    break;
+                }
+            }
+        }
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return l_fileList;
+    return 0;
+    return 0;
+];
+! jfn Directory__m_search_1__pO 2
+[ Directory__m_search_1__pO this p_file l_file;
+    l_file = p_file;
+    return jm_search_2__hOZ(this, l_file, 0);
+    return 0;
+    return 0;
+];
+! jfn Directory__m_search_2__pOZ 3
+[ Directory__m_search_2__pOZ this p_file p_isRecursiveSearch l_file l_isRecursiveSearch l_fileList l_recursiveFileList l_fileArray l_files l_index jfirst_N70609;
+    l_file = p_file;
+    l_isRecursiveSearch = p_isRecursiveSearch;
+    l_fileList = BasicArrayListD__new_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_recursiveFileList = 0;
+    if (jm_isDirectory_0(l_file)) {
+        l_fileArray = jm_listFiles_0(l_file);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        if ((l_fileArray == 0)) {
+            return l_fileList;
+        }
+        l_files = FileWrapperUtil__s_wrapFiles_1__hA(l_fileArray);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        if ((l_files == 0)) {
+            return l_fileList;
+        }
+        l_index = 0;
+        jfirst_N70609 = 1;
+        while (1) {
+            if ((~~ jfirst_N70609)) {
+                l_index = (l_index + 1);
+            }
+            jfirst_N70609 = 0;
+            if ((~~ (l_index < jr_alen(l_files)))) {
+                break;
+            }
+            jm_add_1__hO(l_fileList, jr_aget(l_files, l_index));
+            if ((jexc ~= 0)) {
+                break;
+            }
+            if (l_isRecursiveSearch) {
+                l_recursiveFileList = jm_search_2__hOZ(this, jr_aget(l_files, l_index), l_isRecursiveSearch);
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                jm_addAllList_1__hO(l_fileList, l_recursiveFileList);
+                if ((jexc ~= 0)) {
+                    break;
+                }
+            }
+        }
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return l_fileList;
+    return 0;
+    return 0;
+];
+! jfn Directory__m_search_2__pSO 3
+[ Directory__m_search_2__pSO this p_searchValue p_file l_searchValue l_file;
+    l_searchValue = p_searchValue;
+    l_file = p_file;
+    return jm_search_3__hSOZ(this, l_searchValue, l_file, 0);
+    return 0;
+    return 0;
+];
+! jfn Directory__m_search_3__pSOZ 4
+[ Directory__m_search_3__pSOZ this p_searchValue p_file p_isRecursiveSearch l_searchValue l_file l_isRecursiveSearch l_fileList l_recursiveFileList l_fileArray l_files l_index jfirst_N71354;
+    l_searchValue = p_searchValue;
+    l_file = p_file;
+    l_isRecursiveSearch = p_isRecursiveSearch;
+    l_fileList = BasicArrayListD__new_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_recursiveFileList = 0;
+    if (jm_isDirectory_0(l_file)) {
+        l_fileArray = jm_listFiles_0(l_file);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        if ((l_fileArray == 0)) {
+            return l_fileList;
+        }
+        l_files = FileWrapperUtil__s_wrapFiles_1__hA(l_fileArray);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        if ((l_files == 0)) {
+            return l_fileList;
+        }
+        l_index = 0;
+        jfirst_N71354 = 1;
+        while (1) {
+            if ((~~ jfirst_N71354)) {
+                l_index = (l_index + 1);
+            }
+            jfirst_N71354 = 0;
+            if ((~~ (l_index < jr_alen(l_files)))) {
+                break;
+            }
+            if ((jm_indexOf_1__hS(jm_getPath_0(jr_aget(l_files, l_index)), l_searchValue) >= 0)) {
+                jm_add_1__hO(l_fileList, jr_aget(l_files, l_index));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+            }
+            if (l_isRecursiveSearch) {
+                l_recursiveFileList = jm_search_3__hSOZ(this, l_searchValue, jr_aget(l_files, l_index), l_isRecursiveSearch);
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                jm_addAllList_1__hO(l_fileList, l_recursiveFileList);
+                if ((jexc ~= 0)) {
+                    break;
+                }
+            }
+        }
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return l_fileList;
+    return 0;
+    return 0;
+];
+! jfn Directory__m_search_2__pIO 3
+[ Directory__m_search_2__pIO this p_level p_file l_level l_file;
+    l_level = p_level;
+    l_file = p_file;
+    return jm_search_3__hIOZ(this, l_level, l_file, 0);
+    return 0;
+    return 0;
+];
+! jfn Directory__m_search_3__pIOZ 4
+[ Directory__m_search_3__pIOZ this p_level p_file p_isRecursiveSearch l_level l_file l_isRecursiveSearch l_fileList l_recursiveFileList l_fileArray l_files l_index jfirst_N72194;
+    l_level = p_level;
+    l_file = p_file;
+    l_isRecursiveSearch = p_isRecursiveSearch;
+    l_fileList = BasicArrayListD__new_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_recursiveFileList = 0;
+    if (jm_isDirectory_0(l_file)) {
+        l_fileArray = jm_listFiles_0(l_file);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        if ((l_fileArray == 0)) {
+            return l_fileList;
+        }
+        l_files = FileWrapperUtil__s_wrapFiles_1__hA(l_fileArray);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        if ((l_files == 0)) {
+            return l_fileList;
+        }
+        l_index = 0;
+        jfirst_N72194 = 1;
+        while (1) {
+            if ((~~ jfirst_N72194)) {
+                l_index = (l_index + 1);
+            }
+            jfirst_N72194 = 0;
+            if ((~~ (l_index < jr_alen(l_files)))) {
+                break;
+            }
+            jm_add_1__hO(l_fileList, jr_aget(l_files, l_index));
+            if ((jexc ~= 0)) {
+                break;
+            }
+            if ((l_level <= 0)) {
+                return l_fileList;
+            }
+            l_recursiveFileList = jm_search_3__hIOZ(this, (l_level - 1), jr_aget(l_files, l_index), l_isRecursiveSearch);
+            if ((jexc ~= 0)) {
+                break;
+            }
+            jm_addAllList_1__hO(l_fileList, l_recursiveFileList);
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return l_fileList;
+    return 0;
+    return 0;
+];
+! jstr jls_0f6969d7052da926 114 101 109 111 118 101
+! jstr jls_185bb4e4de97efc1 68 105 100 32 110 111 116 32 114 101 109 111 118 101 32 99 97 116 101 103 111 114 121 58 32
+! jstr jls_254b5e7eafa9c241 67 97 116 101 103 111 114 121 32 68 105 114 101 99 116 111 114 121 32 73 115 32 77 105 115 115 105 110 103 58
+! jstr jls_4f020ca05eed92be 83 117 99 99 101 115 115 102 117 108 108 121 32 82 101 109 111 118 101 100 58 32
+! jstr jls_63675474adeb0ba0 69 114 114 111 114 32 67 114 101 97 116 105 110 103 32 68 105 114 101 99 116 111 114 105 101 115 58 32
+! jstr jls_667a467e3a0813d0 32 98 101 99 97 117 115 101 32 102 105 108 101 115 32 101 120 105 115 116
+! jstr jls_76ea0bebb3c22822 99 114 101 97 116 101
+! jstr jls_cbbc956a4c1b1fdc 67 114 101 97 116 105 110 103 32 68 105 114 101 99 116 111 114 105 101 115 58 32
+! jstr jls_e73cda510e8bb947 68 105 114 101 99 116 111 114 121
+! jcall BasicArrayListD__new_0 0
+! jcall Directory__clinit 0
+! jcall Directory__initFields 1
+! jcall Directory__init_0 1
+! jcall Directory__new_0 0
+! jcall Directory__sget_instance 0
+! jcall Exception__new_1 1
+! jcall FileFactory__s_getInstance_0 0
+! jcall FileWrapperUtil__s_wrapFiles_1__hA 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall PreLogUtil__s_putOE_4__hSOSU 4
+! jcall PreLogUtil__s_put_3__hSOS 3
+! jcall PreLogUtil__s_put_3__hSSS 3
+! jcall jm_addAllList_1__hO 2
+! jcall jm_add_1__hO 2
+! jcall jm_create_1__hS 2
+! jcall jm_delete_0 1
+! jcall jm_getInstance_1__hS 2
+! jcall jm_getPath_0 1
+! jcall jm_indexOf_1__hS 2
+! jcall jm_isDirectory_0 1
+! jcall jm_listFilesFileFilter_1__hO 2
+! jcall jm_listFiles_0 1
+! jcall jm_list_0 1
+! jcall jm_mkdirs_0 1
+! jcall jm_remove_1__hS 2
+! jcall jm_search_2__hOZ 3
+! jcall jm_search_3__hIOZ 4
+! jcall jm_search_3__hOOZ 4
+! jcall jm_search_3__hSOZ 4
+! jcall jm_toFileSystemString_0 1
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_alen 1
+! jcall jr_catch 1
+! jcall jr_concat 2
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jthrow 1
+

@@ -1,0 +1,120 @@
+! jpackage org.allbinary.animation.image
+! jclass ImageArrayRotationAnimation extends ImageArrayBaseRotationAnimation
+! jfield ImageArrayRotationAnimation expectedTotalFrames
+Global ImageArrayRotationAnimation__sinit = 0;
+! jfn ImageArrayRotationAnimation__clinit 0
+[ ImageArrayRotationAnimation__clinit;
+    if ((ImageArrayRotationAnimation__sinit ~= 0)) {
+        return 0;
+    }
+    ImageArrayRotationAnimation__sinit = 1;
+    ImageArrayBaseRotationAnimation__clinit();
+    return 0;
+    return 0;
+];
+! jfn ImageArrayRotationAnimation__initFields 1
+[ ImageArrayRotationAnimation__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ImageArrayRotationAnimation__s_createAnimation_2__pOO 2
+[ ImageArrayRotationAnimation__s_createAnimation_2__pOO p_anyType p_animationBehavior l_anyType l_animationBehavior l_imageRotationAnimationInfo;
+    ImageArrayRotationAnimation__clinit();
+    l_anyType = p_anyType;
+    l_animationBehavior = p_animationBehavior;
+    l_imageRotationAnimationInfo = l_anyType;
+    return ImageArrayRotationAnimation__new_4(jm_getImageArray_0(l_imageRotationAnimationInfo), jm_getAngleInfoP_0(l_imageRotationAnimationInfo), jm_getTotalAngle_0(l_imageRotationAnimationInfo), l_animationBehavior);
+    return 0;
+    return 0;
+];
+! jfn ImageArrayRotationAnimation__init_4 5
+[ ImageArrayRotationAnimation__init_4 this p_imageArray p_angleInfo p_totalAngle p_animationBehavior l_imageArray l_angleInfo l_totalAngle l_animationBehavior;
+    l_imageArray = p_imageArray;
+    l_angleInfo = p_angleInfo;
+    l_totalAngle = p_totalAngle;
+    l_animationBehavior = p_animationBehavior;
+    ImageArrayBaseRotationAnimation__init_3(this, l_imageArray, l_angleInfo, l_animationBehavior);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ImageArrayRotationAnimation__initFields(this);
+    jm_initImageArray_3__hAOI(this, l_imageArray, l_angleInfo, l_totalAngle);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ImageArrayRotationAnimation__new_4 4
+[ ImageArrayRotationAnimation__new_4 p_imageArray p_angleInfo p_totalAngle p_animationBehavior this;
+    ImageArrayRotationAnimation__clinit();
+    this = jnew(jcid_ImageArrayRotationAnimation, jsize_ImageArrayRotationAnimation);
+    ImageArrayRotationAnimation__init_4(this, p_imageArray, p_angleInfo, p_totalAngle, p_animationBehavior);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ImageArrayRotationAnimation__m_initImageArray_3__pAOI 4
+[ ImageArrayRotationAnimation__m_initImageArray_3__pAOI this p_imageArray p_angleInfo p_totalAngle l_imageArray l_angleInfo l_totalAngle;
+    l_imageArray = p_imageArray;
+    l_angleInfo = p_angleInfo;
+    l_totalAngle = p_totalAngle;
+    ImageArrayRotationAnimation__uset_expectedTotalFrames(this, jidiv(l_totalAngle, jm_getAngleIncrement_0(jm_getAngleIncrementInfo_0(ImageArrayRotationAnimation__uget_angleInfo(this)))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_adjustAngle_1__hI(ImageArrayRotationAnimation__uget_angleInfo(this), 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((ImageArrayRotationAnimation__uget_expectedTotalFrames(this) ~= jm_getSize_0(this))) {
+        jthrow(Exception__new_1(jr_str(jr_lit(jls_7944ba2615d6c8db))));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn ImageArrayRotationAnimation__m_setImageArray_1__pA 2
+[ ImageArrayRotationAnimation__m_setImageArray_1__pA this p_imageArray l_imageArray;
+    l_imageArray = p_imageArray;
+    ImageArrayBaseRotationAnimation__m_setImageArray_1__hA(this, l_imageArray);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_adjustAngle_1__hI(ImageArrayRotationAnimation__uget_angleInfo(this), 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_7944ba2615d6c8db 87 114 111 110 103 32 78 117 109 98 101 114 32 111 102 32 70 114 97 109 101 115
+! jcall Exception__new_1 1
+! jcall ImageArrayBaseRotationAnimation__clinit 0
+! jcall ImageArrayBaseRotationAnimation__init_3 4
+! jcall ImageArrayBaseRotationAnimation__m_setImageArray_1__hA 2
+! jcall ImageArrayRotationAnimation__clinit 0
+! jcall ImageArrayRotationAnimation__initFields 1
+! jcall ImageArrayRotationAnimation__init_4 5
+! jcall ImageArrayRotationAnimation__new_4 4
+! jcall ImageArrayRotationAnimation__uget_angleInfo 1
+! jcall ImageArrayRotationAnimation__uget_expectedTotalFrames 1
+! jcall ImageArrayRotationAnimation__uset_expectedTotalFrames 2
+! jcall jidiv 2
+! jcall jm_adjustAngle_1__hI 2
+! jcall jm_getAngleIncrementInfo_0 1
+! jcall jm_getAngleIncrement_0 1
+! jcall jm_getAngleInfoP_0 1
+! jcall jm_getImageArray_0 1
+! jcall jm_getSize_0 1
+! jcall jm_getTotalAngle_0 1
+! jcall jm_initImageArray_3__hAOI 4
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jthrow 1
+

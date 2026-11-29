@@ -1,0 +1,60 @@
+! jpackage org.allbinary.game.layer.special
+! jclass SpecialUpGameInputProcessor extends SpecialGameInputProcessor
+Global SpecialUpGameInputProcessor__sinit = 0;
+! jfn SpecialUpGameInputProcessor__clinit 0
+[ SpecialUpGameInputProcessor__clinit;
+    if ((SpecialUpGameInputProcessor__sinit ~= 0)) {
+        return 0;
+    }
+    SpecialUpGameInputProcessor__sinit = 1;
+    SpecialGameInputProcessor__clinit();
+    return 0;
+    return 0;
+];
+! jfn SpecialUpGameInputProcessor__initFields 1
+[ SpecialUpGameInputProcessor__initFields this;
+    return 0;
+    return 0;
+];
+! jfn SpecialUpGameInputProcessor__init_1 2
+[ SpecialUpGameInputProcessor__init_1 this p_collidableDestroyableDamageableLayer l_collidableDestroyableDamageableLayer;
+    l_collidableDestroyableDamageableLayer = p_collidableDestroyableDamageableLayer;
+    SpecialGameInputProcessor__init_1(this, l_collidableDestroyableDamageableLayer);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    SpecialUpGameInputProcessor__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn SpecialUpGameInputProcessor__new_1 1
+[ SpecialUpGameInputProcessor__new_1 p_collidableDestroyableDamageableLayer this;
+    SpecialUpGameInputProcessor__clinit();
+    this = jnew(jcid_SpecialUpGameInputProcessor, jsize_SpecialUpGameInputProcessor);
+    SpecialUpGameInputProcessor__init_1(this, p_collidableDestroyableDamageableLayer);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn SpecialUpGameInputProcessor__m_processEvent_2__pOO 3
+[ SpecialUpGameInputProcessor__m_processEvent_2__pOO this p_allbinaryLayerManager p_gameKeyEvent l_allbinaryLayerManager l_gameKeyEvent;
+    l_allbinaryLayerManager = p_allbinaryLayerManager;
+    l_gameKeyEvent = p_gameKeyEvent;
+    jm_up_0(SpecialUpGameInputProcessor__uget_collidableDestroyableDamageableLayer(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall SpecialGameInputProcessor__clinit 0
+! jcall SpecialGameInputProcessor__init_1 2
+! jcall SpecialUpGameInputProcessor__clinit 0
+! jcall SpecialUpGameInputProcessor__initFields 1
+! jcall SpecialUpGameInputProcessor__init_1 2
+! jcall SpecialUpGameInputProcessor__uget_collidableDestroyableDamageableLayer 1
+! jcall jm_up_0 1
+! jcall jnew 2
+

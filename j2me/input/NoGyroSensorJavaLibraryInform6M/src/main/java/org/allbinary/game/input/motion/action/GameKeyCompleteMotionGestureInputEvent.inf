@@ -1,0 +1,101 @@
+! jpackage org.allbinary.game.input.motion.action
+! jclass GameKeyCompleteMotionGestureInputEvent extends CompleteMotionGestureInputEvent implements GameKeyEventSourceInterface
+! jfield GameKeyCompleteMotionGestureInputEvent gameKey gameKeyEvent
+Global GameKeyCompleteMotionGestureInputEvent__sinit = 0;
+! jfn GameKeyCompleteMotionGestureInputEvent__clinit 0
+[ GameKeyCompleteMotionGestureInputEvent__clinit;
+    if ((GameKeyCompleteMotionGestureInputEvent__sinit ~= 0)) {
+        return 0;
+    }
+    GameKeyCompleteMotionGestureInputEvent__sinit = 1;
+    CompleteMotionGestureInputEvent__clinit();
+    return 0;
+    return 0;
+];
+! jfn GameKeyCompleteMotionGestureInputEvent__initFields 1
+[ GameKeyCompleteMotionGestureInputEvent__initFields this;
+    GameKeyCompleteMotionGestureInputEvent__uset_gameKey(this, GameKey__sget_NULL_GAME_KEY());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GameKeyCompleteMotionGestureInputEvent__uset_gameKeyEvent(this, GameKeyEvent__sget_NONE());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GameKeyCompleteMotionGestureInputEvent__init_3 4
+[ GameKeyCompleteMotionGestureInputEvent__init_3 this p_name p_motionGestureInput p_inputToGameKeyMapping l_name l_motionGestureInput l_inputToGameKeyMapping;
+    l_name = p_name;
+    l_motionGestureInput = p_motionGestureInput;
+    l_inputToGameKeyMapping = p_inputToGameKeyMapping;
+    CompleteMotionGestureInputEvent__init_2(this, l_name, l_motionGestureInput);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GameKeyCompleteMotionGestureInputEvent__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn GameKeyCompleteMotionGestureInputEvent__new_3 3
+[ GameKeyCompleteMotionGestureInputEvent__new_3 p_name p_motionGestureInput p_inputToGameKeyMapping this;
+    GameKeyCompleteMotionGestureInputEvent__clinit();
+    this = jnew(jcid_GameKeyCompleteMotionGestureInputEvent, jsize_GameKeyCompleteMotionGestureInputEvent);
+    GameKeyCompleteMotionGestureInputEvent__init_3(this, p_name, p_motionGestureInput, p_inputToGameKeyMapping);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn GameKeyCompleteMotionGestureInputEvent__m_getSourceId_0 1
+[ GameKeyCompleteMotionGestureInputEvent__m_getSourceId_0 this;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn GameKeyCompleteMotionGestureInputEvent__m_update_0 1
+[ GameKeyCompleteMotionGestureInputEvent__m_update_0 this;
+    return 0;
+    return 0;
+];
+! jfn GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO 2
+[ GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO this p_gameKeyEvent l_gameKeyEvent;
+    l_gameKeyEvent = p_gameKeyEvent;
+    GameKeyCompleteMotionGestureInputEvent__uset_gameKeyEvent(this, l_gameKeyEvent);
+    return 0;
+    return 0;
+];
+! jfn GameKeyCompleteMotionGestureInputEvent__m_getGameKeyEvent_0 1
+[ GameKeyCompleteMotionGestureInputEvent__m_getGameKeyEvent_0 this;
+    return GameKeyCompleteMotionGestureInputEvent__uget_gameKeyEvent(this);
+    return 0;
+    return 0;
+];
+! jfn GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO 2
+[ GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO this p_gameKey l_gameKey;
+    l_gameKey = p_gameKey;
+    GameKeyCompleteMotionGestureInputEvent__uset_gameKey(this, l_gameKey);
+    return 0;
+    return 0;
+];
+! jfn GameKeyCompleteMotionGestureInputEvent__m_getGameKey_0 1
+[ GameKeyCompleteMotionGestureInputEvent__m_getGameKey_0 this;
+    return GameKeyCompleteMotionGestureInputEvent__uget_gameKey(this);
+    return 0;
+    return 0;
+];
+! jcall CompleteMotionGestureInputEvent__clinit 0
+! jcall CompleteMotionGestureInputEvent__init_2 3
+! jcall GameKeyCompleteMotionGestureInputEvent__clinit 0
+! jcall GameKeyCompleteMotionGestureInputEvent__initFields 1
+! jcall GameKeyCompleteMotionGestureInputEvent__init_3 4
+! jcall GameKeyCompleteMotionGestureInputEvent__uget_gameKey 1
+! jcall GameKeyCompleteMotionGestureInputEvent__uget_gameKeyEvent 1
+! jcall GameKeyCompleteMotionGestureInputEvent__uset_gameKey 2
+! jcall GameKeyCompleteMotionGestureInputEvent__uset_gameKeyEvent 2
+! jcall GameKeyEvent__sget_NONE 0
+! jcall GameKey__sget_NULL_GAME_KEY 0
+! jcall jnew 2
+

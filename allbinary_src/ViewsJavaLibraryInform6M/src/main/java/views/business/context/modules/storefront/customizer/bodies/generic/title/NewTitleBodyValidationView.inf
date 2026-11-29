@@ -1,0 +1,194 @@
+! jpackage views.business.context.modules.storefront.customizer.bodies.generic.title
+! jclass NewTitleBodyValidationView extends TitleBodyCustomizerView implements ValidationComponentInterface
+! jfield NewTitleBodyValidationView logUtil
+Global NewTitleBodyValidationView__sinit = 0;
+! jfn NewTitleBodyValidationView__clinit 0
+[ NewTitleBodyValidationView__clinit;
+    if ((NewTitleBodyValidationView__sinit ~= 0)) {
+        return 0;
+    }
+    NewTitleBodyValidationView__sinit = 1;
+    TitleBodyCustomizerView__clinit();
+    return 0;
+    return 0;
+];
+! jfn NewTitleBodyValidationView__initFields 1
+[ NewTitleBodyValidationView__initFields this;
+    NewTitleBodyValidationView__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn NewTitleBodyValidationView__init_1 2
+[ NewTitleBodyValidationView__init_1 this p_transformInfoInterface l_transformInfoInterface;
+    l_transformInfoInterface = p_transformInfoInterface;
+    TitleBodyCustomizerView__init_1(this, l_transformInfoInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    NewTitleBodyValidationView__initFields(this);
+    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(NewTitleBodyValidationView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_a3719120b49eb653)), jm_getName_0(l_transformInfoInterface)), this, jr_str(jr_lit(jls_1844e3b812422ba0)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    NewTitleBodyValidationView__uset_titleBody(this, TitleBodyValidation__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn NewTitleBodyValidationView__new_1 1
+[ NewTitleBodyValidationView__new_1 p_transformInfoInterface this;
+    NewTitleBodyValidationView__clinit();
+    this = jnew(jcid_NewTitleBodyValidationView, jsize_NewTitleBodyValidationView);
+    NewTitleBodyValidationView__init_1(this, p_transformInfoInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn NewTitleBodyValidationView__m_toXmlDoc_0 1
+[ NewTitleBodyValidationView__m_toXmlDoc_0 this;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn NewTitleBodyValidationView__m_isValid_0 1
+[ NewTitleBodyValidationView__m_isValid_0 this l_e;
+    while (1) {
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(NewTitleBodyValidationView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_a3719120b49eb653)), jm_getName_0(jm_getTransformInfoInterface_0(this))), this, jgetf_IS_VALID(NewTitleBodyValidationView__uget_commonStrings(this)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        jm_insert_2(CustomizerUtil__s_getInstance_0(), jm_getTransformInfoInterface_0(this), jr_strOf(NewTitleBodyValidationView__uget_titleBody(this)));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        return 1;
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(NewTitleBodyValidationView__uget_logUtil(this), jr_str(jr_lit(jls_fa7c2c1185ef4b84)), this, jgetf_IS_VALID(NewTitleBodyValidationView__uget_commonStrings(this)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return 0;
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn NewTitleBodyValidationView__m_validationInfo_0 1
+[ NewTitleBodyValidationView__m_validationInfo_0 this l_stringBuffer l_e;
+    while (1) {
+        l_stringBuffer = StringMaker__new_0();
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_append_1__hU(l_stringBuffer, jm_validationInfo_0(NewTitleBodyValidationView__uget_titleBody(this)));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        return jm_toString_0(l_stringBuffer);
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(NewTitleBodyValidationView__uget_logUtil(this), jr_str(jr_lit(jls_9ecf65e27f9ebd5e)), this, jr_str(jr_lit(jls_214e90bdefb51a26)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return jr_str(jr_lit(jls_159b8b9cf207cd12));
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn NewTitleBodyValidationView__m_toValidationInfoDoc_0 1
+[ NewTitleBodyValidationView__m_toValidationInfoDoc_0 this;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn NewTitleBodyValidationView__m_toValidationInfoNode_1__pO 2
+[ NewTitleBodyValidationView__m_toValidationInfoNode_1__pO this p_document l_document;
+    l_document = p_document;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn NewTitleBodyValidationView__m_view_0 1
+[ NewTitleBodyValidationView__m_view_0 this;
+    return jm_view_1__hO(ValidationOnlyTempUtil__s_getInstance_0(), this);
+    return 0;
+    return 0;
+];
+! jfn NewTitleBodyValidationView__m_getTransformInfoInterface_0 1
+[ NewTitleBodyValidationView__m_getTransformInfoInterface_0 this;
+    return TitleBodyCustomizerView__m_getTransformInfoInterface_0(this);
+    return 0;
+    return 0;
+];
+! jstr jls_159b8b9cf207cd12 69 114 114 111 114 32 71 101 116 116 105 110 103 32 86 97 108 105 100 97 116 105 111 110 32 73 110 102 111
+! jstr jls_1844e3b812422ba0 78 101 119 84 105 116 108 101 66 111 100 121 86 97 108 105 100 97 116 105 111 110 86 105 101 119 40 41
+! jstr jls_214e90bdefb51a26 118 97 108 105 100 97 116 105 111 110 73 110 102 111 40 41
+! jstr jls_9ecf65e27f9ebd5e 70 97 105 108 101 100 32 116 111 32 103 101 110 101 114 97 116 101 32 118 97 108 105 100 97 116 105 111 110 32 101 114 114 111 114 32 105 110 102 111
+! jstr jls_a3719120b49eb653 86 105 101 119 32 78 97 109 101 58 32
+! jstr jls_fa7c2c1185ef4b84 70 97 105 108 101 100 32 116 111 32 118 97 108 105 100 97 116 101
+! jcall CustomizerUtil__s_getInstance_0 0
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall NewTitleBodyValidationView__clinit 0
+! jcall NewTitleBodyValidationView__initFields 1
+! jcall NewTitleBodyValidationView__init_1 2
+! jcall NewTitleBodyValidationView__uget_commonStrings 1
+! jcall NewTitleBodyValidationView__uget_logUtil 1
+! jcall NewTitleBodyValidationView__uget_titleBody 1
+! jcall NewTitleBodyValidationView__uset_logUtil 2
+! jcall NewTitleBodyValidationView__uset_titleBody 2
+! jcall StringMaker__new_0 0
+! jcall TitleBodyCustomizerView__clinit 0
+! jcall TitleBodyCustomizerView__init_1 2
+! jcall TitleBodyCustomizerView__m_getTransformInfoInterface_0 1
+! jcall TitleBodyValidation__new_0 0
+! jcall ValidationOnlyTempUtil__s_getInstance_0 0
+! jcall jgetf_IS_VALID 1
+! jcall jgetf_VIEW 1
+! jcall jgetf_VIEWERROR 1
+! jcall jm_append_1__hU 2
+! jcall jm_contains_1__hU 2
+! jcall jm_getName_0 1
+! jcall jm_getTransformInfoInterface_0 1
+! jcall jm_insert_2 3
+! jcall jm_putF_3__hSOS 4
+! jcall jm_put_4__hSOSU 5
+! jcall jm_toString_0 1
+! jcall jm_validationInfo_0 1
+! jcall jm_view_1__hO 2
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_concat 2
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jr_strOf 1
+

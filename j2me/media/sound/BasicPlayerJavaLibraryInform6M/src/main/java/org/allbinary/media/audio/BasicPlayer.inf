@@ -1,0 +1,234 @@
+! jpackage org.allbinary.media.audio
+! jclass BasicPlayer extends Object implements Player Controllable2
+! jfield BasicPlayer commonStrings listenersList stateP loopCountP
+Global BasicPlayer__sinit = 0;
+Global BasicPlayer__sv_CONTROL_TYPE = 0;
+! jfn BasicPlayer__sget_CONTROL_TYPE 0
+[ BasicPlayer__sget_CONTROL_TYPE;
+    BasicPlayer__clinit();
+    return BasicPlayer__sv_CONTROL_TYPE;
+    return 0;
+];
+! jfn BasicPlayer__sset_CONTROL_TYPE 1
+[ BasicPlayer__sset_CONTROL_TYPE v;
+    BasicPlayer__clinit();
+    BasicPlayer__sv_CONTROL_TYPE = v;
+    return v;
+    return 0;
+];
+! jfn BasicPlayer__clinit 0
+[ BasicPlayer__clinit;
+    if ((BasicPlayer__sinit ~= 0)) {
+        return 0;
+    }
+    BasicPlayer__sinit = 1;
+    Object__clinit();
+    BasicPlayer__sv_CONTROL_TYPE = jr_str(jr_lit(jls_600070ed8a96e3c0));
+    return 0;
+    return 0;
+];
+! jfn BasicPlayer__initFields 1
+[ BasicPlayer__initFields this;
+    BasicPlayer__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicPlayer__uset_listenersList(this, BasicArrayListD__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BasicPlayer__init_0 1
+[ BasicPlayer__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicPlayer__initFields(this);
+    jm_setLoopCount_1__hI(this, 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setState_1__hI(this, Player__sget_UNREALIZED());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BasicPlayer__new_0 0
+[ BasicPlayer__new_0 this;
+    BasicPlayer__clinit();
+    this = jnew(jcid_BasicPlayer, jsize_BasicPlayer);
+    BasicPlayer__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn BasicPlayer__m_getContentType_0 1
+[ BasicPlayer__m_getContentType_0 this;
+    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+    return 0;
+    return 0;
+];
+! jfn BasicPlayer__m_getControl_1__pS 2
+[ BasicPlayer__m_getControl_1__pS this p_controlType l_controlType;
+    l_controlType = p_controlType;
+    return NullControl__new_0();
+    return 0;
+    return 0;
+];
+! jfn BasicPlayer__m_getControls_0 1
+[ BasicPlayer__m_getControls_0 this;
+    return jr_newArray(0);
+    return 0;
+    return 0;
+];
+! jfn BasicPlayer__m_close_0 1
+[ BasicPlayer__m_close_0 this;
+    return 0;
+    return 0;
+];
+! jfn BasicPlayer__m_addPlayerListener_1__pO 2
+[ BasicPlayer__m_addPlayerListener_1__pO this p_playerListener l_playerListener;
+    l_playerListener = p_playerListener;
+    if ((~~ jm_contains_1__hO(BasicPlayer__uget_listenersList(this), l_playerListener))) {
+        jm_add_1__hO(BasicPlayer__uget_listenersList(this), l_playerListener);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn BasicPlayer__m_removePlayerListener_1__pO 2
+[ BasicPlayer__m_removePlayerListener_1__pO this p_playerListener l_playerListener;
+    l_playerListener = p_playerListener;
+    jm_remove_1__hO(BasicPlayer__uget_listenersList(this), l_playerListener);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BasicPlayer__m_getState_0 1
+[ BasicPlayer__m_getState_0 this;
+    return BasicPlayer__uget_stateP(this);
+    return 0;
+    return 0;
+];
+! jfn BasicPlayer__m_setState_1__pI 2
+[ BasicPlayer__m_setState_1__pI this p_state l_state;
+    l_state = p_state;
+    BasicPlayer__uset_stateP(this, l_state);
+    return 0;
+    return 0;
+];
+! jfn BasicPlayer__m_getDuration_0 1
+[ BasicPlayer__m_getDuration_0 this;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn BasicPlayer__m_getMediaTime_0 1
+[ BasicPlayer__m_getMediaTime_0 this;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn BasicPlayer__m_deallocate_0 1
+[ BasicPlayer__m_deallocate_0 this;
+    return 0;
+    return 0;
+];
+! jfn BasicPlayer__m_prefetch_0 1
+[ BasicPlayer__m_prefetch_0 this;
+    return 0;
+    return 0;
+];
+! jfn BasicPlayer__m_realize_0 1
+[ BasicPlayer__m_realize_0 this;
+    return 0;
+    return 0;
+];
+! jfn BasicPlayer__m_setLoopCount_1__pI 2
+[ BasicPlayer__m_setLoopCount_1__pI this p_count l_count;
+    l_count = p_count;
+    BasicPlayer__uset_loopCountP(this, l_count);
+    return 0;
+    return 0;
+];
+! jfn BasicPlayer__m_getLoopCount_0 1
+[ BasicPlayer__m_getLoopCount_0 this;
+    return BasicPlayer__uget_loopCountP(this);
+    return 0;
+    return 0;
+];
+! jfn BasicPlayer__m_setMediaTime_1__pL 2
+[ BasicPlayer__m_setMediaTime_1__pL this p_now l_now;
+    l_now = p_now;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn BasicPlayer__m_start_0 1
+[ BasicPlayer__m_start_0 this;
+    jm_setState_1__hU(this, Player__sget_STARTED());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BasicPlayer__m_stop_0 1
+[ BasicPlayer__m_stop_0 this;
+    jm_setState_1__hI(this, Player__sget_PREFETCHED());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BasicPlayer__m_setVolume_2__pII 3
+[ BasicPlayer__m_setVolume_2__pII this p_leftVolume p_rightVolume l_leftVolume l_rightVolume;
+    l_leftVolume = p_leftVolume;
+    l_rightVolume = p_rightVolume;
+    return 0;
+    return 0;
+];
+! jstr jls_600070ed8a96e3c0 84 111 110 101 67 111 110 116 114 111 108
+! jcall BasicArrayListD__new_0 0
+! jcall BasicPlayer__clinit 0
+! jcall BasicPlayer__initFields 1
+! jcall BasicPlayer__init_0 1
+! jcall BasicPlayer__uget_listenersList 1
+! jcall BasicPlayer__uget_loopCountP 1
+! jcall BasicPlayer__uget_stateP 1
+! jcall BasicPlayer__uset_commonStrings 2
+! jcall BasicPlayer__uset_listenersList 2
+! jcall BasicPlayer__uset_loopCountP 2
+! jcall BasicPlayer__uset_stateP 2
+! jcall CommonStrings__s_getInstance_0 0
+! jcall NullControl__new_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall Player__sget_PREFETCHED 0
+! jcall Player__sget_STARTED 0
+! jcall Player__sget_UNREALIZED 0
+! jcall StringUtil__s_getInstance_0 0
+! jcall jgetf_EMPTY_STRING 1
+! jcall jm_add_1__hO 2
+! jcall jm_contains_1__hO 2
+! jcall jm_remove_1__hO 2
+! jcall jm_setLoopCount_1__hI 2
+! jcall jm_setState_1__hI 2
+! jcall jm_setState_1__hU 2
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_newArray 1
+! jcall jr_str 1
+

@@ -1,0 +1,150 @@
+! jpackage org.allbinary.business.user.commerce.shipping
+! jclass ShippingMethods extends Object implements ShippingMethodsInterface
+! jfield ShippingMethods logUtil commonStrings shippingVector defaultShippingMethodInterface
+Global ShippingMethods__sinit = 0;
+! jfn ShippingMethods__clinit 0
+[ ShippingMethods__clinit;
+    if ((ShippingMethods__sinit ~= 0)) {
+        return 0;
+    }
+    ShippingMethods__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn ShippingMethods__initFields 1
+[ ShippingMethods__initFields this;
+    ShippingMethods__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ShippingMethods__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ShippingMethods__init_2 3
+[ ShippingMethods__init_2 this p_abeClientInformation p_storeFrontInterface l_abeClientInformation l_storeFrontInterface;
+    l_abeClientInformation = p_abeClientInformation;
+    l_storeFrontInterface = p_storeFrontInterface;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ShippingMethods__initFields(this);
+    ShippingMethods__uset_defaultShippingMethodInterface(this, jm_getDefaultInstance_0(ShippingMethodsFactory__new_2(l_abeClientInformation, l_storeFrontInterface)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ShippingMethods__uset_shippingVector(this, jm_getInstance_0(ShippingMethodsFactory__new_2(l_abeClientInformation, l_storeFrontInterface)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ShippingMethods__new_2 2
+[ ShippingMethods__new_2 p_abeClientInformation p_storeFrontInterface this;
+    ShippingMethods__clinit();
+    this = jnew(jcid_ShippingMethods, jsize_ShippingMethods);
+    ShippingMethods__init_2(this, p_abeClientInformation, p_storeFrontInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ShippingMethods__m_get_0 1
+[ ShippingMethods__m_get_0 this;
+    return ShippingMethods__uget_shippingVector(this);
+    return 0;
+    return 0;
+];
+! jfn ShippingMethods__m_getShippingInterface_1__pS 2
+[ ShippingMethods__m_getShippingInterface_1__pS this p_name l_name l_shipping l_size l_index jfirst_N70384 l_error;
+    l_name = p_name;
+    l_shipping = 0;
+    l_size = jm_size_0(ShippingMethods__uget_shippingVector(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_index = 0;
+    jfirst_N70384 = 1;
+    while (1) {
+        if ((~~ jfirst_N70384)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N70384 = 0;
+        if ((~~ (l_index < l_size))) {
+            break;
+        }
+        l_shipping = jm_get_1__hI(ShippingMethods__uget_shippingVector(this), l_index);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if ((jm_compareTo_1__hS(l_name, jm_getName_0(l_shipping)) == 0)) {
+            return l_shipping;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_error = jr_concat(jr_str(jr_lit(jls_f1f6f24f0495aef5)), l_name);
+    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SHIPPINGERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(ShippingMethods__uget_logUtil(this), jgetf_EXCEPTION(ShippingMethods__uget_commonStrings(this)), this, jr_str(jr_lit(jls_599781131a382f6d)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    jthrow(Exception__new_1(l_error));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ShippingMethods__m_getDefault_0 1
+[ ShippingMethods__m_getDefault_0 this;
+    return ShippingMethods__uget_defaultShippingMethodInterface(this);
+    return 0;
+    return 0;
+];
+! jstr jls_599781131a382f6d 103 101 116 83 104 105 112 112 105 110 103 73 110 116 101 114 102 97 99 101 40 83 116 114 105 110 103 32 110 97 109 101 41
+! jstr jls_f1f6f24f0495aef5 69 114 114 111 114 32 70 105 110 100 105 110 103 32 83 104 105 112 112 105 110 103 58 32
+! jcall CommonStrings__s_getInstance_0 0
+! jcall Exception__new_1 1
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall ShippingMethodsFactory__new_2 2
+! jcall ShippingMethods__clinit 0
+! jcall ShippingMethods__initFields 1
+! jcall ShippingMethods__init_2 3
+! jcall ShippingMethods__uget_commonStrings 1
+! jcall ShippingMethods__uget_defaultShippingMethodInterface 1
+! jcall ShippingMethods__uget_logUtil 1
+! jcall ShippingMethods__uget_shippingVector 1
+! jcall ShippingMethods__uset_commonStrings 2
+! jcall ShippingMethods__uset_defaultShippingMethodInterface 2
+! jcall ShippingMethods__uset_logUtil 2
+! jcall ShippingMethods__uset_shippingVector 2
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_SHIPPINGERROR 1
+! jcall jm_compareTo_1__hS 2
+! jcall jm_contains_1__hU 2
+! jcall jm_getDefaultInstance_0 1
+! jcall jm_getInstance_0 1
+! jcall jm_getName_0 1
+! jcall jm_get_1__hI 2
+! jcall jm_putF_3__hSOS 4
+! jcall jm_size_0 1
+! jcall jnew 2
+! jcall jr_concat 2
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jthrow 1
+

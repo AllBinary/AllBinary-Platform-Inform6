@@ -1,0 +1,244 @@
+! jpackage views.admin.customizers
+! jclass CustomizersView extends HttpStoreComponentView implements DomNodeInterface
+! jfield CustomizersView logUtil commonStrings customizersVector
+Global CustomizersView__sinit = 0;
+! jfn CustomizersView__clinit 0
+[ CustomizersView__clinit;
+    if ((CustomizersView__sinit ~= 0)) {
+        return 0;
+    }
+    CustomizersView__sinit = 1;
+    HttpStoreComponentView__clinit();
+    return 0;
+    return 0;
+];
+! jfn CustomizersView__initFields 1
+[ CustomizersView__initFields this;
+    CustomizersView__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CustomizersView__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn CustomizersView__init_1 2
+[ CustomizersView__init_1 this p_transformInfoInterface l_transformInfoInterface;
+    l_transformInfoInterface = p_transformInfoInterface;
+    HttpStoreComponentView__init_1(this, l_transformInfoInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CustomizersView__initFields(this);
+    CustomizersView__uset_customizersVector(this, jm_getNames_1__hS(TransformInfoEntityBuilder__s_getInstance_0(), jm_getStoreName_0(jm_getWeblisketSession_0(this))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn CustomizersView__new_1 1
+[ CustomizersView__new_1 p_transformInfoInterface this;
+    CustomizersView__clinit();
+    this = jnew(jcid_CustomizersView, jsize_CustomizersView);
+    CustomizersView__init_1(this, p_transformInfoInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn CustomizersView__m_toXmlNode_1__pO 2
+[ CustomizersView__m_toXmlNode_1__pO this p_document l_document l_node l_unsortedCustomizerViewVector l_size l_index jfirst_N73153 l_viewName l_objectArray jfirst_N73675 l_viewNameNode l_e;
+    l_document = p_document;
+    while (1) {
+        l_node = jm_createElement_1__hS(l_document, TransformTemplateCustomizersData__sget_NAME());
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_unsortedCustomizerViewVector = BasicArrayListD__new_0();
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_size = jm_size_0(CustomizersView__uget_customizersVector(this));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_index = 0;
+        jfirst_N73153 = 1;
+        while (1) {
+            if ((~~ jfirst_N73153)) {
+                l_index = (l_index + 1);
+            }
+            jfirst_N73153 = 0;
+            if ((~~ (l_index < l_size))) {
+                break;
+            }
+            l_viewName = jm_get_1__hI(CustomizersView__uget_customizersVector(this), l_index);
+            if ((jexc ~= 0)) {
+                break;
+            }
+            if (((((jm_indexOf_1__hS(l_viewName, CustomizerTransformInfoData__sget_NAME()) > 0) && (jm_indexOf_1__hS(l_viewName, GLOBALS2__sget_EDIT()) > 0)) && (jm_indexOf_1__hS(l_viewName, jgetf_VIEWNAMEKEY(BodyData__s_getInstance_0())) > 0)) && (jm_indexOf_1__hS(l_viewName, jgetf_VIEWNAMEKEY(TitleData__s_getInstance_0())) > 0))) {
+                jm_add_1__hS(l_unsortedCustomizerViewVector, l_viewName);
+                if ((jexc ~= 0)) {
+                    break;
+                }
+            }
+        }
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_objectArray = jm_toArray_0(l_unsortedCustomizerViewVector);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        Arrays__s_sort_2__hAO(l_objectArray, StringComparator__new_0());
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_index = 0;
+        jfirst_N73675 = 1;
+        while (1) {
+            if ((~~ jfirst_N73675)) {
+                l_index = (l_index + 1);
+            }
+            jfirst_N73675 = 0;
+            if ((~~ (l_index < jr_alen(l_objectArray)))) {
+                break;
+            }
+            l_viewName = jr_aget(l_objectArray, l_index);
+            if ((jexc ~= 0)) {
+                break;
+            }
+            l_viewNameNode = ModDomHelper__s_createNameValueNodes_4__hOSSS(l_document, TransformTemplateCustomizerData__sget_NAME(), l_viewName, jm_getPageNameHack_2__hSS(TransformTemplateCustomizerUtil__s_getInstance_0(), l_viewName, jm_getStoreName_0(jm_getWeblisketSession_0(this))));
+            if ((jexc ~= 0)) {
+                break;
+            }
+            jm_appendChild_1__hO(l_node, l_viewNameNode);
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        if ((jexc ~= 0)) {
+            break;
+        }
+        return l_node;
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(CustomizersView__uget_logUtil(this), jgetf_FAILURE(CustomizersView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_9bed7bde36131d90)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return 0;
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn CustomizersView__m_addDomNodeInterfaces_0 1
+[ CustomizersView__m_addDomNodeInterfaces_0 this;
+    jm_addDomNodeInterface_1__hO(this, this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn CustomizersView__m_view_0 1
+[ CustomizersView__m_view_0 this l_e;
+    while (1) {
+        jm_addDomNodeInterfaces_0(this);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        return HttpStoreComponentView__m_view_0(this);
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(CustomizersView__uget_logUtil(this), jgetf_EXCEPTION(CustomizersView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_e7d89f033c027be4)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        jthrow(l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_9bed7bde36131d90 116 111 88 109 108 78 111 100 101
+! jstr jls_e7d89f033c027be4 118 105 101 119 40 41
+! jcall Arrays__s_sort_2__hAO 2
+! jcall BasicArrayListD__new_0 0
+! jcall BodyData__s_getInstance_0 0
+! jcall CommonStrings__s_getInstance_0 0
+! jcall CustomizerTransformInfoData__sget_NAME 0
+! jcall CustomizersView__clinit 0
+! jcall CustomizersView__initFields 1
+! jcall CustomizersView__init_1 2
+! jcall CustomizersView__uget_commonStrings 1
+! jcall CustomizersView__uget_customizersVector 1
+! jcall CustomizersView__uget_logUtil 1
+! jcall CustomizersView__uset_commonStrings 2
+! jcall CustomizersView__uset_customizersVector 2
+! jcall CustomizersView__uset_logUtil 2
+! jcall GLOBALS2__sget_EDIT 0
+! jcall HttpStoreComponentView__clinit 0
+! jcall HttpStoreComponentView__init_1 2
+! jcall HttpStoreComponentView__m_view_0 1
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall ModDomHelper__s_createNameValueNodes_4__hOSSS 4
+! jcall StringComparator__new_0 0
+! jcall TitleData__s_getInstance_0 0
+! jcall TransformInfoEntityBuilder__s_getInstance_0 0
+! jcall TransformTemplateCustomizerData__sget_NAME 0
+! jcall TransformTemplateCustomizerUtil__s_getInstance_0 0
+! jcall TransformTemplateCustomizersData__sget_NAME 0
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_FAILURE 1
+! jcall jgetf_TAGHELPERERROR 1
+! jcall jgetf_VIEWNAMEKEY 1
+! jcall jgetf_XSLLOGGINGERROR 1
+! jcall jm_addDomNodeInterface_1__hO 2
+! jcall jm_addDomNodeInterfaces_0 1
+! jcall jm_add_1__hS 2
+! jcall jm_appendChild_1__hO 2
+! jcall jm_contains_1__hU 2
+! jcall jm_createElement_1__hS 2
+! jcall jm_getNames_1__hS 2
+! jcall jm_getPageNameHack_2__hSS 3
+! jcall jm_getStoreName_0 1
+! jcall jm_getWeblisketSession_0 1
+! jcall jm_get_1__hI 2
+! jcall jm_indexOf_1__hS 2
+! jcall jm_put_4__hSOSU 5
+! jcall jm_size_0 1
+! jcall jm_toArray_0 1
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_alen 1
+! jcall jr_catch 1
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jthrow 1
+

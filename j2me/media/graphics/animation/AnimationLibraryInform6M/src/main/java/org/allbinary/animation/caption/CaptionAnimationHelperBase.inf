@@ -1,0 +1,87 @@
+! jpackage org.allbinary.animation.caption
+! jclass CaptionAnimationHelperBase extends Animation
+Global CaptionAnimationHelperBase__sinit = 0;
+Global CaptionAnimationHelperBase__sv_INSTANCE = 0;
+! jfn CaptionAnimationHelperBase__sget_INSTANCE 0
+[ CaptionAnimationHelperBase__sget_INSTANCE;
+    CaptionAnimationHelperBase__clinit();
+    return CaptionAnimationHelperBase__sv_INSTANCE;
+    return 0;
+];
+! jfn CaptionAnimationHelperBase__sset_INSTANCE 1
+[ CaptionAnimationHelperBase__sset_INSTANCE v;
+    CaptionAnimationHelperBase__clinit();
+    CaptionAnimationHelperBase__sv_INSTANCE = v;
+    return v;
+    return 0;
+];
+! jfn CaptionAnimationHelperBase__clinit 0
+[ CaptionAnimationHelperBase__clinit;
+    if ((CaptionAnimationHelperBase__sinit ~= 0)) {
+        return 0;
+    }
+    CaptionAnimationHelperBase__sinit = 1;
+    Animation__clinit();
+    CaptionAnimationHelperBase__sv_INSTANCE = CaptionAnimationHelperBase__new_0();
+    return 0;
+    return 0;
+];
+! jfn CaptionAnimationHelperBase__initFields 1
+[ CaptionAnimationHelperBase__initFields this;
+    return 0;
+    return 0;
+];
+! jfn CaptionAnimationHelperBase__init_0 1
+[ CaptionAnimationHelperBase__init_0 this;
+    Animation__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return CaptionAnimationHelperBase__initFields(this);
+    return 0;
+];
+! jfn CaptionAnimationHelperBase__new_0 0
+[ CaptionAnimationHelperBase__new_0 this;
+    CaptionAnimationHelperBase__clinit();
+    this = jnew(jcid_CaptionAnimationHelperBase, jsize_CaptionAnimationHelperBase);
+    CaptionAnimationHelperBase__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn CaptionAnimationHelperBase__m_isShowing_0 1
+[ CaptionAnimationHelperBase__m_isShowing_0 this;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn CaptionAnimationHelperBase__m_tick_0 1
+[ CaptionAnimationHelperBase__m_tick_0 this;
+    return 0;
+    return 0;
+];
+! jfn CaptionAnimationHelperBase__m_update_2__pSO 3
+[ CaptionAnimationHelperBase__m_update_2__pSO this p_message p_basicColor l_message l_basicColor;
+    l_message = p_message;
+    l_basicColor = p_basicColor;
+    return 0;
+    return 0;
+];
+! jfn CaptionAnimationHelperBase__m_paintXY_3__pOII 4
+[ CaptionAnimationHelperBase__m_paintXY_3__pOII this p_graphics p_x p_y l_graphics l_x l_y;
+    l_graphics = p_graphics;
+    l_x = p_x;
+    l_y = p_y;
+    return 0;
+    return 0;
+];
+! jcall Animation__clinit 0
+! jcall Animation__init_0 1
+! jcall CaptionAnimationHelperBase__clinit 0
+! jcall CaptionAnimationHelperBase__initFields 1
+! jcall CaptionAnimationHelperBase__init_0 1
+! jcall CaptionAnimationHelperBase__new_0 0
+! jcall jnew 2
+

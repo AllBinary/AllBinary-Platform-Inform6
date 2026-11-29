@@ -1,0 +1,16 @@
+! jpackage org.allbinary.logic.util.queue
+! jinterface QueueInterface
+! jabstract QueueInterface offer_1
+! jabstract QueueInterface remove_1
+! jabstract QueueInterface remove_0
+Global QueueInterface__sinit = 0;
+! jfn QueueInterface__clinit 0
+[ QueueInterface__clinit;
+    if ((QueueInterface__sinit ~= 0)) {
+        return 0;
+    }
+    QueueInterface__sinit = 1;
+    return 0;
+    return 0;
+];
+

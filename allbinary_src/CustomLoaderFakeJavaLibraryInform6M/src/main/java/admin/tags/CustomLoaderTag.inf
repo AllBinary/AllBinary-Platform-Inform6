@@ -1,0 +1,175 @@
+! jpackage admin.tags
+! jclass CustomLoaderTag extends CustomTagSupport
+! jfield CustomLoaderTag logUtil command webappPath
+Global CustomLoaderTag__sinit = 0;
+! jfn CustomLoaderTag__clinit 0
+[ CustomLoaderTag__clinit;
+    if ((CustomLoaderTag__sinit ~= 0)) {
+        return 0;
+    }
+    CustomLoaderTag__sinit = 1;
+    CustomTagSupport__clinit();
+    return 0;
+    return 0;
+];
+! jfn CustomLoaderTag__initFields 1
+[ CustomLoaderTag__initFields this;
+    CustomLoaderTag__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn CustomLoaderTag__init_0 1
+[ CustomLoaderTag__init_0 this;
+    CustomTagSupport__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CustomLoaderTag__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn CustomLoaderTag__new_0 0
+[ CustomLoaderTag__new_0 this;
+    CustomLoaderTag__clinit();
+    this = jnew(jcid_CustomLoaderTag, jsize_CustomLoaderTag);
+    CustomLoaderTag__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn CustomLoaderTag__m_setCommand_1__pS 2
+[ CustomLoaderTag__m_setCommand_1__pS this p_command l_command;
+    l_command = p_command;
+    CustomLoaderTag__uset_command(this, l_command);
+    return 0;
+    return 0;
+];
+! jfn CustomLoaderTag__m_setWebappPath_1__pS 2
+[ CustomLoaderTag__m_setWebappPath_1__pS this p_value l_value;
+    l_value = p_value;
+    CustomLoaderTag__uset_webappPath(this, l_value);
+    return 0;
+    return 0;
+];
+! jfn CustomLoaderTag__m_setCustomLoaderWebappPath_0 1
+[ CustomLoaderTag__m_setCustomLoaderWebappPath_0 this l_urlGlobals l_e;
+    while (1) {
+        l_urlGlobals = AppUrlGlobals__new_0();
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_setWebappPath_1__hS(l_urlGlobals, CustomLoaderTag__uget_webappPath(this));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        URLGLOBALS__s_init_1__hO(l_urlGlobals);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(CustomLoaderTag__uget_logUtil(this), jgetf_EXCEPTION(CustomLoaderTag__uget_commonStrings(this)), this, jr_str(jr_lit(jls_be2b31c5674a51d2)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn CustomLoaderTag__m_doStartTag_0 1
+[ CustomLoaderTag__m_doStartTag_0 this l_e;
+    while (1) {
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(CustomLoaderTag__uget_logUtil(this), jgetf_START(CustomLoaderTag__uget_commonStrings(this)), this, jgetf_DO_START_TAG(CustomLoaderTag__uget_tagStrings(this)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        if ((CustomLoaderTag__uget_command(this) ~= 0)) {
+            if ((jm_compareTo_1__hS(CustomLoaderTag__uget_command(this), GLOBALS2__sget_SET()) == 0)) {
+                jm_setCustomLoaderWebappPath_0(this);
+                if ((jexc ~= 0)) {
+                    break;
+                }
+            }
+        }
+        return CustomLoaderTag__uget_SKIP_BODY(this);
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_LicensingException)))) {
+        l_e = jexc;
+        jexc = 0;
+        AbResponseHandler__s_sendJspTagLicensingRedirect_2__hUU(CustomLoaderTag__uget_pageContext(this), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        return CustomLoaderTag__uget_SKIP_BODY(this);
+    }
+    else if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        AbResponseHandler__s_sendJspTagRedirect_2__hUU(CustomLoaderTag__uget_pageContext(this), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        return CustomLoaderTag__uget_SKIP_BODY(this);
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_be2b31c5674a51d2 115 101 116 67 117 115 116 111 109 76 111 97 100 101 114 87 101 98 97 112 112 80 97 116 104 40 41
+! jcall AbResponseHandler__s_sendJspTagLicensingRedirect_2__hUU 2
+! jcall AbResponseHandler__s_sendJspTagRedirect_2__hUU 2
+! jcall AppUrlGlobals__new_0 0
+! jcall CustomLoaderTag__clinit 0
+! jcall CustomLoaderTag__initFields 1
+! jcall CustomLoaderTag__init_0 1
+! jcall CustomLoaderTag__uget_SKIP_BODY 1
+! jcall CustomLoaderTag__uget_command 1
+! jcall CustomLoaderTag__uget_commonStrings 1
+! jcall CustomLoaderTag__uget_logUtil 1
+! jcall CustomLoaderTag__uget_pageContext 1
+! jcall CustomLoaderTag__uget_tagStrings 1
+! jcall CustomLoaderTag__uget_webappPath 1
+! jcall CustomLoaderTag__uset_command 2
+! jcall CustomLoaderTag__uset_logUtil 2
+! jcall CustomLoaderTag__uset_webappPath 2
+! jcall CustomTagSupport__clinit 0
+! jcall CustomTagSupport__init_0 1
+! jcall GLOBALS2__sget_SET 0
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall URLGLOBALS__s_init_1__hO 1
+! jcall jgetf_DO_START_TAG 1
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_JSPTAG 1
+! jcall jgetf_JSPTAGERROR 1
+! jcall jgetf_START 1
+! jcall jm_compareTo_1__hS 2
+! jcall jm_contains_1__hU 2
+! jcall jm_putF_3__hSOS 4
+! jcall jm_put_4__hSOSU 5
+! jcall jm_setCustomLoaderWebappPath_0 1
+! jcall jm_setWebappPath_1__hS 2
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_lit 1
+! jcall jr_str 1
+

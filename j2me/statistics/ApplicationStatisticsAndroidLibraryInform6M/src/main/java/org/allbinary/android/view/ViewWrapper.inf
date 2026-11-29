@@ -1,0 +1,71 @@
+! jpackage org.allbinary.android.view
+! jclass ViewWrapper extends BaseViewWrapper
+! jfield ViewWrapper view
+Global ViewWrapper__sinit = 0;
+! jfn ViewWrapper__clinit 0
+[ ViewWrapper__clinit;
+    if ((ViewWrapper__sinit ~= 0)) {
+        return 0;
+    }
+    ViewWrapper__sinit = 1;
+    BaseViewWrapper__clinit();
+    return 0;
+    return 0;
+];
+! jfn ViewWrapper__initFields 1
+[ ViewWrapper__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ViewWrapper__init_1 2
+[ ViewWrapper__init_1 this p_view l_view;
+    l_view = p_view;
+    BaseViewWrapper__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ViewWrapper__initFields(this);
+    ViewWrapper__uset_view(this, l_view);
+    return 0;
+    return 0;
+];
+! jfn ViewWrapper__new_1 1
+[ ViewWrapper__new_1 p_view this;
+    ViewWrapper__clinit();
+    this = jnew(jcid_ViewWrapper, jsize_ViewWrapper);
+    ViewWrapper__init_1(this, p_view);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ViewWrapper__m_invalidate_0 1
+[ ViewWrapper__m_invalidate_0 this;
+    jm_invalidate_0(ViewWrapper__uget_view(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ViewWrapper__m_postInvalidate_0 1
+[ ViewWrapper__m_postInvalidate_0 this;
+    jm_postInvalidate_0(ViewWrapper__uget_view(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall BaseViewWrapper__clinit 0
+! jcall BaseViewWrapper__init_0 1
+! jcall ViewWrapper__clinit 0
+! jcall ViewWrapper__initFields 1
+! jcall ViewWrapper__init_1 2
+! jcall ViewWrapper__uget_view 1
+! jcall ViewWrapper__uset_view 2
+! jcall jm_invalidate_0 1
+! jcall jm_postInvalidate_0 1
+! jcall jnew 2
+

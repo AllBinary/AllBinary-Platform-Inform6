@@ -1,0 +1,141 @@
+! jpackage org.allbinary.emulator.device
+! jclass TrueTypeFontUtil extends TrueTypeFontUtilBase
+! jfield TrueTypeFontUtil fontImage
+Global TrueTypeFontUtil__sinit = 0;
+Global TrueTypeFontUtil__sv_instance = 0;
+! jfn TrueTypeFontUtil__sget_instance 0
+[ TrueTypeFontUtil__sget_instance;
+    TrueTypeFontUtil__clinit();
+    return TrueTypeFontUtil__sv_instance;
+    return 0;
+];
+! jfn TrueTypeFontUtil__sset_instance 1
+[ TrueTypeFontUtil__sset_instance v;
+    TrueTypeFontUtil__clinit();
+    TrueTypeFontUtil__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn TrueTypeFontUtil__clinit 0
+[ TrueTypeFontUtil__clinit;
+    if ((TrueTypeFontUtil__sinit ~= 0)) {
+        return 0;
+    }
+    TrueTypeFontUtil__sinit = 1;
+    TrueTypeFontUtilBase__clinit();
+    TrueTypeFontUtil__sv_instance = TrueTypeFontUtil__new_0();
+    return 0;
+    return 0;
+];
+! jfn TrueTypeFontUtil__initFields 1
+[ TrueTypeFontUtil__initFields this;
+    TrueTypeFontUtil__uset_fontImage(this, OpenGLESImage__sget_NULL_OPENGL_IMAGE());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TrueTypeFontUtil__s_getInstance_0 0
+[ TrueTypeFontUtil__s_getInstance_0;
+    TrueTypeFontUtil__clinit();
+    return TrueTypeFontUtil__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn TrueTypeFontUtil__init_0 1
+[ TrueTypeFontUtil__init_0 this;
+    TrueTypeFontUtilBase__init_1(this, 1);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TrueTypeFontUtil__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn TrueTypeFontUtil__new_0 0
+[ TrueTypeFontUtil__new_0 this;
+    TrueTypeFontUtil__clinit();
+    this = jnew(jcid_TrueTypeFontUtil, jsize_TrueTypeFontUtil);
+    TrueTypeFontUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn TrueTypeFontUtil__m_getAsTextureSize_1__pI 2
+[ TrueTypeFontUtil__m_getAsTextureSize_1__pI this p_textureSize l_textureSize;
+    l_textureSize = p_textureSize;
+    jthrow(RuntimeException__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TrueTypeFontUtil__m_getCellSize_1__pI 2
+[ TrueTypeFontUtil__m_getCellSize_1__pI this p_cellSize l_cellSize;
+    l_cellSize = p_cellSize;
+    jthrow(RuntimeException__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TrueTypeFontUtil__m_getFontBitmap_4__pSIIO 5
+[ TrueTypeFontUtil__m_getFontBitmap_4__pSIIO this p_filename p_fontSize p_cellSize p_basicColor l_filename l_fontSize l_cellSize l_basicColor;
+    l_filename = p_filename;
+    l_fontSize = p_fontSize;
+    l_cellSize = p_cellSize;
+    l_basicColor = p_basicColor;
+    jthrow(RuntimeException__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TrueTypeFontUtil__m_saveFontAtlasAsFile_0 1
+[ TrueTypeFontUtil__m_saveFontAtlasAsFile_0 this;
+    return 0;
+    return 0;
+];
+! jfn TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO 5
+[ TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO this p_gl p_filename p_cellSize p_basicColor l_gl l_filename l_cellSize l_basicColor;
+    l_gl = p_gl;
+    l_filename = p_filename;
+    l_cellSize = p_cellSize;
+    l_basicColor = p_basicColor;
+    jthrow(RuntimeException__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TrueTypeFontUtil__m_getFontWidths_2__pSI 3
+[ TrueTypeFontUtil__m_getFontWidths_2__pSI this p_filename p_fontSize l_filename l_fontSize;
+    l_filename = p_filename;
+    l_fontSize = p_fontSize;
+    jthrow(RuntimeException__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall OpenGLESImage__sget_NULL_OPENGL_IMAGE 0
+! jcall RuntimeException__new_0 0
+! jcall TrueTypeFontUtilBase__clinit 0
+! jcall TrueTypeFontUtilBase__init_1 2
+! jcall TrueTypeFontUtil__clinit 0
+! jcall TrueTypeFontUtil__initFields 1
+! jcall TrueTypeFontUtil__init_0 1
+! jcall TrueTypeFontUtil__new_0 0
+! jcall TrueTypeFontUtil__sget_instance 0
+! jcall TrueTypeFontUtil__uset_fontImage 2
+! jcall jnew 2
+! jcall jthrow 1
+

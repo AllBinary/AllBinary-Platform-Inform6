@@ -1,0 +1,58 @@
+! jpackage admin.tags
+! jclass XmlOptionItemsTag extends TableTag
+Global XmlOptionItemsTag__sinit = 0;
+! jfn XmlOptionItemsTag__clinit 0
+[ XmlOptionItemsTag__clinit;
+    if ((XmlOptionItemsTag__sinit ~= 0)) {
+        return 0;
+    }
+    XmlOptionItemsTag__sinit = 1;
+    TableTag__clinit();
+    return 0;
+    return 0;
+];
+! jfn XmlOptionItemsTag__initFields 1
+[ XmlOptionItemsTag__initFields this;
+    return 0;
+    return 0;
+];
+! jfn XmlOptionItemsTag__init_0 1
+[ XmlOptionItemsTag__init_0 this;
+    TableTag__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    XmlOptionItemsTag__initFields(this);
+    jm_setTagHelperFactory_1__hO(this, XmlOptionItemsHelperFactory__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setTagRequestHelperFactory_1__hO(this, XmlOptionItemsRequestHelperFactory__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn XmlOptionItemsTag__new_0 0
+[ XmlOptionItemsTag__new_0 this;
+    XmlOptionItemsTag__clinit();
+    this = jnew(jcid_XmlOptionItemsTag, jsize_XmlOptionItemsTag);
+    XmlOptionItemsTag__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall TableTag__clinit 0
+! jcall TableTag__init_0 1
+! jcall XmlOptionItemsHelperFactory__new_0 0
+! jcall XmlOptionItemsRequestHelperFactory__new_0 0
+! jcall XmlOptionItemsTag__clinit 0
+! jcall XmlOptionItemsTag__initFields 1
+! jcall XmlOptionItemsTag__init_0 1
+! jcall jm_setTagHelperFactory_1__hO 2
+! jcall jm_setTagRequestHelperFactory_1__hO 2
+! jcall jnew 2
+

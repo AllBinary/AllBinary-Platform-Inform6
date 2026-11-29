@@ -1,0 +1,128 @@
+! jpackage org.allbinary.logic.system.security
+! jclass AbCryptUtil extends Object
+! jfield AbCryptUtil streamUtil
+Global AbCryptUtil__sinit = 0;
+Global AbCryptUtil__sv_instance = 0;
+! jfn AbCryptUtil__sget_instance 0
+[ AbCryptUtil__sget_instance;
+    AbCryptUtil__clinit();
+    return AbCryptUtil__sv_instance;
+    return 0;
+];
+! jfn AbCryptUtil__sset_instance 1
+[ AbCryptUtil__sset_instance v;
+    AbCryptUtil__clinit();
+    AbCryptUtil__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn AbCryptUtil__clinit 0
+[ AbCryptUtil__clinit;
+    if ((AbCryptUtil__sinit ~= 0)) {
+        return 0;
+    }
+    AbCryptUtil__sinit = 1;
+    Object__clinit();
+    AbCryptUtil__sv_instance = AbCryptUtil__new_0();
+    return 0;
+    return 0;
+];
+! jfn AbCryptUtil__initFields 1
+[ AbCryptUtil__initFields this;
+    AbCryptUtil__uset_streamUtil(this, StreamUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AbCryptUtil__s_getInstance_0 0
+[ AbCryptUtil__s_getInstance_0;
+    AbCryptUtil__clinit();
+    return AbCryptUtil__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn AbCryptUtil__init_0 1
+[ AbCryptUtil__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AbCryptUtil__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn AbCryptUtil__new_0 0
+[ AbCryptUtil__new_0 this;
+    AbCryptUtil__clinit();
+    this = jnew(jcid_AbCryptUtil, jsize_AbCryptUtil);
+    AbCryptUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AbCryptUtil__m_decrypt_2__pOS 3
+[ AbCryptUtil__m_decrypt_2__pOS this p_inputStream p_key l_inputStream l_key l_outputStream l_abCrypt jsave_N68465;
+    l_inputStream = p_inputStream;
+    l_key = p_key;
+    l_outputStream = 0;
+    while (1) {
+        l_outputStream = jm_get_3__hOOA(AbCryptUtil__uget_streamUtil(this), l_inputStream, ByteArrayOutputStream__new_0(), jr_newArray(16384));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_abCrypt = AbCrypt__new_1(jgetf_DESEDE(KeySpecFactory__s_getInstance_0()));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_init_1__hS(l_abCrypt, l_key);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        return jm_decrypt_1__hU(l_abCrypt, jm_toByteArray_0(l_outputStream));
+        break;
+    }
+    jsave_N68465 = jexc;
+    jexc = 0;
+    jm_close_1__hO(AbCryptUtil__uget_streamUtil(this), l_outputStream);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_close_1__hO(AbCryptUtil__uget_streamUtil(this), l_inputStream);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((jexc == 0)) {
+        jexc = jsave_N68465;
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall AbCryptUtil__clinit 0
+! jcall AbCryptUtil__initFields 1
+! jcall AbCryptUtil__init_0 1
+! jcall AbCryptUtil__new_0 0
+! jcall AbCryptUtil__sget_instance 0
+! jcall AbCryptUtil__uget_streamUtil 1
+! jcall AbCryptUtil__uset_streamUtil 2
+! jcall AbCrypt__new_1 1
+! jcall ByteArrayOutputStream__new_0 0
+! jcall KeySpecFactory__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StreamUtil__s_getInstance_0 0
+! jcall jgetf_DESEDE 1
+! jcall jm_close_1__hO 2
+! jcall jm_decrypt_1__hU 2
+! jcall jm_get_3__hOOA 4
+! jcall jm_init_1__hS 2
+! jcall jm_toByteArray_0 1
+! jcall jnew 2
+! jcall jr_newArray 1
+

@@ -1,0 +1,92 @@
+! jpackage org.allbinary.business.context.configuration
+! jclass ContextConfigurationData extends Object
+! jfield ContextConfigurationData NAME UNCRYPTED_EXTENSION ENCRYPTED_EXTENSION
+Global ContextConfigurationData__sinit = 0;
+Global ContextConfigurationData__sv_instance = 0;
+! jfn ContextConfigurationData__sget_instance 0
+[ ContextConfigurationData__sget_instance;
+    ContextConfigurationData__clinit();
+    return ContextConfigurationData__sv_instance;
+    return 0;
+];
+! jfn ContextConfigurationData__sset_instance 1
+[ ContextConfigurationData__sset_instance v;
+    ContextConfigurationData__clinit();
+    ContextConfigurationData__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn ContextConfigurationData__clinit 0
+[ ContextConfigurationData__clinit;
+    if ((ContextConfigurationData__sinit ~= 0)) {
+        return 0;
+    }
+    ContextConfigurationData__sinit = 1;
+    Object__clinit();
+    ContextConfigurationData__sv_instance = ContextConfigurationData__new_0();
+    return 0;
+    return 0;
+];
+! jfn ContextConfigurationData__initFields 1
+[ ContextConfigurationData__initFields this;
+    ContextConfigurationData__uset_NAME(this, jr_str(jr_lit(jls_c18456aab3a51c3b)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ContextConfigurationData__uset_UNCRYPTED_EXTENSION(this, jgetf_UNCRYPTED_EXTENSION(CommonDataFileStrings__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ContextConfigurationData__uset_ENCRYPTED_EXTENSION(this, jgetf_ENCRYPTED_EXTENSION(CommonDataFileStrings__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ContextConfigurationData__s_getInstance_0 0
+[ ContextConfigurationData__s_getInstance_0;
+    ContextConfigurationData__clinit();
+    return ContextConfigurationData__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn ContextConfigurationData__init_0 1
+[ ContextConfigurationData__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ContextConfigurationData__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn ContextConfigurationData__new_0 0
+[ ContextConfigurationData__new_0 this;
+    ContextConfigurationData__clinit();
+    this = jnew(jcid_ContextConfigurationData, jsize_ContextConfigurationData);
+    ContextConfigurationData__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jstr jls_c18456aab3a51c3b 67 79 78 84 69 88 84 95 67 79 78 70 73 71 85 82 65 84 73 79 78 95 78 65 77 69
+! jcall CommonDataFileStrings__s_getInstance_0 0
+! jcall ContextConfigurationData__clinit 0
+! jcall ContextConfigurationData__initFields 1
+! jcall ContextConfigurationData__init_0 1
+! jcall ContextConfigurationData__new_0 0
+! jcall ContextConfigurationData__sget_instance 0
+! jcall ContextConfigurationData__uset_ENCRYPTED_EXTENSION 2
+! jcall ContextConfigurationData__uset_NAME 2
+! jcall ContextConfigurationData__uset_UNCRYPTED_EXTENSION 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jgetf_ENCRYPTED_EXTENSION 1
+! jcall jgetf_UNCRYPTED_EXTENSION 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

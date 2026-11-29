@@ -1,0 +1,78 @@
+! jpackage org.allbinary.media.graphics.geography.map.racetrack
+! jclass CustomMapGeneratorBaseFactory extends Object
+Global CustomMapGeneratorBaseFactory__sinit = 0;
+Global CustomMapGeneratorBaseFactory__sv_instance = 0;
+! jfn CustomMapGeneratorBaseFactory__sget_instance 0
+[ CustomMapGeneratorBaseFactory__sget_instance;
+    CustomMapGeneratorBaseFactory__clinit();
+    return CustomMapGeneratorBaseFactory__sv_instance;
+    return 0;
+];
+! jfn CustomMapGeneratorBaseFactory__sset_instance 1
+[ CustomMapGeneratorBaseFactory__sset_instance v;
+    CustomMapGeneratorBaseFactory__clinit();
+    CustomMapGeneratorBaseFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn CustomMapGeneratorBaseFactory__clinit 0
+[ CustomMapGeneratorBaseFactory__clinit;
+    if ((CustomMapGeneratorBaseFactory__sinit ~= 0)) {
+        return 0;
+    }
+    CustomMapGeneratorBaseFactory__sinit = 1;
+    Object__clinit();
+    CustomMapGeneratorBaseFactory__sv_instance = CustomMapGeneratorBaseFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn CustomMapGeneratorBaseFactory__initFields 1
+[ CustomMapGeneratorBaseFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn CustomMapGeneratorBaseFactory__s_getInstance_0 0
+[ CustomMapGeneratorBaseFactory__s_getInstance_0;
+    CustomMapGeneratorBaseFactory__clinit();
+    return CustomMapGeneratorBaseFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn CustomMapGeneratorBaseFactory__init_0 1
+[ CustomMapGeneratorBaseFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CustomMapGeneratorBaseFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn CustomMapGeneratorBaseFactory__new_0 0
+[ CustomMapGeneratorBaseFactory__new_0 this;
+    CustomMapGeneratorBaseFactory__clinit();
+    this = jnew(jcid_CustomMapGeneratorBaseFactory, jsize_CustomMapGeneratorBaseFactory);
+    CustomMapGeneratorBaseFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn CustomMapGeneratorBaseFactory__m_create_1__pO 2
+[ CustomMapGeneratorBaseFactory__m_create_1__pO this p_raceTrackGeographicMap l_raceTrackGeographicMap;
+    l_raceTrackGeographicMap = p_raceTrackGeographicMap;
+    return CustomMapGeneratorBase__new_0();
+    return 0;
+    return 0;
+];
+! jcall CustomMapGeneratorBaseFactory__clinit 0
+! jcall CustomMapGeneratorBaseFactory__initFields 1
+! jcall CustomMapGeneratorBaseFactory__init_0 1
+! jcall CustomMapGeneratorBaseFactory__new_0 0
+! jcall CustomMapGeneratorBaseFactory__sget_instance 0
+! jcall CustomMapGeneratorBase__new_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

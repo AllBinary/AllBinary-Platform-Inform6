@@ -1,0 +1,131 @@
+! jpackage views.business.context.modules.storefront.generator
+! jclass GeneratorStoreFrontContextView extends HttpStoreComponentView
+! jfield GeneratorStoreFrontContextView logUtil
+Global GeneratorStoreFrontContextView__sinit = 0;
+! jfn GeneratorStoreFrontContextView__clinit 0
+[ GeneratorStoreFrontContextView__clinit;
+    if ((GeneratorStoreFrontContextView__sinit ~= 0)) {
+        return 0;
+    }
+    GeneratorStoreFrontContextView__sinit = 1;
+    HttpStoreComponentView__clinit();
+    return 0;
+    return 0;
+];
+! jfn GeneratorStoreFrontContextView__initFields 1
+[ GeneratorStoreFrontContextView__initFields this;
+    GeneratorStoreFrontContextView__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GeneratorStoreFrontContextView__init_1 2
+[ GeneratorStoreFrontContextView__init_1 this p_transformInfoInterface l_transformInfoInterface;
+    l_transformInfoInterface = p_transformInfoInterface;
+    HttpStoreComponentView__init_1(this, l_transformInfoInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GeneratorStoreFrontContextView__initFields(this);
+    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(GeneratorStoreFrontContextView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_a3719120b49eb653)), jm_getName_0(l_transformInfoInterface)), this, jgetf_CONSTRUCTOR(GeneratorStoreFrontContextView__uget_commonStrings(this)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn GeneratorStoreFrontContextView__new_1 1
+[ GeneratorStoreFrontContextView__new_1 p_transformInfoInterface this;
+    GeneratorStoreFrontContextView__clinit();
+    this = jnew(jcid_GeneratorStoreFrontContextView, jsize_GeneratorStoreFrontContextView);
+    GeneratorStoreFrontContextView__init_1(this, p_transformInfoInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn GeneratorStoreFrontContextView__m_view_1__pS 2
+[ GeneratorStoreFrontContextView__m_view_1__pS this p_group l_group l_result;
+    l_group = p_group;
+    l_result = jm_generateComponentsFromObjectConfig_3__hUUS(TransformsGeneratorUtil__s_getInstance_0(), GeneratorStoreFrontContextView__uget_abeClientInformation(this), jm_getTransformInfoInterface_0(this), l_group);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPEXTRAOUTPUT(LogConfigTypeFactory__s_getInstance_0()))) {
+        return l_result;
+    }
+    else {
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+    }
+    return 0;
+    return 0;
+];
+! jfn GeneratorStoreFrontContextView__m_view_0 1
+[ GeneratorStoreFrontContextView__m_view_0 this l_e;
+    while (1) {
+        return jm_view_1__hS(this, jgetf_ALL(TransformInfosData__s_getInstance_0()));
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(GeneratorStoreFrontContextView__uget_logUtil(this), jgetf_EXCEPTION(GeneratorStoreFrontContextView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_e7d89f033c027be4)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        jthrow(l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_a3719120b49eb653 86 105 101 119 32 78 97 109 101 58 32
+! jstr jls_e7d89f033c027be4 118 105 101 119 40 41
+! jcall GeneratorStoreFrontContextView__clinit 0
+! jcall GeneratorStoreFrontContextView__initFields 1
+! jcall GeneratorStoreFrontContextView__init_1 2
+! jcall GeneratorStoreFrontContextView__uget_abeClientInformation 1
+! jcall GeneratorStoreFrontContextView__uget_commonStrings 1
+! jcall GeneratorStoreFrontContextView__uget_logUtil 1
+! jcall GeneratorStoreFrontContextView__uset_logUtil 2
+! jcall HttpStoreComponentView__clinit 0
+! jcall HttpStoreComponentView__init_1 2
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall StringUtil__s_getInstance_0 0
+! jcall TransformInfosData__s_getInstance_0 0
+! jcall TransformsGeneratorUtil__s_getInstance_0 0
+! jcall jgetf_ALL 1
+! jcall jgetf_CONSTRUCTOR 1
+! jcall jgetf_EMPTY_STRING 1
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_JSPEXTRAOUTPUT 1
+! jcall jgetf_TAGHELPERERROR 1
+! jcall jgetf_VIEW 1
+! jcall jm_contains_1__hU 2
+! jcall jm_generateComponentsFromObjectConfig_3__hUUS 4
+! jcall jm_getName_0 1
+! jcall jm_getTransformInfoInterface_0 1
+! jcall jm_putF_3__hSOS 4
+! jcall jm_put_4__hSOSU 5
+! jcall jm_view_1__hS 2
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_concat 2
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jthrow 1
+

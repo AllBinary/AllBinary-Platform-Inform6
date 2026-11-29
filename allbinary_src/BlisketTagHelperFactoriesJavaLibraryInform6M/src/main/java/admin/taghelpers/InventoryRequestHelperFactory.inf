@@ -1,0 +1,89 @@
+! jpackage admin.taghelpers
+! jclass InventoryRequestHelperFactory extends TagHelperFactory
+! jfield InventoryRequestHelperFactory logUtil
+Global InventoryRequestHelperFactory__sinit = 0;
+! jfn InventoryRequestHelperFactory__clinit 0
+[ InventoryRequestHelperFactory__clinit;
+    if ((InventoryRequestHelperFactory__sinit ~= 0)) {
+        return 0;
+    }
+    InventoryRequestHelperFactory__sinit = 1;
+    TagHelperFactory__clinit();
+    return 0;
+    return 0;
+];
+! jfn InventoryRequestHelperFactory__initFields 1
+[ InventoryRequestHelperFactory__initFields this;
+    InventoryRequestHelperFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn InventoryRequestHelperFactory__init_0 1
+[ InventoryRequestHelperFactory__init_0 this;
+    TagHelperFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InventoryRequestHelperFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn InventoryRequestHelperFactory__new_0 0
+[ InventoryRequestHelperFactory__new_0 this;
+    InventoryRequestHelperFactory__clinit();
+    this = jnew(jcid_InventoryRequestHelperFactory, jsize_InventoryRequestHelperFactory);
+    InventoryRequestHelperFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn InventoryRequestHelperFactory__m_getInstance_2__pOO 3
+[ InventoryRequestHelperFactory__m_getInstance_2__pOO this p_hashMap p_pageContext l_hashMap l_pageContext l_e;
+    l_hashMap = p_hashMap;
+    l_pageContext = p_pageContext;
+    while (1) {
+        return InventoryRequestHelper__new_2(l_hashMap, l_pageContext);
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(InventoryRequestHelperFactory__uget_logUtil(this), jgetf_EXCEPTION(InventoryRequestHelperFactory__uget_commonStrings(this)), this, jgetf_GET_INSTANCE(InventoryRequestHelperFactory__uget_commonStrings(this)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return 0;
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall InventoryRequestHelperFactory__clinit 0
+! jcall InventoryRequestHelperFactory__initFields 1
+! jcall InventoryRequestHelperFactory__init_0 1
+! jcall InventoryRequestHelperFactory__uget_commonStrings 1
+! jcall InventoryRequestHelperFactory__uget_logUtil 1
+! jcall InventoryRequestHelperFactory__uset_logUtil 2
+! jcall InventoryRequestHelper__new_2 2
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall TagHelperFactory__clinit 0
+! jcall TagHelperFactory__init_0 1
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_GET_INSTANCE 1
+! jcall jgetf_TAGHELPERFACTORYERROR 1
+! jcall jm_contains_1__hU 2
+! jcall jm_put_4__hSOSU 5
+! jcall jnew 2
+! jcall jr_catch 1
+

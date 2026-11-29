@@ -1,0 +1,111 @@
+! jpackage org.allbinary.input.automation.osgi
+! jclass InputAutomationServiceFactory extends Object implements ServiceFactory
+! jfield InputAutomationServiceFactory logUtil commonStrings
+Global InputAutomationServiceFactory__sinit = 0;
+Global InputAutomationServiceFactory__sv_inputAutomationServiceFactory = 0;
+! jfn InputAutomationServiceFactory__sget_inputAutomationServiceFactory 0
+[ InputAutomationServiceFactory__sget_inputAutomationServiceFactory;
+    InputAutomationServiceFactory__clinit();
+    return InputAutomationServiceFactory__sv_inputAutomationServiceFactory;
+    return 0;
+];
+! jfn InputAutomationServiceFactory__sset_inputAutomationServiceFactory 1
+[ InputAutomationServiceFactory__sset_inputAutomationServiceFactory v;
+    InputAutomationServiceFactory__clinit();
+    InputAutomationServiceFactory__sv_inputAutomationServiceFactory = v;
+    return v;
+    return 0;
+];
+! jfn InputAutomationServiceFactory__clinit 0
+[ InputAutomationServiceFactory__clinit;
+    if ((InputAutomationServiceFactory__sinit ~= 0)) {
+        return 0;
+    }
+    InputAutomationServiceFactory__sinit = 1;
+    Object__clinit();
+    InputAutomationServiceFactory__sv_inputAutomationServiceFactory = InputAutomationServiceFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn InputAutomationServiceFactory__initFields 1
+[ InputAutomationServiceFactory__initFields this;
+    InputAutomationServiceFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InputAutomationServiceFactory__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn InputAutomationServiceFactory__init_0 1
+[ InputAutomationServiceFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InputAutomationServiceFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn InputAutomationServiceFactory__new_0 0
+[ InputAutomationServiceFactory__new_0 this;
+    InputAutomationServiceFactory__clinit();
+    this = jnew(jcid_InputAutomationServiceFactory, jsize_InputAutomationServiceFactory);
+    InputAutomationServiceFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn InputAutomationServiceFactory__s_getInstance_0 0
+[ InputAutomationServiceFactory__s_getInstance_0;
+    InputAutomationServiceFactory__clinit();
+    return InputAutomationServiceFactory__sget_inputAutomationServiceFactory();
+    return 0;
+    return 0;
+];
+! jfn InputAutomationServiceFactory__m_getService_2__pOO 3
+[ InputAutomationServiceFactory__m_getService_2__pOO this p_bundle p_registration l_bundle l_registration;
+    l_bundle = p_bundle;
+    l_registration = p_registration;
+    jm_putF_3__hSOS(InputAutomationServiceFactory__uget_logUtil(this), jgetf_START(InputAutomationServiceFactory__uget_commonStrings(this)), this, jr_str(jr_lit(jls_10ed00386f844b94)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return InputAutomationJFrame__s_getInstance_0();
+    return 0;
+    return 0;
+];
+! jfn InputAutomationServiceFactory__m_ungetService_3__pOOO 4
+[ InputAutomationServiceFactory__m_ungetService_3__pOOO this p_bundle p_registration p_service l_bundle l_registration l_service;
+    l_bundle = p_bundle;
+    l_registration = p_registration;
+    l_service = p_service;
+    return 0;
+    return 0;
+];
+! jstr jls_10ed00386f844b94 103 101 116 83 101 114 118 105 99 101
+! jcall CommonStrings__s_getInstance_0 0
+! jcall InputAutomationJFrame__s_getInstance_0 0
+! jcall InputAutomationServiceFactory__clinit 0
+! jcall InputAutomationServiceFactory__initFields 1
+! jcall InputAutomationServiceFactory__init_0 1
+! jcall InputAutomationServiceFactory__new_0 0
+! jcall InputAutomationServiceFactory__sget_inputAutomationServiceFactory 0
+! jcall InputAutomationServiceFactory__uget_commonStrings 1
+! jcall InputAutomationServiceFactory__uget_logUtil 1
+! jcall InputAutomationServiceFactory__uset_commonStrings 2
+! jcall InputAutomationServiceFactory__uset_logUtil 2
+! jcall LogUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jgetf_START 1
+! jcall jm_putF_3__hSOS 4
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

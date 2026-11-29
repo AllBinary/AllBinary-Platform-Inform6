@@ -1,0 +1,99 @@
+! jpackage org.allbinary.image.opengles
+! jclass OpenGLESDeviceImageTranslate extends OpenGLESImageTranslate
+! jfield OpenGLESDeviceImageTranslate translateX translateY translateX2 translateY2
+Global OpenGLESDeviceImageTranslate__sinit = 0;
+! jfn OpenGLESDeviceImageTranslate__clinit 0
+[ OpenGLESDeviceImageTranslate__clinit;
+    if ((OpenGLESDeviceImageTranslate__sinit ~= 0)) {
+        return 0;
+    }
+    OpenGLESDeviceImageTranslate__sinit = 1;
+    OpenGLESImageTranslate__clinit();
+    return 0;
+    return 0;
+];
+! jfn OpenGLESDeviceImageTranslate__initFields 1
+[ OpenGLESDeviceImageTranslate__initFields this;
+    OpenGLESDeviceImageTranslate__uset_translateX(this, $00000000);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    OpenGLESDeviceImageTranslate__uset_translateY(this, $00000000);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    OpenGLESDeviceImageTranslate__uset_translateX2(this, $00000000);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    OpenGLESDeviceImageTranslate__uset_translateY2(this, $00000000);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn OpenGLESDeviceImageTranslate__init_0 1
+[ OpenGLESDeviceImageTranslate__init_0 this;
+    OpenGLESImageTranslate__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return OpenGLESDeviceImageTranslate__initFields(this);
+    return 0;
+];
+! jfn OpenGLESDeviceImageTranslate__new_0 0
+[ OpenGLESDeviceImageTranslate__new_0 this;
+    OpenGLESDeviceImageTranslate__clinit();
+    this = jnew(jcid_OpenGLESDeviceImageTranslate, jsize_OpenGLESDeviceImageTranslate);
+    OpenGLESDeviceImageTranslate__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn OpenGLESDeviceImageTranslate__m_translate_4__pOODD 5
+[ OpenGLESDeviceImageTranslate__m_translate_4__pOODD this p_gl p_openGLESImage p_x p_y l_gl l_openGLESImage l_x l_y;
+    l_gl = p_gl;
+    l_openGLESImage = p_openGLESImage;
+    l_x = p_x;
+    l_y = p_y;
+    jm_translate_3__hODD(jgetf_imageProcessor(l_openGLESImage), l_gl, jr_fadd(OpenGLESDeviceImageTranslate__uget_translateX(this), (jr_fmul(jgetf_scaleX(jgetf_openGLESImageProperties(l_openGLESImage)), l_x))), jr_fadd(OpenGLESDeviceImageTranslate__uget_translateY(this), (jr_fmul(jgetf_scaleY(jgetf_openGLESImageProperties(l_openGLESImage)), l_y))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn OpenGLESDeviceImageTranslate__m_translate2_2__pOO 3
+[ OpenGLESDeviceImageTranslate__m_translate2_2__pOO this p_gl p_openGLESImage l_gl l_openGLESImage;
+    l_gl = p_gl;
+    l_openGLESImage = p_openGLESImage;
+    jm_translate_3__hODD(jgetf_imageProcessor(l_openGLESImage), l_gl, OpenGLESDeviceImageTranslate__uget_translateX2(this), OpenGLESDeviceImageTranslate__uget_translateY2(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall OpenGLESDeviceImageTranslate__clinit 0
+! jcall OpenGLESDeviceImageTranslate__initFields 1
+! jcall OpenGLESDeviceImageTranslate__init_0 1
+! jcall OpenGLESDeviceImageTranslate__uget_translateX 1
+! jcall OpenGLESDeviceImageTranslate__uget_translateX2 1
+! jcall OpenGLESDeviceImageTranslate__uget_translateY 1
+! jcall OpenGLESDeviceImageTranslate__uget_translateY2 1
+! jcall OpenGLESDeviceImageTranslate__uset_translateX 2
+! jcall OpenGLESDeviceImageTranslate__uset_translateX2 2
+! jcall OpenGLESDeviceImageTranslate__uset_translateY 2
+! jcall OpenGLESDeviceImageTranslate__uset_translateY2 2
+! jcall OpenGLESImageTranslate__clinit 0
+! jcall OpenGLESImageTranslate__init_0 1
+! jcall jgetf_imageProcessor 1
+! jcall jgetf_openGLESImageProperties 1
+! jcall jgetf_scaleX 1
+! jcall jgetf_scaleY 1
+! jcall jm_translate_3__hODD 4
+! jcall jnew 2
+

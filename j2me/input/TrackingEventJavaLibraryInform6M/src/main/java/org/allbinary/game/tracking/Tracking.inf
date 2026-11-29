@@ -1,0 +1,52 @@
+! jpackage org.allbinary.game.tracking
+! jclass Tracking extends Object
+Global Tracking__sinit = 0;
+! jfn Tracking__clinit 0
+[ Tracking__clinit;
+    if ((Tracking__sinit ~= 0)) {
+        return 0;
+    }
+    Tracking__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn Tracking__initFields 1
+[ Tracking__initFields this;
+    return 0;
+    return 0;
+];
+! jfn Tracking__init_0 1
+[ Tracking__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    Tracking__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn Tracking__new_0 0
+[ Tracking__new_0 this;
+    Tracking__clinit();
+    this = jnew(jcid_Tracking, jsize_Tracking);
+    Tracking__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn Tracking__m_paint_1__pO 2
+[ Tracking__m_paint_1__pO this p_graphics l_graphics;
+    l_graphics = p_graphics;
+    return 0;
+    return 0;
+];
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall Tracking__clinit 0
+! jcall Tracking__initFields 1
+! jcall Tracking__init_0 1
+! jcall jnew 2
+

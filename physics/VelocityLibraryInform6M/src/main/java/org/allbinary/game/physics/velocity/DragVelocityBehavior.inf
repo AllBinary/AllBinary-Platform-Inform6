@@ -1,0 +1,146 @@
+! jpackage org.allbinary.game.physics.velocity
+! jclass DragVelocityBehavior extends VelocityBehaviorBase
+Global DragVelocityBehavior__sinit = 0;
+Global DragVelocityBehavior__sv_instance = 0;
+! jfn DragVelocityBehavior__sget_instance 0
+[ DragVelocityBehavior__sget_instance;
+    DragVelocityBehavior__clinit();
+    return DragVelocityBehavior__sv_instance;
+    return 0;
+];
+! jfn DragVelocityBehavior__sset_instance 1
+[ DragVelocityBehavior__sset_instance v;
+    DragVelocityBehavior__clinit();
+    DragVelocityBehavior__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn DragVelocityBehavior__clinit 0
+[ DragVelocityBehavior__clinit;
+    if ((DragVelocityBehavior__sinit ~= 0)) {
+        return 0;
+    }
+    DragVelocityBehavior__sinit = 1;
+    VelocityBehaviorBase__clinit();
+    DragVelocityBehavior__sv_instance = DragVelocityBehavior__new_0();
+    return 0;
+    return 0;
+];
+! jfn DragVelocityBehavior__initFields 1
+[ DragVelocityBehavior__initFields this;
+    return 0;
+    return 0;
+];
+! jfn DragVelocityBehavior__init_0 1
+[ DragVelocityBehavior__init_0 this;
+    VelocityBehaviorBase__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return DragVelocityBehavior__initFields(this);
+    return 0;
+];
+! jfn DragVelocityBehavior__new_0 0
+[ DragVelocityBehavior__new_0 this;
+    DragVelocityBehavior__clinit();
+    this = jnew(jcid_DragVelocityBehavior, jsize_DragVelocityBehavior);
+    DragVelocityBehavior__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn DragVelocityBehavior__m_reduce_3__pOII 4
+[ DragVelocityBehavior__m_reduce_3__pOII this p_velocityProperties p_nominator p_denominator l_velocityProperties l_nominator l_denominator l_basicDecimal;
+    l_velocityProperties = p_velocityProperties;
+    l_nominator = p_nominator;
+    l_denominator = p_denominator;
+    if ((jm_getUnscaled_0(jm_getVelocityXBasicDecimalP_0(l_velocityProperties)) ~= 0)) {
+        l_basicDecimal = jm_getVelocityXBasicDecimalP_0(l_velocityProperties);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_multiplyint_1__hI(l_basicDecimal, l_nominator);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_divideint_1__hI(l_basicDecimal, l_denominator);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jm_getUnscaled_0(jm_getVelocityYBasicDecimalP_0(l_velocityProperties)) ~= 0)) {
+        l_basicDecimal = jm_getVelocityYBasicDecimalP_0(l_velocityProperties);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_multiplyint_1__hI(l_basicDecimal, l_nominator);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_divideint_1__hI(l_basicDecimal, l_denominator);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn DragVelocityBehavior__m_reduceX_3__pOII 4
+[ DragVelocityBehavior__m_reduceX_3__pOII this p_velocityProperties p_nominator p_denominator l_velocityProperties l_nominator l_denominator l_basicDecimal;
+    l_velocityProperties = p_velocityProperties;
+    l_nominator = p_nominator;
+    l_denominator = p_denominator;
+    l_basicDecimal = jm_getVelocityXBasicDecimalP_0(l_velocityProperties);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((jm_getUnscaled_0(l_basicDecimal) ~= 0)) {
+        jm_multiplyint_1__hI(l_basicDecimal, l_nominator);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_divideint_1__hI(l_basicDecimal, l_denominator);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn DragVelocityBehavior__m_reduceY_3__pOII 4
+[ DragVelocityBehavior__m_reduceY_3__pOII this p_velocityProperties p_nominator p_denominator l_velocityProperties l_nominator l_denominator l_basicDecimal;
+    l_velocityProperties = p_velocityProperties;
+    l_nominator = p_nominator;
+    l_denominator = p_denominator;
+    if ((jm_getUnscaled_0(jm_getVelocityYBasicDecimalP_0(l_velocityProperties)) ~= 0)) {
+        l_basicDecimal = jm_getVelocityYBasicDecimalP_0(l_velocityProperties);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_multiplyint_1__hI(l_basicDecimal, l_nominator);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_divideint_1__hI(l_basicDecimal, l_denominator);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jcall DragVelocityBehavior__clinit 0
+! jcall DragVelocityBehavior__initFields 1
+! jcall DragVelocityBehavior__init_0 1
+! jcall DragVelocityBehavior__new_0 0
+! jcall VelocityBehaviorBase__clinit 0
+! jcall VelocityBehaviorBase__init_0 1
+! jcall jm_divideint_1__hI 2
+! jcall jm_getUnscaled_0 1
+! jcall jm_getVelocityXBasicDecimalP_0 1
+! jcall jm_getVelocityYBasicDecimalP_0 1
+! jcall jm_multiplyint_1__hI 2
+! jcall jnew 2
+

@@ -1,0 +1,56 @@
+! jpackage org.allbinary.logic.visual.transform
+! jclass StoreTransformer extends BasicTransformer
+Global StoreTransformer__sinit = 0;
+! jfn StoreTransformer__clinit 0
+[ StoreTransformer__clinit;
+    if ((StoreTransformer__sinit ~= 0)) {
+        return 0;
+    }
+    StoreTransformer__sinit = 1;
+    BasicTransformer__clinit();
+    return 0;
+    return 0;
+];
+! jfn StoreTransformer__initFields 1
+[ StoreTransformer__initFields this;
+    return 0;
+    return 0;
+];
+! jfn StoreTransformer__init_2 3
+[ StoreTransformer__init_2 this p_abeClientInformation p_transformInfoInterface l_abeClientInformation l_transformInfoInterface;
+    l_abeClientInformation = p_abeClientInformation;
+    l_transformInfoInterface = p_transformInfoInterface;
+    BasicTransformer__init_2(this, l_abeClientInformation, l_transformInfoInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    StoreTransformer__initFields(this);
+    jm_setURIResolver_1__hO(this, StoreUriResolver__new_2(jm_getTransformInfoInterface_0(this), jm_getURIResolver_0(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn StoreTransformer__new_2 2
+[ StoreTransformer__new_2 p_abeClientInformation p_transformInfoInterface this;
+    StoreTransformer__clinit();
+    this = jnew(jcid_StoreTransformer, jsize_StoreTransformer);
+    StoreTransformer__init_2(this, p_abeClientInformation, p_transformInfoInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall BasicTransformer__clinit 0
+! jcall BasicTransformer__init_2 3
+! jcall StoreTransformer__clinit 0
+! jcall StoreTransformer__initFields 1
+! jcall StoreTransformer__init_2 3
+! jcall StoreUriResolver__new_2 2
+! jcall jm_getTransformInfoInterface_0 1
+! jcall jm_getURIResolver_0 1
+! jcall jm_setURIResolver_1__hO 2
+! jcall jnew 2
+

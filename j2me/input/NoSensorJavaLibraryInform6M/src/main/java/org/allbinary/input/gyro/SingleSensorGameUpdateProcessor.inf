@@ -1,0 +1,57 @@
+! jpackage org.allbinary.input.gyro
+! jclass SingleSensorGameUpdateProcessor extends SensorGameUpdateProcessor
+Global SingleSensorGameUpdateProcessor__sinit = 0;
+! jfn SingleSensorGameUpdateProcessor__clinit 0
+[ SingleSensorGameUpdateProcessor__clinit;
+    if ((SingleSensorGameUpdateProcessor__sinit ~= 0)) {
+        return 0;
+    }
+    SingleSensorGameUpdateProcessor__sinit = 1;
+    SensorGameUpdateProcessor__clinit();
+    return 0;
+    return 0;
+];
+! jfn SingleSensorGameUpdateProcessor__initFields 1
+[ SingleSensorGameUpdateProcessor__initFields this;
+    return 0;
+    return 0;
+];
+! jfn SingleSensorGameUpdateProcessor__init_0 1
+[ SingleSensorGameUpdateProcessor__init_0 this;
+    SensorGameUpdateProcessor__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return SingleSensorGameUpdateProcessor__initFields(this);
+    return 0;
+];
+! jfn SingleSensorGameUpdateProcessor__new_0 0
+[ SingleSensorGameUpdateProcessor__new_0 this;
+    SingleSensorGameUpdateProcessor__clinit();
+    this = jnew(jcid_SingleSensorGameUpdateProcessor, jsize_SingleSensorGameUpdateProcessor);
+    SingleSensorGameUpdateProcessor__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn SingleSensorGameUpdateProcessor__m_process_1__pO 2
+[ SingleSensorGameUpdateProcessor__m_process_1__pO this p_anyType l_anyType;
+    l_anyType = p_anyType;
+    return 0;
+    return 0;
+];
+! jfn SingleSensorGameUpdateProcessor__m_sendNotifications_1__pO 2
+[ SingleSensorGameUpdateProcessor__m_sendNotifications_1__pO this p_anyType l_anyType;
+    l_anyType = p_anyType;
+    return 0;
+    return 0;
+];
+! jcall SensorGameUpdateProcessor__clinit 0
+! jcall SensorGameUpdateProcessor__init_0 1
+! jcall SingleSensorGameUpdateProcessor__clinit 0
+! jcall SingleSensorGameUpdateProcessor__initFields 1
+! jcall SingleSensorGameUpdateProcessor__init_0 1
+! jcall jnew 2
+

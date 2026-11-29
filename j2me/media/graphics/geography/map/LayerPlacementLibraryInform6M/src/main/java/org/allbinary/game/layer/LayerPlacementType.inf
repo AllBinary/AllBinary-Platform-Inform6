@@ -1,0 +1,64 @@
+! jpackage org.allbinary.game.layer
+! jclass LayerPlacementType extends Object
+! jfield LayerPlacementType type
+Global LayerPlacementType__sinit = 0;
+! jfn LayerPlacementType__clinit 0
+[ LayerPlacementType__clinit;
+    if ((LayerPlacementType__sinit ~= 0)) {
+        return 0;
+    }
+    LayerPlacementType__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn LayerPlacementType__initFields 1
+[ LayerPlacementType__initFields this;
+    return 0;
+    return 0;
+];
+! jfn LayerPlacementType__init_1 2
+[ LayerPlacementType__init_1 this p_type l_type;
+    l_type = p_type;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    LayerPlacementType__initFields(this);
+    LayerPlacementType__uset_type(this, l_type);
+    return 0;
+    return 0;
+];
+! jfn LayerPlacementType__new_1 1
+[ LayerPlacementType__new_1 p_type this;
+    LayerPlacementType__clinit();
+    this = jnew(jcid_LayerPlacementType, jsize_LayerPlacementType);
+    LayerPlacementType__init_1(this, p_type);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn LayerPlacementType__m_getType_0 1
+[ LayerPlacementType__m_getType_0 this;
+    return LayerPlacementType__uget_type(this);
+    return 0;
+    return 0;
+];
+! jfn LayerPlacementType__m_setType_1__pI 2
+[ LayerPlacementType__m_setType_1__pI this p_type l_type;
+    l_type = p_type;
+    LayerPlacementType__uset_type(this, l_type);
+    return 0;
+    return 0;
+];
+! jcall LayerPlacementType__clinit 0
+! jcall LayerPlacementType__initFields 1
+! jcall LayerPlacementType__init_1 2
+! jcall LayerPlacementType__uget_type 1
+! jcall LayerPlacementType__uset_type 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

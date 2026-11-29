@@ -1,0 +1,79 @@
+! jpackage org.allbinary.logic.math.vector
+! jclass YAxisMathVector extends MathVector
+Global YAxisMathVector__sinit = 0;
+! jfn YAxisMathVector__clinit 0
+[ YAxisMathVector__clinit;
+    if ((YAxisMathVector__sinit ~= 0)) {
+        return 0;
+    }
+    YAxisMathVector__sinit = 1;
+    MathVector__clinit();
+    return 0;
+    return 0;
+];
+! jfn YAxisMathVector__initFields 1
+[ YAxisMathVector__initFields this;
+    return 0;
+    return 0;
+];
+! jfn YAxisMathVector__init_2 3
+[ YAxisMathVector__init_2 this p_magnitudeBasicDecimal p_direction l_magnitudeBasicDecimal l_direction;
+    l_magnitudeBasicDecimal = p_magnitudeBasicDecimal;
+    l_direction = p_direction;
+    MathVector__init_2(this, l_magnitudeBasicDecimal, l_direction);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    YAxisMathVector__initFields(this);
+    jm_calculate_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn YAxisMathVector__new_2 2
+[ YAxisMathVector__new_2 p_magnitudeBasicDecimal p_direction this;
+    YAxisMathVector__clinit();
+    this = jnew(jcid_YAxisMathVector, jsize_YAxisMathVector);
+    YAxisMathVector__init_2(this, p_magnitudeBasicDecimal, p_direction);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn YAxisMathVector__m_getResult_0 1
+[ YAxisMathVector__m_getResult_0 this;
+    return YAxisMathVector__uget_resultBasicDecimal(this);
+    return 0;
+    return 0;
+];
+! jfn YAxisMathVector__m_calculate_0 1
+[ YAxisMathVector__m_calculate_0 this l_result;
+    l_result = YAxisMathVectorUtil__s_calculate_2__hLI(jm_getUnscaled_0(jm_getMagnitude_0(this)), jm_getDirection_0(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    YAxisMathVector__uset_resultBasicDecimal(this, BasicDecimal__new_1(l_result));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall BasicDecimal__new_1 1
+! jcall MathVector__clinit 0
+! jcall MathVector__init_2 3
+! jcall YAxisMathVectorUtil__s_calculate_2__hLI 2
+! jcall YAxisMathVector__clinit 0
+! jcall YAxisMathVector__initFields 1
+! jcall YAxisMathVector__init_2 3
+! jcall YAxisMathVector__uget_resultBasicDecimal 1
+! jcall YAxisMathVector__uset_resultBasicDecimal 2
+! jcall jm_calculate_0 1
+! jcall jm_getDirection_0 1
+! jcall jm_getMagnitude_0 1
+! jcall jm_getUnscaled_0 1
+! jcall jnew 2
+

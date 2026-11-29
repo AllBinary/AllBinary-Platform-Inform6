@@ -1,0 +1,54 @@
+! jpackage org.allbinary.logic.system.os.linux
+! jclass LinuxOS extends GenericOperatingSystem
+Global LinuxOS__sinit = 0;
+! jfn LinuxOS__clinit 0
+[ LinuxOS__clinit;
+    if ((LinuxOS__sinit ~= 0)) {
+        return 0;
+    }
+    LinuxOS__sinit = 1;
+    GenericOperatingSystem__clinit();
+    return 0;
+    return 0;
+];
+! jfn LinuxOS__initFields 1
+[ LinuxOS__initFields this;
+    return 0;
+    return 0;
+];
+! jfn LinuxOS__init_0 1
+[ LinuxOS__init_0 this;
+    GenericOperatingSystem__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    LinuxOS__initFields(this);
+    LinuxOS__uset_scalable(this, 1);
+    return 0;
+    return 0;
+];
+! jfn LinuxOS__new_0 0
+[ LinuxOS__new_0 this;
+    LinuxOS__clinit();
+    this = jnew(jcid_LinuxOS, jsize_LinuxOS);
+    LinuxOS__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn LinuxOS__m_isAutoHide_0 1
+[ LinuxOS__m_isAutoHide_0 this;
+    return 1;
+    return 0;
+    return 0;
+];
+! jcall GenericOperatingSystem__clinit 0
+! jcall GenericOperatingSystem__init_0 1
+! jcall LinuxOS__clinit 0
+! jcall LinuxOS__initFields 1
+! jcall LinuxOS__init_0 1
+! jcall LinuxOS__uset_scalable 2
+! jcall jnew 2
+

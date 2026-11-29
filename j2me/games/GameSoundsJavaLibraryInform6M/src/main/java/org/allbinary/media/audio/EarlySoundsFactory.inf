@@ -1,0 +1,92 @@
+! jpackage org.allbinary.media.audio
+! jclass EarlySoundsFactory extends BaseSoundsFactory
+Global EarlySoundsFactory__sinit = 0;
+Global EarlySoundsFactory__sv_instance = 0;
+! jfn EarlySoundsFactory__sget_instance 0
+[ EarlySoundsFactory__sget_instance;
+    EarlySoundsFactory__clinit();
+    return EarlySoundsFactory__sv_instance;
+    return 0;
+];
+! jfn EarlySoundsFactory__sset_instance 1
+[ EarlySoundsFactory__sset_instance v;
+    EarlySoundsFactory__clinit();
+    EarlySoundsFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn EarlySoundsFactory__clinit 0
+[ EarlySoundsFactory__clinit;
+    if ((EarlySoundsFactory__sinit ~= 0)) {
+        return 0;
+    }
+    EarlySoundsFactory__sinit = 1;
+    BaseSoundsFactory__clinit();
+    EarlySoundsFactory__sv_instance = EarlySoundsFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn EarlySoundsFactory__initFields 1
+[ EarlySoundsFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn EarlySoundsFactory__init_0 1
+[ EarlySoundsFactory__init_0 this;
+    BaseSoundsFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return EarlySoundsFactory__initFields(this);
+    return 0;
+];
+! jfn EarlySoundsFactory__new_0 0
+[ EarlySoundsFactory__new_0 this;
+    EarlySoundsFactory__clinit();
+    this = jnew(jcid_EarlySoundsFactory, jsize_EarlySoundsFactory);
+    EarlySoundsFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn EarlySoundsFactory__m_getSoundInterfaceArray_0 1
+[ EarlySoundsFactory__m_getSoundInterfaceArray_0 this l_soundInterfaceArray l_index;
+    l_soundInterfaceArray = jr_newArray(2);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_index = 0;
+    jr_aset(l_soundInterfaceArray, (l_index++), SelectSound__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jr_aset(l_soundInterfaceArray, (l_index++), ErrorSound__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_soundInterfaceArray;
+    return 0;
+    return 0;
+];
+! jfn EarlySoundsFactory__s_getInstance_0 0
+[ EarlySoundsFactory__s_getInstance_0;
+    EarlySoundsFactory__clinit();
+    return EarlySoundsFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jcall BaseSoundsFactory__clinit 0
+! jcall BaseSoundsFactory__init_0 1
+! jcall EarlySoundsFactory__clinit 0
+! jcall EarlySoundsFactory__initFields 1
+! jcall EarlySoundsFactory__init_0 1
+! jcall EarlySoundsFactory__new_0 0
+! jcall EarlySoundsFactory__sget_instance 0
+! jcall ErrorSound__s_getInstance_0 0
+! jcall SelectSound__s_getInstance_0 0
+! jcall jnew 2
+! jcall jr_aset 3
+! jcall jr_newArray 1
+

@@ -1,0 +1,154 @@
+! jpackage org.allbinary.logic.math
+! jclass PrimitiveLongSingleton extends Object
+! jfield PrimitiveLongSingleton UNK NUMBER_ARRAY NUMBER_CHAR_ARRAY NUMBER_CHAR_ARRAYS ZERO
+Global PrimitiveLongSingleton__sinit = 0;
+Global PrimitiveLongSingleton__sv_instance = 0;
+! jfn PrimitiveLongSingleton__sget_instance 0
+[ PrimitiveLongSingleton__sget_instance;
+    PrimitiveLongSingleton__clinit();
+    return PrimitiveLongSingleton__sv_instance;
+    return 0;
+];
+! jfn PrimitiveLongSingleton__sset_instance 1
+[ PrimitiveLongSingleton__sset_instance v;
+    PrimitiveLongSingleton__clinit();
+    PrimitiveLongSingleton__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn PrimitiveLongSingleton__clinit 0
+[ PrimitiveLongSingleton__clinit;
+    if ((PrimitiveLongSingleton__sinit ~= 0)) {
+        return 0;
+    }
+    PrimitiveLongSingleton__sinit = 1;
+    Object__clinit();
+    PrimitiveLongSingleton__sv_instance = PrimitiveLongSingleton__new_0();
+    return 0;
+    return 0;
+];
+! jfn PrimitiveLongSingleton__initFields 1
+[ PrimitiveLongSingleton__initFields this;
+    PrimitiveLongSingleton__uset_UNK(this, jr_arrayStatic(jca_5621a18c7fe21062));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PrimitiveLongSingleton__uset_NUMBER_ARRAY(this, jr_arrayStatic(jca_f34a77e24cec2f0b));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PrimitiveLongSingleton__uset_NUMBER_CHAR_ARRAY(this, jr_arrayStatic(jca_83e561ebdfe039fb));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PrimitiveLongSingleton__uset_NUMBER_CHAR_ARRAYS(this, jr_ai2(jr_ai8(jr_newArray(10), 0, jr_arrayStatic(jca_a4896eb5905b2cb0), jr_arrayStatic(jca_272b99e1402d539b), jr_arrayStatic(jca_623be77eb1e38d5b), jr_arrayStatic(jca_2321cb56208d7015), jr_arrayStatic(jca_f76cdef6e50136b0), jr_arrayStatic(jca_7340091f6160d620), jr_arrayStatic(jca_5c98ddcf8480a0c1), jr_arrayStatic(jca_94ae62ca5840c040)), 8, jr_arrayStatic(jca_fafa86b2ece755f0), jr_arrayStatic(jca_670099fe88afc715)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PrimitiveLongSingleton__uset_ZERO(this, jr_ai1(jr_newArray(1), 0, jr_aget(PrimitiveLongSingleton__uget_NUMBER_CHAR_ARRAY(this), 0)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn PrimitiveLongSingleton__init_0 1
+[ PrimitiveLongSingleton__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return PrimitiveLongSingleton__initFields(this);
+    return 0;
+];
+! jfn PrimitiveLongSingleton__new_0 0
+[ PrimitiveLongSingleton__new_0 this;
+    PrimitiveLongSingleton__clinit();
+    this = jnew(jcid_PrimitiveLongSingleton, jsize_PrimitiveLongSingleton);
+    PrimitiveLongSingleton__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn PrimitiveLongSingleton__s_getInstance_0 0
+[ PrimitiveLongSingleton__s_getInstance_0;
+    PrimitiveLongSingleton__clinit();
+    return PrimitiveLongSingleton__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn PrimitiveLongSingleton__m_getNumberFromChar_1__pC 2
+[ PrimitiveLongSingleton__m_getNumberFromChar_1__pC this p_numberAsChar l_numberAsChar l_size l_index jfirst_N66717;
+    l_numberAsChar = p_numberAsChar;
+    l_size = jr_alen(PrimitiveLongSingleton__uget_NUMBER_CHAR_ARRAY(this));
+    l_index = 0;
+    jfirst_N66717 = 1;
+    while (1) {
+        if ((~~ jfirst_N66717)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N66717 = 0;
+        if ((~~ (l_index < l_size))) {
+            break;
+        }
+        if ((jr_aget(PrimitiveLongSingleton__uget_NUMBER_CHAR_ARRAY(this), l_index) == l_numberAsChar)) {
+            return jr_aget(PrimitiveLongSingleton__uget_NUMBER_ARRAY(this), l_index);
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jthrow(Exception__new_1(jm_toString_0(jm_appendchar_1__hC(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_1228f94868f5feb1))), l_numberAsChar))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jarr jca_2321cb56208d7015 51
+! jarr jca_272b99e1402d539b 49
+! jarr jca_5621a18c7fe21062 85 110 107
+! jarr jca_5c98ddcf8480a0c1 54
+! jarr jca_623be77eb1e38d5b 50
+! jarr jca_670099fe88afc715 57
+! jarr jca_7340091f6160d620 53
+! jarr jca_83e561ebdfe039fb 48 49 50 51 52 53 54 55 56 57
+! jarr jca_94ae62ca5840c040 55
+! jarr jca_a4896eb5905b2cb0 48
+! jarr jca_f34a77e24cec2f0b 0 1 2 3 4 5 6 7 8 9
+! jarr jca_f76cdef6e50136b0 52
+! jarr jca_fafa86b2ece755f0 56
+! jstr jls_1228f94868f5feb1 110 117 109 98 101 114 65 115 67 104 97 114 32 119 97 115 32 110 111 116 32 105 110 32 97 114 114 97 121 58 32
+! jcall Exception__new_1 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall PrimitiveLongSingleton__clinit 0
+! jcall PrimitiveLongSingleton__initFields 1
+! jcall PrimitiveLongSingleton__init_0 1
+! jcall PrimitiveLongSingleton__new_0 0
+! jcall PrimitiveLongSingleton__sget_instance 0
+! jcall PrimitiveLongSingleton__uget_NUMBER_ARRAY 1
+! jcall PrimitiveLongSingleton__uget_NUMBER_CHAR_ARRAY 1
+! jcall PrimitiveLongSingleton__uset_NUMBER_ARRAY 2
+! jcall PrimitiveLongSingleton__uset_NUMBER_CHAR_ARRAY 2
+! jcall PrimitiveLongSingleton__uset_NUMBER_CHAR_ARRAYS 2
+! jcall PrimitiveLongSingleton__uset_UNK 2
+! jcall PrimitiveLongSingleton__uset_ZERO 2
+! jcall StringMaker__new_0 0
+! jcall jm_append_1__hS 2
+! jcall jm_appendchar_1__hC 2
+! jcall jm_toString_0 1
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_ai1 3
+! jcall jr_ai2 4
+! jcall jr_ai8 10
+! jcall jr_alen 1
+! jcall jr_arrayStatic 1
+! jcall jr_lit 1
+! jcall jr_newArray 1
+! jcall jr_str 1
+! jcall jthrow 1
+

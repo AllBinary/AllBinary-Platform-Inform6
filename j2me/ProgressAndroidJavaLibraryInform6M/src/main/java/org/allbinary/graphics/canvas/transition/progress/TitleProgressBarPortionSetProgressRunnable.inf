@@ -1,0 +1,97 @@
+! jpackage org.allbinary.graphics.canvas.transition.progress
+! jclass TitleProgressBarPortionSetProgressRunnable extends ProgressRunnable
+! jfield TitleProgressBarPortionSetProgressRunnable logUtil
+Global TitleProgressBarPortionSetProgressRunnable__sinit = 0;
+! jfn TitleProgressBarPortionSetProgressRunnable__clinit 0
+[ TitleProgressBarPortionSetProgressRunnable__clinit;
+    if ((TitleProgressBarPortionSetProgressRunnable__sinit ~= 0)) {
+        return 0;
+    }
+    TitleProgressBarPortionSetProgressRunnable__sinit = 1;
+    ProgressRunnable__clinit();
+    return 0;
+    return 0;
+];
+! jfn TitleProgressBarPortionSetProgressRunnable__initFields 1
+[ TitleProgressBarPortionSetProgressRunnable__initFields this;
+    TitleProgressBarPortionSetProgressRunnable__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TitleProgressBarPortionSetProgressRunnable__init_2 3
+[ TitleProgressBarPortionSetProgressRunnable__init_2 this p_midletActivity p_progressCanvas l_midletActivity l_progressCanvas;
+    l_midletActivity = p_midletActivity;
+    l_progressCanvas = p_progressCanvas;
+    ProgressRunnable__init_2(this, l_midletActivity, l_progressCanvas);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TitleProgressBarPortionSetProgressRunnable__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn TitleProgressBarPortionSetProgressRunnable__new_2 2
+[ TitleProgressBarPortionSetProgressRunnable__new_2 p_midletActivity p_progressCanvas this;
+    TitleProgressBarPortionSetProgressRunnable__clinit();
+    this = jnew(jcid_TitleProgressBarPortionSetProgressRunnable, jsize_TitleProgressBarPortionSetProgressRunnable);
+    TitleProgressBarPortionSetProgressRunnable__init_2(this, p_midletActivity, p_progressCanvas);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn TitleProgressBarPortionSetProgressRunnable__m_run_0 1
+[ TitleProgressBarPortionSetProgressRunnable__m_run_0 this l_progressCanvas l_e l_commonStrings;
+    while (1) {
+        l_progressCanvas = TitleProgressBarPortionSetProgressRunnable__uget_progressCanvas(this);
+        jm_onSetProgress_2__hIS(TitleProgressBarPortionSetProgressRunnable__uget_midletActivity(this), jr_d2i((jr_fadd(jm_getValue_0(TitleProgressBarPortionSetProgressRunnable__uget_progressCanvas(this)), jr_fdiv(jm_getMaxValue_0(TitleProgressBarPortionSetProgressRunnable__uget_progressCanvas(this)), jr_itof(jm_getPortion_0(l_progressCanvas)))))), jm_getText_0(TitleProgressBarPortionSetProgressRunnable__uget_progressCanvas(this)));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        l_commonStrings = CommonStrings__s_getInstance_0();
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_put_4__hSOSU(TitleProgressBarPortionSetProgressRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall CommonStrings__s_getInstance_0 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall ProgressRunnable__clinit 0
+! jcall ProgressRunnable__init_2 3
+! jcall TitleProgressBarPortionSetProgressRunnable__clinit 0
+! jcall TitleProgressBarPortionSetProgressRunnable__initFields 1
+! jcall TitleProgressBarPortionSetProgressRunnable__init_2 3
+! jcall TitleProgressBarPortionSetProgressRunnable__uget_logUtil 1
+! jcall TitleProgressBarPortionSetProgressRunnable__uget_midletActivity 1
+! jcall TitleProgressBarPortionSetProgressRunnable__uget_progressCanvas 1
+! jcall TitleProgressBarPortionSetProgressRunnable__uset_logUtil 2
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_RUN 1
+! jcall jm_getMaxValue_0 1
+! jcall jm_getPortion_0 1
+! jcall jm_getText_0 1
+! jcall jm_getValue_0 1
+! jcall jm_onSetProgress_2__hIS 3
+! jcall jm_put_4__hSOSU 5
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_d2i 1
+

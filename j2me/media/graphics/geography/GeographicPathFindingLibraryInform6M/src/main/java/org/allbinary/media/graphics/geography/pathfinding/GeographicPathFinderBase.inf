@@ -1,0 +1,95 @@
+! jpackage org.allbinary.media.graphics.geography.pathfinding
+! jclass GeographicPathFinderBase extends Object
+! jfield GeographicPathFinderBase commonStrings
+Global GeographicPathFinderBase__sinit = 0;
+Global GeographicPathFinderBase__sv_NULL_GEOGRAPHIC_PATH_FINDER_BASE = 0;
+! jfn GeographicPathFinderBase__sget_NULL_GEOGRAPHIC_PATH_FINDER_BASE 0
+[ GeographicPathFinderBase__sget_NULL_GEOGRAPHIC_PATH_FINDER_BASE;
+    GeographicPathFinderBase__clinit();
+    return GeographicPathFinderBase__sv_NULL_GEOGRAPHIC_PATH_FINDER_BASE;
+    return 0;
+];
+! jfn GeographicPathFinderBase__sset_NULL_GEOGRAPHIC_PATH_FINDER_BASE 1
+[ GeographicPathFinderBase__sset_NULL_GEOGRAPHIC_PATH_FINDER_BASE v;
+    GeographicPathFinderBase__clinit();
+    GeographicPathFinderBase__sv_NULL_GEOGRAPHIC_PATH_FINDER_BASE = v;
+    return v;
+    return 0;
+];
+! jfn GeographicPathFinderBase__clinit 0
+[ GeographicPathFinderBase__clinit;
+    if ((GeographicPathFinderBase__sinit ~= 0)) {
+        return 0;
+    }
+    GeographicPathFinderBase__sinit = 1;
+    Object__clinit();
+    GeographicPathFinderBase__sv_NULL_GEOGRAPHIC_PATH_FINDER_BASE = GeographicPathFinderBase__new_0();
+    return 0;
+    return 0;
+];
+! jfn GeographicPathFinderBase__initFields 1
+[ GeographicPathFinderBase__initFields this;
+    GeographicPathFinderBase__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GeographicPathFinderBase__init_0 1
+[ GeographicPathFinderBase__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return GeographicPathFinderBase__initFields(this);
+    return 0;
+];
+! jfn GeographicPathFinderBase__new_0 0
+[ GeographicPathFinderBase__new_0 this;
+    GeographicPathFinderBase__clinit();
+    this = jnew(jcid_GeographicPathFinderBase, jsize_GeographicPathFinderBase);
+    GeographicPathFinderBase__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn GeographicPathFinderBase__m_searchTotalPath_3__pOOI 4
+[ GeographicPathFinderBase__m_searchTotalPath_3__pOOI this p_startPathFindingNodeList p_endPathFindingNodeList p_totalPaths l_startPathFindingNodeList l_endPathFindingNodeList l_totalPaths;
+    l_startPathFindingNodeList = p_startPathFindingNodeList;
+    l_endPathFindingNodeList = p_endPathFindingNodeList;
+    l_totalPaths = p_totalPaths;
+    jthrow(RuntimeException__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO 5
+[ GeographicPathFinderBase__m_searchTotalPathN_4__pOOIO this p_startPathFindingNodeList p_endPathFindingNodeList p_totalPaths p_multipassState l_startPathFindingNodeList l_endPathFindingNodeList l_totalPaths l_multipassState;
+    l_startPathFindingNodeList = p_startPathFindingNodeList;
+    l_endPathFindingNodeList = p_endPathFindingNodeList;
+    l_totalPaths = p_totalPaths;
+    l_multipassState = p_multipassState;
+    jthrow(RuntimeException__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall CommonStrings__s_getInstance_0 0
+! jcall GeographicPathFinderBase__clinit 0
+! jcall GeographicPathFinderBase__initFields 1
+! jcall GeographicPathFinderBase__init_0 1
+! jcall GeographicPathFinderBase__new_0 0
+! jcall GeographicPathFinderBase__uset_commonStrings 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall RuntimeException__new_0 0
+! jcall jnew 2
+! jcall jthrow 1
+

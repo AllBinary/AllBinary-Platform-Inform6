@@ -1,0 +1,80 @@
+! jpackage views.generic.address.shipping
+! jclass SelectValidationView extends ShippingAddressView implements ValidationComponentInterface
+Global SelectValidationView__sinit = 0;
+! jfn SelectValidationView__clinit 0
+[ SelectValidationView__clinit;
+    if ((SelectValidationView__sinit ~= 0)) {
+        return 0;
+    }
+    SelectValidationView__sinit = 1;
+    ShippingAddressView__clinit();
+    return 0;
+    return 0;
+];
+! jfn SelectValidationView__initFields 1
+[ SelectValidationView__initFields this;
+    return 0;
+    return 0;
+];
+! jfn SelectValidationView__init_1 2
+[ SelectValidationView__init_1 this p_transformInfoInterface l_transformInfoInterface;
+    l_transformInfoInterface = p_transformInfoInterface;
+    ShippingAddressView__init_1(this, l_transformInfoInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    SelectValidationView__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn SelectValidationView__new_1 1
+[ SelectValidationView__new_1 p_transformInfoInterface this;
+    SelectValidationView__clinit();
+    this = jnew(jcid_SelectValidationView, jsize_SelectValidationView);
+    SelectValidationView__init_1(this, p_transformInfoInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn SelectValidationView__m_isValid_0 1
+[ SelectValidationView__m_isValid_0 this;
+    return 1;
+    return 0;
+    return 0;
+];
+! jfn SelectValidationView__m_validationInfo_0 1
+[ SelectValidationView__m_validationInfo_0 this;
+    return MESSAGES__sget_CONTACTADMIN();
+    return 0;
+    return 0;
+];
+! jfn SelectValidationView__m_toValidationInfoDoc_0 1
+[ SelectValidationView__m_toValidationInfoDoc_0 this;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn SelectValidationView__m_toValidationInfoNode_1__pO 2
+[ SelectValidationView__m_toValidationInfoNode_1__pO this p_document l_document;
+    l_document = p_document;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn SelectValidationView__m_getTransformInfoInterface_0 1
+[ SelectValidationView__m_getTransformInfoInterface_0 this;
+    return ShippingAddressView__m_getTransformInfoInterface_0(this);
+    return 0;
+    return 0;
+];
+! jcall MESSAGES__sget_CONTACTADMIN 0
+! jcall SelectValidationView__clinit 0
+! jcall SelectValidationView__initFields 1
+! jcall SelectValidationView__init_1 2
+! jcall ShippingAddressView__clinit 0
+! jcall ShippingAddressView__init_1 2
+! jcall ShippingAddressView__m_getTransformInfoInterface_0 1
+! jcall jnew 2
+

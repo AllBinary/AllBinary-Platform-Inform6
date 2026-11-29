@@ -1,0 +1,104 @@
+! jpackage org.allbinary.input.motion
+! jclass OnlyTouchButtonRecognizer extends MotionRecognizer
+! jfield OnlyTouchButtonRecognizer touchButtonRecognizer touchButtonProcessing
+Global OnlyTouchButtonRecognizer__sinit = 0;
+! jfn OnlyTouchButtonRecognizer__clinit 0
+[ OnlyTouchButtonRecognizer__clinit;
+    if ((OnlyTouchButtonRecognizer__sinit ~= 0)) {
+        return 0;
+    }
+    OnlyTouchButtonRecognizer__sinit = 1;
+    MotionRecognizer__clinit();
+    return 0;
+    return 0;
+];
+! jfn OnlyTouchButtonRecognizer__initFields 1
+[ OnlyTouchButtonRecognizer__initFields this;
+    OnlyTouchButtonRecognizer__uset_touchButtonProcessing(this, 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn OnlyTouchButtonRecognizer__init_0 1
+[ OnlyTouchButtonRecognizer__init_0 this;
+    MotionRecognizer__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    OnlyTouchButtonRecognizer__initFields(this);
+    OnlyTouchButtonRecognizer__uset_touchButtonRecognizer(this, TouchButtonRecognizer__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn OnlyTouchButtonRecognizer__new_0 0
+[ OnlyTouchButtonRecognizer__new_0 this;
+    OnlyTouchButtonRecognizer__clinit();
+    this = jnew(jcid_OnlyTouchButtonRecognizer, jsize_OnlyTouchButtonRecognizer);
+    OnlyTouchButtonRecognizer__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn OnlyTouchButtonRecognizer__m_processStartMotionEvent_4__pIIII 5
+[ OnlyTouchButtonRecognizer__m_processStartMotionEvent_4__pIIII this p_x p_y p_deviceId p_modifiers l_x l_y l_deviceId l_modifiers;
+    l_x = p_x;
+    l_y = p_y;
+    l_deviceId = p_deviceId;
+    l_modifiers = p_modifiers;
+    if (jm_pressTouchButtonInput_3__hIII(OnlyTouchButtonRecognizer__uget_touchButtonRecognizer(this), l_x, l_y, l_deviceId)) {
+        OnlyTouchButtonRecognizer__uset_touchButtonProcessing(this, 1);
+    }
+    return 0;
+    return 0;
+];
+! jfn OnlyTouchButtonRecognizer__m_processEndMotionEvent_4__pIIII 5
+[ OnlyTouchButtonRecognizer__m_processEndMotionEvent_4__pIIII this p_x p_y p_deviceId p_modifiers l_x l_y l_deviceId l_modifiers;
+    l_x = p_x;
+    l_y = p_y;
+    l_deviceId = p_deviceId;
+    l_modifiers = p_modifiers;
+    if (OnlyTouchButtonRecognizer__uget_touchButtonProcessing(this)) {
+        OnlyTouchButtonRecognizer__uset_touchButtonProcessing(this, 0);
+    }
+    if (jm_releaseTouchButtonInput_3__hIII(OnlyTouchButtonRecognizer__uget_touchButtonRecognizer(this), l_x, l_y, l_deviceId)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn OnlyTouchButtonRecognizer__m_processDraggedMotionEvent_4__pIIII 5
+[ OnlyTouchButtonRecognizer__m_processDraggedMotionEvent_4__pIIII this p_x p_y p_deviceId p_modifiers l_x l_y l_deviceId l_modifiers;
+    l_x = p_x;
+    l_y = p_y;
+    l_deviceId = p_deviceId;
+    l_modifiers = p_modifiers;
+    if (OnlyTouchButtonRecognizer__uget_touchButtonProcessing(this)) {
+        jm_pressTouchButtonInput_3__hIII(OnlyTouchButtonRecognizer__uget_touchButtonRecognizer(this), l_x, l_y, l_deviceId);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jcall MotionRecognizer__clinit 0
+! jcall MotionRecognizer__init_0 1
+! jcall OnlyTouchButtonRecognizer__clinit 0
+! jcall OnlyTouchButtonRecognizer__initFields 1
+! jcall OnlyTouchButtonRecognizer__init_0 1
+! jcall OnlyTouchButtonRecognizer__uget_touchButtonProcessing 1
+! jcall OnlyTouchButtonRecognizer__uget_touchButtonRecognizer 1
+! jcall OnlyTouchButtonRecognizer__uset_touchButtonProcessing 2
+! jcall OnlyTouchButtonRecognizer__uset_touchButtonRecognizer 2
+! jcall TouchButtonRecognizer__new_0 0
+! jcall jm_pressTouchButtonInput_3__hIII 4
+! jcall jm_releaseTouchButtonInput_3__hIII 4
+! jcall jnew 2
+

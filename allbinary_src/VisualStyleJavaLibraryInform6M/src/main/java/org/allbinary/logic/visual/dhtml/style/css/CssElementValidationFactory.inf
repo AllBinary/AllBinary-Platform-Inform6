@@ -1,0 +1,55 @@
+! jpackage org.allbinary.logic.visual.dhtml.style.css
+! jclass CssElementValidationFactory extends Object
+Global CssElementValidationFactory__sinit = 0;
+! jfn CssElementValidationFactory__clinit 0
+[ CssElementValidationFactory__clinit;
+    if ((CssElementValidationFactory__sinit ~= 0)) {
+        return 0;
+    }
+    CssElementValidationFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn CssElementValidationFactory__initFields 1
+[ CssElementValidationFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn CssElementValidationFactory__init_0 1
+[ CssElementValidationFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CssElementValidationFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn CssElementValidationFactory__new_0 0
+[ CssElementValidationFactory__new_0 this;
+    CssElementValidationFactory__clinit();
+    this = jnew(jcid_CssElementValidationFactory, jsize_CssElementValidationFactory);
+    CssElementValidationFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn CssElementValidationFactory__s_getInstance_1__pO 1
+[ CssElementValidationFactory__s_getInstance_1__pO p_node l_node;
+    CssElementValidationFactory__clinit();
+    l_node = p_node;
+    return CssElementValidation__new_1(l_node);
+    return 0;
+    return 0;
+];
+! jcall CssElementValidationFactory__clinit 0
+! jcall CssElementValidationFactory__initFields 1
+! jcall CssElementValidationFactory__init_0 1
+! jcall CssElementValidation__new_1 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

@@ -1,0 +1,103 @@
+! jpackage org.allbinary.graphics.paint
+! jclass PaintableComposite extends Paintable
+! jfield PaintableComposite paintableArray
+Global PaintableComposite__sinit = 0;
+! jfn PaintableComposite__clinit 0
+[ PaintableComposite__clinit;
+    if ((PaintableComposite__sinit ~= 0)) {
+        return 0;
+    }
+    PaintableComposite__sinit = 1;
+    Paintable__clinit();
+    return 0;
+    return 0;
+];
+! jfn PaintableComposite__initFields 1
+[ PaintableComposite__initFields this;
+    return 0;
+    return 0;
+];
+! jfn PaintableComposite__init_1 2
+[ PaintableComposite__init_1 this p_paintableArray l_paintableArray;
+    l_paintableArray = p_paintableArray;
+    Paintable__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PaintableComposite__initFields(this);
+    PaintableComposite__uset_paintableArray(this, l_paintableArray);
+    return 0;
+    return 0;
+];
+! jfn PaintableComposite__new_1 1
+[ PaintableComposite__new_1 p_paintableArray this;
+    PaintableComposite__clinit();
+    this = jnew(jcid_PaintableComposite, jsize_PaintableComposite);
+    PaintableComposite__init_1(this, p_paintableArray);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn PaintableComposite__m_paint_1__pO 2
+[ PaintableComposite__m_paint_1__pO this p_graphics l_graphics l_index jfirst_N66519;
+    l_graphics = p_graphics;
+    l_index = (jr_alen(PaintableComposite__uget_paintableArray(this)) - 1);
+    jfirst_N66519 = 1;
+    while (1) {
+        if ((~~ jfirst_N66519)) {
+            l_index = (l_index - 1);
+        }
+        jfirst_N66519 = 0;
+        if ((~~ (l_index >= 0))) {
+            break;
+        }
+        jm_paint_1__hO(jr_aget(PaintableComposite__uget_paintableArray(this), l_index), l_graphics);
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn PaintableComposite__m_paintThreed_1__pO 2
+[ PaintableComposite__m_paintThreed_1__pO this p_graphics l_graphics l_index jfirst_N66722;
+    l_graphics = p_graphics;
+    l_index = (jr_alen(PaintableComposite__uget_paintableArray(this)) - 1);
+    jfirst_N66722 = 1;
+    while (1) {
+        if ((~~ jfirst_N66722)) {
+            l_index = (l_index - 1);
+        }
+        jfirst_N66722 = 0;
+        if ((~~ (l_index >= 0))) {
+            break;
+        }
+        jm_paintThreed_1__hO(jr_aget(PaintableComposite__uget_paintableArray(this), l_index), l_graphics);
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall PaintableComposite__clinit 0
+! jcall PaintableComposite__initFields 1
+! jcall PaintableComposite__init_1 2
+! jcall PaintableComposite__uget_paintableArray 1
+! jcall PaintableComposite__uset_paintableArray 2
+! jcall Paintable__clinit 0
+! jcall Paintable__init_0 1
+! jcall jm_paintThreed_1__hO 2
+! jcall jm_paint_1__hO 2
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_alen 1
+

@@ -1,0 +1,73 @@
+! jpackage org.allbinary.media.audio
+! jclass UpgradeSound extends CompositeSound
+Global UpgradeSound__sinit = 0;
+Global UpgradeSound__sv_soundInterface = 0;
+! jfn UpgradeSound__sget_soundInterface 0
+[ UpgradeSound__sget_soundInterface;
+    UpgradeSound__clinit();
+    return UpgradeSound__sv_soundInterface;
+    return 0;
+];
+! jfn UpgradeSound__sset_soundInterface 1
+[ UpgradeSound__sset_soundInterface v;
+    UpgradeSound__clinit();
+    UpgradeSound__sv_soundInterface = v;
+    return v;
+    return 0;
+];
+! jfn UpgradeSound__clinit 0
+[ UpgradeSound__clinit;
+    if ((UpgradeSound__sinit ~= 0)) {
+        return 0;
+    }
+    UpgradeSound__sinit = 1;
+    CompositeSound__clinit();
+    UpgradeSound__sv_soundInterface = UpgradeSound__new_0();
+    return 0;
+    return 0;
+];
+! jfn UpgradeSound__initFields 1
+[ UpgradeSound__initFields this;
+    return 0;
+    return 0;
+];
+! jfn UpgradeSound__init_0 1
+[ UpgradeSound__init_0 this;
+    CompositeSound__init_1(this, jr_str(jr_lit(jls_ea22568eeb1e4dc2)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UpgradeSound__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn UpgradeSound__new_0 0
+[ UpgradeSound__new_0 this;
+    UpgradeSound__clinit();
+    this = jnew(jcid_UpgradeSound, jsize_UpgradeSound);
+    UpgradeSound__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn UpgradeSound__s_getInstance_0 0
+[ UpgradeSound__s_getInstance_0;
+    UpgradeSound__clinit();
+    return UpgradeSound__sget_soundInterface();
+    return 0;
+    return 0;
+];
+! jstr jls_ea22568eeb1e4dc2 114 101 115 111 117 114 99 101 58 47 119 97 118 47 117 112 103 114 97 100 101 46 119 97 118
+! jcall CompositeSound__clinit 0
+! jcall CompositeSound__init_1 2
+! jcall UpgradeSound__clinit 0
+! jcall UpgradeSound__initFields 1
+! jcall UpgradeSound__init_0 1
+! jcall UpgradeSound__new_0 0
+! jcall UpgradeSound__sget_soundInterface 0
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

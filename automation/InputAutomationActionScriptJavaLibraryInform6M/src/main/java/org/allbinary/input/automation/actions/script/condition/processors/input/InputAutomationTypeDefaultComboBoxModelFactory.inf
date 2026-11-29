@@ -1,0 +1,92 @@
+! jpackage org.allbinary.input.automation.actions.script.condition.processors.input
+! jclass InputAutomationTypeDefaultComboBoxModelFactory extends Object
+Global InputAutomationTypeDefaultComboBoxModelFactory__sinit = 0;
+! jfn InputAutomationTypeDefaultComboBoxModelFactory__clinit 0
+[ InputAutomationTypeDefaultComboBoxModelFactory__clinit;
+    if ((InputAutomationTypeDefaultComboBoxModelFactory__sinit ~= 0)) {
+        return 0;
+    }
+    InputAutomationTypeDefaultComboBoxModelFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn InputAutomationTypeDefaultComboBoxModelFactory__initFields 1
+[ InputAutomationTypeDefaultComboBoxModelFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn InputAutomationTypeDefaultComboBoxModelFactory__init_0 1
+[ InputAutomationTypeDefaultComboBoxModelFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InputAutomationTypeDefaultComboBoxModelFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn InputAutomationTypeDefaultComboBoxModelFactory__new_0 0
+[ InputAutomationTypeDefaultComboBoxModelFactory__new_0 this;
+    InputAutomationTypeDefaultComboBoxModelFactory__clinit();
+    this = jnew(jcid_InputAutomationTypeDefaultComboBoxModelFactory, jsize_InputAutomationTypeDefaultComboBoxModelFactory);
+    InputAutomationTypeDefaultComboBoxModelFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn InputAutomationTypeDefaultComboBoxModelFactory__s_getInstance_0 0
+[ InputAutomationTypeDefaultComboBoxModelFactory__s_getInstance_0 l_defaultComboBoxModel l_set l_nameArray l_size l_index jfirst_N67200;
+    InputAutomationTypeDefaultComboBoxModelFactory__clinit();
+    l_defaultComboBoxModel = DefaultComboBoxModel__new_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_set = jm_keySet_0(jm_get_0(InputRobotFactory__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_nameArray = jm_toArray_0(l_set);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_size = jr_alen(l_nameArray);
+    l_index = 0;
+    jfirst_N67200 = 1;
+    while (1) {
+        if ((~~ jfirst_N67200)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N67200 = 0;
+        if ((~~ (l_index < l_size))) {
+            break;
+        }
+        jm_addElement_1__hO(l_defaultComboBoxModel, jr_aget(l_nameArray, l_index));
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_defaultComboBoxModel;
+    return 0;
+    return 0;
+];
+! jcall DefaultComboBoxModel__new_0 0
+! jcall InputAutomationTypeDefaultComboBoxModelFactory__clinit 0
+! jcall InputAutomationTypeDefaultComboBoxModelFactory__initFields 1
+! jcall InputAutomationTypeDefaultComboBoxModelFactory__init_0 1
+! jcall InputRobotFactory__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jm_addElement_1__hO 2
+! jcall jm_get_0 1
+! jcall jm_keySet_0 1
+! jcall jm_toArray_0 1
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_alen 1
+

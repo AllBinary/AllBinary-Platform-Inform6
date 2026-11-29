@@ -1,0 +1,79 @@
+! jpackage org.allbinary.input.gyro
+! jclass GyroSensorFactory extends Object
+Global GyroSensorFactory__sinit = 0;
+Global GyroSensorFactory__sv_allBinaryGyroSensor = 0;
+! jfn GyroSensorFactory__sget_allBinaryGyroSensor 0
+[ GyroSensorFactory__sget_allBinaryGyroSensor;
+    GyroSensorFactory__clinit();
+    return GyroSensorFactory__sv_allBinaryGyroSensor;
+    return 0;
+];
+! jfn GyroSensorFactory__sset_allBinaryGyroSensor 1
+[ GyroSensorFactory__sset_allBinaryGyroSensor v;
+    GyroSensorFactory__clinit();
+    GyroSensorFactory__sv_allBinaryGyroSensor = v;
+    return v;
+    return 0;
+];
+! jfn GyroSensorFactory__clinit 0
+[ GyroSensorFactory__clinit;
+    if ((GyroSensorFactory__sinit ~= 0)) {
+        return 0;
+    }
+    GyroSensorFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn GyroSensorFactory__initFields 1
+[ GyroSensorFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn GyroSensorFactory__init_0 1
+[ GyroSensorFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return GyroSensorFactory__initFields(this);
+    return 0;
+];
+! jfn GyroSensorFactory__new_0 0
+[ GyroSensorFactory__new_0 this;
+    GyroSensorFactory__clinit();
+    this = jnew(jcid_GyroSensorFactory, jsize_GyroSensorFactory);
+    GyroSensorFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn GyroSensorFactory__s_init_0 0
+[ GyroSensorFactory__s_init_0;
+    GyroSensorFactory__clinit();
+    GyroSensorFactory__sset_allBinaryGyroSensor(NoGyroSensor__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GyroSensorFactory__s_getInstance_0 0
+[ GyroSensorFactory__s_getInstance_0;
+    GyroSensorFactory__clinit();
+    return GyroSensorFactory__sget_allBinaryGyroSensor();
+    return 0;
+    return 0;
+];
+! jcall GyroSensorFactory__clinit 0
+! jcall GyroSensorFactory__initFields 1
+! jcall GyroSensorFactory__init_0 1
+! jcall GyroSensorFactory__sget_allBinaryGyroSensor 0
+! jcall GyroSensorFactory__sset_allBinaryGyroSensor 1
+! jcall NoGyroSensor__new_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

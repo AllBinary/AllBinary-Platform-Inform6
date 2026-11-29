@@ -1,0 +1,69 @@
+! jpackage org.allbinary.layer
+! jclass LayerManagerNoDebug extends LayerManagerLoggingBase
+Global LayerManagerNoDebug__sinit = 0;
+Global LayerManagerNoDebug__sv_instance = 0;
+! jfn LayerManagerNoDebug__sget_instance 0
+[ LayerManagerNoDebug__sget_instance;
+    LayerManagerNoDebug__clinit();
+    return LayerManagerNoDebug__sv_instance;
+    return 0;
+];
+! jfn LayerManagerNoDebug__sset_instance 1
+[ LayerManagerNoDebug__sset_instance v;
+    LayerManagerNoDebug__clinit();
+    LayerManagerNoDebug__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn LayerManagerNoDebug__clinit 0
+[ LayerManagerNoDebug__clinit;
+    if ((LayerManagerNoDebug__sinit ~= 0)) {
+        return 0;
+    }
+    LayerManagerNoDebug__sinit = 1;
+    LayerManagerLoggingBase__clinit();
+    LayerManagerNoDebug__sv_instance = LayerManagerNoDebug__new_0();
+    return 0;
+    return 0;
+];
+! jfn LayerManagerNoDebug__initFields 1
+[ LayerManagerNoDebug__initFields this;
+    return 0;
+    return 0;
+];
+! jfn LayerManagerNoDebug__init_0 1
+[ LayerManagerNoDebug__init_0 this;
+    LayerManagerLoggingBase__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return LayerManagerNoDebug__initFields(this);
+    return 0;
+];
+! jfn LayerManagerNoDebug__new_0 0
+[ LayerManagerNoDebug__new_0 this;
+    LayerManagerNoDebug__clinit();
+    this = jnew(jcid_LayerManagerNoDebug, jsize_LayerManagerNoDebug);
+    LayerManagerNoDebug__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn LayerManagerNoDebug__s_getInstance_0 0
+[ LayerManagerNoDebug__s_getInstance_0;
+    LayerManagerNoDebug__clinit();
+    return LayerManagerNoDebug__sget_instance();
+    return 0;
+    return 0;
+];
+! jcall LayerManagerLoggingBase__clinit 0
+! jcall LayerManagerLoggingBase__init_0 1
+! jcall LayerManagerNoDebug__clinit 0
+! jcall LayerManagerNoDebug__initFields 1
+! jcall LayerManagerNoDebug__init_0 1
+! jcall LayerManagerNoDebug__new_0 0
+! jcall LayerManagerNoDebug__sget_instance 0
+! jcall jnew 2
+

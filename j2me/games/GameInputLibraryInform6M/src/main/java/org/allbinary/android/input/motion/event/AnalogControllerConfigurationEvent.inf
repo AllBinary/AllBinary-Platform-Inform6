@@ -1,0 +1,47 @@
+! jpackage org.allbinary.android.input.motion.event
+! jclass AnalogControllerConfigurationEvent extends AllBinaryEventObject
+Global AnalogControllerConfigurationEvent__sinit = 0;
+! jfn AnalogControllerConfigurationEvent__clinit 0
+[ AnalogControllerConfigurationEvent__clinit;
+    if ((AnalogControllerConfigurationEvent__sinit ~= 0)) {
+        return 0;
+    }
+    AnalogControllerConfigurationEvent__sinit = 1;
+    AllBinaryEventObject__clinit();
+    return 0;
+    return 0;
+];
+! jfn AnalogControllerConfigurationEvent__initFields 1
+[ AnalogControllerConfigurationEvent__initFields this;
+    return 0;
+    return 0;
+];
+! jfn AnalogControllerConfigurationEvent__init_1 2
+[ AnalogControllerConfigurationEvent__init_1 this p_anyType l_anyType;
+    l_anyType = p_anyType;
+    AllBinaryEventObject__init_1(this, l_anyType);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AnalogControllerConfigurationEvent__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn AnalogControllerConfigurationEvent__new_1 1
+[ AnalogControllerConfigurationEvent__new_1 p_anyType this;
+    AnalogControllerConfigurationEvent__clinit();
+    this = jnew(jcid_AnalogControllerConfigurationEvent, jsize_AnalogControllerConfigurationEvent);
+    AnalogControllerConfigurationEvent__init_1(this, p_anyType);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall AllBinaryEventObject__clinit 0
+! jcall AllBinaryEventObject__init_1 2
+! jcall AnalogControllerConfigurationEvent__clinit 0
+! jcall AnalogControllerConfigurationEvent__initFields 1
+! jcall AnalogControllerConfigurationEvent__init_1 2
+! jcall jnew 2
+

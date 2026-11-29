@@ -1,0 +1,99 @@
+! jpackage admin.taghelpers
+! jclass AuthenticationHelperFactory extends Object implements TagHelperFactoryInterface
+Global AuthenticationHelperFactory__sinit = 0;
+Global AuthenticationHelperFactory__sv_CLASSNAME = 0;
+! jfn AuthenticationHelperFactory__sget_CLASSNAME 0
+[ AuthenticationHelperFactory__sget_CLASSNAME;
+    AuthenticationHelperFactory__clinit();
+    return AuthenticationHelperFactory__sv_CLASSNAME;
+    return 0;
+];
+! jfn AuthenticationHelperFactory__sset_CLASSNAME 1
+[ AuthenticationHelperFactory__sset_CLASSNAME v;
+    AuthenticationHelperFactory__clinit();
+    AuthenticationHelperFactory__sv_CLASSNAME = v;
+    return v;
+    return 0;
+];
+Global AuthenticationHelperFactory__sv_FACTORYNAME = 0;
+! jfn AuthenticationHelperFactory__sget_FACTORYNAME 0
+[ AuthenticationHelperFactory__sget_FACTORYNAME;
+    AuthenticationHelperFactory__clinit();
+    return AuthenticationHelperFactory__sv_FACTORYNAME;
+    return 0;
+];
+! jfn AuthenticationHelperFactory__sset_FACTORYNAME 1
+[ AuthenticationHelperFactory__sset_FACTORYNAME v;
+    AuthenticationHelperFactory__clinit();
+    AuthenticationHelperFactory__sv_FACTORYNAME = v;
+    return v;
+    return 0;
+];
+! jfn AuthenticationHelperFactory__clinit 0
+[ AuthenticationHelperFactory__clinit;
+    if ((AuthenticationHelperFactory__sinit ~= 0)) {
+        return 0;
+    }
+    AuthenticationHelperFactory__sinit = 1;
+    Object__clinit();
+    AuthenticationHelperFactory__sv_CLASSNAME = jr_str(jr_lit(jls_3eead1a560cf99f4));
+    AuthenticationHelperFactory__sv_FACTORYNAME = jr_str(jr_lit(jls_faed8f3132416d02));
+    return 0;
+    return 0;
+];
+! jfn AuthenticationHelperFactory__initFields 1
+[ AuthenticationHelperFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn AuthenticationHelperFactory__init_0 1
+[ AuthenticationHelperFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AuthenticationHelperFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn AuthenticationHelperFactory__new_0 0
+[ AuthenticationHelperFactory__new_0 this;
+    AuthenticationHelperFactory__clinit();
+    this = jnew(jcid_AuthenticationHelperFactory, jsize_AuthenticationHelperFactory);
+    AuthenticationHelperFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AuthenticationHelperFactory__m_getInstance_2__pOO 3
+[ AuthenticationHelperFactory__m_getInstance_2__pOO this p_hashMap p_pageContext l_hashMap l_pageContext;
+    l_hashMap = p_hashMap;
+    l_pageContext = p_pageContext;
+    return HelperFactory__s_getInstance_4__hSSOO(AuthenticationHelperFactory__uget_FACTORYNAME(this), AuthenticationHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext);
+    return 0;
+    return 0;
+];
+! jfn AuthenticationHelperFactory__m_getInstance_2__pOO 3
+[ AuthenticationHelperFactory__m_getInstance_2__pOO this p_hashMap p_httpServletRequest l_hashMap l_httpServletRequest;
+    l_hashMap = p_hashMap;
+    l_httpServletRequest = p_httpServletRequest;
+    return HelperFactory__s_getInstance_4__hSSOO(AuthenticationHelperFactory__uget_FACTORYNAME(this), AuthenticationHelperFactory__uget_CLASSNAME(this), l_hashMap, l_httpServletRequest);
+    return 0;
+    return 0;
+];
+! jstr jls_3eead1a560cf99f4 97 100 109 105 110 46 116 97 103 104 101 108 112 101 114 115 46 65 117 116 104 101 110 116 105 99 97 116 105 111 110 72 101 108 112 101 114
+! jstr jls_faed8f3132416d02 65 117 116 104 101 110 116 105 99 97 116 105 111 110 72 101 108 112 101 114 70 97 99 116 111 114 121
+! jcall AuthenticationHelperFactory__clinit 0
+! jcall AuthenticationHelperFactory__initFields 1
+! jcall AuthenticationHelperFactory__init_0 1
+! jcall AuthenticationHelperFactory__uget_CLASSNAME 1
+! jcall AuthenticationHelperFactory__uget_FACTORYNAME 1
+! jcall HelperFactory__s_getInstance_4__hSSOO 4
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

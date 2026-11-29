@@ -1,0 +1,60 @@
+! jpackage org.allbinary.game.input
+! jclass ScrollMapDownGameInputProcessor extends ScrollMapGameInputProcessor
+Global ScrollMapDownGameInputProcessor__sinit = 0;
+! jfn ScrollMapDownGameInputProcessor__clinit 0
+[ ScrollMapDownGameInputProcessor__clinit;
+    if ((ScrollMapDownGameInputProcessor__sinit ~= 0)) {
+        return 0;
+    }
+    ScrollMapDownGameInputProcessor__sinit = 1;
+    ScrollMapGameInputProcessor__clinit();
+    return 0;
+    return 0;
+];
+! jfn ScrollMapDownGameInputProcessor__initFields 1
+[ ScrollMapDownGameInputProcessor__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ScrollMapDownGameInputProcessor__init_1 2
+[ ScrollMapDownGameInputProcessor__init_1 this p_scrollMapPlayerGameInput l_scrollMapPlayerGameInput;
+    l_scrollMapPlayerGameInput = p_scrollMapPlayerGameInput;
+    ScrollMapGameInputProcessor__init_1(this, l_scrollMapPlayerGameInput);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ScrollMapDownGameInputProcessor__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn ScrollMapDownGameInputProcessor__new_1 1
+[ ScrollMapDownGameInputProcessor__new_1 p_scrollMapPlayerGameInput this;
+    ScrollMapDownGameInputProcessor__clinit();
+    this = jnew(jcid_ScrollMapDownGameInputProcessor, jsize_ScrollMapDownGameInputProcessor);
+    ScrollMapDownGameInputProcessor__init_1(this, p_scrollMapPlayerGameInput);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ScrollMapDownGameInputProcessor__m_processEvent_2__pOO 3
+[ ScrollMapDownGameInputProcessor__m_processEvent_2__pOO this p_allbinaryLayerManager p_gameKeyEvent l_allbinaryLayerManager l_gameKeyEvent;
+    l_allbinaryLayerManager = p_allbinaryLayerManager;
+    l_gameKeyEvent = p_gameKeyEvent;
+    jm_down_0(ScrollMapDownGameInputProcessor__uget_scrollMapPlayerGameInput(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall ScrollMapDownGameInputProcessor__clinit 0
+! jcall ScrollMapDownGameInputProcessor__initFields 1
+! jcall ScrollMapDownGameInputProcessor__init_1 2
+! jcall ScrollMapDownGameInputProcessor__uget_scrollMapPlayerGameInput 1
+! jcall ScrollMapGameInputProcessor__clinit 0
+! jcall ScrollMapGameInputProcessor__init_1 2
+! jcall jm_down_0 1
+! jcall jnew 2
+

@@ -1,0 +1,52 @@
+! jpackage org.allbinary.animation.image
+! jclass AllBinaryPlatformImageRotationAnimationFactory extends AllBinaryAndroidImageRotationAnimationFactory
+Global AllBinaryPlatformImageRotationAnimationFactory__sinit = 0;
+! jfn AllBinaryPlatformImageRotationAnimationFactory__clinit 0
+[ AllBinaryPlatformImageRotationAnimationFactory__clinit;
+    if ((AllBinaryPlatformImageRotationAnimationFactory__sinit ~= 0)) {
+        return 0;
+    }
+    AllBinaryPlatformImageRotationAnimationFactory__sinit = 1;
+    AllBinaryAndroidImageRotationAnimationFactory__clinit();
+    return 0;
+    return 0;
+];
+! jfn AllBinaryPlatformImageRotationAnimationFactory__initFields 1
+[ AllBinaryPlatformImageRotationAnimationFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn AllBinaryPlatformImageRotationAnimationFactory__init_6 7
+[ AllBinaryPlatformImageRotationAnimationFactory__init_6 this p_image p_width p_height p_angleIncrement p_animationBehaviorFactory p_resizeCanvasForRotation l_image l_width l_height l_angleIncrement l_animationBehaviorFactory l_resizeCanvasForRotation;
+    l_image = p_image;
+    l_width = p_width;
+    l_height = p_height;
+    l_angleIncrement = p_angleIncrement;
+    l_animationBehaviorFactory = p_animationBehaviorFactory;
+    l_resizeCanvasForRotation = p_resizeCanvasForRotation;
+    AllBinaryAndroidImageRotationAnimationFactory__init_6(this, l_image, l_width, l_height, l_angleIncrement, l_animationBehaviorFactory, l_resizeCanvasForRotation);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AllBinaryPlatformImageRotationAnimationFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn AllBinaryPlatformImageRotationAnimationFactory__new_6 6
+[ AllBinaryPlatformImageRotationAnimationFactory__new_6 p_image p_width p_height p_angleIncrement p_animationBehaviorFactory p_resizeCanvasForRotation this;
+    AllBinaryPlatformImageRotationAnimationFactory__clinit();
+    this = jnew(jcid_AllBinaryPlatformImageRotationAnimationFactory, jsize_AllBinaryPlatformImageRotationAnimationFactory);
+    AllBinaryPlatformImageRotationAnimationFactory__init_6(this, p_image, p_width, p_height, p_angleIncrement, p_animationBehaviorFactory, p_resizeCanvasForRotation);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall AllBinaryAndroidImageRotationAnimationFactory__clinit 0
+! jcall AllBinaryAndroidImageRotationAnimationFactory__init_6 7
+! jcall AllBinaryPlatformImageRotationAnimationFactory__clinit 0
+! jcall AllBinaryPlatformImageRotationAnimationFactory__initFields 1
+! jcall AllBinaryPlatformImageRotationAnimationFactory__init_6 7
+! jcall jnew 2
+

@@ -1,0 +1,53 @@
+! jpackage org.allbinary.debug
+! jclass DebugFactory extends Object
+Global DebugFactory__sinit = 0;
+! jfn DebugFactory__clinit 0
+[ DebugFactory__clinit;
+    if ((DebugFactory__sinit ~= 0)) {
+        return 0;
+    }
+    DebugFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn DebugFactory__initFields 1
+[ DebugFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn DebugFactory__init_0 1
+[ DebugFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return DebugFactory__initFields(this);
+    return 0;
+];
+! jfn DebugFactory__new_0 0
+[ DebugFactory__new_0 this;
+    DebugFactory__clinit();
+    this = jnew(jcid_DebugFactory, jsize_DebugFactory);
+    DebugFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn DebugFactory__s_getInstance_0 0
+[ DebugFactory__s_getInstance_0;
+    DebugFactory__clinit();
+    return NoDebug__s_getInstance_0();
+    return 0;
+    return 0;
+];
+! jcall DebugFactory__clinit 0
+! jcall DebugFactory__initFields 1
+! jcall DebugFactory__init_0 1
+! jcall NoDebug__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

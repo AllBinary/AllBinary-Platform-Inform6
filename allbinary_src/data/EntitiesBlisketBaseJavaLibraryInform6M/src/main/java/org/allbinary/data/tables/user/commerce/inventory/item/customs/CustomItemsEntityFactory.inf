@@ -1,0 +1,115 @@
+! jpackage org.allbinary.data.tables.user.commerce.inventory.item.customs
+! jclass CustomItemsEntityFactory extends Object
+! jfield CustomItemsEntityFactory logUtil
+Global CustomItemsEntityFactory__sinit = 0;
+Global CustomItemsEntityFactory__sv_instance = 0;
+! jfn CustomItemsEntityFactory__sget_instance 0
+[ CustomItemsEntityFactory__sget_instance;
+    CustomItemsEntityFactory__clinit();
+    return CustomItemsEntityFactory__sv_instance;
+    return 0;
+];
+! jfn CustomItemsEntityFactory__sset_instance 1
+[ CustomItemsEntityFactory__sset_instance v;
+    CustomItemsEntityFactory__clinit();
+    CustomItemsEntityFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn CustomItemsEntityFactory__clinit 0
+[ CustomItemsEntityFactory__clinit;
+    if ((CustomItemsEntityFactory__sinit ~= 0)) {
+        return 0;
+    }
+    CustomItemsEntityFactory__sinit = 1;
+    Object__clinit();
+    CustomItemsEntityFactory__sv_instance = CustomItemsEntityFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn CustomItemsEntityFactory__initFields 1
+[ CustomItemsEntityFactory__initFields this;
+    CustomItemsEntityFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn CustomItemsEntityFactory__s_getInstance_0 0
+[ CustomItemsEntityFactory__s_getInstance_0;
+    CustomItemsEntityFactory__clinit();
+    return CustomItemsEntityFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn CustomItemsEntityFactory__init_0 1
+[ CustomItemsEntityFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CustomItemsEntityFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn CustomItemsEntityFactory__new_0 0
+[ CustomItemsEntityFactory__new_0 this;
+    CustomItemsEntityFactory__clinit();
+    this = jnew(jcid_CustomItemsEntityFactory, jsize_CustomItemsEntityFactory);
+    CustomItemsEntityFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn CustomItemsEntityFactory__m_getCustomItemsEntityInstance_0 1
+[ CustomItemsEntityFactory__m_getCustomItemsEntityInstance_0 this l_e l_commonStrings;
+    while (1) {
+        return CustomItemsEntity__new_0();
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        l_commonStrings = CommonStrings__s_getInstance_0();
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(CustomItemsEntityFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return 0;
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall CommonStrings__s_getInstance_0 0
+! jcall CustomItemsEntityFactory__clinit 0
+! jcall CustomItemsEntityFactory__initFields 1
+! jcall CustomItemsEntityFactory__init_0 1
+! jcall CustomItemsEntityFactory__new_0 0
+! jcall CustomItemsEntityFactory__sget_instance 0
+! jcall CustomItemsEntityFactory__uget_logUtil 1
+! jcall CustomItemsEntityFactory__uset_logUtil 2
+! jcall CustomItemsEntity__new_0 0
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jgetf_ENTITYFACTORYERROR 1
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_GET_INSTANCE 1
+! jcall jm_contains_1__hU 2
+! jcall jm_put_4__hSOSU 5
+! jcall jnew 2
+! jcall jr_catch 1
+

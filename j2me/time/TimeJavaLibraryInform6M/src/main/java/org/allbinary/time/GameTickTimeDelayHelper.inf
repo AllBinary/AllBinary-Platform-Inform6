@@ -1,0 +1,87 @@
+! jpackage org.allbinary.time
+! jclass GameTickTimeDelayHelper extends Object
+! jfield GameTickTimeDelayHelper timeDelta startTime lastStartTime
+Global GameTickTimeDelayHelper__sinit = 0;
+! jfn GameTickTimeDelayHelper__clinit 0
+[ GameTickTimeDelayHelper__clinit;
+    if ((GameTickTimeDelayHelper__sinit ~= 0)) {
+        return 0;
+    }
+    GameTickTimeDelayHelper__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn GameTickTimeDelayHelper__initFields 1
+[ GameTickTimeDelayHelper__initFields this;
+    return 0;
+    return 0;
+];
+! jfn GameTickTimeDelayHelper__init_1 2
+[ GameTickTimeDelayHelper__init_1 this p_startTime l_startTime;
+    l_startTime = p_startTime;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GameTickTimeDelayHelper__initFields(this);
+    GameTickTimeDelayHelper__uset_startTime(this, l_startTime);
+    GameTickTimeDelayHelper__uset_lastStartTime(this, 0);
+    return 0;
+    return 0;
+];
+! jfn GameTickTimeDelayHelper__new_1 1
+[ GameTickTimeDelayHelper__new_1 p_startTime this;
+    GameTickTimeDelayHelper__clinit();
+    this = jnew(jcid_GameTickTimeDelayHelper, jsize_GameTickTimeDelayHelper);
+    GameTickTimeDelayHelper__init_1(this, p_startTime);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn GameTickTimeDelayHelper__m_setStartTime_0 1
+[ GameTickTimeDelayHelper__m_setStartTime_0 this;
+    GameTickTimeDelayHelper__uset_startTime(this, System__s_currentTimeMillis_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return GameTickTimeDelayHelper__uget_startTime(this);
+    return 0;
+    return 0;
+];
+! jfn GameTickTimeDelayHelper__m_loop_0 1
+[ GameTickTimeDelayHelper__m_loop_0 this;
+    if ((GameTickTimeDelayHelper__uget_lastStartTime(this) == Long__sget_MIN_VALUE())) {
+        GameTickTimeDelayHelper__uset_timeDelta(this, 0);
+    }
+    else {
+        GameTickTimeDelayHelper__uset_timeDelta(this, (System__s_currentTimeMillis_0() - GameTickTimeDelayHelper__uget_lastStartTime(this)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn GameTickTimeDelayHelper__m_getTimeFromStart_0 1
+[ GameTickTimeDelayHelper__m_getTimeFromStart_0 this;
+    return (GameTickTimeDelayHelper__uget_startTime(this) - GameTickTimeDelayHelper__uget_lastStartTime(this));
+    return 0;
+    return 0;
+];
+! jcall GameTickTimeDelayHelper__clinit 0
+! jcall GameTickTimeDelayHelper__initFields 1
+! jcall GameTickTimeDelayHelper__init_1 2
+! jcall GameTickTimeDelayHelper__uget_lastStartTime 1
+! jcall GameTickTimeDelayHelper__uget_startTime 1
+! jcall GameTickTimeDelayHelper__uset_lastStartTime 2
+! jcall GameTickTimeDelayHelper__uset_startTime 2
+! jcall GameTickTimeDelayHelper__uset_timeDelta 2
+! jcall Long__sget_MIN_VALUE 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall System__s_currentTimeMillis_0 0
+! jcall jnew 2
+

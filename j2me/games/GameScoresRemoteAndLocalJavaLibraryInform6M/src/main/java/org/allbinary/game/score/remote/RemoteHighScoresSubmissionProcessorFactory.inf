@@ -1,0 +1,69 @@
+! jpackage org.allbinary.game.score.remote
+! jclass RemoteHighScoresSubmissionProcessorFactory extends Object
+Global RemoteHighScoresSubmissionProcessorFactory__sinit = 0;
+Global RemoteHighScoresSubmissionProcessorFactory__sv_SINGLETON = 0;
+! jfn RemoteHighScoresSubmissionProcessorFactory__sget_SINGLETON 0
+[ RemoteHighScoresSubmissionProcessorFactory__sget_SINGLETON;
+    RemoteHighScoresSubmissionProcessorFactory__clinit();
+    return RemoteHighScoresSubmissionProcessorFactory__sv_SINGLETON;
+    return 0;
+];
+! jfn RemoteHighScoresSubmissionProcessorFactory__sset_SINGLETON 1
+[ RemoteHighScoresSubmissionProcessorFactory__sset_SINGLETON v;
+    RemoteHighScoresSubmissionProcessorFactory__clinit();
+    RemoteHighScoresSubmissionProcessorFactory__sv_SINGLETON = v;
+    return v;
+    return 0;
+];
+! jfn RemoteHighScoresSubmissionProcessorFactory__clinit 0
+[ RemoteHighScoresSubmissionProcessorFactory__clinit;
+    if ((RemoteHighScoresSubmissionProcessorFactory__sinit ~= 0)) {
+        return 0;
+    }
+    RemoteHighScoresSubmissionProcessorFactory__sinit = 1;
+    Object__clinit();
+    RemoteHighScoresSubmissionProcessorFactory__sv_SINGLETON = RemoteHighScoresSubmissionProcessor__new_0();
+    return 0;
+    return 0;
+];
+! jfn RemoteHighScoresSubmissionProcessorFactory__initFields 1
+[ RemoteHighScoresSubmissionProcessorFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn RemoteHighScoresSubmissionProcessorFactory__init_0 1
+[ RemoteHighScoresSubmissionProcessorFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return RemoteHighScoresSubmissionProcessorFactory__initFields(this);
+    return 0;
+];
+! jfn RemoteHighScoresSubmissionProcessorFactory__new_0 0
+[ RemoteHighScoresSubmissionProcessorFactory__new_0 this;
+    RemoteHighScoresSubmissionProcessorFactory__clinit();
+    this = jnew(jcid_RemoteHighScoresSubmissionProcessorFactory, jsize_RemoteHighScoresSubmissionProcessorFactory);
+    RemoteHighScoresSubmissionProcessorFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn RemoteHighScoresSubmissionProcessorFactory__s_getInstance_0 0
+[ RemoteHighScoresSubmissionProcessorFactory__s_getInstance_0;
+    RemoteHighScoresSubmissionProcessorFactory__clinit();
+    return RemoteHighScoresSubmissionProcessorFactory__sget_SINGLETON();
+    return 0;
+    return 0;
+];
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall RemoteHighScoresSubmissionProcessorFactory__clinit 0
+! jcall RemoteHighScoresSubmissionProcessorFactory__initFields 1
+! jcall RemoteHighScoresSubmissionProcessorFactory__init_0 1
+! jcall RemoteHighScoresSubmissionProcessorFactory__sget_SINGLETON 0
+! jcall RemoteHighScoresSubmissionProcessor__new_0 0
+! jcall jnew 2
+

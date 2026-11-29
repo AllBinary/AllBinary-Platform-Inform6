@@ -1,0 +1,85 @@
+! jpackage org.allbinary.business.advertisement
+! jclass AdvertisementData extends Object
+! jfield AdvertisementData NAME DESCRIPTION
+Global AdvertisementData__sinit = 0;
+Global AdvertisementData__sv_instance = 0;
+! jfn AdvertisementData__sget_instance 0
+[ AdvertisementData__sget_instance;
+    AdvertisementData__clinit();
+    return AdvertisementData__sv_instance;
+    return 0;
+];
+! jfn AdvertisementData__sset_instance 1
+[ AdvertisementData__sset_instance v;
+    AdvertisementData__clinit();
+    AdvertisementData__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn AdvertisementData__clinit 0
+[ AdvertisementData__clinit;
+    if ((AdvertisementData__sinit ~= 0)) {
+        return 0;
+    }
+    AdvertisementData__sinit = 1;
+    Object__clinit();
+    AdvertisementData__sv_instance = AdvertisementData__new_0();
+    return 0;
+    return 0;
+];
+! jfn AdvertisementData__initFields 1
+[ AdvertisementData__initFields this;
+    AdvertisementData__uset_NAME(this, jr_str(jr_lit(jls_9bd609ede07ebb94)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AdvertisementData__uset_DESCRIPTION(this, jr_str(jr_lit(jls_5ffb6e8d48a9dbc6)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AdvertisementData__s_getInstance_0 0
+[ AdvertisementData__s_getInstance_0;
+    AdvertisementData__clinit();
+    return AdvertisementData__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn AdvertisementData__init_0 1
+[ AdvertisementData__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AdvertisementData__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn AdvertisementData__new_0 0
+[ AdvertisementData__new_0 this;
+    AdvertisementData__clinit();
+    this = jnew(jcid_AdvertisementData, jsize_AdvertisementData);
+    AdvertisementData__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jstr jls_5ffb6e8d48a9dbc6 65 68 86 69 82 84 73 83 69 77 69 78 84 95 68 69 83 67 82 73 80 84 73 79 78
+! jstr jls_9bd609ede07ebb94 65 68 86 69 82 84 73 83 69 77 69 78 84 95 78 65 77 69
+! jcall AdvertisementData__clinit 0
+! jcall AdvertisementData__initFields 1
+! jcall AdvertisementData__init_0 1
+! jcall AdvertisementData__new_0 0
+! jcall AdvertisementData__sget_instance 0
+! jcall AdvertisementData__uset_DESCRIPTION 2
+! jcall AdvertisementData__uset_NAME 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

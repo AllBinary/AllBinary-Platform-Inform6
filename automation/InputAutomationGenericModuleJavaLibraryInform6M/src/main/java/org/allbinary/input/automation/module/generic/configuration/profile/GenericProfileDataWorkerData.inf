@@ -1,0 +1,64 @@
+! jpackage org.allbinary.input.automation.module.generic.configuration.profile
+! jclass GenericProfileDataWorkerData extends Object
+Global GenericProfileDataWorkerData__sinit = 0;
+Global GenericProfileDataWorkerData__sv_NAME = 0;
+! jfn GenericProfileDataWorkerData__sget_NAME 0
+[ GenericProfileDataWorkerData__sget_NAME;
+    GenericProfileDataWorkerData__clinit();
+    return GenericProfileDataWorkerData__sv_NAME;
+    return 0;
+];
+! jfn GenericProfileDataWorkerData__sset_NAME 1
+[ GenericProfileDataWorkerData__sset_NAME v;
+    GenericProfileDataWorkerData__clinit();
+    GenericProfileDataWorkerData__sv_NAME = v;
+    return v;
+    return 0;
+];
+! jfn GenericProfileDataWorkerData__clinit 0
+[ GenericProfileDataWorkerData__clinit;
+    if ((GenericProfileDataWorkerData__sinit ~= 0)) {
+        return 0;
+    }
+    GenericProfileDataWorkerData__sinit = 1;
+    Object__clinit();
+    GenericProfileDataWorkerData__sv_NAME = jr_str(jr_lit(jls_b89832b0fdb2e7aa));
+    return 0;
+    return 0;
+];
+! jfn GenericProfileDataWorkerData__initFields 1
+[ GenericProfileDataWorkerData__initFields this;
+    return 0;
+    return 0;
+];
+! jfn GenericProfileDataWorkerData__init_0 1
+[ GenericProfileDataWorkerData__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GenericProfileDataWorkerData__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn GenericProfileDataWorkerData__new_0 0
+[ GenericProfileDataWorkerData__new_0 this;
+    GenericProfileDataWorkerData__clinit();
+    this = jnew(jcid_GenericProfileDataWorkerData, jsize_GenericProfileDataWorkerData);
+    GenericProfileDataWorkerData__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jstr jls_b89832b0fdb2e7aa 71 69 78 69 82 73 67 95 80 82 79 70 73 76 69 95 68 65 84 65 95 87 79 82 75 69 82 95 78 65 77 69
+! jcall GenericProfileDataWorkerData__clinit 0
+! jcall GenericProfileDataWorkerData__initFields 1
+! jcall GenericProfileDataWorkerData__init_0 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

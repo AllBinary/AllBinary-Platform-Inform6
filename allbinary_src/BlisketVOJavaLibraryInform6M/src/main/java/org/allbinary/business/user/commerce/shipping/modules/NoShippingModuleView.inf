@@ -1,0 +1,146 @@
+! jpackage org.allbinary.business.user.commerce.shipping.modules
+! jclass NoShippingModuleView extends NoShippingModule implements DomNodeInterface
+! jfield NoShippingModuleView logUtil
+Global NoShippingModuleView__sinit = 0;
+! jfn NoShippingModuleView__clinit 0
+[ NoShippingModuleView__clinit;
+    if ((NoShippingModuleView__sinit ~= 0)) {
+        return 0;
+    }
+    NoShippingModuleView__sinit = 1;
+    NoShippingModule__clinit();
+    return 0;
+    return 0;
+];
+! jfn NoShippingModuleView__initFields 1
+[ NoShippingModuleView__initFields this;
+    NoShippingModuleView__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn NoShippingModuleView__init_0 1
+[ NoShippingModuleView__init_0 this;
+    NoShippingModule__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    NoShippingModuleView__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn NoShippingModuleView__new_0 0
+[ NoShippingModuleView__new_0 this;
+    NoShippingModuleView__clinit();
+    this = jnew(jcid_NoShippingModuleView, jsize_NoShippingModuleView);
+    NoShippingModuleView__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn NoShippingModuleView__m_isValid_0 1
+[ NoShippingModuleView__m_isValid_0 this;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn NoShippingModuleView__m_toValidationInfoDoc_0 1
+[ NoShippingModuleView__m_toValidationInfoDoc_0 this;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn NoShippingModuleView__m_toValidationInfoNode_1__pO 2
+[ NoShippingModuleView__m_toValidationInfoNode_1__pO this p_document l_document;
+    l_document = p_document;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn NoShippingModuleView__m_toXmlDoc_0 1
+[ NoShippingModuleView__m_toXmlDoc_0 this;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn NoShippingModuleView__m_toXmlNode_1__pO 2
+[ NoShippingModuleView__m_toXmlNode_1__pO this p_document l_document l_shippingMethodNode l_e;
+    l_document = p_document;
+    while (1) {
+        l_shippingMethodNode = jm_createElement_1__hS(l_document, ShippingMethodData__sget_NAME());
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_appendChild_1__hU(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, ShippingMethodData__sget_NAME(), jm_getName_0(this)));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_appendChild_1__hU(l_shippingMethodNode, ModDomHelper__s_createNameValueNodes_3__hOSU(l_document, ShippingMethodData__sget_DESCRIPTION(), jm_getDescription_0(this)));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        return l_shippingMethodNode;
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(NoShippingModuleView__uget_logUtil(this), jgetf_EXCEPTION(NoShippingModuleView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_9bed7bde36131d90)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return 0;
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn NoShippingModuleView__m_validationInfo_0 1
+[ NoShippingModuleView__m_validationInfo_0 this;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn NoShippingModuleView__m_view_0 1
+[ NoShippingModuleView__m_view_0 this;
+    return 0;
+    return 0;
+    return 0;
+];
+! jstr jls_9bed7bde36131d90 116 111 88 109 108 78 111 100 101
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall ModDomHelper__s_createNameValueNodes_3__hOSS 3
+! jcall ModDomHelper__s_createNameValueNodes_3__hOSU 3
+! jcall NoShippingModuleView__clinit 0
+! jcall NoShippingModuleView__initFields 1
+! jcall NoShippingModuleView__init_0 1
+! jcall NoShippingModuleView__uget_commonStrings 1
+! jcall NoShippingModuleView__uget_logUtil 1
+! jcall NoShippingModuleView__uset_logUtil 2
+! jcall NoShippingModule__clinit 0
+! jcall NoShippingModule__init_0 1
+! jcall ShippingMethodData__sget_DESCRIPTION 0
+! jcall ShippingMethodData__sget_NAME 0
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_SQLLOGGING 1
+! jcall jm_appendChild_1__hU 2
+! jcall jm_contains_1__hU 2
+! jcall jm_createElement_1__hS 2
+! jcall jm_getDescription_0 1
+! jcall jm_getName_0 1
+! jcall jm_put_4__hSOSU 5
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_lit 1
+! jcall jr_str 1
+

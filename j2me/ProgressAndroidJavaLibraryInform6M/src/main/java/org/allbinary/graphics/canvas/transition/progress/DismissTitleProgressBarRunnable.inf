@@ -1,0 +1,101 @@
+! jpackage org.allbinary.graphics.canvas.transition.progress
+! jclass DismissTitleProgressBarRunnable extends ProgressRunnable
+! jfield DismissTitleProgressBarRunnable logUtil ZOOM_OUT_AND_IN
+Global DismissTitleProgressBarRunnable__sinit = 0;
+! jfn DismissTitleProgressBarRunnable__clinit 0
+[ DismissTitleProgressBarRunnable__clinit;
+    if ((DismissTitleProgressBarRunnable__sinit ~= 0)) {
+        return 0;
+    }
+    DismissTitleProgressBarRunnable__sinit = 1;
+    ProgressRunnable__clinit();
+    return 0;
+    return 0;
+];
+! jfn DismissTitleProgressBarRunnable__initFields 1
+[ DismissTitleProgressBarRunnable__initFields this;
+    DismissTitleProgressBarRunnable__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    DismissTitleProgressBarRunnable__uset_ZOOM_OUT_AND_IN(this, jr_ai2(jr_newArray(2), 0, jgetf_ZOOM_OUT(TransistionTypes__s_getInstance_0()), jgetf_ZOOM_IN(TransistionTypes__s_getInstance_0())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn DismissTitleProgressBarRunnable__init_2 3
+[ DismissTitleProgressBarRunnable__init_2 this p_midletActivity p_progressCanvas l_midletActivity l_progressCanvas;
+    l_midletActivity = p_midletActivity;
+    l_progressCanvas = p_progressCanvas;
+    ProgressRunnable__init_2(this, l_midletActivity, l_progressCanvas);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    DismissTitleProgressBarRunnable__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn DismissTitleProgressBarRunnable__new_2 2
+[ DismissTitleProgressBarRunnable__new_2 p_midletActivity p_progressCanvas this;
+    DismissTitleProgressBarRunnable__clinit();
+    this = jnew(jcid_DismissTitleProgressBarRunnable, jsize_DismissTitleProgressBarRunnable);
+    DismissTitleProgressBarRunnable__init_2(this, p_midletActivity, p_progressCanvas);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn DismissTitleProgressBarRunnable__m_run_0 1
+[ DismissTitleProgressBarRunnable__m_run_0 this l_e l_commonStrings;
+    while (1) {
+        jm_onDismissProgress_1__hA(DismissTitleProgressBarRunnable__uget_midletActivity(this), DismissTitleProgressBarRunnable__uget_ZOOM_OUT_AND_IN(this));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        l_commonStrings = CommonStrings__s_getInstance_0();
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_put_4__hSOSU(DismissTitleProgressBarRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall CommonStrings__s_getInstance_0 0
+! jcall DismissTitleProgressBarRunnable__clinit 0
+! jcall DismissTitleProgressBarRunnable__initFields 1
+! jcall DismissTitleProgressBarRunnable__init_2 3
+! jcall DismissTitleProgressBarRunnable__uget_ZOOM_OUT_AND_IN 1
+! jcall DismissTitleProgressBarRunnable__uget_logUtil 1
+! jcall DismissTitleProgressBarRunnable__uget_midletActivity 1
+! jcall DismissTitleProgressBarRunnable__uset_ZOOM_OUT_AND_IN 2
+! jcall DismissTitleProgressBarRunnable__uset_logUtil 2
+! jcall LogUtil__s_getInstance_0 0
+! jcall ProgressRunnable__clinit 0
+! jcall ProgressRunnable__init_2 3
+! jcall TransistionTypes__s_getInstance_0 0
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_RUN 1
+! jcall jgetf_ZOOM_IN 1
+! jcall jgetf_ZOOM_OUT 1
+! jcall jm_onDismissProgress_1__hA 2
+! jcall jm_put_4__hSOSU 5
+! jcall jnew 2
+! jcall jr_ai2 4
+! jcall jr_catch 1
+! jcall jr_newArray 1
+

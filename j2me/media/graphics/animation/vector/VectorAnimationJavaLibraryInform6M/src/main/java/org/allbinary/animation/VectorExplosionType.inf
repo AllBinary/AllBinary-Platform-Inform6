@@ -1,0 +1,45 @@
+! jpackage org.allbinary.animation
+! jclass VectorExplosionType extends Object
+Global VectorExplosionType__sinit = 0;
+! jfn VectorExplosionType__clinit 0
+[ VectorExplosionType__clinit;
+    if ((VectorExplosionType__sinit ~= 0)) {
+        return 0;
+    }
+    VectorExplosionType__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn VectorExplosionType__initFields 1
+[ VectorExplosionType__initFields this;
+    return 0;
+    return 0;
+];
+! jfn VectorExplosionType__init_0 1
+[ VectorExplosionType__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return VectorExplosionType__initFields(this);
+    return 0;
+];
+! jfn VectorExplosionType__new_0 0
+[ VectorExplosionType__new_0 this;
+    VectorExplosionType__clinit();
+    this = jnew(jcid_VectorExplosionType, jsize_VectorExplosionType);
+    VectorExplosionType__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall VectorExplosionType__clinit 0
+! jcall VectorExplosionType__initFields 1
+! jcall VectorExplosionType__init_0 1
+! jcall jnew 2
+

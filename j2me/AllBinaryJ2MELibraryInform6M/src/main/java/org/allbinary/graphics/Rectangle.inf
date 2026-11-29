@@ -1,0 +1,184 @@
+! jpackage org.allbinary.graphics
+! jclass Rectangle extends Object
+! jfield Rectangle point width height
+Global Rectangle__sinit = 0;
+! jfn Rectangle__clinit 0
+[ Rectangle__clinit;
+    if ((Rectangle__sinit ~= 0)) {
+        return 0;
+    }
+    Rectangle__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn Rectangle__initFields 1
+[ Rectangle__initFields this;
+    return 0;
+    return 0;
+];
+! jfn Rectangle__init_3 4
+[ Rectangle__init_3 this p_point p_width p_height l_point l_width l_height;
+    l_point = p_point;
+    l_width = p_width;
+    l_height = p_height;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    Rectangle__initFields(this);
+    Rectangle__uset_point(this, l_point);
+    Rectangle__uset_width(this, l_width);
+    Rectangle__uset_height(this, l_height);
+    return 0;
+    return 0;
+];
+! jfn Rectangle__new_3 3
+[ Rectangle__new_3 p_point p_width p_height this;
+    Rectangle__clinit();
+    this = jnew(jcid_Rectangle, jsize_Rectangle);
+    Rectangle__init_3(this, p_point, p_width, p_height);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn Rectangle__m_getPoint_0 1
+[ Rectangle__m_getPoint_0 this;
+    return Rectangle__uget_point(this);
+    return 0;
+    return 0;
+];
+! jfn Rectangle__m_setPoint_1__pO 2
+[ Rectangle__m_setPoint_1__pO this p_point l_point;
+    l_point = p_point;
+    Rectangle__uset_point(this, l_point);
+    return 0;
+    return 0;
+];
+! jfn Rectangle__m_getMaxX_0 1
+[ Rectangle__m_getMaxX_0 this;
+    return (jm_getX_0(Rectangle__uget_point(this)) + Rectangle__uget_width(this));
+    return 0;
+    return 0;
+];
+! jfn Rectangle__m_getMaxY_0 1
+[ Rectangle__m_getMaxY_0 this;
+    return (jm_getY_0(Rectangle__uget_point(this)) + Rectangle__uget_height(this));
+    return 0;
+    return 0;
+];
+! jfn Rectangle__m_getWidth_0 1
+[ Rectangle__m_getWidth_0 this;
+    return Rectangle__uget_width(this);
+    return 0;
+    return 0;
+];
+! jfn Rectangle__m_setWidth_1__pI 2
+[ Rectangle__m_setWidth_1__pI this p_width l_width;
+    l_width = p_width;
+    Rectangle__uset_width(this, l_width);
+    return 0;
+    return 0;
+];
+! jfn Rectangle__m_getHeight_0 1
+[ Rectangle__m_getHeight_0 this;
+    return Rectangle__uget_height(this);
+    return 0;
+    return 0;
+];
+! jfn Rectangle__m_setHeight_1__pI 2
+[ Rectangle__m_setHeight_1__pI this p_height l_height;
+    l_height = p_height;
+    Rectangle__uset_height(this, l_height);
+    return 0;
+    return 0;
+];
+! jfn Rectangle__m_toString_0 1
+[ Rectangle__m_toString_0 this l_stringBuffer;
+    l_stringBuffer = StringMaker__new_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_toString_0(jm_getPoint_0(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_WIDTH_LABEL(CommonLabels__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jm_getWidth_0(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_HEIGHT_LABEL(CommonLabels__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jm_getHeight_0(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_904008a1fdad4363)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jm_getMaxX_0(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_87c253b91e692cbf)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jm_getMaxY_0(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0;
+    return 0;
+];
+! jstr jls_87c253b91e692cbf 32 77 97 120 89 58 32
+! jstr jls_904008a1fdad4363 32 77 97 120 88 58 32
+! jcall CommonLabels__s_getInstance_0 0
+! jcall CommonSeps__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall Rectangle__clinit 0
+! jcall Rectangle__initFields 1
+! jcall Rectangle__init_3 4
+! jcall Rectangle__uget_height 1
+! jcall Rectangle__uget_point 1
+! jcall Rectangle__uget_width 1
+! jcall Rectangle__uset_height 2
+! jcall Rectangle__uset_point 2
+! jcall Rectangle__uset_width 2
+! jcall StringMaker__new_0 0
+! jcall jgetf_HEIGHT_LABEL 1
+! jcall jgetf_SPACE 1
+! jcall jgetf_WIDTH_LABEL 1
+! jcall jm_append_1__hS 2
+! jcall jm_appendint_1__hI 2
+! jcall jm_getHeight_0 1
+! jcall jm_getMaxX_0 1
+! jcall jm_getMaxY_0 1
+! jcall jm_getPoint_0 1
+! jcall jm_getWidth_0 1
+! jcall jm_getX_0 1
+! jcall jm_getY_0 1
+! jcall jm_toString_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

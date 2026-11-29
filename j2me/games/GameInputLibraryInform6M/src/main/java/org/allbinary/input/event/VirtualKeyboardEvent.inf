@@ -1,0 +1,47 @@
+! jpackage org.allbinary.input.event
+! jclass VirtualKeyboardEvent extends AllBinaryEventObject
+Global VirtualKeyboardEvent__sinit = 0;
+! jfn VirtualKeyboardEvent__clinit 0
+[ VirtualKeyboardEvent__clinit;
+    if ((VirtualKeyboardEvent__sinit ~= 0)) {
+        return 0;
+    }
+    VirtualKeyboardEvent__sinit = 1;
+    AllBinaryEventObject__clinit();
+    return 0;
+    return 0;
+];
+! jfn VirtualKeyboardEvent__initFields 1
+[ VirtualKeyboardEvent__initFields this;
+    return 0;
+    return 0;
+];
+! jfn VirtualKeyboardEvent__init_1 2
+[ VirtualKeyboardEvent__init_1 this p_anyType l_anyType;
+    l_anyType = p_anyType;
+    AllBinaryEventObject__init_1(this, l_anyType);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    VirtualKeyboardEvent__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn VirtualKeyboardEvent__new_1 1
+[ VirtualKeyboardEvent__new_1 p_anyType this;
+    VirtualKeyboardEvent__clinit();
+    this = jnew(jcid_VirtualKeyboardEvent, jsize_VirtualKeyboardEvent);
+    VirtualKeyboardEvent__init_1(this, p_anyType);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall AllBinaryEventObject__clinit 0
+! jcall AllBinaryEventObject__init_1 2
+! jcall VirtualKeyboardEvent__clinit 0
+! jcall VirtualKeyboardEvent__initFields 1
+! jcall VirtualKeyboardEvent__init_1 2
+! jcall jnew 2
+

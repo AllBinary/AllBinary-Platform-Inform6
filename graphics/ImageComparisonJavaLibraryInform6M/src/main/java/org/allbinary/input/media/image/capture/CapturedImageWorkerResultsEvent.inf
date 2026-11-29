@@ -1,0 +1,79 @@
+! jpackage org.allbinary.input.media.image.capture
+! jclass CapturedImageWorkerResultsEvent extends AllBinaryEventObject
+! jfield CapturedImageWorkerResultsEvent frame bufferedImage
+Global CapturedImageWorkerResultsEvent__sinit = 0;
+! jfn CapturedImageWorkerResultsEvent__clinit 0
+[ CapturedImageWorkerResultsEvent__clinit;
+    if ((CapturedImageWorkerResultsEvent__sinit ~= 0)) {
+        return 0;
+    }
+    CapturedImageWorkerResultsEvent__sinit = 1;
+    AllBinaryEventObject__clinit();
+    return 0;
+    return 0;
+];
+! jfn CapturedImageWorkerResultsEvent__initFields 1
+[ CapturedImageWorkerResultsEvent__initFields this;
+    return 0;
+    return 0;
+];
+! jfn CapturedImageWorkerResultsEvent__init_3 4
+[ CapturedImageWorkerResultsEvent__init_3 this p_anyType p_frame p_bufferedImage l_anyType l_frame l_bufferedImage;
+    l_anyType = p_anyType;
+    l_frame = p_frame;
+    l_bufferedImage = p_bufferedImage;
+    AllBinaryEventObject__init_1(this, l_anyType);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CapturedImageWorkerResultsEvent__initFields(this);
+    CapturedImageWorkerResultsEvent__uset_frame(this, l_frame);
+    jm_setBufferedImage_1__hO(this, l_bufferedImage);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn CapturedImageWorkerResultsEvent__new_3 3
+[ CapturedImageWorkerResultsEvent__new_3 p_anyType p_frame p_bufferedImage this;
+    CapturedImageWorkerResultsEvent__clinit();
+    this = jnew(jcid_CapturedImageWorkerResultsEvent, jsize_CapturedImageWorkerResultsEvent);
+    CapturedImageWorkerResultsEvent__init_3(this, p_anyType, p_frame, p_bufferedImage);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn CapturedImageWorkerResultsEvent__m_getBufferedImage_0 1
+[ CapturedImageWorkerResultsEvent__m_getBufferedImage_0 this;
+    return CapturedImageWorkerResultsEvent__uget_bufferedImage(this);
+    return 0;
+    return 0;
+];
+! jfn CapturedImageWorkerResultsEvent__m_setBufferedImage_1__pO 2
+[ CapturedImageWorkerResultsEvent__m_setBufferedImage_1__pO this p_bufferedImage l_bufferedImage;
+    l_bufferedImage = p_bufferedImage;
+    CapturedImageWorkerResultsEvent__uset_bufferedImage(this, l_bufferedImage);
+    return 0;
+    return 0;
+];
+! jfn CapturedImageWorkerResultsEvent__m_getFrame_0 1
+[ CapturedImageWorkerResultsEvent__m_getFrame_0 this;
+    return CapturedImageWorkerResultsEvent__uget_frame(this);
+    return 0;
+    return 0;
+];
+! jcall AllBinaryEventObject__clinit 0
+! jcall AllBinaryEventObject__init_1 2
+! jcall CapturedImageWorkerResultsEvent__clinit 0
+! jcall CapturedImageWorkerResultsEvent__initFields 1
+! jcall CapturedImageWorkerResultsEvent__init_3 4
+! jcall CapturedImageWorkerResultsEvent__uget_bufferedImage 1
+! jcall CapturedImageWorkerResultsEvent__uget_frame 1
+! jcall CapturedImageWorkerResultsEvent__uset_bufferedImage 2
+! jcall CapturedImageWorkerResultsEvent__uset_frame 2
+! jcall jm_setBufferedImage_1__hO 2
+! jcall jnew 2
+

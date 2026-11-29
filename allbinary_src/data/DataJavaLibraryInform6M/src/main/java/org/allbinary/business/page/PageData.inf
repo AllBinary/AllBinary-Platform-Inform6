@@ -1,0 +1,79 @@
+! jpackage org.allbinary.business.page
+! jclass PageData extends Object
+! jfield PageData NAME
+Global PageData__sinit = 0;
+Global PageData__sv_instance = 0;
+! jfn PageData__sget_instance 0
+[ PageData__sget_instance;
+    PageData__clinit();
+    return PageData__sv_instance;
+    return 0;
+];
+! jfn PageData__sset_instance 1
+[ PageData__sset_instance v;
+    PageData__clinit();
+    PageData__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn PageData__clinit 0
+[ PageData__clinit;
+    if ((PageData__sinit ~= 0)) {
+        return 0;
+    }
+    PageData__sinit = 1;
+    Object__clinit();
+    PageData__sv_instance = PageData__new_0();
+    return 0;
+    return 0;
+];
+! jfn PageData__initFields 1
+[ PageData__initFields this;
+    PageData__uset_NAME(this, jr_str(jr_lit(jls_9520848e1ea1a4dc)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn PageData__s_getInstance_0 0
+[ PageData__s_getInstance_0;
+    PageData__clinit();
+    return PageData__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn PageData__init_0 1
+[ PageData__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PageData__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn PageData__new_0 0
+[ PageData__new_0 this;
+    PageData__clinit();
+    this = jnew(jcid_PageData, jsize_PageData);
+    PageData__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jstr jls_9520848e1ea1a4dc 80 65 71 69 95 78 65 77 69
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall PageData__clinit 0
+! jcall PageData__initFields 1
+! jcall PageData__init_0 1
+! jcall PageData__new_0 0
+! jcall PageData__sget_instance 0
+! jcall PageData__uset_NAME 2
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

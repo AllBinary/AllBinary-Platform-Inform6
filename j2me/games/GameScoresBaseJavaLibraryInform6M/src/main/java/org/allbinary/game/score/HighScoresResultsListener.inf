@@ -1,0 +1,14 @@
+! jpackage org.allbinary.game.score
+! jinterface HighScoresResultsListener
+! jabstract HighScoresResultsListener setHighScoresArray_1
+Global HighScoresResultsListener__sinit = 0;
+! jfn HighScoresResultsListener__clinit 0
+[ HighScoresResultsListener__clinit;
+    if ((HighScoresResultsListener__sinit ~= 0)) {
+        return 0;
+    }
+    HighScoresResultsListener__sinit = 1;
+    return 0;
+    return 0;
+];
+

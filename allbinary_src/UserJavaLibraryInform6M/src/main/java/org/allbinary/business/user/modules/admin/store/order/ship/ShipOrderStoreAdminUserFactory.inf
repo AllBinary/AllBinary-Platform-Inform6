@@ -1,0 +1,61 @@
+! jpackage org.allbinary.business.user.modules.admin.store.order.ship
+! jclass ShipOrderStoreAdminUserFactory extends Object implements UserFactoryInterface
+Global ShipOrderStoreAdminUserFactory__sinit = 0;
+! jfn ShipOrderStoreAdminUserFactory__clinit 0
+[ ShipOrderStoreAdminUserFactory__clinit;
+    if ((ShipOrderStoreAdminUserFactory__sinit ~= 0)) {
+        return 0;
+    }
+    ShipOrderStoreAdminUserFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn ShipOrderStoreAdminUserFactory__initFields 1
+[ ShipOrderStoreAdminUserFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ShipOrderStoreAdminUserFactory__init_0 1
+[ ShipOrderStoreAdminUserFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ShipOrderStoreAdminUserFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn ShipOrderStoreAdminUserFactory__new_0 0
+[ ShipOrderStoreAdminUserFactory__new_0 this;
+    ShipOrderStoreAdminUserFactory__clinit();
+    this = jnew(jcid_ShipOrderStoreAdminUserFactory, jsize_ShipOrderStoreAdminUserFactory);
+    ShipOrderStoreAdminUserFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ShipOrderStoreAdminUserFactory__m_getInstance_0 1
+[ ShipOrderStoreAdminUserFactory__m_getInstance_0 this;
+    return ShipOrderStoreAdminUser__new_0();
+    return 0;
+    return 0;
+];
+! jfn ShipOrderStoreAdminUserFactory__m_getInstance_1__pO 2
+[ ShipOrderStoreAdminUserFactory__m_getInstance_1__pO this p_hashMap l_hashMap;
+    l_hashMap = p_hashMap;
+    return ShipOrderStoreAdminUser__new_1(l_hashMap);
+    return 0;
+    return 0;
+];
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall ShipOrderStoreAdminUserFactory__clinit 0
+! jcall ShipOrderStoreAdminUserFactory__initFields 1
+! jcall ShipOrderStoreAdminUserFactory__init_0 1
+! jcall ShipOrderStoreAdminUser__new_0 0
+! jcall ShipOrderStoreAdminUser__new_1 1
+! jcall jnew 2
+

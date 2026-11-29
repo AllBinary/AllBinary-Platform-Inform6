@@ -1,0 +1,89 @@
+! jpackage org.allbinary.emulator
+! jclass InitEmulatorFactory extends Object
+! jfield InitEmulatorFactory initEmulator
+Global InitEmulatorFactory__sinit = 0;
+Global InitEmulatorFactory__sv_instance = 0;
+! jfn InitEmulatorFactory__sget_instance 0
+[ InitEmulatorFactory__sget_instance;
+    InitEmulatorFactory__clinit();
+    return InitEmulatorFactory__sv_instance;
+    return 0;
+];
+! jfn InitEmulatorFactory__sset_instance 1
+[ InitEmulatorFactory__sset_instance v;
+    InitEmulatorFactory__clinit();
+    InitEmulatorFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn InitEmulatorFactory__clinit 0
+[ InitEmulatorFactory__clinit;
+    if ((InitEmulatorFactory__sinit ~= 0)) {
+        return 0;
+    }
+    InitEmulatorFactory__sinit = 1;
+    Object__clinit();
+    InitEmulatorFactory__sv_instance = InitEmulatorFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn InitEmulatorFactory__initFields 1
+[ InitEmulatorFactory__initFields this;
+    InitEmulatorFactory__uset_initEmulator(this, 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn InitEmulatorFactory__init_0 1
+[ InitEmulatorFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return InitEmulatorFactory__initFields(this);
+    return 0;
+];
+! jfn InitEmulatorFactory__new_0 0
+[ InitEmulatorFactory__new_0 this;
+    InitEmulatorFactory__clinit();
+    this = jnew(jcid_InitEmulatorFactory, jsize_InitEmulatorFactory);
+    InitEmulatorFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn InitEmulatorFactory__s_getInstance_0 0
+[ InitEmulatorFactory__s_getInstance_0;
+    InitEmulatorFactory__clinit();
+    return InitEmulatorFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn InitEmulatorFactory__m_setInitEmulator_1__pZ 2
+[ InitEmulatorFactory__m_setInitEmulator_1__pZ this p_initEmulator l_initEmulator;
+    l_initEmulator = p_initEmulator;
+    InitEmulatorFactory__uset_initEmulator(this, l_initEmulator);
+    return 0;
+    return 0;
+];
+! jfn InitEmulatorFactory__m_isInitEmulator_0 1
+[ InitEmulatorFactory__m_isInitEmulator_0 this;
+    return InitEmulatorFactory__uget_initEmulator(this);
+    return 0;
+    return 0;
+];
+! jcall InitEmulatorFactory__clinit 0
+! jcall InitEmulatorFactory__initFields 1
+! jcall InitEmulatorFactory__init_0 1
+! jcall InitEmulatorFactory__new_0 0
+! jcall InitEmulatorFactory__sget_instance 0
+! jcall InitEmulatorFactory__uget_initEmulator 1
+! jcall InitEmulatorFactory__uset_initEmulator 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

@@ -1,0 +1,49 @@
+! jpackage org.allbinary.animation.image
+! jclass ImageArraySingletonAnimationInterfaceFactory extends SingletonAnimationInterfaceFactory
+Global ImageArraySingletonAnimationInterfaceFactory__sinit = 0;
+! jfn ImageArraySingletonAnimationInterfaceFactory__clinit 0
+[ ImageArraySingletonAnimationInterfaceFactory__clinit;
+    if ((ImageArraySingletonAnimationInterfaceFactory__sinit ~= 0)) {
+        return 0;
+    }
+    ImageArraySingletonAnimationInterfaceFactory__sinit = 1;
+    SingletonAnimationInterfaceFactory__clinit();
+    return 0;
+    return 0;
+];
+! jfn ImageArraySingletonAnimationInterfaceFactory__initFields 1
+[ ImageArraySingletonAnimationInterfaceFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ImageArraySingletonAnimationInterfaceFactory__init_1 2
+[ ImageArraySingletonAnimationInterfaceFactory__init_1 this p_imageArray l_imageArray;
+    l_imageArray = p_imageArray;
+    SingletonAnimationInterfaceFactory__init_1(this, ImageArrayAnimation__new_2(l_imageArray, AnimationBehavior__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ImageArraySingletonAnimationInterfaceFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn ImageArraySingletonAnimationInterfaceFactory__new_1 1
+[ ImageArraySingletonAnimationInterfaceFactory__new_1 p_imageArray this;
+    ImageArraySingletonAnimationInterfaceFactory__clinit();
+    this = jnew(jcid_ImageArraySingletonAnimationInterfaceFactory, jsize_ImageArraySingletonAnimationInterfaceFactory);
+    ImageArraySingletonAnimationInterfaceFactory__init_1(this, p_imageArray);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall AnimationBehavior__s_getInstance_0 0
+! jcall ImageArrayAnimation__new_2 2
+! jcall ImageArraySingletonAnimationInterfaceFactory__clinit 0
+! jcall ImageArraySingletonAnimationInterfaceFactory__initFields 1
+! jcall ImageArraySingletonAnimationInterfaceFactory__init_1 2
+! jcall SingletonAnimationInterfaceFactory__clinit 0
+! jcall SingletonAnimationInterfaceFactory__init_1 2
+! jcall jnew 2
+

@@ -1,0 +1,112 @@
+! jpackage org.allbinary.android.input.motion
+! jclass AnalogControllerConfigurationFactory extends Object
+! jfield AnalogControllerConfigurationFactory SCALE_FACTOR SCALE_VALUE available analogControllerConfigurationEvent
+Global AnalogControllerConfigurationFactory__sinit = 0;
+Global AnalogControllerConfigurationFactory__sv_instance = 0;
+! jfn AnalogControllerConfigurationFactory__sget_instance 0
+[ AnalogControllerConfigurationFactory__sget_instance;
+    AnalogControllerConfigurationFactory__clinit();
+    return AnalogControllerConfigurationFactory__sv_instance;
+    return 0;
+];
+! jfn AnalogControllerConfigurationFactory__sset_instance 1
+[ AnalogControllerConfigurationFactory__sset_instance v;
+    AnalogControllerConfigurationFactory__clinit();
+    AnalogControllerConfigurationFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn AnalogControllerConfigurationFactory__clinit 0
+[ AnalogControllerConfigurationFactory__clinit;
+    if ((AnalogControllerConfigurationFactory__sinit ~= 0)) {
+        return 0;
+    }
+    AnalogControllerConfigurationFactory__sinit = 1;
+    Object__clinit();
+    AnalogControllerConfigurationFactory__sv_instance = AnalogControllerConfigurationFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn AnalogControllerConfigurationFactory__initFields 1
+[ AnalogControllerConfigurationFactory__initFields this;
+    AnalogControllerConfigurationFactory__uset_SCALE_FACTOR(this, jgetf_DEFAULT_SCALE_FACTOR(ScaleFactorFactory__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AnalogControllerConfigurationFactory__uset_SCALE_VALUE(this, jgetf_DEFAULT_SCALE_VALUE(ScaleFactorFactory__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AnalogControllerConfigurationFactory__uset_analogControllerConfigurationEvent(this, AnalogControllerConfigurationEvent__new_1(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AnalogControllerConfigurationFactory__s_getInstance_0 0
+[ AnalogControllerConfigurationFactory__s_getInstance_0;
+    AnalogControllerConfigurationFactory__clinit();
+    return AnalogControllerConfigurationFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn AnalogControllerConfigurationFactory__init_0 1
+[ AnalogControllerConfigurationFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AnalogControllerConfigurationFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn AnalogControllerConfigurationFactory__new_0 0
+[ AnalogControllerConfigurationFactory__new_0 this;
+    AnalogControllerConfigurationFactory__clinit();
+    this = jnew(jcid_AnalogControllerConfigurationFactory, jsize_AnalogControllerConfigurationFactory);
+    AnalogControllerConfigurationFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AnalogControllerConfigurationFactory__m_isAvailable_0 1
+[ AnalogControllerConfigurationFactory__m_isAvailable_0 this;
+    return AnalogControllerConfigurationFactory__uget_available(this);
+    return 0;
+    return 0;
+];
+! jfn AnalogControllerConfigurationFactory__m_setAvailable_1__pZ 2
+[ AnalogControllerConfigurationFactory__m_setAvailable_1__pZ this p_available l_available;
+    l_available = p_available;
+    AnalogControllerConfigurationFactory__uset_available(this, l_available);
+    jm_fireEvent_1__hO(AnalogControllerConfigurationEventHandler__s_getInstance_0(), AnalogControllerConfigurationFactory__uget_analogControllerConfigurationEvent(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall AnalogControllerConfigurationEventHandler__s_getInstance_0 0
+! jcall AnalogControllerConfigurationEvent__new_1 1
+! jcall AnalogControllerConfigurationFactory__clinit 0
+! jcall AnalogControllerConfigurationFactory__initFields 1
+! jcall AnalogControllerConfigurationFactory__init_0 1
+! jcall AnalogControllerConfigurationFactory__new_0 0
+! jcall AnalogControllerConfigurationFactory__sget_instance 0
+! jcall AnalogControllerConfigurationFactory__uget_analogControllerConfigurationEvent 1
+! jcall AnalogControllerConfigurationFactory__uget_available 1
+! jcall AnalogControllerConfigurationFactory__uset_SCALE_FACTOR 2
+! jcall AnalogControllerConfigurationFactory__uset_SCALE_VALUE 2
+! jcall AnalogControllerConfigurationFactory__uset_analogControllerConfigurationEvent 2
+! jcall AnalogControllerConfigurationFactory__uset_available 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall ScaleFactorFactory__s_getInstance_0 0
+! jcall jgetf_DEFAULT_SCALE_FACTOR 1
+! jcall jgetf_DEFAULT_SCALE_VALUE 1
+! jcall jm_fireEvent_1__hO 2
+! jcall jnew 2
+

@@ -1,0 +1,68 @@
+! jpackage org.allbinary.graphics.form
+! jclass FormPaintable extends Paintable
+! jfield FormPaintable form
+Global FormPaintable__sinit = 0;
+! jfn FormPaintable__clinit 0
+[ FormPaintable__clinit;
+    if ((FormPaintable__sinit ~= 0)) {
+        return 0;
+    }
+    FormPaintable__sinit = 1;
+    Paintable__clinit();
+    return 0;
+    return 0;
+];
+! jfn FormPaintable__initFields 1
+[ FormPaintable__initFields this;
+    return 0;
+    return 0;
+];
+! jfn FormPaintable__init_1 2
+[ FormPaintable__init_1 this p_form l_form;
+    l_form = p_form;
+    Paintable__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    FormPaintable__initFields(this);
+    FormPaintable__uset_form(this, l_form);
+    return 0;
+    return 0;
+];
+! jfn FormPaintable__new_1 1
+[ FormPaintable__new_1 p_form this;
+    FormPaintable__clinit();
+    this = jnew(jcid_FormPaintable, jsize_FormPaintable);
+    FormPaintable__init_1(this, p_form);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn FormPaintable__m_paint_1__pO 2
+[ FormPaintable__m_paint_1__pO this p_graphics l_graphics;
+    l_graphics = p_graphics;
+    jm_paint_1__hO(FormPaintable__uget_form(this), l_graphics);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn FormPaintable__m_getForm_0 1
+[ FormPaintable__m_getForm_0 this;
+    return FormPaintable__uget_form(this);
+    return 0;
+    return 0;
+];
+! jcall FormPaintable__clinit 0
+! jcall FormPaintable__initFields 1
+! jcall FormPaintable__init_1 2
+! jcall FormPaintable__uget_form 1
+! jcall FormPaintable__uset_form 2
+! jcall Paintable__clinit 0
+! jcall Paintable__init_0 1
+! jcall jm_paint_1__hO 2
+! jcall jnew 2
+

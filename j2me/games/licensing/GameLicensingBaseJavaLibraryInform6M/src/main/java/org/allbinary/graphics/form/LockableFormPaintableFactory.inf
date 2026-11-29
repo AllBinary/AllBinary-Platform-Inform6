@@ -1,0 +1,59 @@
+! jpackage org.allbinary.graphics.form
+! jclass LockableFormPaintableFactory extends ItemPaintableFactory
+! jfield LockableFormPaintableFactory lockedIndex
+Global LockableFormPaintableFactory__sinit = 0;
+! jfn LockableFormPaintableFactory__clinit 0
+[ LockableFormPaintableFactory__clinit;
+    if ((LockableFormPaintableFactory__sinit ~= 0)) {
+        return 0;
+    }
+    LockableFormPaintableFactory__sinit = 1;
+    ItemPaintableFactory__clinit();
+    return 0;
+    return 0;
+];
+! jfn LockableFormPaintableFactory__initFields 1
+[ LockableFormPaintableFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn LockableFormPaintableFactory__init_1 2
+[ LockableFormPaintableFactory__init_1 this p_lockedIndex l_lockedIndex;
+    l_lockedIndex = p_lockedIndex;
+    ItemPaintableFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    LockableFormPaintableFactory__initFields(this);
+    LockableFormPaintableFactory__uset_lockedIndex(this, l_lockedIndex);
+    return 0;
+    return 0;
+];
+! jfn LockableFormPaintableFactory__new_1 1
+[ LockableFormPaintableFactory__new_1 p_lockedIndex this;
+    LockableFormPaintableFactory__clinit();
+    this = jnew(jcid_LockableFormPaintableFactory, jsize_LockableFormPaintableFactory);
+    LockableFormPaintableFactory__init_1(this, p_lockedIndex);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn LockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO 2
+[ LockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO this p_paintableForm l_paintableForm;
+    l_paintableForm = p_paintableForm;
+    return LockablePaintable__new_1(LockableFormPaintableFactory__uget_lockedIndex(this));
+    return 0;
+    return 0;
+];
+! jcall ItemPaintableFactory__clinit 0
+! jcall ItemPaintableFactory__init_0 1
+! jcall LockableFormPaintableFactory__clinit 0
+! jcall LockableFormPaintableFactory__initFields 1
+! jcall LockableFormPaintableFactory__init_1 2
+! jcall LockableFormPaintableFactory__uget_lockedIndex 1
+! jcall LockableFormPaintableFactory__uset_lockedIndex 2
+! jcall LockablePaintable__new_1 1
+! jcall jnew 2
+

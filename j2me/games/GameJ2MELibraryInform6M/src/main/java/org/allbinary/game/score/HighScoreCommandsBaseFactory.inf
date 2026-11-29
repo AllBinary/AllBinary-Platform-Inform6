@@ -1,0 +1,115 @@
+! jpackage org.allbinary.game.score
+! jclass HighScoreCommandsBaseFactory extends Object
+! jfield HighScoreCommandsBaseFactory logUtil HIGH_SCORE_COMMANDS
+Global HighScoreCommandsBaseFactory__sinit = 0;
+! jfn HighScoreCommandsBaseFactory__clinit 0
+[ HighScoreCommandsBaseFactory__clinit;
+    if ((HighScoreCommandsBaseFactory__sinit ~= 0)) {
+        return 0;
+    }
+    HighScoreCommandsBaseFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn HighScoreCommandsBaseFactory__initFields 1
+[ HighScoreCommandsBaseFactory__initFields this;
+    HighScoreCommandsBaseFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn HighScoreCommandsBaseFactory__init_1 2
+[ HighScoreCommandsBaseFactory__init_1 this p_HIGH_SCORE_COMMANDS l_HIGH_SCORE_COMMANDS;
+    l_HIGH_SCORE_COMMANDS = p_HIGH_SCORE_COMMANDS;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    HighScoreCommandsBaseFactory__initFields(this);
+    HighScoreCommandsBaseFactory__uset_HIGH_SCORE_COMMANDS(this, l_HIGH_SCORE_COMMANDS);
+    return 0;
+    return 0;
+];
+! jfn HighScoreCommandsBaseFactory__new_1 1
+[ HighScoreCommandsBaseFactory__new_1 p_HIGH_SCORE_COMMANDS this;
+    HighScoreCommandsBaseFactory__clinit();
+    this = jnew(jcid_HighScoreCommandsBaseFactory, jsize_HighScoreCommandsBaseFactory);
+    HighScoreCommandsBaseFactory__init_1(this, p_HIGH_SCORE_COMMANDS);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO 2
+[ HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO this p_command l_command l_index jfirst_N69092;
+    l_command = p_command;
+    l_index = (jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this)) - 1);
+    jfirst_N69092 = 1;
+    while (1) {
+        if ((~~ jfirst_N69092)) {
+            l_index = (l_index - 1);
+        }
+        jfirst_N69092 = 0;
+        if ((~~ (l_index >= 0))) {
+            break;
+        }
+        if ((l_command == jr_aget(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this), l_index))) {
+            return 1;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn HighScoreCommandsBaseFactory__m_getIndex_1__pO 2
+[ HighScoreCommandsBaseFactory__m_getIndex_1__pO this p_command l_command l_index jfirst_N69295;
+    l_command = p_command;
+    l_index = (jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this)) - 1);
+    jfirst_N69295 = 1;
+    while (1) {
+        if ((~~ jfirst_N69295)) {
+            l_index = (l_index - 1);
+        }
+        jfirst_N69295 = 0;
+        if ((~~ (l_index >= 0))) {
+            break;
+        }
+        if ((l_command == jr_aget(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this), l_index))) {
+            return l_index;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jthrow(Exception__new_1(jr_str(jr_lit(jls_ac98f604232cdf93))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_ac98f604232cdf93 78 111 32 83 117 99 104 32 67 111 109 109 97 110 100
+! jcall Exception__new_1 1
+! jcall HighScoreCommandsBaseFactory__clinit 0
+! jcall HighScoreCommandsBaseFactory__initFields 1
+! jcall HighScoreCommandsBaseFactory__init_1 2
+! jcall HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS 1
+! jcall HighScoreCommandsBaseFactory__uset_HIGH_SCORE_COMMANDS 2
+! jcall HighScoreCommandsBaseFactory__uset_logUtil 2
+! jcall LogUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_alen 1
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jthrow 1
+

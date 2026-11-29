@@ -1,0 +1,61 @@
+! jpackage org.allbinary.game.layer.special
+! jclass SpecialAnalogUpGameInputProcessor extends SpecialGameInputProcessor
+Global SpecialAnalogUpGameInputProcessor__sinit = 0;
+! jfn SpecialAnalogUpGameInputProcessor__clinit 0
+[ SpecialAnalogUpGameInputProcessor__clinit;
+    if ((SpecialAnalogUpGameInputProcessor__sinit ~= 0)) {
+        return 0;
+    }
+    SpecialAnalogUpGameInputProcessor__sinit = 1;
+    SpecialGameInputProcessor__clinit();
+    return 0;
+    return 0;
+];
+! jfn SpecialAnalogUpGameInputProcessor__initFields 1
+[ SpecialAnalogUpGameInputProcessor__initFields this;
+    return 0;
+    return 0;
+];
+! jfn SpecialAnalogUpGameInputProcessor__init_1 2
+[ SpecialAnalogUpGameInputProcessor__init_1 this p_collidableDestroyableDamageableLayer l_collidableDestroyableDamageableLayer;
+    l_collidableDestroyableDamageableLayer = p_collidableDestroyableDamageableLayer;
+    SpecialGameInputProcessor__init_1(this, l_collidableDestroyableDamageableLayer);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    SpecialAnalogUpGameInputProcessor__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn SpecialAnalogUpGameInputProcessor__new_1 1
+[ SpecialAnalogUpGameInputProcessor__new_1 p_collidableDestroyableDamageableLayer this;
+    SpecialAnalogUpGameInputProcessor__clinit();
+    this = jnew(jcid_SpecialAnalogUpGameInputProcessor, jsize_SpecialAnalogUpGameInputProcessor);
+    SpecialAnalogUpGameInputProcessor__init_1(this, p_collidableDestroyableDamageableLayer);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn SpecialAnalogUpGameInputProcessor__m_processAnalog_3__pOOI 4
+[ SpecialAnalogUpGameInputProcessor__m_processAnalog_3__pOOI this p_allbinaryLayerManager p_gameKeyEvent p_yAnalogValue l_allbinaryLayerManager l_gameKeyEvent l_yAnalogValue;
+    l_allbinaryLayerManager = p_allbinaryLayerManager;
+    l_gameKeyEvent = p_gameKeyEvent;
+    l_yAnalogValue = p_yAnalogValue;
+    jm_upAnalog_1__hI(SpecialAnalogUpGameInputProcessor__uget_collidableDestroyableDamageableLayer(this), l_yAnalogValue);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall SpecialAnalogUpGameInputProcessor__clinit 0
+! jcall SpecialAnalogUpGameInputProcessor__initFields 1
+! jcall SpecialAnalogUpGameInputProcessor__init_1 2
+! jcall SpecialAnalogUpGameInputProcessor__uget_collidableDestroyableDamageableLayer 1
+! jcall SpecialGameInputProcessor__clinit 0
+! jcall SpecialGameInputProcessor__init_1 2
+! jcall jm_upAnalog_1__hI 2
+! jcall jnew 2
+

@@ -1,0 +1,90 @@
+! jpackage admin.taghelpers
+! jclass BasicTable extends Object implements BasicTableInterface
+! jfield BasicTable commonStrings
+Global BasicTable__sinit = 0;
+! jfn BasicTable__clinit 0
+[ BasicTable__clinit;
+    if ((BasicTable__sinit ~= 0)) {
+        return 0;
+    }
+    BasicTable__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn BasicTable__initFields 1
+[ BasicTable__initFields this;
+    BasicTable__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BasicTable__init_0 1
+[ BasicTable__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return BasicTable__initFields(this);
+    return 0;
+];
+! jfn BasicTable__new_0 0
+[ BasicTable__new_0 this;
+    BasicTable__clinit();
+    this = jnew(jcid_BasicTable, jsize_BasicTable);
+    BasicTable__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn BasicTable__m_drop_0 1
+[ BasicTable__m_drop_0 this;
+    jthrow(RuntimeException__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BasicTable__m_create_0 1
+[ BasicTable__m_create_0 this;
+    jthrow(RuntimeException__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BasicTable__m_restore_0 1
+[ BasicTable__m_restore_0 this;
+    jthrow(RuntimeException__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BasicTable__m_backup_0 1
+[ BasicTable__m_backup_0 this;
+    jthrow(RuntimeException__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall BasicTable__clinit 0
+! jcall BasicTable__initFields 1
+! jcall BasicTable__init_0 1
+! jcall BasicTable__uset_commonStrings 2
+! jcall CommonStrings__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall RuntimeException__new_0 0
+! jcall jnew 2
+! jcall jthrow 1
+

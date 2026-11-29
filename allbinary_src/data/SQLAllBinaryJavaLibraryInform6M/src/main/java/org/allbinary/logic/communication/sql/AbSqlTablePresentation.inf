@@ -1,0 +1,47 @@
+! jpackage org.allbinary.logic.communication.sql
+! jclass AbSqlTablePresentation extends AbSqlBasic
+Global AbSqlTablePresentation__sinit = 0;
+! jfn AbSqlTablePresentation__clinit 0
+[ AbSqlTablePresentation__clinit;
+    if ((AbSqlTablePresentation__sinit ~= 0)) {
+        return 0;
+    }
+    AbSqlTablePresentation__sinit = 1;
+    AbSqlBasic__clinit();
+    return 0;
+    return 0;
+];
+! jfn AbSqlTablePresentation__initFields 1
+[ AbSqlTablePresentation__initFields this;
+    return 0;
+    return 0;
+];
+! jfn AbSqlTablePresentation__init_1 2
+[ AbSqlTablePresentation__init_1 this p_databaseConnectionInfoInterface l_databaseConnectionInfoInterface;
+    l_databaseConnectionInfoInterface = p_databaseConnectionInfoInterface;
+    AbSqlBasic__init_1(this, l_databaseConnectionInfoInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AbSqlTablePresentation__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn AbSqlTablePresentation__new_1 1
+[ AbSqlTablePresentation__new_1 p_databaseConnectionInfoInterface this;
+    AbSqlTablePresentation__clinit();
+    this = jnew(jcid_AbSqlTablePresentation, jsize_AbSqlTablePresentation);
+    AbSqlTablePresentation__init_1(this, p_databaseConnectionInfoInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall AbSqlBasic__clinit 0
+! jcall AbSqlBasic__init_1 2
+! jcall AbSqlTablePresentation__clinit 0
+! jcall AbSqlTablePresentation__initFields 1
+! jcall AbSqlTablePresentation__init_1 2
+! jcall jnew 2
+

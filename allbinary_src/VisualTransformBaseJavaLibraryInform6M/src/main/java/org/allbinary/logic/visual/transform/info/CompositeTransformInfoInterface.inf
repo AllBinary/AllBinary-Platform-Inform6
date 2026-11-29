@@ -1,0 +1,14 @@
+! jpackage org.allbinary.logic.visual.transform.info
+! jinterface CompositeTransformInfoInterface
+! jabstract CompositeTransformInfoInterface getTransformInfoInterface_0
+Global CompositeTransformInfoInterface__sinit = 0;
+! jfn CompositeTransformInfoInterface__clinit 0
+[ CompositeTransformInfoInterface__clinit;
+    if ((CompositeTransformInfoInterface__sinit ~= 0)) {
+        return 0;
+    }
+    CompositeTransformInfoInterface__sinit = 1;
+    return 0;
+    return 0;
+];
+

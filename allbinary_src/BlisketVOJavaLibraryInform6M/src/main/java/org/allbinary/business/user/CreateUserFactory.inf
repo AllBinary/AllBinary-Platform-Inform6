@@ -1,0 +1,92 @@
+! jpackage org.allbinary.business.user
+! jclass CreateUserFactory extends Object
+Global CreateUserFactory__sinit = 0;
+! jfn CreateUserFactory__clinit 0
+[ CreateUserFactory__clinit;
+    if ((CreateUserFactory__sinit ~= 0)) {
+        return 0;
+    }
+    CreateUserFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn CreateUserFactory__initFields 1
+[ CreateUserFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn CreateUserFactory__init_0 1
+[ CreateUserFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CreateUserFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn CreateUserFactory__new_0 0
+[ CreateUserFactory__new_0 this;
+    CreateUserFactory__clinit();
+    this = jnew(jcid_CreateUserFactory, jsize_CreateUserFactory);
+    CreateUserFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn CreateUserFactory__s_getInstance_1__pO 1
+[ CreateUserFactory__s_getInstance_1__pO p_hashMap l_hashMap l_roleString l_role;
+    CreateUserFactory__clinit();
+    l_hashMap = p_hashMap;
+    if ((l_hashMap ~= 0)) {
+        l_roleString = jm_get_1__hS(l_hashMap, jm_toString_0(UserRoleData__sget_NAME()));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        if ((~~ jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_roleString))) {
+            l_role = UserRoleB__s_getRole_1__hS(l_roleString);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+            return jm_getInstance_1__hO(jm_getUserFactory_0(l_role), l_hashMap);
+        }
+        else {
+            jthrow(Exception__new_1(jr_str(jr_lit(jls_2e8b5d0cfab84230))));
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+    }
+    else {
+        jthrow(Exception__new_1(jr_str(jr_lit(jls_aa965fa5a964a836))));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_2e8b5d0cfab84230 78 111 32 82 111 108 101 32 83 112 101 99 105 102 105 101 100
+! jstr jls_aa965fa5a964a836 78 117 108 108 32 72 97 115 104 77 97 112
+! jcall CreateUserFactory__clinit 0
+! jcall CreateUserFactory__initFields 1
+! jcall CreateUserFactory__init_0 1
+! jcall Exception__new_1 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StringValidationUtil__s_getInstance_0 0
+! jcall UserRoleB__s_getRole_1__hS 1
+! jcall UserRoleData__sget_NAME 0
+! jcall jm_getInstance_1__hO 2
+! jcall jm_getUserFactory_0 1
+! jcall jm_get_1__hS 2
+! jcall jm_isEmpty_1__hS 2
+! jcall jm_toString_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jthrow 1
+

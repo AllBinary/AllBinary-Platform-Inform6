@@ -1,0 +1,186 @@
+! jpackage org.allbinary.logic.visual.transform.info
+! jclass TransformInfoPropertiesFactory extends Object
+! jfield TransformInfoPropertiesFactory logUtil
+Global TransformInfoPropertiesFactory__sinit = 0;
+Global TransformInfoPropertiesFactory__sv_instance = 0;
+! jfn TransformInfoPropertiesFactory__sget_instance 0
+[ TransformInfoPropertiesFactory__sget_instance;
+    TransformInfoPropertiesFactory__clinit();
+    return TransformInfoPropertiesFactory__sv_instance;
+    return 0;
+];
+! jfn TransformInfoPropertiesFactory__sset_instance 1
+[ TransformInfoPropertiesFactory__sset_instance v;
+    TransformInfoPropertiesFactory__clinit();
+    TransformInfoPropertiesFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn TransformInfoPropertiesFactory__clinit 0
+[ TransformInfoPropertiesFactory__clinit;
+    if ((TransformInfoPropertiesFactory__sinit ~= 0)) {
+        return 0;
+    }
+    TransformInfoPropertiesFactory__sinit = 1;
+    Object__clinit();
+    TransformInfoPropertiesFactory__sv_instance = TransformInfoPropertiesFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn TransformInfoPropertiesFactory__initFields 1
+[ TransformInfoPropertiesFactory__initFields this;
+    TransformInfoPropertiesFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TransformInfoPropertiesFactory__s_getInstance_0 0
+[ TransformInfoPropertiesFactory__s_getInstance_0;
+    TransformInfoPropertiesFactory__clinit();
+    return TransformInfoPropertiesFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn TransformInfoPropertiesFactory__init_0 1
+[ TransformInfoPropertiesFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TransformInfoPropertiesFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn TransformInfoPropertiesFactory__new_0 0
+[ TransformInfoPropertiesFactory__new_0 this;
+    TransformInfoPropertiesFactory__clinit();
+    this = jnew(jcid_TransformInfoPropertiesFactory, jsize_TransformInfoPropertiesFactory);
+    TransformInfoPropertiesFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn TransformInfoPropertiesFactory__m_getInstance_1__pO 2
+[ TransformInfoPropertiesFactory__m_getInstance_1__pO this p_node l_node l_transformInfoChildNodeList l_transformInfoData l_attributes l_attrNode l_name l_labelNode l_label l_descriptionNode l_description l_objectFileNode l_objectFileName l_objectConfigFileNode l_objectConfigFileName l_templateFileNode l_templateFileName l_transformInfoProperties;
+    l_node = p_node;
+    l_transformInfoChildNodeList = jm_getChildNodes_0(l_node);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_transformInfoData = TransformInfoData__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_attributes = jm_getAttributes_0(l_node);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_attrNode = jm_getNamedItem_1__hS(l_attributes, jgetf_NAME(l_transformInfoData));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_name = jm_getValue_0(l_attrNode);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(TransformInfoPropertiesFactory__uget_logUtil(this), jr_concat(jr_concat(jgetf_NEXT(CommonLabels__s_getInstance_0()), jr_str(jr_lit(jls_8da93ff9248c8a26))), l_name), this, jr_str(jr_lit(jls_1689cb76a887259e)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    l_labelNode = DomSearchHelper__s_getNodeNoThrow_2__hSO(jgetf_LABEL(l_transformInfoData), l_transformInfoChildNodeList);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_label = DomNodeHelper__s_getTextNodesValue_1__hO(l_labelNode);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((l_label == 0)) {
+        l_label = l_name;
+    }
+    l_descriptionNode = DomSearchHelper__s_getNode_2__hSO(jgetf_DESCRIPTION(l_transformInfoData), l_transformInfoChildNodeList);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_description = DomNodeHelper__s_getTextNodesValue_1__hO(l_descriptionNode);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_objectFileNode = DomSearchHelper__s_getNode_2__hSO(jgetf_OBJECTFILENAME(l_transformInfoData), l_transformInfoChildNodeList);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_objectFileName = DomNodeHelper__s_getTextNodeValue_1__hO(l_objectFileNode);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_objectConfigFileNode = DomSearchHelper__s_getNode_2__hSO(jgetf_OBJECTCONFIGFILENAME(l_transformInfoData), l_transformInfoChildNodeList);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_objectConfigFileName = DomNodeHelper__s_getTextNodeValue_1__hO(l_objectConfigFileNode);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_templateFileNode = DomSearchHelper__s_getNode_2__hSO(jgetf_TEMPLATEFILENAME(l_transformInfoData), l_transformInfoChildNodeList);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_templateFileName = DomNodeHelper__s_getTextNodeValue_1__hO(l_templateFileNode);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_transformInfoProperties = TransformInfoProperties__new_6(l_name, l_label, l_description, l_objectFileName, l_objectConfigFileName, l_templateFileName);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_transformInfoProperties;
+    return 0;
+    return 0;
+];
+! jstr jls_1689cb76a887259e 116 111 84 114 97 110 115 102 111 114 109 73 110 102 111 80 114 111 112 101 114 116 105 101 115 72 97 115 104 77 97 112 40 41
+! jstr jls_8da93ff9248c8a26 32 86 105 101 119 32 78 97 109 101 58 32
+! jcall CommonLabels__s_getInstance_0 0
+! jcall DomNodeHelper__s_getTextNodeValue_1__hO 1
+! jcall DomNodeHelper__s_getTextNodesValue_1__hO 1
+! jcall DomSearchHelper__s_getNodeNoThrow_2__hSO 2
+! jcall DomSearchHelper__s_getNode_2__hSO 2
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall TransformInfoData__s_getInstance_0 0
+! jcall TransformInfoPropertiesFactory__clinit 0
+! jcall TransformInfoPropertiesFactory__initFields 1
+! jcall TransformInfoPropertiesFactory__init_0 1
+! jcall TransformInfoPropertiesFactory__new_0 0
+! jcall TransformInfoPropertiesFactory__sget_instance 0
+! jcall TransformInfoPropertiesFactory__uget_logUtil 1
+! jcall TransformInfoPropertiesFactory__uset_logUtil 2
+! jcall TransformInfoProperties__new_6 6
+! jcall jgetf_DESCRIPTION 1
+! jcall jgetf_LABEL 1
+! jcall jgetf_NAME 1
+! jcall jgetf_NEXT 1
+! jcall jgetf_OBJECTCONFIGFILENAME 1
+! jcall jgetf_OBJECTFILENAME 1
+! jcall jgetf_TEMPLATEFILENAME 1
+! jcall jgetf_VIEW 1
+! jcall jm_contains_1__hU 2
+! jcall jm_getAttributes_0 1
+! jcall jm_getChildNodes_0 1
+! jcall jm_getNamedItem_1__hS 2
+! jcall jm_getValue_0 1
+! jcall jm_putF_3__hSOS 4
+! jcall jnew 2
+! jcall jr_concat 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

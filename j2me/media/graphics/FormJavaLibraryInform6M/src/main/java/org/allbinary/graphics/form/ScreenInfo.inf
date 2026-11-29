@@ -1,0 +1,90 @@
+! jpackage org.allbinary.graphics.form
+! jclass ScreenInfo extends Object
+! jfield ScreenInfo SMALL_WIDTH SMALL_HEIGHT MEDIUM_WIDTH MEDIUM_HEIGHT
+Global ScreenInfo__sinit = 0;
+Global ScreenInfo__sv_instance = 0;
+! jfn ScreenInfo__sget_instance 0
+[ ScreenInfo__sget_instance;
+    ScreenInfo__clinit();
+    return ScreenInfo__sv_instance;
+    return 0;
+];
+! jfn ScreenInfo__sset_instance 1
+[ ScreenInfo__sset_instance v;
+    ScreenInfo__clinit();
+    ScreenInfo__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn ScreenInfo__clinit 0
+[ ScreenInfo__clinit;
+    if ((ScreenInfo__sinit ~= 0)) {
+        return 0;
+    }
+    ScreenInfo__sinit = 1;
+    Object__clinit();
+    ScreenInfo__sv_instance = ScreenInfo__new_0();
+    return 0;
+    return 0;
+];
+! jfn ScreenInfo__initFields 1
+[ ScreenInfo__initFields this;
+    ScreenInfo__uset_SMALL_WIDTH(this, 320);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ScreenInfo__uset_SMALL_HEIGHT(this, 240);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ScreenInfo__uset_MEDIUM_WIDTH(this, 800);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ScreenInfo__uset_MEDIUM_HEIGHT(this, 600);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ScreenInfo__init_0 1
+[ ScreenInfo__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return ScreenInfo__initFields(this);
+    return 0;
+];
+! jfn ScreenInfo__new_0 0
+[ ScreenInfo__new_0 this;
+    ScreenInfo__clinit();
+    this = jnew(jcid_ScreenInfo, jsize_ScreenInfo);
+    ScreenInfo__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ScreenInfo__s_getInstance_0 0
+[ ScreenInfo__s_getInstance_0;
+    ScreenInfo__clinit();
+    return ScreenInfo__sget_instance();
+    return 0;
+    return 0;
+];
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall ScreenInfo__clinit 0
+! jcall ScreenInfo__initFields 1
+! jcall ScreenInfo__init_0 1
+! jcall ScreenInfo__new_0 0
+! jcall ScreenInfo__sget_instance 0
+! jcall ScreenInfo__uset_MEDIUM_HEIGHT 2
+! jcall ScreenInfo__uset_MEDIUM_WIDTH 2
+! jcall ScreenInfo__uset_SMALL_HEIGHT 2
+! jcall ScreenInfo__uset_SMALL_WIDTH 2
+! jcall jnew 2
+

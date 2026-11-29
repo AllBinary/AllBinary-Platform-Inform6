@@ -1,0 +1,220 @@
+! jpackage org.allbinary.game.ag.layer.hud.basic
+! jclass NumberStringHud extends BasicHud implements PaintableInterface
+! jfield NumberStringHud primitiveLongUtil prependString PREPEND_STRING value max offset valueString valueTotalDigits
+Global NumberStringHud__sinit = 0;
+! jfn NumberStringHud__clinit 0
+[ NumberStringHud__clinit;
+    if ((NumberStringHud__sinit ~= 0)) {
+        return 0;
+    }
+    NumberStringHud__sinit = 1;
+    BasicHud__clinit();
+    return 0;
+    return 0;
+];
+! jfn NumberStringHud__initFields 1
+[ NumberStringHud__initFields this;
+    return 0;
+    return 0;
+];
+! jfn NumberStringHud__init_6 7
+[ NumberStringHud__init_6 this p_prependString p_max p_location p_direction p_bufferZone p_basicColor l_prependString l_max l_location l_direction l_bufferZone l_basicColor;
+    l_prependString = p_prependString;
+    l_max = p_max;
+    l_location = p_location;
+    l_direction = p_direction;
+    l_bufferZone = p_bufferZone;
+    l_basicColor = p_basicColor;
+    BasicHud__init_4(this, l_location, l_direction, l_bufferZone, l_basicColor);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    NumberStringHud__initFields(this);
+    NumberStringHud__uset_prependString(this, l_prependString);
+    NumberStringHud__uset_PREPEND_STRING(this, jm_toCharArray_0(l_prependString));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    NumberStringHud__uset_valueString(this, jr_aget(jgetf_NUMBER_CHAR_ARRAYS(PrimitiveLongSingleton__s_getInstance_0()), 0));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    NumberStringHud__uset_primitiveLongUtil(this, PrimitiveLongUtil__s_createPowerOfTen_1__hI((l_max + 1)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    NumberStringHud__uset_max(this, l_max);
+    NumberStringHud__uset_value(this, 0);
+    if ((l_direction == 0)) {
+        jthrow(RuntimeException__new_1(jgetf_DIRECTION_EXCEPTION(BasicHudFactory__s_getInstance_0())));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn NumberStringHud__new_6 6
+[ NumberStringHud__new_6 p_prependString p_max p_location p_direction p_bufferZone p_basicColor this;
+    NumberStringHud__clinit();
+    this = jnew(jcid_NumberStringHud, jsize_NumberStringHud);
+    NumberStringHud__init_6(this, p_prependString, p_max, p_location, p_direction, p_bufferZone, p_basicColor);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn NumberStringHud__m_updateMeasurement_1__pO 2
+[ NumberStringHud__m_updateMeasurement_1__pO this p_graphics l_graphics l_font;
+    l_graphics = p_graphics;
+    l_font = jm_getFont_0(l_graphics);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    NumberStringHud__uset_offset(this, (jm_stringWidth_1__hS(l_font, NumberStringHud__uget_prependString(this)) + MyFontProcessor__s_defaultCharWidth_1__hO(l_font)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicHud__m_updateMeasurement_1__hO(this, l_graphics);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn NumberStringHud__m_get_0 1
+[ NumberStringHud__m_get_0 this;
+    return NumberStringHud__uget_value(this);
+    return 0;
+    return 0;
+];
+! jfn NumberStringHud__m_add_1__pI 2
+[ NumberStringHud__m_add_1__pI this p_value l_value;
+    l_value = p_value;
+    jm_set_1__hI(this, (NumberStringHud__uget_value(this) + l_value));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn NumberStringHud__m_set_1__pI 2
+[ NumberStringHud__m_set_1__pI this p_value l_value;
+    l_value = p_value;
+    NumberStringHud__uset_value(this, l_value);
+    if ((NumberStringHud__uget_value(this) > NumberStringHud__uget_max(this))) {
+        NumberStringHud__uset_value(this, 0);
+    }
+    NumberStringHud__uset_valueString(this, jm_getCharArray_1__hI(NumberStringHud__uget_primitiveLongUtil(this), NumberStringHud__uget_value(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    NumberStringHud__uset_valueTotalDigits(this, jm_getCurrentTotalDigits_0(NumberStringHud__uget_primitiveLongUtil(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn NumberStringHud__m_reduce_1__pI 2
+[ NumberStringHud__m_reduce_1__pI this p_value l_value;
+    l_value = p_value;
+    jm_set_1__hI(this, (NumberStringHud__uget_value(this) - l_value));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn NumberStringHud__m_paint_1__pO 2
+[ NumberStringHud__m_paint_1__pO this p_graphics l_graphics;
+    l_graphics = p_graphics;
+    BasicHud__m_paintDX_8__hOAIIAIII(this, l_graphics, NumberStringHud__uget_PREPEND_STRING(this), 0, jr_alen(NumberStringHud__uget_PREPEND_STRING(this)), NumberStringHud__uget_valueString(this), 0, NumberStringHud__uget_valueTotalDigits(this), NumberStringHud__uget_offset(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn NumberStringHud__m_paintXY_3__pOII 4
+[ NumberStringHud__m_paintXY_3__pOII this p_graphics p_x p_y l_graphics l_x l_y l_charArray l_len l_charArray2 l_len2;
+    l_graphics = p_graphics;
+    l_x = p_x;
+    l_y = p_y;
+    jm_process_1__hO(NumberStringHud__uget_myFontProcessor(this), l_graphics);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_charArray = NumberStringHud__uget_PREPEND_STRING(this);
+    l_len = jr_alen(NumberStringHud__uget_PREPEND_STRING(this));
+    l_charArray2 = NumberStringHud__uget_valueString(this);
+    l_len2 = NumberStringHud__uget_valueTotalDigits(this);
+    jm_setBasicColorP_2__hOU(NumberStringHud__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_drawChars_6__hAIIIII(l_graphics, l_charArray, 0, l_len, l_x, l_y, 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_drawChars_6__hAIIIII(l_graphics, l_charArray2, 0, l_len2, (l_x - NumberStringHud__uget_offset(this)), l_y, 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn NumberStringHud__m_paintThreed_1__pO 2
+[ NumberStringHud__m_paintThreed_1__pO this p_graphics l_graphics;
+    l_graphics = p_graphics;
+    return 0;
+    return 0;
+];
+! jcall BasicHudFactory__s_getInstance_0 0
+! jcall BasicHud__clinit 0
+! jcall BasicHud__init_4 5
+! jcall BasicHud__m_paintDX_8__hOAIIAIII 9
+! jcall BasicHud__m_updateMeasurement_1__hO 2
+! jcall MyFontProcessor__s_defaultCharWidth_1__hO 1
+! jcall NumberStringHud__clinit 0
+! jcall NumberStringHud__initFields 1
+! jcall NumberStringHud__init_6 7
+! jcall NumberStringHud__uget_PREPEND_STRING 1
+! jcall NumberStringHud__uget_basicSetColorUtil 1
+! jcall NumberStringHud__uget_max 1
+! jcall NumberStringHud__uget_myFontProcessor 1
+! jcall NumberStringHud__uget_offset 1
+! jcall NumberStringHud__uget_prependString 1
+! jcall NumberStringHud__uget_primitiveLongUtil 1
+! jcall NumberStringHud__uget_value 1
+! jcall NumberStringHud__uget_valueString 1
+! jcall NumberStringHud__uget_valueTotalDigits 1
+! jcall NumberStringHud__uset_PREPEND_STRING 2
+! jcall NumberStringHud__uset_max 2
+! jcall NumberStringHud__uset_offset 2
+! jcall NumberStringHud__uset_prependString 2
+! jcall NumberStringHud__uset_primitiveLongUtil 2
+! jcall NumberStringHud__uset_value 2
+! jcall NumberStringHud__uset_valueString 2
+! jcall NumberStringHud__uset_valueTotalDigits 2
+! jcall PrimitiveLongSingleton__s_getInstance_0 0
+! jcall PrimitiveLongUtil__s_createPowerOfTen_1__hI 1
+! jcall RuntimeException__new_1 1
+! jcall jgetf_DIRECTION_EXCEPTION 1
+! jcall jgetf_NUMBER_CHAR_ARRAYS 1
+! jcall jm_drawChars_6__hAIIIII 7
+! jcall jm_getBasicColorP_0 1
+! jcall jm_getCharArray_1__hI 2
+! jcall jm_getCurrentTotalDigits_0 1
+! jcall jm_getFont_0 1
+! jcall jm_process_1__hO 2
+! jcall jm_setBasicColorP_2__hOU 3
+! jcall jm_set_1__hI 2
+! jcall jm_stringWidth_1__hS 2
+! jcall jm_toCharArray_0 1
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_alen 1
+! jcall jthrow 1
+

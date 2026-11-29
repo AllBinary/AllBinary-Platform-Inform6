@@ -1,0 +1,100 @@
+! jpackage org.allbinary.business.context.modules.storefront.statistics
+! jclass RealTimeStoreFrontStatistics extends Object implements StoreFrontStatisticsInterface
+! jfield RealTimeStoreFrontStatistics storeFrontAdvertisementsStatisticsInterface storeFrontUsersStatisticsInterface storeFrontInventoryStatisticsInterface storeFrontOrderHistoryStatisticsInterface
+Global RealTimeStoreFrontStatistics__sinit = 0;
+! jfn RealTimeStoreFrontStatistics__clinit 0
+[ RealTimeStoreFrontStatistics__clinit;
+    if ((RealTimeStoreFrontStatistics__sinit ~= 0)) {
+        return 0;
+    }
+    RealTimeStoreFrontStatistics__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn RealTimeStoreFrontStatistics__initFields 1
+[ RealTimeStoreFrontStatistics__initFields this;
+    return 0;
+    return 0;
+];
+! jfn RealTimeStoreFrontStatistics__init_1 2
+[ RealTimeStoreFrontStatistics__init_1 this p_storeFrontInterface l_storeFrontInterface;
+    l_storeFrontInterface = p_storeFrontInterface;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    RealTimeStoreFrontStatistics__initFields(this);
+    RealTimeStoreFrontStatistics__uset_storeFrontAdvertisementsStatisticsInterface(this, StoreFrontAdvertisementsStatistics__new_1(l_storeFrontInterface));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    RealTimeStoreFrontStatistics__uset_storeFrontUsersStatisticsInterface(this, StoreFrontUsersStatistics__new_1(l_storeFrontInterface));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    RealTimeStoreFrontStatistics__uset_storeFrontInventoryStatisticsInterface(this, StoreFrontInventoryStatistics__new_1(l_storeFrontInterface));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    RealTimeStoreFrontStatistics__uset_storeFrontOrderHistoryStatisticsInterface(this, StoreFrontOrdersHistoryStatistics__new_1(l_storeFrontInterface));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn RealTimeStoreFrontStatistics__new_1 1
+[ RealTimeStoreFrontStatistics__new_1 p_storeFrontInterface this;
+    RealTimeStoreFrontStatistics__clinit();
+    this = jnew(jcid_RealTimeStoreFrontStatistics, jsize_RealTimeStoreFrontStatistics);
+    RealTimeStoreFrontStatistics__init_1(this, p_storeFrontInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn RealTimeStoreFrontStatistics__m_getAdvertisements_0 1
+[ RealTimeStoreFrontStatistics__m_getAdvertisements_0 this;
+    return RealTimeStoreFrontStatistics__uget_storeFrontAdvertisementsStatisticsInterface(this);
+    return 0;
+    return 0;
+];
+! jfn RealTimeStoreFrontStatistics__m_getUsers_0 1
+[ RealTimeStoreFrontStatistics__m_getUsers_0 this;
+    return RealTimeStoreFrontStatistics__uget_storeFrontUsersStatisticsInterface(this);
+    return 0;
+    return 0;
+];
+! jfn RealTimeStoreFrontStatistics__m_getInventory_0 1
+[ RealTimeStoreFrontStatistics__m_getInventory_0 this;
+    return RealTimeStoreFrontStatistics__uget_storeFrontInventoryStatisticsInterface(this);
+    return 0;
+    return 0;
+];
+! jfn RealTimeStoreFrontStatistics__m_getOrders_0 1
+[ RealTimeStoreFrontStatistics__m_getOrders_0 this;
+    return RealTimeStoreFrontStatistics__uget_storeFrontOrderHistoryStatisticsInterface(this);
+    return 0;
+    return 0;
+];
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall RealTimeStoreFrontStatistics__clinit 0
+! jcall RealTimeStoreFrontStatistics__initFields 1
+! jcall RealTimeStoreFrontStatistics__init_1 2
+! jcall RealTimeStoreFrontStatistics__uget_storeFrontAdvertisementsStatisticsInterface 1
+! jcall RealTimeStoreFrontStatistics__uget_storeFrontInventoryStatisticsInterface 1
+! jcall RealTimeStoreFrontStatistics__uget_storeFrontOrderHistoryStatisticsInterface 1
+! jcall RealTimeStoreFrontStatistics__uget_storeFrontUsersStatisticsInterface 1
+! jcall RealTimeStoreFrontStatistics__uset_storeFrontAdvertisementsStatisticsInterface 2
+! jcall RealTimeStoreFrontStatistics__uset_storeFrontInventoryStatisticsInterface 2
+! jcall RealTimeStoreFrontStatistics__uset_storeFrontOrderHistoryStatisticsInterface 2
+! jcall RealTimeStoreFrontStatistics__uset_storeFrontUsersStatisticsInterface 2
+! jcall StoreFrontAdvertisementsStatistics__new_1 1
+! jcall StoreFrontInventoryStatistics__new_1 1
+! jcall StoreFrontOrdersHistoryStatistics__new_1 1
+! jcall StoreFrontUsersStatistics__new_1 1
+! jcall jnew 2
+

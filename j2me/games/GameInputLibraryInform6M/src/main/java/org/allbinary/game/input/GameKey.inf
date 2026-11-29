@@ -1,0 +1,79 @@
+! jpackage org.allbinary.game.input
+! jclass GameKey extends Input
+Global GameKey__sinit = 0;
+Global GameKey__sv_NULL_GAME_KEY = 0;
+! jfn GameKey__sget_NULL_GAME_KEY 0
+[ GameKey__sget_NULL_GAME_KEY;
+    GameKey__clinit();
+    return GameKey__sv_NULL_GAME_KEY;
+    return 0;
+];
+! jfn GameKey__sset_NULL_GAME_KEY 1
+[ GameKey__sset_NULL_GAME_KEY v;
+    GameKey__clinit();
+    GameKey__sv_NULL_GAME_KEY = v;
+    return v;
+    return 0;
+];
+! jfn GameKey__clinit 0
+[ GameKey__clinit;
+    if ((GameKey__sinit ~= 0)) {
+        return 0;
+    }
+    GameKey__sinit = 1;
+    Input__clinit();
+    GameKey__sv_NULL_GAME_KEY = GameKey__new_2(($FFFFFFFF), jgetf_NULL_STRING(StringUtil__s_getInstance_0()));
+    return 0;
+    return 0;
+];
+! jfn GameKey__initFields 1
+[ GameKey__initFields this;
+    return 0;
+    return 0;
+];
+! jfn GameKey__init_2 3
+[ GameKey__init_2 this p_key p_name l_key l_name;
+    l_key = p_key;
+    l_name = p_name;
+    Input__init_2(this, l_key, l_name);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GameKey__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn GameKey__new_2 2
+[ GameKey__new_2 p_key p_name this;
+    GameKey__clinit();
+    this = jnew(jcid_GameKey, jsize_GameKey);
+    GameKey__init_2(this, p_key, p_name);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn GameKey__m_toString_0 1
+[ GameKey__m_toString_0 this;
+    return jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_955c068ccede40f6))), Input__m_toString_0(this)));
+    return 0;
+    return 0;
+];
+! jstr jls_955c068ccede40f6 71 97 109 101 75 101 121 32
+! jcall GameKey__clinit 0
+! jcall GameKey__initFields 1
+! jcall GameKey__init_2 3
+! jcall GameKey__new_2 2
+! jcall Input__clinit 0
+! jcall Input__init_2 3
+! jcall Input__m_toString_0 1
+! jcall StringMaker__new_0 0
+! jcall StringUtil__s_getInstance_0 0
+! jcall jgetf_NULL_STRING 1
+! jcall jm_append_1__hS 2
+! jcall jm_toString_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

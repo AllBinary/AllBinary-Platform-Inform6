@@ -1,0 +1,72 @@
+! jpackage org.allbinary.animation
+! jclass TimedVectorAnimation extends VectorAnimation
+! jfield TimedVectorAnimation timeElapsedHelper
+Global TimedVectorAnimation__sinit = 0;
+! jfn TimedVectorAnimation__clinit 0
+[ TimedVectorAnimation__clinit;
+    if ((TimedVectorAnimation__sinit ~= 0)) {
+        return 0;
+    }
+    TimedVectorAnimation__sinit = 1;
+    VectorAnimation__clinit();
+    return 0;
+    return 0;
+];
+! jfn TimedVectorAnimation__initFields 1
+[ TimedVectorAnimation__initFields this;
+    TimedVectorAnimation__uset_timeElapsedHelper(this, TimeDelayHelper__new_1(200));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TimedVectorAnimation__init_3 4
+[ TimedVectorAnimation__init_3 this p_currentPoints p_basicColor p_animationBehavior l_currentPoints l_basicColor l_animationBehavior;
+    l_currentPoints = p_currentPoints;
+    l_basicColor = p_basicColor;
+    l_animationBehavior = p_animationBehavior;
+    VectorAnimation__init_3(this, l_currentPoints, l_basicColor, l_animationBehavior);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TimedVectorAnimation__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn TimedVectorAnimation__new_3 3
+[ TimedVectorAnimation__new_3 p_currentPoints p_basicColor p_animationBehavior this;
+    TimedVectorAnimation__clinit();
+    this = jnew(jcid_TimedVectorAnimation, jsize_TimedVectorAnimation);
+    TimedVectorAnimation__init_3(this, p_currentPoints, p_basicColor, p_animationBehavior);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn TimedVectorAnimation__m_nextFrame_0 1
+[ TimedVectorAnimation__m_nextFrame_0 this;
+    if (jm_isTime_1__hL(TimedVectorAnimation__uget_timeElapsedHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))) {
+        VectorAnimation__m_nextFrame_0(this);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jcall GameTickTimeDelayHelperFactory__s_getInstance_0 0
+! jcall TimeDelayHelper__new_1 1
+! jcall TimedVectorAnimation__clinit 0
+! jcall TimedVectorAnimation__initFields 1
+! jcall TimedVectorAnimation__init_3 4
+! jcall TimedVectorAnimation__uget_timeElapsedHelper 1
+! jcall TimedVectorAnimation__uset_timeElapsedHelper 2
+! jcall VectorAnimation__clinit 0
+! jcall VectorAnimation__init_3 4
+! jcall VectorAnimation__m_nextFrame_0 1
+! jcall jgetf_startTime 1
+! jcall jm_isTime_1__hL 2
+! jcall jnew 2
+

@@ -1,0 +1,123 @@
+! jpackage org.allbinary.game.media.graphics.geography.map.racetrack
+! jclass BasePathFinderGraphVisitor extends PathFinderGraphVisitorBase
+! jfield BasePathFinderGraphVisitor geographicMapInterface edgeMinimum minPathWeight maxPathWeight
+Global BasePathFinderGraphVisitor__sinit = 0;
+! jfn BasePathFinderGraphVisitor__clinit 0
+[ BasePathFinderGraphVisitor__clinit;
+    if ((BasePathFinderGraphVisitor__sinit ~= 0)) {
+        return 0;
+    }
+    BasePathFinderGraphVisitor__sinit = 1;
+    PathFinderGraphVisitorBase__clinit();
+    return 0;
+    return 0;
+];
+! jfn BasePathFinderGraphVisitor__initFields 1
+[ BasePathFinderGraphVisitor__initFields this;
+    return 0;
+    return 0;
+];
+! jfn BasePathFinderGraphVisitor__init_4 5
+[ BasePathFinderGraphVisitor__init_4 this p_geographicMapInterface p_edgeMinimum p_minPathWeight p_maxPathWeight l_geographicMapInterface l_edgeMinimum l_minPathWeight l_maxPathWeight;
+    l_geographicMapInterface = p_geographicMapInterface;
+    l_edgeMinimum = p_edgeMinimum;
+    l_minPathWeight = p_minPathWeight;
+    l_maxPathWeight = p_maxPathWeight;
+    PathFinderGraphVisitorBase__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasePathFinderGraphVisitor__initFields(this);
+    BasePathFinderGraphVisitor__uset_geographicMapInterface(this, l_geographicMapInterface);
+    BasePathFinderGraphVisitor__uset_edgeMinimum(this, l_edgeMinimum);
+    BasePathFinderGraphVisitor__uset_minPathWeight(this, l_minPathWeight);
+    BasePathFinderGraphVisitor__uset_maxPathWeight(this, l_maxPathWeight);
+    return 0;
+    return 0;
+];
+! jfn BasePathFinderGraphVisitor__new_4 4
+[ BasePathFinderGraphVisitor__new_4 p_geographicMapInterface p_edgeMinimum p_minPathWeight p_maxPathWeight this;
+    BasePathFinderGraphVisitor__clinit();
+    this = jnew(jcid_BasePathFinderGraphVisitor, jsize_BasePathFinderGraphVisitor);
+    BasePathFinderGraphVisitor__init_4(this, p_geographicMapInterface, p_edgeMinimum, p_minPathWeight, p_maxPathWeight);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn BasePathFinderGraphVisitor__m_visit_3__pOOO 4
+[ BasePathFinderGraphVisitor__m_visit_3__pOOO this p_graph p_startPathFindingNodeList p_endPathFindingNodeList l_graph l_startPathFindingNodeList l_endPathFindingNodeList;
+    l_graph = p_graph;
+    l_startPathFindingNodeList = p_startPathFindingNodeList;
+    l_endPathFindingNodeList = p_endPathFindingNodeList;
+    return 0;
+    return 0;
+];
+! jfn BasePathFinderGraphVisitor__m_fixPath_3__pOOO 4
+[ BasePathFinderGraphVisitor__m_fixPath_3__pOOO this p_startPathFindingNodeList p_endPathFindingNodeList p_pathList l_startPathFindingNodeList l_endPathFindingNodeList l_pathList l_startPathFindingNode l_index jfirst_N68980;
+    l_startPathFindingNodeList = p_startPathFindingNodeList;
+    l_endPathFindingNodeList = p_endPathFindingNodeList;
+    l_pathList = p_pathList;
+    l_startPathFindingNode = 0;
+    l_index = (jm_size_0(l_startPathFindingNodeList) - 1);
+    jfirst_N68980 = 1;
+    while (1) {
+        if ((~~ jfirst_N68980)) {
+            l_index = (l_index - 1);
+        }
+        jfirst_N68980 = 0;
+        if ((~~ (l_index >= 0))) {
+            break;
+        }
+        l_startPathFindingNode = jm_get_1__hI(l_startPathFindingNodeList, l_index);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_remove_1__hU(l_pathList, jgetf_geographicMapCellPosition(l_startPathFindingNode));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_addAt_2__hIU(l_pathList, 0, jgetf_geographicMapCellPosition(l_startPathFindingNode));
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BasePathFinderGraphVisitor__m_isValid_1__pO 2
+[ BasePathFinderGraphVisitor__m_isValid_1__pO this p_graphPath l_graphPath;
+    l_graphPath = p_graphPath;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn BasePathFinderGraphVisitor__m_getInvalidReason_1__pO 2
+[ BasePathFinderGraphVisitor__m_getInvalidReason_1__pO this p_graphPath l_graphPath;
+    l_graphPath = p_graphPath;
+    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+    return 0;
+    return 0;
+];
+! jcall BasePathFinderGraphVisitor__clinit 0
+! jcall BasePathFinderGraphVisitor__initFields 1
+! jcall BasePathFinderGraphVisitor__init_4 5
+! jcall BasePathFinderGraphVisitor__uset_edgeMinimum 2
+! jcall BasePathFinderGraphVisitor__uset_geographicMapInterface 2
+! jcall BasePathFinderGraphVisitor__uset_maxPathWeight 2
+! jcall BasePathFinderGraphVisitor__uset_minPathWeight 2
+! jcall PathFinderGraphVisitorBase__clinit 0
+! jcall PathFinderGraphVisitorBase__init_0 1
+! jcall StringUtil__s_getInstance_0 0
+! jcall jgetf_EMPTY_STRING 1
+! jcall jgetf_geographicMapCellPosition 1
+! jcall jm_addAt_2__hIU 3
+! jcall jm_get_1__hI 2
+! jcall jm_remove_1__hU 2
+! jcall jm_size_0 1
+! jcall jnew 2
+

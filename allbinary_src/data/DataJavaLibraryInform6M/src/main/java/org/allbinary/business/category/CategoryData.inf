@@ -1,0 +1,134 @@
+! jpackage org.allbinary.business.category
+! jclass CategoryData extends Object
+! jfield CategoryData PARENT NAME PATH LABEL VIEW LEVEL REQUEST ROOTCATEGORY UNCRYPTED_EXTENSION ENCRYPTED_EXTENSION
+Global CategoryData__sinit = 0;
+Global CategoryData__sv_instance = 0;
+! jfn CategoryData__sget_instance 0
+[ CategoryData__sget_instance;
+    CategoryData__clinit();
+    return CategoryData__sv_instance;
+    return 0;
+];
+! jfn CategoryData__sset_instance 1
+[ CategoryData__sset_instance v;
+    CategoryData__clinit();
+    CategoryData__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn CategoryData__clinit 0
+[ CategoryData__clinit;
+    if ((CategoryData__sinit ~= 0)) {
+        return 0;
+    }
+    CategoryData__sinit = 1;
+    Object__clinit();
+    CategoryData__sv_instance = CategoryData__new_0();
+    return 0;
+    return 0;
+];
+! jfn CategoryData__initFields 1
+[ CategoryData__initFields this;
+    CategoryData__uset_PARENT(this, jr_str(jr_lit(jls_f2957adee85572d4)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CategoryData__uset_NAME(this, jr_str(jr_lit(jls_9502f173eb93d1e1)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CategoryData__uset_PATH(this, jr_str(jr_lit(jls_914bdc06891a25d7)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CategoryData__uset_LABEL(this, jr_str(jr_lit(jls_e52282b281c80847)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CategoryData__uset_VIEW(this, jr_str(jr_lit(jls_2a6a594a83626f99)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CategoryData__uset_LEVEL(this, jr_str(jr_lit(jls_aa55dc9f2195d2e6)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CategoryData__uset_REQUEST(this, jr_str(jr_lit(jls_10573b873d2fa5a3)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CategoryData__uset_ROOTCATEGORY(this, jr_str(jr_lit(jls_3adbdb3ac060038a)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CategoryData__uset_UNCRYPTED_EXTENSION(this, jgetf_UNCRYPTED_EXTENSION(CommonDataFileStrings__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CategoryData__uset_ENCRYPTED_EXTENSION(this, jgetf_ENCRYPTED_EXTENSION(CommonDataFileStrings__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn CategoryData__s_getInstance_0 0
+[ CategoryData__s_getInstance_0;
+    CategoryData__clinit();
+    return CategoryData__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn CategoryData__init_0 1
+[ CategoryData__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CategoryData__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn CategoryData__new_0 0
+[ CategoryData__new_0 this;
+    CategoryData__clinit();
+    this = jnew(jcid_CategoryData, jsize_CategoryData);
+    CategoryData__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jstr jls_10573b873d2fa5a3 114 101 113 117 101 115 116
+! jstr jls_2a6a594a83626f99 67 65 84 69 71 79 82 89 95 86 73 69 87 95 67 65 84 69 71 79 82 89
+! jstr jls_3adbdb3ac060038a 67 97 116 101 103 111 114 121
+! jstr jls_914bdc06891a25d7 67 65 84 69 71 79 82 89 95 80 65 84 72
+! jstr jls_9502f173eb93d1e1 67 65 84 69 71 79 82 89 95 78 65 77 69
+! jstr jls_aa55dc9f2195d2e6 67 65 84 69 71 79 82 89 95 76 69 86 69 76
+! jstr jls_e52282b281c80847 67 65 84 69 71 79 82 89 95 76 65 66 69 76
+! jstr jls_f2957adee85572d4 67 65 84 69 71 79 82 89 95 80 65 82 69 78 84
+! jcall CategoryData__clinit 0
+! jcall CategoryData__initFields 1
+! jcall CategoryData__init_0 1
+! jcall CategoryData__new_0 0
+! jcall CategoryData__sget_instance 0
+! jcall CategoryData__uset_ENCRYPTED_EXTENSION 2
+! jcall CategoryData__uset_LABEL 2
+! jcall CategoryData__uset_LEVEL 2
+! jcall CategoryData__uset_NAME 2
+! jcall CategoryData__uset_PARENT 2
+! jcall CategoryData__uset_PATH 2
+! jcall CategoryData__uset_REQUEST 2
+! jcall CategoryData__uset_ROOTCATEGORY 2
+! jcall CategoryData__uset_UNCRYPTED_EXTENSION 2
+! jcall CategoryData__uset_VIEW 2
+! jcall CommonDataFileStrings__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jgetf_ENCRYPTED_EXTENSION 1
+! jcall jgetf_UNCRYPTED_EXTENSION 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

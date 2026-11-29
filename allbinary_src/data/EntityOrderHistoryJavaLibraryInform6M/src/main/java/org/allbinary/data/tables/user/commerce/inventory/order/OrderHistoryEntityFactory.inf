@@ -1,0 +1,92 @@
+! jpackage org.allbinary.data.tables.user.commerce.inventory.order
+! jclass OrderHistoryEntityFactory extends Object
+Global OrderHistoryEntityFactory__sinit = 0;
+! jfn OrderHistoryEntityFactory__clinit 0
+[ OrderHistoryEntityFactory__clinit;
+    if ((OrderHistoryEntityFactory__sinit ~= 0)) {
+        return 0;
+    }
+    OrderHistoryEntityFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn OrderHistoryEntityFactory__initFields 1
+[ OrderHistoryEntityFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn OrderHistoryEntityFactory__init_0 1
+[ OrderHistoryEntityFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    OrderHistoryEntityFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn OrderHistoryEntityFactory__new_0 0
+[ OrderHistoryEntityFactory__new_0 this;
+    OrderHistoryEntityFactory__clinit();
+    this = jnew(jcid_OrderHistoryEntityFactory, jsize_OrderHistoryEntityFactory);
+    OrderHistoryEntityFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn OrderHistoryEntityFactory__s_getInstance_0 0
+[ OrderHistoryEntityFactory__s_getInstance_0 l_logUtil l_e l_commonStrings;
+    OrderHistoryEntityFactory__clinit();
+    l_logUtil = LogUtil__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    while (1) {
+        return OrderHistoryEntity__new_0();
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        l_commonStrings = CommonStrings__s_getInstance_0();
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSSSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_str(jr_lit(jls_ecc20709c97a8827)), jgetf_GET_INSTANCE(l_commonStrings), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return 0;
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_ecc20709c97a8827 79 114 100 101 114 72 105 115 116 111 114 121 69 110 116 105 116 121 70 97 99 116 111 114 121
+! jcall CommonStrings__s_getInstance_0 0
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall OrderHistoryEntityFactory__clinit 0
+! jcall OrderHistoryEntityFactory__initFields 1
+! jcall OrderHistoryEntityFactory__init_0 1
+! jcall OrderHistoryEntity__new_0 0
+! jcall jgetf_ENTITYFACTORYERROR 1
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_GET_INSTANCE 1
+! jcall jm_contains_1__hU 2
+! jcall jm_put_4__hSSSU 5
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_lit 1
+! jcall jr_str 1
+

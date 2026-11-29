@@ -1,0 +1,239 @@
+! jpackage org.allbinary.globals
+! jclass FREEBLISKET_PATH_GLOBALS extends Object
+! jfield FREEBLISKET_PATH_GLOBALS INSTALLPATH XSLPATH TEMPLATEPATH STYLEPATH THEMEPATH DBINITPATH LINEDATAPATH CONFIGURATIONPATH USERCONFIGURATIONPATH CONTEXTCONFIGURATIONPATH LICENSEERRORPAGE ERRORPAGE
+Global FREEBLISKET_PATH_GLOBALS__sinit = 0;
+Global FREEBLISKET_PATH_GLOBALS__sv_instance = 0;
+! jfn FREEBLISKET_PATH_GLOBALS__sget_instance 0
+[ FREEBLISKET_PATH_GLOBALS__sget_instance;
+    FREEBLISKET_PATH_GLOBALS__clinit();
+    return FREEBLISKET_PATH_GLOBALS__sv_instance;
+    return 0;
+];
+! jfn FREEBLISKET_PATH_GLOBALS__sset_instance 1
+[ FREEBLISKET_PATH_GLOBALS__sset_instance v;
+    FREEBLISKET_PATH_GLOBALS__clinit();
+    FREEBLISKET_PATH_GLOBALS__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn FREEBLISKET_PATH_GLOBALS__clinit 0
+[ FREEBLISKET_PATH_GLOBALS__clinit;
+    if ((FREEBLISKET_PATH_GLOBALS__sinit ~= 0)) {
+        return 0;
+    }
+    FREEBLISKET_PATH_GLOBALS__sinit = 1;
+    Object__clinit();
+    FREEBLISKET_PATH_GLOBALS__sv_instance = FREEBLISKET_PATH_GLOBALS__new_0();
+    return 0;
+    return 0;
+];
+! jfn FREEBLISKET_PATH_GLOBALS__initFields 1
+[ FREEBLISKET_PATH_GLOBALS__initFields this;
+    FREEBLISKET_PATH_GLOBALS__uset_TEMPLATEPATH(this, jr_concat(jr_str(jr_lit(jls_66f6181bcb4cff4c)), jgetf_SEPARATOR(AbPathData__s_getInstance_0())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    FREEBLISKET_PATH_GLOBALS__uset_STYLEPATH(this, jr_concat(jr_concat(FREEBLISKET_PATH_GLOBALS__uget_TEMPLATEPATH(this), jr_str(jr_lit(jls_a1b01e734b573fca))), jgetf_SEPARATOR(AbPathData__s_getInstance_0())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    FREEBLISKET_PATH_GLOBALS__uset_THEMEPATH(this, jr_concat(jr_concat(FREEBLISKET_PATH_GLOBALS__uget_STYLEPATH(this), jr_str(jr_lit(jls_f484570d7cf55702))), jgetf_SEPARATOR(AbPathData__s_getInstance_0())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    FREEBLISKET_PATH_GLOBALS__uset_DBINITPATH(this, jr_concat(jr_concat(jgetf_INIT_PATH(PATH_GLOBALS__s_getInstance_0()), jr_str(jr_lit(jls_d77d5e503ad1439f))), jgetf_SEPARATOR(AbPathData__s_getInstance_0())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    FREEBLISKET_PATH_GLOBALS__uset_LINEDATAPATH(this, jr_concat(jr_concat(jgetf_INIT_PATH(PATH_GLOBALS__s_getInstance_0()), jr_str(jr_lit(jls_16ad03c7c46ad2b1))), jgetf_SEPARATOR(AbPathData__s_getInstance_0())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    FREEBLISKET_PATH_GLOBALS__uset_LICENSEERRORPAGE(this, jr_str(jr_lit(jls_254e7552ee4832e9)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    FREEBLISKET_PATH_GLOBALS__uset_ERRORPAGE(this, jr_str(jr_lit(jls_f11b7bcb5d941f73)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn FREEBLISKET_PATH_GLOBALS__s_getInstance_0 0
+[ FREEBLISKET_PATH_GLOBALS__s_getInstance_0;
+    FREEBLISKET_PATH_GLOBALS__clinit();
+    return FREEBLISKET_PATH_GLOBALS__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn FREEBLISKET_PATH_GLOBALS__init_0 1
+[ FREEBLISKET_PATH_GLOBALS__init_0 this l_stringBuffer;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    FREEBLISKET_PATH_GLOBALS__initFields(this);
+    l_stringBuffer = StringMaker__new_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_19ad89bc3e3c9d7e)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SEPARATOR(AbPathData__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    FREEBLISKET_PATH_GLOBALS__uset_INSTALLPATH(this, jm_toString_0(l_stringBuffer));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_INIT_PATH(PATH_GLOBALS__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_59a14a5786fe7a10)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SEPARATOR(AbPathData__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    FREEBLISKET_PATH_GLOBALS__uset_XSLPATH(this, jm_toString_0(l_stringBuffer));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, FREEBLISKET_PATH_GLOBALS__uget_XSLPATH(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_ccd1066343c95877)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SEPARATOR(AbPathData__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    FREEBLISKET_PATH_GLOBALS__uset_CONFIGURATIONPATH(this, jm_toString_0(l_stringBuffer));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, FREEBLISKET_PATH_GLOBALS__uget_CONFIGURATIONPATH(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_ee11cbb19052e40b)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SEPARATOR(AbPathData__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    FREEBLISKET_PATH_GLOBALS__uset_USERCONFIGURATIONPATH(this, jm_toString_0(l_stringBuffer));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, FREEBLISKET_PATH_GLOBALS__uget_CONFIGURATIONPATH(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_5c18ef72771564b7)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SEPARATOR(AbPathData__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    FREEBLISKET_PATH_GLOBALS__uset_CONTEXTCONFIGURATIONPATH(this, jm_toString_0(l_stringBuffer));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn FREEBLISKET_PATH_GLOBALS__new_0 0
+[ FREEBLISKET_PATH_GLOBALS__new_0 this;
+    FREEBLISKET_PATH_GLOBALS__clinit();
+    this = jnew(jcid_FREEBLISKET_PATH_GLOBALS, jsize_FREEBLISKET_PATH_GLOBALS);
+    FREEBLISKET_PATH_GLOBALS__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jstr jls_16ad03c7c46ad2b1 108 105 110 101 68 97 116 97
+! jstr jls_19ad89bc3e3c9d7e 105 110 115 116 97 108 108
+! jstr jls_254e7552ee4832e9 76 105 99 101 110 115 105 110 103 69 114 114 111 114 46 106 115 112
+! jstr jls_59a14a5786fe7a10 118 105 101 119 115
+! jstr jls_5c18ef72771564b7 99 111 110 116 101 120 116
+! jstr jls_66f6181bcb4cff4c 116 101 109 112 108 97 116 101
+! jstr jls_a1b01e734b573fca 115 116 121 108 101
+! jstr jls_ccd1066343c95877 99 111 110 102 105 103 117 114 97 116 105 111 110
+! jstr jls_d77d5e503ad1439f 100 98
+! jstr jls_ee11cbb19052e40b 117 115 101 114
+! jstr jls_f11b7bcb5d941f73 69 114 114 111 114 46 106 115 112
+! jstr jls_f484570d7cf55702 116 104 101 109 101
+! jcall AbPathData__s_getInstance_0 0
+! jcall FREEBLISKET_PATH_GLOBALS__clinit 0
+! jcall FREEBLISKET_PATH_GLOBALS__initFields 1
+! jcall FREEBLISKET_PATH_GLOBALS__init_0 1
+! jcall FREEBLISKET_PATH_GLOBALS__new_0 0
+! jcall FREEBLISKET_PATH_GLOBALS__sget_instance 0
+! jcall FREEBLISKET_PATH_GLOBALS__uget_CONFIGURATIONPATH 1
+! jcall FREEBLISKET_PATH_GLOBALS__uget_STYLEPATH 1
+! jcall FREEBLISKET_PATH_GLOBALS__uget_TEMPLATEPATH 1
+! jcall FREEBLISKET_PATH_GLOBALS__uget_XSLPATH 1
+! jcall FREEBLISKET_PATH_GLOBALS__uset_CONFIGURATIONPATH 2
+! jcall FREEBLISKET_PATH_GLOBALS__uset_CONTEXTCONFIGURATIONPATH 2
+! jcall FREEBLISKET_PATH_GLOBALS__uset_DBINITPATH 2
+! jcall FREEBLISKET_PATH_GLOBALS__uset_ERRORPAGE 2
+! jcall FREEBLISKET_PATH_GLOBALS__uset_INSTALLPATH 2
+! jcall FREEBLISKET_PATH_GLOBALS__uset_LICENSEERRORPAGE 2
+! jcall FREEBLISKET_PATH_GLOBALS__uset_LINEDATAPATH 2
+! jcall FREEBLISKET_PATH_GLOBALS__uset_STYLEPATH 2
+! jcall FREEBLISKET_PATH_GLOBALS__uset_TEMPLATEPATH 2
+! jcall FREEBLISKET_PATH_GLOBALS__uset_THEMEPATH 2
+! jcall FREEBLISKET_PATH_GLOBALS__uset_USERCONFIGURATIONPATH 2
+! jcall FREEBLISKET_PATH_GLOBALS__uset_XSLPATH 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall PATH_GLOBALS__s_getInstance_0 0
+! jcall StringMaker__new_0 0
+! jcall jgetf_INIT_PATH 1
+! jcall jgetf_SEPARATOR 1
+! jcall jm_append_1__hS 2
+! jcall jm_delete_2__hII 3
+! jcall jm_length_0 1
+! jcall jm_toString_0 1
+! jcall jnew 2
+! jcall jr_concat 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

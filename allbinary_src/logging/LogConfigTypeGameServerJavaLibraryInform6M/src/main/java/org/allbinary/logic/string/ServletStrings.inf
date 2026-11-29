@@ -1,0 +1,90 @@
+! jpackage org.allbinary.logic.string
+! jclass ServletStrings extends Object
+! jfield ServletStrings DOPOST DOGET REQUEST_EXCEPTION
+Global ServletStrings__sinit = 0;
+Global ServletStrings__sv_instance = 0;
+! jfn ServletStrings__sget_instance 0
+[ ServletStrings__sget_instance;
+    ServletStrings__clinit();
+    return ServletStrings__sv_instance;
+    return 0;
+];
+! jfn ServletStrings__sset_instance 1
+[ ServletStrings__sset_instance v;
+    ServletStrings__clinit();
+    ServletStrings__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn ServletStrings__clinit 0
+[ ServletStrings__clinit;
+    if ((ServletStrings__sinit ~= 0)) {
+        return 0;
+    }
+    ServletStrings__sinit = 1;
+    Object__clinit();
+    ServletStrings__sv_instance = ServletStrings__new_0();
+    return 0;
+    return 0;
+];
+! jfn ServletStrings__initFields 1
+[ ServletStrings__initFields this;
+    ServletStrings__uset_DOPOST(this, jr_str(jr_lit(jls_afaa9e78302a8446)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ServletStrings__uset_DOGET(this, jr_str(jr_lit(jls_e194e70fa88fb46d)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ServletStrings__uset_REQUEST_EXCEPTION(this, jr_str(jr_lit(jls_a71e35f44c09673b)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ServletStrings__init_0 1
+[ ServletStrings__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return ServletStrings__initFields(this);
+    return 0;
+];
+! jfn ServletStrings__new_0 0
+[ ServletStrings__new_0 this;
+    ServletStrings__clinit();
+    this = jnew(jcid_ServletStrings, jsize_ServletStrings);
+    ServletStrings__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ServletStrings__s_getInstance_0 0
+[ ServletStrings__s_getInstance_0;
+    ServletStrings__clinit();
+    return ServletStrings__sget_instance();
+    return 0;
+    return 0;
+];
+! jstr jls_a71e35f44c09673b 82 101 113 117 101 115 116 32 70 97 105 108 101 100
+! jstr jls_afaa9e78302a8446 100 111 80 111 115 116
+! jstr jls_e194e70fa88fb46d 100 111 71 101 116
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall ServletStrings__clinit 0
+! jcall ServletStrings__initFields 1
+! jcall ServletStrings__init_0 1
+! jcall ServletStrings__new_0 0
+! jcall ServletStrings__sget_instance 0
+! jcall ServletStrings__uset_DOGET 2
+! jcall ServletStrings__uset_DOPOST 2
+! jcall ServletStrings__uset_REQUEST_EXCEPTION 2
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

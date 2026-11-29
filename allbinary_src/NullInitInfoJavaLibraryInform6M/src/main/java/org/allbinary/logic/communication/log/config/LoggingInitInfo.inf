@@ -1,0 +1,264 @@
+! jpackage org.allbinary.logic.communication.log.config
+! jclass LoggingInitInfo extends Object
+Global LoggingInitInfo__sinit = 0;
+Global LoggingInitInfo__sv_logConfigInfoList = 0;
+! jfn LoggingInitInfo__sget_logConfigInfoList 0
+[ LoggingInitInfo__sget_logConfigInfoList;
+    LoggingInitInfo__clinit();
+    return LoggingInitInfo__sv_logConfigInfoList;
+    return 0;
+];
+! jfn LoggingInitInfo__sset_logConfigInfoList 1
+[ LoggingInitInfo__sset_logConfigInfoList v;
+    LoggingInitInfo__clinit();
+    LoggingInitInfo__sv_logConfigInfoList = v;
+    return v;
+    return 0;
+];
+Global LoggingInitInfo__sv_hasRead = 0;
+! jfn LoggingInitInfo__sget_hasRead 0
+[ LoggingInitInfo__sget_hasRead;
+    LoggingInitInfo__clinit();
+    return LoggingInitInfo__sv_hasRead;
+    return 0;
+];
+! jfn LoggingInitInfo__sset_hasRead 1
+[ LoggingInitInfo__sset_hasRead v;
+    LoggingInitInfo__clinit();
+    LoggingInitInfo__sv_hasRead = v;
+    return v;
+    return 0;
+];
+! jfn LoggingInitInfo__clinit 0
+[ LoggingInitInfo__clinit;
+    if ((LoggingInitInfo__sinit ~= 0)) {
+        return 0;
+    }
+    LoggingInitInfo__sinit = 1;
+    Object__clinit();
+    LoggingInitInfo__sv_logConfigInfoList = 0;
+    LoggingInitInfo__sv_hasRead = 0;
+    return 0;
+    return 0;
+];
+! jfn LoggingInitInfo__initFields 1
+[ LoggingInitInfo__initFields this;
+    return 0;
+    return 0;
+];
+! jfn LoggingInitInfo__init_0 1
+[ LoggingInitInfo__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    LoggingInitInfo__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn LoggingInitInfo__new_0 0
+[ LoggingInitInfo__new_0 this;
+    LoggingInitInfo__clinit();
+    this = jnew(jcid_LoggingInitInfo, jsize_LoggingInitInfo);
+    LoggingInitInfo__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn LoggingInitInfo__s_write_0 0
+[ LoggingInitInfo__s_write_0 l_e;
+    LoggingInitInfo__clinit();
+    while (1) {
+        LoggingInitInfo__sset_hasRead(0);
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        jthrow(l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn LoggingInitInfo__s_read_0 0
+[ LoggingInitInfo__s_read_0 l_e;
+    LoggingInitInfo__clinit();
+    while (1) {
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        jthrow(l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn LoggingInitInfo__s_setHasRead_1__pZ 1
+[ LoggingInitInfo__s_setHasRead_1__pZ p_value l_value;
+    LoggingInitInfo__clinit();
+    l_value = p_value;
+    LoggingInitInfo__sset_hasRead(l_value);
+    return 0;
+    return 0;
+];
+! jfn LoggingInitInfo__s_updateIfNeeded_0 0
+[ LoggingInitInfo__s_updateIfNeeded_0;
+    LoggingInitInfo__clinit();
+    if ((~~ LoggingInitInfo__sget_hasRead())) {
+        LoggingInitInfo__s_read_0();
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        LoggingInitInfo__sset_hasRead(1);
+        if ((LoggingInitInfo__sget_logConfigInfoList() == 0)) {
+            jthrow(Exception__new_1(jr_str(jr_lit(jls_225d26d36236fc24))));
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn LoggingInitInfo__m_isValid_0 1
+[ LoggingInitInfo__m_isValid_0 this l_e;
+    while (1) {
+        return 1;
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn LoggingInitInfo__s_set_1__pO 1
+[ LoggingInitInfo__s_set_1__pO p_logConfigInfoList l_logConfigInfoList;
+    LoggingInitInfo__clinit();
+    l_logConfigInfoList = p_logConfigInfoList;
+    LoggingInitInfo__sset_logConfigInfoList(l_logConfigInfoList);
+    return 0;
+    return 0;
+];
+! jfn LoggingInitInfo__s_get_0 0
+[ LoggingInitInfo__s_get_0;
+    LoggingInitInfo__clinit();
+    LoggingInitInfo__s_updateIfNeeded_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return LoggingInitInfo__sget_logConfigInfoList();
+    return 0;
+    return 0;
+];
+! jfn LoggingInitInfo__s_getTypeList_0 0
+[ LoggingInitInfo__s_getTypeList_0 l_allLogTypeVector l_size l_index jfirst_N67701 l_logConfigInfo l_logTypeVector;
+    LoggingInitInfo__clinit();
+    LoggingInitInfo__s_updateIfNeeded_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_allLogTypeVector = BasicArrayListD__new_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_size = jm_size_0(LoggingInitInfo__sget_logConfigInfoList());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_index = 0;
+    jfirst_N67701 = 1;
+    while (1) {
+        if ((~~ jfirst_N67701)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N67701 = 0;
+        if ((~~ (l_index < l_size))) {
+            break;
+        }
+        l_logConfigInfo = jr_aget(jgetf_objectArray(LoggingInitInfo__sget_logConfigInfoList()), l_index);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_logTypeVector = jm_getTypeVector_0(l_logConfigInfo);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if (jm_isEnabled_0(l_logConfigInfo)) {
+            jm_addAllList_1__hO(l_allLogTypeVector, l_logTypeVector);
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_allLogTypeVector;
+    return 0;
+    return 0;
+];
+! jfn LoggingInitInfo__m_getNumberOfLogConfigs_0 1
+[ LoggingInitInfo__m_getNumberOfLogConfigs_0 this;
+    return jm_size_0(LoggingInitInfo__sget_logConfigInfoList());
+    return 0;
+    return 0;
+];
+! jfn LoggingInitInfo__m_toString_0 1
+[ LoggingInitInfo__m_toString_0 this l_e;
+    while (1) {
+        return 0;
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        return jr_str(jr_lit(jls_902b0d55fddef6f8));
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_225d26d36236fc24 82 101 97 100 32 70 97 105 108 101 100
+! jstr jls_902b0d55fddef6f8 69 114 114 111 114
+! jcall BasicArrayListD__new_0 0
+! jcall Exception__new_1 1
+! jcall LoggingInitInfo__clinit 0
+! jcall LoggingInitInfo__initFields 1
+! jcall LoggingInitInfo__init_0 1
+! jcall LoggingInitInfo__s_read_0 0
+! jcall LoggingInitInfo__s_updateIfNeeded_0 0
+! jcall LoggingInitInfo__sget_hasRead 0
+! jcall LoggingInitInfo__sget_logConfigInfoList 0
+! jcall LoggingInitInfo__sset_hasRead 1
+! jcall LoggingInitInfo__sset_logConfigInfoList 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jgetf_objectArray 1
+! jcall jm_addAllList_1__hO 2
+! jcall jm_getTypeVector_0 1
+! jcall jm_isEnabled_0 1
+! jcall jm_size_0 1
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_catch 1
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jthrow 1
+

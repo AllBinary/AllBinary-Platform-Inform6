@@ -1,0 +1,54 @@
+! jpackage org.allbinary.input.motion.button
+! jclass TouchButtonsPaintableFactory extends Object
+Global TouchButtonsPaintableFactory__sinit = 0;
+! jfn TouchButtonsPaintableFactory__clinit 0
+[ TouchButtonsPaintableFactory__clinit;
+    if ((TouchButtonsPaintableFactory__sinit ~= 0)) {
+        return 0;
+    }
+    TouchButtonsPaintableFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn TouchButtonsPaintableFactory__initFields 1
+[ TouchButtonsPaintableFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn TouchButtonsPaintableFactory__init_0 1
+[ TouchButtonsPaintableFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return TouchButtonsPaintableFactory__initFields(this);
+    return 0;
+];
+! jfn TouchButtonsPaintableFactory__new_0 0
+[ TouchButtonsPaintableFactory__new_0 this;
+    TouchButtonsPaintableFactory__clinit();
+    this = jnew(jcid_TouchButtonsPaintableFactory, jsize_TouchButtonsPaintableFactory);
+    TouchButtonsPaintableFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn TouchButtonsPaintableFactory__s_getInstance_1__pO 1
+[ TouchButtonsPaintableFactory__s_getInstance_1__pO p_basicColor l_basicColor;
+    TouchButtonsPaintableFactory__clinit();
+    l_basicColor = p_basicColor;
+    return TouchButtonsPaintable__new_1(l_basicColor);
+    return 0;
+    return 0;
+];
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall TouchButtonsPaintableFactory__clinit 0
+! jcall TouchButtonsPaintableFactory__initFields 1
+! jcall TouchButtonsPaintableFactory__init_0 1
+! jcall TouchButtonsPaintable__new_1 1
+! jcall jnew 2
+

@@ -1,0 +1,87 @@
+! jpackage org.allbinary.graphics.opengles
+! jclass OpenGLUtil extends Object
+Global OpenGLUtil__sinit = 0;
+Global OpenGLUtil__sv_instance = 0;
+! jfn OpenGLUtil__sget_instance 0
+[ OpenGLUtil__sget_instance;
+    OpenGLUtil__clinit();
+    return OpenGLUtil__sv_instance;
+    return 0;
+];
+! jfn OpenGLUtil__sset_instance 1
+[ OpenGLUtil__sset_instance v;
+    OpenGLUtil__clinit();
+    OpenGLUtil__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn OpenGLUtil__clinit 0
+[ OpenGLUtil__clinit;
+    if ((OpenGLUtil__sinit ~= 0)) {
+        return 0;
+    }
+    OpenGLUtil__sinit = 1;
+    Object__clinit();
+    OpenGLUtil__sv_instance = OpenGLUtil__new_0();
+    return 0;
+    return 0;
+];
+! jfn OpenGLUtil__initFields 1
+[ OpenGLUtil__initFields this;
+    return 0;
+    return 0;
+];
+! jfn OpenGLUtil__init_0 1
+[ OpenGLUtil__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return OpenGLUtil__initFields(this);
+    return 0;
+];
+! jfn OpenGLUtil__new_0 0
+[ OpenGLUtil__new_0 this;
+    OpenGLUtil__clinit();
+    this = jnew(jcid_OpenGLUtil, jsize_OpenGLUtil);
+    OpenGLUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn OpenGLUtil__s_getInstance_0 0
+[ OpenGLUtil__s_getInstance_0;
+    OpenGLUtil__clinit();
+    return OpenGLUtil__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn OpenGLUtil__m_addImage_1__pO 2
+[ OpenGLUtil__m_addImage_1__pO this p_image l_image;
+    l_image = p_image;
+    return l_image;
+    return 0;
+    return 0;
+];
+! jfn OpenGLUtil__m_clear_0 1
+[ OpenGLUtil__m_clear_0 this;
+    return 0;
+    return 0;
+];
+! jfn OpenGLUtil__m_addRunnable_1__pO 2
+[ OpenGLUtil__m_addRunnable_1__pO this p_runnable l_runnable;
+    l_runnable = p_runnable;
+    return 0;
+    return 0;
+];
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall OpenGLUtil__clinit 0
+! jcall OpenGLUtil__initFields 1
+! jcall OpenGLUtil__init_0 1
+! jcall OpenGLUtil__new_0 0
+! jcall OpenGLUtil__sget_instance 0
+! jcall jnew 2
+

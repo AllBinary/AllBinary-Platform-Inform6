@@ -1,0 +1,45 @@
+! jpackage org.allbinary.graphics.form.item
+! jclass ABImageStringItem extends Object
+Global ABImageStringItem__sinit = 0;
+! jfn ABImageStringItem__clinit 0
+[ ABImageStringItem__clinit;
+    if ((ABImageStringItem__sinit ~= 0)) {
+        return 0;
+    }
+    ABImageStringItem__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn ABImageStringItem__initFields 1
+[ ABImageStringItem__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ABImageStringItem__init_0 1
+[ ABImageStringItem__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return ABImageStringItem__initFields(this);
+    return 0;
+];
+! jfn ABImageStringItem__new_0 0
+[ ABImageStringItem__new_0 this;
+    ABImageStringItem__clinit();
+    this = jnew(jcid_ABImageStringItem, jsize_ABImageStringItem);
+    ABImageStringItem__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall ABImageStringItem__clinit 0
+! jcall ABImageStringItem__initFields 1
+! jcall ABImageStringItem__init_0 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

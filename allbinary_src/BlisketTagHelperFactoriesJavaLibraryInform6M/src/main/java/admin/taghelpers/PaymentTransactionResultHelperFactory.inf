@@ -1,0 +1,89 @@
+! jpackage admin.taghelpers
+! jclass PaymentTransactionResultHelperFactory extends TagHelperFactory
+! jfield PaymentTransactionResultHelperFactory logUtil
+Global PaymentTransactionResultHelperFactory__sinit = 0;
+! jfn PaymentTransactionResultHelperFactory__clinit 0
+[ PaymentTransactionResultHelperFactory__clinit;
+    if ((PaymentTransactionResultHelperFactory__sinit ~= 0)) {
+        return 0;
+    }
+    PaymentTransactionResultHelperFactory__sinit = 1;
+    TagHelperFactory__clinit();
+    return 0;
+    return 0;
+];
+! jfn PaymentTransactionResultHelperFactory__initFields 1
+[ PaymentTransactionResultHelperFactory__initFields this;
+    PaymentTransactionResultHelperFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn PaymentTransactionResultHelperFactory__init_0 1
+[ PaymentTransactionResultHelperFactory__init_0 this;
+    TagHelperFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PaymentTransactionResultHelperFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn PaymentTransactionResultHelperFactory__new_0 0
+[ PaymentTransactionResultHelperFactory__new_0 this;
+    PaymentTransactionResultHelperFactory__clinit();
+    this = jnew(jcid_PaymentTransactionResultHelperFactory, jsize_PaymentTransactionResultHelperFactory);
+    PaymentTransactionResultHelperFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn PaymentTransactionResultHelperFactory__m_getInstance_2__pOO 3
+[ PaymentTransactionResultHelperFactory__m_getInstance_2__pOO this p_hashMap p_pageContext l_hashMap l_pageContext l_e;
+    l_hashMap = p_hashMap;
+    l_pageContext = p_pageContext;
+    while (1) {
+        return PaymentTransactionResultHelper__new_2(l_hashMap, l_pageContext);
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(PaymentTransactionResultHelperFactory__uget_logUtil(this), jgetf_EXCEPTION(PaymentTransactionResultHelperFactory__uget_commonStrings(this)), this, jgetf_GET_INSTANCE(PaymentTransactionResultHelperFactory__uget_commonStrings(this)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return 0;
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall PaymentTransactionResultHelperFactory__clinit 0
+! jcall PaymentTransactionResultHelperFactory__initFields 1
+! jcall PaymentTransactionResultHelperFactory__init_0 1
+! jcall PaymentTransactionResultHelperFactory__uget_commonStrings 1
+! jcall PaymentTransactionResultHelperFactory__uget_logUtil 1
+! jcall PaymentTransactionResultHelperFactory__uset_logUtil 2
+! jcall PaymentTransactionResultHelper__new_2 2
+! jcall TagHelperFactory__clinit 0
+! jcall TagHelperFactory__init_0 1
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_GET_INSTANCE 1
+! jcall jgetf_TAGHELPERFACTORYERROR 1
+! jcall jm_contains_1__hU 2
+! jcall jm_put_4__hSOSU 5
+! jcall jnew 2
+! jcall jr_catch 1
+

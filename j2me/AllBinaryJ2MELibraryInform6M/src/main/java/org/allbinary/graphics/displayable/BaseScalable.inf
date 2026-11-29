@@ -1,0 +1,72 @@
+! jpackage org.allbinary.graphics.displayable
+! jclass BaseScalable extends Object implements ScalableListener
+Global BaseScalable__sinit = 0;
+! jfn BaseScalable__clinit 0
+[ BaseScalable__clinit;
+    if ((BaseScalable__sinit ~= 0)) {
+        return 0;
+    }
+    BaseScalable__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn BaseScalable__initFields 1
+[ BaseScalable__initFields this;
+    return 0;
+    return 0;
+];
+! jfn BaseScalable__init_0 1
+[ BaseScalable__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return BaseScalable__initFields(this);
+    return 0;
+];
+! jfn BaseScalable__new_0 0
+[ BaseScalable__new_0 this;
+    BaseScalable__clinit();
+    this = jnew(jcid_BaseScalable, jsize_BaseScalable);
+    BaseScalable__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn BaseScalable__m_getRatio_1__pD 2
+[ BaseScalable__m_getRatio_1__pD this p_ratio l_ratio;
+    l_ratio = p_ratio;
+    return $3F800000;
+    return 0;
+    return 0;
+];
+! jfn BaseScalable__m_getLeft_1__pI 2
+[ BaseScalable__m_getLeft_1__pI this p_xOffset l_xOffset;
+    l_xOffset = p_xOffset;
+    return ($FFFFFFFF);
+    return 0;
+    return 0;
+];
+! jfn BaseScalable__m_getTop_1__pI 2
+[ BaseScalable__m_getTop_1__pI this p_yOffset l_yOffset;
+    l_yOffset = p_yOffset;
+    return ($FFFFFFFF);
+    return 0;
+    return 0;
+];
+! jfn BaseScalable__m_scale_1__pD 2
+[ BaseScalable__m_scale_1__pD this p_ratio l_ratio;
+    l_ratio = p_ratio;
+    return 0;
+    return 0;
+];
+! jcall BaseScalable__clinit 0
+! jcall BaseScalable__initFields 1
+! jcall BaseScalable__init_0 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

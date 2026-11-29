@@ -1,0 +1,57 @@
+! jpackage org.allbinary.graphics.j2me.workarea.canvas
+! jclass CanvasTreeLabel extends Object
+! jfield CanvasTreeLabel label
+Global CanvasTreeLabel__sinit = 0;
+! jfn CanvasTreeLabel__clinit 0
+[ CanvasTreeLabel__clinit;
+    if ((CanvasTreeLabel__sinit ~= 0)) {
+        return 0;
+    }
+    CanvasTreeLabel__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn CanvasTreeLabel__initFields 1
+[ CanvasTreeLabel__initFields this;
+    return 0;
+    return 0;
+];
+! jfn CanvasTreeLabel__init_1 2
+[ CanvasTreeLabel__init_1 this p_str l_str;
+    l_str = p_str;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CanvasTreeLabel__initFields(this);
+    CanvasTreeLabel__uset_label(this, l_str);
+    return 0;
+    return 0;
+];
+! jfn CanvasTreeLabel__new_1 1
+[ CanvasTreeLabel__new_1 p_str this;
+    CanvasTreeLabel__clinit();
+    this = jnew(jcid_CanvasTreeLabel, jsize_CanvasTreeLabel);
+    CanvasTreeLabel__init_1(this, p_str);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn CanvasTreeLabel__m_toString_0 1
+[ CanvasTreeLabel__m_toString_0 this;
+    return CanvasTreeLabel__uget_label(this);
+    return 0;
+    return 0;
+];
+! jcall CanvasTreeLabel__clinit 0
+! jcall CanvasTreeLabel__initFields 1
+! jcall CanvasTreeLabel__init_1 2
+! jcall CanvasTreeLabel__uget_label 1
+! jcall CanvasTreeLabel__uset_label 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

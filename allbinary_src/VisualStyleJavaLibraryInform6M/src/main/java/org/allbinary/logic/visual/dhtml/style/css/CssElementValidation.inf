@@ -1,0 +1,188 @@
+! jpackage org.allbinary.logic.visual.dhtml.style.css
+! jclass CssElementValidation extends CssElementView implements ValidationInterface
+! jfield CssElementValidation logUtil
+Global CssElementValidation__sinit = 0;
+! jfn CssElementValidation__clinit 0
+[ CssElementValidation__clinit;
+    if ((CssElementValidation__sinit ~= 0)) {
+        return 0;
+    }
+    CssElementValidation__sinit = 1;
+    CssElementView__clinit();
+    return 0;
+    return 0;
+];
+! jfn CssElementValidation__initFields 1
+[ CssElementValidation__initFields this;
+    CssElementValidation__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn CssElementValidation__init_0 1
+[ CssElementValidation__init_0 this;
+    CssElementView__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CssElementValidation__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn CssElementValidation__new_0 0
+[ CssElementValidation__new_0 this;
+    CssElementValidation__clinit();
+    this = jnew(jcid_CssElementValidation, jsize_CssElementValidation);
+    CssElementValidation__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn CssElementValidation__init_1 2
+[ CssElementValidation__init_1 this p_node l_node;
+    l_node = p_node;
+    CssElementView__init_1(this, l_node);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CssElementValidation__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn CssElementValidation__new_1 1
+[ CssElementValidation__new_1 p_node this;
+    CssElementValidation__clinit();
+    this = jnew(jcid_CssElementValidation, jsize_CssElementValidation);
+    CssElementValidation__init_1(this, p_node);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn CssElementValidation__m_isValid_0 1
+[ CssElementValidation__m_isValid_0 this l_valid l_e;
+    while (1) {
+        l_valid = 1;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(CssElementValidation__uget_logUtil(this), jr_str(jr_lit(jls_76edace9b355c2f8)), this, jgetf_IS_VALID(CssElementValidation__uget_commonStrings(this)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(CssElementValidation__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_01edaf967aab7bdb)), jr_strOf(l_valid)), this, jgetf_IS_VALID(CssElementValidation__uget_commonStrings(this)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        return l_valid;
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(CssElementValidation__uget_logUtil(this), jr_str(jr_lit(jls_5098e7fd8387788f)), this, jgetf_IS_VALID(CssElementValidation__uget_commonStrings(this)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return 0;
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn CssElementValidation__m_validationInfo_0 1
+[ CssElementValidation__m_validationInfo_0 this l_stringBuffer l_e;
+    while (1) {
+        l_stringBuffer = StringMaker__new_0();
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_append_1__hU(l_stringBuffer, jm_getValue_0(this));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_7127636b639d601d)));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        return jm_toString_0(l_stringBuffer);
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(CssElementValidation__uget_logUtil(this), jr_str(jr_lit(jls_1b53119f0ad9ba5a)), this, jr_str(jr_lit(jls_214e90bdefb51a26)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return jr_str(jr_lit(jls_8717f89fed0c16f2));
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn CssElementValidation__m_toValidationInfoDoc_0 1
+[ CssElementValidation__m_toValidationInfoDoc_0 this;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn CssElementValidation__m_toValidationInfoNode_1__pO 2
+[ CssElementValidation__m_toValidationInfoNode_1__pO this p_document l_document;
+    l_document = p_document;
+    return 0;
+    return 0;
+    return 0;
+];
+! jstr jls_01edaf967aab7bdb 67 115 115 69 108 101 109 101 110 116 86 97 108 105 100 97 116 105 111 110 58 32
+! jstr jls_1b53119f0ad9ba5a 70 97 105 108 101 100 32 116 111 32 103 101 110 101 114 97 116 101 32 118 97 108 105 100 97 116 105 111 110 32 105 110 102 111 32 101 114 114 111 114
+! jstr jls_214e90bdefb51a26 118 97 108 105 100 97 116 105 111 110 73 110 102 111 40 41
+! jstr jls_5098e7fd8387788f 70 97 105 108 101 100 32 116 111 32 118 97 108 105 100 97 116 101 32 100 97 116 97
+! jstr jls_7127636b639d601d 32 67 115 115 32 83 116 121 108 101 32 105 115 32 110 111 116 32 118 97 108 105 100 46
+! jstr jls_76edace9b355c2f8 67 115 115 69 108 101 109 101 110 116 86 97 108 105 100 97 116 105 111 110
+! jstr jls_8717f89fed0c16f2 69 114 114 111 114 32 86 97 108 105 100 97 116 105 110 103 32 68 97 116 97
+! jcall CssElementValidation__clinit 0
+! jcall CssElementValidation__initFields 1
+! jcall CssElementValidation__init_0 1
+! jcall CssElementValidation__init_1 2
+! jcall CssElementValidation__uget_commonStrings 1
+! jcall CssElementValidation__uget_logUtil 1
+! jcall CssElementValidation__uset_logUtil 2
+! jcall CssElementView__clinit 0
+! jcall CssElementView__init_0 1
+! jcall CssElementView__init_1 2
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall StringMaker__new_0 0
+! jcall jgetf_IS_VALID 1
+! jcall jgetf_VIEW 1
+! jcall jgetf_VIEWERROR 1
+! jcall jm_append_1__hS 2
+! jcall jm_append_1__hU 2
+! jcall jm_contains_1__hU 2
+! jcall jm_getValue_0 1
+! jcall jm_putF_3__hSOS 4
+! jcall jm_put_4__hSOSU 5
+! jcall jm_toString_0 1
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_concat 2
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jr_strOf 1
+

@@ -1,0 +1,639 @@
+! jpackage org.allbinary.image.gui
+! jclass MirrorImageJPanel extends JPanel implements ImageProcessorInputCompositeInterface
+! jfield MirrorImageJPanel logUtil commonStrings imageStrings imageProcessorInput result buttonGroup generateJButton horizontalJCheckBox jLabel2 jLayeredPane1 jPanel1 jPanel2 jPanel3 renameJRadioButton verticleJCheckBox writeOverOriginalJRadioButton
+Global MirrorImageJPanel__sinit = 0;
+! jfn MirrorImageJPanel__clinit 0
+[ MirrorImageJPanel__clinit;
+    if ((MirrorImageJPanel__sinit ~= 0)) {
+        return 0;
+    }
+    MirrorImageJPanel__sinit = 1;
+    JPanel__clinit();
+    return 0;
+    return 0;
+];
+! jfn MirrorImageJPanel__initFields 1
+[ MirrorImageJPanel__initFields this;
+    MirrorImageJPanel__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MirrorImageJPanel__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MirrorImageJPanel__uset_imageStrings(this, ImageStrings__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn MirrorImageJPanel__init_1 2
+[ MirrorImageJPanel__init_1 this p_imageProcessorInput l_imageProcessorInput;
+    l_imageProcessorInput = p_imageProcessorInput;
+    JPanel__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MirrorImageJPanel__initFields(this);
+    jm_putF_3__hSOS(MirrorImageJPanel__uget_logUtil(this), jr_str(jr_lit(jls_c2efe4bbd13e6cb0)), this, jgetf_CONSTRUCTOR(MirrorImageJPanel__uget_commonStrings(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_initComponents_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MirrorImageJPanel__uset_imageProcessorInput(this, l_imageProcessorInput);
+    return 0;
+    return 0;
+];
+! jfn MirrorImageJPanel__new_1 1
+[ MirrorImageJPanel__new_1 p_imageProcessorInput this;
+    MirrorImageJPanel__clinit();
+    this = jnew(jcid_MirrorImageJPanel, jsize_MirrorImageJPanel);
+    MirrorImageJPanel__init_1(this, p_imageProcessorInput);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn MirrorImageJPanel__m_process_0 1
+[ MirrorImageJPanel__m_process_0 this;
+    jm_start_0(MirrorImageJPanel_1__new_1(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn MirrorImageJPanel__m_initComponents_0 1
+[ MirrorImageJPanel__m_initComponents_0 this l_jPanel1Layout l_jPanel2Layout l_jPanel3Layout l_layout;
+    MirrorImageJPanel__uset_jLayeredPane1(this, JLayeredPane__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MirrorImageJPanel__uset_buttonGroup(this, ButtonGroup__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MirrorImageJPanel__uset_jPanel1(this, MirrorImageJPanel_2__new_1(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MirrorImageJPanel__uset_jPanel2(this, JPanel__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MirrorImageJPanel__uset_horizontalJCheckBox(this, JCheckBox__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MirrorImageJPanel__uset_verticleJCheckBox(this, JCheckBox__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MirrorImageJPanel__uset_generateJButton(this, JButton__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MirrorImageJPanel__uset_renameJRadioButton(this, JRadioButton__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MirrorImageJPanel__uset_writeOverOriginalJRadioButton(this, JRadioButton__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MirrorImageJPanel__uset_jPanel3(this, JPanel__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MirrorImageJPanel__uset_jLabel2(this, JLabel__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_jPanel1Layout = GroupLayout__new_1(MirrorImageJPanel__uget_jPanel1(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setLayout_1__hO(MirrorImageJPanel__uget_jPanel1(this), l_jPanel1Layout);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setHorizontalGroup_1__hU(l_jPanel1Layout, jm_add_3__hIII(jm_createParallelGroup_1__hU(l_jPanel1Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), 0, 522, Short__sget_MAX_VALUE()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setVerticalGroup_1__hU(l_jPanel1Layout, jm_add_3__hIII(jm_createParallelGroup_1__hU(l_jPanel1Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), 0, 230, Short__sget_MAX_VALUE()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setSelected_1__hZ(MirrorImageJPanel__uget_horizontalJCheckBox(this), 1);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setText_1__hS(MirrorImageJPanel__uget_horizontalJCheckBox(this), jr_str(jr_lit(jls_c1b5fa03ecdb95d4)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setEnabled_1__hZ(MirrorImageJPanel__uget_horizontalJCheckBox(this), 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setText_1__hS(MirrorImageJPanel__uget_verticleJCheckBox(this), jr_str(jr_lit(jls_2b2d0400e5d67972)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setEnabled_1__hZ(MirrorImageJPanel__uget_verticleJCheckBox(this), 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setText_1__hS(MirrorImageJPanel__uget_generateJButton(this), jr_str(jr_lit(jls_32b919d18cfaca89)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_addActionListener_1__hO(MirrorImageJPanel__uget_generateJButton(this), MirrorImageJPanel_3__new_1(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setText_1__hS(MirrorImageJPanel__uget_renameJRadioButton(this), jr_str(jr_lit(jls_04f354c64676e3e1)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_addActionListener_1__hO(MirrorImageJPanel__uget_renameJRadioButton(this), MirrorImageJPanel_4__new_1(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setText_1__hS(MirrorImageJPanel__uget_writeOverOriginalJRadioButton(this), jr_str(jr_lit(jls_edfdcfb471316b14)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_jPanel2Layout = GroupLayout__new_1(MirrorImageJPanel__uget_jPanel2(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setLayout_1__hO(MirrorImageJPanel__uget_jPanel2(this), l_jPanel2Layout);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setHorizontalGroup_1__hU(l_jPanel2Layout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_jPanel2Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_add_3__hIII(jm_add_1__hO(jm_addPreferredGap_1__hU(jm_add_1__hO(jm_addPreferredGap_1__hU(jm_add_1__hO(jm_addPreferredGap_1__hU(jm_add_1__hO(jm_addPreferredGap_1__hU(jm_add_1__hO(jm_addContainerGap_2__hUI(jm_createSequentialGroup_0(l_jPanel2Layout), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), Short__sget_MAX_VALUE()), MirrorImageJPanel__uget_verticleJCheckBox(this)), jgetf_UNRELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), MirrorImageJPanel__uget_horizontalJCheckBox(this)), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), MirrorImageJPanel__uget_writeOverOriginalJRadioButton(this)), jgetf_UNRELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), MirrorImageJPanel__uget_renameJRadioButton(this)), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), MirrorImageJPanel__uget_generateJButton(this)), 37, 37, 37)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setVerticalGroup_1__hU(l_jPanel2Layout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_jPanel2Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_addContainerGap_0(jm_add_1__hU(jm_createSequentialGroup_0(l_jPanel2Layout), jm_add_1__hO(jm_add_1__hO(jm_add_1__hO(jm_add_1__hO(jm_add_1__hO(jm_createParallelGroup_1__hI(l_jPanel2Layout, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), MirrorImageJPanel__uget_horizontalJCheckBox(this)), MirrorImageJPanel__uget_verticleJCheckBox(this)), MirrorImageJPanel__uget_writeOverOriginalJRadioButton(this)), MirrorImageJPanel__uget_renameJRadioButton(this)), MirrorImageJPanel__uget_generateJButton(this))))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setText_1__hS(MirrorImageJPanel__uget_jLabel2(this), jr_str(jr_lit(jls_25bd6551aff1d8ef)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_jPanel3Layout = GroupLayout__new_1(MirrorImageJPanel__uget_jPanel3(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setLayout_1__hO(MirrorImageJPanel__uget_jPanel3(this), l_jPanel3Layout);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setHorizontalGroup_1__hU(l_jPanel3Layout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_jPanel3Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_addContainerGap_2__hII(jm_add_1__hO(jm_createSequentialGroup_0(l_jPanel3Layout), MirrorImageJPanel__uget_jLabel2(this)), 433, Short__sget_MAX_VALUE())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setVerticalGroup_1__hU(l_jPanel3Layout, jm_add_1__hO(jm_createParallelGroup_1__hU(l_jPanel3Layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), MirrorImageJPanel__uget_jLabel2(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_layout = GroupLayout__new_1(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setLayout_1__hO(this, l_layout);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setHorizontalGroup_1__hU(l_layout, jm_add_1__hU(jm_add_4__hOUUI(jm_add_2__hUU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jm_addContainerGap_0(jm_add_4__hOUUI(jm_addContainerGap_0(jm_createSequentialGroup_0(l_layout)), MirrorImageJPanel__uget_jPanel3(this), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), Short__sget_MAX_VALUE()))), MirrorImageJPanel__uget_jPanel1(this), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), Short__sget_MAX_VALUE()), jm_addContainerGap_2__hUI(jm_add_4__hOUUI(jm_createSequentialGroup_0(l_layout), MirrorImageJPanel__uget_jPanel2(this), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), Short__sget_MAX_VALUE()), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), Short__sget_MAX_VALUE())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setVerticalGroup_1__hU(l_layout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_add_4__hOUUI(jm_addPreferredGap_1__hU(jm_add_4__hOUUU(jm_addPreferredGap_1__hU(jm_add_4__hOUIU(jm_createSequentialGroup_0(l_layout), MirrorImageJPanel__uget_jPanel2(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 25, jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), MirrorImageJPanel__uget_jPanel3(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), MirrorImageJPanel__uget_jPanel1(this), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), Short__sget_MAX_VALUE())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn MirrorImageJPanel__m_generateJButtonActionPerformed_1__pO 2
+[ MirrorImageJPanel__m_generateJButtonActionPerformed_1__pO this p_evt l_evt;
+    l_evt = p_evt;
+    jm_process_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn MirrorImageJPanel__m_renameJRadioButtonActionPerformed_1__pO 2
+[ MirrorImageJPanel__m_renameJRadioButtonActionPerformed_1__pO this p_evt l_evt;
+    l_evt = p_evt;
+    return 0;
+    return 0;
+];
+! jfn MirrorImageJPanel__m_getImageProcessorInput_0 1
+[ MirrorImageJPanel__m_getImageProcessorInput_0 this;
+    return MirrorImageJPanel__uget_imageProcessorInput(this);
+    return 0;
+    return 0;
+];
+! jfn MirrorImageJPanel__m_setImageProcessorInput_1__pO 2
+[ MirrorImageJPanel__m_setImageProcessorInput_1__pO this p_imageProcessorInput l_imageProcessorInput;
+    l_imageProcessorInput = p_imageProcessorInput;
+    MirrorImageJPanel__uset_imageProcessorInput(this, l_imageProcessorInput);
+    return 0;
+    return 0;
+];
+! jclass MirrorImageJPanel_1 extends Thread
+! jfield MirrorImageJPanel_1 jouter
+! jouter MirrorImageJPanel_1 MirrorImageJPanel
+! jfn MirrorImageJPanel_1__clinit 0
+[ MirrorImageJPanel_1__clinit;
+    return 0;
+    return 0;
+];
+! jfn MirrorImageJPanel_1__initFields 1
+[ MirrorImageJPanel_1__initFields this;
+    return 0;
+    return 0;
+];
+! jfn MirrorImageJPanel_1__new_1 1
+[ MirrorImageJPanel_1__new_1 p_jouter this;
+    this = jnew(jcid_MirrorImageJPanel_1, jsize_MirrorImageJPanel_1);
+    MirrorImageJPanel_1__uset_jouter(this, p_jouter);
+    Thread__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MirrorImageJPanel_1__initFields(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn MirrorImageJPanel_1__m_run_0 1
+[ MirrorImageJPanel_1__m_run_0 this l_logUtil l_imageProcessorInput l_bufferedImageArray l_index jfirst_N71588 l_file l_filePath l_extensionIndex l_isWritten l_e;
+    l_logUtil = LogUtil__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    while (1) {
+        l_imageProcessorInput = jm_getImageProcessorInput_0(MirrorImageJPanel_1__uget_jouter(this));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_bufferedImageArray = jm_getBufferedImageArray_0(l_imageProcessorInput);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_index = 0;
+        jfirst_N71588 = 1;
+        while (1) {
+            if ((~~ jfirst_N71588)) {
+                l_index = (l_index + 1);
+            }
+            jfirst_N71588 = 0;
+            if ((~~ (l_index < jr_alen(l_bufferedImageArray)))) {
+                break;
+            }
+            MirrorImageJPanel_1__uset_result(this, jm_getImage_3__hOUU(MirrorImageUtil__s_getInstance_0(), jr_aget(l_bufferedImageArray, l_index), jm_isSelected_0(MirrorImageJPanel_1__uget_verticleJCheckBox(this)), jm_isSelected_0(MirrorImageJPanel_1__uget_horizontalJCheckBox(this))));
+            if ((jexc ~= 0)) {
+                break;
+            }
+            l_file = jr_aget(jm_getFiles_0(l_imageProcessorInput), l_index);
+            if ((jexc ~= 0)) {
+                break;
+            }
+            if (jm_isSelected_0(MirrorImageJPanel_1__uget_writeOverOriginalJRadioButton(this))) {
+            }
+            else if (jm_isSelected_0(MirrorImageJPanel_1__uget_renameJRadioButton(this))) {
+                l_filePath = jm_getAbsolutePath_0(l_file);
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                l_extensionIndex = jm_indexOf_1__hS(l_filePath, jgetf_PNG_EXTENSION(MirrorImageJPanel_1__uget_imageStrings(this)));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                l_filePath = jr_concat(jr_concat(jm_substring_2__hII(l_filePath, 0, l_extensionIndex), jr_str(jr_lit(jls_a93a5fe2073725f8))), jgetf_PNG_EXTENSION(MirrorImageJPanel_1__uget_imageStrings(this)));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                jm_putF_3__hSOS(l_logUtil, jr_concat(jr_str(jr_lit(jls_81fc4ab5c73098f9)), l_filePath), this, jgetf_RUN(MirrorImageJPanel_1__uget_commonStrings(this)));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                l_file = File__new_1(l_filePath);
+                if ((jexc ~= 0)) {
+                    break;
+                }
+            }
+            l_isWritten = ImageIO__s_write_3__hOSO(MirrorImageJPanel_1__uget_result(this), jgetf_PNG(MirrorImageJPanel_1__uget_imageStrings(this)), l_file);
+            if ((jexc ~= 0)) {
+                break;
+            }
+            jm_putF_3__hSOS(l_logUtil, jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_0fe046c9854bf1cf)), jr_strOf(l_file)), jr_str(jr_lit(jls_a0b6164692cd8f6c))), jr_strOfBool(l_isWritten)), this, jgetf_RUN(MirrorImageJPanel_1__uget_commonStrings(this)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+            jm_repaint_0(jm_getParent_0(MirrorImageJPanel_1__uget_jouter(this)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        if ((jexc ~= 0)) {
+            break;
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(MirrorImageJPanel_1__uget_commonStrings(this)), this, jgetf_RUN(MirrorImageJPanel_1__uget_commonStrings(this)), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jclass MirrorImageJPanel_2 extends JPanel
+! jfield MirrorImageJPanel_2 jouter
+! jouter MirrorImageJPanel_2 MirrorImageJPanel
+! jfn MirrorImageJPanel_2__clinit 0
+[ MirrorImageJPanel_2__clinit;
+    return 0;
+    return 0;
+];
+! jfn MirrorImageJPanel_2__initFields 1
+[ MirrorImageJPanel_2__initFields this;
+    return 0;
+    return 0;
+];
+! jfn MirrorImageJPanel_2__new_1 1
+[ MirrorImageJPanel_2__new_1 p_jouter this;
+    this = jnew(jcid_MirrorImageJPanel_2, jsize_MirrorImageJPanel_2);
+    MirrorImageJPanel_2__uset_jouter(this, p_jouter);
+    JPanel__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MirrorImageJPanel_2__initFields(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn MirrorImageJPanel_2__m_paint_1__pO 2
+[ MirrorImageJPanel_2__m_paint_1__pO this p_graphics l_graphics;
+    l_graphics = p_graphics;
+    if ((MirrorImageJPanel_2__uget_result(this) ~= 0)) {
+        jm_drawImage_6__hUIIUUN(l_graphics, MirrorImageJPanel_2__uget_result(this), 0, 0, jm_getWidth_1__hN(MirrorImageJPanel_2__uget_result(this), 0), jm_getHeight_1__hN(MirrorImageJPanel_2__uget_result(this), 0), 0);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jclass MirrorImageJPanel_3 extends ActionListener
+! jfield MirrorImageJPanel_3 jouter
+! jouter MirrorImageJPanel_3 MirrorImageJPanel
+! jfn MirrorImageJPanel_3__clinit 0
+[ MirrorImageJPanel_3__clinit;
+    return 0;
+    return 0;
+];
+! jfn MirrorImageJPanel_3__initFields 1
+[ MirrorImageJPanel_3__initFields this;
+    return 0;
+    return 0;
+];
+! jfn MirrorImageJPanel_3__new_1 1
+[ MirrorImageJPanel_3__new_1 p_jouter this;
+    this = jnew(jcid_MirrorImageJPanel_3, jsize_MirrorImageJPanel_3);
+    MirrorImageJPanel_3__uset_jouter(this, p_jouter);
+    ActionListener__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MirrorImageJPanel_3__initFields(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn MirrorImageJPanel_3__m_actionPerformed_1__pO 2
+[ MirrorImageJPanel_3__m_actionPerformed_1__pO this p_evt l_evt;
+    l_evt = p_evt;
+    MirrorImageJPanel_3__u_generateJButtonActionPerformed_1__hU(this, l_evt);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jclass MirrorImageJPanel_4 extends ActionListener
+! jfield MirrorImageJPanel_4 jouter
+! jouter MirrorImageJPanel_4 MirrorImageJPanel
+! jfn MirrorImageJPanel_4__clinit 0
+[ MirrorImageJPanel_4__clinit;
+    return 0;
+    return 0;
+];
+! jfn MirrorImageJPanel_4__initFields 1
+[ MirrorImageJPanel_4__initFields this;
+    return 0;
+    return 0;
+];
+! jfn MirrorImageJPanel_4__new_1 1
+[ MirrorImageJPanel_4__new_1 p_jouter this;
+    this = jnew(jcid_MirrorImageJPanel_4, jsize_MirrorImageJPanel_4);
+    MirrorImageJPanel_4__uset_jouter(this, p_jouter);
+    ActionListener__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MirrorImageJPanel_4__initFields(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn MirrorImageJPanel_4__m_actionPerformed_1__pO 2
+[ MirrorImageJPanel_4__m_actionPerformed_1__pO this p_evt l_evt;
+    l_evt = p_evt;
+    MirrorImageJPanel_4__u_renameJRadioButtonActionPerformed_1__hU(this, l_evt);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_04f354c64676e3e1 83 97 118 101 32 65 115 32 102 105 108 101 110 97 109 101 95 109 105 114 114 111 114
+! jstr jls_0fe046c9854bf1cf 70 105 108 101 58 32
+! jstr jls_25bd6551aff1d8ef 82 101 115 117 108 116 115 58
+! jstr jls_2b2d0400e5d67972 86 101 114 116 105 99 108 101
+! jstr jls_32b919d18cfaca89 71 101 110 101 114 97 116 101
+! jstr jls_81fc4ab5c73098f9 82 101 110 97 109 101 100 32 70 105 108 101 58 32
+! jstr jls_a0b6164692cd8f6c 32 87 114 111 116 101 58 32
+! jstr jls_a93a5fe2073725f8 95 109 105 114 114 111 114
+! jstr jls_c1b5fa03ecdb95d4 72 111 114 105 122 111 110 116 97 108
+! jstr jls_c2efe4bbd13e6cb0 83 116 97 114 116 105 110 103
+! jstr jls_edfdcfb471316b14 87 114 105 116 101 32 79 118 101 114 32 79 114 105 103 105 110 97 108
+! jcall ActionListener__init_0 1
+! jcall ButtonGroup__new_0 0
+! jcall CommonStrings__s_getInstance_0 0
+! jcall File__new_1 1
+! jcall GroupLayout__new_1 1
+! jcall ImageIO__s_write_3__hOSO 3
+! jcall ImageStrings__s_getInstance_0 0
+! jcall JButton__new_0 0
+! jcall JCheckBox__new_0 0
+! jcall JLabel__new_0 0
+! jcall JLayeredPane__new_0 0
+! jcall JPanel__clinit 0
+! jcall JPanel__init_0 1
+! jcall JPanel__new_0 0
+! jcall JRadioButton__new_0 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall MirrorImageJPanel_1__initFields 1
+! jcall MirrorImageJPanel_1__new_1 1
+! jcall MirrorImageJPanel_1__uget_commonStrings 1
+! jcall MirrorImageJPanel_1__uget_horizontalJCheckBox 1
+! jcall MirrorImageJPanel_1__uget_imageStrings 1
+! jcall MirrorImageJPanel_1__uget_jouter 1
+! jcall MirrorImageJPanel_1__uget_renameJRadioButton 1
+! jcall MirrorImageJPanel_1__uget_result 1
+! jcall MirrorImageJPanel_1__uget_verticleJCheckBox 1
+! jcall MirrorImageJPanel_1__uget_writeOverOriginalJRadioButton 1
+! jcall MirrorImageJPanel_1__uset_jouter 2
+! jcall MirrorImageJPanel_1__uset_result 2
+! jcall MirrorImageJPanel_2__initFields 1
+! jcall MirrorImageJPanel_2__new_1 1
+! jcall MirrorImageJPanel_2__uget_result 1
+! jcall MirrorImageJPanel_2__uset_jouter 2
+! jcall MirrorImageJPanel_3__initFields 1
+! jcall MirrorImageJPanel_3__new_1 1
+! jcall MirrorImageJPanel_3__u_generateJButtonActionPerformed_1__hU 2
+! jcall MirrorImageJPanel_3__uset_jouter 2
+! jcall MirrorImageJPanel_4__initFields 1
+! jcall MirrorImageJPanel_4__new_1 1
+! jcall MirrorImageJPanel_4__u_renameJRadioButtonActionPerformed_1__hU 2
+! jcall MirrorImageJPanel_4__uset_jouter 2
+! jcall MirrorImageJPanel__clinit 0
+! jcall MirrorImageJPanel__initFields 1
+! jcall MirrorImageJPanel__init_1 2
+! jcall MirrorImageJPanel__uget_commonStrings 1
+! jcall MirrorImageJPanel__uget_generateJButton 1
+! jcall MirrorImageJPanel__uget_horizontalJCheckBox 1
+! jcall MirrorImageJPanel__uget_imageProcessorInput 1
+! jcall MirrorImageJPanel__uget_jLabel2 1
+! jcall MirrorImageJPanel__uget_jPanel1 1
+! jcall MirrorImageJPanel__uget_jPanel2 1
+! jcall MirrorImageJPanel__uget_jPanel3 1
+! jcall MirrorImageJPanel__uget_logUtil 1
+! jcall MirrorImageJPanel__uget_renameJRadioButton 1
+! jcall MirrorImageJPanel__uget_verticleJCheckBox 1
+! jcall MirrorImageJPanel__uget_writeOverOriginalJRadioButton 1
+! jcall MirrorImageJPanel__uset_buttonGroup 2
+! jcall MirrorImageJPanel__uset_commonStrings 2
+! jcall MirrorImageJPanel__uset_generateJButton 2
+! jcall MirrorImageJPanel__uset_horizontalJCheckBox 2
+! jcall MirrorImageJPanel__uset_imageProcessorInput 2
+! jcall MirrorImageJPanel__uset_imageStrings 2
+! jcall MirrorImageJPanel__uset_jLabel2 2
+! jcall MirrorImageJPanel__uset_jLayeredPane1 2
+! jcall MirrorImageJPanel__uset_jPanel1 2
+! jcall MirrorImageJPanel__uset_jPanel2 2
+! jcall MirrorImageJPanel__uset_jPanel3 2
+! jcall MirrorImageJPanel__uset_logUtil 2
+! jcall MirrorImageJPanel__uset_renameJRadioButton 2
+! jcall MirrorImageJPanel__uset_verticleJCheckBox 2
+! jcall MirrorImageJPanel__uset_writeOverOriginalJRadioButton 2
+! jcall MirrorImageUtil__s_getInstance_0 0
+! jcall Short__sget_MAX_VALUE 0
+! jcall Thread__init_0 1
+! jcall jgetf_BASELINE 1
+! jcall jgetf_CONSTRUCTOR 1
+! jcall jgetf_DEFAULT_SIZE 1
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_GroupLayout 1
+! jcall jgetf_LEADING 1
+! jcall jgetf_LayoutStyle 1
+! jcall jgetf_PNG 1
+! jcall jgetf_PNG_EXTENSION 1
+! jcall jgetf_PREFERRED_SIZE 1
+! jcall jgetf_RELATED 1
+! jcall jgetf_RUN 1
+! jcall jgetf_TRAILING 1
+! jcall jgetf_UNRELATED 1
+! jcall jgetf_layout 1
+! jcall jm_addActionListener_1__hO 2
+! jcall jm_addContainerGap_0 1
+! jcall jm_addContainerGap_2__hII 3
+! jcall jm_addContainerGap_2__hUI 3
+! jcall jm_addPreferredGap_1__hU 2
+! jcall jm_add_1__hO 2
+! jcall jm_add_1__hU 2
+! jcall jm_add_2__hUU 3
+! jcall jm_add_3__hIII 4
+! jcall jm_add_4__hOUIU 5
+! jcall jm_add_4__hOUUI 5
+! jcall jm_add_4__hOUUU 5
+! jcall jm_createParallelGroup_1__hI 2
+! jcall jm_createParallelGroup_1__hU 2
+! jcall jm_createSequentialGroup_0 1
+! jcall jm_drawImage_6__hUIIUUN 7
+! jcall jm_getAbsolutePath_0 1
+! jcall jm_getBufferedImageArray_0 1
+! jcall jm_getFiles_0 1
+! jcall jm_getHeight_1__hN 2
+! jcall jm_getImageProcessorInput_0 1
+! jcall jm_getImage_3__hOUU 4
+! jcall jm_getParent_0 1
+! jcall jm_getWidth_1__hN 2
+! jcall jm_indexOf_1__hS 2
+! jcall jm_initComponents_0 1
+! jcall jm_isSelected_0 1
+! jcall jm_process_0 1
+! jcall jm_putF_3__hSOS 4
+! jcall jm_put_4__hSOSU 5
+! jcall jm_repaint_0 1
+! jcall jm_setEnabled_1__hZ 2
+! jcall jm_setHorizontalGroup_1__hU 2
+! jcall jm_setLayout_1__hO 2
+! jcall jm_setSelected_1__hZ 2
+! jcall jm_setText_1__hS 2
+! jcall jm_setVerticalGroup_1__hU 2
+! jcall jm_start_0 1
+! jcall jm_substring_2__hII 3
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_alen 1
+! jcall jr_catch 1
+! jcall jr_concat 2
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jr_strOf 1
+! jcall jr_strOfBool 1
+! jcall org__sget_jdesktop 0
+

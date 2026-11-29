@@ -1,0 +1,87 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>OtherGraphicsMediaLibraryPInform6</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>OtherGraphicsMediaLibraryPInform6</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+        -->
+        <module>../../graphics/animation/vector/VectorAnimationBaseJavaLibraryInform6M</module>
+
+        <module>../../graphics/animation/vector/VectorAnimationJ2MEJavaLibraryInform6M</module>
+        <module>../../graphics/animation/vector/VectorAnimationJavaLibraryInform6M</module>
+
+        <module>../../graphics/VectorJavaLibraryInform6M</module>
+
+        <module>../../graphics/BoundsJavaLibraryInform6M</module>
+
+        <module>../../../../graphics/opengl/OpenGLESNullImageJavaLibraryInform6M</module>
+        <module>../../../../graphics/opengl/OpenGLESNullImageJ2MEJavaLibraryInform6M</module>
+
+        <module>../../graphics/animation/image/AllBinaryImageAnimationJavaLibraryInform6M</module>
+        <module>../../graphics/animation/sprite/AllBinarySpriteAnimationJavaLibraryInform6M</module>
+
+        <!--
+        ../../
+        <module>../../../../../workinform6/j2me/media/graphics/animation/sprite/AllBinaryQuarterSpriteAnimationJavaLibraryInform6M</module>
+        -->
+        <!--
+        ../../
+        <module>../../../../../workinform6/j2me/media/graphics/animation/sprite/AllBinaryQuarterSpriteAnimation2JavaLibraryInform6M</module>
+        -->
+
+        <module>../../graphics/animation/image/ImageJ2MEJavaLibraryInform6M</module>
+        <!--
+        <module>../../graphics/animation/image/ImageHTMLJavaLibraryInform6M</module>
+        -->
+        <!--<module>../../graphics/animation/image/ImageJ2SEJavaLibraryInform6M</module>-->
+        <!--
+        <module>../../graphics/animation/image/ImageAndroidJavaLibraryInform6M</module>
+        -->
+        <!--
+        <module>../../graphics/animation/image/ImageSwtJ2SEJavaLibraryInform6M</module>
+        -->
+        
+        <!--
+        ../../
+        <module>../../../../../workinform6/j2me/media/graphics/layer/AllBinaryTiledLayerJavaLibraryInform6M</module>
+        <module>../../graphics/layer/AllBinaryTiledLayerJavaLibraryInform6M</module>
+        -->
+
+        <!-- Not used in Platform Libraries -->
+        <module>../../graphics/GraphicsBasicImageJavaLibraryInform6M</module>
+        <!--
+        -->
+        <module>../../graphics/animation/image/AllBinaryImageAnimationRotationJavaLibraryInform6M</module>
+
+    </modules>
+
+</project>
+

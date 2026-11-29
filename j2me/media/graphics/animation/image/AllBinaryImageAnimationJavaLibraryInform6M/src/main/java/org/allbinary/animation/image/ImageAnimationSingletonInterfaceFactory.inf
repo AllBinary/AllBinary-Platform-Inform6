@@ -1,0 +1,53 @@
+! jpackage org.allbinary.animation.image
+! jclass ImageAnimationSingletonInterfaceFactory extends SingletonAnimationInterfaceFactory
+Global ImageAnimationSingletonInterfaceFactory__sinit = 0;
+! jfn ImageAnimationSingletonInterfaceFactory__clinit 0
+[ ImageAnimationSingletonInterfaceFactory__clinit;
+    if ((ImageAnimationSingletonInterfaceFactory__sinit ~= 0)) {
+        return 0;
+    }
+    ImageAnimationSingletonInterfaceFactory__sinit = 1;
+    SingletonAnimationInterfaceFactory__clinit();
+    return 0;
+    return 0;
+];
+! jfn ImageAnimationSingletonInterfaceFactory__initFields 1
+[ ImageAnimationSingletonInterfaceFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ImageAnimationSingletonInterfaceFactory__init_3 4
+[ ImageAnimationSingletonInterfaceFactory__init_3 this p_animationInterface p_width p_height l_animationInterface l_width l_height;
+    l_animationInterface = p_animationInterface;
+    l_width = p_width;
+    l_height = p_height;
+    SingletonAnimationInterfaceFactory__init_1(this, ImageAnimation__new_2(jm_getInstanceWH_3__hIIO(AnimationFrameToImageUtil__s_getInstance_0(), l_width, l_height, l_animationInterface), AnimationBehavior__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ImageAnimationSingletonInterfaceFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn ImageAnimationSingletonInterfaceFactory__new_3 3
+[ ImageAnimationSingletonInterfaceFactory__new_3 p_animationInterface p_width p_height this;
+    ImageAnimationSingletonInterfaceFactory__clinit();
+    this = jnew(jcid_ImageAnimationSingletonInterfaceFactory, jsize_ImageAnimationSingletonInterfaceFactory);
+    ImageAnimationSingletonInterfaceFactory__init_3(this, p_animationInterface, p_width, p_height);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall AnimationBehavior__s_getInstance_0 0
+! jcall AnimationFrameToImageUtil__s_getInstance_0 0
+! jcall ImageAnimationSingletonInterfaceFactory__clinit 0
+! jcall ImageAnimationSingletonInterfaceFactory__initFields 1
+! jcall ImageAnimationSingletonInterfaceFactory__init_3 4
+! jcall ImageAnimation__new_2 2
+! jcall SingletonAnimationInterfaceFactory__clinit 0
+! jcall SingletonAnimationInterfaceFactory__init_1 2
+! jcall jm_getInstanceWH_3__hIIO 4
+! jcall jnew 2
+

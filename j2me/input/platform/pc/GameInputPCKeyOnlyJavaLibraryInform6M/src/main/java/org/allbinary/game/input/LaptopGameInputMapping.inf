@@ -1,0 +1,53 @@
+! jpackage org.allbinary.game.input
+! jclass LaptopGameInputMapping extends PCGameInputMapping
+Global LaptopGameInputMapping__sinit = 0;
+! jfn LaptopGameInputMapping__clinit 0
+[ LaptopGameInputMapping__clinit;
+    if ((LaptopGameInputMapping__sinit ~= 0)) {
+        return 0;
+    }
+    LaptopGameInputMapping__sinit = 1;
+    PCGameInputMapping__clinit();
+    return 0;
+    return 0;
+];
+! jfn LaptopGameInputMapping__initFields 1
+[ LaptopGameInputMapping__initFields this;
+    return 0;
+    return 0;
+];
+! jfn LaptopGameInputMapping__init_0 1
+[ LaptopGameInputMapping__init_0 this;
+    PCGameInputMapping__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return LaptopGameInputMapping__initFields(this);
+    return 0;
+];
+! jfn LaptopGameInputMapping__new_0 0
+[ LaptopGameInputMapping__new_0 this;
+    LaptopGameInputMapping__clinit();
+    this = jnew(jcid_LaptopGameInputMapping, jsize_LaptopGameInputMapping);
+    LaptopGameInputMapping__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn LaptopGameInputMapping__m_getDefault_0 1
+[ LaptopGameInputMapping__m_getDefault_0 this;
+    return jm_getInputMapping_0(LaptopDefaultGameInputMapping__new_0());
+    return 0;
+    return 0;
+];
+! jcall LaptopDefaultGameInputMapping__new_0 0
+! jcall LaptopGameInputMapping__clinit 0
+! jcall LaptopGameInputMapping__initFields 1
+! jcall LaptopGameInputMapping__init_0 1
+! jcall PCGameInputMapping__clinit 0
+! jcall PCGameInputMapping__init_0 1
+! jcall jm_getInputMapping_0 1
+! jcall jnew 2
+

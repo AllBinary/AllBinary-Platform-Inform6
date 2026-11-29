@@ -1,0 +1,528 @@
+! jpackage org.allbinary.logic.communication.smtp.event
+! jclass UserEmailEventNameData extends Object
+! jfield UserEmailEventNameData eventNameId eventHandlerName
+Global UserEmailEventNameData__sinit = 0;
+Global UserEmailEventNameData__sv_userNameEvenNameHashMap = 0;
+! jfn UserEmailEventNameData__sget_userNameEvenNameHashMap 0
+[ UserEmailEventNameData__sget_userNameEvenNameHashMap;
+    UserEmailEventNameData__clinit();
+    return UserEmailEventNameData__sv_userNameEvenNameHashMap;
+    return 0;
+];
+! jfn UserEmailEventNameData__sset_userNameEvenNameHashMap 1
+[ UserEmailEventNameData__sset_userNameEvenNameHashMap v;
+    UserEmailEventNameData__clinit();
+    UserEmailEventNameData__sv_userNameEvenNameHashMap = v;
+    return v;
+    return 0;
+];
+Global UserEmailEventNameData__sv_nextId = 0;
+! jfn UserEmailEventNameData__sget_nextId 0
+[ UserEmailEventNameData__sget_nextId;
+    UserEmailEventNameData__clinit();
+    return UserEmailEventNameData__sv_nextId;
+    return 0;
+];
+! jfn UserEmailEventNameData__sset_nextId 1
+[ UserEmailEventNameData__sset_nextId v;
+    UserEmailEventNameData__clinit();
+    UserEmailEventNameData__sv_nextId = v;
+    return v;
+    return 0;
+];
+Global UserEmailEventNameData__sv_INSTALLER = 0;
+! jfn UserEmailEventNameData__sget_INSTALLER 0
+[ UserEmailEventNameData__sget_INSTALLER;
+    UserEmailEventNameData__clinit();
+    return UserEmailEventNameData__sv_INSTALLER;
+    return 0;
+];
+! jfn UserEmailEventNameData__sset_INSTALLER 1
+[ UserEmailEventNameData__sset_INSTALLER v;
+    UserEmailEventNameData__clinit();
+    UserEmailEventNameData__sv_INSTALLER = v;
+    return v;
+    return 0;
+];
+Global UserEmailEventNameData__sv_EXCEPTION = 0;
+! jfn UserEmailEventNameData__sget_EXCEPTION 0
+[ UserEmailEventNameData__sget_EXCEPTION;
+    UserEmailEventNameData__clinit();
+    return UserEmailEventNameData__sv_EXCEPTION;
+    return 0;
+];
+! jfn UserEmailEventNameData__sset_EXCEPTION 1
+[ UserEmailEventNameData__sset_EXCEPTION v;
+    UserEmailEventNameData__clinit();
+    UserEmailEventNameData__sv_EXCEPTION = v;
+    return v;
+    return 0;
+];
+Global UserEmailEventNameData__sv_LOGGEDEXCEPTION = 0;
+! jfn UserEmailEventNameData__sget_LOGGEDEXCEPTION 0
+[ UserEmailEventNameData__sget_LOGGEDEXCEPTION;
+    UserEmailEventNameData__clinit();
+    return UserEmailEventNameData__sv_LOGGEDEXCEPTION;
+    return 0;
+];
+! jfn UserEmailEventNameData__sset_LOGGEDEXCEPTION 1
+[ UserEmailEventNameData__sset_LOGGEDEXCEPTION v;
+    UserEmailEventNameData__clinit();
+    UserEmailEventNameData__sv_LOGGEDEXCEPTION = v;
+    return v;
+    return 0;
+];
+Global UserEmailEventNameData__sv_ERROR = 0;
+! jfn UserEmailEventNameData__sget_ERROR 0
+[ UserEmailEventNameData__sget_ERROR;
+    UserEmailEventNameData__clinit();
+    return UserEmailEventNameData__sv_ERROR;
+    return 0;
+];
+! jfn UserEmailEventNameData__sset_ERROR 1
+[ UserEmailEventNameData__sset_ERROR v;
+    UserEmailEventNameData__clinit();
+    UserEmailEventNameData__sv_ERROR = v;
+    return v;
+    return 0;
+];
+Global UserEmailEventNameData__sv_OUTOFMEMORY = 0;
+! jfn UserEmailEventNameData__sget_OUTOFMEMORY 0
+[ UserEmailEventNameData__sget_OUTOFMEMORY;
+    UserEmailEventNameData__clinit();
+    return UserEmailEventNameData__sv_OUTOFMEMORY;
+    return 0;
+];
+! jfn UserEmailEventNameData__sset_OUTOFMEMORY 1
+[ UserEmailEventNameData__sset_OUTOFMEMORY v;
+    UserEmailEventNameData__clinit();
+    UserEmailEventNameData__sv_OUTOFMEMORY = v;
+    return v;
+    return 0;
+];
+Global UserEmailEventNameData__sv_ADMINGENERATINGSTATICPAGES = 0;
+! jfn UserEmailEventNameData__sget_ADMINGENERATINGSTATICPAGES 0
+[ UserEmailEventNameData__sget_ADMINGENERATINGSTATICPAGES;
+    UserEmailEventNameData__clinit();
+    return UserEmailEventNameData__sv_ADMINGENERATINGSTATICPAGES;
+    return 0;
+];
+! jfn UserEmailEventNameData__sset_ADMINGENERATINGSTATICPAGES 1
+[ UserEmailEventNameData__sset_ADMINGENERATINGSTATICPAGES v;
+    UserEmailEventNameData__clinit();
+    UserEmailEventNameData__sv_ADMINGENERATINGSTATICPAGES = v;
+    return v;
+    return 0;
+];
+Global UserEmailEventNameData__sv_STOREERROROCCURRED = 0;
+! jfn UserEmailEventNameData__sget_STOREERROROCCURRED 0
+[ UserEmailEventNameData__sget_STOREERROROCCURRED;
+    UserEmailEventNameData__clinit();
+    return UserEmailEventNameData__sv_STOREERROROCCURRED;
+    return 0;
+];
+! jfn UserEmailEventNameData__sset_STOREERROROCCURRED 1
+[ UserEmailEventNameData__sset_STOREERROROCCURRED v;
+    UserEmailEventNameData__clinit();
+    UserEmailEventNameData__sv_STOREERROROCCURRED = v;
+    return v;
+    return 0;
+];
+Global UserEmailEventNameData__sv_STOREOUTOFMEMORY = 0;
+! jfn UserEmailEventNameData__sget_STOREOUTOFMEMORY 0
+[ UserEmailEventNameData__sget_STOREOUTOFMEMORY;
+    UserEmailEventNameData__clinit();
+    return UserEmailEventNameData__sv_STOREOUTOFMEMORY;
+    return 0;
+];
+! jfn UserEmailEventNameData__sset_STOREOUTOFMEMORY 1
+[ UserEmailEventNameData__sset_STOREOUTOFMEMORY v;
+    UserEmailEventNameData__clinit();
+    UserEmailEventNameData__sv_STOREOUTOFMEMORY = v;
+    return v;
+    return 0;
+];
+Global UserEmailEventNameData__sv_STORECREATED = 0;
+! jfn UserEmailEventNameData__sget_STORECREATED 0
+[ UserEmailEventNameData__sget_STORECREATED;
+    UserEmailEventNameData__clinit();
+    return UserEmailEventNameData__sv_STORECREATED;
+    return 0;
+];
+! jfn UserEmailEventNameData__sset_STORECREATED 1
+[ UserEmailEventNameData__sset_STORECREATED v;
+    UserEmailEventNameData__clinit();
+    UserEmailEventNameData__sv_STORECREATED = v;
+    return v;
+    return 0;
+];
+Global UserEmailEventNameData__sv_STOREOPENED = 0;
+! jfn UserEmailEventNameData__sget_STOREOPENED 0
+[ UserEmailEventNameData__sget_STOREOPENED;
+    UserEmailEventNameData__clinit();
+    return UserEmailEventNameData__sv_STOREOPENED;
+    return 0;
+];
+! jfn UserEmailEventNameData__sset_STOREOPENED 1
+[ UserEmailEventNameData__sset_STOREOPENED v;
+    UserEmailEventNameData__clinit();
+    UserEmailEventNameData__sv_STOREOPENED = v;
+    return v;
+    return 0;
+];
+Global UserEmailEventNameData__sv_STORECLOSED = 0;
+! jfn UserEmailEventNameData__sget_STORECLOSED 0
+[ UserEmailEventNameData__sget_STORECLOSED;
+    UserEmailEventNameData__clinit();
+    return UserEmailEventNameData__sv_STORECLOSED;
+    return 0;
+];
+! jfn UserEmailEventNameData__sset_STORECLOSED 1
+[ UserEmailEventNameData__sset_STORECLOSED v;
+    UserEmailEventNameData__clinit();
+    UserEmailEventNameData__sv_STORECLOSED = v;
+    return v;
+    return 0;
+];
+Global UserEmailEventNameData__sv_STOREGENERATINGSTATICPAGES = 0;
+! jfn UserEmailEventNameData__sget_STOREGENERATINGSTATICPAGES 0
+[ UserEmailEventNameData__sget_STOREGENERATINGSTATICPAGES;
+    UserEmailEventNameData__clinit();
+    return UserEmailEventNameData__sv_STOREGENERATINGSTATICPAGES;
+    return 0;
+];
+! jfn UserEmailEventNameData__sset_STOREGENERATINGSTATICPAGES 1
+[ UserEmailEventNameData__sset_STOREGENERATINGSTATICPAGES v;
+    UserEmailEventNameData__clinit();
+    UserEmailEventNameData__sv_STOREGENERATINGSTATICPAGES = v;
+    return v;
+    return 0;
+];
+Global UserEmailEventNameData__sv_PRODUCTISOUT = 0;
+! jfn UserEmailEventNameData__sget_PRODUCTISOUT 0
+[ UserEmailEventNameData__sget_PRODUCTISOUT;
+    UserEmailEventNameData__clinit();
+    return UserEmailEventNameData__sv_PRODUCTISOUT;
+    return 0;
+];
+! jfn UserEmailEventNameData__sset_PRODUCTISOUT 1
+[ UserEmailEventNameData__sset_PRODUCTISOUT v;
+    UserEmailEventNameData__clinit();
+    UserEmailEventNameData__sv_PRODUCTISOUT = v;
+    return v;
+    return 0;
+];
+Global UserEmailEventNameData__sv_PRODUCTISAVAILABLE = 0;
+! jfn UserEmailEventNameData__sget_PRODUCTISAVAILABLE 0
+[ UserEmailEventNameData__sget_PRODUCTISAVAILABLE;
+    UserEmailEventNameData__clinit();
+    return UserEmailEventNameData__sv_PRODUCTISAVAILABLE;
+    return 0;
+];
+! jfn UserEmailEventNameData__sset_PRODUCTISAVAILABLE 1
+[ UserEmailEventNameData__sset_PRODUCTISAVAILABLE v;
+    UserEmailEventNameData__clinit();
+    UserEmailEventNameData__sv_PRODUCTISAVAILABLE = v;
+    return v;
+    return 0;
+];
+Global UserEmailEventNameData__sv_PRODUCTISOLD = 0;
+! jfn UserEmailEventNameData__sget_PRODUCTISOLD 0
+[ UserEmailEventNameData__sget_PRODUCTISOLD;
+    UserEmailEventNameData__clinit();
+    return UserEmailEventNameData__sv_PRODUCTISOLD;
+    return 0;
+];
+! jfn UserEmailEventNameData__sset_PRODUCTISOLD 1
+[ UserEmailEventNameData__sset_PRODUCTISOLD v;
+    UserEmailEventNameData__clinit();
+    UserEmailEventNameData__sv_PRODUCTISOLD = v;
+    return v;
+    return 0;
+];
+Global UserEmailEventNameData__sv_PRODUCTISONSALE = 0;
+! jfn UserEmailEventNameData__sget_PRODUCTISONSALE 0
+[ UserEmailEventNameData__sget_PRODUCTISONSALE;
+    UserEmailEventNameData__clinit();
+    return UserEmailEventNameData__sv_PRODUCTISONSALE;
+    return 0;
+];
+! jfn UserEmailEventNameData__sset_PRODUCTISONSALE 1
+[ UserEmailEventNameData__sset_PRODUCTISONSALE v;
+    UserEmailEventNameData__clinit();
+    UserEmailEventNameData__sv_PRODUCTISONSALE = v;
+    return v;
+    return 0;
+];
+Global UserEmailEventNameData__sv_PRODUCTSALEISOVER = 0;
+! jfn UserEmailEventNameData__sget_PRODUCTSALEISOVER 0
+[ UserEmailEventNameData__sget_PRODUCTSALEISOVER;
+    UserEmailEventNameData__clinit();
+    return UserEmailEventNameData__sv_PRODUCTSALEISOVER;
+    return 0;
+];
+! jfn UserEmailEventNameData__sset_PRODUCTSALEISOVER 1
+[ UserEmailEventNameData__sset_PRODUCTSALEISOVER v;
+    UserEmailEventNameData__clinit();
+    UserEmailEventNameData__sv_PRODUCTSALEISOVER = v;
+    return v;
+    return 0;
+];
+Global UserEmailEventNameData__sv_ORDERPREPROCESSING = 0;
+! jfn UserEmailEventNameData__sget_ORDERPREPROCESSING 0
+[ UserEmailEventNameData__sget_ORDERPREPROCESSING;
+    UserEmailEventNameData__clinit();
+    return UserEmailEventNameData__sv_ORDERPREPROCESSING;
+    return 0;
+];
+! jfn UserEmailEventNameData__sset_ORDERPREPROCESSING 1
+[ UserEmailEventNameData__sset_ORDERPREPROCESSING v;
+    UserEmailEventNameData__clinit();
+    UserEmailEventNameData__sv_ORDERPREPROCESSING = v;
+    return v;
+    return 0;
+];
+Global UserEmailEventNameData__sv_ORDERPROCESSING = 0;
+! jfn UserEmailEventNameData__sget_ORDERPROCESSING 0
+[ UserEmailEventNameData__sget_ORDERPROCESSING;
+    UserEmailEventNameData__clinit();
+    return UserEmailEventNameData__sv_ORDERPROCESSING;
+    return 0;
+];
+! jfn UserEmailEventNameData__sset_ORDERPROCESSING 1
+[ UserEmailEventNameData__sset_ORDERPROCESSING v;
+    UserEmailEventNameData__clinit();
+    UserEmailEventNameData__sv_ORDERPROCESSING = v;
+    return v;
+    return 0;
+];
+Global UserEmailEventNameData__sv_ORDERCANCELLED = 0;
+! jfn UserEmailEventNameData__sget_ORDERCANCELLED 0
+[ UserEmailEventNameData__sget_ORDERCANCELLED;
+    UserEmailEventNameData__clinit();
+    return UserEmailEventNameData__sv_ORDERCANCELLED;
+    return 0;
+];
+! jfn UserEmailEventNameData__sset_ORDERCANCELLED 1
+[ UserEmailEventNameData__sset_ORDERCANCELLED v;
+    UserEmailEventNameData__clinit();
+    UserEmailEventNameData__sv_ORDERCANCELLED = v;
+    return v;
+    return 0;
+];
+Global UserEmailEventNameData__sv_ORDERPARTIALLYSHIPPED = 0;
+! jfn UserEmailEventNameData__sget_ORDERPARTIALLYSHIPPED 0
+[ UserEmailEventNameData__sget_ORDERPARTIALLYSHIPPED;
+    UserEmailEventNameData__clinit();
+    return UserEmailEventNameData__sv_ORDERPARTIALLYSHIPPED;
+    return 0;
+];
+! jfn UserEmailEventNameData__sset_ORDERPARTIALLYSHIPPED 1
+[ UserEmailEventNameData__sset_ORDERPARTIALLYSHIPPED v;
+    UserEmailEventNameData__clinit();
+    UserEmailEventNameData__sv_ORDERPARTIALLYSHIPPED = v;
+    return v;
+    return 0;
+];
+Global UserEmailEventNameData__sv_ORDERSHIPPED = 0;
+! jfn UserEmailEventNameData__sget_ORDERSHIPPED 0
+[ UserEmailEventNameData__sget_ORDERSHIPPED;
+    UserEmailEventNameData__clinit();
+    return UserEmailEventNameData__sv_ORDERSHIPPED;
+    return 0;
+];
+! jfn UserEmailEventNameData__sset_ORDERSHIPPED 1
+[ UserEmailEventNameData__sset_ORDERSHIPPED v;
+    UserEmailEventNameData__clinit();
+    UserEmailEventNameData__sv_ORDERSHIPPED = v;
+    return v;
+    return 0;
+];
+Global UserEmailEventNameData__sv_QUOTEREQUEST = 0;
+! jfn UserEmailEventNameData__sget_QUOTEREQUEST 0
+[ UserEmailEventNameData__sget_QUOTEREQUEST;
+    UserEmailEventNameData__clinit();
+    return UserEmailEventNameData__sv_QUOTEREQUEST;
+    return 0;
+];
+! jfn UserEmailEventNameData__sset_QUOTEREQUEST 1
+[ UserEmailEventNameData__sset_QUOTEREQUEST v;
+    UserEmailEventNameData__clinit();
+    UserEmailEventNameData__sv_QUOTEREQUEST = v;
+    return v;
+    return 0;
+];
+Global UserEmailEventNameData__sv_NEWPASSWORD = 0;
+! jfn UserEmailEventNameData__sget_NEWPASSWORD 0
+[ UserEmailEventNameData__sget_NEWPASSWORD;
+    UserEmailEventNameData__clinit();
+    return UserEmailEventNameData__sv_NEWPASSWORD;
+    return 0;
+];
+! jfn UserEmailEventNameData__sset_NEWPASSWORD 1
+[ UserEmailEventNameData__sset_NEWPASSWORD v;
+    UserEmailEventNameData__clinit();
+    UserEmailEventNameData__sv_NEWPASSWORD = v;
+    return v;
+    return 0;
+];
+! jfn UserEmailEventNameData__clinit 0
+[ UserEmailEventNameData__clinit;
+    if ((UserEmailEventNameData__sinit ~= 0)) {
+        return 0;
+    }
+    UserEmailEventNameData__sinit = 1;
+    Object__clinit();
+    UserEmailEventNameData__sv_userNameEvenNameHashMap = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    UserEmailEventNameData__sv_nextId = 0;
+    UserEmailEventNameData__sv_INSTALLER = UserEmailEventNameData__new_1(jr_str(jr_lit(jls_d1be377656960ed0)));
+    UserEmailEventNameData__sv_EXCEPTION = UserEmailEventNameData__new_1(jr_str(jr_lit(jls_b0d4998a26f5b574)));
+    UserEmailEventNameData__sv_LOGGEDEXCEPTION = UserEmailEventNameData__new_1(jr_str(jr_lit(jls_fff1afc65ff4f93c)));
+    UserEmailEventNameData__sv_ERROR = UserEmailEventNameData__new_1(jr_str(jr_lit(jls_902b0d55fddef6f8)));
+    UserEmailEventNameData__sv_OUTOFMEMORY = UserEmailEventNameData__new_1(jr_str(jr_lit(jls_04b0cd3562c06808)));
+    UserEmailEventNameData__sv_ADMINGENERATINGSTATICPAGES = UserEmailEventNameData__new_1(jr_str(jr_lit(jls_7b743dbffc3779ac)));
+    UserEmailEventNameData__sv_STOREERROROCCURRED = UserEmailEventNameData__new_1(jr_str(jr_lit(jls_658f3ebb3d28f257)));
+    UserEmailEventNameData__sv_STOREOUTOFMEMORY = UserEmailEventNameData__new_1(jr_str(jr_lit(jls_44e66bbc9e113e8f)));
+    UserEmailEventNameData__sv_STORECREATED = UserEmailEventNameData__new_1(jr_str(jr_lit(jls_23b74e47525b161c)));
+    UserEmailEventNameData__sv_STOREOPENED = UserEmailEventNameData__new_1(jr_str(jr_lit(jls_091ea838e268e9ea)));
+    UserEmailEventNameData__sv_STORECLOSED = UserEmailEventNameData__new_1(jr_str(jr_lit(jls_f2cc6c4e405e7d4b)));
+    UserEmailEventNameData__sv_STOREGENERATINGSTATICPAGES = UserEmailEventNameData__new_1(jr_str(jr_lit(jls_7da4012f0c398142)));
+    UserEmailEventNameData__sv_PRODUCTISOUT = UserEmailEventNameData__new_1(jr_str(jr_lit(jls_c693b114c8114b01)));
+    UserEmailEventNameData__sv_PRODUCTISAVAILABLE = UserEmailEventNameData__new_1(jr_str(jr_lit(jls_b4f3b25ea1069f59)));
+    UserEmailEventNameData__sv_PRODUCTISOLD = UserEmailEventNameData__new_1(jr_str(jr_lit(jls_7a1dec2918eaaef2)));
+    UserEmailEventNameData__sv_PRODUCTISONSALE = UserEmailEventNameData__new_1(jr_str(jr_lit(jls_5a8ff668801420c0)));
+    UserEmailEventNameData__sv_PRODUCTSALEISOVER = UserEmailEventNameData__new_1(jr_str(jr_lit(jls_93dbfe961547717f)));
+    UserEmailEventNameData__sv_ORDERPREPROCESSING = UserEmailEventNameData__new_1(OrderHistoryData__sget_PREPROCESSING());
+    UserEmailEventNameData__sv_ORDERPROCESSING = UserEmailEventNameData__new_1(OrderHistoryData__sget_PROCESSING());
+    UserEmailEventNameData__sv_ORDERCANCELLED = UserEmailEventNameData__new_1(OrderHistoryData__sget_CANCELLED());
+    UserEmailEventNameData__sv_ORDERPARTIALLYSHIPPED = UserEmailEventNameData__new_1(OrderHistoryData__sget_PARTIALLYSHIPPED());
+    UserEmailEventNameData__sv_ORDERSHIPPED = UserEmailEventNameData__new_1(OrderHistoryData__sget_SHIPPED());
+    UserEmailEventNameData__sv_QUOTEREQUEST = UserEmailEventNameData__new_1(jr_str(jr_lit(jls_a5e7290a6165ced9)));
+    UserEmailEventNameData__sv_NEWPASSWORD = UserEmailEventNameData__new_1(jr_str(jr_lit(jls_ae3bb2a1ac617501)));
+    return 0;
+    return 0;
+];
+! jfn UserEmailEventNameData__initFields 1
+[ UserEmailEventNameData__initFields this;
+    return 0;
+    return 0;
+];
+! jfn UserEmailEventNameData__init_1 2
+[ UserEmailEventNameData__init_1 this p_eventHandlerName l_eventHandlerName;
+    l_eventHandlerName = p_eventHandlerName;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UserEmailEventNameData__initFields(this);
+    UserEmailEventNameData__uset_eventHandlerName(this, l_eventHandlerName);
+    jm_initNextId_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hSO(UserEmailEventNameData__sget_userNameEvenNameHashMap(), UserEmailEventNameData__uget_eventHandlerName(this), this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn UserEmailEventNameData__new_1 1
+[ UserEmailEventNameData__new_1 p_eventHandlerName this;
+    UserEmailEventNameData__clinit();
+    this = jnew(jcid_UserEmailEventNameData, jsize_UserEmailEventNameData);
+    UserEmailEventNameData__init_1(this, p_eventHandlerName);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn UserEmailEventNameData__m_initNextId_0 1
+[ UserEmailEventNameData__m_initNextId_0 this;
+    UserEmailEventNameData__uset_eventNameId(this, UserEmailEventNameData__sget_nextId());
+    UserEmailEventNameData__sset_nextId((UserEmailEventNameData__sget_nextId() + 1));
+    return 0;
+    return 0;
+];
+! jfn UserEmailEventNameData__m_isEvent_1__pS 2
+[ UserEmailEventNameData__m_isEvent_1__pS this p_userEmailEventNameString l_userEmailEventNameString;
+    l_userEmailEventNameString = p_userEmailEventNameString;
+    return jm_containsKey_1__hS(UserEmailEventNameData__sget_userNameEvenNameHashMap(), l_userEmailEventNameString);
+    return 0;
+    return 0;
+];
+! jfn UserEmailEventNameData__s_getInstance_1__pS 1
+[ UserEmailEventNameData__s_getInstance_1__pS p_userEmailEventNameString l_userEmailEventNameString l_userEmailEventNameData;
+    UserEmailEventNameData__clinit();
+    l_userEmailEventNameString = p_userEmailEventNameString;
+    l_userEmailEventNameData = jm_get_1__hS(UserEmailEventNameData__sget_userNameEvenNameHashMap(), l_userEmailEventNameString);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((l_userEmailEventNameData == 0)) {
+        jthrow(Exception__new_0());
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    else {
+        return l_userEmailEventNameData;
+    }
+    return 0;
+    return 0;
+];
+! jfn UserEmailEventNameData__m_toString_0 1
+[ UserEmailEventNameData__m_toString_0 this;
+    return UserEmailEventNameData__uget_eventHandlerName(this);
+    return 0;
+    return 0;
+];
+! jstr jls_04b0cd3562c06808 79 117 116 32 79 102 32 77 101 109 111 114 121 32 69 114 114 111 114
+! jstr jls_091ea838e268e9ea 83 116 111 114 101 32 79 112 101 110 101 100
+! jstr jls_23b74e47525b161c 83 116 111 114 101 32 67 114 101 97 116 101 100
+! jstr jls_44e66bbc9e113e8f 83 116 111 114 101 32 79 117 116 32 79 102 32 77 101 109 111 114 121 32 69 114 114 111 114
+! jstr jls_5a8ff668801420c0 80 114 111 100 117 99 116 32 73 115 32 79 110 32 83 97 108 101
+! jstr jls_658f3ebb3d28f257 83 116 111 114 101 32 69 114 114 111 114 32 79 99 99 117 114 114 101 100
+! jstr jls_7a1dec2918eaaef2 80 114 111 100 117 99 116 32 73 115 32 79 108 100
+! jstr jls_7b743dbffc3779ac 65 100 109 105 110 32 71 101 110 101 114 97 116 105 110 103 32 83 116 97 116 105 99 32 80 97 103 101 115
+! jstr jls_7da4012f0c398142 83 116 111 114 101 32 71 101 110 101 114 97 116 105 110 103 32 83 116 97 116 105 99 32 80 97 103 101 115
+! jstr jls_902b0d55fddef6f8 69 114 114 111 114
+! jstr jls_93dbfe961547717f 80 114 111 100 117 99 116 32 83 97 108 101 32 73 115 32 79 118 101 114
+! jstr jls_a5e7290a6165ced9 81 117 111 116 101 32 82 101 113 117 101 115 116
+! jstr jls_ae3bb2a1ac617501 78 101 119 32 80 97 115 115 119 111 114 100
+! jstr jls_b0d4998a26f5b574 69 120 99 101 112 116 105 111 110
+! jstr jls_b4f3b25ea1069f59 80 114 111 100 117 99 116 32 73 115 32 65 118 97 105 108 97 98 108 101
+! jstr jls_c693b114c8114b01 80 114 111 100 117 99 116 32 73 115 32 79 117 116
+! jstr jls_d1be377656960ed0 73 110 115 116 97 108 108 101 114
+! jstr jls_f2cc6c4e405e7d4b 83 116 111 114 101 32 67 108 111 115 101 100
+! jstr jls_fff1afc65ff4f93c 76 111 103 103 101 100 32 69 120 99 101 112 116 105 111 110
+! jcall Exception__new_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall OrderHistoryData__sget_CANCELLED 0
+! jcall OrderHistoryData__sget_PARTIALLYSHIPPED 0
+! jcall OrderHistoryData__sget_PREPROCESSING 0
+! jcall OrderHistoryData__sget_PROCESSING 0
+! jcall OrderHistoryData__sget_SHIPPED 0
+! jcall StdUtil__s_getInstance_0 0
+! jcall UserEmailEventNameData__clinit 0
+! jcall UserEmailEventNameData__initFields 1
+! jcall UserEmailEventNameData__init_1 2
+! jcall UserEmailEventNameData__new_1 1
+! jcall UserEmailEventNameData__sget_nextId 0
+! jcall UserEmailEventNameData__sget_userNameEvenNameHashMap 0
+! jcall UserEmailEventNameData__sset_nextId 1
+! jcall UserEmailEventNameData__uget_eventHandlerName 1
+! jcall UserEmailEventNameData__uset_eventHandlerName 2
+! jcall UserEmailEventNameData__uset_eventNameId 2
+! jcall jm_containsKey_1__hS 2
+! jcall jm_createHashMap_0 1
+! jcall jm_get_1__hS 2
+! jcall jm_initNextId_0 1
+! jcall jm_put_2__hSO 3
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jthrow 1
+

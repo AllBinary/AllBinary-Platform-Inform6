@@ -1,0 +1,74 @@
+! jpackage org.allbinary.animation.text
+! jclass TextChangeListener extends Object
+Global TextChangeListener__sinit = 0;
+Global TextChangeListener__sv_instance = 0;
+! jfn TextChangeListener__sget_instance 0
+[ TextChangeListener__sget_instance;
+    TextChangeListener__clinit();
+    return TextChangeListener__sv_instance;
+    return 0;
+];
+! jfn TextChangeListener__sset_instance 1
+[ TextChangeListener__sset_instance v;
+    TextChangeListener__clinit();
+    TextChangeListener__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn TextChangeListener__clinit 0
+[ TextChangeListener__clinit;
+    if ((TextChangeListener__sinit ~= 0)) {
+        return 0;
+    }
+    TextChangeListener__sinit = 1;
+    Object__clinit();
+    TextChangeListener__sv_instance = TextChangeListener__new_0();
+    return 0;
+    return 0;
+];
+! jfn TextChangeListener__initFields 1
+[ TextChangeListener__initFields this;
+    return 0;
+    return 0;
+];
+! jfn TextChangeListener__init_0 1
+[ TextChangeListener__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return TextChangeListener__initFields(this);
+    return 0;
+];
+! jfn TextChangeListener__new_0 0
+[ TextChangeListener__new_0 this;
+    TextChangeListener__clinit();
+    this = jnew(jcid_TextChangeListener, jsize_TextChangeListener);
+    TextChangeListener__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn TextChangeListener__s_getInstance_0 0
+[ TextChangeListener__s_getInstance_0;
+    TextChangeListener__clinit();
+    return TextChangeListener__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn TextChangeListener__m_onMeasure_0 1
+[ TextChangeListener__m_onMeasure_0 this;
+    return 0;
+    return 0;
+];
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall TextChangeListener__clinit 0
+! jcall TextChangeListener__initFields 1
+! jcall TextChangeListener__init_0 1
+! jcall TextChangeListener__new_0 0
+! jcall TextChangeListener__sget_instance 0
+! jcall jnew 2
+

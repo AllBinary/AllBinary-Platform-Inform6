@@ -1,0 +1,153 @@
+! jpackage org.allbinary.game.score
+! jclass HighScore extends Object
+! jfield HighScore id name gameInfo score scoreString
+Global HighScore__sinit = 0;
+! jfn HighScore__clinit 0
+[ HighScore__clinit;
+    if ((HighScore__sinit ~= 0)) {
+        return 0;
+    }
+    HighScore__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn HighScore__initFields 1
+[ HighScore__initFields this;
+    return 0;
+    return 0;
+];
+! jfn HighScore__init_4 5
+[ HighScore__init_4 this p_id p_name p_gameInfo p_score l_id l_name l_gameInfo l_score;
+    l_id = p_id;
+    l_name = p_name;
+    l_gameInfo = p_gameInfo;
+    l_score = p_score;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    HighScore__initFields(this);
+    HighScore__uset_id(this, l_id);
+    HighScore__uset_name(this, l_name);
+    HighScore__uset_gameInfo(this, l_gameInfo);
+    HighScore__uset_score(this, l_score);
+    HighScore__uset_scoreString(this, jr_strOfLong(HighScore__uget_score(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn HighScore__new_4 4
+[ HighScore__new_4 p_id p_name p_gameInfo p_score this;
+    HighScore__clinit();
+    this = jnew(jcid_HighScore, jsize_HighScore);
+    HighScore__init_4(this, p_id, p_name, p_gameInfo, p_score);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn HighScore__m_getId_0 1
+[ HighScore__m_getId_0 this;
+    return HighScore__uget_id(this);
+    return 0;
+    return 0;
+];
+! jfn HighScore__m_getName_0 1
+[ HighScore__m_getName_0 this;
+    return HighScore__uget_name(this);
+    return 0;
+    return 0;
+];
+! jfn HighScore__m_getScore_0 1
+[ HighScore__m_getScore_0 this;
+    return HighScore__uget_score(this);
+    return 0;
+    return 0;
+];
+! jfn HighScore__m_getAsBytes_0 1
+[ HighScore__m_getAsBytes_0 this l_byteArrayOutputStream l_outputStream;
+    l_byteArrayOutputStream = ByteArrayOutputStream__new_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_outputStream = DataOutputStream__new_1(l_byteArrayOutputStream);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_writeUTF_1__hS(l_outputStream, jm_getName_0(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_writeLong_1__hL(l_outputStream, jm_getScore_0(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return jm_toByteArray_0(l_byteArrayOutputStream);
+    return 0;
+    return 0;
+];
+! jfn HighScore__m_getGameInfo_0 1
+[ HighScore__m_getGameInfo_0 this;
+    return HighScore__uget_gameInfo(this);
+    return 0;
+    return 0;
+];
+! jfn HighScore__m_getScoreString_0 1
+[ HighScore__m_getScoreString_0 this;
+    return HighScore__uget_scoreString(this);
+    return 0;
+    return 0;
+];
+! jfn HighScore__m_setName_1__pS 2
+[ HighScore__m_setName_1__pS this p_name l_name;
+    l_name = p_name;
+    HighScore__uset_name(this, l_name);
+    return 0;
+    return 0;
+];
+! jfn HighScore__m_toString_0 1
+[ HighScore__m_toString_0 this l_commonSeps;
+    l_commonSeps = CommonSeps__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), HighScore__uget_name(this)), jgetf_COLON(l_commonSeps)), HighScore__uget_score(this)), jgetf_FORWARD_SLASH(l_commonSeps)), HighScore__uget_scoreString(this)));
+    return 0;
+    return 0;
+];
+! jcall ByteArrayOutputStream__new_0 0
+! jcall CommonSeps__s_getInstance_0 0
+! jcall DataOutputStream__new_1 1
+! jcall HighScore__clinit 0
+! jcall HighScore__initFields 1
+! jcall HighScore__init_4 5
+! jcall HighScore__uget_gameInfo 1
+! jcall HighScore__uget_id 1
+! jcall HighScore__uget_name 1
+! jcall HighScore__uget_score 1
+! jcall HighScore__uget_scoreString 1
+! jcall HighScore__uset_gameInfo 2
+! jcall HighScore__uset_id 2
+! jcall HighScore__uset_name 2
+! jcall HighScore__uset_score 2
+! jcall HighScore__uset_scoreString 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StringMaker__new_0 0
+! jcall jgetf_COLON 1
+! jcall jgetf_FORWARD_SLASH 1
+! jcall jm_append_1__hS 2
+! jcall jm_appendlong_1__hL 2
+! jcall jm_getName_0 1
+! jcall jm_getScore_0 1
+! jcall jm_toByteArray_0 1
+! jcall jm_toString_0 1
+! jcall jm_writeLong_1__hL 2
+! jcall jm_writeUTF_1__hS 2
+! jcall jnew 2
+! jcall jr_strOfLong 1
+

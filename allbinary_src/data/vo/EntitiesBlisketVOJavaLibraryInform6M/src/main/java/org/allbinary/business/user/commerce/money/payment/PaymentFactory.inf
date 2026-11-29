@@ -1,0 +1,93 @@
+! jpackage org.allbinary.business.user.commerce.money.payment
+! jclass PaymentFactory extends Object
+Global PaymentFactory__sinit = 0;
+! jfn PaymentFactory__clinit 0
+[ PaymentFactory__clinit;
+    if ((PaymentFactory__sinit ~= 0)) {
+        return 0;
+    }
+    PaymentFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn PaymentFactory__initFields 1
+[ PaymentFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn PaymentFactory__init_0 1
+[ PaymentFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PaymentFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn PaymentFactory__new_0 0
+[ PaymentFactory__new_0 this;
+    PaymentFactory__clinit();
+    this = jnew(jcid_PaymentFactory, jsize_PaymentFactory);
+    PaymentFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn PaymentFactory__s_getInstance_1__pO 1
+[ PaymentFactory__s_getInstance_1__pO p_request l_request l_logUtil l_e l_commonStrings;
+    PaymentFactory__clinit();
+    l_request = p_request;
+    l_logUtil = LogUtil__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    while (1) {
+        return Payment__new_1(l_request);
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        l_commonStrings = CommonStrings__s_getInstance_0();
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSSSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_str(jr_lit(jls_e09b06294931d5dc)), jgetf_GET_INSTANCE(l_commonStrings), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return 0;
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_e09b06294931d5dc 80 97 121 109 101 110 116 70 97 99 116 111 114 121
+! jcall CommonStrings__s_getInstance_0 0
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall PaymentFactory__clinit 0
+! jcall PaymentFactory__initFields 1
+! jcall PaymentFactory__init_0 1
+! jcall Payment__new_1 1
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_FACTORYERROR 1
+! jcall jgetf_GET_INSTANCE 1
+! jcall jm_contains_1__hU 2
+! jcall jm_put_4__hSSSU 5
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_lit 1
+! jcall jr_str 1
+

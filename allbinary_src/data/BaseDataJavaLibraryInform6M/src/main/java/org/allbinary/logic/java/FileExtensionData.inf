@@ -1,0 +1,85 @@
+! jpackage org.allbinary.logic.java
+! jclass FileExtensionData extends Object
+! jfield FileExtensionData DOT_JAVA_SOURCE JAVA_SOURCE
+Global FileExtensionData__sinit = 0;
+Global FileExtensionData__sv_instance = 0;
+! jfn FileExtensionData__sget_instance 0
+[ FileExtensionData__sget_instance;
+    FileExtensionData__clinit();
+    return FileExtensionData__sv_instance;
+    return 0;
+];
+! jfn FileExtensionData__sset_instance 1
+[ FileExtensionData__sset_instance v;
+    FileExtensionData__clinit();
+    FileExtensionData__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn FileExtensionData__clinit 0
+[ FileExtensionData__clinit;
+    if ((FileExtensionData__sinit ~= 0)) {
+        return 0;
+    }
+    FileExtensionData__sinit = 1;
+    Object__clinit();
+    FileExtensionData__sv_instance = FileExtensionData__new_0();
+    return 0;
+    return 0;
+];
+! jfn FileExtensionData__initFields 1
+[ FileExtensionData__initFields this;
+    FileExtensionData__uset_DOT_JAVA_SOURCE(this, jr_str(jr_lit(jls_c13638446be2ff22)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    FileExtensionData__uset_JAVA_SOURCE(this, jr_str(jr_lit(jls_93f725a07423fe1c)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn FileExtensionData__s_getInstance_0 0
+[ FileExtensionData__s_getInstance_0;
+    FileExtensionData__clinit();
+    return FileExtensionData__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn FileExtensionData__init_0 1
+[ FileExtensionData__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    FileExtensionData__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn FileExtensionData__new_0 0
+[ FileExtensionData__new_0 this;
+    FileExtensionData__clinit();
+    this = jnew(jcid_FileExtensionData, jsize_FileExtensionData);
+    FileExtensionData__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jstr jls_93f725a07423fe1c 106 97 118 97
+! jstr jls_c13638446be2ff22 46 106 97 118 97
+! jcall FileExtensionData__clinit 0
+! jcall FileExtensionData__initFields 1
+! jcall FileExtensionData__init_0 1
+! jcall FileExtensionData__new_0 0
+! jcall FileExtensionData__sget_instance 0
+! jcall FileExtensionData__uset_DOT_JAVA_SOURCE 2
+! jcall FileExtensionData__uset_JAVA_SOURCE 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

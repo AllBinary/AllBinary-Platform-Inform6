@@ -1,0 +1,94 @@
+! jpackage org.allbinary.game.displayable.canvas
+! jclass PreGameLockablePaintable extends LockablePaintable
+! jfield PreGameLockablePaintable halfWidth paintableForm
+Global PreGameLockablePaintable__sinit = 0;
+! jfn PreGameLockablePaintable__clinit 0
+[ PreGameLockablePaintable__clinit;
+    if ((PreGameLockablePaintable__sinit ~= 0)) {
+        return 0;
+    }
+    PreGameLockablePaintable__sinit = 1;
+    LockablePaintable__clinit();
+    return 0;
+    return 0;
+];
+! jfn PreGameLockablePaintable__initFields 1
+[ PreGameLockablePaintable__initFields this;
+    return 0;
+    return 0;
+];
+! jfn PreGameLockablePaintable__init_2 3
+[ PreGameLockablePaintable__init_2 this p_paintableForm p_lockedIndex l_paintableForm l_lockedIndex;
+    l_paintableForm = p_paintableForm;
+    l_lockedIndex = p_lockedIndex;
+    LockablePaintable__init_1(this, l_lockedIndex);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PreGameLockablePaintable__initFields(this);
+    PreGameLockablePaintable__uset_paintableForm(this, l_paintableForm);
+    PreGameLockablePaintable__uset_halfWidth(this, jidiv(jm_getWidth_0(jm_getWithKey_1__hS(GameFeatureImageCacheFactory__s_getInstance_0(), jgetf_LOCKED_DEMO_GAME_FEATURE_RESOURCE(LockedResources__s_getInstance_0()))), 2));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn PreGameLockablePaintable__new_2 2
+[ PreGameLockablePaintable__new_2 p_paintableForm p_lockedIndex this;
+    PreGameLockablePaintable__clinit();
+    this = jnew(jcid_PreGameLockablePaintable, jsize_PreGameLockablePaintable);
+    PreGameLockablePaintable__init_2(this, p_paintableForm, p_lockedIndex);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn PreGameLockablePaintable__m_paint_4__pOIII 5
+[ PreGameLockablePaintable__m_paint_4__pOIII this p_graphics p_currentIndex p_x p_y l_graphics l_currentIndex l_x l_y;
+    l_graphics = p_graphics;
+    l_currentIndex = p_currentIndex;
+    l_x = p_x;
+    l_y = p_y;
+    if ((jm_isLocked_0(LockedUtil__s_getInstance_0()) && (jm_getSelectedIndex_0(jm_getPaintableForm_0(this)) >= jm_getLockedIndex_0(this)))) {
+        jm_paintXY_3__hOII(jm_getAnimation_0(this), l_graphics, (jm_getDx_0(jm_getPaintableForm_0(this)) - PreGameLockablePaintable__uget_halfWidth(this)), (jm_getDy_0(jm_getPaintableForm_0(this)) + 34));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn PreGameLockablePaintable__m_getPaintableForm_0 1
+[ PreGameLockablePaintable__m_getPaintableForm_0 this;
+    return PreGameLockablePaintable__uget_paintableForm(this);
+    return 0;
+    return 0;
+];
+! jcall GameFeatureImageCacheFactory__s_getInstance_0 0
+! jcall LockablePaintable__clinit 0
+! jcall LockablePaintable__init_1 2
+! jcall LockedResources__s_getInstance_0 0
+! jcall LockedUtil__s_getInstance_0 0
+! jcall PreGameLockablePaintable__clinit 0
+! jcall PreGameLockablePaintable__initFields 1
+! jcall PreGameLockablePaintable__init_2 3
+! jcall PreGameLockablePaintable__uget_halfWidth 1
+! jcall PreGameLockablePaintable__uget_paintableForm 1
+! jcall PreGameLockablePaintable__uset_halfWidth 2
+! jcall PreGameLockablePaintable__uset_paintableForm 2
+! jcall jgetf_LOCKED_DEMO_GAME_FEATURE_RESOURCE 1
+! jcall jidiv 2
+! jcall jm_getAnimation_0 1
+! jcall jm_getDx_0 1
+! jcall jm_getDy_0 1
+! jcall jm_getLockedIndex_0 1
+! jcall jm_getPaintableForm_0 1
+! jcall jm_getSelectedIndex_0 1
+! jcall jm_getWidth_0 1
+! jcall jm_getWithKey_1__hS 2
+! jcall jm_isLocked_0 1
+! jcall jm_paintXY_3__hOII 4
+! jcall jnew 2
+

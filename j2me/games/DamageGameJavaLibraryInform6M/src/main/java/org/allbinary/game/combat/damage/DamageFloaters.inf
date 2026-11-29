@@ -1,0 +1,75 @@
+! jpackage org.allbinary.game.combat.damage
+! jclass DamageFloaters extends Paintable
+Global DamageFloaters__sinit = 0;
+Global DamageFloaters__sv_SINGLETON = 0;
+! jfn DamageFloaters__sget_SINGLETON 0
+[ DamageFloaters__sget_SINGLETON;
+    DamageFloaters__clinit();
+    return DamageFloaters__sv_SINGLETON;
+    return 0;
+];
+! jfn DamageFloaters__sset_SINGLETON 1
+[ DamageFloaters__sset_SINGLETON v;
+    DamageFloaters__clinit();
+    DamageFloaters__sv_SINGLETON = v;
+    return v;
+    return 0;
+];
+! jfn DamageFloaters__clinit 0
+[ DamageFloaters__clinit;
+    if ((DamageFloaters__sinit ~= 0)) {
+        return 0;
+    }
+    DamageFloaters__sinit = 1;
+    Paintable__clinit();
+    DamageFloaters__sv_SINGLETON = DamageFloaters__new_0();
+    return 0;
+    return 0;
+];
+! jfn DamageFloaters__initFields 1
+[ DamageFloaters__initFields this;
+    return 0;
+    return 0;
+];
+! jfn DamageFloaters__init_0 1
+[ DamageFloaters__init_0 this;
+    Paintable__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return DamageFloaters__initFields(this);
+    return 0;
+];
+! jfn DamageFloaters__new_0 0
+[ DamageFloaters__new_0 this;
+    DamageFloaters__clinit();
+    this = jnew(jcid_DamageFloaters, jsize_DamageFloaters);
+    DamageFloaters__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn DamageFloaters__s_getInstance_0 0
+[ DamageFloaters__s_getInstance_0;
+    DamageFloaters__clinit();
+    return DamageFloaters__sget_SINGLETON();
+    return 0;
+    return 0;
+];
+! jfn DamageFloaters__m_add_1__pI 2
+[ DamageFloaters__m_add_1__pI this p_damage l_damage;
+    l_damage = p_damage;
+    return 0;
+    return 0;
+];
+! jcall DamageFloaters__clinit 0
+! jcall DamageFloaters__initFields 1
+! jcall DamageFloaters__init_0 1
+! jcall DamageFloaters__new_0 0
+! jcall DamageFloaters__sget_SINGLETON 0
+! jcall Paintable__clinit 0
+! jcall Paintable__init_0 1
+! jcall jnew 2
+

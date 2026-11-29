@@ -1,0 +1,79 @@
+! jpackage org.allbinary.bounds
+! jclass TopULayerBounds extends LayerBounds
+Global TopULayerBounds__sinit = 0;
+! jfn TopULayerBounds__clinit 0
+[ TopULayerBounds__clinit;
+    if ((TopULayerBounds__sinit ~= 0)) {
+        return 0;
+    }
+    TopULayerBounds__sinit = 1;
+    LayerBounds__clinit();
+    return 0;
+    return 0;
+];
+! jfn TopULayerBounds__initFields 1
+[ TopULayerBounds__initFields this;
+    return 0;
+    return 0;
+];
+! jfn TopULayerBounds__init_1 2
+[ TopULayerBounds__init_1 this p_rectangle l_rectangle;
+    l_rectangle = p_rectangle;
+    LayerBounds__init_1(this, l_rectangle);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TopULayerBounds__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn TopULayerBounds__new_1 1
+[ TopULayerBounds__new_1 p_rectangle this;
+    TopULayerBounds__clinit();
+    this = jnew(jcid_TopULayerBounds, jsize_TopULayerBounds);
+    TopULayerBounds__init_1(this, p_rectangle);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn TopULayerBounds__m_visit_1__pO 2
+[ TopULayerBounds__m_visit_1__pO this p_boundsVisitorInterface l_boundsVisitorInterface;
+    l_boundsVisitorInterface = p_boundsVisitorInterface;
+    if ((jm_getX_0(l_boundsVisitorInterface) > jm_getMaxX_0(TopULayerBounds__uget_rectangle(this)))) {
+        jm_maxX_0(l_boundsVisitorInterface);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jm_getX_0(l_boundsVisitorInterface) < jm_getX_0(jm_getPoint_0(TopULayerBounds__uget_rectangle(this))))) {
+        jm_minX_0(l_boundsVisitorInterface);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jm_getY_0(l_boundsVisitorInterface) < jm_getY_0(jm_getPoint_0(TopULayerBounds__uget_rectangle(this))))) {
+        jm_minY_0(l_boundsVisitorInterface);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jcall LayerBounds__clinit 0
+! jcall LayerBounds__init_1 2
+! jcall TopULayerBounds__clinit 0
+! jcall TopULayerBounds__initFields 1
+! jcall TopULayerBounds__init_1 2
+! jcall TopULayerBounds__uget_rectangle 1
+! jcall jm_getMaxX_0 1
+! jcall jm_getPoint_0 1
+! jcall jm_getX_0 1
+! jcall jm_getY_0 1
+! jcall jm_maxX_0 1
+! jcall jm_minX_0 1
+! jcall jm_minY_0 1
+! jcall jnew 2
+

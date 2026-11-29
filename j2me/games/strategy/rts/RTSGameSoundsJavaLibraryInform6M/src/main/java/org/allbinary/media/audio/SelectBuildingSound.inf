@@ -1,0 +1,73 @@
+! jpackage org.allbinary.media.audio
+! jclass SelectBuildingSound extends CompositeSound
+Global SelectBuildingSound__sinit = 0;
+Global SelectBuildingSound__sv_soundInterface = 0;
+! jfn SelectBuildingSound__sget_soundInterface 0
+[ SelectBuildingSound__sget_soundInterface;
+    SelectBuildingSound__clinit();
+    return SelectBuildingSound__sv_soundInterface;
+    return 0;
+];
+! jfn SelectBuildingSound__sset_soundInterface 1
+[ SelectBuildingSound__sset_soundInterface v;
+    SelectBuildingSound__clinit();
+    SelectBuildingSound__sv_soundInterface = v;
+    return v;
+    return 0;
+];
+! jfn SelectBuildingSound__clinit 0
+[ SelectBuildingSound__clinit;
+    if ((SelectBuildingSound__sinit ~= 0)) {
+        return 0;
+    }
+    SelectBuildingSound__sinit = 1;
+    CompositeSound__clinit();
+    SelectBuildingSound__sv_soundInterface = SelectBuildingSound__new_0();
+    return 0;
+    return 0;
+];
+! jfn SelectBuildingSound__initFields 1
+[ SelectBuildingSound__initFields this;
+    return 0;
+    return 0;
+];
+! jfn SelectBuildingSound__init_0 1
+[ SelectBuildingSound__init_0 this;
+    CompositeSound__init_1(this, jr_str(jr_lit(jls_056711e338d23b41)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    SelectBuildingSound__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn SelectBuildingSound__new_0 0
+[ SelectBuildingSound__new_0 this;
+    SelectBuildingSound__clinit();
+    this = jnew(jcid_SelectBuildingSound, jsize_SelectBuildingSound);
+    SelectBuildingSound__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn SelectBuildingSound__s_getInstance_0 0
+[ SelectBuildingSound__s_getInstance_0;
+    SelectBuildingSound__clinit();
+    return SelectBuildingSound__sget_soundInterface();
+    return 0;
+    return 0;
+];
+! jstr jls_056711e338d23b41 114 101 115 111 117 114 99 101 58 47 119 97 118 47 115 101 108 101 99 116 95 98 117 105 108 100 105 110 103 46 119 97 118
+! jcall CompositeSound__clinit 0
+! jcall CompositeSound__init_1 2
+! jcall SelectBuildingSound__clinit 0
+! jcall SelectBuildingSound__initFields 1
+! jcall SelectBuildingSound__init_0 1
+! jcall SelectBuildingSound__new_0 0
+! jcall SelectBuildingSound__sget_soundInterface 0
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

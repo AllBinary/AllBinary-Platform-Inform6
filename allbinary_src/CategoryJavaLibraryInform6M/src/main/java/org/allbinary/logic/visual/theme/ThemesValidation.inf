@@ -1,0 +1,169 @@
+! jpackage org.allbinary.logic.visual.theme
+! jclass ThemesValidation extends Validation implements DomNodeInterface
+! jfield ThemesValidation themeVector
+Global ThemesValidation__sinit = 0;
+! jfn ThemesValidation__clinit 0
+[ ThemesValidation__clinit;
+    if ((ThemesValidation__sinit ~= 0)) {
+        return 0;
+    }
+    ThemesValidation__sinit = 1;
+    Validation__clinit();
+    return 0;
+    return 0;
+];
+! jfn ThemesValidation__initFields 1
+[ ThemesValidation__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ThemesValidation__init_0 1
+[ ThemesValidation__init_0 this;
+    Validation__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ThemesValidation__initFields(this);
+    ThemesValidation__uset_themeVector(this, BasicArrayListD__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ThemesValidation__new_0 0
+[ ThemesValidation__new_0 this;
+    ThemesValidation__clinit();
+    this = jnew(jcid_ThemesValidation, jsize_ThemesValidation);
+    ThemesValidation__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ThemesValidation__init_1 2
+[ ThemesValidation__init_1 this p_node l_node;
+    l_node = p_node;
+    Validation__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ThemesValidation__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn ThemesValidation__new_1 1
+[ ThemesValidation__new_1 p_node this;
+    ThemesValidation__clinit();
+    this = jnew(jcid_ThemesValidation, jsize_ThemesValidation);
+    ThemesValidation__init_1(this, p_node);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ThemesValidation__init_b_1 2
+[ ThemesValidation__init_b_1 this p_hashMap l_hashMap;
+    l_hashMap = p_hashMap;
+    Validation__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ThemesValidation__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn ThemesValidation__new_b_1 1
+[ ThemesValidation__new_b_1 p_hashMap this;
+    ThemesValidation__clinit();
+    this = jnew(jcid_ThemesValidation, jsize_ThemesValidation);
+    ThemesValidation__init_b_1(this, p_hashMap);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ThemesValidation__m_isValid_0 1
+[ ThemesValidation__m_isValid_0 this;
+    return 1;
+    return 0;
+    return 0;
+];
+! jfn ThemesValidation__m_validationInfo_0 1
+[ ThemesValidation__m_validationInfo_0 this;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn ThemesValidation__m_toValidationInfoDoc_0 1
+[ ThemesValidation__m_toValidationInfoDoc_0 this;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn ThemesValidation__m_toValidationInfoNode_1__pO 2
+[ ThemesValidation__m_toValidationInfoNode_1__pO this p_document l_document;
+    l_document = p_document;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn ThemesValidation__m_toXmlNode_1__pO 2
+[ ThemesValidation__m_toXmlNode_1__pO this p_document l_document l_node l_size l_i jfirst_N68921 l_themeDomNodeInterface;
+    l_document = p_document;
+    l_node = jm_createElement_1__hS(l_document, jgetf_NAME(ThemesData__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_size = jm_size_0(ThemesValidation__uget_themeVector(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_i = 0;
+    jfirst_N68921 = 1;
+    while (1) {
+        if ((~~ jfirst_N68921)) {
+            l_i = (l_i + 1);
+        }
+        jfirst_N68921 = 0;
+        if ((~~ (l_i < l_size))) {
+            break;
+        }
+        l_themeDomNodeInterface = jm_get_1__hI(ThemesValidation__uget_themeVector(this), l_i);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_themeDomNodeInterface, l_document));
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_node;
+    return 0;
+    return 0;
+];
+! jcall BasicArrayListD__new_0 0
+! jcall ThemesData__s_getInstance_0 0
+! jcall ThemesValidation__clinit 0
+! jcall ThemesValidation__initFields 1
+! jcall ThemesValidation__init_0 1
+! jcall ThemesValidation__init_1 2
+! jcall ThemesValidation__init_b_1 2
+! jcall ThemesValidation__uget_themeVector 1
+! jcall ThemesValidation__uset_themeVector 2
+! jcall Validation__clinit 0
+! jcall Validation__init_0 1
+! jcall jgetf_NAME 1
+! jcall jm_appendChild_1__hU 2
+! jcall jm_createElement_1__hS 2
+! jcall jm_get_1__hI 2
+! jcall jm_size_0 1
+! jcall jm_toXmlNode_1__hO 2
+! jcall jnew 2
+

@@ -1,0 +1,116 @@
+! jpackage org.allbinary.data.tables.user.address.billing
+! jclass BillingAddressesEntityFactory extends Object
+! jfield BillingAddressesEntityFactory logUtil
+Global BillingAddressesEntityFactory__sinit = 0;
+Global BillingAddressesEntityFactory__sv_instance = 0;
+! jfn BillingAddressesEntityFactory__sget_instance 0
+[ BillingAddressesEntityFactory__sget_instance;
+    BillingAddressesEntityFactory__clinit();
+    return BillingAddressesEntityFactory__sv_instance;
+    return 0;
+];
+! jfn BillingAddressesEntityFactory__sset_instance 1
+[ BillingAddressesEntityFactory__sset_instance v;
+    BillingAddressesEntityFactory__clinit();
+    BillingAddressesEntityFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn BillingAddressesEntityFactory__clinit 0
+[ BillingAddressesEntityFactory__clinit;
+    if ((BillingAddressesEntityFactory__sinit ~= 0)) {
+        return 0;
+    }
+    BillingAddressesEntityFactory__sinit = 1;
+    Object__clinit();
+    BillingAddressesEntityFactory__sv_instance = BillingAddressesEntityFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn BillingAddressesEntityFactory__initFields 1
+[ BillingAddressesEntityFactory__initFields this;
+    BillingAddressesEntityFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BillingAddressesEntityFactory__s_getInstance_0 0
+[ BillingAddressesEntityFactory__s_getInstance_0;
+    BillingAddressesEntityFactory__clinit();
+    return BillingAddressesEntityFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn BillingAddressesEntityFactory__init_0 1
+[ BillingAddressesEntityFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BillingAddressesEntityFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn BillingAddressesEntityFactory__new_0 0
+[ BillingAddressesEntityFactory__new_0 this;
+    BillingAddressesEntityFactory__clinit();
+    this = jnew(jcid_BillingAddressesEntityFactory, jsize_BillingAddressesEntityFactory);
+    BillingAddressesEntityFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn BillingAddressesEntityFactory__m_getInstance_1__pS 2
+[ BillingAddressesEntityFactory__m_getInstance_1__pS this p_userName l_userName l_e l_commonStrings;
+    l_userName = p_userName;
+    while (1) {
+        return BillingAddressesEntity__new_1(l_userName);
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            l_commonStrings = CommonStrings__s_getInstance_0();
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+            jm_put_4__hSOSU(BillingAddressesEntityFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return 0;
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall BillingAddressesEntityFactory__clinit 0
+! jcall BillingAddressesEntityFactory__initFields 1
+! jcall BillingAddressesEntityFactory__init_0 1
+! jcall BillingAddressesEntityFactory__new_0 0
+! jcall BillingAddressesEntityFactory__sget_instance 0
+! jcall BillingAddressesEntityFactory__uget_logUtil 1
+! jcall BillingAddressesEntityFactory__uset_logUtil 2
+! jcall BillingAddressesEntity__new_1 1
+! jcall CommonStrings__s_getInstance_0 0
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jgetf_ENTITYFACTORYERROR 1
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_GET_INSTANCE 1
+! jcall jm_contains_1__hU 2
+! jcall jm_put_4__hSOSU 5
+! jcall jnew 2
+! jcall jr_catch 1
+

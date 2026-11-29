@@ -1,0 +1,95 @@
+! jpackage org.allbinary.graphics.opengles
+! jclass OpenGLVersionValidator extends Object
+! jfield OpenGLVersionValidator EGL_CONTEXT_CLIENT_VERSION_VALUE
+Global OpenGLVersionValidator__sinit = 0;
+Global OpenGLVersionValidator__sv_instance = 0;
+! jfn OpenGLVersionValidator__sget_instance 0
+[ OpenGLVersionValidator__sget_instance;
+    OpenGLVersionValidator__clinit();
+    return OpenGLVersionValidator__sv_instance;
+    return 0;
+];
+! jfn OpenGLVersionValidator__sset_instance 1
+[ OpenGLVersionValidator__sset_instance v;
+    OpenGLVersionValidator__clinit();
+    OpenGLVersionValidator__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn OpenGLVersionValidator__clinit 0
+[ OpenGLVersionValidator__clinit;
+    if ((OpenGLVersionValidator__sinit ~= 0)) {
+        return 0;
+    }
+    OpenGLVersionValidator__sinit = 1;
+    Object__clinit();
+    OpenGLVersionValidator__sv_instance = OpenGLVersionValidator__new_0();
+    return 0;
+    return 0;
+];
+! jfn OpenGLVersionValidator__initFields 1
+[ OpenGLVersionValidator__initFields this;
+    OpenGLVersionValidator__uset_EGL_CONTEXT_CLIENT_VERSION_VALUE(this, ($FFFFFFFF));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn OpenGLVersionValidator__init_0 1
+[ OpenGLVersionValidator__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return OpenGLVersionValidator__initFields(this);
+    return 0;
+];
+! jfn OpenGLVersionValidator__new_0 0
+[ OpenGLVersionValidator__new_0 this;
+    OpenGLVersionValidator__clinit();
+    this = jnew(jcid_OpenGLVersionValidator, jsize_OpenGLVersionValidator);
+    OpenGLVersionValidator__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn OpenGLVersionValidator__s_getInstance_0 0
+[ OpenGLVersionValidator__s_getInstance_0;
+    OpenGLVersionValidator__clinit();
+    return OpenGLVersionValidator__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn OpenGLVersionValidator__m_isGL31OrHigher_0 1
+[ OpenGLVersionValidator__m_isGL31OrHigher_0 this;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn OpenGLVersionValidator__m_isAvailable_1__pS 2
+[ OpenGLVersionValidator__m_isAvailable_1__pS this p_glVersionRequired l_glVersionRequired;
+    l_glVersionRequired = p_glVersionRequired;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn OpenGLVersionValidator__m_setShaderComposite_2__pOO 3
+[ OpenGLVersionValidator__m_setShaderComposite_2__pOO this p_shaderComposite p_anyType l_shaderComposite l_anyType;
+    l_shaderComposite = p_shaderComposite;
+    l_anyType = p_anyType;
+    return 0;
+    return 0;
+];
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall OpenGLVersionValidator__clinit 0
+! jcall OpenGLVersionValidator__initFields 1
+! jcall OpenGLVersionValidator__init_0 1
+! jcall OpenGLVersionValidator__new_0 0
+! jcall OpenGLVersionValidator__sget_instance 0
+! jcall OpenGLVersionValidator__uset_EGL_CONTEXT_CLIENT_VERSION_VALUE 2
+! jcall jnew 2
+

@@ -1,0 +1,55 @@
+! jpackage org.allbinary.graphics.form.item.validation
+! jclass AllCommandsVisitor extends Visitor
+Global AllCommandsVisitor__sinit = 0;
+! jfn AllCommandsVisitor__clinit 0
+[ AllCommandsVisitor__clinit;
+    if ((AllCommandsVisitor__sinit ~= 0)) {
+        return 0;
+    }
+    AllCommandsVisitor__sinit = 1;
+    Visitor__clinit();
+    return 0;
+    return 0;
+];
+! jfn AllCommandsVisitor__initFields 1
+[ AllCommandsVisitor__initFields this;
+    return 0;
+    return 0;
+];
+! jfn AllCommandsVisitor__init_0 1
+[ AllCommandsVisitor__init_0 this;
+    Visitor__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AllCommandsVisitor__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn AllCommandsVisitor__new_0 0
+[ AllCommandsVisitor__new_0 this;
+    AllCommandsVisitor__clinit();
+    this = jnew(jcid_AllCommandsVisitor, jsize_AllCommandsVisitor);
+    AllCommandsVisitor__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AllCommandsVisitor__m_visit_1__pO 2
+[ AllCommandsVisitor__m_visit_1__pO this p_anyType l_anyType;
+    l_anyType = p_anyType;
+    return jgetf_TRUE(BooleanFactory__s_getInstance_0());
+    return 0;
+    return 0;
+];
+! jcall AllCommandsVisitor__clinit 0
+! jcall AllCommandsVisitor__initFields 1
+! jcall AllCommandsVisitor__init_0 1
+! jcall BooleanFactory__s_getInstance_0 0
+! jcall Visitor__clinit 0
+! jcall Visitor__init_0 1
+! jcall jgetf_TRUE 1
+! jcall jnew 2
+

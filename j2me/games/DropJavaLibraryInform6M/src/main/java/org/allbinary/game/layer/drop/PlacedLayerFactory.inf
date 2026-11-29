@@ -1,0 +1,120 @@
+! jpackage org.allbinary.game.layer.drop
+! jclass PlacedLayerFactory extends Object
+! jfield PlacedLayerFactory list basicArrayListUtil
+Global PlacedLayerFactory__sinit = 0;
+Global PlacedLayerFactory__sv_instance = 0;
+! jfn PlacedLayerFactory__sget_instance 0
+[ PlacedLayerFactory__sget_instance;
+    PlacedLayerFactory__clinit();
+    return PlacedLayerFactory__sv_instance;
+    return 0;
+];
+! jfn PlacedLayerFactory__sset_instance 1
+[ PlacedLayerFactory__sset_instance v;
+    PlacedLayerFactory__clinit();
+    PlacedLayerFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn PlacedLayerFactory__clinit 0
+[ PlacedLayerFactory__clinit;
+    if ((PlacedLayerFactory__sinit ~= 0)) {
+        return 0;
+    }
+    PlacedLayerFactory__sinit = 1;
+    Object__clinit();
+    PlacedLayerFactory__sv_instance = PlacedLayerFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn PlacedLayerFactory__initFields 1
+[ PlacedLayerFactory__initFields this;
+    PlacedLayerFactory__uset_list(this, BasicArrayListD__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PlacedLayerFactory__uset_basicArrayListUtil(this, BasicArrayListUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn PlacedLayerFactory__init_0 1
+[ PlacedLayerFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PlacedLayerFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn PlacedLayerFactory__new_0 0
+[ PlacedLayerFactory__new_0 this;
+    PlacedLayerFactory__clinit();
+    this = jnew(jcid_PlacedLayerFactory, jsize_PlacedLayerFactory);
+    PlacedLayerFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn PlacedLayerFactory__m_clear_0 1
+[ PlacedLayerFactory__m_clear_0 this;
+    jm_clear_0(PlacedLayerFactory__uget_list(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn PlacedLayerFactory__s_getInstance_0 0
+[ PlacedLayerFactory__s_getInstance_0;
+    PlacedLayerFactory__clinit();
+    return PlacedLayerFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn PlacedLayerFactory__m_getSize_0 1
+[ PlacedLayerFactory__m_getSize_0 this;
+    return jm_size_0(PlacedLayerFactory__uget_list(this));
+    return 0;
+    return 0;
+];
+! jfn PlacedLayerFactory__m_getRandomInstance_0 1
+[ PlacedLayerFactory__m_getRandomInstance_0 this;
+    return jm_getRandom_1__hO(PlacedLayerFactory__uget_basicArrayListUtil(this), PlacedLayerFactory__uget_list(this));
+    return 0;
+    return 0;
+];
+! jfn PlacedLayerFactory__m_add_1__pO 2
+[ PlacedLayerFactory__m_add_1__pO this p_layerInterfaceFactoryInterface l_layerInterfaceFactoryInterface;
+    l_layerInterfaceFactoryInterface = p_layerInterfaceFactoryInterface;
+    jm_add_1__hO(PlacedLayerFactory__uget_list(this), l_layerInterfaceFactoryInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall BasicArrayListD__new_0 0
+! jcall BasicArrayListUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall PlacedLayerFactory__clinit 0
+! jcall PlacedLayerFactory__initFields 1
+! jcall PlacedLayerFactory__init_0 1
+! jcall PlacedLayerFactory__new_0 0
+! jcall PlacedLayerFactory__sget_instance 0
+! jcall PlacedLayerFactory__uget_basicArrayListUtil 1
+! jcall PlacedLayerFactory__uget_list 1
+! jcall PlacedLayerFactory__uset_basicArrayListUtil 2
+! jcall PlacedLayerFactory__uset_list 2
+! jcall jm_add_1__hO 2
+! jcall jm_clear_0 1
+! jcall jm_getRandom_1__hO 2
+! jcall jm_size_0 1
+! jcall jnew 2
+

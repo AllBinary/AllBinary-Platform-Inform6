@@ -1,0 +1,93 @@
+! jpackage org.allbinary.game.displayable.canvas
+! jclass FormUtil extends Object
+Global FormUtil__sinit = 0;
+Global FormUtil__sv_instance = 0;
+! jfn FormUtil__sget_instance 0
+[ FormUtil__sget_instance;
+    FormUtil__clinit();
+    return FormUtil__sv_instance;
+    return 0;
+];
+! jfn FormUtil__sset_instance 1
+[ FormUtil__sset_instance v;
+    FormUtil__clinit();
+    FormUtil__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn FormUtil__clinit 0
+[ FormUtil__clinit;
+    if ((FormUtil__sinit ~= 0)) {
+        return 0;
+    }
+    FormUtil__sinit = 1;
+    Object__clinit();
+    FormUtil__sv_instance = FormUtil__new_0();
+    return 0;
+    return 0;
+];
+! jfn FormUtil__initFields 1
+[ FormUtil__initFields this;
+    return 0;
+    return 0;
+];
+! jfn FormUtil__init_0 1
+[ FormUtil__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return FormUtil__initFields(this);
+    return 0;
+];
+! jfn FormUtil__new_0 0
+[ FormUtil__new_0 this;
+    FormUtil__clinit();
+    this = jnew(jcid_FormUtil, jsize_FormUtil);
+    FormUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn FormUtil__s_getInstance_0 0
+[ FormUtil__s_getInstance_0;
+    FormUtil__clinit();
+    return FormUtil__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn FormUtil__m_createFormRectangle_0 1
+[ FormUtil__m_createFormRectangle_0 this l_displayInfo l_pointFactory l_rectangle;
+    l_displayInfo = DisplayInfoSingleton__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_pointFactory = PointFactory__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_rectangle = Rectangle__new_3(jm_createXY_2__hII(l_pointFactory, 30, 10), (jm_getLastWidth_0(l_displayInfo) - 30), (jm_getLastHeight_0(l_displayInfo) - 35));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_rectangle;
+    return 0;
+    return 0;
+];
+! jcall DisplayInfoSingleton__s_getInstance_0 0
+! jcall FormUtil__clinit 0
+! jcall FormUtil__initFields 1
+! jcall FormUtil__init_0 1
+! jcall FormUtil__new_0 0
+! jcall FormUtil__sget_instance 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall PointFactory__s_getInstance_0 0
+! jcall Rectangle__new_3 3
+! jcall jm_createXY_2__hII 3
+! jcall jm_getLastHeight_0 1
+! jcall jm_getLastWidth_0 1
+! jcall jnew 2
+

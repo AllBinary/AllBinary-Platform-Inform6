@@ -1,0 +1,87 @@
+! jpackage org.allbinary.input.motion.touch.action
+! jclass LeftTouchInputToGameKeyEventAction extends GameKeyCompleteMotionGestureInputEvent
+Global LeftTouchInputToGameKeyEventAction__sinit = 0;
+Global LeftTouchInputToGameKeyEventAction__sv_instance = 0;
+! jfn LeftTouchInputToGameKeyEventAction__sget_instance 0
+[ LeftTouchInputToGameKeyEventAction__sget_instance;
+    LeftTouchInputToGameKeyEventAction__clinit();
+    return LeftTouchInputToGameKeyEventAction__sv_instance;
+    return 0;
+];
+! jfn LeftTouchInputToGameKeyEventAction__sset_instance 1
+[ LeftTouchInputToGameKeyEventAction__sset_instance v;
+    LeftTouchInputToGameKeyEventAction__clinit();
+    LeftTouchInputToGameKeyEventAction__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn LeftTouchInputToGameKeyEventAction__clinit 0
+[ LeftTouchInputToGameKeyEventAction__clinit;
+    if ((LeftTouchInputToGameKeyEventAction__sinit ~= 0)) {
+        return 0;
+    }
+    LeftTouchInputToGameKeyEventAction__sinit = 1;
+    GameKeyCompleteMotionGestureInputEvent__clinit();
+    LeftTouchInputToGameKeyEventAction__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    return 0;
+    return 0;
+];
+! jfn LeftTouchInputToGameKeyEventAction__initFields 1
+[ LeftTouchInputToGameKeyEventAction__initFields this;
+    return 0;
+    return 0;
+];
+! jfn LeftTouchInputToGameKeyEventAction__s_getInstance_0 0
+[ LeftTouchInputToGameKeyEventAction__s_getInstance_0;
+    LeftTouchInputToGameKeyEventAction__clinit();
+    if ((LeftTouchInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))) {
+        LeftTouchInputToGameKeyEventAction__sset_instance(LeftTouchInputToGameKeyEventAction__new_0());
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return LeftTouchInputToGameKeyEventAction__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn LeftTouchInputToGameKeyEventAction__init_0 1
+[ LeftTouchInputToGameKeyEventAction__init_0 this;
+    GameKeyCompleteMotionGestureInputEvent__init_3(this, jr_str(jr_lit(jls_c8663ed11174d69f)), jgetf_LEFT(TouchMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    LeftTouchInputToGameKeyEventAction__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn LeftTouchInputToGameKeyEventAction__new_0 0
+[ LeftTouchInputToGameKeyEventAction__new_0 this;
+    LeftTouchInputToGameKeyEventAction__clinit();
+    this = jnew(jcid_LeftTouchInputToGameKeyEventAction, jsize_LeftTouchInputToGameKeyEventAction);
+    LeftTouchInputToGameKeyEventAction__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jstr jls_c8663ed11174d69f 76 101 102 116 32 65 99 116 105 111 110
+! jcall GameKeyCompleteMotionGestureInputEvent__clinit 0
+! jcall GameKeyCompleteMotionGestureInputEvent__init_3 4
+! jcall LeftTouchInputToGameKeyEventAction__clinit 0
+! jcall LeftTouchInputToGameKeyEventAction__initFields 1
+! jcall LeftTouchInputToGameKeyEventAction__init_0 1
+! jcall LeftTouchInputToGameKeyEventAction__new_0 0
+! jcall LeftTouchInputToGameKeyEventAction__sget_instance 0
+! jcall LeftTouchInputToGameKeyEventAction__sset_instance 1
+! jcall NullUtil__s_getInstance_0 0
+! jcall PlatformInputMappingFactory__s_getInstance_0 0
+! jcall TouchMotionGestureFactory__s_getInstance_0 0
+! jcall jgetf_LEFT 1
+! jcall jgetf_NULL_OBJECT 1
+! jcall jm_getInputMapping_0 1
+! jcall jm_getPersistentInputMappingInstance_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

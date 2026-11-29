@@ -1,0 +1,57 @@
+! jpackage org.allbinary.android
+! jclass ActivityFractureUtil extends Object
+Global ActivityFractureUtil__sinit = 0;
+! jfn ActivityFractureUtil__clinit 0
+[ ActivityFractureUtil__clinit;
+    if ((ActivityFractureUtil__sinit ~= 0)) {
+        return 0;
+    }
+    ActivityFractureUtil__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn ActivityFractureUtil__initFields 1
+[ ActivityFractureUtil__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ActivityFractureUtil__init_0 1
+[ ActivityFractureUtil__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return ActivityFractureUtil__initFields(this);
+    return 0;
+];
+! jfn ActivityFractureUtil__new_0 0
+[ ActivityFractureUtil__new_0 this;
+    ActivityFractureUtil__clinit();
+    this = jnew(jcid_ActivityFractureUtil, jsize_ActivityFractureUtil);
+    ActivityFractureUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ActivityFractureUtil__m_process_1__pO 2
+[ ActivityFractureUtil__m_process_1__pO this p_activity l_activity;
+    l_activity = p_activity;
+    return 0;
+    return 0;
+];
+! jfn ActivityFractureUtil__m_setFullScreen_1__pO 2
+[ ActivityFractureUtil__m_setFullScreen_1__pO this p_activity l_activity;
+    l_activity = p_activity;
+    return 0;
+    return 0;
+];
+! jcall ActivityFractureUtil__clinit 0
+! jcall ActivityFractureUtil__initFields 1
+! jcall ActivityFractureUtil__init_0 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

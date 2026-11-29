@@ -1,0 +1,65 @@
+! jpackage org.allbinary.android.input.motion
+! jclass GameInputMotionInfoFactory extends Object
+Global GameInputMotionInfoFactory__sinit = 0;
+! jfn GameInputMotionInfoFactory__clinit 0
+[ GameInputMotionInfoFactory__clinit;
+    if ((GameInputMotionInfoFactory__sinit ~= 0)) {
+        return 0;
+    }
+    GameInputMotionInfoFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn GameInputMotionInfoFactory__initFields 1
+[ GameInputMotionInfoFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn GameInputMotionInfoFactory__init_0 1
+[ GameInputMotionInfoFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return GameInputMotionInfoFactory__initFields(this);
+    return 0;
+];
+! jfn GameInputMotionInfoFactory__new_0 0
+[ GameInputMotionInfoFactory__new_0 this;
+    GameInputMotionInfoFactory__clinit();
+    this = jnew(jcid_GameInputMotionInfoFactory, jsize_GameInputMotionInfoFactory);
+    GameInputMotionInfoFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn GameInputMotionInfoFactory__s_getInstance_0 0
+[ GameInputMotionInfoFactory__s_getInstance_0 l_SDK_VERSION;
+    GameInputMotionInfoFactory__clinit();
+    l_SDK_VERSION = jm_getVersion_0(AndroidInfoFactory__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((l_SDK_VERSION <= 4)) {
+        return GameInputMotionInfoAPI1__s_getInstance_0();
+    }
+    else {
+        return GameInputMotionInfoAPI5__s_getInstance_0();
+    }
+    return 0;
+    return 0;
+];
+! jcall AndroidInfoFactory__s_getInstance_0 0
+! jcall GameInputMotionInfoAPI1__s_getInstance_0 0
+! jcall GameInputMotionInfoAPI5__s_getInstance_0 0
+! jcall GameInputMotionInfoFactory__clinit 0
+! jcall GameInputMotionInfoFactory__initFields 1
+! jcall GameInputMotionInfoFactory__init_0 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jm_getVersion_0 1
+! jcall jnew 2
+

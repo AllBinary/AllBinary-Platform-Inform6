@@ -1,0 +1,79 @@
+! jpackage org.allbinary.logic.visual.theme
+! jclass ThemesData extends Object
+! jfield ThemesData NAME
+Global ThemesData__sinit = 0;
+Global ThemesData__sv_instance = 0;
+! jfn ThemesData__sget_instance 0
+[ ThemesData__sget_instance;
+    ThemesData__clinit();
+    return ThemesData__sv_instance;
+    return 0;
+];
+! jfn ThemesData__sset_instance 1
+[ ThemesData__sset_instance v;
+    ThemesData__clinit();
+    ThemesData__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn ThemesData__clinit 0
+[ ThemesData__clinit;
+    if ((ThemesData__sinit ~= 0)) {
+        return 0;
+    }
+    ThemesData__sinit = 1;
+    Object__clinit();
+    ThemesData__sv_instance = ThemesData__new_0();
+    return 0;
+    return 0;
+];
+! jfn ThemesData__initFields 1
+[ ThemesData__initFields this;
+    ThemesData__uset_NAME(this, jr_str(jr_lit(jls_91a2cdeb033da6b9)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ThemesData__s_getInstance_0 0
+[ ThemesData__s_getInstance_0;
+    ThemesData__clinit();
+    return ThemesData__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn ThemesData__init_0 1
+[ ThemesData__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ThemesData__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn ThemesData__new_0 0
+[ ThemesData__new_0 this;
+    ThemesData__clinit();
+    this = jnew(jcid_ThemesData, jsize_ThemesData);
+    ThemesData__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jstr jls_91a2cdeb033da6b9 84 72 69 77 69 83 95 78 65 77 69
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall ThemesData__clinit 0
+! jcall ThemesData__initFields 1
+! jcall ThemesData__init_0 1
+! jcall ThemesData__new_0 0
+! jcall ThemesData__sget_instance 0
+! jcall ThemesData__uset_NAME 2
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

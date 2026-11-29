@@ -1,0 +1,131 @@
+! jpackage org.allbinary.business.context.modules.storefront.statistics
+! jclass RealTimeStoreFrontStatisticsView extends Object implements DomNodeInterface
+! jfield RealTimeStoreFrontStatisticsView storeFrontStatisticsInterface userRole
+Global RealTimeStoreFrontStatisticsView__sinit = 0;
+! jfn RealTimeStoreFrontStatisticsView__clinit 0
+[ RealTimeStoreFrontStatisticsView__clinit;
+    if ((RealTimeStoreFrontStatisticsView__sinit ~= 0)) {
+        return 0;
+    }
+    RealTimeStoreFrontStatisticsView__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn RealTimeStoreFrontStatisticsView__initFields 1
+[ RealTimeStoreFrontStatisticsView__initFields this;
+    return 0;
+    return 0;
+];
+! jfn RealTimeStoreFrontStatisticsView__init_2 3
+[ RealTimeStoreFrontStatisticsView__init_2 this p_storeFrontStatisticsInterface p_userRole l_storeFrontStatisticsInterface l_userRole;
+    l_storeFrontStatisticsInterface = p_storeFrontStatisticsInterface;
+    l_userRole = p_userRole;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    RealTimeStoreFrontStatisticsView__initFields(this);
+    RealTimeStoreFrontStatisticsView__uset_storeFrontStatisticsInterface(this, l_storeFrontStatisticsInterface);
+    RealTimeStoreFrontStatisticsView__uset_userRole(this, l_userRole);
+    return 0;
+    return 0;
+];
+! jfn RealTimeStoreFrontStatisticsView__new_2 2
+[ RealTimeStoreFrontStatisticsView__new_2 p_storeFrontStatisticsInterface p_userRole this;
+    RealTimeStoreFrontStatisticsView__clinit();
+    this = jnew(jcid_RealTimeStoreFrontStatisticsView, jsize_RealTimeStoreFrontStatisticsView);
+    RealTimeStoreFrontStatisticsView__init_2(this, p_storeFrontStatisticsInterface, p_userRole);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn RealTimeStoreFrontStatisticsView__m_toXmlNode_1__pO 2
+[ RealTimeStoreFrontStatisticsView__m_toXmlNode_1__pO this p_document l_document l_node l_storeFrontAdvertisementsStatisticsInterface l_storeFrontAdvertisementsStatisticsDomNodeInterface l_storeFrontInventoryStatisticsInterface l_storeFrontInventoryStatisticsDomNodeInterface l_storeFrontOrdersHistoryStatisticsInterface l_storeFrontOrdersHistoryStatisticsDomNodeInterface l_storeFrontUsersStatisticsInterface l_storeFrontUsersStatisticsDomNodeInterface;
+    l_document = p_document;
+    l_node = jm_createElement_1__hS(l_document, jgetf_NAME(StoreFrontStatisticsData__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_storeFrontAdvertisementsStatisticsInterface = jm_getAdvertisements_0(RealTimeStoreFrontStatisticsView__uget_storeFrontStatisticsInterface(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_storeFrontAdvertisementsStatisticsDomNodeInterface = StoreFrontAdvertisementsStatisticsView__new_1(l_storeFrontAdvertisementsStatisticsInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_storeFrontAdvertisementsStatisticsDomNodeInterface, l_document));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_storeFrontInventoryStatisticsInterface = jm_getInventory_0(RealTimeStoreFrontStatisticsView__uget_storeFrontStatisticsInterface(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_storeFrontInventoryStatisticsDomNodeInterface = StoreFrontInventoryStatisticsView__new_1(l_storeFrontInventoryStatisticsInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_storeFrontInventoryStatisticsDomNodeInterface, l_document));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_storeFrontOrdersHistoryStatisticsInterface = jm_getOrders_0(RealTimeStoreFrontStatisticsView__uget_storeFrontStatisticsInterface(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_storeFrontOrdersHistoryStatisticsDomNodeInterface = StoreFrontOrdersHistoryStatisticsView__new_1(l_storeFrontOrdersHistoryStatisticsInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_storeFrontOrdersHistoryStatisticsDomNodeInterface, l_document));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((RealTimeStoreFrontStatisticsView__uget_userRole(this) == jgetf_ADMINISTRATOR(UserRoleFactory__s_getInstance_0()))) {
+        l_storeFrontUsersStatisticsInterface = jm_getUsers_0(RealTimeStoreFrontStatisticsView__uget_storeFrontStatisticsInterface(this));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        l_storeFrontUsersStatisticsDomNodeInterface = StoreFrontUsersStatisticsView__new_1(l_storeFrontUsersStatisticsInterface);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_storeFrontUsersStatisticsDomNodeInterface, l_document));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return l_node;
+    return 0;
+    return 0;
+];
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall RealTimeStoreFrontStatisticsView__clinit 0
+! jcall RealTimeStoreFrontStatisticsView__initFields 1
+! jcall RealTimeStoreFrontStatisticsView__init_2 3
+! jcall RealTimeStoreFrontStatisticsView__uget_storeFrontStatisticsInterface 1
+! jcall RealTimeStoreFrontStatisticsView__uget_userRole 1
+! jcall RealTimeStoreFrontStatisticsView__uset_storeFrontStatisticsInterface 2
+! jcall RealTimeStoreFrontStatisticsView__uset_userRole 2
+! jcall StoreFrontAdvertisementsStatisticsView__new_1 1
+! jcall StoreFrontInventoryStatisticsView__new_1 1
+! jcall StoreFrontOrdersHistoryStatisticsView__new_1 1
+! jcall StoreFrontStatisticsData__s_getInstance_0 0
+! jcall StoreFrontUsersStatisticsView__new_1 1
+! jcall UserRoleFactory__s_getInstance_0 0
+! jcall jgetf_ADMINISTRATOR 1
+! jcall jgetf_NAME 1
+! jcall jm_appendChild_1__hU 2
+! jcall jm_createElement_1__hS 2
+! jcall jm_getAdvertisements_0 1
+! jcall jm_getInventory_0 1
+! jcall jm_getOrders_0 1
+! jcall jm_getUsers_0 1
+! jcall jm_toXmlNode_1__hO 2
+! jcall jnew 2
+

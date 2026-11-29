@@ -1,0 +1,54 @@
+! jpackage org.allbinary.game.tracking
+! jclass TrackingEventFactory extends Object implements AllBinaryEventObjectFactoryInterface
+Global TrackingEventFactory__sinit = 0;
+! jfn TrackingEventFactory__clinit 0
+[ TrackingEventFactory__clinit;
+    if ((TrackingEventFactory__sinit ~= 0)) {
+        return 0;
+    }
+    TrackingEventFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn TrackingEventFactory__initFields 1
+[ TrackingEventFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn TrackingEventFactory__init_0 1
+[ TrackingEventFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TrackingEventFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn TrackingEventFactory__new_0 0
+[ TrackingEventFactory__new_0 this;
+    TrackingEventFactory__clinit();
+    this = jnew(jcid_TrackingEventFactory, jsize_TrackingEventFactory);
+    TrackingEventFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn TrackingEventFactory__m_getInstance_0 1
+[ TrackingEventFactory__m_getInstance_0 this;
+    return TrackingEvent__new_1(TrackingEventHandler__s_getInstance_0());
+    return 0;
+    return 0;
+];
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall TrackingEventFactory__clinit 0
+! jcall TrackingEventFactory__initFields 1
+! jcall TrackingEventFactory__init_0 1
+! jcall TrackingEventHandler__s_getInstance_0 0
+! jcall TrackingEvent__new_1 1
+! jcall jnew 2
+

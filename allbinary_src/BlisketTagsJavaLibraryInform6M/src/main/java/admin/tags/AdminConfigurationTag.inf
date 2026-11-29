@@ -1,0 +1,58 @@
+! jpackage admin.tags
+! jclass AdminConfigurationTag extends TableTag
+Global AdminConfigurationTag__sinit = 0;
+! jfn AdminConfigurationTag__clinit 0
+[ AdminConfigurationTag__clinit;
+    if ((AdminConfigurationTag__sinit ~= 0)) {
+        return 0;
+    }
+    AdminConfigurationTag__sinit = 1;
+    TableTag__clinit();
+    return 0;
+    return 0;
+];
+! jfn AdminConfigurationTag__initFields 1
+[ AdminConfigurationTag__initFields this;
+    return 0;
+    return 0;
+];
+! jfn AdminConfigurationTag__init_0 1
+[ AdminConfigurationTag__init_0 this;
+    TableTag__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AdminConfigurationTag__initFields(this);
+    jm_setTagHelperFactory_1__hO(this, AdminConfigurationHelperFactory__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setTagRequestHelperFactory_1__hO(this, AdminConfigurationRequestHelperFactory__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AdminConfigurationTag__new_0 0
+[ AdminConfigurationTag__new_0 this;
+    AdminConfigurationTag__clinit();
+    this = jnew(jcid_AdminConfigurationTag, jsize_AdminConfigurationTag);
+    AdminConfigurationTag__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall AdminConfigurationHelperFactory__new_0 0
+! jcall AdminConfigurationRequestHelperFactory__new_0 0
+! jcall AdminConfigurationTag__clinit 0
+! jcall AdminConfigurationTag__initFields 1
+! jcall AdminConfigurationTag__init_0 1
+! jcall TableTag__clinit 0
+! jcall TableTag__init_0 1
+! jcall jm_setTagHelperFactory_1__hO 2
+! jcall jm_setTagRequestHelperFactory_1__hO 2
+! jcall jnew 2
+

@@ -1,0 +1,136 @@
+! jpackage org.allbinary.game.displayable.canvas
+! jclass InGameMenuBehavior extends BaseMenuBehavior
+Global InGameMenuBehavior__sinit = 0;
+Global InGameMenuBehavior__sv_instanceC = 0;
+! jfn InGameMenuBehavior__sget_instanceC 0
+[ InGameMenuBehavior__sget_instanceC;
+    InGameMenuBehavior__clinit();
+    return InGameMenuBehavior__sv_instanceC;
+    return 0;
+];
+! jfn InGameMenuBehavior__sset_instanceC 1
+[ InGameMenuBehavior__sset_instanceC v;
+    InGameMenuBehavior__clinit();
+    InGameMenuBehavior__sv_instanceC = v;
+    return v;
+    return 0;
+];
+! jfn InGameMenuBehavior__clinit 0
+[ InGameMenuBehavior__clinit;
+    if ((InGameMenuBehavior__sinit ~= 0)) {
+        return 0;
+    }
+    InGameMenuBehavior__sinit = 1;
+    BaseMenuBehavior__clinit();
+    InGameMenuBehavior__sv_instanceC = InGameMenuBehavior__new_0();
+    return 0;
+    return 0;
+];
+! jfn InGameMenuBehavior__initFields 1
+[ InGameMenuBehavior__initFields this;
+    return 0;
+    return 0;
+];
+! jfn InGameMenuBehavior__init_0 1
+[ InGameMenuBehavior__init_0 this;
+    BaseMenuBehavior__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return InGameMenuBehavior__initFields(this);
+    return 0;
+];
+! jfn InGameMenuBehavior__new_0 0
+[ InGameMenuBehavior__new_0 this;
+    InGameMenuBehavior__clinit();
+    this = jnew(jcid_InGameMenuBehavior, jsize_InGameMenuBehavior);
+    InGameMenuBehavior__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn InGameMenuBehavior__s_getInstance_0 0
+[ InGameMenuBehavior__s_getInstance_0;
+    InGameMenuBehavior__clinit();
+    return InGameMenuBehavior__sget_instanceC();
+    return 0;
+    return 0;
+];
+! jfn InGameMenuBehavior__m_onDisplayChangeEvent_2__pOO 3
+[ InGameMenuBehavior__m_onDisplayChangeEvent_2__pOO this p_allBinaryGameCanvas p_displayChangeEvent l_allBinaryGameCanvas l_displayChangeEvent;
+    l_allBinaryGameCanvas = p_allBinaryGameCanvas;
+    l_displayChangeEvent = p_displayChangeEvent;
+    jm_updateMenuFromEvent_1__hO(l_allBinaryGameCanvas, l_displayChangeEvent);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn InGameMenuBehavior__m_initSpecialPaint_1__pO 2
+[ InGameMenuBehavior__m_initSpecialPaint_1__pO this p_allBinaryGameCanvas l_allBinaryGameCanvas;
+    l_allBinaryGameCanvas = p_allBinaryGameCanvas;
+    jm_setNonBotPaintableP_1__hO(l_allBinaryGameCanvas, GameCanvasNonBotPaintable__new_1(l_allBinaryGameCanvas));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn InGameMenuBehavior__m_initMenu_1__pO 2
+[ InGameMenuBehavior__m_initMenu_1__pO this p_allBinaryGameCanvas l_allBinaryGameCanvas;
+    l_allBinaryGameCanvas = p_allBinaryGameCanvas;
+    jm_initMenu2_0(l_allBinaryGameCanvas);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn InGameMenuBehavior__m_updateMenu_1__pO 2
+[ InGameMenuBehavior__m_updateMenu_1__pO this p_allBinaryGameCanvas l_allBinaryGameCanvas;
+    l_allBinaryGameCanvas = p_allBinaryGameCanvas;
+    jm_initMenu2_0(l_allBinaryGameCanvas);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn InGameMenuBehavior__m_popupMenu_1__pO 2
+[ InGameMenuBehavior__m_popupMenu_1__pO this p_allBinaryGameCanvas l_allBinaryGameCanvas;
+    l_allBinaryGameCanvas = p_allBinaryGameCanvas;
+    jm_popupMenu2_0(l_allBinaryGameCanvas);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn InGameMenuBehavior__m_closeMenu_1__pO 2
+[ InGameMenuBehavior__m_closeMenu_1__pO this p_allBinaryGameCanvas l_allBinaryGameCanvas;
+    l_allBinaryGameCanvas = p_allBinaryGameCanvas;
+    jm_closeMenu2_0(l_allBinaryGameCanvas);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall BaseMenuBehavior__clinit 0
+! jcall BaseMenuBehavior__init_0 1
+! jcall GameCanvasNonBotPaintable__new_1 1
+! jcall InGameMenuBehavior__clinit 0
+! jcall InGameMenuBehavior__initFields 1
+! jcall InGameMenuBehavior__init_0 1
+! jcall InGameMenuBehavior__new_0 0
+! jcall InGameMenuBehavior__sget_instanceC 0
+! jcall jm_closeMenu2_0 1
+! jcall jm_initMenu2_0 1
+! jcall jm_popupMenu2_0 1
+! jcall jm_setNonBotPaintableP_1__hO 2
+! jcall jm_updateMenuFromEvent_1__hO 2
+! jcall jnew 2
+

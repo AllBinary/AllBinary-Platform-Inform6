@@ -1,0 +1,235 @@
+! jpackage org.allbinary.game.layer
+! jclass TechnologyRTSInterfaceImageItem extends ABCustomImageItem implements UpdateMyFontInterface
+! jfield TechnologyRTSInterfaceImageItem rtsInterface primitiveLongUtil LEVEL COST DOLLAR myFontProcessor costString costLength levelString levelLength adjustedCostLabelY adjustedCostX adjustedCostY adjustedLevelX adjustedLevelY
+Global TechnologyRTSInterfaceImageItem__sinit = 0;
+! jfn TechnologyRTSInterfaceImageItem__clinit 0
+[ TechnologyRTSInterfaceImageItem__clinit;
+    if ((TechnologyRTSInterfaceImageItem__sinit ~= 0)) {
+        return 0;
+    }
+    TechnologyRTSInterfaceImageItem__sinit = 1;
+    ABCustomImageItem__clinit();
+    return 0;
+    return 0;
+];
+! jfn TechnologyRTSInterfaceImageItem__initFields 1
+[ TechnologyRTSInterfaceImageItem__initFields this;
+    TechnologyRTSInterfaceImageItem__uset_primitiveLongUtil(this, PrimitiveLongUtil__s_createPowerOfTen_1__hI(10000));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TechnologyRTSInterfaceImageItem__uset_LEVEL(this, jr_str(jr_lit(jls_a0db49ba470c1c9a)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TechnologyRTSInterfaceImageItem__uset_COST(this, jr_str(jr_lit(jls_20b4f77bd00b4f63)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TechnologyRTSInterfaceImageItem__uset_DOLLAR(this, jr_str(jr_lit(jls_c3e97dd6e97fb512)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TechnologyRTSInterfaceImageItem__uset_myFontProcessor(this, UpdateMyFontProcessor__new_1(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TechnologyRTSInterfaceImageItem__uset_costString(this, jm_getZeroCharArray_0(CharArrayFactory__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TechnologyRTSInterfaceImageItem__uset_levelString(this, jm_getZeroCharArray_0(CharArrayFactory__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TechnologyRTSInterfaceImageItem__init_6 7
+[ TechnologyRTSInterfaceImageItem__init_6 this p_label p_img p_layout p_altText p_basicColor p_rtsInterface l_label l_img l_layout l_altText l_basicColor l_rtsInterface;
+    l_label = p_label;
+    l_img = p_img;
+    l_layout = p_layout;
+    l_altText = p_altText;
+    l_basicColor = p_basicColor;
+    l_rtsInterface = p_rtsInterface;
+    ABCustomImageItem__init_6(this, l_label, l_img, l_layout, l_altText, l_basicColor, 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TechnologyRTSInterfaceImageItem__initFields(this);
+    TechnologyRTSInterfaceImageItem__uset_rtsInterface(this, l_rtsInterface);
+    jm_update_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TechnologyRTSInterfaceImageItem__new_6 6
+[ TechnologyRTSInterfaceImageItem__new_6 p_label p_img p_layout p_altText p_basicColor p_rtsInterface this;
+    TechnologyRTSInterfaceImageItem__clinit();
+    this = jnew(jcid_TechnologyRTSInterfaceImageItem, jsize_TechnologyRTSInterfaceImageItem);
+    TechnologyRTSInterfaceImageItem__init_6(this, p_label, p_img, p_layout, p_altText, p_basicColor, p_rtsInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn TechnologyRTSInterfaceImageItem__m_updateMeasurement_1__pO 2
+[ TechnologyRTSInterfaceImageItem__m_updateMeasurement_1__pO this p_graphics l_graphics l_font l_fontHeight l_imageHeight l_image;
+    l_graphics = p_graphics;
+    l_font = jm_getFont_0(l_graphics);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_fontHeight = jm_getHeight_0(l_font);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_imageHeight = 0;
+    l_image = jm_getImage_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((l_image ~= NullImage__sget_NULL_IMAGE())) {
+        l_imageHeight = jm_getHeight_0(l_image);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    TechnologyRTSInterfaceImageItem__uset_adjustedCostLabelY(this, (((0 - TechnologyRTSInterfaceImageItem__uget_yOffset(this)) + l_imageHeight) - ((3 * l_fontHeight))));
+    TechnologyRTSInterfaceImageItem__uset_adjustedCostY(this, (((0 - TechnologyRTSInterfaceImageItem__uget_yOffset(this)) + l_imageHeight) - ((2 * l_fontHeight))));
+    TechnologyRTSInterfaceImageItem__uset_adjustedCostX(this, (2 + ((jm_length_0(TechnologyRTSInterfaceImageItem__uget_DOLLAR(this)) * ((l_fontHeight - 1))))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TechnologyRTSInterfaceImageItem__uset_adjustedLevelY(this, (((0 - TechnologyRTSInterfaceImageItem__uget_yOffset(this)) + l_imageHeight) - l_fontHeight));
+    TechnologyRTSInterfaceImageItem__uset_adjustedLevelX(this, (2 + ((jm_length_0(TechnologyRTSInterfaceImageItem__uget_LEVEL(this)) * ((l_fontHeight - 1))))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TechnologyRTSInterfaceImageItem__uset_myFontProcessor(this, MyFontProcessor__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TechnologyRTSInterfaceImageItem__m_getRtsInterface_0 1
+[ TechnologyRTSInterfaceImageItem__m_getRtsInterface_0 this;
+    return TechnologyRTSInterfaceImageItem__uget_rtsInterface(this);
+    return 0;
+    return 0;
+];
+! jfn TechnologyRTSInterfaceImageItem__m_update_0 1
+[ TechnologyRTSInterfaceImageItem__m_update_0 this;
+    TechnologyRTSInterfaceImageItem__uset_costString(this, jm_getCharArray_1__hI(TechnologyRTSInterfaceImageItem__uget_primitiveLongUtil(this), jm_getUpgradeCost_0(jm_getRtsInterface_0(this))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TechnologyRTSInterfaceImageItem__uset_levelString(this, jm_getCharArray_1__hI(TechnologyRTSInterfaceImageItem__uget_primitiveLongUtil(this), jm_getLevel_0(jm_getRtsInterface_0(this))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TechnologyRTSInterfaceImageItem__m_paintXY_3__pOII 4
+[ TechnologyRTSInterfaceImageItem__m_paintXY_3__pOII this p_graphics p_x p_y l_graphics l_x l_y l_xa;
+    l_graphics = p_graphics;
+    l_x = p_x;
+    l_y = p_y;
+    jm_process_1__hO(TechnologyRTSInterfaceImageItem__uget_myFontProcessor(this), l_graphics);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ABCustomImageItem__m_paintXY_3__hOII(this, l_graphics, l_x, l_y);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_xa = (l_x + 2);
+    jm_drawString_4__hSIII(l_graphics, TechnologyRTSInterfaceImageItem__uget_COST(this), l_xa, (l_y + TechnologyRTSInterfaceImageItem__uget_adjustedCostLabelY(this)), 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_drawString_4__hSIII(l_graphics, TechnologyRTSInterfaceImageItem__uget_DOLLAR(this), l_xa, (l_y + TechnologyRTSInterfaceImageItem__uget_adjustedCostY(this)), 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_drawChars_6__hAIIIII(l_graphics, TechnologyRTSInterfaceImageItem__uget_costString(this), 0, TechnologyRTSInterfaceImageItem__uget_costLength(this), (l_x + TechnologyRTSInterfaceImageItem__uget_adjustedCostX(this)), (l_y + TechnologyRTSInterfaceImageItem__uget_adjustedCostY(this)), 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_drawString_4__hSIII(l_graphics, TechnologyRTSInterfaceImageItem__uget_LEVEL(this), l_xa, (l_y + TechnologyRTSInterfaceImageItem__uget_adjustedLevelY(this)), 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_drawChars_6__hAIIIII(l_graphics, TechnologyRTSInterfaceImageItem__uget_levelString(this), 0, TechnologyRTSInterfaceImageItem__uget_levelLength(this), (l_x + TechnologyRTSInterfaceImageItem__uget_adjustedLevelX(this)), (l_y + TechnologyRTSInterfaceImageItem__uget_adjustedLevelY(this)), 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_20b4f77bd00b4f63 67 111 115 116
+! jstr jls_a0db49ba470c1c9a 76 101 118 101 108
+! jstr jls_c3e97dd6e97fb512 36
+! jcall ABCustomImageItem__clinit 0
+! jcall ABCustomImageItem__init_6 7
+! jcall ABCustomImageItem__m_paintXY_3__hOII 4
+! jcall CharArrayFactory__s_getInstance_0 0
+! jcall MyFontProcessor__s_getInstance_0 0
+! jcall NullImage__sget_NULL_IMAGE 0
+! jcall PrimitiveLongUtil__s_createPowerOfTen_1__hI 1
+! jcall TechnologyRTSInterfaceImageItem__clinit 0
+! jcall TechnologyRTSInterfaceImageItem__initFields 1
+! jcall TechnologyRTSInterfaceImageItem__init_6 7
+! jcall TechnologyRTSInterfaceImageItem__uget_COST 1
+! jcall TechnologyRTSInterfaceImageItem__uget_DOLLAR 1
+! jcall TechnologyRTSInterfaceImageItem__uget_LEVEL 1
+! jcall TechnologyRTSInterfaceImageItem__uget_adjustedCostLabelY 1
+! jcall TechnologyRTSInterfaceImageItem__uget_adjustedCostX 1
+! jcall TechnologyRTSInterfaceImageItem__uget_adjustedCostY 1
+! jcall TechnologyRTSInterfaceImageItem__uget_adjustedLevelX 1
+! jcall TechnologyRTSInterfaceImageItem__uget_adjustedLevelY 1
+! jcall TechnologyRTSInterfaceImageItem__uget_costLength 1
+! jcall TechnologyRTSInterfaceImageItem__uget_costString 1
+! jcall TechnologyRTSInterfaceImageItem__uget_levelLength 1
+! jcall TechnologyRTSInterfaceImageItem__uget_levelString 1
+! jcall TechnologyRTSInterfaceImageItem__uget_myFontProcessor 1
+! jcall TechnologyRTSInterfaceImageItem__uget_primitiveLongUtil 1
+! jcall TechnologyRTSInterfaceImageItem__uget_rtsInterface 1
+! jcall TechnologyRTSInterfaceImageItem__uget_yOffset 1
+! jcall TechnologyRTSInterfaceImageItem__uset_COST 2
+! jcall TechnologyRTSInterfaceImageItem__uset_DOLLAR 2
+! jcall TechnologyRTSInterfaceImageItem__uset_LEVEL 2
+! jcall TechnologyRTSInterfaceImageItem__uset_adjustedCostLabelY 2
+! jcall TechnologyRTSInterfaceImageItem__uset_adjustedCostX 2
+! jcall TechnologyRTSInterfaceImageItem__uset_adjustedCostY 2
+! jcall TechnologyRTSInterfaceImageItem__uset_adjustedLevelX 2
+! jcall TechnologyRTSInterfaceImageItem__uset_adjustedLevelY 2
+! jcall TechnologyRTSInterfaceImageItem__uset_costString 2
+! jcall TechnologyRTSInterfaceImageItem__uset_levelString 2
+! jcall TechnologyRTSInterfaceImageItem__uset_myFontProcessor 2
+! jcall TechnologyRTSInterfaceImageItem__uset_primitiveLongUtil 2
+! jcall TechnologyRTSInterfaceImageItem__uset_rtsInterface 2
+! jcall UpdateMyFontProcessor__new_1 1
+! jcall jm_drawChars_6__hAIIIII 7
+! jcall jm_drawString_4__hSIII 5
+! jcall jm_getCharArray_1__hI 2
+! jcall jm_getFont_0 1
+! jcall jm_getHeight_0 1
+! jcall jm_getImage_0 1
+! jcall jm_getLevel_0 1
+! jcall jm_getRtsInterface_0 1
+! jcall jm_getUpgradeCost_0 1
+! jcall jm_getZeroCharArray_0 1
+! jcall jm_length_0 1
+! jcall jm_process_1__hO 2
+! jcall jm_update_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

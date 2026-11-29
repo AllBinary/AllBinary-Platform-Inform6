@@ -1,0 +1,176 @@
+! jpackage org.allbinary.logic.communication.smtp
+! jclass EmailData extends Object
+Global EmailData__sinit = 0;
+Global EmailData__sv_SERVER = 0;
+! jfn EmailData__sget_SERVER 0
+[ EmailData__sget_SERVER;
+    EmailData__clinit();
+    return EmailData__sv_SERVER;
+    return 0;
+];
+! jfn EmailData__sset_SERVER 1
+[ EmailData__sset_SERVER v;
+    EmailData__clinit();
+    EmailData__sv_SERVER = v;
+    return v;
+    return 0;
+];
+Global EmailData__sv_NAME = 0;
+! jfn EmailData__sget_NAME 0
+[ EmailData__sget_NAME;
+    EmailData__clinit();
+    return EmailData__sv_NAME;
+    return 0;
+];
+! jfn EmailData__sset_NAME 1
+[ EmailData__sset_NAME v;
+    EmailData__clinit();
+    EmailData__sv_NAME = v;
+    return v;
+    return 0;
+];
+Global EmailData__sv_FROM = 0;
+! jfn EmailData__sget_FROM 0
+[ EmailData__sget_FROM;
+    EmailData__clinit();
+    return EmailData__sv_FROM;
+    return 0;
+];
+! jfn EmailData__sset_FROM 1
+[ EmailData__sset_FROM v;
+    EmailData__clinit();
+    EmailData__sv_FROM = v;
+    return v;
+    return 0;
+];
+Global EmailData__sv_TO = 0;
+! jfn EmailData__sget_TO 0
+[ EmailData__sget_TO;
+    EmailData__clinit();
+    return EmailData__sv_TO;
+    return 0;
+];
+! jfn EmailData__sset_TO 1
+[ EmailData__sset_TO v;
+    EmailData__clinit();
+    EmailData__sv_TO = v;
+    return v;
+    return 0;
+];
+Global EmailData__sv_CC = 0;
+! jfn EmailData__sget_CC 0
+[ EmailData__sget_CC;
+    EmailData__clinit();
+    return EmailData__sv_CC;
+    return 0;
+];
+! jfn EmailData__sset_CC 1
+[ EmailData__sset_CC v;
+    EmailData__clinit();
+    EmailData__sv_CC = v;
+    return v;
+    return 0;
+];
+Global EmailData__sv_BCC = 0;
+! jfn EmailData__sget_BCC 0
+[ EmailData__sget_BCC;
+    EmailData__clinit();
+    return EmailData__sv_BCC;
+    return 0;
+];
+! jfn EmailData__sset_BCC 1
+[ EmailData__sset_BCC v;
+    EmailData__clinit();
+    EmailData__sv_BCC = v;
+    return v;
+    return 0;
+];
+Global EmailData__sv_SUBJECT = 0;
+! jfn EmailData__sget_SUBJECT 0
+[ EmailData__sget_SUBJECT;
+    EmailData__clinit();
+    return EmailData__sv_SUBJECT;
+    return 0;
+];
+! jfn EmailData__sset_SUBJECT 1
+[ EmailData__sset_SUBJECT v;
+    EmailData__clinit();
+    EmailData__sv_SUBJECT = v;
+    return v;
+    return 0;
+];
+Global EmailData__sv_CONTENT = 0;
+! jfn EmailData__sget_CONTENT 0
+[ EmailData__sget_CONTENT;
+    EmailData__clinit();
+    return EmailData__sv_CONTENT;
+    return 0;
+];
+! jfn EmailData__sset_CONTENT 1
+[ EmailData__sset_CONTENT v;
+    EmailData__clinit();
+    EmailData__sv_CONTENT = v;
+    return v;
+    return 0;
+];
+! jfn EmailData__clinit 0
+[ EmailData__clinit;
+    if ((EmailData__sinit ~= 0)) {
+        return 0;
+    }
+    EmailData__sinit = 1;
+    Object__clinit();
+    EmailData__sv_SERVER = jr_str(jr_lit(jls_0344ca57186d1644));
+    EmailData__sv_NAME = jr_str(jr_lit(jls_9758ced11979e7a6));
+    EmailData__sv_FROM = jr_str(jr_lit(jls_b8a42aefd148a1bd));
+    EmailData__sv_TO = jr_str(jr_lit(jls_d1a7a14e1b71317c));
+    EmailData__sv_CC = jr_str(jr_lit(jls_d1094f2d16d8dcef));
+    EmailData__sv_BCC = jr_str(jr_lit(jls_e34e92996c4daa7e));
+    EmailData__sv_SUBJECT = jr_str(jr_lit(jls_cd80c47f68cba8db));
+    EmailData__sv_CONTENT = jr_str(jr_lit(jls_8ee27bcb300baec1));
+    return 0;
+    return 0;
+];
+! jfn EmailData__initFields 1
+[ EmailData__initFields this;
+    return 0;
+    return 0;
+];
+! jfn EmailData__init_0 1
+[ EmailData__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    EmailData__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn EmailData__new_0 0
+[ EmailData__new_0 this;
+    EmailData__clinit();
+    this = jnew(jcid_EmailData, jsize_EmailData);
+    EmailData__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jstr jls_0344ca57186d1644 69 77 65 73 76 95 83 69 82 86 69 82
+! jstr jls_8ee27bcb300baec1 69 77 65 73 76 95 67 79 78 84 69 78 84
+! jstr jls_9758ced11979e7a6 69 77 65 73 76 95 78 65 77 69
+! jstr jls_b8a42aefd148a1bd 69 77 65 73 76 95 70 82 79 77
+! jstr jls_cd80c47f68cba8db 69 77 65 73 76 95 83 85 66 74 69 67 84
+! jstr jls_d1094f2d16d8dcef 69 77 65 73 76 95 67 67
+! jstr jls_d1a7a14e1b71317c 69 77 65 73 76 95 84 79
+! jstr jls_e34e92996c4daa7e 69 77 65 73 76 95 66 67 67
+! jcall EmailData__clinit 0
+! jcall EmailData__initFields 1
+! jcall EmailData__init_0 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

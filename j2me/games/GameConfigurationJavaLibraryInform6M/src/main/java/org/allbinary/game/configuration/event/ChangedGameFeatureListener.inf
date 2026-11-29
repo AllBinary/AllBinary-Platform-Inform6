@@ -1,0 +1,78 @@
+! jpackage org.allbinary.game.configuration.event
+! jclass ChangedGameFeatureListener extends BaseChangedGameFeatureListener
+Global ChangedGameFeatureListener__sinit = 0;
+Global ChangedGameFeatureListener__sv_gameFeatureListener = 0;
+! jfn ChangedGameFeatureListener__sget_gameFeatureListener 0
+[ ChangedGameFeatureListener__sget_gameFeatureListener;
+    ChangedGameFeatureListener__clinit();
+    return ChangedGameFeatureListener__sv_gameFeatureListener;
+    return 0;
+];
+! jfn ChangedGameFeatureListener__sset_gameFeatureListener 1
+[ ChangedGameFeatureListener__sset_gameFeatureListener v;
+    ChangedGameFeatureListener__clinit();
+    ChangedGameFeatureListener__sv_gameFeatureListener = v;
+    return v;
+    return 0;
+];
+! jfn ChangedGameFeatureListener__clinit 0
+[ ChangedGameFeatureListener__clinit;
+    if ((ChangedGameFeatureListener__sinit ~= 0)) {
+        return 0;
+    }
+    ChangedGameFeatureListener__sinit = 1;
+    BaseChangedGameFeatureListener__clinit();
+    ChangedGameFeatureListener__sv_gameFeatureListener = ChangedGameFeatureListener__new_0();
+    return 0;
+    return 0;
+];
+! jfn ChangedGameFeatureListener__initFields 1
+[ ChangedGameFeatureListener__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ChangedGameFeatureListener__init_0 1
+[ ChangedGameFeatureListener__init_0 this;
+    BaseChangedGameFeatureListener__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return ChangedGameFeatureListener__initFields(this);
+    return 0;
+];
+! jfn ChangedGameFeatureListener__new_0 0
+[ ChangedGameFeatureListener__new_0 this;
+    ChangedGameFeatureListener__clinit();
+    this = jnew(jcid_ChangedGameFeatureListener, jsize_ChangedGameFeatureListener);
+    ChangedGameFeatureListener__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ChangedGameFeatureListener__s_getInstance_0 0
+[ ChangedGameFeatureListener__s_getInstance_0;
+    ChangedGameFeatureListener__clinit();
+    return ChangedGameFeatureListener__sget_gameFeatureListener();
+    return 0;
+    return 0;
+];
+! jfn ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO 2
+[ ChangedGameFeatureListener__m_isChangedGameConfiguration_1__pO this p_gameConfiguration l_gameConfiguration;
+    l_gameConfiguration = p_gameConfiguration;
+    return jm_contains_1__hO(ChangedGameFeatureListener__uget_list(this), l_gameConfiguration);
+    return 0;
+    return 0;
+];
+! jcall BaseChangedGameFeatureListener__clinit 0
+! jcall BaseChangedGameFeatureListener__init_0 1
+! jcall ChangedGameFeatureListener__clinit 0
+! jcall ChangedGameFeatureListener__initFields 1
+! jcall ChangedGameFeatureListener__init_0 1
+! jcall ChangedGameFeatureListener__new_0 0
+! jcall ChangedGameFeatureListener__sget_gameFeatureListener 0
+! jcall ChangedGameFeatureListener__uget_list 1
+! jcall jm_contains_1__hO 2
+! jcall jnew 2
+

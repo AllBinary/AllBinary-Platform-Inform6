@@ -1,0 +1,159 @@
+! jpackage workflows.template.data
+! jclass BasicWorkFlow extends Object implements WorkFlowInterface
+! jfield BasicWorkFlow logUtil commonStrings abeClientInformation validationDomNodeInterface propertiesHashMap pageContext
+Global BasicWorkFlow__sinit = 0;
+! jfn BasicWorkFlow__clinit 0
+[ BasicWorkFlow__clinit;
+    if ((BasicWorkFlow__sinit ~= 0)) {
+        return 0;
+    }
+    BasicWorkFlow__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn BasicWorkFlow__initFields 1
+[ BasicWorkFlow__initFields this;
+    BasicWorkFlow__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicWorkFlow__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicWorkFlow__uset_abeClientInformation(this, ServiceClientInformationInterfaceFactory__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BasicWorkFlow__init_2 3
+[ BasicWorkFlow__init_2 this p_propertiesHashMap p_pageContext l_propertiesHashMap l_pageContext;
+    l_propertiesHashMap = p_propertiesHashMap;
+    l_pageContext = p_pageContext;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicWorkFlow__initFields(this);
+    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_WORKFLOW(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(BasicWorkFlow__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_fabd0f0f90aae466)), jm_toString_0(l_propertiesHashMap)), this, jr_str(jr_lit(jls_f85ea34776ab5426)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    BasicWorkFlow__uset_propertiesHashMap(this, l_propertiesHashMap);
+    BasicWorkFlow__uset_pageContext(this, l_pageContext);
+    BasicWorkFlow__uset_validationDomNodeInterface(this, jm_getInstance_3__hOOO(TransformFactory__s_getInstance_0(), BasicWorkFlow__uget_abeClientInformation(this), l_propertiesHashMap, l_pageContext));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BasicWorkFlow__new_2 2
+[ BasicWorkFlow__new_2 p_propertiesHashMap p_pageContext this;
+    BasicWorkFlow__clinit();
+    this = jnew(jcid_BasicWorkFlow, jsize_BasicWorkFlow);
+    BasicWorkFlow__init_2(this, p_propertiesHashMap, p_pageContext);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn BasicWorkFlow__m_getName_0 1
+[ BasicWorkFlow__m_getName_0 this;
+    return jm_get_1__hS(jm_getPropertiesHashMap_0(this), jgetf_NAME(WorkFlowData__s_getInstance_0()));
+    return 0;
+    return 0;
+];
+! jfn BasicWorkFlow__m_getPropertiesHashMap_0 1
+[ BasicWorkFlow__m_getPropertiesHashMap_0 this;
+    return BasicWorkFlow__uget_propertiesHashMap(this);
+    return 0;
+    return 0;
+];
+! jfn BasicWorkFlow__m_getPageContext_0 1
+[ BasicWorkFlow__m_getPageContext_0 this;
+    return BasicWorkFlow__uget_pageContext(this);
+    return 0;
+    return 0;
+];
+! jfn BasicWorkFlow__m_process_0 1
+[ BasicWorkFlow__m_process_0 this;
+    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_WORKFLOW(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(BasicWorkFlow__uget_logUtil(this), jgetf_START(BasicWorkFlow__uget_commonStrings(this)), this, jgetf_PROCESS(BasicWorkFlow__uget_commonStrings(this)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if (jm_booleanValue_0(jm_isValid_0(BasicWorkFlow__uget_validationDomNodeInterface(this)))) {
+        jm_print_1__hS(jm_getOut_0(BasicWorkFlow__uget_pageContext(this)), jm_view_0(BasicWorkFlow__uget_validationDomNodeInterface(this)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        return Integer__s_valueOf_1__hU(TagSupport__sget_EVAL_BODY_INCLUDE());
+    }
+    else {
+        jm_print_1__hS(jm_getOut_0(BasicWorkFlow__uget_pageContext(this)), jm_validationInfo_0(BasicWorkFlow__uget_validationDomNodeInterface(this)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        return Integer__s_valueOf_1__hU(TagSupport__sget_SKIP_BODY());
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_f85ea34776ab5426 66 97 115 105 99 87 111 114 107 70 108 111 119 40 41
+! jstr jls_fabd0f0f90aae466 80 114 111 112 101 114 116 105 101 115 58 32
+! jcall BasicWorkFlow__clinit 0
+! jcall BasicWorkFlow__initFields 1
+! jcall BasicWorkFlow__init_2 3
+! jcall BasicWorkFlow__uget_abeClientInformation 1
+! jcall BasicWorkFlow__uget_commonStrings 1
+! jcall BasicWorkFlow__uget_logUtil 1
+! jcall BasicWorkFlow__uget_pageContext 1
+! jcall BasicWorkFlow__uget_propertiesHashMap 1
+! jcall BasicWorkFlow__uget_validationDomNodeInterface 1
+! jcall BasicWorkFlow__uset_abeClientInformation 2
+! jcall BasicWorkFlow__uset_commonStrings 2
+! jcall BasicWorkFlow__uset_logUtil 2
+! jcall BasicWorkFlow__uset_pageContext 2
+! jcall BasicWorkFlow__uset_propertiesHashMap 2
+! jcall BasicWorkFlow__uset_validationDomNodeInterface 2
+! jcall CommonStrings__s_getInstance_0 0
+! jcall Integer__s_valueOf_1__hU 1
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall ServiceClientInformationInterfaceFactory__s_getInstance_0 0
+! jcall TagSupport__sget_EVAL_BODY_INCLUDE 0
+! jcall TagSupport__sget_SKIP_BODY 0
+! jcall TransformFactory__s_getInstance_0 0
+! jcall WorkFlowData__s_getInstance_0 0
+! jcall jgetf_NAME 1
+! jcall jgetf_PROCESS 1
+! jcall jgetf_START 1
+! jcall jgetf_WORKFLOW 1
+! jcall jm_booleanValue_0 1
+! jcall jm_contains_1__hU 2
+! jcall jm_getInstance_3__hOOO 4
+! jcall jm_getOut_0 1
+! jcall jm_getPropertiesHashMap_0 1
+! jcall jm_get_1__hS 2
+! jcall jm_isValid_0 1
+! jcall jm_print_1__hS 2
+! jcall jm_putF_3__hSOS 4
+! jcall jm_toString_0 1
+! jcall jm_validationInfo_0 1
+! jcall jm_view_0 1
+! jcall jnew 2
+! jcall jr_concat 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

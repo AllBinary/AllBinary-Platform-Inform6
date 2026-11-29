@@ -1,0 +1,75 @@
+! jpackage org.allbinary.physics.movement
+! jclass SimpleGravityVelocityMovement extends BasicConstantVelocityMovement
+! jfield SimpleGravityVelocityMovement gravityUtil
+Global SimpleGravityVelocityMovement__sinit = 0;
+! jfn SimpleGravityVelocityMovement__clinit 0
+[ SimpleGravityVelocityMovement__clinit;
+    if ((SimpleGravityVelocityMovement__sinit ~= 0)) {
+        return 0;
+    }
+    SimpleGravityVelocityMovement__sinit = 1;
+    BasicConstantVelocityMovement__clinit();
+    return 0;
+    return 0;
+];
+! jfn SimpleGravityVelocityMovement__initFields 1
+[ SimpleGravityVelocityMovement__initFields this;
+    SimpleGravityVelocityMovement__uset_gravityUtil(this, GravityUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn SimpleGravityVelocityMovement__init_1 2
+[ SimpleGravityVelocityMovement__init_1 this p_speedBasicDecimal l_speedBasicDecimal;
+    l_speedBasicDecimal = p_speedBasicDecimal;
+    BasicConstantVelocityMovement__init_2(this, l_speedBasicDecimal, VelocityProperties__new_2(jm_getUnscaled_0(l_speedBasicDecimal), jm_getUnscaled_0(l_speedBasicDecimal)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    SimpleGravityVelocityMovement__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn SimpleGravityVelocityMovement__new_1 1
+[ SimpleGravityVelocityMovement__new_1 p_speedBasicDecimal this;
+    SimpleGravityVelocityMovement__clinit();
+    this = jnew(jcid_SimpleGravityVelocityMovement, jsize_SimpleGravityVelocityMovement);
+    SimpleGravityVelocityMovement__init_1(this, p_speedBasicDecimal);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn SimpleGravityVelocityMovement__m_process_1__pO 2
+[ SimpleGravityVelocityMovement__m_process_1__pO this p_layer l_layer;
+    l_layer = p_layer;
+    jm_process_2__hUI(SimpleGravityVelocityMovement__uget_gravityUtil(this), jm_getVelocityProperties_0(this), jgetf_GAME_GRAVITY_VELOCITY(SimpleGravityVelocityMovement__uget_gravityUtil(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicConstantVelocityMovement__m_process_1__hO(this, l_layer);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall BasicConstantVelocityMovement__clinit 0
+! jcall BasicConstantVelocityMovement__init_2 3
+! jcall BasicConstantVelocityMovement__m_process_1__hO 2
+! jcall GravityUtil__s_getInstance_0 0
+! jcall SimpleGravityVelocityMovement__clinit 0
+! jcall SimpleGravityVelocityMovement__initFields 1
+! jcall SimpleGravityVelocityMovement__init_1 2
+! jcall SimpleGravityVelocityMovement__uget_gravityUtil 1
+! jcall SimpleGravityVelocityMovement__uset_gravityUtil 2
+! jcall VelocityProperties__new_2 2
+! jcall jgetf_GAME_GRAVITY_VELOCITY 1
+! jcall jm_getUnscaled_0 1
+! jcall jm_getVelocityProperties_0 1
+! jcall jm_process_2__hUI 3
+! jcall jnew 2
+

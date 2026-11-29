@@ -1,0 +1,45 @@
+! jpackage org.allbinary.util
+! jclass ABHashMap extends HashMap
+Global ABHashMap__sinit = 0;
+! jfn ABHashMap__clinit 0
+[ ABHashMap__clinit;
+    if ((ABHashMap__sinit ~= 0)) {
+        return 0;
+    }
+    ABHashMap__sinit = 1;
+    HashMap__clinit();
+    return 0;
+    return 0;
+];
+! jfn ABHashMap__initFields 1
+[ ABHashMap__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ABHashMap__init_0 1
+[ ABHashMap__init_0 this;
+    HashMap__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return ABHashMap__initFields(this);
+    return 0;
+];
+! jfn ABHashMap__new_0 0
+[ ABHashMap__new_0 this;
+    ABHashMap__clinit();
+    this = jnew(jcid_ABHashMap, jsize_ABHashMap);
+    ABHashMap__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall ABHashMap__clinit 0
+! jcall ABHashMap__initFields 1
+! jcall ABHashMap__init_0 1
+! jcall HashMap__clinit 0
+! jcall HashMap__init_0 1
+! jcall jnew 2
+

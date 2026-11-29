@@ -1,0 +1,169 @@
+! jpackage views.admin.workflow
+! jclass NewView extends WorkFlowView implements ValidationComponentInterface
+! jfield NewView logUtil abeClientInformation
+Global NewView__sinit = 0;
+! jfn NewView__clinit 0
+[ NewView__clinit;
+    if ((NewView__sinit ~= 0)) {
+        return 0;
+    }
+    NewView__sinit = 1;
+    WorkFlowView__clinit();
+    return 0;
+    return 0;
+];
+! jfn NewView__initFields 1
+[ NewView__initFields this;
+    NewView__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    NewView__uset_abeClientInformation(this, ServiceClientInformationInterfaceFactory__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn NewView__init_1 2
+[ NewView__init_1 this p_transformInfoInterface l_transformInfoInterface l_httpTransformInfoInterface;
+    l_transformInfoInterface = p_transformInfoInterface;
+    WorkFlowView__init_1(this, l_transformInfoInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    NewView__initFields(this);
+    l_httpTransformInfoInterface = jm_getTransformInfoInterface_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    NewView__uset_workFlowInterface(this, jm_getInstance_2__hOO(NewWorkFlowFactory__s_getInstance_0(), NewView__uget_abeClientInformation(this), jm_get_1__hS(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), DynamicObjectData__sget_NAME())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn NewView__new_1 1
+[ NewView__new_1 p_transformInfoInterface this;
+    NewView__clinit();
+    this = jnew(jcid_NewView, jsize_NewView);
+    NewView__init_1(this, p_transformInfoInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn NewView__m_isValid_0 1
+[ NewView__m_isValid_0 this l_e;
+    while (1) {
+        return 1;
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(NewView__uget_logUtil(this), jr_str(jr_lit(jls_fa7c2c1185ef4b84)), this, jgetf_IS_VALID(NewView__uget_commonStrings(this)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return 0;
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn NewView__m_validationInfo_0 1
+[ NewView__m_validationInfo_0 this l_stringBuffer l_e;
+    while (1) {
+        l_stringBuffer = StringMaker__new_0();
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_14871be507a3b6f5)));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        return jm_toString_0(l_stringBuffer);
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(NewView__uget_logUtil(this), jr_str(jr_lit(jls_9ecf65e27f9ebd5e)), this, jr_str(jr_lit(jls_214e90bdefb51a26)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return jr_str(jr_lit(jls_159b8b9cf207cd12));
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn NewView__m_toValidationInfoDoc_0 1
+[ NewView__m_toValidationInfoDoc_0 this;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn NewView__m_toValidationInfoNode_1__pO 2
+[ NewView__m_toValidationInfoNode_1__pO this p_document l_document;
+    l_document = p_document;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn NewView__m_getTransformInfoInterface_0 1
+[ NewView__m_getTransformInfoInterface_0 this;
+    return WorkFlowView__m_getTransformInfoInterface_0(this);
+    return 0;
+    return 0;
+];
+! jstr jls_14871be507a3b6f5 80 108 101 97 115 101 32 67 111 110 116 97 99 116 32 65 100 109 105 110 105 115 116 114 97 116 111 114
+! jstr jls_159b8b9cf207cd12 69 114 114 111 114 32 71 101 116 116 105 110 103 32 86 97 108 105 100 97 116 105 111 110 32 73 110 102 111
+! jstr jls_214e90bdefb51a26 118 97 108 105 100 97 116 105 111 110 73 110 102 111 40 41
+! jstr jls_9ecf65e27f9ebd5e 70 97 105 108 101 100 32 116 111 32 103 101 110 101 114 97 116 101 32 118 97 108 105 100 97 116 105 111 110 32 101 114 114 111 114 32 105 110 102 111
+! jstr jls_fa7c2c1185ef4b84 70 97 105 108 101 100 32 116 111 32 118 97 108 105 100 97 116 101
+! jcall DynamicObjectData__sget_NAME 0
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall NewView__clinit 0
+! jcall NewView__initFields 1
+! jcall NewView__init_1 2
+! jcall NewView__uget_abeClientInformation 1
+! jcall NewView__uget_commonStrings 1
+! jcall NewView__uget_logUtil 1
+! jcall NewView__uset_abeClientInformation 2
+! jcall NewView__uset_logUtil 2
+! jcall NewView__uset_workFlowInterface 2
+! jcall NewWorkFlowFactory__s_getInstance_0 0
+! jcall ServiceClientInformationInterfaceFactory__s_getInstance_0 0
+! jcall StringMaker__new_0 0
+! jcall WorkFlowView__clinit 0
+! jcall WorkFlowView__init_1 2
+! jcall WorkFlowView__m_getTransformInfoInterface_0 1
+! jcall jgetf_IS_VALID 1
+! jcall jgetf_VIEWERROR 1
+! jcall jm_append_1__hS 2
+! jcall jm_contains_1__hU 2
+! jcall jm_getInstance_2__hOO 3
+! jcall jm_getPropertiesHashMap_0 1
+! jcall jm_getTransformInfoInterface_0 1
+! jcall jm_get_1__hS 2
+! jcall jm_put_4__hSOSU 5
+! jcall jm_toString_0 1
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_lit 1
+! jcall jr_str 1
+

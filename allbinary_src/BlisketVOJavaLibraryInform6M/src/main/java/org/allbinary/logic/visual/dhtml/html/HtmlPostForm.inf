@@ -1,0 +1,52 @@
+! jpackage org.allbinary.logic.visual.dhtml.html
+! jclass HtmlPostForm extends HtmlForm
+Global HtmlPostForm__sinit = 0;
+! jfn HtmlPostForm__clinit 0
+[ HtmlPostForm__clinit;
+    if ((HtmlPostForm__sinit ~= 0)) {
+        return 0;
+    }
+    HtmlPostForm__sinit = 1;
+    HtmlForm__clinit();
+    return 0;
+    return 0;
+];
+! jfn HtmlPostForm__initFields 1
+[ HtmlPostForm__initFields this;
+    return 0;
+    return 0;
+];
+! jfn HtmlPostForm__init_1 2
+[ HtmlPostForm__init_1 this p_action l_action;
+    l_action = p_action;
+    HtmlForm__init_1(this, l_action);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    HtmlPostForm__initFields(this);
+    HtmlPostForm__u_setPost_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn HtmlPostForm__new_1 1
+[ HtmlPostForm__new_1 p_action this;
+    HtmlPostForm__clinit();
+    this = jnew(jcid_HtmlPostForm, jsize_HtmlPostForm);
+    HtmlPostForm__init_1(this, p_action);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall HtmlForm__clinit 0
+! jcall HtmlForm__init_1 2
+! jcall HtmlPostForm__clinit 0
+! jcall HtmlPostForm__initFields 1
+! jcall HtmlPostForm__init_1 2
+! jcall HtmlPostForm__u_setPost_0 1
+! jcall jnew 2
+

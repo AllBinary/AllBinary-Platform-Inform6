@@ -1,0 +1,85 @@
+! jpackage org.allbinary.media.image
+! jclass ImageRotationUtil extends Object
+! jfield ImageRotationUtil anchor
+Global ImageRotationUtil__sinit = 0;
+Global ImageRotationUtil__sv_instance = 0;
+! jfn ImageRotationUtil__sget_instance 0
+[ ImageRotationUtil__sget_instance;
+    ImageRotationUtil__clinit();
+    return ImageRotationUtil__sv_instance;
+    return 0;
+];
+! jfn ImageRotationUtil__sset_instance 1
+[ ImageRotationUtil__sset_instance v;
+    ImageRotationUtil__clinit();
+    ImageRotationUtil__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn ImageRotationUtil__clinit 0
+[ ImageRotationUtil__clinit;
+    if ((ImageRotationUtil__sinit ~= 0)) {
+        return 0;
+    }
+    ImageRotationUtil__sinit = 1;
+    Object__clinit();
+    ImageRotationUtil__sv_instance = ImageRotationUtil__new_0();
+    return 0;
+    return 0;
+];
+! jfn ImageRotationUtil__initFields 1
+[ ImageRotationUtil__initFields this;
+    ImageRotationUtil__uset_anchor(this, Anchor__sget_TOP_LEFT());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ImageRotationUtil__s_getInstance_0 0
+[ ImageRotationUtil__s_getInstance_0;
+    ImageRotationUtil__clinit();
+    return ImageRotationUtil__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn ImageRotationUtil__init_0 1
+[ ImageRotationUtil__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ImageRotationUtil__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn ImageRotationUtil__new_0 0
+[ ImageRotationUtil__new_0 this;
+    ImageRotationUtil__clinit();
+    this = jnew(jcid_ImageRotationUtil, jsize_ImageRotationUtil);
+    ImageRotationUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ImageRotationUtil__m_createRotatedImage_2__pOI 3
+[ ImageRotationUtil__m_createRotatedImage_2__pOI this p_originalImage p_rotationInDegrees l_originalImage l_rotationInDegrees;
+    l_originalImage = p_originalImage;
+    l_rotationInDegrees = p_rotationInDegrees;
+    return l_originalImage;
+    return 0;
+    return 0;
+];
+! jcall Anchor__sget_TOP_LEFT 0
+! jcall ImageRotationUtil__clinit 0
+! jcall ImageRotationUtil__initFields 1
+! jcall ImageRotationUtil__init_0 1
+! jcall ImageRotationUtil__new_0 0
+! jcall ImageRotationUtil__sget_instance 0
+! jcall ImageRotationUtil__uset_anchor 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

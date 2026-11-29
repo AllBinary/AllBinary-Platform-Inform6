@@ -1,0 +1,196 @@
+! jpackage org.allbinary.business.user.role
+! jclass UserRoleFactory extends Object
+! jfield UserRoleFactory basicUserRoleFactory INSTALLER ADMINISTRATOR CUSTOMER SUBSCRIBERCUSTOMER WHOLESALECUSTOMER STOREMANAGER PRODUCTMANAGER CUSTOMERMANAGER PAYMENTMANAGER ORDERMANAGER WEBMANAGER REVIEWER SHIPPING ADJUSTER WORKFLOWEDITOR WIZARD VIEWEDITOR
+Global UserRoleFactory__sinit = 0;
+Global UserRoleFactory__sv_instance = 0;
+! jfn UserRoleFactory__sget_instance 0
+[ UserRoleFactory__sget_instance;
+    UserRoleFactory__clinit();
+    return UserRoleFactory__sv_instance;
+    return 0;
+];
+! jfn UserRoleFactory__sset_instance 1
+[ UserRoleFactory__sset_instance v;
+    UserRoleFactory__clinit();
+    UserRoleFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn UserRoleFactory__clinit 0
+[ UserRoleFactory__clinit;
+    if ((UserRoleFactory__sinit ~= 0)) {
+        return 0;
+    }
+    UserRoleFactory__sinit = 1;
+    Object__clinit();
+    UserRoleFactory__sv_instance = UserRoleFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn UserRoleFactory__initFields 1
+[ UserRoleFactory__initFields this;
+    UserRoleFactory__uset_basicUserRoleFactory(this, BasicUserRoleFactory__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UserRoleFactory__uset_INSTALLER(this, UserRoleB__new_2(jgetf_INSTALLER(UserRoleFactory__uget_basicUserRoleFactory(this)), 0));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UserRoleFactory__uset_ADMINISTRATOR(this, UserRoleB__new_2(jgetf_ADMINISTRATOR(UserRoleFactory__uget_basicUserRoleFactory(this)), AdminUserFactory__new_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UserRoleFactory__uset_CUSTOMER(this, UserRoleB__new_2(jgetf_CUSTOMER(UserRoleFactory__uget_basicUserRoleFactory(this)), UserFactory__new_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UserRoleFactory__uset_SUBSCRIBERCUSTOMER(this, UserRoleB__new_2(jgetf_SUBSCRIBERCUSTOMER(UserRoleFactory__uget_basicUserRoleFactory(this)), SubscriberUserFactory__new_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UserRoleFactory__uset_WHOLESALECUSTOMER(this, UserRoleB__new_2(jgetf_WHOLESALECUSTOMER(UserRoleFactory__uget_basicUserRoleFactory(this)), WholesaleUserFactory__new_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UserRoleFactory__uset_STOREMANAGER(this, UserRoleB__new_2(jgetf_STOREMANAGER(UserRoleFactory__uget_basicUserRoleFactory(this)), StoreAdminUserFactory__new_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UserRoleFactory__uset_PRODUCTMANAGER(this, UserRoleB__new_2(jgetf_PRODUCTMANAGER(UserRoleFactory__uget_basicUserRoleFactory(this)), ProductStoreAdminUserFactory__new_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UserRoleFactory__uset_CUSTOMERMANAGER(this, UserRoleB__new_2(jgetf_CUSTOMERMANAGER(UserRoleFactory__uget_basicUserRoleFactory(this)), CustomerStoreAdminUserFactory__new_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UserRoleFactory__uset_PAYMENTMANAGER(this, UserRoleB__new_2(jgetf_PAYMENTMANAGER(UserRoleFactory__uget_basicUserRoleFactory(this)), PaymentStoreAdminUserFactory__new_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UserRoleFactory__uset_ORDERMANAGER(this, UserRoleB__new_2(jgetf_ORDERMANAGER(UserRoleFactory__uget_basicUserRoleFactory(this)), OrderStoreAdminUserFactory__new_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UserRoleFactory__uset_WEBMANAGER(this, UserRoleB__new_2(jgetf_WEBMANAGER(UserRoleFactory__uget_basicUserRoleFactory(this)), WebStoreAdminUserFactory__new_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UserRoleFactory__uset_REVIEWER(this, UserRoleB__new_2(jgetf_REVIEWER(UserRoleFactory__uget_basicUserRoleFactory(this)), ReviewOrderStoreAdminUserFactory__new_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UserRoleFactory__uset_SHIPPING(this, UserRoleB__new_2(jgetf_SHIPPING(UserRoleFactory__uget_basicUserRoleFactory(this)), ShipOrderStoreAdminUserFactory__new_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UserRoleFactory__uset_ADJUSTER(this, UserRoleB__new_2(jgetf_ADJUSTER(UserRoleFactory__uget_basicUserRoleFactory(this)), AdjustOrderStoreAdminUserFactory__new_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UserRoleFactory__uset_WORKFLOWEDITOR(this, UserRoleB__new_2(jgetf_WORKFLOWEDITOR(UserRoleFactory__uget_basicUserRoleFactory(this)), WorkflowEditorWebStoreAdminUserFactory__new_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UserRoleFactory__uset_WIZARD(this, UserRoleB__new_2(jgetf_WIZARD(UserRoleFactory__uget_basicUserRoleFactory(this)), WizardWebStoreAdminUserFactory__new_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UserRoleFactory__uset_VIEWEDITOR(this, UserRoleB__new_2(jgetf_VIEWEDITOR(UserRoleFactory__uget_basicUserRoleFactory(this)), ViewEditorWebStoreAdminUserFactory__new_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn UserRoleFactory__init_0 1
+[ UserRoleFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return UserRoleFactory__initFields(this);
+    return 0;
+];
+! jfn UserRoleFactory__new_0 0
+[ UserRoleFactory__new_0 this;
+    UserRoleFactory__clinit();
+    this = jnew(jcid_UserRoleFactory, jsize_UserRoleFactory);
+    UserRoleFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn UserRoleFactory__s_getInstance_0 0
+[ UserRoleFactory__s_getInstance_0;
+    UserRoleFactory__clinit();
+    return UserRoleFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jcall AdjustOrderStoreAdminUserFactory__new_0 0
+! jcall AdminUserFactory__new_0 0
+! jcall BasicUserRoleFactory__s_getInstance_0 0
+! jcall CustomerStoreAdminUserFactory__new_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall OrderStoreAdminUserFactory__new_0 0
+! jcall PaymentStoreAdminUserFactory__new_0 0
+! jcall ProductStoreAdminUserFactory__new_0 0
+! jcall ReviewOrderStoreAdminUserFactory__new_0 0
+! jcall ShipOrderStoreAdminUserFactory__new_0 0
+! jcall StoreAdminUserFactory__new_0 0
+! jcall SubscriberUserFactory__new_0 0
+! jcall UserFactory__new_0 0
+! jcall UserRoleB__new_2 2
+! jcall UserRoleFactory__clinit 0
+! jcall UserRoleFactory__initFields 1
+! jcall UserRoleFactory__init_0 1
+! jcall UserRoleFactory__new_0 0
+! jcall UserRoleFactory__sget_instance 0
+! jcall UserRoleFactory__uget_basicUserRoleFactory 1
+! jcall UserRoleFactory__uset_ADJUSTER 2
+! jcall UserRoleFactory__uset_ADMINISTRATOR 2
+! jcall UserRoleFactory__uset_CUSTOMER 2
+! jcall UserRoleFactory__uset_CUSTOMERMANAGER 2
+! jcall UserRoleFactory__uset_INSTALLER 2
+! jcall UserRoleFactory__uset_ORDERMANAGER 2
+! jcall UserRoleFactory__uset_PAYMENTMANAGER 2
+! jcall UserRoleFactory__uset_PRODUCTMANAGER 2
+! jcall UserRoleFactory__uset_REVIEWER 2
+! jcall UserRoleFactory__uset_SHIPPING 2
+! jcall UserRoleFactory__uset_STOREMANAGER 2
+! jcall UserRoleFactory__uset_SUBSCRIBERCUSTOMER 2
+! jcall UserRoleFactory__uset_VIEWEDITOR 2
+! jcall UserRoleFactory__uset_WEBMANAGER 2
+! jcall UserRoleFactory__uset_WHOLESALECUSTOMER 2
+! jcall UserRoleFactory__uset_WIZARD 2
+! jcall UserRoleFactory__uset_WORKFLOWEDITOR 2
+! jcall UserRoleFactory__uset_basicUserRoleFactory 2
+! jcall ViewEditorWebStoreAdminUserFactory__new_0 0
+! jcall WebStoreAdminUserFactory__new_0 0
+! jcall WholesaleUserFactory__new_0 0
+! jcall WizardWebStoreAdminUserFactory__new_0 0
+! jcall WorkflowEditorWebStoreAdminUserFactory__new_0 0
+! jcall jgetf_ADJUSTER 1
+! jcall jgetf_ADMINISTRATOR 1
+! jcall jgetf_CUSTOMER 1
+! jcall jgetf_CUSTOMERMANAGER 1
+! jcall jgetf_INSTALLER 1
+! jcall jgetf_ORDERMANAGER 1
+! jcall jgetf_PAYMENTMANAGER 1
+! jcall jgetf_PRODUCTMANAGER 1
+! jcall jgetf_REVIEWER 1
+! jcall jgetf_SHIPPING 1
+! jcall jgetf_STOREMANAGER 1
+! jcall jgetf_SUBSCRIBERCUSTOMER 1
+! jcall jgetf_VIEWEDITOR 1
+! jcall jgetf_WEBMANAGER 1
+! jcall jgetf_WHOLESALECUSTOMER 1
+! jcall jgetf_WIZARD 1
+! jcall jgetf_WORKFLOWEDITOR 1
+! jcall jnew 2
+

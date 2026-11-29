@@ -1,0 +1,129 @@
+! jpackage org.allbinary.game.configuration.feature
+! jclass GraphicsFeatureFactory extends Object
+! jfield GraphicsFeatureFactory NONE TRANSPARENT_IMAGE_CREATION IMAGE_GRAPHICS IMAGE_ROTATION_ON_THE_FLY IMAGE_TO_ARRAY_GRAPHICS SPRITE_QUARTER_ROTATION_GRAPHICS SPRITE_FULL_GRAPHICS VECTOR_GRAPHICS VECTOR_TO_IMAGE_GRAPHICS
+Global GraphicsFeatureFactory__sinit = 0;
+Global GraphicsFeatureFactory__sv_instance = 0;
+! jfn GraphicsFeatureFactory__sget_instance 0
+[ GraphicsFeatureFactory__sget_instance;
+    GraphicsFeatureFactory__clinit();
+    return GraphicsFeatureFactory__sv_instance;
+    return 0;
+];
+! jfn GraphicsFeatureFactory__sset_instance 1
+[ GraphicsFeatureFactory__sset_instance v;
+    GraphicsFeatureFactory__clinit();
+    GraphicsFeatureFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn GraphicsFeatureFactory__clinit 0
+[ GraphicsFeatureFactory__clinit;
+    if ((GraphicsFeatureFactory__sinit ~= 0)) {
+        return 0;
+    }
+    GraphicsFeatureFactory__sinit = 1;
+    Object__clinit();
+    GraphicsFeatureFactory__sv_instance = GraphicsFeatureFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn GraphicsFeatureFactory__initFields 1
+[ GraphicsFeatureFactory__initFields this;
+    GraphicsFeatureFactory__uset_NONE(this, GraphicsFeature__new_1(jgetf_NULL_STRING(StringUtil__s_getInstance_0())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GraphicsFeatureFactory__uset_TRANSPARENT_IMAGE_CREATION(this, GraphicsFeature__new_1(jr_str(jr_lit(jls_91718ba671bf2911))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GraphicsFeatureFactory__uset_IMAGE_GRAPHICS(this, GraphicsFeature__new_1(jr_str(jr_lit(jls_75014f8fa3dff257))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GraphicsFeatureFactory__uset_IMAGE_ROTATION_ON_THE_FLY(this, GraphicsFeature__new_1(jr_str(jr_lit(jls_f9fe43baec56280f))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GraphicsFeatureFactory__uset_IMAGE_TO_ARRAY_GRAPHICS(this, GraphicsFeature__new_1(jr_str(jr_lit(jls_c938f78043075f2f))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GraphicsFeatureFactory__uset_SPRITE_QUARTER_ROTATION_GRAPHICS(this, GraphicsFeature__new_1(jr_str(jr_lit(jls_0f64c0b250aac056))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GraphicsFeatureFactory__uset_SPRITE_FULL_GRAPHICS(this, GraphicsFeature__new_1(jr_str(jr_lit(jls_e1290c64294dadcc))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GraphicsFeatureFactory__uset_VECTOR_GRAPHICS(this, GraphicsFeature__new_1(jr_str(jr_lit(jls_d8e55427607ab32e))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GraphicsFeatureFactory__uset_VECTOR_TO_IMAGE_GRAPHICS(this, GraphicsFeature__new_1(jr_str(jr_lit(jls_05af0dbab496b0b9))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GraphicsFeatureFactory__s_getInstance_0 0
+[ GraphicsFeatureFactory__s_getInstance_0;
+    GraphicsFeatureFactory__clinit();
+    return GraphicsFeatureFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn GraphicsFeatureFactory__init_0 1
+[ GraphicsFeatureFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GraphicsFeatureFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn GraphicsFeatureFactory__new_0 0
+[ GraphicsFeatureFactory__new_0 this;
+    GraphicsFeatureFactory__clinit();
+    this = jnew(jcid_GraphicsFeatureFactory, jsize_GraphicsFeatureFactory);
+    GraphicsFeatureFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jstr jls_05af0dbab496b0b9 66 97 115 105 99 65 114 114 97 121 76 105 115 116 32 84 111 32 73 109 97 103 101 32 71 114 97 112 104 105 99 115
+! jstr jls_0f64c0b250aac056 83 112 114 105 116 101 32 81 117 97 114 116 101 114 32 82 111 116 97 116 105 111 110 32 71 114 97 112 104 105 99 115
+! jstr jls_75014f8fa3dff257 73 109 97 103 101 32 71 114 97 112 104 105 99 115
+! jstr jls_91718ba671bf2911 84 114 97 110 115 112 97 114 101 110 116 32 73 109 97 103 101 32 67 114 101 97 116 105 111 110
+! jstr jls_c938f78043075f2f 73 109 97 103 101 32 84 111 32 65 114 114 97 121 32 71 114 97 112 104 105 99 115
+! jstr jls_d8e55427607ab32e 66 97 115 105 99 65 114 114 97 121 76 105 115 116 32 71 114 97 112 104 105 99 115
+! jstr jls_e1290c64294dadcc 83 112 114 105 116 101 32 70 117 108 108 32 82 111 116 97 116 105 111 110 32 71 114 97 112 104 105 99 115
+! jstr jls_f9fe43baec56280f 73 109 97 103 101 32 82 111 116 97 116 101 100 32 79 110 32 84 104 101 32 70 108 121
+! jcall GraphicsFeatureFactory__clinit 0
+! jcall GraphicsFeatureFactory__initFields 1
+! jcall GraphicsFeatureFactory__init_0 1
+! jcall GraphicsFeatureFactory__new_0 0
+! jcall GraphicsFeatureFactory__sget_instance 0
+! jcall GraphicsFeatureFactory__uset_IMAGE_GRAPHICS 2
+! jcall GraphicsFeatureFactory__uset_IMAGE_ROTATION_ON_THE_FLY 2
+! jcall GraphicsFeatureFactory__uset_IMAGE_TO_ARRAY_GRAPHICS 2
+! jcall GraphicsFeatureFactory__uset_NONE 2
+! jcall GraphicsFeatureFactory__uset_SPRITE_FULL_GRAPHICS 2
+! jcall GraphicsFeatureFactory__uset_SPRITE_QUARTER_ROTATION_GRAPHICS 2
+! jcall GraphicsFeatureFactory__uset_TRANSPARENT_IMAGE_CREATION 2
+! jcall GraphicsFeatureFactory__uset_VECTOR_GRAPHICS 2
+! jcall GraphicsFeatureFactory__uset_VECTOR_TO_IMAGE_GRAPHICS 2
+! jcall GraphicsFeature__new_1 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StringUtil__s_getInstance_0 0
+! jcall jgetf_NULL_STRING 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

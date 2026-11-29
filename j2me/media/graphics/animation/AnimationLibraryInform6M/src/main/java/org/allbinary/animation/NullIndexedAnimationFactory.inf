@@ -1,0 +1,114 @@
+! jpackage org.allbinary.animation
+! jclass NullIndexedAnimationFactory extends Object implements AnimationInterfaceFactoryInterface ProceduralAnimationInterfaceFactoryInterface
+! jfield NullIndexedAnimationFactory NULL_ANIMATION
+Global NullIndexedAnimationFactory__sinit = 0;
+Global NullIndexedAnimationFactory__sv_NULL_INDEXED_ANIMATION_ARRAY = 0;
+! jfn NullIndexedAnimationFactory__sget_NULL_INDEXED_ANIMATION_ARRAY 0
+[ NullIndexedAnimationFactory__sget_NULL_INDEXED_ANIMATION_ARRAY;
+    NullIndexedAnimationFactory__clinit();
+    return NullIndexedAnimationFactory__sv_NULL_INDEXED_ANIMATION_ARRAY;
+    return 0;
+];
+! jfn NullIndexedAnimationFactory__sset_NULL_INDEXED_ANIMATION_ARRAY 1
+[ NullIndexedAnimationFactory__sset_NULL_INDEXED_ANIMATION_ARRAY v;
+    NullIndexedAnimationFactory__clinit();
+    NullIndexedAnimationFactory__sv_NULL_INDEXED_ANIMATION_ARRAY = v;
+    return v;
+    return 0;
+];
+Global NullIndexedAnimationFactory__sv_NULL_INDEXED_ANIMATION_FACTORY = 0;
+! jfn NullIndexedAnimationFactory__sget_NULL_INDEXED_ANIMATION_FACTORY 0
+[ NullIndexedAnimationFactory__sget_NULL_INDEXED_ANIMATION_FACTORY;
+    NullIndexedAnimationFactory__clinit();
+    return NullIndexedAnimationFactory__sv_NULL_INDEXED_ANIMATION_FACTORY;
+    return 0;
+];
+! jfn NullIndexedAnimationFactory__sset_NULL_INDEXED_ANIMATION_FACTORY 1
+[ NullIndexedAnimationFactory__sset_NULL_INDEXED_ANIMATION_FACTORY v;
+    NullIndexedAnimationFactory__clinit();
+    NullIndexedAnimationFactory__sv_NULL_INDEXED_ANIMATION_FACTORY = v;
+    return v;
+    return 0;
+];
+! jfn NullIndexedAnimationFactory__clinit 0
+[ NullIndexedAnimationFactory__clinit;
+    if ((NullIndexedAnimationFactory__sinit ~= 0)) {
+        return 0;
+    }
+    NullIndexedAnimationFactory__sinit = 1;
+    Object__clinit();
+    NullIndexedAnimationFactory__sv_NULL_INDEXED_ANIMATION_ARRAY = jr_newArray(0);
+    NullIndexedAnimationFactory__sv_NULL_INDEXED_ANIMATION_FACTORY = NullIndexedAnimationFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn NullIndexedAnimationFactory__initFields 1
+[ NullIndexedAnimationFactory__initFields this;
+    NullIndexedAnimationFactory__uset_NULL_ANIMATION(this, NullIndexedAnimationInner__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn NullIndexedAnimationFactory__init_0 1
+[ NullIndexedAnimationFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    NullIndexedAnimationFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn NullIndexedAnimationFactory__new_0 0
+[ NullIndexedAnimationFactory__new_0 this;
+    NullIndexedAnimationFactory__clinit();
+    this = jnew(jcid_NullIndexedAnimationFactory, jsize_NullIndexedAnimationFactory);
+    NullIndexedAnimationFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn NullIndexedAnimationFactory__s_getFactoryInstance_0 0
+[ NullIndexedAnimationFactory__s_getFactoryInstance_0;
+    NullIndexedAnimationFactory__clinit();
+    return NullIndexedAnimationFactory__sget_NULL_INDEXED_ANIMATION_FACTORY();
+    return 0;
+    return 0;
+];
+! jfn NullIndexedAnimationFactory__m_getInstance_1__pI 2
+[ NullIndexedAnimationFactory__m_getInstance_1__pI this p_instanceId l_instanceId;
+    l_instanceId = p_instanceId;
+    return NullIndexedAnimationFactory__uget_NULL_ANIMATION(this);
+    return 0;
+    return 0;
+];
+! jfn NullIndexedAnimationFactory__m_getInstanceAnimation_1__pO 2
+[ NullIndexedAnimationFactory__m_getInstanceAnimation_1__pO this p_animationInterface l_animationInterface;
+    l_animationInterface = p_animationInterface;
+    return NullIndexedAnimationFactory__uget_NULL_ANIMATION(this);
+    return 0;
+    return 0;
+];
+! jfn NullIndexedAnimationFactory__m_setInitialScale_1__pO 2
+[ NullIndexedAnimationFactory__m_setInitialScale_1__pO this p_scaleProperties l_scaleProperties;
+    l_scaleProperties = p_scaleProperties;
+    return 0;
+    return 0;
+];
+! jcall NullIndexedAnimationFactory__clinit 0
+! jcall NullIndexedAnimationFactory__initFields 1
+! jcall NullIndexedAnimationFactory__init_0 1
+! jcall NullIndexedAnimationFactory__new_0 0
+! jcall NullIndexedAnimationFactory__sget_NULL_INDEXED_ANIMATION_FACTORY 0
+! jcall NullIndexedAnimationFactory__uget_NULL_ANIMATION 1
+! jcall NullIndexedAnimationFactory__uset_NULL_ANIMATION 2
+! jcall NullIndexedAnimationInner__new_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+! jcall jr_newArray 1
+

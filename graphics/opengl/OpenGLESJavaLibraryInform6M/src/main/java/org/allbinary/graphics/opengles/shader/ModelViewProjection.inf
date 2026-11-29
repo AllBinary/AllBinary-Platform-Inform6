@@ -1,0 +1,75 @@
+! jpackage org.allbinary.graphics.opengles.shader
+! jclass ModelViewProjection extends Object
+Global ModelViewProjection__sinit = 0;
+Global ModelViewProjection__sv_instance = 0;
+! jfn ModelViewProjection__sget_instance 0
+[ ModelViewProjection__sget_instance;
+    ModelViewProjection__clinit();
+    return ModelViewProjection__sv_instance;
+    return 0;
+];
+! jfn ModelViewProjection__sset_instance 1
+[ ModelViewProjection__sset_instance v;
+    ModelViewProjection__clinit();
+    ModelViewProjection__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn ModelViewProjection__clinit 0
+[ ModelViewProjection__clinit;
+    if ((ModelViewProjection__sinit ~= 0)) {
+        return 0;
+    }
+    ModelViewProjection__sinit = 1;
+    Object__clinit();
+    ModelViewProjection__sv_instance = ModelViewProjection__new_0();
+    return 0;
+    return 0;
+];
+! jfn ModelViewProjection__initFields 1
+[ ModelViewProjection__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ModelViewProjection__init_0 1
+[ ModelViewProjection__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return ModelViewProjection__initFields(this);
+    return 0;
+];
+! jfn ModelViewProjection__new_0 0
+[ ModelViewProjection__new_0 this;
+    ModelViewProjection__clinit();
+    this = jnew(jcid_ModelViewProjection, jsize_ModelViewProjection);
+    ModelViewProjection__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ModelViewProjection__s_getInstance_0 0
+[ ModelViewProjection__s_getInstance_0;
+    ModelViewProjection__clinit();
+    return ModelViewProjection__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn ModelViewProjection__m_get_0 1
+[ ModelViewProjection__m_get_0 this;
+    return 0;
+    return 0;
+    return 0;
+];
+! jcall ModelViewProjection__clinit 0
+! jcall ModelViewProjection__initFields 1
+! jcall ModelViewProjection__init_0 1
+! jcall ModelViewProjection__new_0 0
+! jcall ModelViewProjection__sget_instance 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

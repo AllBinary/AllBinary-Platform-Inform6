@@ -1,0 +1,82 @@
+! jpackage org.allbinary.game.canvas
+! jclass ABToGBUtil extends Object
+! jfield ABToGBUtil abCanvas allBinaryGameLayerManager
+Global ABToGBUtil__sinit = 0;
+Global ABToGBUtil__sv_instance = 0;
+! jfn ABToGBUtil__sget_instance 0
+[ ABToGBUtil__sget_instance;
+    ABToGBUtil__clinit();
+    return ABToGBUtil__sv_instance;
+    return 0;
+];
+! jfn ABToGBUtil__sset_instance 1
+[ ABToGBUtil__sset_instance v;
+    ABToGBUtil__clinit();
+    ABToGBUtil__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn ABToGBUtil__clinit 0
+[ ABToGBUtil__clinit;
+    if ((ABToGBUtil__sinit ~= 0)) {
+        return 0;
+    }
+    ABToGBUtil__sinit = 1;
+    Object__clinit();
+    ABToGBUtil__sv_instance = ABToGBUtil__new_0();
+    return 0;
+    return 0;
+];
+! jfn ABToGBUtil__initFields 1
+[ ABToGBUtil__initFields this;
+    ABToGBUtil__uset_abCanvas(this, NullCanvas__sget_NULL_CANVAS());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ABToGBUtil__uset_allBinaryGameLayerManager(this, AllBinaryGameLayerManager__s_getNullInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ABToGBUtil__init_0 1
+[ ABToGBUtil__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return ABToGBUtil__initFields(this);
+    return 0;
+];
+! jfn ABToGBUtil__new_0 0
+[ ABToGBUtil__new_0 this;
+    ABToGBUtil__clinit();
+    this = jnew(jcid_ABToGBUtil, jsize_ABToGBUtil);
+    ABToGBUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ABToGBUtil__s_getInstance_0 0
+[ ABToGBUtil__s_getInstance_0;
+    ABToGBUtil__clinit();
+    return ABToGBUtil__sget_instance();
+    return 0;
+    return 0;
+];
+! jcall ABToGBUtil__clinit 0
+! jcall ABToGBUtil__initFields 1
+! jcall ABToGBUtil__init_0 1
+! jcall ABToGBUtil__new_0 0
+! jcall ABToGBUtil__sget_instance 0
+! jcall ABToGBUtil__uset_abCanvas 2
+! jcall ABToGBUtil__uset_allBinaryGameLayerManager 2
+! jcall AllBinaryGameLayerManager__s_getNullInstance_0 0
+! jcall NullCanvas__sget_NULL_CANVAS 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

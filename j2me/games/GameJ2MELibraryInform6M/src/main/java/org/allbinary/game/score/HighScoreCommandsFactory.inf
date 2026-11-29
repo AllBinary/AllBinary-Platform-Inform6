@@ -1,0 +1,75 @@
+! jpackage org.allbinary.game.score
+! jclass HighScoreCommandsFactory extends HighScoreCommandsBaseFactory
+Global HighScoreCommandsFactory__sinit = 0;
+Global HighScoreCommandsFactory__sv_instance = 0;
+! jfn HighScoreCommandsFactory__sget_instance 0
+[ HighScoreCommandsFactory__sget_instance;
+    HighScoreCommandsFactory__clinit();
+    return HighScoreCommandsFactory__sv_instance;
+    return 0;
+];
+! jfn HighScoreCommandsFactory__sset_instance 1
+[ HighScoreCommandsFactory__sset_instance v;
+    HighScoreCommandsFactory__clinit();
+    HighScoreCommandsFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn HighScoreCommandsFactory__clinit 0
+[ HighScoreCommandsFactory__clinit;
+    if ((HighScoreCommandsFactory__sinit ~= 0)) {
+        return 0;
+    }
+    HighScoreCommandsFactory__sinit = 1;
+    HighScoreCommandsBaseFactory__clinit();
+    HighScoreCommandsFactory__sv_instance = HighScoreCommandsFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn HighScoreCommandsFactory__initFields 1
+[ HighScoreCommandsFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn HighScoreCommandsFactory__s_getInstance_0 0
+[ HighScoreCommandsFactory__s_getInstance_0;
+    HighScoreCommandsFactory__clinit();
+    return HighScoreCommandsFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn HighScoreCommandsFactory__init_0 1
+[ HighScoreCommandsFactory__init_0 this;
+    HighScoreCommandsBaseFactory__init_1(this, jr_ai2(jr_newArray(2), 0, jgetf_PERSONAL(HighScoreCommands__s_getInstance_0()), jgetf_WORLD(HighScoreCommands__s_getInstance_0())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    HighScoreCommandsFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn HighScoreCommandsFactory__new_0 0
+[ HighScoreCommandsFactory__new_0 this;
+    HighScoreCommandsFactory__clinit();
+    this = jnew(jcid_HighScoreCommandsFactory, jsize_HighScoreCommandsFactory);
+    HighScoreCommandsFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall HighScoreCommandsBaseFactory__clinit 0
+! jcall HighScoreCommandsBaseFactory__init_1 2
+! jcall HighScoreCommandsFactory__clinit 0
+! jcall HighScoreCommandsFactory__initFields 1
+! jcall HighScoreCommandsFactory__init_0 1
+! jcall HighScoreCommandsFactory__new_0 0
+! jcall HighScoreCommandsFactory__sget_instance 0
+! jcall HighScoreCommands__s_getInstance_0 0
+! jcall jgetf_PERSONAL 1
+! jcall jgetf_WORLD 1
+! jcall jnew 2
+! jcall jr_ai2 4
+! jcall jr_newArray 1
+

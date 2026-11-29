@@ -1,0 +1,93 @@
+! jpackage views.admin.inventory.listings
+! jclass ProductListingFactory extends Object
+Global ProductListingFactory__sinit = 0;
+! jfn ProductListingFactory__clinit 0
+[ ProductListingFactory__clinit;
+    if ((ProductListingFactory__sinit ~= 0)) {
+        return 0;
+    }
+    ProductListingFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn ProductListingFactory__initFields 1
+[ ProductListingFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ProductListingFactory__init_0 1
+[ ProductListingFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ProductListingFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn ProductListingFactory__new_0 0
+[ ProductListingFactory__new_0 this;
+    ProductListingFactory__clinit();
+    this = jnew(jcid_ProductListingFactory, jsize_ProductListingFactory);
+    ProductListingFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ProductListingFactory__s_getInstance_1__pO 1
+[ ProductListingFactory__s_getInstance_1__pO p_searchRequest l_searchRequest l_logUtil l_e l_commonStrings;
+    ProductListingFactory__clinit();
+    l_searchRequest = p_searchRequest;
+    l_logUtil = LogUtil__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    while (1) {
+        return ProductListing__new_1(l_searchRequest);
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            l_commonStrings = CommonStrings__s_getInstance_0();
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+            jm_put_4__hSSSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_str(jr_lit(jls_bf63752717c8b230)), jgetf_GET_INSTANCE(l_commonStrings), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return 0;
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_bf63752717c8b230 80 114 111 100 117 99 116 76 105 115 116 105 110 103 70 97 99 116 111 114 121
+! jcall CommonStrings__s_getInstance_0 0
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall ProductListingFactory__clinit 0
+! jcall ProductListingFactory__initFields 1
+! jcall ProductListingFactory__init_0 1
+! jcall ProductListing__new_1 1
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_FACTORYERROR 1
+! jcall jgetf_GET_INSTANCE 1
+! jcall jm_contains_1__hU 2
+! jcall jm_put_4__hSSSU 5
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_lit 1
+! jcall jr_str 1
+

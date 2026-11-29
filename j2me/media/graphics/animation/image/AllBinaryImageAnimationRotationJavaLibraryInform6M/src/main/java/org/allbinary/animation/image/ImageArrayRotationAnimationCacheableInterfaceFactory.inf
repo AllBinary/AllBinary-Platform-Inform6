@@ -1,0 +1,54 @@
+! jpackage org.allbinary.animation.image
+! jclass ImageArrayRotationAnimationCacheableInterfaceFactory extends Object implements CacheableInterfaceFactoryInterface
+Global ImageArrayRotationAnimationCacheableInterfaceFactory__sinit = 0;
+! jfn ImageArrayRotationAnimationCacheableInterfaceFactory__clinit 0
+[ ImageArrayRotationAnimationCacheableInterfaceFactory__clinit;
+    if ((ImageArrayRotationAnimationCacheableInterfaceFactory__sinit ~= 0)) {
+        return 0;
+    }
+    ImageArrayRotationAnimationCacheableInterfaceFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn ImageArrayRotationAnimationCacheableInterfaceFactory__initFields 1
+[ ImageArrayRotationAnimationCacheableInterfaceFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ImageArrayRotationAnimationCacheableInterfaceFactory__init_0 1
+[ ImageArrayRotationAnimationCacheableInterfaceFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return ImageArrayRotationAnimationCacheableInterfaceFactory__initFields(this);
+    return 0;
+];
+! jfn ImageArrayRotationAnimationCacheableInterfaceFactory__new_0 0
+[ ImageArrayRotationAnimationCacheableInterfaceFactory__new_0 this;
+    ImageArrayRotationAnimationCacheableInterfaceFactory__clinit();
+    this = jnew(jcid_ImageArrayRotationAnimationCacheableInterfaceFactory, jsize_ImageArrayRotationAnimationCacheableInterfaceFactory);
+    ImageArrayRotationAnimationCacheableInterfaceFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ImageArrayRotationAnimationCacheableInterfaceFactory__m_getInstance_1__pO 2
+[ ImageArrayRotationAnimationCacheableInterfaceFactory__m_getInstance_1__pO this p_key l_key;
+    l_key = p_key;
+    return ImageArrayRotationAnimationCacheable__new_2(l_key, AnimationBehavior__s_getInstance_0());
+    return 0;
+    return 0;
+];
+! jcall AnimationBehavior__s_getInstance_0 0
+! jcall ImageArrayRotationAnimationCacheableInterfaceFactory__clinit 0
+! jcall ImageArrayRotationAnimationCacheableInterfaceFactory__initFields 1
+! jcall ImageArrayRotationAnimationCacheableInterfaceFactory__init_0 1
+! jcall ImageArrayRotationAnimationCacheable__new_2 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

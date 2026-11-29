@@ -1,0 +1,53 @@
+! jpackage org.allbinary.game.input
+! jclass MotionLaptopGameInputMapping extends PCGameInputMapping
+Global MotionLaptopGameInputMapping__sinit = 0;
+! jfn MotionLaptopGameInputMapping__clinit 0
+[ MotionLaptopGameInputMapping__clinit;
+    if ((MotionLaptopGameInputMapping__sinit ~= 0)) {
+        return 0;
+    }
+    MotionLaptopGameInputMapping__sinit = 1;
+    PCGameInputMapping__clinit();
+    return 0;
+    return 0;
+];
+! jfn MotionLaptopGameInputMapping__initFields 1
+[ MotionLaptopGameInputMapping__initFields this;
+    return 0;
+    return 0;
+];
+! jfn MotionLaptopGameInputMapping__init_0 1
+[ MotionLaptopGameInputMapping__init_0 this;
+    PCGameInputMapping__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return MotionLaptopGameInputMapping__initFields(this);
+    return 0;
+];
+! jfn MotionLaptopGameInputMapping__new_0 0
+[ MotionLaptopGameInputMapping__new_0 this;
+    MotionLaptopGameInputMapping__clinit();
+    this = jnew(jcid_MotionLaptopGameInputMapping, jsize_MotionLaptopGameInputMapping);
+    MotionLaptopGameInputMapping__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn MotionLaptopGameInputMapping__m_getDefault_0 1
+[ MotionLaptopGameInputMapping__m_getDefault_0 this;
+    return jm_getInputMapping_0(MotionLaptopDefaultGameInputMapping__new_0());
+    return 0;
+    return 0;
+];
+! jcall MotionLaptopDefaultGameInputMapping__new_0 0
+! jcall MotionLaptopGameInputMapping__clinit 0
+! jcall MotionLaptopGameInputMapping__initFields 1
+! jcall MotionLaptopGameInputMapping__init_0 1
+! jcall PCGameInputMapping__clinit 0
+! jcall PCGameInputMapping__init_0 1
+! jcall jm_getInputMapping_0 1
+! jcall jnew 2
+

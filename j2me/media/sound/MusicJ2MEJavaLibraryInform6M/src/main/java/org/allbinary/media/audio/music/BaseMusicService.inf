@@ -1,0 +1,45 @@
+! jpackage org.allbinary.media.audio.music
+! jclass BaseMusicService extends Object
+Global BaseMusicService__sinit = 0;
+! jfn BaseMusicService__clinit 0
+[ BaseMusicService__clinit;
+    if ((BaseMusicService__sinit ~= 0)) {
+        return 0;
+    }
+    BaseMusicService__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn BaseMusicService__initFields 1
+[ BaseMusicService__initFields this;
+    return 0;
+    return 0;
+];
+! jfn BaseMusicService__init_0 1
+[ BaseMusicService__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return BaseMusicService__initFields(this);
+    return 0;
+];
+! jfn BaseMusicService__new_0 0
+[ BaseMusicService__new_0 this;
+    BaseMusicService__clinit();
+    this = jnew(jcid_BaseMusicService, jsize_BaseMusicService);
+    BaseMusicService__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall BaseMusicService__clinit 0
+! jcall BaseMusicService__initFields 1
+! jcall BaseMusicService__init_0 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

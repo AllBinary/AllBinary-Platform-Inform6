@@ -1,0 +1,73 @@
+! jpackage org.allbinary.media.audio
+! jclass GameYouLoseSound extends CompositeSound
+Global GameYouLoseSound__sinit = 0;
+Global GameYouLoseSound__sv_soundInterface = 0;
+! jfn GameYouLoseSound__sget_soundInterface 0
+[ GameYouLoseSound__sget_soundInterface;
+    GameYouLoseSound__clinit();
+    return GameYouLoseSound__sv_soundInterface;
+    return 0;
+];
+! jfn GameYouLoseSound__sset_soundInterface 1
+[ GameYouLoseSound__sset_soundInterface v;
+    GameYouLoseSound__clinit();
+    GameYouLoseSound__sv_soundInterface = v;
+    return v;
+    return 0;
+];
+! jfn GameYouLoseSound__clinit 0
+[ GameYouLoseSound__clinit;
+    if ((GameYouLoseSound__sinit ~= 0)) {
+        return 0;
+    }
+    GameYouLoseSound__sinit = 1;
+    CompositeSound__clinit();
+    GameYouLoseSound__sv_soundInterface = GameYouLoseSound__new_0();
+    return 0;
+    return 0;
+];
+! jfn GameYouLoseSound__initFields 1
+[ GameYouLoseSound__initFields this;
+    return 0;
+    return 0;
+];
+! jfn GameYouLoseSound__init_0 1
+[ GameYouLoseSound__init_0 this;
+    CompositeSound__init_1(this, jr_str(jr_lit(jls_e3170df31ee9f8fb)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GameYouLoseSound__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn GameYouLoseSound__new_0 0
+[ GameYouLoseSound__new_0 this;
+    GameYouLoseSound__clinit();
+    this = jnew(jcid_GameYouLoseSound, jsize_GameYouLoseSound);
+    GameYouLoseSound__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn GameYouLoseSound__s_getInstance_0 0
+[ GameYouLoseSound__s_getInstance_0;
+    GameYouLoseSound__clinit();
+    return GameYouLoseSound__sget_soundInterface();
+    return 0;
+    return 0;
+];
+! jstr jls_e3170df31ee9f8fb 114 101 115 111 117 114 99 101 58 47 119 97 118 47 121 111 117 108 111 115 101 46 119 97 118
+! jcall CompositeSound__clinit 0
+! jcall CompositeSound__init_1 2
+! jcall GameYouLoseSound__clinit 0
+! jcall GameYouLoseSound__initFields 1
+! jcall GameYouLoseSound__init_0 1
+! jcall GameYouLoseSound__new_0 0
+! jcall GameYouLoseSound__sget_soundInterface 0
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

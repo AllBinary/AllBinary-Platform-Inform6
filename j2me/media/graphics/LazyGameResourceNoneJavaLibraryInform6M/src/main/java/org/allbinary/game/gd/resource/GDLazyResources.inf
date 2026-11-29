@@ -1,0 +1,86 @@
+! jpackage org.allbinary.game.gd.resource
+! jclass GDLazyResources extends Object
+! jfield GDLazyResources imageResourceWidthArray imageResourceHeightArray requiredResourcesBeforeLoadingArray
+Global GDLazyResources__sinit = 0;
+Global GDLazyResources__sv_instance = 0;
+! jfn GDLazyResources__sget_instance 0
+[ GDLazyResources__sget_instance;
+    GDLazyResources__clinit();
+    return GDLazyResources__sv_instance;
+    return 0;
+];
+! jfn GDLazyResources__sset_instance 1
+[ GDLazyResources__sset_instance v;
+    GDLazyResources__clinit();
+    GDLazyResources__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn GDLazyResources__clinit 0
+[ GDLazyResources__clinit;
+    if ((GDLazyResources__sinit ~= 0)) {
+        return 0;
+    }
+    GDLazyResources__sinit = 1;
+    Object__clinit();
+    GDLazyResources__sv_instance = GDLazyResources__new_0();
+    return 0;
+    return 0;
+];
+! jfn GDLazyResources__initFields 1
+[ GDLazyResources__initFields this;
+    GDLazyResources__uset_imageResourceWidthArray(this, jr_newArray(0));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GDLazyResources__uset_imageResourceHeightArray(this, jr_newArray(0));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GDLazyResources__uset_requiredResourcesBeforeLoadingArray(this, jr_newArray(0));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GDLazyResources__init_0 1
+[ GDLazyResources__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return GDLazyResources__initFields(this);
+    return 0;
+];
+! jfn GDLazyResources__new_0 0
+[ GDLazyResources__new_0 this;
+    GDLazyResources__clinit();
+    this = jnew(jcid_GDLazyResources, jsize_GDLazyResources);
+    GDLazyResources__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn GDLazyResources__s_getInstance_0 0
+[ GDLazyResources__s_getInstance_0;
+    GDLazyResources__clinit();
+    return GDLazyResources__sget_instance();
+    return 0;
+    return 0;
+];
+! jcall GDLazyResources__clinit 0
+! jcall GDLazyResources__initFields 1
+! jcall GDLazyResources__init_0 1
+! jcall GDLazyResources__new_0 0
+! jcall GDLazyResources__sget_instance 0
+! jcall GDLazyResources__uset_imageResourceHeightArray 2
+! jcall GDLazyResources__uset_imageResourceWidthArray 2
+! jcall GDLazyResources__uset_requiredResourcesBeforeLoadingArray 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+! jcall jr_newArray 1
+

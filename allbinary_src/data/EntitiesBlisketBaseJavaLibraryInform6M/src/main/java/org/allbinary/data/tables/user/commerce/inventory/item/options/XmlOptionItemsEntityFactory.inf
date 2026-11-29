@@ -1,0 +1,115 @@
+! jpackage org.allbinary.data.tables.user.commerce.inventory.item.options
+! jclass XmlOptionItemsEntityFactory extends Object
+! jfield XmlOptionItemsEntityFactory logUtil
+Global XmlOptionItemsEntityFactory__sinit = 0;
+Global XmlOptionItemsEntityFactory__sv_instance = 0;
+! jfn XmlOptionItemsEntityFactory__sget_instance 0
+[ XmlOptionItemsEntityFactory__sget_instance;
+    XmlOptionItemsEntityFactory__clinit();
+    return XmlOptionItemsEntityFactory__sv_instance;
+    return 0;
+];
+! jfn XmlOptionItemsEntityFactory__sset_instance 1
+[ XmlOptionItemsEntityFactory__sset_instance v;
+    XmlOptionItemsEntityFactory__clinit();
+    XmlOptionItemsEntityFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn XmlOptionItemsEntityFactory__clinit 0
+[ XmlOptionItemsEntityFactory__clinit;
+    if ((XmlOptionItemsEntityFactory__sinit ~= 0)) {
+        return 0;
+    }
+    XmlOptionItemsEntityFactory__sinit = 1;
+    Object__clinit();
+    XmlOptionItemsEntityFactory__sv_instance = XmlOptionItemsEntityFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn XmlOptionItemsEntityFactory__initFields 1
+[ XmlOptionItemsEntityFactory__initFields this;
+    XmlOptionItemsEntityFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn XmlOptionItemsEntityFactory__s_getInstance_0 0
+[ XmlOptionItemsEntityFactory__s_getInstance_0;
+    XmlOptionItemsEntityFactory__clinit();
+    return XmlOptionItemsEntityFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn XmlOptionItemsEntityFactory__init_0 1
+[ XmlOptionItemsEntityFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    XmlOptionItemsEntityFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn XmlOptionItemsEntityFactory__new_0 0
+[ XmlOptionItemsEntityFactory__new_0 this;
+    XmlOptionItemsEntityFactory__clinit();
+    this = jnew(jcid_XmlOptionItemsEntityFactory, jsize_XmlOptionItemsEntityFactory);
+    XmlOptionItemsEntityFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn XmlOptionItemsEntityFactory__m_getXmlOptionItemsEntityInstance_0 1
+[ XmlOptionItemsEntityFactory__m_getXmlOptionItemsEntityInstance_0 this l_e l_commonStrings;
+    while (1) {
+        return XmlOptionItemsEntity__new_0();
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        l_commonStrings = CommonStrings__s_getInstance_0();
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(XmlOptionItemsEntityFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return 0;
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall CommonStrings__s_getInstance_0 0
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall XmlOptionItemsEntityFactory__clinit 0
+! jcall XmlOptionItemsEntityFactory__initFields 1
+! jcall XmlOptionItemsEntityFactory__init_0 1
+! jcall XmlOptionItemsEntityFactory__new_0 0
+! jcall XmlOptionItemsEntityFactory__sget_instance 0
+! jcall XmlOptionItemsEntityFactory__uget_logUtil 1
+! jcall XmlOptionItemsEntityFactory__uset_logUtil 2
+! jcall XmlOptionItemsEntity__new_0 0
+! jcall jgetf_ENTITYFACTORYERROR 1
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_GET_INSTANCE 1
+! jcall jm_contains_1__hU 2
+! jcall jm_put_4__hSOSU 5
+! jcall jnew 2
+! jcall jr_catch 1
+

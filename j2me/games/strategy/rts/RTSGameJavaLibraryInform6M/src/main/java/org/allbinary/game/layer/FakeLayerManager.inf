@@ -1,0 +1,90 @@
+! jpackage org.allbinary.game.layer
+! jclass FakeLayerManager extends AllBinaryGameLayerManager implements GeographicMapCompositeInterface
+! jfield FakeLayerManager geographicMapInterfaceArray cachedGeographicMapCellTypes
+Global FakeLayerManager__sinit = 0;
+! jfn FakeLayerManager__clinit 0
+[ FakeLayerManager__clinit;
+    if ((FakeLayerManager__sinit ~= 0)) {
+        return 0;
+    }
+    FakeLayerManager__sinit = 1;
+    AllBinaryGameLayerManager__clinit();
+    return 0;
+    return 0;
+];
+! jfn FakeLayerManager__initFields 1
+[ FakeLayerManager__initFields this;
+    FakeLayerManager__uset_geographicMapInterfaceArray(this, BasicGeographicMap__sget_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    FakeLayerManager__uset_cachedGeographicMapCellTypes(this, GeographicMapCellType__sget_NULL_GEOGRAPHIC_MAP_CELL_TYPE_ARRAY());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn FakeLayerManager__init_1 2
+[ FakeLayerManager__init_1 this p_gameInfo l_gameInfo;
+    l_gameInfo = p_gameInfo;
+    AllBinaryGameLayerManager__init_3(this, jgetf_BLACK(BasicColorFactory__s_getInstance_0()), jgetf_WHITE(BasicColorFactory__s_getInstance_0()), l_gameInfo);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    FakeLayerManager__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn FakeLayerManager__new_1 1
+[ FakeLayerManager__new_1 p_gameInfo this;
+    FakeLayerManager__clinit();
+    this = jnew(jcid_FakeLayerManager, jsize_FakeLayerManager);
+    FakeLayerManager__init_1(this, p_gameInfo);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn FakeLayerManager__m_getGeographicMapInterface_0 1
+[ FakeLayerManager__m_getGeographicMapInterface_0 this;
+    return FakeLayerManager__uget_geographicMapInterfaceArray(this);
+    return 0;
+    return 0;
+];
+! jfn FakeLayerManager__m_setGeographicMapInterface_1__pA 2
+[ FakeLayerManager__m_setGeographicMapInterface_1__pA this p_geographicMapInterfaceArray l_geographicMapInterfaceArray;
+    l_geographicMapInterfaceArray = p_geographicMapInterfaceArray;
+    FakeLayerManager__uset_geographicMapInterfaceArray(this, l_geographicMapInterfaceArray);
+    FakeLayerManager__uset_cachedGeographicMapCellTypes(this, jr_newArray(jr_alen(FakeLayerManager__uget_geographicMapInterfaceArray(this))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn FakeLayerManager__m_geographicMapCellTypeArray_0 1
+[ FakeLayerManager__m_geographicMapCellTypeArray_0 this;
+    return FakeLayerManager__uget_cachedGeographicMapCellTypes(this);
+    return 0;
+    return 0;
+];
+! jcall AllBinaryGameLayerManager__clinit 0
+! jcall AllBinaryGameLayerManager__init_3 4
+! jcall BasicColorFactory__s_getInstance_0 0
+! jcall BasicGeographicMap__sget_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY 0
+! jcall FakeLayerManager__clinit 0
+! jcall FakeLayerManager__initFields 1
+! jcall FakeLayerManager__init_1 2
+! jcall FakeLayerManager__uget_cachedGeographicMapCellTypes 1
+! jcall FakeLayerManager__uget_geographicMapInterfaceArray 1
+! jcall FakeLayerManager__uset_cachedGeographicMapCellTypes 2
+! jcall FakeLayerManager__uset_geographicMapInterfaceArray 2
+! jcall GeographicMapCellType__sget_NULL_GEOGRAPHIC_MAP_CELL_TYPE_ARRAY 0
+! jcall jgetf_BLACK 1
+! jcall jgetf_WHITE 1
+! jcall jnew 2
+! jcall jr_alen 1
+! jcall jr_newArray 1
+

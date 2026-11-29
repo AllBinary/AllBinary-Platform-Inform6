@@ -1,0 +1,58 @@
+! jpackage workflows.template.data
+! jclass BasicStoreWorkFlow extends BasicWorkFlow implements StoreWorkFlowInterface
+Global BasicStoreWorkFlow__sinit = 0;
+! jfn BasicStoreWorkFlow__clinit 0
+[ BasicStoreWorkFlow__clinit;
+    if ((BasicStoreWorkFlow__sinit ~= 0)) {
+        return 0;
+    }
+    BasicStoreWorkFlow__sinit = 1;
+    BasicWorkFlow__clinit();
+    return 0;
+    return 0;
+];
+! jfn BasicStoreWorkFlow__initFields 1
+[ BasicStoreWorkFlow__initFields this;
+    return 0;
+    return 0;
+];
+! jfn BasicStoreWorkFlow__init_2 3
+[ BasicStoreWorkFlow__init_2 this p_propertiesHashMap p_pageContext l_propertiesHashMap l_pageContext;
+    l_propertiesHashMap = p_propertiesHashMap;
+    l_pageContext = p_pageContext;
+    BasicWorkFlow__init_2(this, l_propertiesHashMap, l_pageContext);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicStoreWorkFlow__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn BasicStoreWorkFlow__new_2 2
+[ BasicStoreWorkFlow__new_2 p_propertiesHashMap p_pageContext this;
+    BasicStoreWorkFlow__clinit();
+    this = jnew(jcid_BasicStoreWorkFlow, jsize_BasicStoreWorkFlow);
+    BasicStoreWorkFlow__init_2(this, p_propertiesHashMap, p_pageContext);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn BasicStoreWorkFlow__m_getStoreName_0 1
+[ BasicStoreWorkFlow__m_getStoreName_0 this;
+    return jm_get_1__hS(jm_getPropertiesHashMap_0(this), jgetf_NAME(StoreFrontData__s_getInstance_0()));
+    return 0;
+    return 0;
+];
+! jcall BasicStoreWorkFlow__clinit 0
+! jcall BasicStoreWorkFlow__initFields 1
+! jcall BasicStoreWorkFlow__init_2 3
+! jcall BasicWorkFlow__clinit 0
+! jcall BasicWorkFlow__init_2 3
+! jcall StoreFrontData__s_getInstance_0 0
+! jcall jgetf_NAME 1
+! jcall jm_getPropertiesHashMap_0 1
+! jcall jm_get_1__hS 2
+! jcall jnew 2
+

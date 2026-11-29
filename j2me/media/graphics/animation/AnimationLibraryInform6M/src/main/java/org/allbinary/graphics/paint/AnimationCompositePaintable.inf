@@ -1,0 +1,73 @@
+! jpackage org.allbinary.graphics.paint
+! jclass AnimationCompositePaintable extends InitUpdatePaintable
+! jfield AnimationCompositePaintable animationInterface
+Global AnimationCompositePaintable__sinit = 0;
+! jfn AnimationCompositePaintable__clinit 0
+[ AnimationCompositePaintable__clinit;
+    if ((AnimationCompositePaintable__sinit ~= 0)) {
+        return 0;
+    }
+    AnimationCompositePaintable__sinit = 1;
+    InitUpdatePaintable__clinit();
+    return 0;
+    return 0;
+];
+! jfn AnimationCompositePaintable__initFields 1
+[ AnimationCompositePaintable__initFields this;
+    return 0;
+    return 0;
+];
+! jfn AnimationCompositePaintable__init_1 2
+[ AnimationCompositePaintable__init_1 this p_animationInterface l_animationInterface;
+    l_animationInterface = p_animationInterface;
+    InitUpdatePaintable__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AnimationCompositePaintable__initFields(this);
+    AnimationCompositePaintable__uset_animationInterface(this, l_animationInterface);
+    return 0;
+    return 0;
+];
+! jfn AnimationCompositePaintable__new_1 1
+[ AnimationCompositePaintable__new_1 p_animationInterface this;
+    AnimationCompositePaintable__clinit();
+    this = jnew(jcid_AnimationCompositePaintable, jsize_AnimationCompositePaintable);
+    AnimationCompositePaintable__init_1(this, p_animationInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AnimationCompositePaintable__m_paint_1__pO 2
+[ AnimationCompositePaintable__m_paint_1__pO this p_graphics l_graphics;
+    l_graphics = p_graphics;
+    jm_paintXY_3__hOII(AnimationCompositePaintable__uget_animationInterface(this), l_graphics, 0, 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AnimationCompositePaintable__m_paintThreed_1__pO 2
+[ AnimationCompositePaintable__m_paintThreed_1__pO this p_graphics l_graphics;
+    l_graphics = p_graphics;
+    jm_paintThreedXYZ_4__hOIII(AnimationCompositePaintable__uget_animationInterface(this), l_graphics, 0, 0, 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall AnimationCompositePaintable__clinit 0
+! jcall AnimationCompositePaintable__initFields 1
+! jcall AnimationCompositePaintable__init_1 2
+! jcall AnimationCompositePaintable__uget_animationInterface 1
+! jcall AnimationCompositePaintable__uset_animationInterface 2
+! jcall InitUpdatePaintable__clinit 0
+! jcall InitUpdatePaintable__init_0 1
+! jcall jm_paintThreedXYZ_4__hOIII 5
+! jcall jm_paintXY_3__hOII 4
+! jcall jnew 2
+

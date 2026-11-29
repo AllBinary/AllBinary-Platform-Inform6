@@ -1,0 +1,86 @@
+! jpackage org.allbinary.canvas
+! jclass GameStatisticsFactory extends BaseGameStatistics
+Global GameStatisticsFactory__sinit = 0;
+Global GameStatisticsFactory__sv_instance = 0;
+! jfn GameStatisticsFactory__sget_instance 0
+[ GameStatisticsFactory__sget_instance;
+    GameStatisticsFactory__clinit();
+    return GameStatisticsFactory__sv_instance;
+    return 0;
+];
+! jfn GameStatisticsFactory__sset_instance 1
+[ GameStatisticsFactory__sset_instance v;
+    GameStatisticsFactory__clinit();
+    GameStatisticsFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn GameStatisticsFactory__clinit 0
+[ GameStatisticsFactory__clinit;
+    if ((GameStatisticsFactory__sinit ~= 0)) {
+        return 0;
+    }
+    GameStatisticsFactory__sinit = 1;
+    BaseGameStatistics__clinit();
+    GameStatisticsFactory__sv_instance = GameStatisticsFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn GameStatisticsFactory__initFields 1
+[ GameStatisticsFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn GameStatisticsFactory__init_0 1
+[ GameStatisticsFactory__init_0 this;
+    BaseGameStatistics__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return GameStatisticsFactory__initFields(this);
+    return 0;
+];
+! jfn GameStatisticsFactory__new_0 0
+[ GameStatisticsFactory__new_0 this;
+    GameStatisticsFactory__clinit();
+    this = jnew(jcid_GameStatisticsFactory, jsize_GameStatisticsFactory);
+    GameStatisticsFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn GameStatisticsFactory__s_getInstance_0 0
+[ GameStatisticsFactory__s_getInstance_0;
+    GameStatisticsFactory__clinit();
+    return GameStatisticsFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn GameStatisticsFactory__m_add_1__pS 2
+[ GameStatisticsFactory__m_add_1__pS this p_string l_string;
+    l_string = p_string;
+    return 0;
+    return 0;
+];
+! jfn GameStatisticsFactory__m_toString_0 1
+[ GameStatisticsFactory__m_toString_0 this;
+    jthrow(RuntimeException__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall BaseGameStatistics__clinit 0
+! jcall BaseGameStatistics__init_0 1
+! jcall GameStatisticsFactory__clinit 0
+! jcall GameStatisticsFactory__initFields 1
+! jcall GameStatisticsFactory__init_0 1
+! jcall GameStatisticsFactory__new_0 0
+! jcall GameStatisticsFactory__sget_instance 0
+! jcall RuntimeException__new_0 0
+! jcall jnew 2
+! jcall jthrow 1
+

@@ -1,0 +1,118 @@
+! jpackage views.generic.address.billing
+! jclass DeleteValidationView extends BillingAddressView implements ValidationComponentInterface
+! jfield DeleteValidationView value
+Global DeleteValidationView__sinit = 0;
+! jfn DeleteValidationView__clinit 0
+[ DeleteValidationView__clinit;
+    if ((DeleteValidationView__sinit ~= 0)) {
+        return 0;
+    }
+    DeleteValidationView__sinit = 1;
+    BillingAddressView__clinit();
+    return 0;
+    return 0;
+];
+! jfn DeleteValidationView__initFields 1
+[ DeleteValidationView__initFields this;
+    return 0;
+    return 0;
+];
+! jfn DeleteValidationView__init_1 2
+[ DeleteValidationView__init_1 this p_transformInfoInterface l_transformInfoInterface l_httpTransformInfoInterface;
+    l_transformInfoInterface = p_transformInfoInterface;
+    BillingAddressView__init_1(this, l_transformInfoInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    DeleteValidationView__initFields(this);
+    l_httpTransformInfoInterface = jm_getTransformInfoInterface_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    DeleteValidationView__uset_value(this, jm_getParameter_1__hS(jm_getRequest_0(jm_getPageContext_0(l_httpTransformInfoInterface)), StreetAddressData__sget_ID()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn DeleteValidationView__new_1 1
+[ DeleteValidationView__new_1 p_transformInfoInterface this;
+    DeleteValidationView__clinit();
+    this = jnew(jcid_DeleteValidationView, jsize_DeleteValidationView);
+    DeleteValidationView__init_1(this, p_transformInfoInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn DeleteValidationView__m_isValid_0 1
+[ DeleteValidationView__m_isValid_0 this l_billingAddressesEntity;
+    if ((jm_getUserName_0(jm_getWeblisketSession_0(this)) ~= 0)) {
+        return 0;
+    }
+    l_billingAddressesEntity = BillingAddressesEntity__new_1(jm_getUserName_0(jm_getWeblisketSession_0(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    DeleteValidationView__uset_streetAddress(this, jm_get_1__hO(l_billingAddressesEntity, Integer__new_1(DeleteValidationView__uget_value(this))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((DeleteValidationView__uget_streetAddress(this) == 0)) {
+        return 0;
+    }
+    return jm_isValid_0(DeleteValidationView__uget_streetAddress(this));
+    return 0;
+    return 0;
+];
+! jfn DeleteValidationView__m_validationInfo_0 1
+[ DeleteValidationView__m_validationInfo_0 this;
+    return jm_validationInfo_0(DeleteValidationView__uget_streetAddress(this));
+    return 0;
+    return 0;
+];
+! jfn DeleteValidationView__m_toValidationInfoDoc_0 1
+[ DeleteValidationView__m_toValidationInfoDoc_0 this;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn DeleteValidationView__m_toValidationInfoNode_1__pO 2
+[ DeleteValidationView__m_toValidationInfoNode_1__pO this p_document l_document;
+    l_document = p_document;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn DeleteValidationView__m_getTransformInfoInterface_0 1
+[ DeleteValidationView__m_getTransformInfoInterface_0 this;
+    return BillingAddressView__m_getTransformInfoInterface_0(this);
+    return 0;
+    return 0;
+];
+! jcall BillingAddressView__clinit 0
+! jcall BillingAddressView__init_1 2
+! jcall BillingAddressView__m_getTransformInfoInterface_0 1
+! jcall BillingAddressesEntity__new_1 1
+! jcall DeleteValidationView__clinit 0
+! jcall DeleteValidationView__initFields 1
+! jcall DeleteValidationView__init_1 2
+! jcall DeleteValidationView__uget_streetAddress 1
+! jcall DeleteValidationView__uget_value 1
+! jcall DeleteValidationView__uset_streetAddress 2
+! jcall DeleteValidationView__uset_value 2
+! jcall Integer__new_1 1
+! jcall StreetAddressData__sget_ID 0
+! jcall jm_getPageContext_0 1
+! jcall jm_getParameter_1__hS 2
+! jcall jm_getRequest_0 1
+! jcall jm_getTransformInfoInterface_0 1
+! jcall jm_getUserName_0 1
+! jcall jm_getWeblisketSession_0 1
+! jcall jm_get_1__hO 2
+! jcall jm_isValid_0 1
+! jcall jm_validationInfo_0 1
+! jcall jnew 2
+

@@ -1,0 +1,64 @@
+! jpackage org.allbinary.business.user.commerce.money.payment.gateway.modules.processor.echo.response
+! jclass EchoResponseTypeOneData extends Object
+Global EchoResponseTypeOneData__sinit = 0;
+Global EchoResponseTypeOneData__sv_NAME = 0;
+! jfn EchoResponseTypeOneData__sget_NAME 0
+[ EchoResponseTypeOneData__sget_NAME;
+    EchoResponseTypeOneData__clinit();
+    return EchoResponseTypeOneData__sv_NAME;
+    return 0;
+];
+! jfn EchoResponseTypeOneData__sset_NAME 1
+[ EchoResponseTypeOneData__sset_NAME v;
+    EchoResponseTypeOneData__clinit();
+    EchoResponseTypeOneData__sv_NAME = v;
+    return v;
+    return 0;
+];
+! jfn EchoResponseTypeOneData__clinit 0
+[ EchoResponseTypeOneData__clinit;
+    if ((EchoResponseTypeOneData__sinit ~= 0)) {
+        return 0;
+    }
+    EchoResponseTypeOneData__sinit = 1;
+    Object__clinit();
+    EchoResponseTypeOneData__sv_NAME = jr_str(jr_lit(jls_1fbe69d232b73c97));
+    return 0;
+    return 0;
+];
+! jfn EchoResponseTypeOneData__initFields 1
+[ EchoResponseTypeOneData__initFields this;
+    return 0;
+    return 0;
+];
+! jfn EchoResponseTypeOneData__init_0 1
+[ EchoResponseTypeOneData__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    EchoResponseTypeOneData__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn EchoResponseTypeOneData__new_0 0
+[ EchoResponseTypeOneData__new_0 this;
+    EchoResponseTypeOneData__clinit();
+    this = jnew(jcid_EchoResponseTypeOneData, jsize_EchoResponseTypeOneData);
+    EchoResponseTypeOneData__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jstr jls_1fbe69d232b73c97 69 67 72 79 84 89 80 69 49
+! jcall EchoResponseTypeOneData__clinit 0
+! jcall EchoResponseTypeOneData__initFields 1
+! jcall EchoResponseTypeOneData__init_0 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

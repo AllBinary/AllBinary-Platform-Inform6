@@ -1,0 +1,68 @@
+! jpackage org.allbinary.input.automation.configuration
+! jclass InputAutomationConfigurationModuleChangeEvent extends Object
+! jfield InputAutomationConfigurationModuleChangeEvent inputAutomationModuleConfiguration
+Global InputAutomationConfigurationModuleChangeEvent__sinit = 0;
+! jfn InputAutomationConfigurationModuleChangeEvent__clinit 0
+[ InputAutomationConfigurationModuleChangeEvent__clinit;
+    if ((InputAutomationConfigurationModuleChangeEvent__sinit ~= 0)) {
+        return 0;
+    }
+    InputAutomationConfigurationModuleChangeEvent__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn InputAutomationConfigurationModuleChangeEvent__initFields 1
+[ InputAutomationConfigurationModuleChangeEvent__initFields this;
+    return 0;
+    return 0;
+];
+! jfn InputAutomationConfigurationModuleChangeEvent__init_1 2
+[ InputAutomationConfigurationModuleChangeEvent__init_1 this p_inputAutomationModuleConfiguration l_inputAutomationModuleConfiguration;
+    l_inputAutomationModuleConfiguration = p_inputAutomationModuleConfiguration;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InputAutomationConfigurationModuleChangeEvent__initFields(this);
+    jm_setInputAutomationModuleConfiguration_1__hO(this, l_inputAutomationModuleConfiguration);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn InputAutomationConfigurationModuleChangeEvent__new_1 1
+[ InputAutomationConfigurationModuleChangeEvent__new_1 p_inputAutomationModuleConfiguration this;
+    InputAutomationConfigurationModuleChangeEvent__clinit();
+    this = jnew(jcid_InputAutomationConfigurationModuleChangeEvent, jsize_InputAutomationConfigurationModuleChangeEvent);
+    InputAutomationConfigurationModuleChangeEvent__init_1(this, p_inputAutomationModuleConfiguration);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn InputAutomationConfigurationModuleChangeEvent__m_getInputAutomationModuleConfiguration_0 1
+[ InputAutomationConfigurationModuleChangeEvent__m_getInputAutomationModuleConfiguration_0 this;
+    return InputAutomationConfigurationModuleChangeEvent__uget_inputAutomationModuleConfiguration(this);
+    return 0;
+    return 0;
+];
+! jfn InputAutomationConfigurationModuleChangeEvent__m_setInputAutomationModuleConfiguration_1__pO 2
+[ InputAutomationConfigurationModuleChangeEvent__m_setInputAutomationModuleConfiguration_1__pO this p_inputAutomationModuleConfiguration l_inputAutomationModuleConfiguration;
+    l_inputAutomationModuleConfiguration = p_inputAutomationModuleConfiguration;
+    InputAutomationConfigurationModuleChangeEvent__uset_inputAutomationModuleConfiguration(this, l_inputAutomationModuleConfiguration);
+    return 0;
+    return 0;
+];
+! jcall InputAutomationConfigurationModuleChangeEvent__clinit 0
+! jcall InputAutomationConfigurationModuleChangeEvent__initFields 1
+! jcall InputAutomationConfigurationModuleChangeEvent__init_1 2
+! jcall InputAutomationConfigurationModuleChangeEvent__uget_inputAutomationModuleConfiguration 1
+! jcall InputAutomationConfigurationModuleChangeEvent__uset_inputAutomationModuleConfiguration 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jm_setInputAutomationModuleConfiguration_1__hO 2
+! jcall jnew 2
+

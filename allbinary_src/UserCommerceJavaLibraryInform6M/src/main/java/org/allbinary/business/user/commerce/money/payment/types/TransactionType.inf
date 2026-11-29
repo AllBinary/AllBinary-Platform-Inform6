@@ -1,0 +1,71 @@
+! jpackage org.allbinary.business.user.commerce.money.payment.types
+! jclass TransactionType extends Object
+! jfield TransactionType name
+Global TransactionType__sinit = 0;
+! jfn TransactionType__clinit 0
+[ TransactionType__clinit;
+    if ((TransactionType__sinit ~= 0)) {
+        return 0;
+    }
+    TransactionType__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn TransactionType__initFields 1
+[ TransactionType__initFields this;
+    return 0;
+    return 0;
+];
+! jfn TransactionType__init_1 2
+[ TransactionType__init_1 this p_name l_name;
+    l_name = p_name;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TransactionType__initFields(this);
+    TransactionType__uset_name(this, l_name);
+    return 0;
+    return 0;
+];
+! jfn TransactionType__new_1 1
+[ TransactionType__new_1 p_name this;
+    TransactionType__clinit();
+    this = jnew(jcid_TransactionType, jsize_TransactionType);
+    TransactionType__init_1(this, p_name);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn TransactionType__m_isEqual_1__pO 2
+[ TransactionType__m_isEqual_1__pO this p_transactionType l_transactionType;
+    l_transactionType = p_transactionType;
+    if ((jm_compareTo_1__hS(jm_toString_0(this), jm_toString_0(l_transactionType)) == 0)) {
+        return 1;
+    }
+    else {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TransactionType__m_toString_0 1
+[ TransactionType__m_toString_0 this;
+    return TransactionType__uget_name(this);
+    return 0;
+    return 0;
+];
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall TransactionType__clinit 0
+! jcall TransactionType__initFields 1
+! jcall TransactionType__init_1 2
+! jcall TransactionType__uget_name 1
+! jcall TransactionType__uset_name 2
+! jcall jm_compareTo_1__hS 2
+! jcall jm_toString_0 1
+! jcall jnew 2
+

@@ -1,0 +1,350 @@
+! jpackage org.allbinary.logic.system.hardware.windows
+! jclass WindowsHardware extends Object implements HardwareInterface
+! jfield WindowsHardware componentInterfaceVector videoInterfaceVector hardDriveControllerInterfaceVector cpuInterfaceVector usbInterfaceVector ethernetInterfaceVector multimediaInterfaceVector fireWireInterfaceVector bridgeInterfaceVector hardDriveInterfaceVector macInterfaceVector monitorInterfaceVector NAME MINHARDWARE componentFactory
+Global WindowsHardware__sinit = 0;
+! jfn WindowsHardware__clinit 0
+[ WindowsHardware__clinit;
+    if ((WindowsHardware__sinit ~= 0)) {
+        return 0;
+    }
+    WindowsHardware__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn WindowsHardware__initFields 1
+[ WindowsHardware__initFields this;
+    WindowsHardware__uset_NAME(this, jr_str(jr_lit(jls_f571ffa4c58d0d70)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    WindowsHardware__uset_MINHARDWARE(this, 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    WindowsHardware__uset_componentFactory(this, ComponentFactory__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn WindowsHardware__init_0 1
+[ WindowsHardware__init_0 this l_e;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    WindowsHardware__initFields(this);
+    while (1) {
+        WindowsHardware__uset_componentInterfaceVector(this, BasicArrayListD__new_0());
+        if ((jexc ~= 0)) {
+            break;
+        }
+        WindowsHardware__uset_videoInterfaceVector(this, BasicArrayListD__new_0());
+        if ((jexc ~= 0)) {
+            break;
+        }
+        WindowsHardware__uset_hardDriveControllerInterfaceVector(this, BasicArrayListD__new_0());
+        if ((jexc ~= 0)) {
+            break;
+        }
+        WindowsHardware__uset_cpuInterfaceVector(this, BasicArrayListD__new_0());
+        if ((jexc ~= 0)) {
+            break;
+        }
+        WindowsHardware__uset_usbInterfaceVector(this, BasicArrayListD__new_0());
+        if ((jexc ~= 0)) {
+            break;
+        }
+        WindowsHardware__uset_ethernetInterfaceVector(this, BasicArrayListD__new_0());
+        if ((jexc ~= 0)) {
+            break;
+        }
+        WindowsHardware__uset_multimediaInterfaceVector(this, BasicArrayListD__new_0());
+        if ((jexc ~= 0)) {
+            break;
+        }
+        WindowsHardware__uset_fireWireInterfaceVector(this, BasicArrayListD__new_0());
+        if ((jexc ~= 0)) {
+            break;
+        }
+        WindowsHardware__uset_bridgeInterfaceVector(this, BasicArrayListD__new_0());
+        if ((jexc ~= 0)) {
+            break;
+        }
+        WindowsHardware__uset_hardDriveInterfaceVector(this, BasicArrayListD__new_0());
+        if ((jexc ~= 0)) {
+            break;
+        }
+        WindowsHardware__uset_macInterfaceVector(this, BasicArrayListD__new_0());
+        if ((jexc ~= 0)) {
+            break;
+        }
+        WindowsHardware__uset_monitorInterfaceVector(this, BasicArrayListD__new_0());
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if ((jm_size_0(WindowsHardware__uget_componentInterfaceVector(this)) < WindowsHardware__uget_MINHARDWARE(this))) {
+            jthrow(Exception__new_1(jr_str(jr_lit(jls_d0d2c83b9322c3e5))));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        jthrow(l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn WindowsHardware__new_0 0
+[ WindowsHardware__new_0 this;
+    WindowsHardware__clinit();
+    this = jnew(jcid_WindowsHardware, jsize_WindowsHardware);
+    WindowsHardware__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn WindowsHardware__m_getComponentType_1__pS 2
+[ WindowsHardware__m_getComponentType_1__pS this p_component l_component;
+    l_component = p_component;
+    if ((jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_ETHERNET(WindowsHardware__uget_componentFactory(this)))) >= 0)) {
+        return jm_toString_0(jgetf_ETHERNET(WindowsHardware__uget_componentFactory(this)));
+    }
+    else if ((jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_BRIDGE(WindowsHardware__uget_componentFactory(this)))) >= 0)) {
+        return jm_toString_0(jgetf_BRIDGE(WindowsHardware__uget_componentFactory(this)));
+    }
+    else if ((jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_IDE(WindowsHardware__uget_componentFactory(this)))) >= 0)) {
+        return jm_toString_0(jgetf_IDE(WindowsHardware__uget_componentFactory(this)));
+    }
+    else if ((jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_MULTIMEDIA(WindowsHardware__uget_componentFactory(this)))) >= 0)) {
+        return jm_toString_0(jgetf_MULTIMEDIA(WindowsHardware__uget_componentFactory(this)));
+    }
+    else if ((jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_SCSI(WindowsHardware__uget_componentFactory(this)))) >= 0)) {
+        return jm_toString_0(jgetf_SCSI(WindowsHardware__uget_componentFactory(this)));
+    }
+    else if ((jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_USB(WindowsHardware__uget_componentFactory(this)))) >= 0)) {
+        return jm_toString_0(jgetf_USB(WindowsHardware__uget_componentFactory(this)));
+    }
+    else if ((jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_VGA(WindowsHardware__uget_componentFactory(this)))) >= 0)) {
+        return jm_toString_0(jgetf_VGA(WindowsHardware__uget_componentFactory(this)));
+    }
+    else {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn WindowsHardware__m_getMultimedia_1__pI 2
+[ WindowsHardware__m_getMultimedia_1__pI this p_index l_index;
+    l_index = p_index;
+    return jm_get_1__hI(WindowsHardware__uget_multimediaInterfaceVector(this), l_index);
+    return 0;
+    return 0;
+];
+! jfn WindowsHardware__m_getBridge_1__pI 2
+[ WindowsHardware__m_getBridge_1__pI this p_index l_index;
+    l_index = p_index;
+    return jm_get_1__hI(WindowsHardware__uget_bridgeInterfaceVector(this), l_index);
+    return 0;
+    return 0;
+];
+! jfn WindowsHardware__m_getCpu_1__pI 2
+[ WindowsHardware__m_getCpu_1__pI this p_index l_index;
+    l_index = p_index;
+    return jm_get_1__hI(WindowsHardware__uget_cpuInterfaceVector(this), l_index);
+    return 0;
+    return 0;
+];
+! jfn WindowsHardware__m_getEthernet_1__pI 2
+[ WindowsHardware__m_getEthernet_1__pI this p_index l_index;
+    l_index = p_index;
+    return jm_get_1__hI(WindowsHardware__uget_ethernetInterfaceVector(this), l_index);
+    return 0;
+    return 0;
+];
+! jfn WindowsHardware__m_getFireWire_1__pI 2
+[ WindowsHardware__m_getFireWire_1__pI this p_index l_index;
+    l_index = p_index;
+    return jm_get_1__hI(WindowsHardware__uget_fireWireInterfaceVector(this), l_index);
+    return 0;
+    return 0;
+];
+! jfn WindowsHardware__m_getHardDriveController_1__pI 2
+[ WindowsHardware__m_getHardDriveController_1__pI this p_index l_index;
+    l_index = p_index;
+    return jm_get_1__hI(WindowsHardware__uget_hardDriveControllerInterfaceVector(this), l_index);
+    return 0;
+    return 0;
+];
+! jfn WindowsHardware__m_getHardDrive_1__pI 2
+[ WindowsHardware__m_getHardDrive_1__pI this p_index l_index;
+    l_index = p_index;
+    return jm_get_1__hI(WindowsHardware__uget_hardDriveInterfaceVector(this), l_index);
+    return 0;
+    return 0;
+];
+! jfn WindowsHardware__m_getMachineAccessControlAddress_1__pI 2
+[ WindowsHardware__m_getMachineAccessControlAddress_1__pI this p_index l_index;
+    l_index = p_index;
+    return jm_get_1__hI(WindowsHardware__uget_macInterfaceVector(this), l_index);
+    return 0;
+    return 0;
+];
+! jfn WindowsHardware__m_getMonitor_1__pI 2
+[ WindowsHardware__m_getMonitor_1__pI this p_index l_index;
+    l_index = p_index;
+    return jm_get_1__hI(WindowsHardware__uget_monitorInterfaceVector(this), l_index);
+    return 0;
+    return 0;
+];
+! jfn WindowsHardware__m_getUsb_1__pI 2
+[ WindowsHardware__m_getUsb_1__pI this p_index l_index;
+    l_index = p_index;
+    return jm_get_1__hI(WindowsHardware__uget_usbInterfaceVector(this), l_index);
+    return 0;
+    return 0;
+];
+! jfn WindowsHardware__m_getVideo_1__pI 2
+[ WindowsHardware__m_getVideo_1__pI this p_index l_index;
+    l_index = p_index;
+    return jm_get_1__hI(WindowsHardware__uget_videoInterfaceVector(this), l_index);
+    return 0;
+    return 0;
+];
+! jfn WindowsHardware__m_getComponent_1__pI 2
+[ WindowsHardware__m_getComponent_1__pI this p_index l_index;
+    l_index = p_index;
+    return jm_get_1__hI(WindowsHardware__uget_componentInterfaceVector(this), l_index);
+    return 0;
+    return 0;
+];
+! jfn WindowsHardware__m_toString_0 1
+[ WindowsHardware__m_toString_0 this l_hardwareBuffer l_size l_index jfirst_N72061 l_componentInterface;
+    l_hardwareBuffer = StringMaker__new_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_size = jm_size_0(WindowsHardware__uget_componentInterfaceVector(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_index = 0;
+    jfirst_N72061 = 1;
+    while (1) {
+        if ((~~ jfirst_N72061)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N72061 = 0;
+        if ((~~ (l_index < l_size))) {
+            break;
+        }
+        l_componentInterface = jm_get_1__hI(WindowsHardware__uget_componentInterfaceVector(this), l_index);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_append_1__hS(l_hardwareBuffer, jm_toString_0(l_componentInterface));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_append_1__hS(l_hardwareBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()));
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return jm_toString_0(l_hardwareBuffer);
+    return 0;
+    return 0;
+];
+! jfn WindowsHardware__m_compareTo_1__pO 2
+[ WindowsHardware__m_compareTo_1__pO this p_hardwareInterface l_hardwareInterface;
+    l_hardwareInterface = p_hardwareInterface;
+    return 1;
+    return 0;
+    return 0;
+];
+! jfn WindowsHardware__m_difference_1__pO 2
+[ WindowsHardware__m_difference_1__pO this p_hardwareInterface l_hardwareInterface;
+    l_hardwareInterface = p_hardwareInterface;
+    return jgetf_NULL_TABLE(StdUtil__s_getInstance_0());
+    return 0;
+    return 0;
+];
+! jstr jls_d0d2c83b9322c3e5 78 111 116 32 69 110 111 117 103 104 32 68 97 116 97 32 70 111 114 32 65 32 86 97 108 105 100 32 76 105 99 101 110 115 101 32 79 110 32 87 105 110 100 111 119 115
+! jstr jls_f571ffa4c58d0d70 87 105 110 100 111 119 115 32 72 97 114 100 119 97 114 101 32 80 114 111 102 105 108 101
+! jcall BasicArrayListD__new_0 0
+! jcall CommonSeps__s_getInstance_0 0
+! jcall ComponentFactory__s_getInstance_0 0
+! jcall Exception__new_1 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StdUtil__s_getInstance_0 0
+! jcall StringMaker__new_0 0
+! jcall WindowsHardware__clinit 0
+! jcall WindowsHardware__initFields 1
+! jcall WindowsHardware__init_0 1
+! jcall WindowsHardware__uget_MINHARDWARE 1
+! jcall WindowsHardware__uget_bridgeInterfaceVector 1
+! jcall WindowsHardware__uget_componentFactory 1
+! jcall WindowsHardware__uget_componentInterfaceVector 1
+! jcall WindowsHardware__uget_cpuInterfaceVector 1
+! jcall WindowsHardware__uget_ethernetInterfaceVector 1
+! jcall WindowsHardware__uget_fireWireInterfaceVector 1
+! jcall WindowsHardware__uget_hardDriveControllerInterfaceVector 1
+! jcall WindowsHardware__uget_hardDriveInterfaceVector 1
+! jcall WindowsHardware__uget_macInterfaceVector 1
+! jcall WindowsHardware__uget_monitorInterfaceVector 1
+! jcall WindowsHardware__uget_multimediaInterfaceVector 1
+! jcall WindowsHardware__uget_usbInterfaceVector 1
+! jcall WindowsHardware__uget_videoInterfaceVector 1
+! jcall WindowsHardware__uset_MINHARDWARE 2
+! jcall WindowsHardware__uset_NAME 2
+! jcall WindowsHardware__uset_bridgeInterfaceVector 2
+! jcall WindowsHardware__uset_componentFactory 2
+! jcall WindowsHardware__uset_componentInterfaceVector 2
+! jcall WindowsHardware__uset_cpuInterfaceVector 2
+! jcall WindowsHardware__uset_ethernetInterfaceVector 2
+! jcall WindowsHardware__uset_fireWireInterfaceVector 2
+! jcall WindowsHardware__uset_hardDriveControllerInterfaceVector 2
+! jcall WindowsHardware__uset_hardDriveInterfaceVector 2
+! jcall WindowsHardware__uset_macInterfaceVector 2
+! jcall WindowsHardware__uset_monitorInterfaceVector 2
+! jcall WindowsHardware__uset_multimediaInterfaceVector 2
+! jcall WindowsHardware__uset_usbInterfaceVector 2
+! jcall WindowsHardware__uset_videoInterfaceVector 2
+! jcall jgetf_BRIDGE 1
+! jcall jgetf_ETHERNET 1
+! jcall jgetf_IDE 1
+! jcall jgetf_MULTIMEDIA 1
+! jcall jgetf_NEW_LINE 1
+! jcall jgetf_NULL_TABLE 1
+! jcall jgetf_SCSI 1
+! jcall jgetf_USB 1
+! jcall jgetf_VGA 1
+! jcall jm_append_1__hS 2
+! jcall jm_get_1__hI 2
+! jcall jm_indexOf_1__hS 2
+! jcall jm_size_0 1
+! jcall jm_toString_0 1
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jthrow 1
+

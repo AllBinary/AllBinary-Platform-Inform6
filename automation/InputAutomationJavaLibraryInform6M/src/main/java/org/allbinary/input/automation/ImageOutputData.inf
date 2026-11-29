@@ -1,0 +1,72 @@
+! jpackage org.allbinary.input.automation
+! jclass ImageOutputData extends Object
+Global ImageOutputData__sinit = 0;
+Global ImageOutputData__sv_SAVE_PATH = 0;
+! jfn ImageOutputData__sget_SAVE_PATH 0
+[ ImageOutputData__sget_SAVE_PATH;
+    ImageOutputData__clinit();
+    return ImageOutputData__sv_SAVE_PATH;
+    return 0;
+];
+! jfn ImageOutputData__sset_SAVE_PATH 1
+[ ImageOutputData__sset_SAVE_PATH v;
+    ImageOutputData__clinit();
+    ImageOutputData__sv_SAVE_PATH = v;
+    return v;
+    return 0;
+];
+! jfn ImageOutputData__clinit 0
+[ ImageOutputData__clinit;
+    if ((ImageOutputData__sinit ~= 0)) {
+        return 0;
+    }
+    ImageOutputData__sinit = 1;
+    Object__clinit();
+    ImageOutputData__sv_SAVE_PATH = jm_toString_0(jm_appendchar_1__hC(jm_append_1__hS(jm_appendchar_1__hC(jm_append_1__hS(StringMaker__new_0(), System__s_getProperty_1__hS(jr_str(jr_lit(jls_7048547f254b8054)))), jgetf_SEPARATORCHAR(FilePathData__s_getInstance_0())), jr_str(jr_lit(jls_c030b16ec75c569b))), jgetf_SEPARATORCHAR(FilePathData__s_getInstance_0())));
+    return 0;
+    return 0;
+];
+! jfn ImageOutputData__initFields 1
+[ ImageOutputData__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ImageOutputData__init_0 1
+[ ImageOutputData__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ImageOutputData__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn ImageOutputData__new_0 0
+[ ImageOutputData__new_0 this;
+    ImageOutputData__clinit();
+    this = jnew(jcid_ImageOutputData, jsize_ImageOutputData);
+    ImageOutputData__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jstr jls_7048547f254b8054 117 115 101 114 46 100 105 114
+! jstr jls_c030b16ec75c569b 115 97 118 101 115
+! jcall FilePathData__s_getInstance_0 0
+! jcall ImageOutputData__clinit 0
+! jcall ImageOutputData__initFields 1
+! jcall ImageOutputData__init_0 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StringMaker__new_0 0
+! jcall System__s_getProperty_1__hS 1
+! jcall jgetf_SEPARATORCHAR 1
+! jcall jm_append_1__hS 2
+! jcall jm_appendchar_1__hC 2
+! jcall jm_toString_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

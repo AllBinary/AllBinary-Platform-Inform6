@@ -1,0 +1,89 @@
+! jpackage org.allbinary.business.user.commerce.shipping.modules
+! jclass PickUpShippingModule extends Object implements ShippingInterface
+! jfield PickUpShippingModule commonStrings name description
+Global PickUpShippingModule__sinit = 0;
+! jfn PickUpShippingModule__clinit 0
+[ PickUpShippingModule__clinit;
+    if ((PickUpShippingModule__sinit ~= 0)) {
+        return 0;
+    }
+    PickUpShippingModule__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn PickUpShippingModule__initFields 1
+[ PickUpShippingModule__initFields this;
+    PickUpShippingModule__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PickUpShippingModule__uset_name(this, jr_str(jr_lit(jls_c72a991b13e089ac)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PickUpShippingModule__uset_description(this, jr_str(jr_lit(jls_b8d3e0c33e75938f)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn PickUpShippingModule__init_0 1
+[ PickUpShippingModule__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PickUpShippingModule__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn PickUpShippingModule__new_0 0
+[ PickUpShippingModule__new_0 this;
+    PickUpShippingModule__clinit();
+    this = jnew(jcid_PickUpShippingModule, jsize_PickUpShippingModule);
+    PickUpShippingModule__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn PickUpShippingModule__m_getCost_1__pO 2
+[ PickUpShippingModule__m_getCost_1__pO this p_order l_order;
+    l_order = p_order;
+    return Money__new_0();
+    return 0;
+    return 0;
+];
+! jfn PickUpShippingModule__m_getDescription_0 1
+[ PickUpShippingModule__m_getDescription_0 this;
+    return PickUpShippingModule__uget_description(this);
+    return 0;
+    return 0;
+];
+! jfn PickUpShippingModule__m_getName_0 1
+[ PickUpShippingModule__m_getName_0 this;
+    return PickUpShippingModule__uget_name(this);
+    return 0;
+    return 0;
+];
+! jstr jls_b8d3e0c33e75938f 84 104 105 115 32 115 104 105 112 112 105 110 103 32 109 101 116 104 111 100 32 105 115 32 102 111 114 32 112 105 99 107 117 112 32 111 114 100 101 114 115 32 111 110 108 121 46
+! jstr jls_c72a991b13e089ac 78 111 32 83 104 105 112 112 105 110 103 32 40 70 111 114 32 80 105 99 107 117 112 32 79 114 100 101 114 115 32 79 110 108 121 41
+! jcall CommonStrings__s_getInstance_0 0
+! jcall Money__new_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall PickUpShippingModule__clinit 0
+! jcall PickUpShippingModule__initFields 1
+! jcall PickUpShippingModule__init_0 1
+! jcall PickUpShippingModule__uget_description 1
+! jcall PickUpShippingModule__uget_name 1
+! jcall PickUpShippingModule__uset_commonStrings 2
+! jcall PickUpShippingModule__uset_description 2
+! jcall PickUpShippingModule__uset_name 2
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

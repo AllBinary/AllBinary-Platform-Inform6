@@ -1,0 +1,222 @@
+! jpackage org.allbinary.data.tables.user.commerce.inventory.item.groups
+! jclass BasicGroupItemsEntity extends AbSqlBean implements BasicGroupItemsEntityInterface
+! jfield BasicGroupItemsEntity logUtil basicItemData tableName
+Global BasicGroupItemsEntity__sinit = 0;
+! jfn BasicGroupItemsEntity__clinit 0
+[ BasicGroupItemsEntity__clinit;
+    if ((BasicGroupItemsEntity__sinit ~= 0)) {
+        return 0;
+    }
+    BasicGroupItemsEntity__sinit = 1;
+    AbSqlBean__clinit();
+    return 0;
+    return 0;
+];
+! jfn BasicGroupItemsEntity__initFields 1
+[ BasicGroupItemsEntity__initFields this;
+    BasicGroupItemsEntity__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicGroupItemsEntity__uset_basicItemData(this, BasicItemData__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicGroupItemsEntity__uset_tableName(this, jr_str(jr_lit(jls_9f92a6440da6dddb)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BasicGroupItemsEntity__init_0 1
+[ BasicGroupItemsEntity__init_0 this;
+    AbSqlBean__init_1(this, InventoryDbInitInfo__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicGroupItemsEntity__initFields(this);
+    jm_setTableName_1__hS(this, BasicGroupItemsEntity__uget_tableName(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BasicGroupItemsEntity__new_0 0
+[ BasicGroupItemsEntity__new_0 this;
+    BasicGroupItemsEntity__clinit();
+    this = jnew(jcid_BasicGroupItemsEntity, jsize_BasicGroupItemsEntity);
+    BasicGroupItemsEntity__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn BasicGroupItemsEntity__m_insert_1__pO 2
+[ BasicGroupItemsEntity__m_insert_1__pO this p_values l_values l_e;
+    l_values = p_values;
+    while (1) {
+        AbSqlBean__m_insert_1__hO(this, l_values);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOU(BasicGroupItemsEntity__uget_logUtil(this), jgetf_SUCCESS(BasicGroupItemsEntity__uget_commonStrings(this)), this, BasicGroupItemsEntity__uget_INSERT(this));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOUU(BasicGroupItemsEntity__uget_logUtil(this), jgetf_FAILURE(BasicGroupItemsEntity__uget_commonStrings(this)), this, BasicGroupItemsEntity__uget_INSERT(this), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BasicGroupItemsEntity__m_delete_1__pS 2
+[ BasicGroupItemsEntity__m_delete_1__pS this p_value l_value l_e;
+    l_value = p_value;
+    while (1) {
+        AbSqlBean__m_deleteWhere_2__hSS(this, jgetf_ID(BasicGroupItemsEntity__uget_basicItemData(this)), l_value);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(BasicGroupItemsEntity__uget_logUtil(this), jgetf_SUCCESS(BasicGroupItemsEntity__uget_commonStrings(this)), this, jgetf_delete(BasicGroupItemsEntity__uget_commonStrings(this)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(BasicGroupItemsEntity__uget_logUtil(this), jgetf_FAILURE(BasicGroupItemsEntity__uget_commonStrings(this)), this, jgetf_delete(BasicGroupItemsEntity__uget_commonStrings(this)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BasicGroupItemsEntity__m_createTableStatement_0 1
+[ BasicGroupItemsEntity__m_createTableStatement_0 this l_stringBuffer;
+    l_stringBuffer = StringMaker__new_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringBuffer, jgetf_CREATE_TABLE(BasicGroupItemsEntity__uget_sqlStrings(this))), BasicGroupItemsEntity__uget_tableName(this)), jgetf_START(BasicGroupItemsEntity__uget_sqlStrings(this))), jgetf_ID(BasicGroupItemsEntity__uget_basicItemData(this))), jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL(BasicGroupItemsEntity__uget_sqlTypeStrings(this))), BasicGroupItemData__sget_ITEM_ONE()), jgetf_MAX_CHAR_COLUMN_NOT_NULL(BasicGroupItemsEntity__uget_sqlTypeStrings(this))), BasicGroupItemData__sget_ITEM_TWO()), jgetf_MAX_CHAR_COLUMN_NOT_NULL(BasicGroupItemsEntity__uget_sqlTypeStrings(this))), BasicGroupItemData__sget_ITEM_THREE()), jgetf_MAX_CHAR_COLUMN_NOT_NULL(BasicGroupItemsEntity__uget_sqlTypeStrings(this))), BasicGroupItemData__sget_ITEM_FOUR()), jgetf_MAX_CHAR_COLUMN_NOT_NULL(BasicGroupItemsEntity__uget_sqlTypeStrings(this))), BasicGroupItemData__sget_ITEM_FIVE()), jgetf_MAX_CHAR_COLUMN_NOT_NULL(BasicGroupItemsEntity__uget_sqlTypeStrings(this))), BasicGroupItemData__sget_ITEM_SIX()), jgetf_MAX_CHAR_COLUMN_NOT_NULL(BasicGroupItemsEntity__uget_sqlTypeStrings(this))), BasicGroupItemData__sget_ITEM_SEVEN()), jgetf_MAX_CHAR_COLUMN_NOT_NULL(BasicGroupItemsEntity__uget_sqlTypeStrings(this))), BasicGroupItemData__sget_ITEM_EIGHT()), jgetf_MAX_CHAR_COLUMN_NOT_NULL(BasicGroupItemsEntity__uget_sqlTypeStrings(this))), BasicGroupItemData__sget_ITEM_NINE()), jgetf_MAX_CHAR_COLUMN_NOT_NULL(BasicGroupItemsEntity__uget_sqlTypeStrings(this))), BasicGroupItemData__sget_ITEM_TEN()), jgetf_MAX_CHAR_COLUMN_NOT_NULL(BasicGroupItemsEntity__uget_sqlTypeStrings(this))), jgetf_TIMECREATED(EntryData__s_getInstance_0())), jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL(BasicGroupItemsEntity__uget_sqlTypeStrings(this))), jgetf_LASTMODIFIED(EntryData__s_getInstance_0())), jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL(BasicGroupItemsEntity__uget_sqlTypeStrings(this))), jgetf_PRIMARY_KEY(BasicGroupItemsEntity__uget_sqlStrings(this))), jgetf_ID(BasicGroupItemsEntity__uget_basicItemData(this))), jgetf_END(BasicGroupItemsEntity__uget_sqlStrings(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0;
+    return 0;
+];
+! jfn BasicGroupItemsEntity__m_createTable_0 1
+[ BasicGroupItemsEntity__m_createTable_0 this;
+    return AbSqlBean__m_createTable_1__hO(this, jm_createTableStatement_0(this));
+    return 0;
+    return 0;
+];
+! jfn BasicGroupItemsEntity__m_update_1__pO 2
+[ BasicGroupItemsEntity__m_update_1__pO this p_updatedValues l_updatedValues;
+    l_updatedValues = p_updatedValues;
+    AbSqlBean__m_updateWhere_3__hSOO(this, jgetf_ID(BasicGroupItemsEntity__uget_basicItemData(this)), jm_get_1__hS(l_updatedValues, jgetf_ID(BasicGroupItemsEntity__uget_basicItemData(this))), l_updatedValues);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BasicGroupItemsEntity__m_dropTable_0 1
+[ BasicGroupItemsEntity__m_dropTable_0 this;
+    return AbSqlBean__m_dropTable_0(this);
+    return 0;
+    return 0;
+];
+! jstr jls_9f92a6440da6dddb 98 97 115 105 99 103 114 111 117 112 101 100 105 116 101 109 115
+! jcall AbSqlBean__clinit 0
+! jcall AbSqlBean__init_1 2
+! jcall AbSqlBean__m_createTable_1__hO 2
+! jcall AbSqlBean__m_deleteWhere_2__hSS 3
+! jcall AbSqlBean__m_dropTable_0 1
+! jcall AbSqlBean__m_insert_1__hO 2
+! jcall AbSqlBean__m_updateWhere_3__hSOO 4
+! jcall BasicGroupItemData__sget_ITEM_EIGHT 0
+! jcall BasicGroupItemData__sget_ITEM_FIVE 0
+! jcall BasicGroupItemData__sget_ITEM_FOUR 0
+! jcall BasicGroupItemData__sget_ITEM_NINE 0
+! jcall BasicGroupItemData__sget_ITEM_ONE 0
+! jcall BasicGroupItemData__sget_ITEM_SEVEN 0
+! jcall BasicGroupItemData__sget_ITEM_SIX 0
+! jcall BasicGroupItemData__sget_ITEM_TEN 0
+! jcall BasicGroupItemData__sget_ITEM_THREE 0
+! jcall BasicGroupItemData__sget_ITEM_TWO 0
+! jcall BasicGroupItemsEntity__clinit 0
+! jcall BasicGroupItemsEntity__initFields 1
+! jcall BasicGroupItemsEntity__init_0 1
+! jcall BasicGroupItemsEntity__uget_INSERT 1
+! jcall BasicGroupItemsEntity__uget_basicItemData 1
+! jcall BasicGroupItemsEntity__uget_commonStrings 1
+! jcall BasicGroupItemsEntity__uget_logUtil 1
+! jcall BasicGroupItemsEntity__uget_sqlStrings 1
+! jcall BasicGroupItemsEntity__uget_sqlTypeStrings 1
+! jcall BasicGroupItemsEntity__uget_tableName 1
+! jcall BasicGroupItemsEntity__uset_basicItemData 2
+! jcall BasicGroupItemsEntity__uset_logUtil 2
+! jcall BasicGroupItemsEntity__uset_tableName 2
+! jcall BasicItemData__s_getInstance_0 0
+! jcall EntryData__s_getInstance_0 0
+! jcall InventoryDbInitInfo__new_0 0
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall StringMaker__new_0 0
+! jcall jgetf_CREATE_TABLE 1
+! jcall jgetf_END 1
+! jcall jgetf_FAILURE 1
+! jcall jgetf_ID 1
+! jcall jgetf_LASTMODIFIED 1
+! jcall jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL 1
+! jcall jgetf_MAX_CHAR_COLUMN_NOT_NULL 1
+! jcall jgetf_PRIMARY_KEY 1
+! jcall jgetf_SQLLOGGING 1
+! jcall jgetf_START 1
+! jcall jgetf_SUCCESS 1
+! jcall jgetf_TIMECREATED 1
+! jcall jgetf_delete 1
+! jcall jm_append_1__hS 2
+! jcall jm_contains_1__hU 2
+! jcall jm_createTableStatement_0 1
+! jcall jm_get_1__hS 2
+! jcall jm_putF_3__hSOS 4
+! jcall jm_putF_3__hSOU 4
+! jcall jm_put_4__hSOSU 5
+! jcall jm_put_4__hSOUU 5
+! jcall jm_setTableName_1__hS 2
+! jcall jm_toString_0 1
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_lit 1
+! jcall jr_str 1
+

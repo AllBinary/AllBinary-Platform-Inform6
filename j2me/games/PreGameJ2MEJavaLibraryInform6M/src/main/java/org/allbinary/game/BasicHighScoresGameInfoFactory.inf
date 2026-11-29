@@ -1,0 +1,87 @@
+! jpackage org.allbinary.game
+! jclass BasicHighScoresGameInfoFactory extends Object
+! jfield BasicHighScoresGameInfoFactory MULTI_PLAYER_SERVER SINGLE_PLAYER_SERVER
+Global BasicHighScoresGameInfoFactory__sinit = 0;
+Global BasicHighScoresGameInfoFactory__sv_SINGLETON = 0;
+! jfn BasicHighScoresGameInfoFactory__sget_SINGLETON 0
+[ BasicHighScoresGameInfoFactory__sget_SINGLETON;
+    BasicHighScoresGameInfoFactory__clinit();
+    return BasicHighScoresGameInfoFactory__sv_SINGLETON;
+    return 0;
+];
+! jfn BasicHighScoresGameInfoFactory__sset_SINGLETON 1
+[ BasicHighScoresGameInfoFactory__sset_SINGLETON v;
+    BasicHighScoresGameInfoFactory__clinit();
+    BasicHighScoresGameInfoFactory__sv_SINGLETON = v;
+    return v;
+    return 0;
+];
+! jfn BasicHighScoresGameInfoFactory__clinit 0
+[ BasicHighScoresGameInfoFactory__clinit;
+    if ((BasicHighScoresGameInfoFactory__sinit ~= 0)) {
+        return 0;
+    }
+    BasicHighScoresGameInfoFactory__sinit = 1;
+    Object__clinit();
+    BasicHighScoresGameInfoFactory__sv_SINGLETON = BasicHighScoresGameInfoFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn BasicHighScoresGameInfoFactory__initFields 1
+[ BasicHighScoresGameInfoFactory__initFields this;
+    BasicHighScoresGameInfoFactory__uset_MULTI_PLAYER_SERVER(this, GameInfo__new_5(jgetf_MULTI_PLAYER(GameTypeFactory__s_getInstance_0()), GameMode__sget_SERVER(), jgetf_PLAYER_TYPE_ONE(PlayerTypesFactory__s_getInstance_0()), 0, 0));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicHighScoresGameInfoFactory__uset_SINGLE_PLAYER_SERVER(this, GameInfo__new_5(jgetf_SINGLE_PLAYER(GameTypeFactory__s_getInstance_0()), GameMode__sget_SERVER(), jgetf_PLAYER_TYPE_ONE(PlayerTypesFactory__s_getInstance_0()), 0, 0));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BasicHighScoresGameInfoFactory__init_0 1
+[ BasicHighScoresGameInfoFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return BasicHighScoresGameInfoFactory__initFields(this);
+    return 0;
+];
+! jfn BasicHighScoresGameInfoFactory__new_0 0
+[ BasicHighScoresGameInfoFactory__new_0 this;
+    BasicHighScoresGameInfoFactory__clinit();
+    this = jnew(jcid_BasicHighScoresGameInfoFactory, jsize_BasicHighScoresGameInfoFactory);
+    BasicHighScoresGameInfoFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn BasicHighScoresGameInfoFactory__s_getInstance_0 0
+[ BasicHighScoresGameInfoFactory__s_getInstance_0;
+    BasicHighScoresGameInfoFactory__clinit();
+    return BasicHighScoresGameInfoFactory__sget_SINGLETON();
+    return 0;
+    return 0;
+];
+! jcall BasicHighScoresGameInfoFactory__clinit 0
+! jcall BasicHighScoresGameInfoFactory__initFields 1
+! jcall BasicHighScoresGameInfoFactory__init_0 1
+! jcall BasicHighScoresGameInfoFactory__new_0 0
+! jcall BasicHighScoresGameInfoFactory__sget_SINGLETON 0
+! jcall BasicHighScoresGameInfoFactory__uset_MULTI_PLAYER_SERVER 2
+! jcall BasicHighScoresGameInfoFactory__uset_SINGLE_PLAYER_SERVER 2
+! jcall GameInfo__new_5 5
+! jcall GameMode__sget_SERVER 0
+! jcall GameTypeFactory__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall PlayerTypesFactory__s_getInstance_0 0
+! jcall jgetf_MULTI_PLAYER 1
+! jcall jgetf_PLAYER_TYPE_ONE 1
+! jcall jgetf_SINGLE_PLAYER 1
+! jcall jnew 2
+

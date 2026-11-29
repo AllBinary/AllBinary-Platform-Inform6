@@ -1,0 +1,99 @@
+! jpackage org.allbinary.media
+! jclass AllBinaryVibration extends AllBinaryVibrationME
+Global AllBinaryVibration__sinit = 0;
+Global AllBinaryVibration__sv_VIBRATION = 0;
+! jfn AllBinaryVibration__sget_VIBRATION 0
+[ AllBinaryVibration__sget_VIBRATION;
+    AllBinaryVibration__clinit();
+    return AllBinaryVibration__sv_VIBRATION;
+    return 0;
+];
+! jfn AllBinaryVibration__sset_VIBRATION 1
+[ AllBinaryVibration__sset_VIBRATION v;
+    AllBinaryVibration__clinit();
+    AllBinaryVibration__sv_VIBRATION = v;
+    return v;
+    return 0;
+];
+! jfn AllBinaryVibration__clinit 0
+[ AllBinaryVibration__clinit;
+    if ((AllBinaryVibration__sinit ~= 0)) {
+        return 0;
+    }
+    AllBinaryVibration__sinit = 1;
+    AllBinaryVibrationME__clinit();
+    AllBinaryVibration__sv_VIBRATION = AllBinaryNoVibration__sget_NO_VIBRATION();
+    return 0;
+    return 0;
+];
+! jfn AllBinaryVibration__initFields 1
+[ AllBinaryVibration__initFields this;
+    return 0;
+    return 0;
+];
+! jfn AllBinaryVibration__init_0 1
+[ AllBinaryVibration__init_0 this;
+    AllBinaryVibrationME__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AllBinaryVibration__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn AllBinaryVibration__new_0 0
+[ AllBinaryVibration__new_0 this;
+    AllBinaryVibration__clinit();
+    this = jnew(jcid_AllBinaryVibration, jsize_AllBinaryVibration);
+    AllBinaryVibration__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AllBinaryVibration__s_getInstance_0 0
+[ AllBinaryVibration__s_getInstance_0;
+    AllBinaryVibration__clinit();
+    return AllBinaryVibration__sget_VIBRATION();
+    return 0;
+    return 0;
+];
+! jfn AllBinaryVibration__s_init_0 0
+[ AllBinaryVibration__s_init_0;
+    AllBinaryVibration__clinit();
+    if ((jm_intValue_0(jm_getValue_0(jgetf_VIBRATION(GameConfigurationCentral__s_getInstance_0()))) == 0)) {
+        AllBinaryVibration__sset_VIBRATION(AllBinaryNoVibration__sget_NO_VIBRATION());
+    }
+    else {
+        AllBinaryVibration__sset_VIBRATION(AllBinaryVibration__new_0());
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn AllBinaryVibration__m_vibrate_3__pIII 4
+[ AllBinaryVibration__m_vibrate_3__pIII this p_duration p_type p_volume l_duration l_type l_volume;
+    l_duration = p_duration;
+    l_type = p_type;
+    l_volume = p_volume;
+    return 0;
+    return 0;
+];
+! jcall AllBinaryNoVibration__sget_NO_VIBRATION 0
+! jcall AllBinaryVibrationME__clinit 0
+! jcall AllBinaryVibrationME__init_0 1
+! jcall AllBinaryVibration__clinit 0
+! jcall AllBinaryVibration__initFields 1
+! jcall AllBinaryVibration__init_0 1
+! jcall AllBinaryVibration__new_0 0
+! jcall AllBinaryVibration__sget_VIBRATION 0
+! jcall AllBinaryVibration__sset_VIBRATION 1
+! jcall GameConfigurationCentral__s_getInstance_0 0
+! jcall jgetf_VIBRATION 1
+! jcall jm_getValue_0 1
+! jcall jm_intValue_0 1
+! jcall jnew 2
+

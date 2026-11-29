@@ -1,0 +1,314 @@
+! jpackage org.allbinary.game.input
+! jclass DesktopDefaultGameInputMapping extends PersistentInputMapping
+Global DesktopDefaultGameInputMapping__sinit = 0;
+! jfn DesktopDefaultGameInputMapping__clinit 0
+[ DesktopDefaultGameInputMapping__clinit;
+    if ((DesktopDefaultGameInputMapping__sinit ~= 0)) {
+        return 0;
+    }
+    DesktopDefaultGameInputMapping__sinit = 1;
+    PersistentInputMapping__clinit();
+    return 0;
+    return 0;
+];
+! jfn DesktopDefaultGameInputMapping__initFields 1
+[ DesktopDefaultGameInputMapping__initFields this;
+    return 0;
+    return 0;
+];
+! jfn DesktopDefaultGameInputMapping__init_0 1
+[ DesktopDefaultGameInputMapping__init_0 this l_inputToGameKeyMapping l_pcKeyFactory l_gameKeyFactory;
+    PersistentInputMapping__init_1(this, jgetf_DEFAULT_INPUT_MAPPING_RECORD_ID(GamePersistanceStrings__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    DesktopDefaultGameInputMapping__initFields(this);
+    l_inputToGameKeyMapping = jm_getInputMapping_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_pcKeyFactory = PCKeyFactory__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_gameKeyFactory = GameKeyFactory__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_FIRE(l_gameKeyFactory), jgetf_ENTER(l_pcKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM1(l_gameKeyFactory), jgetf_FOUR(l_pcKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM1(l_gameKeyFactory), jgetf__P(l_pcKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM1(l_gameKeyFactory), jgetf_p(l_pcKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_UP(l_gameKeyFactory), jgetf_DPAD_UP(l_pcKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_DOWN(l_gameKeyFactory), jgetf_DPAD_DOWN(l_pcKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_LEFT(l_gameKeyFactory), jgetf_DPAD_LEFT(l_pcKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_RIGHT(l_gameKeyFactory), jgetf_DPAD_RIGHT(l_pcKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM1(l_gameKeyFactory), jgetf_FIVE(l_pcKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM7(l_gameKeyFactory), jgetf__Y(l_pcKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM9(l_gameKeyFactory), jgetf__I(l_pcKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_UP(l_gameKeyFactory), jgetf__U(l_pcKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_LEFT(l_gameKeyFactory), jgetf__H(l_pcKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_RIGHT(l_gameKeyFactory), jgetf__J(l_pcKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_DOWN(l_gameKeyFactory), jgetf__N(l_pcKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM5(l_gameKeyFactory), jgetf__M(l_pcKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM7(l_gameKeyFactory), jgetf_y(l_pcKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM9(l_gameKeyFactory), jgetf_i(l_pcKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_UP(l_gameKeyFactory), jgetf_u(l_pcKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_LEFT(l_gameKeyFactory), jgetf_h(l_pcKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_RIGHT(l_gameKeyFactory), jgetf_j(l_pcKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_DOWN(l_gameKeyFactory), jgetf_n(l_pcKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM5(l_gameKeyFactory), jgetf_m(l_pcKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM7(l_gameKeyFactory), jgetf__Q(l_pcKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM9(l_gameKeyFactory), jgetf__E(l_pcKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_UP(l_gameKeyFactory), jgetf__W(l_pcKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_LEFT(l_gameKeyFactory), jgetf__A(l_pcKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_RIGHT(l_gameKeyFactory), jgetf__D(l_pcKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_DOWN(l_gameKeyFactory), jgetf__S(l_pcKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM5(l_gameKeyFactory), jgetf__X(l_pcKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM7(l_gameKeyFactory), jgetf_q(l_pcKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM9(l_gameKeyFactory), jgetf_e(l_pcKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_UP(l_gameKeyFactory), jgetf_w(l_pcKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_LEFT(l_gameKeyFactory), jgetf_a(l_pcKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_RIGHT(l_gameKeyFactory), jgetf_d(l_pcKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_DOWN(l_gameKeyFactory), jgetf_s(l_pcKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM5(l_gameKeyFactory), jgetf_x(l_pcKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM3(l_gameKeyFactory), jgetf_THREE(l_pcKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM0(l_gameKeyFactory), jgetf_ZERO(l_pcKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM0(l_gameKeyFactory), jgetf_ONE(l_pcKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_NUM0(l_gameKeyFactory), jgetf_SPACE(l_pcKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_POUND(l_gameKeyFactory), jgetf_DEL(l_pcKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_POUND(l_gameKeyFactory), jgetf_TWO(l_pcKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_STAR(l_gameKeyFactory), jgetf_ESCAPE(l_pcKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_KEY_STAR(l_gameKeyFactory), jgetf_STAR(l_pcKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_LEVEL_DOWN(l_gameKeyFactory), jgetf_COMMA(l_pcKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_2__hUU(l_inputToGameKeyMapping, jgetf_LEVEL_UP(l_gameKeyFactory), jgetf_PERIOD(l_pcKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn DesktopDefaultGameInputMapping__new_0 0
+[ DesktopDefaultGameInputMapping__new_0 this;
+    DesktopDefaultGameInputMapping__clinit();
+    this = jnew(jcid_DesktopDefaultGameInputMapping, jsize_DesktopDefaultGameInputMapping);
+    DesktopDefaultGameInputMapping__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall DesktopDefaultGameInputMapping__clinit 0
+! jcall DesktopDefaultGameInputMapping__initFields 1
+! jcall DesktopDefaultGameInputMapping__init_0 1
+! jcall GameKeyFactory__s_getInstance_0 0
+! jcall GamePersistanceStrings__s_getInstance_0 0
+! jcall PCKeyFactory__s_getInstance_0 0
+! jcall PersistentInputMapping__clinit 0
+! jcall PersistentInputMapping__init_1 2
+! jcall jgetf_COMMA 1
+! jcall jgetf_DEFAULT_INPUT_MAPPING_RECORD_ID 1
+! jcall jgetf_DEL 1
+! jcall jgetf_DOWN 1
+! jcall jgetf_DPAD_DOWN 1
+! jcall jgetf_DPAD_LEFT 1
+! jcall jgetf_DPAD_RIGHT 1
+! jcall jgetf_DPAD_UP 1
+! jcall jgetf_ENTER 1
+! jcall jgetf_ESCAPE 1
+! jcall jgetf_FIRE 1
+! jcall jgetf_FIVE 1
+! jcall jgetf_FOUR 1
+! jcall jgetf_KEY_NUM0 1
+! jcall jgetf_KEY_NUM1 1
+! jcall jgetf_KEY_NUM3 1
+! jcall jgetf_KEY_NUM5 1
+! jcall jgetf_KEY_NUM7 1
+! jcall jgetf_KEY_NUM9 1
+! jcall jgetf_KEY_POUND 1
+! jcall jgetf_KEY_STAR 1
+! jcall jgetf_LEFT 1
+! jcall jgetf_LEVEL_DOWN 1
+! jcall jgetf_LEVEL_UP 1
+! jcall jgetf_ONE 1
+! jcall jgetf_PERIOD 1
+! jcall jgetf_RIGHT 1
+! jcall jgetf_SPACE 1
+! jcall jgetf_STAR 1
+! jcall jgetf_THREE 1
+! jcall jgetf_TWO 1
+! jcall jgetf_UP 1
+! jcall jgetf_ZERO 1
+! jcall jgetf__A 1
+! jcall jgetf__D 1
+! jcall jgetf__E 1
+! jcall jgetf__H 1
+! jcall jgetf__I 1
+! jcall jgetf__J 1
+! jcall jgetf__M 1
+! jcall jgetf__N 1
+! jcall jgetf__P 1
+! jcall jgetf__Q 1
+! jcall jgetf__S 1
+! jcall jgetf__U 1
+! jcall jgetf__W 1
+! jcall jgetf__X 1
+! jcall jgetf__Y 1
+! jcall jgetf_a 1
+! jcall jgetf_d 1
+! jcall jgetf_e 1
+! jcall jgetf_h 1
+! jcall jgetf_i 1
+! jcall jgetf_j 1
+! jcall jgetf_m 1
+! jcall jgetf_n 1
+! jcall jgetf_p 1
+! jcall jgetf_q 1
+! jcall jgetf_s 1
+! jcall jgetf_u 1
+! jcall jgetf_w 1
+! jcall jgetf_x 1
+! jcall jgetf_y 1
+! jcall jm_add_2__hUU 3
+! jcall jm_getInputMapping_0 1
+! jcall jnew 2
+

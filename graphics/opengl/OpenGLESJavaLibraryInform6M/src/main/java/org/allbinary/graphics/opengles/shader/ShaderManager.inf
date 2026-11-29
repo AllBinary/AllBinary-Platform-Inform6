@@ -1,0 +1,117 @@
+! jpackage org.allbinary.graphics.opengles.shader
+! jclass ShaderManager extends Object
+! jfield ShaderManager commonStrings LOAD_SHADER __VERSION__ GL_VERTEX_SHADER GL_FRAGMENT_SHADER
+Global ShaderManager__sinit = 0;
+Global ShaderManager__sv_instance = 0;
+! jfn ShaderManager__sget_instance 0
+[ ShaderManager__sget_instance;
+    ShaderManager__clinit();
+    return ShaderManager__sv_instance;
+    return 0;
+];
+! jfn ShaderManager__sset_instance 1
+[ ShaderManager__sset_instance v;
+    ShaderManager__clinit();
+    ShaderManager__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn ShaderManager__clinit 0
+[ ShaderManager__clinit;
+    if ((ShaderManager__sinit ~= 0)) {
+        return 0;
+    }
+    ShaderManager__sinit = 1;
+    Object__clinit();
+    ShaderManager__sv_instance = ShaderManager__new_2(($FFFFFFFF), ($FFFFFFFF));
+    return 0;
+    return 0;
+];
+! jfn ShaderManager__initFields 1
+[ ShaderManager__initFields this;
+    ShaderManager__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ShaderManager__uset_LOAD_SHADER(this, jr_str(jr_lit(jls_eefcb709a82cd4d0)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ShaderManager__uset___VERSION__(this, jr_str(jr_lit(jls_3051ff3a28d9fd9b)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ShaderManager__s_getInstance_0 0
+[ ShaderManager__s_getInstance_0;
+    ShaderManager__clinit();
+    return ShaderManager__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn ShaderManager__init_2 3
+[ ShaderManager__init_2 this p_GL_VERTEX_SHADER p_GL_FRAGMENT_SHADER l_GL_VERTEX_SHADER l_GL_FRAGMENT_SHADER;
+    l_GL_VERTEX_SHADER = p_GL_VERTEX_SHADER;
+    l_GL_FRAGMENT_SHADER = p_GL_FRAGMENT_SHADER;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ShaderManager__initFields(this);
+    ShaderManager__uset_GL_VERTEX_SHADER(this, l_GL_VERTEX_SHADER);
+    ShaderManager__uset_GL_FRAGMENT_SHADER(this, l_GL_FRAGMENT_SHADER);
+    return 0;
+    return 0;
+];
+! jfn ShaderManager__new_2 2
+[ ShaderManager__new_2 p_GL_VERTEX_SHADER p_GL_FRAGMENT_SHADER this;
+    ShaderManager__clinit();
+    this = jnew(jcid_ShaderManager, jsize_ShaderManager);
+    ShaderManager__init_2(this, p_GL_VERTEX_SHADER, p_GL_FRAGMENT_SHADER);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ShaderManager__m_load_4__pOSAI 5
+[ ShaderManager__m_load_4__pOSAI this p_gl p_resource p_shaderAsStringArray p_shaderType l_gl l_resource l_shaderAsStringArray l_shaderType;
+    l_gl = p_gl;
+    l_resource = p_resource;
+    l_shaderAsStringArray = p_shaderAsStringArray;
+    l_shaderType = p_shaderType;
+    return ($FFFFFFFF);
+    return 0;
+    return 0;
+];
+! jfn ShaderManager__m_loadShader_4__pOSOI 5
+[ ShaderManager__m_loadShader_4__pOSOI this p_gl p_resource p_stringList p_shaderType l_gl l_resource l_stringList l_shaderType;
+    l_gl = p_gl;
+    l_resource = p_resource;
+    l_stringList = p_stringList;
+    l_shaderType = p_shaderType;
+    return ($FFFFFFFF);
+    return 0;
+    return 0;
+];
+! jstr jls_3051ff3a28d9fd9b 95 95 86 69 82 83 73 79 78 95 95
+! jstr jls_eefcb709a82cd4d0 108 111 97 100 83 104 97 100 101 114
+! jcall CommonStrings__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall ShaderManager__clinit 0
+! jcall ShaderManager__initFields 1
+! jcall ShaderManager__init_2 3
+! jcall ShaderManager__new_2 2
+! jcall ShaderManager__sget_instance 0
+! jcall ShaderManager__uset_GL_FRAGMENT_SHADER 2
+! jcall ShaderManager__uset_GL_VERTEX_SHADER 2
+! jcall ShaderManager__uset_LOAD_SHADER 2
+! jcall ShaderManager__uset___VERSION__ 2
+! jcall ShaderManager__uset_commonStrings 2
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

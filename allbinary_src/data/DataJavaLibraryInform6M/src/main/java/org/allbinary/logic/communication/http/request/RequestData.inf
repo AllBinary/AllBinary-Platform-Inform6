@@ -1,0 +1,112 @@
+! jpackage org.allbinary.logic.communication.http.request
+! jclass RequestData extends Object
+Global RequestData__sinit = 0;
+Global RequestData__sv_REQUEST = 0;
+! jfn RequestData__sget_REQUEST 0
+[ RequestData__sget_REQUEST;
+    RequestData__clinit();
+    return RequestData__sv_REQUEST;
+    return 0;
+];
+! jfn RequestData__sset_REQUEST 1
+[ RequestData__sset_REQUEST v;
+    RequestData__clinit();
+    RequestData__sv_REQUEST = v;
+    return v;
+    return 0;
+];
+Global RequestData__sv_PARAMETER = 0;
+! jfn RequestData__sget_PARAMETER 0
+[ RequestData__sget_PARAMETER;
+    RequestData__clinit();
+    return RequestData__sv_PARAMETER;
+    return 0;
+];
+! jfn RequestData__sset_PARAMETER 1
+[ RequestData__sset_PARAMETER v;
+    RequestData__clinit();
+    RequestData__sv_PARAMETER = v;
+    return v;
+    return 0;
+];
+Global RequestData__sv_VIEWS = 0;
+! jfn RequestData__sget_VIEWS 0
+[ RequestData__sget_VIEWS;
+    RequestData__clinit();
+    return RequestData__sv_VIEWS;
+    return 0;
+];
+! jfn RequestData__sset_VIEWS 1
+[ RequestData__sset_VIEWS v;
+    RequestData__clinit();
+    RequestData__sv_VIEWS = v;
+    return v;
+    return 0;
+];
+Global RequestData__sv_VISITORS = 0;
+! jfn RequestData__sget_VISITORS 0
+[ RequestData__sget_VISITORS;
+    RequestData__clinit();
+    return RequestData__sv_VISITORS;
+    return 0;
+];
+! jfn RequestData__sset_VISITORS 1
+[ RequestData__sset_VISITORS v;
+    RequestData__clinit();
+    RequestData__sv_VISITORS = v;
+    return v;
+    return 0;
+];
+! jfn RequestData__clinit 0
+[ RequestData__clinit;
+    if ((RequestData__sinit ~= 0)) {
+        return 0;
+    }
+    RequestData__sinit = 1;
+    Object__clinit();
+    RequestData__sv_REQUEST = jr_str(jr_lit(jls_fd6b72d5232ecc77));
+    RequestData__sv_PARAMETER = jr_str(jr_lit(jls_feba4455228053b3));
+    RequestData__sv_VIEWS = jr_str(jr_lit(jls_b11994d43dfadc02));
+    RequestData__sv_VISITORS = jr_str(jr_lit(jls_66d4e1d0b312b58b));
+    return 0;
+    return 0;
+];
+! jfn RequestData__initFields 1
+[ RequestData__initFields this;
+    return 0;
+    return 0;
+];
+! jfn RequestData__init_0 1
+[ RequestData__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    RequestData__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn RequestData__new_0 0
+[ RequestData__new_0 this;
+    RequestData__clinit();
+    this = jnew(jcid_RequestData, jsize_RequestData);
+    RequestData__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jstr jls_66d4e1d0b312b58b 82 69 81 85 69 83 84 68 65 84 65 95 86 73 83 73 84 79 82 83
+! jstr jls_b11994d43dfadc02 82 69 81 85 69 83 84 68 65 84 65 95 86 73 69 87 83
+! jstr jls_fd6b72d5232ecc77 82 69 81 85 69 83 84 68 65 84 65 95 82 69 81 85 69 83 84
+! jstr jls_feba4455228053b3 82 69 81 85 69 83 84 68 65 84 65 95 80 65 82 65 77 69 84 69 82
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall RequestData__clinit 0
+! jcall RequestData__initFields 1
+! jcall RequestData__init_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

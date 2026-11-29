@@ -1,0 +1,62 @@
+! jpackage org.allbinary.logic.system.os
+! jclass NoOperatingSystem extends GenericOperatingSystem
+Global NoOperatingSystem__sinit = 0;
+Global NoOperatingSystem__sv_NO_OPERATING_SYSTEM = 0;
+! jfn NoOperatingSystem__sget_NO_OPERATING_SYSTEM 0
+[ NoOperatingSystem__sget_NO_OPERATING_SYSTEM;
+    NoOperatingSystem__clinit();
+    return NoOperatingSystem__sv_NO_OPERATING_SYSTEM;
+    return 0;
+];
+! jfn NoOperatingSystem__sset_NO_OPERATING_SYSTEM 1
+[ NoOperatingSystem__sset_NO_OPERATING_SYSTEM v;
+    NoOperatingSystem__clinit();
+    NoOperatingSystem__sv_NO_OPERATING_SYSTEM = v;
+    return v;
+    return 0;
+];
+! jfn NoOperatingSystem__clinit 0
+[ NoOperatingSystem__clinit;
+    if ((NoOperatingSystem__sinit ~= 0)) {
+        return 0;
+    }
+    NoOperatingSystem__sinit = 1;
+    GenericOperatingSystem__clinit();
+    NoOperatingSystem__sv_NO_OPERATING_SYSTEM = GenericOperatingSystem__new_0();
+    return 0;
+    return 0;
+];
+! jfn NoOperatingSystem__initFields 1
+[ NoOperatingSystem__initFields this;
+    return 0;
+    return 0;
+];
+! jfn NoOperatingSystem__init_0 1
+[ NoOperatingSystem__init_0 this;
+    GenericOperatingSystem__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    NoOperatingSystem__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn NoOperatingSystem__new_0 0
+[ NoOperatingSystem__new_0 this;
+    NoOperatingSystem__clinit();
+    this = jnew(jcid_NoOperatingSystem, jsize_NoOperatingSystem);
+    NoOperatingSystem__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall GenericOperatingSystem__clinit 0
+! jcall GenericOperatingSystem__init_0 1
+! jcall GenericOperatingSystem__new_0 0
+! jcall NoOperatingSystem__clinit 0
+! jcall NoOperatingSystem__initFields 1
+! jcall NoOperatingSystem__init_0 1
+! jcall jnew 2
+

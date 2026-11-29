@@ -1,0 +1,72 @@
+! jpackage org.allbinary.game.input
+! jclass KeyFactoryInitializer extends Init
+! jfield KeyFactoryInitializer logUtil
+Global KeyFactoryInitializer__sinit = 0;
+! jfn KeyFactoryInitializer__clinit 0
+[ KeyFactoryInitializer__clinit;
+    if ((KeyFactoryInitializer__sinit ~= 0)) {
+        return 0;
+    }
+    KeyFactoryInitializer__sinit = 1;
+    Init__clinit();
+    return 0;
+    return 0;
+];
+! jfn KeyFactoryInitializer__initFields 1
+[ KeyFactoryInitializer__initFields this;
+    KeyFactoryInitializer__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn KeyFactoryInitializer__init_0 1
+[ KeyFactoryInitializer__init_0 this;
+    Init__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return KeyFactoryInitializer__initFields(this);
+    return 0;
+];
+! jfn KeyFactoryInitializer__new_0 0
+[ KeyFactoryInitializer__new_0 this;
+    KeyFactoryInitializer__clinit();
+    this = jnew(jcid_KeyFactoryInitializer, jsize_KeyFactoryInitializer);
+    KeyFactoryInitializer__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn KeyFactoryInitializer__m_init_0 1
+[ KeyFactoryInitializer__m_init_0 this;
+    jm_putF_3__hSOS(KeyFactoryInitializer__uget_logUtil(this), jgetf_START(KeyFactoryInitializer__uget_commonStrings(this)), this, jgetf_INIT(KeyFactoryInitializer__uget_commonStrings(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_initWithRange_2__hII(SmallIntegerSingletonFactory__s_getInstance_0(), 720, 6);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall Init__clinit 0
+! jcall Init__init_0 1
+! jcall KeyFactoryInitializer__clinit 0
+! jcall KeyFactoryInitializer__initFields 1
+! jcall KeyFactoryInitializer__init_0 1
+! jcall KeyFactoryInitializer__uget_commonStrings 1
+! jcall KeyFactoryInitializer__uget_logUtil 1
+! jcall KeyFactoryInitializer__uset_logUtil 2
+! jcall LogUtil__s_getInstance_0 0
+! jcall SmallIntegerSingletonFactory__s_getInstance_0 0
+! jcall jgetf_INIT 1
+! jcall jgetf_START 1
+! jcall jm_initWithRange_2__hII 3
+! jcall jm_putF_3__hSOS 4
+! jcall jnew 2
+

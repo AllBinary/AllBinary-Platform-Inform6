@@ -1,0 +1,149 @@
+! jpackage org.allbinary.animation.image
+! jclass AdjustedImageArrayRotationAnimation extends ImageArrayRotationAnimation
+! jfield AdjustedImageArrayRotationAnimation dx dy
+Global AdjustedImageArrayRotationAnimation__sinit = 0;
+! jfn AdjustedImageArrayRotationAnimation__clinit 0
+[ AdjustedImageArrayRotationAnimation__clinit;
+    if ((AdjustedImageArrayRotationAnimation__sinit ~= 0)) {
+        return 0;
+    }
+    AdjustedImageArrayRotationAnimation__sinit = 1;
+    ImageArrayRotationAnimation__clinit();
+    return 0;
+    return 0;
+];
+! jfn AdjustedImageArrayRotationAnimation__initFields 1
+[ AdjustedImageArrayRotationAnimation__initFields this;
+    return 0;
+    return 0;
+];
+! jfn AdjustedImageArrayRotationAnimation__s_createAdjustedImageArrayRotationAnimationInfo_2__pOO 2
+[ AdjustedImageArrayRotationAnimation__s_createAdjustedImageArrayRotationAnimationInfo_2__pOO p_anyType p_animationBehavior l_anyType l_animationBehavior l_imageRotationAnimationInfo;
+    AdjustedImageArrayRotationAnimation__clinit();
+    l_anyType = p_anyType;
+    l_animationBehavior = p_animationBehavior;
+    l_imageRotationAnimationInfo = l_anyType;
+    return AdjustedImageArrayRotationAnimation__new_6(jm_getImageArray_0(l_imageRotationAnimationInfo), jm_getAngleInfoP_0(l_imageRotationAnimationInfo), jm_getTotalAngle_0(l_imageRotationAnimationInfo), jm_getDx_0(l_imageRotationAnimationInfo), jm_getDy_0(l_imageRotationAnimationInfo), l_animationBehavior);
+    return 0;
+    return 0;
+];
+! jfn AdjustedImageArrayRotationAnimation__s_createAnimation_4__pAOIO 4
+[ AdjustedImageArrayRotationAnimation__s_createAnimation_4__pAOIO p_imageArray p_angleInfo p_totalAngle p_animationBehavior l_imageArray l_angleInfo l_totalAngle l_animationBehavior;
+    AdjustedImageArrayRotationAnimation__clinit();
+    l_imageArray = p_imageArray;
+    l_angleInfo = p_angleInfo;
+    l_totalAngle = p_totalAngle;
+    l_animationBehavior = p_animationBehavior;
+    return AdjustedImageArrayRotationAnimation__new_6(l_imageArray, l_angleInfo, l_totalAngle, (0 - (jishr(jm_getWidth_0(jr_aget(l_imageArray, 0)), 2))), (0 - (jishr(jm_getHeight_0(jr_aget(l_imageArray, 0)), 2))), l_animationBehavior);
+    return 0;
+    return 0;
+];
+! jfn AdjustedImageArrayRotationAnimation__init_6 7
+[ AdjustedImageArrayRotationAnimation__init_6 this p_imageArray p_angleInfo p_totalAngle p_dx p_dy p_animationBehavior l_imageArray l_angleInfo l_totalAngle l_dx l_dy l_animationBehavior;
+    l_imageArray = p_imageArray;
+    l_angleInfo = p_angleInfo;
+    l_totalAngle = p_totalAngle;
+    l_dx = p_dx;
+    l_dy = p_dy;
+    l_animationBehavior = p_animationBehavior;
+    ImageArrayRotationAnimation__init_4(this, l_imageArray, l_angleInfo, l_totalAngle, l_animationBehavior);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AdjustedImageArrayRotationAnimation__initFields(this);
+    jm_init_2__hII(this, l_dx, l_dy);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AdjustedImageArrayRotationAnimation__new_6 6
+[ AdjustedImageArrayRotationAnimation__new_6 p_imageArray p_angleInfo p_totalAngle p_dx p_dy p_animationBehavior this;
+    AdjustedImageArrayRotationAnimation__clinit();
+    this = jnew(jcid_AdjustedImageArrayRotationAnimation, jsize_AdjustedImageArrayRotationAnimation);
+    AdjustedImageArrayRotationAnimation__init_6(this, p_imageArray, p_angleInfo, p_totalAngle, p_dx, p_dy, p_animationBehavior);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AdjustedImageArrayRotationAnimation__m_init_2__pII 3
+[ AdjustedImageArrayRotationAnimation__m_init_2__pII this p_dx p_dy l_dx l_dy;
+    l_dx = p_dx;
+    l_dy = p_dy;
+    jm_setDx_1__hI(this, l_dx);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setDy_1__hI(this, l_dy);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AdjustedImageArrayRotationAnimation__m_paintXY_3__pOII 4
+[ AdjustedImageArrayRotationAnimation__m_paintXY_3__pOII this p_graphics p_x p_y l_graphics l_x l_y;
+    l_graphics = p_graphics;
+    l_x = p_x;
+    l_y = p_y;
+    ImageArrayRotationAnimation__m_paintXY_3__hOII(this, l_graphics, (l_x + AdjustedImageArrayRotationAnimation__uget_dx(this)), (l_y + AdjustedImageArrayRotationAnimation__uget_dy(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AdjustedImageArrayRotationAnimation__m_setDx_1__pI 2
+[ AdjustedImageArrayRotationAnimation__m_setDx_1__pI this p_dx l_dx;
+    l_dx = p_dx;
+    AdjustedImageArrayRotationAnimation__uset_dx(this, l_dx);
+    return 0;
+    return 0;
+];
+! jfn AdjustedImageArrayRotationAnimation__m_getDx_0 1
+[ AdjustedImageArrayRotationAnimation__m_getDx_0 this;
+    return AdjustedImageArrayRotationAnimation__uget_dx(this);
+    return 0;
+    return 0;
+];
+! jfn AdjustedImageArrayRotationAnimation__m_setDy_1__pI 2
+[ AdjustedImageArrayRotationAnimation__m_setDy_1__pI this p_dy l_dy;
+    l_dy = p_dy;
+    AdjustedImageArrayRotationAnimation__uset_dy(this, l_dy);
+    return 0;
+    return 0;
+];
+! jfn AdjustedImageArrayRotationAnimation__m_getDy_0 1
+[ AdjustedImageArrayRotationAnimation__m_getDy_0 this;
+    return AdjustedImageArrayRotationAnimation__uget_dy(this);
+    return 0;
+    return 0;
+];
+! jcall AdjustedImageArrayRotationAnimation__clinit 0
+! jcall AdjustedImageArrayRotationAnimation__initFields 1
+! jcall AdjustedImageArrayRotationAnimation__init_6 7
+! jcall AdjustedImageArrayRotationAnimation__new_6 6
+! jcall AdjustedImageArrayRotationAnimation__uget_dx 1
+! jcall AdjustedImageArrayRotationAnimation__uget_dy 1
+! jcall AdjustedImageArrayRotationAnimation__uset_dx 2
+! jcall AdjustedImageArrayRotationAnimation__uset_dy 2
+! jcall ImageArrayRotationAnimation__clinit 0
+! jcall ImageArrayRotationAnimation__init_4 5
+! jcall ImageArrayRotationAnimation__m_paintXY_3__hOII 4
+! jcall jishr 2
+! jcall jm_getAngleInfoP_0 1
+! jcall jm_getDx_0 1
+! jcall jm_getDy_0 1
+! jcall jm_getHeight_0 1
+! jcall jm_getImageArray_0 1
+! jcall jm_getTotalAngle_0 1
+! jcall jm_getWidth_0 1
+! jcall jm_init_2__hII 3
+! jcall jm_setDx_1__hI 2
+! jcall jm_setDy_1__hI 2
+! jcall jnew 2
+! jcall jr_aget 2
+

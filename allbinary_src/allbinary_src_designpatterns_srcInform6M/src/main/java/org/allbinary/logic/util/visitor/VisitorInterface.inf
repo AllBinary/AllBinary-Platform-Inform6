@@ -1,0 +1,14 @@
+! jpackage org.allbinary.logic.util.visitor
+! jinterface VisitorInterface
+! jabstract VisitorInterface visit_1
+Global VisitorInterface__sinit = 0;
+! jfn VisitorInterface__clinit 0
+[ VisitorInterface__clinit;
+    if ((VisitorInterface__sinit ~= 0)) {
+        return 0;
+    }
+    VisitorInterface__sinit = 1;
+    return 0;
+    return 0;
+];
+

@@ -1,0 +1,326 @@
+! jpackage org.allbinary.media.image.analysis
+! jclass ImageAnalysis extends Object
+! jfield ImageAnalysis logUtil
+Global ImageAnalysis__sinit = 0;
+Global ImageAnalysis__sv_instance = 0;
+! jfn ImageAnalysis__sget_instance 0
+[ ImageAnalysis__sget_instance;
+    ImageAnalysis__clinit();
+    return ImageAnalysis__sv_instance;
+    return 0;
+];
+! jfn ImageAnalysis__sset_instance 1
+[ ImageAnalysis__sset_instance v;
+    ImageAnalysis__clinit();
+    ImageAnalysis__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn ImageAnalysis__clinit 0
+[ ImageAnalysis__clinit;
+    if ((ImageAnalysis__sinit ~= 0)) {
+        return 0;
+    }
+    ImageAnalysis__sinit = 1;
+    Object__clinit();
+    ImageAnalysis__sv_instance = ImageAnalysis__new_0();
+    return 0;
+    return 0;
+];
+! jfn ImageAnalysis__initFields 1
+[ ImageAnalysis__initFields this;
+    ImageAnalysis__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ImageAnalysis__s_getInstance_0 0
+[ ImageAnalysis__s_getInstance_0;
+    ImageAnalysis__clinit();
+    return ImageAnalysis__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn ImageAnalysis__init_0 1
+[ ImageAnalysis__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ImageAnalysis__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn ImageAnalysis__new_0 0
+[ ImageAnalysis__new_0 this;
+    ImageAnalysis__clinit();
+    this = jnew(jcid_ImageAnalysis, jsize_ImageAnalysis);
+    ImageAnalysis__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ImageAnalysis__m_process_2__pAO 3
+[ ImageAnalysis__m_process_2__pAO this p_bufferedImageArray p_colorRangeInterface l_bufferedImageArray l_colorRangeInterface l_commonStrings l_imageAnalysisResultsArray l_index jfirst_N69377;
+    l_bufferedImageArray = p_bufferedImageArray;
+    l_colorRangeInterface = p_colorRangeInterface;
+    l_commonStrings = CommonStrings__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_putF_3__hSOS(ImageAnalysis__uget_logUtil(this), jr_concat(jgetf_START(CommonLabels__s_getInstance_0()), jm_toString_0(l_colorRangeInterface)), this, jgetf_PROCESS(l_commonStrings));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_imageAnalysisResultsArray = jr_newArray(jr_alen(l_bufferedImageArray));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_index = 0;
+    jfirst_N69377 = 1;
+    while (1) {
+        if ((~~ jfirst_N69377)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N69377 = 0;
+        if ((~~ (l_index < jr_alen(l_bufferedImageArray)))) {
+            break;
+        }
+        jr_aset(l_imageAnalysisResultsArray, l_index, ImageAnalysis__s_process_2__hOO(jr_aget(l_bufferedImageArray, l_index), l_colorRangeInterface));
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_imageAnalysisResultsArray;
+    return 0;
+    return 0;
+];
+! jfn ImageAnalysis__s_process_2__pOO 2
+[ ImageAnalysis__s_process_2__pOO p_bufferedImage p_colorRangeInterface l_bufferedImage l_colorRangeInterface l_imageAnalysisResults l_redTotal l_greenTotal l_blueTotal l_indexY jfirst_N69755 l_indexX jfirst_N69763 l_keyInteger l_colorCacheable l_color l_totalPixels l_colorAverage;
+    ImageAnalysis__clinit();
+    l_bufferedImage = p_bufferedImage;
+    l_colorRangeInterface = p_colorRangeInterface;
+    l_imageAnalysisResults = ImageAnalysisResults__new_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_redTotal = 0;
+    l_greenTotal = 0;
+    l_blueTotal = 0;
+    l_indexY = 0;
+    jfirst_N69755 = 1;
+    while (1) {
+        if ((~~ jfirst_N69755)) {
+            l_indexY = (l_indexY + 1);
+        }
+        jfirst_N69755 = 0;
+        if ((~~ (l_indexY < jm_getHeight_0(l_bufferedImage)))) {
+            break;
+        }
+        l_indexX = 0;
+        jfirst_N69763 = 1;
+        while (1) {
+            if ((~~ jfirst_N69763)) {
+                l_indexX = (l_indexX + 1);
+            }
+            jfirst_N69763 = 0;
+            if ((~~ (l_indexX < jm_getWidth_0(l_bufferedImage)))) {
+                break;
+            }
+            l_keyInteger = Integer__s_valueOf_1__hU(jm_getRGB_2__hII(l_bufferedImage, l_indexX, l_indexY));
+            if ((jexc ~= 0)) {
+                break;
+            }
+            l_colorCacheable = jm_get_1__hO(ColorCacheFactory__s_getInstance_0(), l_keyInteger);
+            if ((jexc ~= 0)) {
+                break;
+            }
+            l_color = jm_getColor_0(l_colorCacheable);
+            if ((jexc ~= 0)) {
+                break;
+            }
+            ImageAnalysis__s_processColorRangeResults_3__hOOO(l_imageAnalysisResults, l_colorRangeInterface, l_color);
+            if ((jexc ~= 0)) {
+                break;
+            }
+            ImageAnalysis__s_processImageColorResults_3__hUOO(jm_getImageColorResults_0(l_imageAnalysisResults), l_colorRangeInterface, l_color);
+            if ((jexc ~= 0)) {
+                break;
+            }
+            l_redTotal = (l_redTotal + jm_getRed_0(l_color));
+            if ((jexc ~= 0)) {
+                break;
+            }
+            l_greenTotal = (l_greenTotal + jm_getGreen_0(l_color));
+            if ((jexc ~= 0)) {
+                break;
+            }
+            l_blueTotal = (l_blueTotal + jm_getBlue_0(l_color));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_totalPixels = jm_getTotalPixelsChecked_0(jm_getImageColorRangeResults_0(l_imageAnalysisResults));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_colorAverage = jm_getColorAverage_0(jm_getImageColorResults_0(l_imageAnalysisResults));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setAvgRed_1__hD(l_colorAverage, jr_fdiv(jr_itof(l_redTotal), jr_itof(l_totalPixels)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setAvgGreen_1__hD(l_colorAverage, jr_fdiv(jr_itof(l_greenTotal), jr_itof(l_totalPixels)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setAvgBlue_1__hD(l_colorAverage, jr_fdiv(jr_itof(l_blueTotal), jr_itof(l_totalPixels)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_imageAnalysisResults;
+    return 0;
+    return 0;
+];
+! jfn ImageAnalysis__s_processColorRangeResults_3__pOOO 3
+[ ImageAnalysis__s_processColorRangeResults_3__pOOO p_imageAnalysisResults p_colorRangeInterface p_color l_imageAnalysisResults l_colorRangeInterface l_color;
+    ImageAnalysis__clinit();
+    l_imageAnalysisResults = p_imageAnalysisResults;
+    l_colorRangeInterface = p_colorRangeInterface;
+    l_color = p_color;
+    if (jm_isInRange_1__hO(l_colorRangeInterface, l_color)) {
+        jm_addMatchingPixelsChecked_0(jm_getImageColorRangeResults_0(l_imageAnalysisResults));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    else {
+    }
+    jm_addTotalPixelsChecked_0(jm_getImageColorRangeResults_0(l_imageAnalysisResults));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ImageAnalysis__s_processImageColorResults_3__pOOO 3
+[ ImageAnalysis__s_processImageColorResults_3__pOOO p_imageColorResults p_colorRangeInterface p_color l_imageColorResults l_colorRangeInterface l_color;
+    ImageAnalysis__clinit();
+    l_imageColorResults = p_imageColorResults;
+    l_colorRangeInterface = p_colorRangeInterface;
+    l_color = p_color;
+    if ((jm_getRed_0(l_color) < jm_getMinRed_0(jm_getColorRange_0(l_imageColorResults)))) {
+        jm_setMinRed_1__hI(jm_getColorRange_0(l_imageColorResults), jm_getRed_0(l_color));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jm_getGreen_0(l_color) < jm_getMinGreen_0(jm_getColorRange_0(l_imageColorResults)))) {
+        jm_setMinGreen_1__hI(jm_getColorRange_0(l_imageColorResults), jm_getGreen_0(l_color));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jm_getBlue_0(l_color) < jm_getMinBlue_0(jm_getColorRange_0(l_imageColorResults)))) {
+        jm_setMinBlue_1__hI(jm_getColorRange_0(l_imageColorResults), jm_getBlue_0(l_color));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jm_getRed_0(l_color) > jm_getMaxRed_0(jm_getColorRange_0(l_imageColorResults)))) {
+        jm_setMaxRed_1__hI(jm_getColorRange_0(l_imageColorResults), jm_getRed_0(l_color));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jm_getGreen_0(l_color) > jm_getMaxGreen_0(jm_getColorRange_0(l_imageColorResults)))) {
+        jm_setMaxGreen_1__hI(jm_getColorRange_0(l_imageColorResults), jm_getGreen_0(l_color));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jm_getBlue_0(l_color) > jm_getMaxBlue_0(jm_getColorRange_0(l_imageColorResults)))) {
+        jm_setMaxBlue_1__hI(jm_getColorRange_0(l_imageColorResults), jm_getBlue_0(l_color));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jcall ColorCacheFactory__s_getInstance_0 0
+! jcall CommonLabels__s_getInstance_0 0
+! jcall CommonStrings__s_getInstance_0 0
+! jcall ImageAnalysisResults__new_0 0
+! jcall ImageAnalysis__clinit 0
+! jcall ImageAnalysis__initFields 1
+! jcall ImageAnalysis__init_0 1
+! jcall ImageAnalysis__new_0 0
+! jcall ImageAnalysis__s_processColorRangeResults_3__hOOO 3
+! jcall ImageAnalysis__s_processImageColorResults_3__hUOO 3
+! jcall ImageAnalysis__s_process_2__hOO 2
+! jcall ImageAnalysis__sget_instance 0
+! jcall ImageAnalysis__uget_logUtil 1
+! jcall ImageAnalysis__uset_logUtil 2
+! jcall Integer__s_valueOf_1__hU 1
+! jcall LogUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jgetf_PROCESS 1
+! jcall jgetf_START 1
+! jcall jm_addMatchingPixelsChecked_0 1
+! jcall jm_addTotalPixelsChecked_0 1
+! jcall jm_getBlue_0 1
+! jcall jm_getColorAverage_0 1
+! jcall jm_getColorRange_0 1
+! jcall jm_getColor_0 1
+! jcall jm_getGreen_0 1
+! jcall jm_getHeight_0 1
+! jcall jm_getImageColorRangeResults_0 1
+! jcall jm_getImageColorResults_0 1
+! jcall jm_getMaxBlue_0 1
+! jcall jm_getMaxGreen_0 1
+! jcall jm_getMaxRed_0 1
+! jcall jm_getMinBlue_0 1
+! jcall jm_getMinGreen_0 1
+! jcall jm_getMinRed_0 1
+! jcall jm_getRGB_2__hII 3
+! jcall jm_getRed_0 1
+! jcall jm_getTotalPixelsChecked_0 1
+! jcall jm_getWidth_0 1
+! jcall jm_get_1__hO 2
+! jcall jm_isInRange_1__hO 2
+! jcall jm_putF_3__hSOS 4
+! jcall jm_setAvgBlue_1__hD 2
+! jcall jm_setAvgGreen_1__hD 2
+! jcall jm_setAvgRed_1__hD 2
+! jcall jm_setMaxBlue_1__hI 2
+! jcall jm_setMaxGreen_1__hI 2
+! jcall jm_setMaxRed_1__hI 2
+! jcall jm_setMinBlue_1__hI 2
+! jcall jm_setMinGreen_1__hI 2
+! jcall jm_setMinRed_1__hI 2
+! jcall jm_toString_0 1
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_alen 1
+! jcall jr_aset 3
+! jcall jr_concat 2
+! jcall jr_newArray 1
+

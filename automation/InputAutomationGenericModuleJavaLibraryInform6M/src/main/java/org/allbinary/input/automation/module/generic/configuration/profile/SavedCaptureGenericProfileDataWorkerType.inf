@@ -1,0 +1,113 @@
+! jpackage org.allbinary.input.automation.module.generic.configuration.profile
+! jclass SavedCaptureGenericProfileDataWorkerType extends GenericProfileDataWorkerType
+! jfield SavedCaptureGenericProfileDataWorkerType path lastFrame
+Global SavedCaptureGenericProfileDataWorkerType__sinit = 0;
+Global SavedCaptureGenericProfileDataWorkerType__sv_SAVED_CAPTURE = 0;
+! jfn SavedCaptureGenericProfileDataWorkerType__sget_SAVED_CAPTURE 0
+[ SavedCaptureGenericProfileDataWorkerType__sget_SAVED_CAPTURE;
+    SavedCaptureGenericProfileDataWorkerType__clinit();
+    return SavedCaptureGenericProfileDataWorkerType__sv_SAVED_CAPTURE;
+    return 0;
+];
+! jfn SavedCaptureGenericProfileDataWorkerType__sset_SAVED_CAPTURE 1
+[ SavedCaptureGenericProfileDataWorkerType__sset_SAVED_CAPTURE v;
+    SavedCaptureGenericProfileDataWorkerType__clinit();
+    SavedCaptureGenericProfileDataWorkerType__sv_SAVED_CAPTURE = v;
+    return v;
+    return 0;
+];
+! jfn SavedCaptureGenericProfileDataWorkerType__clinit 0
+[ SavedCaptureGenericProfileDataWorkerType__clinit;
+    if ((SavedCaptureGenericProfileDataWorkerType__sinit ~= 0)) {
+        return 0;
+    }
+    SavedCaptureGenericProfileDataWorkerType__sinit = 1;
+    GenericProfileDataWorkerType__clinit();
+    SavedCaptureGenericProfileDataWorkerType__sv_SAVED_CAPTURE = SavedCaptureGenericProfileDataWorkerType__new_3(jr_concat(jr_str(jr_lit(jls_5e38a158c3284a70)), jm_getName_0(InputImageType__sget_CAPTURE())), jr_str(jr_lit(jls_600baaa0bdf36de9)), 100);
+    return 0;
+    return 0;
+];
+! jfn SavedCaptureGenericProfileDataWorkerType__initFields 1
+[ SavedCaptureGenericProfileDataWorkerType__initFields this;
+    return 0;
+    return 0;
+];
+! jfn SavedCaptureGenericProfileDataWorkerType__init_3 4
+[ SavedCaptureGenericProfileDataWorkerType__init_3 this p_name p_path p_lastFrame l_name l_path l_lastFrame;
+    l_name = p_name;
+    l_path = p_path;
+    l_lastFrame = p_lastFrame;
+    GenericProfileDataWorkerType__init_1(this, l_name);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    SavedCaptureGenericProfileDataWorkerType__initFields(this);
+    jm_setPath_1__hS(this, l_path);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setLastFrame_1__hI(this, l_lastFrame);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn SavedCaptureGenericProfileDataWorkerType__new_3 3
+[ SavedCaptureGenericProfileDataWorkerType__new_3 p_name p_path p_lastFrame this;
+    SavedCaptureGenericProfileDataWorkerType__clinit();
+    this = jnew(jcid_SavedCaptureGenericProfileDataWorkerType, jsize_SavedCaptureGenericProfileDataWorkerType);
+    SavedCaptureGenericProfileDataWorkerType__init_3(this, p_name, p_path, p_lastFrame);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn SavedCaptureGenericProfileDataWorkerType__m_getPath_0 1
+[ SavedCaptureGenericProfileDataWorkerType__m_getPath_0 this;
+    return SavedCaptureGenericProfileDataWorkerType__uget_path(this);
+    return 0;
+    return 0;
+];
+! jfn SavedCaptureGenericProfileDataWorkerType__m_setPath_1__pS 2
+[ SavedCaptureGenericProfileDataWorkerType__m_setPath_1__pS this p_path l_path;
+    l_path = p_path;
+    SavedCaptureGenericProfileDataWorkerType__uset_path(this, l_path);
+    return 0;
+    return 0;
+];
+! jfn SavedCaptureGenericProfileDataWorkerType__m_getLastFrame_0 1
+[ SavedCaptureGenericProfileDataWorkerType__m_getLastFrame_0 this;
+    return SavedCaptureGenericProfileDataWorkerType__uget_lastFrame(this);
+    return 0;
+    return 0;
+];
+! jfn SavedCaptureGenericProfileDataWorkerType__m_setLastFrame_1__pI 2
+[ SavedCaptureGenericProfileDataWorkerType__m_setLastFrame_1__pI this p_lastFrame l_lastFrame;
+    l_lastFrame = p_lastFrame;
+    SavedCaptureGenericProfileDataWorkerType__uset_lastFrame(this, l_lastFrame);
+    return 0;
+    return 0;
+];
+! jstr jls_5e38a158c3284a70 83 97 118 101 100 32
+! jstr jls_600baaa0bdf36de9 99 58 92 115 104 97 114 101 92 99 97 112 116 117 114 101 115 92 50 92
+! jcall GenericProfileDataWorkerType__clinit 0
+! jcall GenericProfileDataWorkerType__init_1 2
+! jcall InputImageType__sget_CAPTURE 0
+! jcall SavedCaptureGenericProfileDataWorkerType__clinit 0
+! jcall SavedCaptureGenericProfileDataWorkerType__initFields 1
+! jcall SavedCaptureGenericProfileDataWorkerType__init_3 4
+! jcall SavedCaptureGenericProfileDataWorkerType__new_3 3
+! jcall SavedCaptureGenericProfileDataWorkerType__uget_lastFrame 1
+! jcall SavedCaptureGenericProfileDataWorkerType__uget_path 1
+! jcall SavedCaptureGenericProfileDataWorkerType__uset_lastFrame 2
+! jcall SavedCaptureGenericProfileDataWorkerType__uset_path 2
+! jcall jm_getName_0 1
+! jcall jm_setLastFrame_1__hI 2
+! jcall jm_setPath_1__hS 2
+! jcall jnew 2
+! jcall jr_concat 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

@@ -1,0 +1,131 @@
+! jpackage org.allbinary.graphics.draw
+! jclass CanvasDrawLineString extends Object implements UpdateMyFontInterface
+! jfield CanvasDrawLineString drawStringUtil myFontProcessor x y fontHeight
+Global CanvasDrawLineString__sinit = 0;
+Global CanvasDrawLineString__sv_NULL_CANVAS_DRAW_LINE_STRING = 0;
+! jfn CanvasDrawLineString__sget_NULL_CANVAS_DRAW_LINE_STRING 0
+[ CanvasDrawLineString__sget_NULL_CANVAS_DRAW_LINE_STRING;
+    CanvasDrawLineString__clinit();
+    return CanvasDrawLineString__sv_NULL_CANVAS_DRAW_LINE_STRING;
+    return 0;
+];
+! jfn CanvasDrawLineString__sset_NULL_CANVAS_DRAW_LINE_STRING 1
+[ CanvasDrawLineString__sset_NULL_CANVAS_DRAW_LINE_STRING v;
+    CanvasDrawLineString__clinit();
+    CanvasDrawLineString__sv_NULL_CANVAS_DRAW_LINE_STRING = v;
+    return v;
+    return 0;
+];
+! jfn CanvasDrawLineString__clinit 0
+[ CanvasDrawLineString__clinit;
+    if ((CanvasDrawLineString__sinit ~= 0)) {
+        return 0;
+    }
+    CanvasDrawLineString__sinit = 1;
+    Object__clinit();
+    CanvasDrawLineString__sv_NULL_CANVAS_DRAW_LINE_STRING = CanvasDrawLineString__new_2(0, 0);
+    return 0;
+    return 0;
+];
+! jfn CanvasDrawLineString__initFields 1
+[ CanvasDrawLineString__initFields this;
+    CanvasDrawLineString__uset_drawStringUtil(this, DrawStringUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CanvasDrawLineString__uset_myFontProcessor(this, UpdateMyFontProcessor__new_1(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CanvasDrawLineString__uset_fontHeight(this, 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn CanvasDrawLineString__init_2 3
+[ CanvasDrawLineString__init_2 this p_x p_y l_x l_y;
+    l_x = p_x;
+    l_y = p_y;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CanvasDrawLineString__initFields(this);
+    CanvasDrawLineString__uset_x(this, l_x);
+    CanvasDrawLineString__uset_y(this, l_y);
+    return 0;
+    return 0;
+];
+! jfn CanvasDrawLineString__new_2 2
+[ CanvasDrawLineString__new_2 p_x p_y this;
+    CanvasDrawLineString__clinit();
+    this = jnew(jcid_CanvasDrawLineString, jsize_CanvasDrawLineString);
+    CanvasDrawLineString__init_2(this, p_x, p_y);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn CanvasDrawLineString__m_updateMeasurement_1__pO 2
+[ CanvasDrawLineString__m_updateMeasurement_1__pO this p_graphics l_graphics l_font;
+    l_graphics = p_graphics;
+    l_font = jm_getFont_0(l_graphics);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CanvasDrawLineString__uset_fontHeight(this, jm_getHeight_0(l_font));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CanvasDrawLineString__uset_myFontProcessor(this, MyFontProcessor__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn CanvasDrawLineString__m_paint_3__pOSI 4
+[ CanvasDrawLineString__m_paint_3__pOSI this p_graphics p_string p_line l_graphics l_string l_line;
+    l_graphics = p_graphics;
+    l_string = p_string;
+    l_line = p_line;
+    jm_process_1__hO(CanvasDrawLineString__uget_myFontProcessor(this), l_graphics);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_drawCenterString_6__hOSIIII(CanvasDrawLineString__uget_drawStringUtil(this), l_graphics, l_string, 0, jm_length_0(l_string), CanvasDrawLineString__uget_x(this), (CanvasDrawLineString__uget_y(this) + ((l_line * CanvasDrawLineString__uget_fontHeight(this)))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall CanvasDrawLineString__clinit 0
+! jcall CanvasDrawLineString__initFields 1
+! jcall CanvasDrawLineString__init_2 3
+! jcall CanvasDrawLineString__new_2 2
+! jcall CanvasDrawLineString__uget_drawStringUtil 1
+! jcall CanvasDrawLineString__uget_fontHeight 1
+! jcall CanvasDrawLineString__uget_myFontProcessor 1
+! jcall CanvasDrawLineString__uget_x 1
+! jcall CanvasDrawLineString__uget_y 1
+! jcall CanvasDrawLineString__uset_drawStringUtil 2
+! jcall CanvasDrawLineString__uset_fontHeight 2
+! jcall CanvasDrawLineString__uset_myFontProcessor 2
+! jcall CanvasDrawLineString__uset_x 2
+! jcall CanvasDrawLineString__uset_y 2
+! jcall DrawStringUtil__s_getInstance_0 0
+! jcall MyFontProcessor__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall UpdateMyFontProcessor__new_1 1
+! jcall jm_drawCenterString_6__hOSIIII 7
+! jcall jm_getFont_0 1
+! jcall jm_getHeight_0 1
+! jcall jm_length_0 1
+! jcall jm_process_1__hO 2
+! jcall jnew 2
+

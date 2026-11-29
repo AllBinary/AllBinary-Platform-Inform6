@@ -1,0 +1,17 @@
+! jpackage org.allbinary.canvas
+! jinterface FullScreenInterface
+! jabstract FullScreenInterface isFullScreenMode_0
+! jabstract FullScreenInterface setFullScreenMode_1
+! jabstract FullScreenInterface stopWaiting_0
+! jabstract FullScreenInterface waitOnNotify_1
+Global FullScreenInterface__sinit = 0;
+! jfn FullScreenInterface__clinit 0
+[ FullScreenInterface__clinit;
+    if ((FullScreenInterface__sinit ~= 0)) {
+        return 0;
+    }
+    FullScreenInterface__sinit = 1;
+    return 0;
+    return 0;
+];
+

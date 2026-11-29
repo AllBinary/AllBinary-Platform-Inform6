@@ -1,0 +1,123 @@
+! jpackage org.allbinary.game.displayable.canvas
+! jclass EndGameProcessor extends Processor
+! jfield EndGameProcessor gameStateFactory gameCanvas WAIT
+Global EndGameProcessor__sinit = 0;
+! jfn EndGameProcessor__clinit 0
+[ EndGameProcessor__clinit;
+    if ((EndGameProcessor__sinit ~= 0)) {
+        return 0;
+    }
+    EndGameProcessor__sinit = 1;
+    Processor__clinit();
+    return 0;
+    return 0;
+];
+! jfn EndGameProcessor__initFields 1
+[ EndGameProcessor__initFields this;
+    EndGameProcessor__uset_gameStateFactory(this, GameStateFactory__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    EndGameProcessor__uset_WAIT(this, 5000);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn EndGameProcessor__init_1 2
+[ EndGameProcessor__init_1 this p_gameCanvas l_gameCanvas;
+    l_gameCanvas = p_gameCanvas;
+    Processor__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    EndGameProcessor__initFields(this);
+    EndGameProcessor__uset_gameCanvas(this, l_gameCanvas);
+    return 0;
+    return 0;
+];
+! jfn EndGameProcessor__new_1 1
+[ EndGameProcessor__new_1 p_gameCanvas this;
+    EndGameProcessor__clinit();
+    this = jnew(jcid_EndGameProcessor, jsize_EndGameProcessor);
+    EndGameProcessor__init_1(this, p_gameCanvas);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn EndGameProcessor__m_process_0 1
+[ EndGameProcessor__m_process_0 this l_highScoresBase l_highScores;
+    if (jm_isHighScoreSubmitted_0(EndGameProcessor__uget_gameCanvas(this))) {
+        if (jm_isElapsedTNT_1__hL(jm_getGameStateTimeHelper_0(EndGameProcessor__uget_gameCanvas(this)), EndGameProcessor__uget_WAIT(this))) {
+            if ((jm_getGameState_0(EndGameProcessor__uget_gameCanvas(this)) == jgetf_SHOW_END_RESULT_GAME_STATE(EndGameProcessor__uget_gameStateFactory(this)))) {
+                l_highScoresBase = jgetf_highScoresHelper(EndGameProcessor__uget_gameCanvas(this));
+                l_highScores = jm_getSelectedHighScores_0(l_highScoresBase);
+                if ((jexc ~= 0)) {
+                    return 0;
+                }
+                if ((l_highScores ~= NullHighScoresSingletonFactory__s_getInstance_0())) {
+                    jm_selectHighScores_0(l_highScoresBase);
+                    if ((jexc ~= 0)) {
+                        return 0;
+                    }
+                    jm_setHighScores_1__hO(jm_getRealHighScoresPaintable_0(EndGameProcessor__uget_gameCanvas(this)), l_highScores);
+                    if ((jexc ~= 0)) {
+                        return 0;
+                    }
+                    jm_setGameState_1__hU(EndGameProcessor__uget_gameCanvas(this), jgetf_SHOW_HIGH_SCORE_GAME_STATE(EndGameProcessor__uget_gameStateFactory(this)));
+                    if ((jexc ~= 0)) {
+                        return 0;
+                    }
+                    jm_setHighScoresPaintable_1__hU(EndGameProcessor__uget_gameCanvas(this), jm_getRealHighScoresPaintable_0(EndGameProcessor__uget_gameCanvas(this)));
+                    if ((jexc ~= 0)) {
+                        return 0;
+                    }
+                }
+            }
+            else if ((jm_getGameState_0(EndGameProcessor__uget_gameCanvas(this)) == jgetf_SHOW_HIGH_SCORE_GAME_STATE(EndGameProcessor__uget_gameStateFactory(this)))) {
+                jm_setGameState_1__hU(EndGameProcessor__uget_gameCanvas(this), jgetf_SHOW_END_RESULT_GAME_STATE(EndGameProcessor__uget_gameStateFactory(this)));
+                if ((jexc ~= 0)) {
+                    return 0;
+                }
+                jm_setHighScoresPaintable_1__hU(EndGameProcessor__uget_gameCanvas(this), NullPaintable__s_getInstance_0());
+                if ((jexc ~= 0)) {
+                    return 0;
+                }
+            }
+        }
+    }
+    return 0;
+    return 0;
+];
+! jcall EndGameProcessor__clinit 0
+! jcall EndGameProcessor__initFields 1
+! jcall EndGameProcessor__init_1 2
+! jcall EndGameProcessor__uget_WAIT 1
+! jcall EndGameProcessor__uget_gameCanvas 1
+! jcall EndGameProcessor__uget_gameStateFactory 1
+! jcall EndGameProcessor__uset_WAIT 2
+! jcall EndGameProcessor__uset_gameCanvas 2
+! jcall EndGameProcessor__uset_gameStateFactory 2
+! jcall GameStateFactory__s_getInstance_0 0
+! jcall NullHighScoresSingletonFactory__s_getInstance_0 0
+! jcall NullPaintable__s_getInstance_0 0
+! jcall Processor__clinit 0
+! jcall Processor__init_0 1
+! jcall jgetf_SHOW_END_RESULT_GAME_STATE 1
+! jcall jgetf_SHOW_HIGH_SCORE_GAME_STATE 1
+! jcall jgetf_highScoresHelper 1
+! jcall jm_getGameStateTimeHelper_0 1
+! jcall jm_getGameState_0 1
+! jcall jm_getRealHighScoresPaintable_0 1
+! jcall jm_getSelectedHighScores_0 1
+! jcall jm_isElapsedTNT_1__hL 2
+! jcall jm_isHighScoreSubmitted_0 1
+! jcall jm_selectHighScores_0 1
+! jcall jm_setGameState_1__hU 2
+! jcall jm_setHighScoresPaintable_1__hU 2
+! jcall jm_setHighScores_1__hO 2
+! jcall jnew 2
+

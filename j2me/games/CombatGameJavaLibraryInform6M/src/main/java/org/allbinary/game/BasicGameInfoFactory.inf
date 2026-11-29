@@ -1,0 +1,102 @@
+! jpackage org.allbinary.game
+! jclass BasicGameInfoFactory extends Object
+! jfield BasicGameInfoFactory currentReleaseIndex currentDestroyIndex total
+Global BasicGameInfoFactory__sinit = 0;
+Global BasicGameInfoFactory__sv_SINGLETON = 0;
+! jfn BasicGameInfoFactory__sget_SINGLETON 0
+[ BasicGameInfoFactory__sget_SINGLETON;
+    BasicGameInfoFactory__clinit();
+    return BasicGameInfoFactory__sv_SINGLETON;
+    return 0;
+];
+! jfn BasicGameInfoFactory__sset_SINGLETON 1
+[ BasicGameInfoFactory__sset_SINGLETON v;
+    BasicGameInfoFactory__clinit();
+    BasicGameInfoFactory__sv_SINGLETON = v;
+    return v;
+    return 0;
+];
+! jfn BasicGameInfoFactory__clinit 0
+[ BasicGameInfoFactory__clinit;
+    if ((BasicGameInfoFactory__sinit ~= 0)) {
+        return 0;
+    }
+    BasicGameInfoFactory__sinit = 1;
+    Object__clinit();
+    BasicGameInfoFactory__sv_SINGLETON = BasicGameInfoFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn BasicGameInfoFactory__initFields 1
+[ BasicGameInfoFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn BasicGameInfoFactory__s_getInstance_0 0
+[ BasicGameInfoFactory__s_getInstance_0;
+    BasicGameInfoFactory__clinit();
+    return BasicGameInfoFactory__sget_SINGLETON();
+    return 0;
+    return 0;
+];
+! jfn BasicGameInfoFactory__init_0 1
+[ BasicGameInfoFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicGameInfoFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn BasicGameInfoFactory__new_0 0
+[ BasicGameInfoFactory__new_0 this;
+    BasicGameInfoFactory__clinit();
+    this = jnew(jcid_BasicGameInfoFactory, jsize_BasicGameInfoFactory);
+    BasicGameInfoFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn BasicGameInfoFactory__m_init_1__pI 2
+[ BasicGameInfoFactory__m_init_1__pI this p_total l_total;
+    l_total = p_total;
+    BasicGameInfoFactory__uset_currentReleaseIndex(this, 0);
+    BasicGameInfoFactory__uset_currentDestroyIndex(this, 0);
+    BasicGameInfoFactory__uset_total(this, l_total);
+    return 0;
+    return 0;
+];
+! jfn BasicGameInfoFactory__m_isPeaked_0 1
+[ BasicGameInfoFactory__m_isPeaked_0 this;
+    if ((BasicGameInfoFactory__uget_currentDestroyIndex(this) >= BasicGameInfoFactory__uget_total(this))) {
+        return 1;
+    }
+    else {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BasicGameInfoFactory__m_howManyLeft_0 1
+[ BasicGameInfoFactory__m_howManyLeft_0 this;
+    return (BasicGameInfoFactory__uget_total(this) - BasicGameInfoFactory__uget_currentDestroyIndex(this));
+    return 0;
+    return 0;
+];
+! jcall BasicGameInfoFactory__clinit 0
+! jcall BasicGameInfoFactory__initFields 1
+! jcall BasicGameInfoFactory__init_0 1
+! jcall BasicGameInfoFactory__new_0 0
+! jcall BasicGameInfoFactory__sget_SINGLETON 0
+! jcall BasicGameInfoFactory__uget_currentDestroyIndex 1
+! jcall BasicGameInfoFactory__uget_total 1
+! jcall BasicGameInfoFactory__uset_currentDestroyIndex 2
+! jcall BasicGameInfoFactory__uset_currentReleaseIndex 2
+! jcall BasicGameInfoFactory__uset_total 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

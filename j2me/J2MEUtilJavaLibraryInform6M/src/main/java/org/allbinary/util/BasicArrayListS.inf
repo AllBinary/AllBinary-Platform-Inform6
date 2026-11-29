@@ -1,0 +1,70 @@
+! jpackage org.allbinary.util
+! jclass BasicArrayListS extends BasicArrayList
+Global BasicArrayListS__sinit = 0;
+! jfn BasicArrayListS__clinit 0
+[ BasicArrayListS__clinit;
+    if ((BasicArrayListS__sinit ~= 0)) {
+        return 0;
+    }
+    BasicArrayListS__sinit = 1;
+    BasicArrayList__clinit();
+    return 0;
+    return 0;
+];
+! jfn BasicArrayListS__initFields 1
+[ BasicArrayListS__initFields this;
+    return 0;
+    return 0;
+];
+! jfn BasicArrayListS__init_1 2
+[ BasicArrayListS__init_1 this p_size l_size;
+    l_size = p_size;
+    BasicArrayList__init_1(this, jgetf_NULL_OBJECT_ARRAY(NullUtil__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicArrayListS__initFields(this);
+    if ((l_size < 0)) {
+        jthrow(IllegalArgumentException__new_1(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_41f184df1dab5fdd))), l_size))));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    BasicArrayListS__uset_objectArray(this, jr_newArray(l_size));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BasicArrayListS__new_1 1
+[ BasicArrayListS__new_1 p_size this;
+    BasicArrayListS__clinit();
+    this = jnew(jcid_BasicArrayListS, jsize_BasicArrayListS);
+    BasicArrayListS__init_1(this, p_size);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jstr jls_41f184df1dab5fdd 73 110 105 116 32 83 105 122 101 32 69 120 99 101 112 116 105 111 110 58 32
+! jcall BasicArrayListS__clinit 0
+! jcall BasicArrayListS__initFields 1
+! jcall BasicArrayListS__init_1 2
+! jcall BasicArrayListS__uset_objectArray 2
+! jcall BasicArrayList__clinit 0
+! jcall BasicArrayList__init_1 2
+! jcall IllegalArgumentException__new_1 1
+! jcall NullUtil__s_getInstance_0 0
+! jcall StringMaker__new_0 0
+! jcall jgetf_NULL_OBJECT_ARRAY 1
+! jcall jm_append_1__hS 2
+! jcall jm_appendint_1__hI 2
+! jcall jm_toString_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_newArray 1
+! jcall jr_str 1
+! jcall jthrow 1
+

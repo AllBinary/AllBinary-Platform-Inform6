@@ -1,0 +1,70 @@
+! jpackage org.allbinary.logic.communication.smtp.queue
+! jclass EmailQueueFactory extends Object
+Global EmailQueueFactory__sinit = 0;
+Global EmailQueueFactory__sv_emailQueueInterface = 0;
+! jfn EmailQueueFactory__sget_emailQueueInterface 0
+[ EmailQueueFactory__sget_emailQueueInterface;
+    EmailQueueFactory__clinit();
+    return EmailQueueFactory__sv_emailQueueInterface;
+    return 0;
+];
+! jfn EmailQueueFactory__sset_emailQueueInterface 1
+[ EmailQueueFactory__sset_emailQueueInterface v;
+    EmailQueueFactory__clinit();
+    EmailQueueFactory__sv_emailQueueInterface = v;
+    return v;
+    return 0;
+];
+! jfn EmailQueueFactory__clinit 0
+[ EmailQueueFactory__clinit;
+    if ((EmailQueueFactory__sinit ~= 0)) {
+        return 0;
+    }
+    EmailQueueFactory__sinit = 1;
+    Object__clinit();
+    EmailQueueFactory__sv_emailQueueInterface = BasicEmailQueue__s_getInstance_0();
+    return 0;
+    return 0;
+];
+! jfn EmailQueueFactory__initFields 1
+[ EmailQueueFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn EmailQueueFactory__init_0 1
+[ EmailQueueFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    EmailQueueFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn EmailQueueFactory__new_0 0
+[ EmailQueueFactory__new_0 this;
+    EmailQueueFactory__clinit();
+    this = jnew(jcid_EmailQueueFactory, jsize_EmailQueueFactory);
+    EmailQueueFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn EmailQueueFactory__s_getInstance_0 0
+[ EmailQueueFactory__s_getInstance_0;
+    EmailQueueFactory__clinit();
+    return EmailQueueFactory__sget_emailQueueInterface();
+    return 0;
+    return 0;
+];
+! jcall BasicEmailQueue__s_getInstance_0 0
+! jcall EmailQueueFactory__clinit 0
+! jcall EmailQueueFactory__initFields 1
+! jcall EmailQueueFactory__init_0 1
+! jcall EmailQueueFactory__sget_emailQueueInterface 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

@@ -1,0 +1,67 @@
+! jpackage org.allbinary.game.displayable.canvas
+! jclass GameCanvasPaintHelper extends ProcessPaintable
+! jfield GameCanvasPaintHelper gameCanvas
+Global GameCanvasPaintHelper__sinit = 0;
+! jfn GameCanvasPaintHelper__clinit 0
+[ GameCanvasPaintHelper__clinit;
+    if ((GameCanvasPaintHelper__sinit ~= 0)) {
+        return 0;
+    }
+    GameCanvasPaintHelper__sinit = 1;
+    ProcessPaintable__clinit();
+    return 0;
+    return 0;
+];
+! jfn GameCanvasPaintHelper__initFields 1
+[ GameCanvasPaintHelper__initFields this;
+    return 0;
+    return 0;
+];
+! jfn GameCanvasPaintHelper__init_1 2
+[ GameCanvasPaintHelper__init_1 this p_gameCanvas l_gameCanvas;
+    l_gameCanvas = p_gameCanvas;
+    ProcessPaintable__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GameCanvasPaintHelper__initFields(this);
+    GameCanvasPaintHelper__uset_gameCanvas(this, l_gameCanvas);
+    return 0;
+    return 0;
+];
+! jfn GameCanvasPaintHelper__new_1 1
+[ GameCanvasPaintHelper__new_1 p_gameCanvas this;
+    GameCanvasPaintHelper__clinit();
+    this = jnew(jcid_GameCanvasPaintHelper, jsize_GameCanvasPaintHelper);
+    GameCanvasPaintHelper__init_1(this, p_gameCanvas);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn GameCanvasPaintHelper__m_process_0 1
+[ GameCanvasPaintHelper__m_process_0 this;
+    return 0;
+    return 0;
+];
+! jfn GameCanvasPaintHelper__m_paint_1__pO 2
+[ GameCanvasPaintHelper__m_paint_1__pO this p_graphics l_graphics;
+    l_graphics = p_graphics;
+    jm_draw_1__hO(GameCanvasPaintHelper__uget_gameCanvas(this), l_graphics);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall GameCanvasPaintHelper__clinit 0
+! jcall GameCanvasPaintHelper__initFields 1
+! jcall GameCanvasPaintHelper__init_1 2
+! jcall GameCanvasPaintHelper__uget_gameCanvas 1
+! jcall GameCanvasPaintHelper__uset_gameCanvas 2
+! jcall ProcessPaintable__clinit 0
+! jcall ProcessPaintable__init_0 1
+! jcall jm_draw_1__hO 2
+! jcall jnew 2
+

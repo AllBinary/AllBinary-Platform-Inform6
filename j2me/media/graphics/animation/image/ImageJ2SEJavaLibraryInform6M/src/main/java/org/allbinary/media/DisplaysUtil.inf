@@ -1,0 +1,147 @@
+! jpackage org.allbinary.media
+! jclass DisplaysUtil extends Object
+Global DisplaysUtil__sinit = 0;
+Global DisplaysUtil__sv_instance = 0;
+! jfn DisplaysUtil__sget_instance 0
+[ DisplaysUtil__sget_instance;
+    DisplaysUtil__clinit();
+    return DisplaysUtil__sv_instance;
+    return 0;
+];
+! jfn DisplaysUtil__sset_instance 1
+[ DisplaysUtil__sset_instance v;
+    DisplaysUtil__clinit();
+    DisplaysUtil__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn DisplaysUtil__clinit 0
+[ DisplaysUtil__clinit;
+    if ((DisplaysUtil__sinit ~= 0)) {
+        return 0;
+    }
+    DisplaysUtil__sinit = 1;
+    Object__clinit();
+    DisplaysUtil__sv_instance = DisplaysUtil__new_0();
+    return 0;
+    return 0;
+];
+! jfn DisplaysUtil__initFields 1
+[ DisplaysUtil__initFields this;
+    return 0;
+    return 0;
+];
+! jfn DisplaysUtil__init_0 1
+[ DisplaysUtil__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return DisplaysUtil__initFields(this);
+    return 0;
+];
+! jfn DisplaysUtil__new_0 0
+[ DisplaysUtil__new_0 this;
+    DisplaysUtil__clinit();
+    this = jnew(jcid_DisplaysUtil, jsize_DisplaysUtil);
+    DisplaysUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn DisplaysUtil__s_getInstance_0 0
+[ DisplaysUtil__s_getInstance_0;
+    DisplaysUtil__clinit();
+    return DisplaysUtil__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn DisplaysUtil__m_getPrimaryScreenSize_0 1
+[ DisplaysUtil__m_getPrimaryScreenSize_0 this l_dimension;
+    l_dimension = jm_getScreenSize_0(Toolkit__s_getDefaultToolkit_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), jgetf_width(l_dimension), jgetf_height(l_dimension));
+    return 0;
+    return 0;
+];
+! jfn DisplaysUtil__m_getScreenSizesAsRectangleArray_0 1
+[ DisplaysUtil__m_getScreenSizesAsRectangleArray_0 this l_graphicsEnvironment l_graphicsDeviceArray l_graphicsDevice l_displayMode l_rectangle l_size l_rectangleArray l_index jfirst_N67116;
+    l_graphicsEnvironment = GraphicsEnvironment__s_getLocalGraphicsEnvironment_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_graphicsDeviceArray = jm_getScreenDevices_0(l_graphicsEnvironment);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_graphicsDevice = 0;
+    l_displayMode = 0;
+    l_rectangle = 0;
+    l_size = jr_alen(l_graphicsDeviceArray);
+    l_rectangleArray = jr_newArray(l_size);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_index = 0;
+    jfirst_N67116 = 1;
+    while (1) {
+        if ((~~ jfirst_N67116)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N67116 = 0;
+        if ((~~ (l_index < l_size))) {
+            break;
+        }
+        l_graphicsDevice = jr_aget(l_graphicsDeviceArray, l_index);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_displayMode = jm_getDisplayMode_0(l_graphicsDevice);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_rectangle = Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), jm_getWidth_0(l_displayMode), jm_getHeight_0(l_displayMode));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jr_aset(l_rectangleArray, l_index, l_rectangle);
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_rectangleArray;
+    return 0;
+    return 0;
+];
+! jcall DisplaysUtil__clinit 0
+! jcall DisplaysUtil__initFields 1
+! jcall DisplaysUtil__init_0 1
+! jcall DisplaysUtil__new_0 0
+! jcall DisplaysUtil__sget_instance 0
+! jcall GraphicsEnvironment__s_getLocalGraphicsEnvironment_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall PointFactory__s_getInstance_0 0
+! jcall Rectangle__new_3 3
+! jcall Toolkit__s_getDefaultToolkit_0 0
+! jcall jgetf_ZERO_ZERO 1
+! jcall jgetf_height 1
+! jcall jgetf_width 1
+! jcall jm_getDisplayMode_0 1
+! jcall jm_getHeight_0 1
+! jcall jm_getScreenDevices_0 1
+! jcall jm_getScreenSize_0 1
+! jcall jm_getWidth_0 1
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_alen 1
+! jcall jr_aset 3
+! jcall jr_newArray 1
+

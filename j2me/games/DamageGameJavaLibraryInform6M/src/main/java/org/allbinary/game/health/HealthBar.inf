@@ -1,0 +1,106 @@
+! jpackage org.allbinary.game.health
+! jclass HealthBar extends Paintable implements HealthListenerInterface
+! jfield HealthBar animationInterface healthInterface allbinaryLayer
+Global HealthBar__sinit = 0;
+! jfn HealthBar__clinit 0
+[ HealthBar__clinit;
+    if ((HealthBar__sinit ~= 0)) {
+        return 0;
+    }
+    HealthBar__sinit = 1;
+    Paintable__clinit();
+    return 0;
+    return 0;
+];
+! jfn HealthBar__initFields 1
+[ HealthBar__initFields this;
+    return 0;
+    return 0;
+];
+! jfn HealthBar__init_4 5
+[ HealthBar__init_4 this p_layerInterface p_healthInterface p_animationInterface p_direction l_layerInterface l_healthInterface l_animationInterface l_direction;
+    l_layerInterface = p_layerInterface;
+    l_healthInterface = p_healthInterface;
+    l_animationInterface = p_animationInterface;
+    l_direction = p_direction;
+    Paintable__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    HealthBar__initFields(this);
+    HealthBar__uset_allbinaryLayer(this, l_layerInterface);
+    HealthBar__uset_animationInterface(this, l_animationInterface);
+    HealthBar__uset_healthInterface(this, l_healthInterface);
+    jm_addListener_1__hO(HealthBar__uget_healthInterface(this), this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_onHealthChange_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn HealthBar__new_4 4
+[ HealthBar__new_4 p_layerInterface p_healthInterface p_animationInterface p_direction this;
+    HealthBar__clinit();
+    this = jnew(jcid_HealthBar, jsize_HealthBar);
+    HealthBar__init_4(this, p_layerInterface, p_healthInterface, p_animationInterface, p_direction);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn HealthBar__m_onHealthChange_0 1
+[ HealthBar__m_onHealthChange_0 this;
+    jm_onHealthChange_1__hI(HealthBar__uget_animationInterface(this), jidiv((jm_getHealth_0(HealthBar__uget_healthInterface(this)) * jm_getWidth_0(HealthBar__uget_allbinaryLayer(this))), jm_getMaxHealth_0(HealthBar__uget_healthInterface(this))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn HealthBar__m_paint_1__pO 2
+[ HealthBar__m_paint_1__pO this p_graphics l_graphics;
+    l_graphics = p_graphics;
+    jm_paintXY_3__hOII(HealthBar__uget_animationInterface(this), l_graphics, 0, 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn HealthBar__m_paintThreed_1__pO 2
+[ HealthBar__m_paintThreed_1__pO this p_graphics l_graphics;
+    l_graphics = p_graphics;
+    jm_paintThreedXYZ_4__hOIII(HealthBar__uget_animationInterface(this), l_graphics, 0, 0, 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall HealthBar__clinit 0
+! jcall HealthBar__initFields 1
+! jcall HealthBar__init_4 5
+! jcall HealthBar__uget_allbinaryLayer 1
+! jcall HealthBar__uget_animationInterface 1
+! jcall HealthBar__uget_healthInterface 1
+! jcall HealthBar__uset_allbinaryLayer 2
+! jcall HealthBar__uset_animationInterface 2
+! jcall HealthBar__uset_healthInterface 2
+! jcall Paintable__clinit 0
+! jcall Paintable__init_0 1
+! jcall jidiv 2
+! jcall jm_addListener_1__hO 2
+! jcall jm_getHealth_0 1
+! jcall jm_getMaxHealth_0 1
+! jcall jm_getWidth_0 1
+! jcall jm_onHealthChange_0 1
+! jcall jm_onHealthChange_1__hI 2
+! jcall jm_paintThreedXYZ_4__hOIII 5
+! jcall jm_paintXY_3__hOII 4
+! jcall jnew 2
+

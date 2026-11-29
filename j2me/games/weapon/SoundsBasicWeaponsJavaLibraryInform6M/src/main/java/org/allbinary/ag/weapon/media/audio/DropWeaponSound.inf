@@ -1,0 +1,73 @@
+! jpackage org.allbinary.ag.weapon.media.audio
+! jclass DropWeaponSound extends CompositeSound
+Global DropWeaponSound__sinit = 0;
+Global DropWeaponSound__sv_soundInterface = 0;
+! jfn DropWeaponSound__sget_soundInterface 0
+[ DropWeaponSound__sget_soundInterface;
+    DropWeaponSound__clinit();
+    return DropWeaponSound__sv_soundInterface;
+    return 0;
+];
+! jfn DropWeaponSound__sset_soundInterface 1
+[ DropWeaponSound__sset_soundInterface v;
+    DropWeaponSound__clinit();
+    DropWeaponSound__sv_soundInterface = v;
+    return v;
+    return 0;
+];
+! jfn DropWeaponSound__clinit 0
+[ DropWeaponSound__clinit;
+    if ((DropWeaponSound__sinit ~= 0)) {
+        return 0;
+    }
+    DropWeaponSound__sinit = 1;
+    CompositeSound__clinit();
+    DropWeaponSound__sv_soundInterface = DropWeaponSound__new_0();
+    return 0;
+    return 0;
+];
+! jfn DropWeaponSound__initFields 1
+[ DropWeaponSound__initFields this;
+    return 0;
+    return 0;
+];
+! jfn DropWeaponSound__init_0 1
+[ DropWeaponSound__init_0 this;
+    CompositeSound__init_1(this, jr_str(jr_lit(jls_97571a7f80609353)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    DropWeaponSound__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn DropWeaponSound__new_0 0
+[ DropWeaponSound__new_0 this;
+    DropWeaponSound__clinit();
+    this = jnew(jcid_DropWeaponSound, jsize_DropWeaponSound);
+    DropWeaponSound__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn DropWeaponSound__s_getInstance_0 0
+[ DropWeaponSound__s_getInstance_0;
+    DropWeaponSound__clinit();
+    return DropWeaponSound__sget_soundInterface();
+    return 0;
+    return 0;
+];
+! jstr jls_97571a7f80609353 114 101 115 111 117 114 99 101 58 47 119 97 118 47 109 105 110 101 46 119 97 118
+! jcall CompositeSound__clinit 0
+! jcall CompositeSound__init_1 2
+! jcall DropWeaponSound__clinit 0
+! jcall DropWeaponSound__initFields 1
+! jcall DropWeaponSound__init_0 1
+! jcall DropWeaponSound__new_0 0
+! jcall DropWeaponSound__sget_soundInterface 0
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

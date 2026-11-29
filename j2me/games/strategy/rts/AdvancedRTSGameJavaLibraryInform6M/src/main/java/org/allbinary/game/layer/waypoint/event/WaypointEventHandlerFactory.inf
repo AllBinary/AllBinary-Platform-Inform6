@@ -1,0 +1,105 @@
+! jpackage org.allbinary.game.layer.waypoint.event
+! jclass WaypointEventHandlerFactory extends Object
+Global WaypointEventHandlerFactory__sinit = 0;
+Global WaypointEventHandlerFactory__sv_eventHandlerArray = 0;
+! jfn WaypointEventHandlerFactory__sget_eventHandlerArray 0
+[ WaypointEventHandlerFactory__sget_eventHandlerArray;
+    WaypointEventHandlerFactory__clinit();
+    return WaypointEventHandlerFactory__sv_eventHandlerArray;
+    return 0;
+];
+! jfn WaypointEventHandlerFactory__sset_eventHandlerArray 1
+[ WaypointEventHandlerFactory__sset_eventHandlerArray v;
+    WaypointEventHandlerFactory__clinit();
+    WaypointEventHandlerFactory__sv_eventHandlerArray = v;
+    return v;
+    return 0;
+];
+! jfn WaypointEventHandlerFactory__clinit 0
+[ WaypointEventHandlerFactory__clinit;
+    if ((WaypointEventHandlerFactory__sinit ~= 0)) {
+        return 0;
+    }
+    WaypointEventHandlerFactory__sinit = 1;
+    Object__clinit();
+    WaypointEventHandlerFactory__sv_eventHandlerArray = jr_ai2(jr_ai8(jr_newArray(10), 0, WaypointEventHandler__new_0(), WaypointEventHandler__new_0(), WaypointEventHandler__new_0(), WaypointEventHandler__new_0(), WaypointEventHandler__new_0(), WaypointEventHandler__new_0(), WaypointEventHandler__new_0(), WaypointEventHandler__new_0()), 8, WaypointEventHandler__new_0(), WaypointEventHandler__new_0());
+    return 0;
+    return 0;
+];
+! jfn WaypointEventHandlerFactory__initFields 1
+[ WaypointEventHandlerFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn WaypointEventHandlerFactory__init_0 1
+[ WaypointEventHandlerFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return WaypointEventHandlerFactory__initFields(this);
+    return 0;
+];
+! jfn WaypointEventHandlerFactory__new_0 0
+[ WaypointEventHandlerFactory__new_0 this;
+    WaypointEventHandlerFactory__clinit();
+    this = jnew(jcid_WaypointEventHandlerFactory, jsize_WaypointEventHandlerFactory);
+    WaypointEventHandlerFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn WaypointEventHandlerFactory__s_getInstance_1__pO 1
+[ WaypointEventHandlerFactory__s_getInstance_1__pO p_groupInterface l_groupInterface l_groupId;
+    WaypointEventHandlerFactory__clinit();
+    l_groupInterface = p_groupInterface;
+    l_groupId = jm_getGroupId_0(l_groupInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return jr_aget(WaypointEventHandlerFactory__sget_eventHandlerArray(), l_groupId);
+    return 0;
+    return 0;
+];
+! jfn WaypointEventHandlerFactory__s_removeAll_0 0
+[ WaypointEventHandlerFactory__s_removeAll_0 l_index jfirst_N67895;
+    WaypointEventHandlerFactory__clinit();
+    l_index = (jr_alen(WaypointEventHandlerFactory__sget_eventHandlerArray()) - 1);
+    jfirst_N67895 = 1;
+    while (1) {
+        if ((~~ jfirst_N67895)) {
+            l_index = (l_index - 1);
+        }
+        jfirst_N67895 = 0;
+        if ((~~ (l_index >= 0))) {
+            break;
+        }
+        jm_removeAllListeners_0(jr_aget(WaypointEventHandlerFactory__sget_eventHandlerArray(), l_index));
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall WaypointEventHandlerFactory__clinit 0
+! jcall WaypointEventHandlerFactory__initFields 1
+! jcall WaypointEventHandlerFactory__init_0 1
+! jcall WaypointEventHandlerFactory__sget_eventHandlerArray 0
+! jcall WaypointEventHandler__new_0 0
+! jcall jm_getGroupId_0 1
+! jcall jm_removeAllListeners_0 1
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_ai2 4
+! jcall jr_ai8 10
+! jcall jr_alen 1
+! jcall jr_newArray 1
+

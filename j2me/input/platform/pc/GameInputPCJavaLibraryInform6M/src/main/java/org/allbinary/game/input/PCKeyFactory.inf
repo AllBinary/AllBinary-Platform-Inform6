@@ -1,0 +1,697 @@
+! jpackage org.allbinary.game.input
+! jclass PCKeyFactory extends Object
+! jfield PCKeyFactory keyEventWrapper UNKNOWN ENTER _A _B _C _D _E _F _G _H _I _J _K _L _M _N _O _P _Q _R _S _T _U _V _W _X _Y _Z a b c d e f g h i j k l m n o p q r s t u v w x y z ZERO ONE TWO THREE FOUR FIVE SIX SEVEN EIGHT NINE DPAD_UP DPAD_DOWN DPAD_LEFT DPAD_RIGHT DPAD_UP2 DPAD_DOWN2 DPAD_LEFT2 DPAD_RIGHT2 COMMA SPACE DEL STAR QUESTION PERIOD ESCAPE BACK_SPACE
+Global PCKeyFactory__sinit = 0;
+Global PCKeyFactory__sv_SINGLETON = 0;
+! jfn PCKeyFactory__sget_SINGLETON 0
+[ PCKeyFactory__sget_SINGLETON;
+    PCKeyFactory__clinit();
+    return PCKeyFactory__sv_SINGLETON;
+    return 0;
+];
+! jfn PCKeyFactory__sset_SINGLETON 1
+[ PCKeyFactory__sset_SINGLETON v;
+    PCKeyFactory__clinit();
+    PCKeyFactory__sv_SINGLETON = v;
+    return v;
+    return 0;
+];
+! jfn PCKeyFactory__clinit 0
+[ PCKeyFactory__clinit;
+    if ((PCKeyFactory__sinit ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__sinit = 1;
+    Object__clinit();
+    PCKeyFactory__sv_SINGLETON = PCKeyFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn PCKeyFactory__initFields 1
+[ PCKeyFactory__initFields this;
+    PCKeyFactory__uset_keyEventWrapper(this, ABKeyEventWrapper__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_UNKNOWN(this, PCGameKey__new_2(jgetf_VK_UNDEFINED(PCKeyFactory__uget_keyEventWrapper(this)), jr_str(jr_lit(jls_696b031073e74bf2))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_ENTER(this, PCGameKey__new_2(5, jr_str(jr_lit(jls_f1851d5600eae616))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset__A(this, PCGameKey__new_2(jgetf_VK_A(PCKeyFactory__uget_keyEventWrapper(this)), jr_str(jr_lit(jls_7fc56270e7a70fa8))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset__B(this, PCGameKey__new_2(jgetf_VK_B(PCKeyFactory__uget_keyEventWrapper(this)), jr_str(jr_lit(jls_9d5ed678fe57bcca))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset__C(this, PCGameKey__new_2(jgetf_VK_C(PCKeyFactory__uget_keyEventWrapper(this)), jr_str(jr_lit(jls_0d61f8370cad1d41))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset__D(this, PCGameKey__new_2(jgetf_VK_D(PCKeyFactory__uget_keyEventWrapper(this)), jr_str(jr_lit(jls_f623e75af30e62bb))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset__E(this, PCGameKey__new_2(jgetf_VK_E(PCKeyFactory__uget_keyEventWrapper(this)), jr_str(jr_lit(jls_3a3ea00cfc35332c))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset__F(this, PCGameKey__new_2(jgetf_VK_F(PCKeyFactory__uget_keyEventWrapper(this)), jr_str(jr_lit(jls_800618943025315f))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset__G(this, PCGameKey__new_2(jgetf_VK_G(PCKeyFactory__uget_keyEventWrapper(this)), jr_str(jr_lit(jls_dfcf28d0734569a6))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset__H(this, PCGameKey__new_2(jgetf_VK_H(PCKeyFactory__uget_keyEventWrapper(this)), jr_str(jr_lit(jls_c1d9f50f86825a1a))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset__I(this, PCGameKey__new_2(jgetf_VK_I(PCKeyFactory__uget_keyEventWrapper(this)), jr_str(jr_lit(jls_dd7536794b63bf90))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset__J(this, PCGameKey__new_2(jgetf_VK_J(PCKeyFactory__uget_keyEventWrapper(this)), jr_str(jr_lit(jls_ff44570aca824191))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset__K(this, PCGameKey__new_2(jgetf_VK_K(PCKeyFactory__uget_keyEventWrapper(this)), jr_str(jr_lit(jls_a5f3c6a11b03839d))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset__L(this, PCGameKey__new_2(jgetf_VK_L(PCKeyFactory__uget_keyEventWrapper(this)), jr_str(jr_lit(jls_d20caec3b48a1eef))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset__M(this, PCGameKey__new_2(jgetf_VK_M(PCKeyFactory__uget_keyEventWrapper(this)), jr_str(jr_lit(jls_69691c7bdcc3ce6d))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset__N(this, PCGameKey__new_2(jgetf_VK_N(PCKeyFactory__uget_keyEventWrapper(this)), jr_str(jr_lit(jls_8d9c307cb7f3c4a3))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset__O(this, PCGameKey__new_2(jgetf_VK_O(PCKeyFactory__uget_keyEventWrapper(this)), jr_str(jr_lit(jls_f186217753c37b9b))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset__P(this, PCGameKey__new_2(jgetf_VK_P(PCKeyFactory__uget_keyEventWrapper(this)), jr_str(jr_lit(jls_44c29edb103a2872))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset__Q(this, PCGameKey__new_2(jgetf_VK_Q(PCKeyFactory__uget_keyEventWrapper(this)), jr_str(jr_lit(jls_f09564c9ca56850d))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset__R(this, PCGameKey__new_2(jgetf_VK_R(PCKeyFactory__uget_keyEventWrapper(this)), jr_str(jr_lit(jls_e1e1d3d40573127e))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset__S(this, PCGameKey__new_2(jgetf_VK_S(PCKeyFactory__uget_keyEventWrapper(this)), jr_str(jr_lit(jls_5dbc98dcc983a707))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset__T(this, PCGameKey__new_2(jgetf_VK_T(PCKeyFactory__uget_keyEventWrapper(this)), jr_str(jr_lit(jls_b9ece18c950afbfa))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset__U(this, PCGameKey__new_2(jgetf_VK_U(PCKeyFactory__uget_keyEventWrapper(this)), jr_str(jr_lit(jls_4c614360da93c0a0))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset__V(this, PCGameKey__new_2(jgetf_VK_V(PCKeyFactory__uget_keyEventWrapper(this)), jr_str(jr_lit(jls_5206560a306a2e08))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset__W(this, PCGameKey__new_2(jgetf_VK_W(PCKeyFactory__uget_keyEventWrapper(this)), jr_str(jr_lit(jls_61e9c06ea9a85a50))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset__X(this, PCGameKey__new_2(jgetf_VK_X(PCKeyFactory__uget_keyEventWrapper(this)), jr_str(jr_lit(jls_02129bb861061d1a))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset__Y(this, PCGameKey__new_2(jgetf_VK_Y(PCKeyFactory__uget_keyEventWrapper(this)), jr_str(jr_lit(jls_57cec4137b614c87))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset__Z(this, PCGameKey__new_2(jgetf_VK_Z(PCKeyFactory__uget_keyEventWrapper(this)), jr_str(jr_lit(jls_21c2e59531c87101))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_a(this, PCGameKey__new_2(97, jr_str(jr_lit(jls_0cc175b9c0f1b6a8))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_b(this, PCGameKey__new_2(98, jr_str(jr_lit(jls_92eb5ffee6ae2fec))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_c(this, PCGameKey__new_2(99, jr_str(jr_lit(jls_4a8a08f09d37b737))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_d(this, PCGameKey__new_2(100, jr_str(jr_lit(jls_8277e0910d750195))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_e(this, PCGameKey__new_2(101, jr_str(jr_lit(jls_e1671797c52e15f7))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_f(this, PCGameKey__new_2(102, jr_str(jr_lit(jls_8fa14cdd754f91cc))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_g(this, PCGameKey__new_2(103, jr_str(jr_lit(jls_b2f5ff47436671b6))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_h(this, PCGameKey__new_2(104, jr_str(jr_lit(jls_2510c39011c5be70))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_i(this, PCGameKey__new_2(105, jr_str(jr_lit(jls_865c0c0b4ab0e063))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_j(this, PCGameKey__new_2(106, jr_str(jr_lit(jls_363b122c528f54df))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_k(this, PCGameKey__new_2(107, jr_str(jr_lit(jls_8ce4b16b22b58894))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_l(this, PCGameKey__new_2(108, jr_str(jr_lit(jls_2db95e8e1a9267b7))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_m(this, PCGameKey__new_2(109, jr_str(jr_lit(jls_6f8f57715090da26))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_n(this, PCGameKey__new_2(110, jr_str(jr_lit(jls_7b8b965ad4bca0e4))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_o(this, PCGameKey__new_2(111, jr_str(jr_lit(jls_d95679752134a2d9))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_p(this, PCGameKey__new_2(112, jr_str(jr_lit(jls_83878c9117133890))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_q(this, PCGameKey__new_2(113, jr_str(jr_lit(jls_7694f4a66316e53c))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_r(this, PCGameKey__new_2(114, jr_str(jr_lit(jls_4b43b0aee35624cd))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_s(this, PCGameKey__new_2(115, jr_str(jr_lit(jls_03c7c0ace395d801))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_t(this, PCGameKey__new_2(116, jr_str(jr_lit(jls_e358efa489f58062))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_u(this, PCGameKey__new_2(117, jr_str(jr_lit(jls_7b774effe4a349c6))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_v(this, PCGameKey__new_2(118, jr_str(jr_lit(jls_9e3669d19b675bd5))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_w(this, PCGameKey__new_2(119, jr_str(jr_lit(jls_f1290186a5d0b1ce))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_x(this, PCGameKey__new_2(120, jgetf_X(PositionStrings__s_getInstance_0())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_y(this, PCGameKey__new_2(121, jgetf_Y(PositionStrings__s_getInstance_0())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_z(this, PCGameKey__new_2(122, jr_str(jr_lit(jls_fbade9e36a3f36d3))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_ZERO(this, PCGameKey__new_2(jgetf_VK_0(PCKeyFactory__uget_keyEventWrapper(this)), jgetf_ZERO(CommonPhoneStrings__s_getInstance_0())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_ONE(this, PCGameKey__new_2(jgetf_VK_1(PCKeyFactory__uget_keyEventWrapper(this)), jgetf_ONE(CommonPhoneStrings__s_getInstance_0())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_TWO(this, PCGameKey__new_2(jgetf_VK_2(PCKeyFactory__uget_keyEventWrapper(this)), jgetf_TWO(CommonPhoneStrings__s_getInstance_0())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_THREE(this, PCGameKey__new_2(jgetf_VK_3(PCKeyFactory__uget_keyEventWrapper(this)), jgetf_THREE(CommonPhoneStrings__s_getInstance_0())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_FOUR(this, PCGameKey__new_2(jgetf_VK_4(PCKeyFactory__uget_keyEventWrapper(this)), jgetf_FOUR(CommonPhoneStrings__s_getInstance_0())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_FIVE(this, PCGameKey__new_2(jgetf_VK_5(PCKeyFactory__uget_keyEventWrapper(this)), jgetf_FIVE(CommonPhoneStrings__s_getInstance_0())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_SIX(this, PCGameKey__new_2(jgetf_VK_6(PCKeyFactory__uget_keyEventWrapper(this)), jgetf_SIX(CommonPhoneStrings__s_getInstance_0())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_SEVEN(this, PCGameKey__new_2(jgetf_VK_7(PCKeyFactory__uget_keyEventWrapper(this)), jgetf_SEVEN(CommonPhoneStrings__s_getInstance_0())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_EIGHT(this, PCGameKey__new_2(jgetf_VK_8(PCKeyFactory__uget_keyEventWrapper(this)), jgetf_EIGHT(CommonPhoneStrings__s_getInstance_0())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_NINE(this, PCGameKey__new_2(jgetf_VK_9(PCKeyFactory__uget_keyEventWrapper(this)), jgetf_NINE(CommonPhoneStrings__s_getInstance_0())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_DPAD_UP(this, PCGameKey__new_2(jgetf_VK_UP(PCKeyFactory__uget_keyEventWrapper(this)), jgetf_UP(CommonPhoneStrings__s_getInstance_0())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_DPAD_DOWN(this, PCGameKey__new_2(jgetf_VK_DOWN(PCKeyFactory__uget_keyEventWrapper(this)), jgetf_DOWN(CommonPhoneStrings__s_getInstance_0())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_DPAD_LEFT(this, PCGameKey__new_2(jgetf_VK_LEFT(PCKeyFactory__uget_keyEventWrapper(this)), jgetf_LEFT(CommonPhoneStrings__s_getInstance_0())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_DPAD_RIGHT(this, PCGameKey__new_2(jgetf_VK_RIGHT(PCKeyFactory__uget_keyEventWrapper(this)), jgetf_RIGHT(CommonPhoneStrings__s_getInstance_0())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_DPAD_UP2(this, PCKeyFactory__uget_DPAD_UP(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_DPAD_DOWN2(this, PCKeyFactory__uget_DPAD_DOWN(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_DPAD_LEFT2(this, PCKeyFactory__uget_DPAD_LEFT(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_DPAD_RIGHT2(this, PCKeyFactory__uget_DPAD_RIGHT(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_COMMA(this, PCGameKey__new_2(jgetf_VK_COMMA(PCKeyFactory__uget_keyEventWrapper(this)), jr_str(jr_lit(jls_4d9b3e9fc12849d0))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_SPACE(this, PCGameKey__new_2(jgetf_VK_SPACE(PCKeyFactory__uget_keyEventWrapper(this)), jr_str(jr_lit(jls_6506ae39fdca9845))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_DEL(this, PCGameKey__new_2(jgetf_VK_DELETE(PCKeyFactory__uget_keyEventWrapper(this)), jr_str(jr_lit(jls_2bbe23c0e8b3f638))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_STAR(this, PCGameKey__new_2(42, jgetf_STAR(CommonPhoneStrings__s_getInstance_0())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_QUESTION(this, PCGameKey__new_2(47, jr_str(jr_lit(jls_d1457b72c3fb323a))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_PERIOD(this, PCGameKey__new_2(jgetf_VK_PERIOD(PCKeyFactory__uget_keyEventWrapper(this)), jgetf_PERIOD(CommonSeps__s_getInstance_0())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_ESCAPE(this, PCGameKey__new_2(jgetf_VK_ESCAPE(PCKeyFactory__uget_keyEventWrapper(this)), jr_str(jr_lit(jls_91f4253ca587ca8a))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCKeyFactory__uset_BACK_SPACE(this, PCGameKey__new_2(jgetf_VK_BACK_SPACE(PCKeyFactory__uget_keyEventWrapper(this)), jr_str(jr_lit(jls_cd7d13ceea728b08))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn PCKeyFactory__init_0 1
+[ PCKeyFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return PCKeyFactory__initFields(this);
+    return 0;
+];
+! jfn PCKeyFactory__new_0 0
+[ PCKeyFactory__new_0 this;
+    PCKeyFactory__clinit();
+    this = jnew(jcid_PCKeyFactory, jsize_PCKeyFactory);
+    PCKeyFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn PCKeyFactory__s_getInstance_0 0
+[ PCKeyFactory__s_getInstance_0;
+    PCKeyFactory__clinit();
+    return PCKeyFactory__sget_SINGLETON();
+    return 0;
+    return 0;
+];
+! jfn PCKeyFactory__m_isSubmission_1__pO 2
+[ PCKeyFactory__m_isSubmission_1__pO this p_input l_input;
+    l_input = p_input;
+    if ((l_input == PCKeyFactory__uget_ENTER(this))) {
+        return 1;
+    }
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn PCKeyFactory__m_isDelete_1__pO 2
+[ PCKeyFactory__m_isDelete_1__pO this p_input l_input;
+    l_input = p_input;
+    if ((l_input == PCKeyFactory__uget_DEL(this))) {
+        return 1;
+    }
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn PCKeyFactory__m_isBackSpace_1__pO 2
+[ PCKeyFactory__m_isBackSpace_1__pO this p_input l_input;
+    l_input = p_input;
+    if ((l_input == PCKeyFactory__uget_BACK_SPACE(this))) {
+        return 1;
+    }
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn PCKeyFactory__m_isUp_1__pO 2
+[ PCKeyFactory__m_isUp_1__pO this p_input l_input;
+    l_input = p_input;
+    if (((l_input == PCKeyFactory__uget_DPAD_UP(this)) || (l_input == PCKeyFactory__uget_DPAD_UP2(this)))) {
+        return 1;
+    }
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn PCKeyFactory__m_isDown_1__pO 2
+[ PCKeyFactory__m_isDown_1__pO this p_input l_input;
+    l_input = p_input;
+    if (((l_input == PCKeyFactory__uget_DPAD_DOWN(this)) || (l_input == PCKeyFactory__uget_DPAD_DOWN2(this)))) {
+        return 1;
+    }
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn PCKeyFactory__m_isLeft_1__pO 2
+[ PCKeyFactory__m_isLeft_1__pO this p_input l_input;
+    l_input = p_input;
+    if (((l_input == PCKeyFactory__uget_DPAD_LEFT(this)) || (l_input == PCKeyFactory__uget_DPAD_LEFT2(this)))) {
+        return 1;
+    }
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn PCKeyFactory__m_isRight_1__pO 2
+[ PCKeyFactory__m_isRight_1__pO this p_input l_input;
+    l_input = p_input;
+    if (((l_input == PCKeyFactory__uget_DPAD_RIGHT(this)) || (l_input == PCKeyFactory__uget_DPAD_RIGHT2(this)))) {
+        return 1;
+    }
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn PCKeyFactory__m_isEnter_1__pO 2
+[ PCKeyFactory__m_isEnter_1__pO this p_input l_input;
+    l_input = p_input;
+    if ((l_input == PCKeyFactory__uget_ENTER(this))) {
+        return 1;
+    }
+    return 0;
+    return 0;
+    return 0;
+];
+! jstr jls_02129bb861061d1a 88
+! jstr jls_03c7c0ace395d801 115
+! jstr jls_0cc175b9c0f1b6a8 97
+! jstr jls_0d61f8370cad1d41 67
+! jstr jls_21c2e59531c87101 90
+! jstr jls_2510c39011c5be70 104
+! jstr jls_2bbe23c0e8b3f638 68 69 76
+! jstr jls_2db95e8e1a9267b7 108
+! jstr jls_363b122c528f54df 106
+! jstr jls_3a3ea00cfc35332c 69
+! jstr jls_44c29edb103a2872 80
+! jstr jls_4a8a08f09d37b737 99
+! jstr jls_4b43b0aee35624cd 114
+! jstr jls_4c614360da93c0a0 85
+! jstr jls_4d9b3e9fc12849d0 67 79 77 77 65
+! jstr jls_5206560a306a2e08 86
+! jstr jls_57cec4137b614c87 89
+! jstr jls_5dbc98dcc983a707 83
+! jstr jls_61e9c06ea9a85a50 87
+! jstr jls_6506ae39fdca9845 83 80 65 67 69
+! jstr jls_69691c7bdcc3ce6d 77
+! jstr jls_696b031073e74bf2 85 78 75 78 79 87 78
+! jstr jls_6f8f57715090da26 109
+! jstr jls_7694f4a66316e53c 113
+! jstr jls_7b774effe4a349c6 117
+! jstr jls_7b8b965ad4bca0e4 110
+! jstr jls_7fc56270e7a70fa8 65
+! jstr jls_800618943025315f 70
+! jstr jls_8277e0910d750195 100
+! jstr jls_83878c9117133890 112
+! jstr jls_865c0c0b4ab0e063 105
+! jstr jls_8ce4b16b22b58894 107
+! jstr jls_8d9c307cb7f3c4a3 78
+! jstr jls_8fa14cdd754f91cc 102
+! jstr jls_91f4253ca587ca8a 69 115 99
+! jstr jls_92eb5ffee6ae2fec 98
+! jstr jls_9d5ed678fe57bcca 66
+! jstr jls_9e3669d19b675bd5 118
+! jstr jls_a5f3c6a11b03839d 75
+! jstr jls_b2f5ff47436671b6 103
+! jstr jls_b9ece18c950afbfa 84
+! jstr jls_c1d9f50f86825a1a 72
+! jstr jls_cd7d13ceea728b08 66 97 99 107 115 112 97 99 101
+! jstr jls_d1457b72c3fb323a 63
+! jstr jls_d20caec3b48a1eef 76
+! jstr jls_d95679752134a2d9 111
+! jstr jls_dd7536794b63bf90 73
+! jstr jls_dfcf28d0734569a6 71
+! jstr jls_e1671797c52e15f7 101
+! jstr jls_e1e1d3d40573127e 82
+! jstr jls_e358efa489f58062 116
+! jstr jls_f09564c9ca56850d 81
+! jstr jls_f1290186a5d0b1ce 119
+! jstr jls_f1851d5600eae616 69 110 116 101 114
+! jstr jls_f186217753c37b9b 79
+! jstr jls_f623e75af30e62bb 68
+! jstr jls_fbade9e36a3f36d3 122
+! jstr jls_ff44570aca824191 74
+! jcall ABKeyEventWrapper__s_getInstance_0 0
+! jcall CommonPhoneStrings__s_getInstance_0 0
+! jcall CommonSeps__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall PCGameKey__new_2 2
+! jcall PCKeyFactory__clinit 0
+! jcall PCKeyFactory__initFields 1
+! jcall PCKeyFactory__init_0 1
+! jcall PCKeyFactory__new_0 0
+! jcall PCKeyFactory__sget_SINGLETON 0
+! jcall PCKeyFactory__uget_BACK_SPACE 1
+! jcall PCKeyFactory__uget_DEL 1
+! jcall PCKeyFactory__uget_DPAD_DOWN 1
+! jcall PCKeyFactory__uget_DPAD_DOWN2 1
+! jcall PCKeyFactory__uget_DPAD_LEFT 1
+! jcall PCKeyFactory__uget_DPAD_LEFT2 1
+! jcall PCKeyFactory__uget_DPAD_RIGHT 1
+! jcall PCKeyFactory__uget_DPAD_RIGHT2 1
+! jcall PCKeyFactory__uget_DPAD_UP 1
+! jcall PCKeyFactory__uget_DPAD_UP2 1
+! jcall PCKeyFactory__uget_ENTER 1
+! jcall PCKeyFactory__uget_keyEventWrapper 1
+! jcall PCKeyFactory__uset_BACK_SPACE 2
+! jcall PCKeyFactory__uset_COMMA 2
+! jcall PCKeyFactory__uset_DEL 2
+! jcall PCKeyFactory__uset_DPAD_DOWN 2
+! jcall PCKeyFactory__uset_DPAD_DOWN2 2
+! jcall PCKeyFactory__uset_DPAD_LEFT 2
+! jcall PCKeyFactory__uset_DPAD_LEFT2 2
+! jcall PCKeyFactory__uset_DPAD_RIGHT 2
+! jcall PCKeyFactory__uset_DPAD_RIGHT2 2
+! jcall PCKeyFactory__uset_DPAD_UP 2
+! jcall PCKeyFactory__uset_DPAD_UP2 2
+! jcall PCKeyFactory__uset_EIGHT 2
+! jcall PCKeyFactory__uset_ENTER 2
+! jcall PCKeyFactory__uset_ESCAPE 2
+! jcall PCKeyFactory__uset_FIVE 2
+! jcall PCKeyFactory__uset_FOUR 2
+! jcall PCKeyFactory__uset_NINE 2
+! jcall PCKeyFactory__uset_ONE 2
+! jcall PCKeyFactory__uset_PERIOD 2
+! jcall PCKeyFactory__uset_QUESTION 2
+! jcall PCKeyFactory__uset_SEVEN 2
+! jcall PCKeyFactory__uset_SIX 2
+! jcall PCKeyFactory__uset_SPACE 2
+! jcall PCKeyFactory__uset_STAR 2
+! jcall PCKeyFactory__uset_THREE 2
+! jcall PCKeyFactory__uset_TWO 2
+! jcall PCKeyFactory__uset_UNKNOWN 2
+! jcall PCKeyFactory__uset_ZERO 2
+! jcall PCKeyFactory__uset__A 2
+! jcall PCKeyFactory__uset__B 2
+! jcall PCKeyFactory__uset__C 2
+! jcall PCKeyFactory__uset__D 2
+! jcall PCKeyFactory__uset__E 2
+! jcall PCKeyFactory__uset__F 2
+! jcall PCKeyFactory__uset__G 2
+! jcall PCKeyFactory__uset__H 2
+! jcall PCKeyFactory__uset__I 2
+! jcall PCKeyFactory__uset__J 2
+! jcall PCKeyFactory__uset__K 2
+! jcall PCKeyFactory__uset__L 2
+! jcall PCKeyFactory__uset__M 2
+! jcall PCKeyFactory__uset__N 2
+! jcall PCKeyFactory__uset__O 2
+! jcall PCKeyFactory__uset__P 2
+! jcall PCKeyFactory__uset__Q 2
+! jcall PCKeyFactory__uset__R 2
+! jcall PCKeyFactory__uset__S 2
+! jcall PCKeyFactory__uset__T 2
+! jcall PCKeyFactory__uset__U 2
+! jcall PCKeyFactory__uset__V 2
+! jcall PCKeyFactory__uset__W 2
+! jcall PCKeyFactory__uset__X 2
+! jcall PCKeyFactory__uset__Y 2
+! jcall PCKeyFactory__uset__Z 2
+! jcall PCKeyFactory__uset_a 2
+! jcall PCKeyFactory__uset_b 2
+! jcall PCKeyFactory__uset_c 2
+! jcall PCKeyFactory__uset_d 2
+! jcall PCKeyFactory__uset_e 2
+! jcall PCKeyFactory__uset_f 2
+! jcall PCKeyFactory__uset_g 2
+! jcall PCKeyFactory__uset_h 2
+! jcall PCKeyFactory__uset_i 2
+! jcall PCKeyFactory__uset_j 2
+! jcall PCKeyFactory__uset_k 2
+! jcall PCKeyFactory__uset_keyEventWrapper 2
+! jcall PCKeyFactory__uset_l 2
+! jcall PCKeyFactory__uset_m 2
+! jcall PCKeyFactory__uset_n 2
+! jcall PCKeyFactory__uset_o 2
+! jcall PCKeyFactory__uset_p 2
+! jcall PCKeyFactory__uset_q 2
+! jcall PCKeyFactory__uset_r 2
+! jcall PCKeyFactory__uset_s 2
+! jcall PCKeyFactory__uset_t 2
+! jcall PCKeyFactory__uset_u 2
+! jcall PCKeyFactory__uset_v 2
+! jcall PCKeyFactory__uset_w 2
+! jcall PCKeyFactory__uset_x 2
+! jcall PCKeyFactory__uset_y 2
+! jcall PCKeyFactory__uset_z 2
+! jcall PositionStrings__s_getInstance_0 0
+! jcall jgetf_DOWN 1
+! jcall jgetf_EIGHT 1
+! jcall jgetf_FIVE 1
+! jcall jgetf_FOUR 1
+! jcall jgetf_LEFT 1
+! jcall jgetf_NINE 1
+! jcall jgetf_ONE 1
+! jcall jgetf_PERIOD 1
+! jcall jgetf_RIGHT 1
+! jcall jgetf_SEVEN 1
+! jcall jgetf_SIX 1
+! jcall jgetf_STAR 1
+! jcall jgetf_THREE 1
+! jcall jgetf_TWO 1
+! jcall jgetf_UP 1
+! jcall jgetf_VK_0 1
+! jcall jgetf_VK_1 1
+! jcall jgetf_VK_2 1
+! jcall jgetf_VK_3 1
+! jcall jgetf_VK_4 1
+! jcall jgetf_VK_5 1
+! jcall jgetf_VK_6 1
+! jcall jgetf_VK_7 1
+! jcall jgetf_VK_8 1
+! jcall jgetf_VK_9 1
+! jcall jgetf_VK_A 1
+! jcall jgetf_VK_B 1
+! jcall jgetf_VK_BACK_SPACE 1
+! jcall jgetf_VK_C 1
+! jcall jgetf_VK_COMMA 1
+! jcall jgetf_VK_D 1
+! jcall jgetf_VK_DELETE 1
+! jcall jgetf_VK_DOWN 1
+! jcall jgetf_VK_E 1
+! jcall jgetf_VK_ESCAPE 1
+! jcall jgetf_VK_F 1
+! jcall jgetf_VK_G 1
+! jcall jgetf_VK_H 1
+! jcall jgetf_VK_I 1
+! jcall jgetf_VK_J 1
+! jcall jgetf_VK_K 1
+! jcall jgetf_VK_L 1
+! jcall jgetf_VK_LEFT 1
+! jcall jgetf_VK_M 1
+! jcall jgetf_VK_N 1
+! jcall jgetf_VK_O 1
+! jcall jgetf_VK_P 1
+! jcall jgetf_VK_PERIOD 1
+! jcall jgetf_VK_Q 1
+! jcall jgetf_VK_R 1
+! jcall jgetf_VK_RIGHT 1
+! jcall jgetf_VK_S 1
+! jcall jgetf_VK_SPACE 1
+! jcall jgetf_VK_T 1
+! jcall jgetf_VK_U 1
+! jcall jgetf_VK_UNDEFINED 1
+! jcall jgetf_VK_UP 1
+! jcall jgetf_VK_V 1
+! jcall jgetf_VK_W 1
+! jcall jgetf_VK_X 1
+! jcall jgetf_VK_Y 1
+! jcall jgetf_VK_Z 1
+! jcall jgetf_X 1
+! jcall jgetf_Y 1
+! jcall jgetf_ZERO 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

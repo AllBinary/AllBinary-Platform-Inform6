@@ -1,0 +1,78 @@
+! jpackage org.allbinary.game.input
+! jclass SelectRTSLayerVisitorFactory extends Object implements SelectRTSLayerVisitorFactoryInterface
+Global SelectRTSLayerVisitorFactory__sinit = 0;
+Global SelectRTSLayerVisitorFactory__sv_instance = 0;
+! jfn SelectRTSLayerVisitorFactory__sget_instance 0
+[ SelectRTSLayerVisitorFactory__sget_instance;
+    SelectRTSLayerVisitorFactory__clinit();
+    return SelectRTSLayerVisitorFactory__sv_instance;
+    return 0;
+];
+! jfn SelectRTSLayerVisitorFactory__sset_instance 1
+[ SelectRTSLayerVisitorFactory__sset_instance v;
+    SelectRTSLayerVisitorFactory__clinit();
+    SelectRTSLayerVisitorFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn SelectRTSLayerVisitorFactory__clinit 0
+[ SelectRTSLayerVisitorFactory__clinit;
+    if ((SelectRTSLayerVisitorFactory__sinit ~= 0)) {
+        return 0;
+    }
+    SelectRTSLayerVisitorFactory__sinit = 1;
+    Object__clinit();
+    SelectRTSLayerVisitorFactory__sv_instance = SelectRTSLayerVisitorFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn SelectRTSLayerVisitorFactory__initFields 1
+[ SelectRTSLayerVisitorFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn SelectRTSLayerVisitorFactory__s_getInstance_0 0
+[ SelectRTSLayerVisitorFactory__s_getInstance_0;
+    SelectRTSLayerVisitorFactory__clinit();
+    return SelectRTSLayerVisitorFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn SelectRTSLayerVisitorFactory__init_0 1
+[ SelectRTSLayerVisitorFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    SelectRTSLayerVisitorFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn SelectRTSLayerVisitorFactory__new_0 0
+[ SelectRTSLayerVisitorFactory__new_0 this;
+    SelectRTSLayerVisitorFactory__clinit();
+    this = jnew(jcid_SelectRTSLayerVisitorFactory, jsize_SelectRTSLayerVisitorFactory);
+    SelectRTSLayerVisitorFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn SelectRTSLayerVisitorFactory__m_create_1__pO 2
+[ SelectRTSLayerVisitorFactory__m_create_1__pO this p_selectedRTSLayersPlayerGameInput l_selectedRTSLayersPlayerGameInput;
+    l_selectedRTSLayersPlayerGameInput = p_selectedRTSLayersPlayerGameInput;
+    return SelectRTSLayerVisitor__new_0();
+    return 0;
+    return 0;
+];
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall SelectRTSLayerVisitorFactory__clinit 0
+! jcall SelectRTSLayerVisitorFactory__initFields 1
+! jcall SelectRTSLayerVisitorFactory__init_0 1
+! jcall SelectRTSLayerVisitorFactory__new_0 0
+! jcall SelectRTSLayerVisitorFactory__sget_instance 0
+! jcall SelectRTSLayerVisitor__new_0 0
+! jcall jnew 2
+

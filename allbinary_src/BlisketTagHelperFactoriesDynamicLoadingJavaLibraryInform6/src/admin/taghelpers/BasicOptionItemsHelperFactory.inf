@@ -1,0 +1,91 @@
+! jpackage admin.taghelpers
+! jclass BasicOptionItemsHelperFactory extends Object implements TagHelperFactoryInterface
+Global BasicOptionItemsHelperFactory__sinit = 0;
+Global BasicOptionItemsHelperFactory__sv_CLASSNAME = 0;
+! jfn BasicOptionItemsHelperFactory__sget_CLASSNAME 0
+[ BasicOptionItemsHelperFactory__sget_CLASSNAME;
+    BasicOptionItemsHelperFactory__clinit();
+    return BasicOptionItemsHelperFactory__sv_CLASSNAME;
+    return 0;
+];
+! jfn BasicOptionItemsHelperFactory__sset_CLASSNAME 1
+[ BasicOptionItemsHelperFactory__sset_CLASSNAME v;
+    BasicOptionItemsHelperFactory__clinit();
+    BasicOptionItemsHelperFactory__sv_CLASSNAME = v;
+    return v;
+    return 0;
+];
+Global BasicOptionItemsHelperFactory__sv_FACTORYNAME = 0;
+! jfn BasicOptionItemsHelperFactory__sget_FACTORYNAME 0
+[ BasicOptionItemsHelperFactory__sget_FACTORYNAME;
+    BasicOptionItemsHelperFactory__clinit();
+    return BasicOptionItemsHelperFactory__sv_FACTORYNAME;
+    return 0;
+];
+! jfn BasicOptionItemsHelperFactory__sset_FACTORYNAME 1
+[ BasicOptionItemsHelperFactory__sset_FACTORYNAME v;
+    BasicOptionItemsHelperFactory__clinit();
+    BasicOptionItemsHelperFactory__sv_FACTORYNAME = v;
+    return v;
+    return 0;
+];
+! jfn BasicOptionItemsHelperFactory__clinit 0
+[ BasicOptionItemsHelperFactory__clinit;
+    if ((BasicOptionItemsHelperFactory__sinit ~= 0)) {
+        return 0;
+    }
+    BasicOptionItemsHelperFactory__sinit = 1;
+    Object__clinit();
+    BasicOptionItemsHelperFactory__sv_CLASSNAME = jr_str(jr_lit(jls_71a7d4c9c07f9695));
+    BasicOptionItemsHelperFactory__sv_FACTORYNAME = jr_str(jr_lit(jls_8b3e8bf4eac89d0b));
+    return 0;
+    return 0;
+];
+! jfn BasicOptionItemsHelperFactory__initFields 1
+[ BasicOptionItemsHelperFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn BasicOptionItemsHelperFactory__init_0 1
+[ BasicOptionItemsHelperFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicOptionItemsHelperFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn BasicOptionItemsHelperFactory__new_0 0
+[ BasicOptionItemsHelperFactory__new_0 this;
+    BasicOptionItemsHelperFactory__clinit();
+    this = jnew(jcid_BasicOptionItemsHelperFactory, jsize_BasicOptionItemsHelperFactory);
+    BasicOptionItemsHelperFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn BasicOptionItemsHelperFactory__m_getInstance_2__pOO 3
+[ BasicOptionItemsHelperFactory__m_getInstance_2__pOO this p_hashMap p_pageContext l_hashMap l_pageContext;
+    l_hashMap = p_hashMap;
+    l_pageContext = p_pageContext;
+    return HelperFactory__s_getInstance_4__hSSOO(BasicOptionItemsHelperFactory__uget_FACTORYNAME(this), BasicOptionItemsHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext);
+    return 0;
+    return 0;
+];
+! jstr jls_71a7d4c9c07f9695 97 100 109 105 110 46 116 97 103 104 101 108 112 101 114 115 46 66 97 115 105 99 79 112 116 105 111 110 73 116 101 109 115 72 101 108 112 101 114
+! jstr jls_8b3e8bf4eac89d0b 66 97 115 105 99 79 112 116 105 111 110 73 116 101 109 115 72 101 108 112 101 114 70 97 99 116 111 114 121
+! jcall BasicOptionItemsHelperFactory__clinit 0
+! jcall BasicOptionItemsHelperFactory__initFields 1
+! jcall BasicOptionItemsHelperFactory__init_0 1
+! jcall BasicOptionItemsHelperFactory__uget_CLASSNAME 1
+! jcall BasicOptionItemsHelperFactory__uget_FACTORYNAME 1
+! jcall HelperFactory__s_getInstance_4__hSSOO 4
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

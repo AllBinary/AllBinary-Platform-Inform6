@@ -1,0 +1,73 @@
+! jpackage org.allbinary.media.audio
+! jclass AttackSound extends CompositeSound
+Global AttackSound__sinit = 0;
+Global AttackSound__sv_soundInterface = 0;
+! jfn AttackSound__sget_soundInterface 0
+[ AttackSound__sget_soundInterface;
+    AttackSound__clinit();
+    return AttackSound__sv_soundInterface;
+    return 0;
+];
+! jfn AttackSound__sset_soundInterface 1
+[ AttackSound__sset_soundInterface v;
+    AttackSound__clinit();
+    AttackSound__sv_soundInterface = v;
+    return v;
+    return 0;
+];
+! jfn AttackSound__clinit 0
+[ AttackSound__clinit;
+    if ((AttackSound__sinit ~= 0)) {
+        return 0;
+    }
+    AttackSound__sinit = 1;
+    CompositeSound__clinit();
+    AttackSound__sv_soundInterface = AttackSound__new_0();
+    return 0;
+    return 0;
+];
+! jfn AttackSound__initFields 1
+[ AttackSound__initFields this;
+    return 0;
+    return 0;
+];
+! jfn AttackSound__init_0 1
+[ AttackSound__init_0 this;
+    CompositeSound__init_1(this, jr_str(jr_lit(jls_9f192139b33f0615)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AttackSound__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn AttackSound__new_0 0
+[ AttackSound__new_0 this;
+    AttackSound__clinit();
+    this = jnew(jcid_AttackSound, jsize_AttackSound);
+    AttackSound__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AttackSound__s_getInstance_0 0
+[ AttackSound__s_getInstance_0;
+    AttackSound__clinit();
+    return AttackSound__sget_soundInterface();
+    return 0;
+    return 0;
+];
+! jstr jls_9f192139b33f0615 114 101 115 111 117 114 99 101 58 47 119 97 118 47 97 116 116 97 99 107 46 119 97 118
+! jcall AttackSound__clinit 0
+! jcall AttackSound__initFields 1
+! jcall AttackSound__init_0 1
+! jcall AttackSound__new_0 0
+! jcall AttackSound__sget_soundInterface 0
+! jcall CompositeSound__clinit 0
+! jcall CompositeSound__init_1 2
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

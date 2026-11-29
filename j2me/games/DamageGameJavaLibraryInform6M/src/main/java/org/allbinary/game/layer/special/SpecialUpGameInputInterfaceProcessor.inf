@@ -1,0 +1,60 @@
+! jpackage org.allbinary.game.layer.special
+! jclass SpecialUpGameInputInterfaceProcessor extends SpecialGameInputInterfaceProcessor
+Global SpecialUpGameInputInterfaceProcessor__sinit = 0;
+! jfn SpecialUpGameInputInterfaceProcessor__clinit 0
+[ SpecialUpGameInputInterfaceProcessor__clinit;
+    if ((SpecialUpGameInputInterfaceProcessor__sinit ~= 0)) {
+        return 0;
+    }
+    SpecialUpGameInputInterfaceProcessor__sinit = 1;
+    SpecialGameInputInterfaceProcessor__clinit();
+    return 0;
+    return 0;
+];
+! jfn SpecialUpGameInputInterfaceProcessor__initFields 1
+[ SpecialUpGameInputInterfaceProcessor__initFields this;
+    return 0;
+    return 0;
+];
+! jfn SpecialUpGameInputInterfaceProcessor__init_1 2
+[ SpecialUpGameInputInterfaceProcessor__init_1 this p_collidableDestroyableDamageableLayer l_collidableDestroyableDamageableLayer;
+    l_collidableDestroyableDamageableLayer = p_collidableDestroyableDamageableLayer;
+    SpecialGameInputInterfaceProcessor__init_1(this, l_collidableDestroyableDamageableLayer);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    SpecialUpGameInputInterfaceProcessor__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn SpecialUpGameInputInterfaceProcessor__new_1 1
+[ SpecialUpGameInputInterfaceProcessor__new_1 p_collidableDestroyableDamageableLayer this;
+    SpecialUpGameInputInterfaceProcessor__clinit();
+    this = jnew(jcid_SpecialUpGameInputInterfaceProcessor, jsize_SpecialUpGameInputInterfaceProcessor);
+    SpecialUpGameInputInterfaceProcessor__init_1(this, p_collidableDestroyableDamageableLayer);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn SpecialUpGameInputInterfaceProcessor__m_processEvent_2__pOO 3
+[ SpecialUpGameInputInterfaceProcessor__m_processEvent_2__pOO this p_allbinaryLayerManager p_gameKeyEvent l_allbinaryLayerManager l_gameKeyEvent;
+    l_allbinaryLayerManager = p_allbinaryLayerManager;
+    l_gameKeyEvent = p_gameKeyEvent;
+    jm_up_0(SpecialUpGameInputInterfaceProcessor__uget_specialGameInputInterface(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall SpecialGameInputInterfaceProcessor__clinit 0
+! jcall SpecialGameInputInterfaceProcessor__init_1 2
+! jcall SpecialUpGameInputInterfaceProcessor__clinit 0
+! jcall SpecialUpGameInputInterfaceProcessor__initFields 1
+! jcall SpecialUpGameInputInterfaceProcessor__init_1 2
+! jcall SpecialUpGameInputInterfaceProcessor__uget_specialGameInputInterface 1
+! jcall jm_up_0 1
+! jcall jnew 2
+

@@ -1,0 +1,150 @@
+! jpackage admin.taghelpers
+! jclass CustomLoaderHelper extends Object
+! jfield CustomLoaderHelper logUtil commonStrings
+Global CustomLoaderHelper__sinit = 0;
+! jfn CustomLoaderHelper__clinit 0
+[ CustomLoaderHelper__clinit;
+    if ((CustomLoaderHelper__sinit ~= 0)) {
+        return 0;
+    }
+    CustomLoaderHelper__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn CustomLoaderHelper__initFields 1
+[ CustomLoaderHelper__initFields this;
+    CustomLoaderHelper__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CustomLoaderHelper__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn CustomLoaderHelper__init_2 3
+[ CustomLoaderHelper__init_2 this p_hashMap p_pageContext l_hashMap l_pageContext;
+    l_hashMap = p_hashMap;
+    l_pageContext = p_pageContext;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CustomLoaderHelper__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn CustomLoaderHelper__new_2 2
+[ CustomLoaderHelper__new_2 p_hashMap p_pageContext this;
+    CustomLoaderHelper__clinit();
+    this = jnew(jcid_CustomLoaderHelper, jsize_CustomLoaderHelper);
+    CustomLoaderHelper__init_2(this, p_hashMap, p_pageContext);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn CustomLoaderHelper__init_0 1
+[ CustomLoaderHelper__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CustomLoaderHelper__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn CustomLoaderHelper__new_0 0
+[ CustomLoaderHelper__new_0 this;
+    CustomLoaderHelper__clinit();
+    this = jnew(jcid_CustomLoaderHelper, jsize_CustomLoaderHelper);
+    CustomLoaderHelper__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn CustomLoaderHelper__m_getWebappPath_0 1
+[ CustomLoaderHelper__m_getWebappPath_0 this l_e;
+    while (1) {
+        return URLGLOBALS__s_getWebappPath_0();
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        return 0;
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn CustomLoaderHelper__m_setWebappPath_1__pS 2
+[ CustomLoaderHelper__m_setWebappPath_1__pS this p_path l_path l_urlGlobals l_e;
+    l_path = p_path;
+    while (1) {
+        l_urlGlobals = AppUrlGlobals__new_0();
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_setWebappPath_1__hS(l_urlGlobals, l_path);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        URLGLOBALS__s_init_1__hO(l_urlGlobals);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(CustomLoaderHelper__uget_logUtil(this), jgetf_EXCEPTION(CustomLoaderHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_e74af1add019711a)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_e74af1add019711a 115 101 116 87 101 98 97 112 112 80 97 116 104 40 41
+! jcall AppUrlGlobals__new_0 0
+! jcall CommonStrings__s_getInstance_0 0
+! jcall CustomLoaderHelper__clinit 0
+! jcall CustomLoaderHelper__initFields 1
+! jcall CustomLoaderHelper__init_0 1
+! jcall CustomLoaderHelper__init_2 3
+! jcall CustomLoaderHelper__uget_commonStrings 1
+! jcall CustomLoaderHelper__uget_logUtil 1
+! jcall CustomLoaderHelper__uset_commonStrings 2
+! jcall CustomLoaderHelper__uset_logUtil 2
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall URLGLOBALS__s_getWebappPath_0 0
+! jcall URLGLOBALS__s_init_1__hO 1
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_TAGHELPERERROR 1
+! jcall jm_contains_1__hU 2
+! jcall jm_put_4__hSOSU 5
+! jcall jm_setWebappPath_1__hS 2
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_lit 1
+! jcall jr_str 1
+

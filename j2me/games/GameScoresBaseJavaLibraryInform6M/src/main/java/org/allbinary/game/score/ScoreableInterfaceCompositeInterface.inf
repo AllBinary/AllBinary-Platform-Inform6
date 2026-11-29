@@ -1,0 +1,14 @@
+! jpackage org.allbinary.game.score
+! jinterface ScoreableInterfaceCompositeInterface
+! jabstract ScoreableInterfaceCompositeInterface getScoreableInterface_0
+Global ScoreableInterfaceCompositeInterface__sinit = 0;
+! jfn ScoreableInterfaceCompositeInterface__clinit 0
+[ ScoreableInterfaceCompositeInterface__clinit;
+    if ((ScoreableInterfaceCompositeInterface__sinit ~= 0)) {
+        return 0;
+    }
+    ScoreableInterfaceCompositeInterface__sinit = 1;
+    return 0;
+    return 0;
+];
+

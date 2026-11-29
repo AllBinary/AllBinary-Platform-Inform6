@@ -1,0 +1,202 @@
+! jpackage org.allbinary.input.automation.module
+! jclass InputAutomationModuleFactoryFactory extends Object
+! jfield InputAutomationModuleFactoryFactory logUtil hashMap defaultListModelHelper helpSetListenerInterface
+Global InputAutomationModuleFactoryFactory__sinit = 0;
+! jfn InputAutomationModuleFactoryFactory__clinit 0
+[ InputAutomationModuleFactoryFactory__clinit;
+    if ((InputAutomationModuleFactoryFactory__sinit ~= 0)) {
+        return 0;
+    }
+    InputAutomationModuleFactoryFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn InputAutomationModuleFactoryFactory__initFields 1
+[ InputAutomationModuleFactoryFactory__initFields this;
+    InputAutomationModuleFactoryFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn InputAutomationModuleFactoryFactory__init_2 3
+[ InputAutomationModuleFactoryFactory__init_2 this p_inputAutomationModuleConfigurations p_helpSetListenerInterface l_inputAutomationModuleConfigurations l_helpSetListenerInterface l_collection l_iterator l_inputAutomationModuleConfiguration;
+    l_inputAutomationModuleConfigurations = p_inputAutomationModuleConfigurations;
+    l_helpSetListenerInterface = p_helpSetListenerInterface;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InputAutomationModuleFactoryFactory__initFields(this);
+    InputAutomationModuleFactoryFactory__uset_helpSetListenerInterface(this, l_helpSetListenerInterface);
+    InputAutomationModuleFactoryFactory__uset_defaultListModelHelper(this, DefaultListModelHelper__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InputAutomationModuleFactoryFactory__uset_hashMap(this, jm_createHashMap_0(StdUtil__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_collection = jm_values_0(jm_getHashMap_0(l_inputAutomationModuleConfigurations));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_iterator = jm_iterator_0(l_collection);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_inputAutomationModuleConfiguration = 0;
+    while (jm_hasNext_0(l_iterator)) {
+        l_inputAutomationModuleConfiguration = jm_next_0(l_iterator);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_add_1__hO(this, l_inputAutomationModuleConfiguration);
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_initDefaultModelList_0(InputAutomationModuleFactoryFactory__uget_defaultListModelHelper(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_putF_3__hSOS(InputAutomationModuleFactoryFactory__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_79ad8cca3dd11f39)), jr_strOfLong(jm_size_0(InputAutomationModuleFactoryFactory__uget_hashMap(this)))), jr_str(jr_lit(jls_6666cd76f9695646))), jr_strOf(jm_getSize_0(jm_getListModel_0(InputAutomationModuleFactoryFactory__uget_defaultListModelHelper(this))))), jr_str(jr_lit(jls_df93056e61cdeba8))), this, jr_str(jr_lit(jls_7ce8f415cbdbd467)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn InputAutomationModuleFactoryFactory__new_2 2
+[ InputAutomationModuleFactoryFactory__new_2 p_inputAutomationModuleConfigurations p_helpSetListenerInterface this;
+    InputAutomationModuleFactoryFactory__clinit();
+    this = jnew(jcid_InputAutomationModuleFactoryFactory, jsize_InputAutomationModuleFactoryFactory);
+    InputAutomationModuleFactoryFactory__init_2(this, p_inputAutomationModuleConfigurations, p_helpSetListenerInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn InputAutomationModuleFactoryFactory__m_add_1__pO 2
+[ InputAutomationModuleFactoryFactory__m_add_1__pO this p_inputAutomationModuleConfiguration l_inputAutomationModuleConfiguration l_inputAutomationModuleInterface l_helpSet l_helpSetEvent;
+    l_inputAutomationModuleConfiguration = p_inputAutomationModuleConfiguration;
+    l_inputAutomationModuleInterface = jm_getInputAutomationModuleInterface_0(l_inputAutomationModuleConfiguration);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hSO(InputAutomationModuleFactoryFactory__uget_hashMap(this), jm_getName_0(l_inputAutomationModuleConfiguration), l_inputAutomationModuleInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_1__hS(InputAutomationModuleFactoryFactory__uget_defaultListModelHelper(this), jm_getName_0(l_inputAutomationModuleConfiguration));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_helpSet = jm_getHelpSet_0(l_inputAutomationModuleInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((~~ JavaHelpSetNotifier__s_isNotified_1__hO(l_helpSet))) {
+        l_helpSetEvent = HelpSetEvent__new_3(this, l_helpSet, HelpSetEvent__sget_HELPSET_ADDED());
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_helpSetAdded_1__hO(InputAutomationModuleFactoryFactory__uget_helpSetListenerInterface(this), l_helpSetEvent);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn InputAutomationModuleFactoryFactory__m_getListModel_0 1
+[ InputAutomationModuleFactoryFactory__m_getListModel_0 this;
+    return jm_getListModel_0(InputAutomationModuleFactoryFactory__uget_defaultListModelHelper(this));
+    return 0;
+    return 0;
+];
+! jfn InputAutomationModuleFactoryFactory__m_getInstance_1__pS 2
+[ InputAutomationModuleFactoryFactory__m_getInstance_1__pS this p_moduleName l_moduleName l_commonStrings l_inputAutomationModuleFactoryInterface;
+    l_moduleName = p_moduleName;
+    l_commonStrings = CommonStrings__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_putF_3__hSOS(InputAutomationModuleFactoryFactory__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_5f7ae8ae7c0514ef)), l_moduleName), this, jgetf_GET_INSTANCE(l_commonStrings));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_inputAutomationModuleFactoryInterface = jm_get_1__hS(InputAutomationModuleFactoryFactory__uget_hashMap(this), l_moduleName);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((l_inputAutomationModuleFactoryInterface == 0)) {
+        jm_putF_3__hSOS(InputAutomationModuleFactoryFactory__uget_logUtil(this), jr_concat(jr_concat(jr_str(jr_lit(jls_e656e4d3f35ea52a)), l_moduleName), jr_str(jr_lit(jls_5c2e95a5c753f9ad))), this, jgetf_GET_INSTANCE(l_commonStrings));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return l_inputAutomationModuleFactoryInterface;
+    return 0;
+    return 0;
+];
+! jstr jls_5c2e95a5c753f9ad 32 119 97 115 32 110 117 108 108
+! jstr jls_5f7ae8ae7c0514ef 71 101 116 116 105 110 103 32 77 111 100 117 108 101 58 32
+! jstr jls_6666cd76f9695646 47
+! jstr jls_79ad8cca3dd11f39 76 111 97 100 101 100 32
+! jstr jls_7ce8f415cbdbd467 67 111 110 116 114 117 99 116 111 114
+! jstr jls_df93056e61cdeba8 32 73 110 112 117 116 32 65 117 116 111 109 97 116 105 111 110 32 77 111 100 117 108 101 115
+! jstr jls_e656e4d3f35ea52a 77 111 100 117 108 101 58 32
+! jcall CommonStrings__s_getInstance_0 0
+! jcall DefaultListModelHelper__new_0 0
+! jcall HelpSetEvent__new_3 3
+! jcall HelpSetEvent__sget_HELPSET_ADDED 0
+! jcall InputAutomationModuleFactoryFactory__clinit 0
+! jcall InputAutomationModuleFactoryFactory__initFields 1
+! jcall InputAutomationModuleFactoryFactory__init_2 3
+! jcall InputAutomationModuleFactoryFactory__uget_defaultListModelHelper 1
+! jcall InputAutomationModuleFactoryFactory__uget_hashMap 1
+! jcall InputAutomationModuleFactoryFactory__uget_helpSetListenerInterface 1
+! jcall InputAutomationModuleFactoryFactory__uget_logUtil 1
+! jcall InputAutomationModuleFactoryFactory__uset_defaultListModelHelper 2
+! jcall InputAutomationModuleFactoryFactory__uset_hashMap 2
+! jcall InputAutomationModuleFactoryFactory__uset_helpSetListenerInterface 2
+! jcall InputAutomationModuleFactoryFactory__uset_logUtil 2
+! jcall JavaHelpSetNotifier__s_isNotified_1__hO 1
+! jcall LogUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StdUtil__s_getInstance_0 0
+! jcall jgetf_GET_INSTANCE 1
+! jcall jm_add_1__hO 2
+! jcall jm_add_1__hS 2
+! jcall jm_createHashMap_0 1
+! jcall jm_getHashMap_0 1
+! jcall jm_getHelpSet_0 1
+! jcall jm_getInputAutomationModuleInterface_0 1
+! jcall jm_getListModel_0 1
+! jcall jm_getName_0 1
+! jcall jm_getSize_0 1
+! jcall jm_get_1__hS 2
+! jcall jm_hasNext_0 1
+! jcall jm_helpSetAdded_1__hO 2
+! jcall jm_initDefaultModelList_0 1
+! jcall jm_iterator_0 1
+! jcall jm_next_0 1
+! jcall jm_putF_3__hSOS 4
+! jcall jm_put_2__hSO 3
+! jcall jm_size_0 1
+! jcall jm_values_0 1
+! jcall jnew 2
+! jcall jr_concat 2
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jr_strOf 1
+! jcall jr_strOfLong 1
+

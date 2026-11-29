@@ -1,0 +1,73 @@
+! jpackage org.allbinary.media.audio
+! jclass FireworksSound extends CompositeSound
+Global FireworksSound__sinit = 0;
+Global FireworksSound__sv_soundInterface = 0;
+! jfn FireworksSound__sget_soundInterface 0
+[ FireworksSound__sget_soundInterface;
+    FireworksSound__clinit();
+    return FireworksSound__sv_soundInterface;
+    return 0;
+];
+! jfn FireworksSound__sset_soundInterface 1
+[ FireworksSound__sset_soundInterface v;
+    FireworksSound__clinit();
+    FireworksSound__sv_soundInterface = v;
+    return v;
+    return 0;
+];
+! jfn FireworksSound__clinit 0
+[ FireworksSound__clinit;
+    if ((FireworksSound__sinit ~= 0)) {
+        return 0;
+    }
+    FireworksSound__sinit = 1;
+    CompositeSound__clinit();
+    FireworksSound__sv_soundInterface = FireworksSound__new_0();
+    return 0;
+    return 0;
+];
+! jfn FireworksSound__initFields 1
+[ FireworksSound__initFields this;
+    return 0;
+    return 0;
+];
+! jfn FireworksSound__init_0 1
+[ FireworksSound__init_0 this;
+    CompositeSound__init_1(this, jr_str(jr_lit(jls_7be7202dba3574b8)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    FireworksSound__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn FireworksSound__new_0 0
+[ FireworksSound__new_0 this;
+    FireworksSound__clinit();
+    this = jnew(jcid_FireworksSound, jsize_FireworksSound);
+    FireworksSound__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn FireworksSound__s_getInstance_0 0
+[ FireworksSound__s_getInstance_0;
+    FireworksSound__clinit();
+    return FireworksSound__sget_soundInterface();
+    return 0;
+    return 0;
+];
+! jstr jls_7be7202dba3574b8 114 101 115 111 117 114 99 101 58 47 119 97 118 47 102 105 114 101 119 111 114 107 115 46 119 97 118
+! jcall CompositeSound__clinit 0
+! jcall CompositeSound__init_1 2
+! jcall FireworksSound__clinit 0
+! jcall FireworksSound__initFields 1
+! jcall FireworksSound__init_0 1
+! jcall FireworksSound__new_0 0
+! jcall FireworksSound__sget_soundInterface 0
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

@@ -1,0 +1,114 @@
+! jpackage org.allbinary.animation.image
+! jclass AllBinaryFlickerAndroidImageRotationAnimationFactory extends Object implements AnimationInterfaceFactoryInterface
+! jfield AllBinaryFlickerAndroidImageRotationAnimationFactory image angleIncrement animationBehaviorFactory
+Global AllBinaryFlickerAndroidImageRotationAnimationFactory__sinit = 0;
+! jfn AllBinaryFlickerAndroidImageRotationAnimationFactory__clinit 0
+[ AllBinaryFlickerAndroidImageRotationAnimationFactory__clinit;
+    if ((AllBinaryFlickerAndroidImageRotationAnimationFactory__sinit ~= 0)) {
+        return 0;
+    }
+    AllBinaryFlickerAndroidImageRotationAnimationFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn AllBinaryFlickerAndroidImageRotationAnimationFactory__initFields 1
+[ AllBinaryFlickerAndroidImageRotationAnimationFactory__initFields this;
+    AllBinaryFlickerAndroidImageRotationAnimationFactory__uset_image(this, NullImage__sget_NULL_IMAGE());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AllBinaryFlickerAndroidImageRotationAnimationFactory__init_5 6
+[ AllBinaryFlickerAndroidImageRotationAnimationFactory__init_5 this p_image p_width p_height p_angleIncrement p_animationBehaviorFactory l_image l_width l_height l_angleIncrement l_animationBehaviorFactory;
+    l_image = p_image;
+    l_width = p_width;
+    l_height = p_height;
+    l_angleIncrement = p_angleIncrement;
+    l_animationBehaviorFactory = p_animationBehaviorFactory;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AllBinaryFlickerAndroidImageRotationAnimationFactory__initFields(this);
+    jm_setImage_1__hO(this, l_image);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AllBinaryFlickerAndroidImageRotationAnimationFactory__uset_angleIncrement(this, l_angleIncrement);
+    AllBinaryFlickerAndroidImageRotationAnimationFactory__uset_animationBehaviorFactory(this, l_animationBehaviorFactory);
+    return 0;
+    return 0;
+];
+! jfn AllBinaryFlickerAndroidImageRotationAnimationFactory__new_5 5
+[ AllBinaryFlickerAndroidImageRotationAnimationFactory__new_5 p_image p_width p_height p_angleIncrement p_animationBehaviorFactory this;
+    AllBinaryFlickerAndroidImageRotationAnimationFactory__clinit();
+    this = jnew(jcid_AllBinaryFlickerAndroidImageRotationAnimationFactory, jsize_AllBinaryFlickerAndroidImageRotationAnimationFactory);
+    AllBinaryFlickerAndroidImageRotationAnimationFactory__init_5(this, p_image, p_width, p_height, p_angleIncrement, p_animationBehaviorFactory);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AllBinaryFlickerAndroidImageRotationAnimationFactory__m_getInstance_1__pI 2
+[ AllBinaryFlickerAndroidImageRotationAnimationFactory__m_getInstance_1__pI this p_instanceId l_instanceId l_image;
+    l_instanceId = p_instanceId;
+    l_image = jm_createImage_1__hO(ImageCopyUtil__s_getInstance_0(), jm_getImage_0(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return AllBinaryFlickerAndroidImageRotationAnimation__new_5(jm_getImage_0(this), l_image, AngleInfo__s_getInstance_1__hI(AllBinaryFlickerAndroidImageRotationAnimationFactory__uget_angleIncrement(this)), jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()), jm_getOrCreateInstance_0(AllBinaryFlickerAndroidImageRotationAnimationFactory__uget_animationBehaviorFactory(this)));
+    return 0;
+    return 0;
+];
+! jfn AllBinaryFlickerAndroidImageRotationAnimationFactory__m_getAngleIncrement_0 1
+[ AllBinaryFlickerAndroidImageRotationAnimationFactory__m_getAngleIncrement_0 this;
+    return AllBinaryFlickerAndroidImageRotationAnimationFactory__uget_angleIncrement(this);
+    return 0;
+    return 0;
+];
+! jfn AllBinaryFlickerAndroidImageRotationAnimationFactory__m_setImage_1__pO 2
+[ AllBinaryFlickerAndroidImageRotationAnimationFactory__m_setImage_1__pO this p_image l_image;
+    l_image = p_image;
+    AllBinaryFlickerAndroidImageRotationAnimationFactory__uset_image(this, l_image);
+    return 0;
+    return 0;
+];
+! jfn AllBinaryFlickerAndroidImageRotationAnimationFactory__m_getImage_0 1
+[ AllBinaryFlickerAndroidImageRotationAnimationFactory__m_getImage_0 this;
+    return AllBinaryFlickerAndroidImageRotationAnimationFactory__uget_image(this);
+    return 0;
+    return 0;
+];
+! jfn AllBinaryFlickerAndroidImageRotationAnimationFactory__m_setInitialScale_1__pO 2
+[ AllBinaryFlickerAndroidImageRotationAnimationFactory__m_setInitialScale_1__pO this p_scaleProperties l_scaleProperties;
+    l_scaleProperties = p_scaleProperties;
+    return 0;
+    return 0;
+];
+! jcall AllBinaryFlickerAndroidImageRotationAnimationFactory__clinit 0
+! jcall AllBinaryFlickerAndroidImageRotationAnimationFactory__initFields 1
+! jcall AllBinaryFlickerAndroidImageRotationAnimationFactory__init_5 6
+! jcall AllBinaryFlickerAndroidImageRotationAnimationFactory__uget_angleIncrement 1
+! jcall AllBinaryFlickerAndroidImageRotationAnimationFactory__uget_animationBehaviorFactory 1
+! jcall AllBinaryFlickerAndroidImageRotationAnimationFactory__uget_image 1
+! jcall AllBinaryFlickerAndroidImageRotationAnimationFactory__uset_angleIncrement 2
+! jcall AllBinaryFlickerAndroidImageRotationAnimationFactory__uset_animationBehaviorFactory 2
+! jcall AllBinaryFlickerAndroidImageRotationAnimationFactory__uset_image 2
+! jcall AllBinaryFlickerAndroidImageRotationAnimation__new_5 5
+! jcall AngleFactory__s_getInstance_0 0
+! jcall AngleInfo__s_getInstance_1__hI 1
+! jcall ImageCopyUtil__s_getInstance_0 0
+! jcall NullImage__sget_NULL_IMAGE 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jgetf_TOTAL_ANGLE 1
+! jcall jm_createImage_1__hO 2
+! jcall jm_getImage_0 1
+! jcall jm_getOrCreateInstance_0 1
+! jcall jm_setImage_1__hO 2
+! jcall jnew 2
+

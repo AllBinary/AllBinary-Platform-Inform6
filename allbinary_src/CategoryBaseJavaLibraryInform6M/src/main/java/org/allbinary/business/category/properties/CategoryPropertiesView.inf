@@ -1,0 +1,73 @@
+! jpackage org.allbinary.business.category.properties
+! jclass CategoryPropertiesView extends Object implements DomNodeInterface
+! jfield CategoryPropertiesView categoryPropertiesInterface
+Global CategoryPropertiesView__sinit = 0;
+! jfn CategoryPropertiesView__clinit 0
+[ CategoryPropertiesView__clinit;
+    if ((CategoryPropertiesView__sinit ~= 0)) {
+        return 0;
+    }
+    CategoryPropertiesView__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn CategoryPropertiesView__initFields 1
+[ CategoryPropertiesView__initFields this;
+    return 0;
+    return 0;
+];
+! jfn CategoryPropertiesView__init_1 2
+[ CategoryPropertiesView__init_1 this p_categoryPropertiesInterface l_categoryPropertiesInterface;
+    l_categoryPropertiesInterface = p_categoryPropertiesInterface;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CategoryPropertiesView__initFields(this);
+    CategoryPropertiesView__uset_categoryPropertiesInterface(this, l_categoryPropertiesInterface);
+    return 0;
+    return 0;
+];
+! jfn CategoryPropertiesView__new_1 1
+[ CategoryPropertiesView__new_1 p_categoryPropertiesInterface this;
+    CategoryPropertiesView__clinit();
+    this = jnew(jcid_CategoryPropertiesView, jsize_CategoryPropertiesView);
+    CategoryPropertiesView__init_1(this, p_categoryPropertiesInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn CategoryPropertiesView__m_toXmlNode_1__pO 2
+[ CategoryPropertiesView__m_toXmlNode_1__pO this p_document l_document l_categoryNode l_newCategoryNode;
+    l_document = p_document;
+    l_categoryNode = jm_createElement_1__hS(l_document, jgetf_NAME(CategoryData__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_newCategoryNode = l_categoryNode;
+    jm_setAttribute_2__hSS(l_newCategoryNode, jgetf_LABEL(CategoryData__s_getInstance_0()), jm_getValue_0(CategoryPropertiesView__uget_categoryPropertiesInterface(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_categoryNode;
+    return 0;
+    return 0;
+];
+! jcall CategoryData__s_getInstance_0 0
+! jcall CategoryPropertiesView__clinit 0
+! jcall CategoryPropertiesView__initFields 1
+! jcall CategoryPropertiesView__init_1 2
+! jcall CategoryPropertiesView__uget_categoryPropertiesInterface 1
+! jcall CategoryPropertiesView__uset_categoryPropertiesInterface 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jgetf_LABEL 1
+! jcall jgetf_NAME 1
+! jcall jm_createElement_1__hS 2
+! jcall jm_getValue_0 1
+! jcall jm_setAttribute_2__hSS 3
+! jcall jnew 2
+

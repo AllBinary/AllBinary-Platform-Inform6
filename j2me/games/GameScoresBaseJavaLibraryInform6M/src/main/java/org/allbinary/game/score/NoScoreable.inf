@@ -1,0 +1,82 @@
+! jpackage org.allbinary.game.score
+! jclass NoScoreable extends Scoreable
+Global NoScoreable__sinit = 0;
+Global NoScoreable__sv_SINGLETON = 0;
+! jfn NoScoreable__sget_SINGLETON 0
+[ NoScoreable__sget_SINGLETON;
+    NoScoreable__clinit();
+    return NoScoreable__sv_SINGLETON;
+    return 0;
+];
+! jfn NoScoreable__sset_SINGLETON 1
+[ NoScoreable__sset_SINGLETON v;
+    NoScoreable__clinit();
+    NoScoreable__sv_SINGLETON = v;
+    return v;
+    return 0;
+];
+! jfn NoScoreable__clinit 0
+[ NoScoreable__clinit;
+    if ((NoScoreable__sinit ~= 0)) {
+        return 0;
+    }
+    NoScoreable__sinit = 1;
+    Scoreable__clinit();
+    NoScoreable__sv_SINGLETON = NoScoreable__new_0();
+    return 0;
+    return 0;
+];
+! jfn NoScoreable__initFields 1
+[ NoScoreable__initFields this;
+    return 0;
+    return 0;
+];
+! jfn NoScoreable__s_getInstance_0 0
+[ NoScoreable__s_getInstance_0;
+    NoScoreable__clinit();
+    return NoScoreable__sget_SINGLETON();
+    return 0;
+    return 0;
+];
+! jfn NoScoreable__init_0 1
+[ NoScoreable__init_0 this;
+    Scoreable__init_1(this, 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    NoScoreable__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn NoScoreable__new_0 0
+[ NoScoreable__new_0 this;
+    NoScoreable__clinit();
+    this = jnew(jcid_NoScoreable, jsize_NoScoreable);
+    NoScoreable__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn NoScoreable__m_addPoints_1__pI 2
+[ NoScoreable__m_addPoints_1__pI this p_points l_points;
+    l_points = p_points;
+    return 0;
+    return 0;
+];
+! jfn NoScoreable__m_removePoints_1__pI 2
+[ NoScoreable__m_removePoints_1__pI this p_points l_points;
+    l_points = p_points;
+    return 0;
+    return 0;
+];
+! jcall NoScoreable__clinit 0
+! jcall NoScoreable__initFields 1
+! jcall NoScoreable__init_0 1
+! jcall NoScoreable__new_0 0
+! jcall NoScoreable__sget_SINGLETON 0
+! jcall Scoreable__clinit 0
+! jcall Scoreable__init_1 2
+! jcall jnew 2
+

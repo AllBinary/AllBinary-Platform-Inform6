@@ -1,0 +1,151 @@
+! jpackage org.allbinary.game.input
+! jclass PlatformKeyFactory extends Object
+Global PlatformKeyFactory__sinit = 0;
+Global PlatformKeyFactory__sv_instance = 0;
+! jfn PlatformKeyFactory__sget_instance 0
+[ PlatformKeyFactory__sget_instance;
+    PlatformKeyFactory__clinit();
+    return PlatformKeyFactory__sv_instance;
+    return 0;
+];
+! jfn PlatformKeyFactory__sset_instance 1
+[ PlatformKeyFactory__sset_instance v;
+    PlatformKeyFactory__clinit();
+    PlatformKeyFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn PlatformKeyFactory__clinit 0
+[ PlatformKeyFactory__clinit;
+    if ((PlatformKeyFactory__sinit ~= 0)) {
+        return 0;
+    }
+    PlatformKeyFactory__sinit = 1;
+    Object__clinit();
+    PlatformKeyFactory__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    return 0;
+    return 0;
+];
+! jfn PlatformKeyFactory__initFields 1
+[ PlatformKeyFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn PlatformKeyFactory__init_0 1
+[ PlatformKeyFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return PlatformKeyFactory__initFields(this);
+    return 0;
+];
+! jfn PlatformKeyFactory__new_0 0
+[ PlatformKeyFactory__new_0 this;
+    PlatformKeyFactory__clinit();
+    this = jnew(jcid_PlatformKeyFactory, jsize_PlatformKeyFactory);
+    PlatformKeyFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn PlatformKeyFactory__s_getInstance_0 0
+[ PlatformKeyFactory__s_getInstance_0;
+    PlatformKeyFactory__clinit();
+    if ((PlatformKeyFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))) {
+        PlatformKeyFactory__sset_instance(PlatformKeyFactory__new_0());
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return PlatformKeyFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn PlatformKeyFactory__m_getString_1__pI 2
+[ PlatformKeyFactory__m_getString_1__pI this p_keyCode l_keyCode;
+    l_keyCode = p_keyCode;
+    return J2MEGameKey__s_getString_1__hI(l_keyCode);
+    return 0;
+    return 0;
+];
+! jfn PlatformKeyFactory__m_isSubmission_1__pO 2
+[ PlatformKeyFactory__m_isSubmission_1__pO this p_input l_input;
+    l_input = p_input;
+    return jm_isSubmission_1__hO(J2MEKeyFactory__s_getInstance_0(), l_input);
+    return 0;
+    return 0;
+];
+! jfn PlatformKeyFactory__m_isDelete_1__pO 2
+[ PlatformKeyFactory__m_isDelete_1__pO this p_input l_input;
+    l_input = p_input;
+    return jm_isDelete_1__hO(J2MEKeyFactory__s_getInstance_0(), l_input);
+    return 0;
+    return 0;
+];
+! jfn PlatformKeyFactory__m_isBackSpace_1__pO 2
+[ PlatformKeyFactory__m_isBackSpace_1__pO this p_input l_input;
+    l_input = p_input;
+    return jm_isBackSpace_1__hO(J2MEKeyFactory__s_getInstance_0(), l_input);
+    return 0;
+    return 0;
+];
+! jfn PlatformKeyFactory__m_isLeft_1__pO 2
+[ PlatformKeyFactory__m_isLeft_1__pO this p_input l_input;
+    l_input = p_input;
+    return jm_isLeft_1__hO(J2MEKeyFactory__s_getInstance_0(), l_input);
+    return 0;
+    return 0;
+];
+! jfn PlatformKeyFactory__m_isRight_1__pO 2
+[ PlatformKeyFactory__m_isRight_1__pO this p_input l_input;
+    l_input = p_input;
+    return jm_isRight_1__hO(J2MEKeyFactory__s_getInstance_0(), l_input);
+    return 0;
+    return 0;
+];
+! jfn PlatformKeyFactory__m_isUp_1__pO 2
+[ PlatformKeyFactory__m_isUp_1__pO this p_input l_input;
+    l_input = p_input;
+    return jm_isUp_1__hO(J2MEKeyFactory__s_getInstance_0(), l_input);
+    return 0;
+    return 0;
+];
+! jfn PlatformKeyFactory__m_isDown_1__pO 2
+[ PlatformKeyFactory__m_isDown_1__pO this p_input l_input;
+    l_input = p_input;
+    return jm_isDown_1__hO(J2MEKeyFactory__s_getInstance_0(), l_input);
+    return 0;
+    return 0;
+];
+! jfn PlatformKeyFactory__m_isEnter_1__pO 2
+[ PlatformKeyFactory__m_isEnter_1__pO this p_input l_input;
+    l_input = p_input;
+    return jm_isEnter_1__hO(J2MEKeyFactory__s_getInstance_0(), l_input);
+    return 0;
+    return 0;
+];
+! jcall J2MEGameKey__s_getString_1__hI 1
+! jcall J2MEKeyFactory__s_getInstance_0 0
+! jcall NullUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall PlatformKeyFactory__clinit 0
+! jcall PlatformKeyFactory__initFields 1
+! jcall PlatformKeyFactory__init_0 1
+! jcall PlatformKeyFactory__new_0 0
+! jcall PlatformKeyFactory__sget_instance 0
+! jcall PlatformKeyFactory__sset_instance 1
+! jcall jgetf_NULL_OBJECT 1
+! jcall jm_isBackSpace_1__hO 2
+! jcall jm_isDelete_1__hO 2
+! jcall jm_isDown_1__hO 2
+! jcall jm_isEnter_1__hO 2
+! jcall jm_isLeft_1__hO 2
+! jcall jm_isRight_1__hO 2
+! jcall jm_isSubmission_1__hO 2
+! jcall jm_isUp_1__hO 2
+! jcall jnew 2
+

@@ -1,0 +1,483 @@
+! jpackage org.allbinary.logic.system.loader
+! jclass AbeClassLoader extends ClassLoader
+! jfield AbeClassLoader logUtil abCryptUtil LOAD_CLASS ENCRYPTED_EXTENSION key
+Global AbeClassLoader__sinit = 0;
+Global AbeClassLoader__sv_classes = 0;
+! jfn AbeClassLoader__sget_classes 0
+[ AbeClassLoader__sget_classes;
+    AbeClassLoader__clinit();
+    return AbeClassLoader__sv_classes;
+    return 0;
+];
+! jfn AbeClassLoader__sset_classes 1
+[ AbeClassLoader__sset_classes v;
+    AbeClassLoader__clinit();
+    AbeClassLoader__sv_classes = v;
+    return v;
+    return 0;
+];
+Global AbeClassLoader__sv_PATH = 0;
+! jfn AbeClassLoader__sget_PATH 0
+[ AbeClassLoader__sget_PATH;
+    AbeClassLoader__clinit();
+    return AbeClassLoader__sv_PATH;
+    return 0;
+];
+! jfn AbeClassLoader__sset_PATH 1
+[ AbeClassLoader__sset_PATH v;
+    AbeClassLoader__clinit();
+    AbeClassLoader__sv_PATH = v;
+    return v;
+    return 0;
+];
+! jfn AbeClassLoader__clinit 0
+[ AbeClassLoader__clinit;
+    if ((AbeClassLoader__sinit ~= 0)) {
+        return 0;
+    }
+    AbeClassLoader__sinit = 1;
+    ClassLoader__clinit();
+    AbeClassLoader__sv_classes = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    return 0;
+    return 0;
+];
+! jfn AbeClassLoader__initFields 1
+[ AbeClassLoader__initFields this;
+    AbeClassLoader__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AbeClassLoader__uset_abCryptUtil(this, AbCryptUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AbeClassLoader__uset_LOAD_CLASS(this, jr_str(jr_lit(jls_df9e1f96a6c8d807)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AbeClassLoader__uset_ENCRYPTED_EXTENSION(this, jr_concat(jgetf_EXTENSION_SEP(AbPathData__s_getInstance_0()), jr_str(jr_lit(jls_900150983cd24fb0))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AbeClassLoader__init_2 3
+[ AbeClassLoader__init_2 this p_parent p_key l_parent l_key;
+    l_parent = p_parent;
+    l_key = p_key;
+    ClassLoader__init_1(this, l_parent);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AbeClassLoader__initFields(this);
+    AbeClassLoader__uset_key(this, l_key);
+    AbeClassLoader__sset_PATH(jr_concat(URLGLOBALS__s_getWebappPath_0(), jr_str(jr_lit(jls_6374b1126b892f95))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AbeClassLoader__new_2 2
+[ AbeClassLoader__new_2 p_parent p_key this;
+    AbeClassLoader__clinit();
+    this = jnew(jcid_AbeClassLoader, jsize_AbeClassLoader);
+    AbeClassLoader__init_2(this, p_parent, p_key);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AbeClassLoader__m_findLoadedClass1_1__pS 2
+[ AbeClassLoader__m_findLoadedClass1_1__pS this p_name l_name;
+    l_name = p_name;
+    return jm_get_1__hS(AbeClassLoader__sget_classes(), l_name);
+    return 0;
+    return 0;
+];
+! jfn AbeClassLoader__m_loadClass_1__pS 2
+[ AbeClassLoader__m_loadClass_1__pS this p_name l_name;
+    l_name = p_name;
+    return jm_loadClass_2__hSZ(this, l_name, 0);
+    return 0;
+    return 0;
+];
+! jfn AbeClassLoader__m_loadClass_2__pSZ 3
+[ AbeClassLoader__m_loadClass_2__pSZ this p_name p_resolve l_name l_resolve l_loadedWith l_logBuffer l_myClass l_normalClass l_e l_classBytes;
+    l_name = p_name;
+    l_resolve = p_resolve;
+    l_loadedWith = jr_str(jr_lit(jls_0a96963556f7a842));
+    l_logBuffer = LogBuffer__new_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    while (1) {
+        l_myClass = jm_findLoadedClass1_1__hS(this, l_name);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if ((l_myClass == 0)) {
+            while (1) {
+                l_loadedWith = jr_str(jr_lit(jls_1e69f4ab77b5498d));
+                l_normalClass = ClassLoader__m_loadClass_2__hSZ(this, l_name, l_resolve);
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                if ((l_normalClass ~= 0)) {
+                    return l_normalClass;
+                }
+                break;
+            }
+            if (((jexc ~= 0) && (jr_catch(jcid_ClassNotFoundException)))) {
+                l_e = jexc;
+                jexc = 0;
+                jm_add_1__hU(l_logBuffer, LogFactory__s_getInstance_4__hSOSU(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_0a0860b8163a2c72)), l_name), jr_str(jr_lit(jls_d972e9ff85e88bb1))), l_loadedWith), this, AbeClassLoader__uget_LOAD_CLASS(this), l_e));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+            }
+            else if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+                l_e = jexc;
+                jexc = 0;
+                jm_add_1__hU(l_logBuffer, LogFactory__s_getInstance_4__hSOSU(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_0a0860b8163a2c72)), l_name), jr_str(jr_lit(jls_d972e9ff85e88bb1))), l_loadedWith), this, AbeClassLoader__uget_LOAD_CLASS(this), l_e));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+            }
+            else if (((jexc ~= 0) && (jr_catch(jcid_NoClassDefFoundError)))) {
+                l_e = jexc;
+                jexc = 0;
+                jm_add_1__hU(l_logBuffer, LogFactory__s_getInstanceF_3__hSOS(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_0c916680df3c8ed0)), l_name), jr_str(jr_lit(jls_d972e9ff85e88bb1))), l_loadedWith), this, AbeClassLoader__uget_LOAD_CLASS(this)));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+            }
+            if ((jexc ~= 0)) {
+                break;
+            }
+            l_classBytes = jm_loadClassBytesFromFile_1__hS(this, l_name);
+            if ((jexc ~= 0)) {
+                break;
+            }
+            if ((l_classBytes == 0)) {
+                jthrow(ClassNotFoundException__new_1(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_b00cba5f2a0d9e61)), l_name), jr_str(jr_lit(jls_d972e9ff85e88bb1))), jr_str(jr_lit(jls_4f92cd7b48a238f3)))));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+            }
+            l_myClass = AbeClassLoader__u_defineClass_4__hSAII(this, l_name, l_classBytes, 0, jr_alen(l_classBytes));
+            if ((jexc ~= 0)) {
+                break;
+            }
+            if ((l_myClass == 0)) {
+                jthrow(ClassNotFoundException__new_1(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_490e3add158ce952)), l_name), jr_str(jr_lit(jls_d972e9ff85e88bb1))), jr_str(jr_lit(jls_4f92cd7b48a238f3)))));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+            }
+            jm_put_2__hSO(AbeClassLoader__sget_classes(), l_name, l_myClass);
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        else {
+            jm_add_1__hU(l_logBuffer, LogFactory__s_getInstanceF_3__hSOS(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_12b5239265414a25)), l_name), jr_str(jr_lit(jls_d972e9ff85e88bb1))), l_loadedWith), this, AbeClassLoader__uget_LOAD_CLASS(this)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        AbeClassLoader__u_resolveClass_1__hO(this, l_myClass);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        return l_myClass;
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_LOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_logAll_0(l_logBuffer);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+            jm_put_4__hSOSU(AbeClassLoader__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_53d28b175be1ee86)), l_name), jr_str(jr_lit(jls_d972e9ff85e88bb1))), l_loadedWith), this, AbeClassLoader__uget_LOAD_CLASS(this), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return 0;
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AbeClassLoader__m_loadClassBytesFromFile_1__pS 2
+[ AbeClassLoader__m_loadClassBytesFromFile_1__pS this p_name l_name l_in l_cname l_decrypted l_e l_loadedWith;
+    l_name = p_name;
+    l_in = 0;
+    l_cname = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    while (1) {
+        l_cname = jr_concat(jr_concat(AbeClassLoader__sget_PATH(), String__m_replaceChar_2(l_name, 46, jgetf_SEPARATORCHAR(AbPathData__s_getInstance_0()))), AbeClassLoader__uget_ENCRYPTED_EXTENSION(this));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_in = FileInputStream__new_1(l_cname);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_decrypted = jm_decrypt_2__hOS(AbeClassLoader__uget_abCryptUtil(this), l_in, AbeClassLoader__uget_key(this));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        return l_decrypted;
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_IOException)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_LOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSSSU(AbeClassLoader__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_6d626e1386b41bbc)), l_name), jr_str(jr_lit(jls_beed8eead8aad0eb))), l_cname), jr_str(jr_lit(jls_f0c8cc3aa1d5c556)), jr_str(jr_lit(jls_4f92cd7b48a238f3)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        jm_close_1__hO(StreamUtil__s_getInstance_0(), l_in);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    else if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        l_loadedWith = jr_str(jr_lit(jls_4f92cd7b48a238f3));
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_LOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(AbeClassLoader__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_8c04208418cf34ee)), l_name), jr_str(jr_lit(jls_beed8eead8aad0eb))), l_cname), jr_str(jr_lit(jls_d972e9ff85e88bb1))), l_loadedWith), this, jr_str(jr_lit(jls_4f92cd7b48a238f3)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+    }
+    else if (((jexc ~= 0) && (jr_catch(jcid_NoClassDefFoundError)))) {
+        l_e = jexc;
+        jexc = 0;
+        l_loadedWith = jr_str(jr_lit(jls_4f92cd7b48a238f3));
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_LOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(AbeClassLoader__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_d758226fb09bd943)), l_name), jr_str(jr_lit(jls_beed8eead8aad0eb))), l_cname), jr_str(jr_lit(jls_d972e9ff85e88bb1))), l_loadedWith), this, jr_str(jr_lit(jls_4f92cd7b48a238f3)));
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn AbeClassLoader__m_oldLoadClass_2__pSZ 3
+[ AbeClassLoader__m_oldLoadClass_2__pSZ this p_name p_resolve l_name l_resolve l_loadedWith l_myClass l_normalClass l_e l_classBytes;
+    l_name = p_name;
+    l_resolve = p_resolve;
+    l_loadedWith = jr_str(jr_lit(jls_0a96963556f7a842));
+    while (1) {
+        l_myClass = jm_findLoadedClass1_1__hS(this, l_name);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if ((l_myClass == 0)) {
+            while (1) {
+                l_loadedWith = jr_str(jr_lit(jls_1e69f4ab77b5498d));
+                l_normalClass = ClassLoader__m_loadClass_2__hSZ(this, l_name, l_resolve);
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                if ((l_normalClass ~= 0)) {
+                    return l_normalClass;
+                }
+                break;
+            }
+            if (((jexc ~= 0) && (jr_catch(jcid_ClassNotFoundException)))) {
+                l_e = jexc;
+                jexc = 0;
+                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_LOADER(LogConfigTypeFactory__s_getInstance_0()))) {
+                    jm_putF_3__hSOS(AbeClassLoader__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_89d78b0cdca671b0)), l_name), jr_str(jr_lit(jls_4d124200de69a0ba))), l_loadedWith), this, AbeClassLoader__uget_LOAD_CLASS(this));
+                    if ((jexc ~= 0)) {
+                        break;
+                    }
+                }
+            }
+            else if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+                l_e = jexc;
+                jexc = 0;
+                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_LOADER(LogConfigTypeFactory__s_getInstance_0()))) {
+                    jm_putF_3__hSOS(AbeClassLoader__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_89d78b0cdca671b0)), l_name), jr_str(jr_lit(jls_4d124200de69a0ba))), l_loadedWith), this, AbeClassLoader__uget_LOAD_CLASS(this));
+                    if ((jexc ~= 0)) {
+                        break;
+                    }
+                }
+            }
+            else if (((jexc ~= 0) && (jr_catch(jcid_NoClassDefFoundError)))) {
+                l_e = jexc;
+                jexc = 0;
+                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_LOADER(LogConfigTypeFactory__s_getInstance_0()))) {
+                    jm_putF_3__hSOS(AbeClassLoader__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_89d78b0cdca671b0)), l_name), jr_str(jr_lit(jls_4d124200de69a0ba))), l_loadedWith), this, AbeClassLoader__uget_LOAD_CLASS(this));
+                    if ((jexc ~= 0)) {
+                        break;
+                    }
+                }
+            }
+            if ((jexc ~= 0)) {
+                break;
+            }
+            l_loadedWith = jr_str(jr_lit(jls_4f92cd7b48a238f3));
+            l_classBytes = jm_loadClassBytesFromFile_1__hS(this, l_name);
+            if ((jexc ~= 0)) {
+                break;
+            }
+            if ((l_classBytes == 0)) {
+                jthrow(ClassNotFoundException__new_1(jr_concat(jr_str(jr_lit(jls_e28ad2e7e80a1391)), l_name)));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+            }
+            l_myClass = AbeClassLoader__u_defineClass_4__hSAII(this, l_name, l_classBytes, 0, jr_alen(l_classBytes));
+            if ((jexc ~= 0)) {
+                break;
+            }
+            if ((l_myClass == 0)) {
+                jthrow(ClassNotFoundException__new_1(jr_concat(jr_str(jr_lit(jls_89bea0068c57ca5a)), l_name)));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+            }
+            jm_put_2__hSO(AbeClassLoader__sget_classes(), l_name, l_myClass);
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        else {
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_LOADER(LogConfigTypeFactory__s_getInstance_0()))) {
+                jm_putF_3__hSOS(AbeClassLoader__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_12b5239265414a25)), l_name), jr_str(jr_lit(jls_4d124200de69a0ba))), l_loadedWith), this, AbeClassLoader__uget_LOAD_CLASS(this));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+            }
+        }
+        AbeClassLoader__u_resolveClass_1__hO(this, l_myClass);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        return l_myClass;
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_LOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSSSU(AbeClassLoader__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_53d28b175be1ee86)), l_name), jr_str(jr_lit(jls_f0c8cc3aa1d5c556)), AbeClassLoader__uget_LOAD_CLASS(this), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return 0;
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_0a0860b8163a2c72 70 97 105 108 101 100 32 116 111 32 76 111 97 100 32 67 108 97 115 115 58 32
+! jstr jls_0a96963556f7a842 102 105 110 100 76 111 97 100 101 100 67 108 97 115 115 49
+! jstr jls_0c916680df3c8ed0 78 111 67 108 97 115 115 68 101 102 70 111 117 110 100 69 114 114 111 114 32 70 97 105 108 101 100 32 76 111 97 100 101 100 32 67 108 97 115 115 58 32
+! jstr jls_12b5239265414a25 65 108 114 101 97 100 121 32 76 111 97 100 101 100 58 32
+! jstr jls_1e69f4ab77b5498d 115 117 112 101 114 46 108 111 97 100 67 108 97 115 115
+! jstr jls_490e3add158ce952 77 121 32 67 108 97 115 115 32 78 111 116 32 68 101 102 105 110 101 97 98 108 101 32 102 111 114 58 32
+! jstr jls_4d124200de69a0ba 32 119 105 116 104 58 32
+! jstr jls_4f92cd7b48a238f3 108 111 97 100 67 108 97 115 115 66 121 116 101 115
+! jstr jls_53d28b175be1ee86 70 97 105 108 117 114 101 32 108 111 97 100 105 110 103 58 32
+! jstr jls_6374b1126b892f95 87 69 66 45 73 78 70 47 99 108 97 115 115 101 115 47
+! jstr jls_6d626e1386b41bbc 40 66 101 102 111 114 101 32 76 111 103 66 117 102 102 101 114 32 79 117 116 112 117 116 41 32 70 97 105 108 117 114 101 32 108 111 97 100 105 110 103 32 69 110 99 114 121 112 116 101 100 58 32
+! jstr jls_89bea0068c57ca5a 67 108 97 115 115 32 78 111 116 32 68 101 102 105 110 101 97 98 108 101 32 102 111 114 58 32
+! jstr jls_89d78b0cdca671b0 70 97 105 108 101 100 32 76 111 97 100 101 100 32 67 108 97 115 115 58 32
+! jstr jls_8c04208418cf34ee 40 66 101 102 111 114 101 32 76 111 103 66 117 102 102 101 114 32 79 117 116 112 117 116 41 32 70 97 105 108 101 100 32 116 111 32 76 111 97 100 101 100 32 67 108 97 115 115 58 32
+! jstr jls_900150983cd24fb0 97 98 99
+! jstr jls_b00cba5f2a0d9e61 77 121 32 66 121 116 101 115 32 110 111 116 32 108 111 97 100 101 100 32 102 111 114 58 32
+! jstr jls_beed8eead8aad0eb 32 70 105 108 101 58 32
+! jstr jls_d758226fb09bd943 40 66 101 102 111 114 101 32 76 111 103 66 117 102 102 101 114 32 79 117 116 112 117 116 41 32 78 111 67 108 97 115 115 68 101 102 70 111 117 110 100 69 114 114 111 114 32 70 97 105 108 101 100 32 76 111 97 100 101 100 32 67 108 97 115 115 58 32
+! jstr jls_d972e9ff85e88bb1 10 119 105 116 104 58 32
+! jstr jls_df9e1f96a6c8d807 108 111 97 100 67 108 97 115 115
+! jstr jls_e28ad2e7e80a1391 66 121 116 101 115 32 110 111 116 32 108 111 97 100 101 100 32 102 111 114 58 32
+! jstr jls_f0c8cc3aa1d5c556 65 98 101 67 108 97 115 115 76 111 97 100 101 114
+! jcall AbCryptUtil__s_getInstance_0 0
+! jcall AbPathData__s_getInstance_0 0
+! jcall AbeClassLoader__clinit 0
+! jcall AbeClassLoader__initFields 1
+! jcall AbeClassLoader__init_2 3
+! jcall AbeClassLoader__sget_PATH 0
+! jcall AbeClassLoader__sget_classes 0
+! jcall AbeClassLoader__sset_PATH 1
+! jcall AbeClassLoader__u_defineClass_4__hSAII 5
+! jcall AbeClassLoader__u_resolveClass_1__hO 2
+! jcall AbeClassLoader__uget_ENCRYPTED_EXTENSION 1
+! jcall AbeClassLoader__uget_LOAD_CLASS 1
+! jcall AbeClassLoader__uget_abCryptUtil 1
+! jcall AbeClassLoader__uget_key 1
+! jcall AbeClassLoader__uget_logUtil 1
+! jcall AbeClassLoader__uset_ENCRYPTED_EXTENSION 2
+! jcall AbeClassLoader__uset_LOAD_CLASS 2
+! jcall AbeClassLoader__uset_abCryptUtil 2
+! jcall AbeClassLoader__uset_key 2
+! jcall AbeClassLoader__uset_logUtil 2
+! jcall ClassLoader__clinit 0
+! jcall ClassLoader__init_1 2
+! jcall ClassLoader__m_loadClass_2__hSZ 3
+! jcall ClassNotFoundException__new_1 1
+! jcall FileInputStream__new_1 1
+! jcall LogBuffer__new_0 0
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogFactory__s_getInstanceF_3__hSOS 3
+! jcall LogFactory__s_getInstance_4__hSOSU 4
+! jcall LogUtil__s_getInstance_0 0
+! jcall StdUtil__s_getInstance_0 0
+! jcall StreamUtil__s_getInstance_0 0
+! jcall StringUtil__s_getInstance_0 0
+! jcall String__m_replaceChar_2 3
+! jcall URLGLOBALS__s_getWebappPath_0 0
+! jcall jgetf_EMPTY_STRING 1
+! jcall jgetf_EXTENSION_SEP 1
+! jcall jgetf_LOADER 1
+! jcall jgetf_LOADERERROR 1
+! jcall jgetf_SEPARATORCHAR 1
+! jcall jm_add_1__hU 2
+! jcall jm_close_1__hO 2
+! jcall jm_contains_1__hU 2
+! jcall jm_createHashMap_0 1
+! jcall jm_decrypt_2__hOS 3
+! jcall jm_findLoadedClass1_1__hS 2
+! jcall jm_get_1__hS 2
+! jcall jm_loadClassBytesFromFile_1__hS 2
+! jcall jm_loadClass_2__hSZ 3
+! jcall jm_logAll_0 1
+! jcall jm_putF_3__hSOS 4
+! jcall jm_put_2__hSO 3
+! jcall jm_put_4__hSOSU 5
+! jcall jm_put_4__hSSSU 5
+! jcall jnew 2
+! jcall jr_alen 1
+! jcall jr_catch 1
+! jcall jr_concat 2
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jthrow 1
+

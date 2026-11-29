@@ -1,0 +1,84 @@
+! jpackage org.allbinary.animation.image
+! jclass ChangeColorProcessor extends ModifierBaseProcessor
+Global ChangeColorProcessor__sinit = 0;
+Global ChangeColorProcessor__sv_instanceC = 0;
+! jfn ChangeColorProcessor__sget_instanceC 0
+[ ChangeColorProcessor__sget_instanceC;
+    ChangeColorProcessor__clinit();
+    return ChangeColorProcessor__sv_instanceC;
+    return 0;
+];
+! jfn ChangeColorProcessor__sset_instanceC 1
+[ ChangeColorProcessor__sset_instanceC v;
+    ChangeColorProcessor__clinit();
+    ChangeColorProcessor__sv_instanceC = v;
+    return v;
+    return 0;
+];
+! jfn ChangeColorProcessor__clinit 0
+[ ChangeColorProcessor__clinit;
+    if ((ChangeColorProcessor__sinit ~= 0)) {
+        return 0;
+    }
+    ChangeColorProcessor__sinit = 1;
+    ModifierBaseProcessor__clinit();
+    ChangeColorProcessor__sv_instanceC = ChangeColorProcessor__new_0();
+    return 0;
+    return 0;
+];
+! jfn ChangeColorProcessor__initFields 1
+[ ChangeColorProcessor__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ChangeColorProcessor__init_0 1
+[ ChangeColorProcessor__init_0 this;
+    ModifierBaseProcessor__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return ChangeColorProcessor__initFields(this);
+    return 0;
+];
+! jfn ChangeColorProcessor__new_0 0
+[ ChangeColorProcessor__new_0 this;
+    ChangeColorProcessor__clinit();
+    this = jnew(jcid_ChangeColorProcessor, jsize_ChangeColorProcessor);
+    ChangeColorProcessor__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ChangeColorProcessor__s_getInstance_0 0
+[ ChangeColorProcessor__s_getInstance_0;
+    ChangeColorProcessor__clinit();
+    return ChangeColorProcessor__sget_instanceC();
+    return 0;
+    return 0;
+];
+! jfn ChangeColorProcessor__m_updateColor_5__pOOOIO 6
+[ ChangeColorProcessor__m_updateColor_5__pOOOIO this p_imageModifierUtil p_originalImage p_imageToShow p_index p_basicColor l_imageModifierUtil l_originalImage l_imageToShow l_index l_basicColor;
+    l_imageModifierUtil = p_imageModifierUtil;
+    l_originalImage = p_originalImage;
+    l_imageToShow = p_imageToShow;
+    l_index = p_index;
+    l_basicColor = p_basicColor;
+    jm_changeColor_4__hOOIO(l_imageModifierUtil, l_originalImage, l_imageToShow, l_index, l_basicColor);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall ChangeColorProcessor__clinit 0
+! jcall ChangeColorProcessor__initFields 1
+! jcall ChangeColorProcessor__init_0 1
+! jcall ChangeColorProcessor__new_0 0
+! jcall ChangeColorProcessor__sget_instanceC 0
+! jcall ModifierBaseProcessor__clinit 0
+! jcall ModifierBaseProcessor__init_0 1
+! jcall jm_changeColor_4__hOOIO 5
+! jcall jnew 2
+

@@ -1,0 +1,121 @@
+! jpackage org.allbinary.logic.math.vector
+! jclass Vertex extends Object
+! jfield Vertex x y z
+Global Vertex__sinit = 0;
+! jfn Vertex__clinit 0
+[ Vertex__clinit;
+    if ((Vertex__sinit ~= 0)) {
+        return 0;
+    }
+    Vertex__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn Vertex__initFields 1
+[ Vertex__initFields this;
+    Vertex__uset_x(this, BasicDecimal__new_1(0));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    Vertex__uset_y(this, BasicDecimal__new_1(0));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    Vertex__uset_z(this, BasicDecimal__new_1(0));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn Vertex__init_0 1
+[ Vertex__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    Vertex__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn Vertex__new_0 0
+[ Vertex__new_0 this;
+    Vertex__clinit();
+    this = jnew(jcid_Vertex, jsize_Vertex);
+    Vertex__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn Vertex__m_toString_0 1
+[ Vertex__m_toString_0 this l_stringBuffer l_positionStrings;
+    l_stringBuffer = StringMaker__new_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_positionStrings = PositionStrings__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_X_LABEL(l_positionStrings));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_toString_0(Vertex__uget_x(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_Y_LABEL(l_positionStrings));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_toString_0(Vertex__uget_y(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_Z_LABEL(l_positionStrings));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_toString_0(Vertex__uget_z(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0;
+    return 0;
+];
+! jcall BasicDecimal__new_1 1
+! jcall CommonSeps__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall PositionStrings__s_getInstance_0 0
+! jcall StringMaker__new_0 0
+! jcall Vertex__clinit 0
+! jcall Vertex__initFields 1
+! jcall Vertex__init_0 1
+! jcall Vertex__uget_x 1
+! jcall Vertex__uget_y 1
+! jcall Vertex__uget_z 1
+! jcall Vertex__uset_x 2
+! jcall Vertex__uset_y 2
+! jcall Vertex__uset_z 2
+! jcall jgetf_SPACE 1
+! jcall jgetf_X_LABEL 1
+! jcall jgetf_Y_LABEL 1
+! jcall jgetf_Z_LABEL 1
+! jcall jm_append_1__hS 2
+! jcall jm_toString_0 1
+! jcall jnew 2
+

@@ -1,0 +1,218 @@
+! jpackage org.allbinary.game.layer.hud.basic
+! jclass VelocityWidget extends BasicHud
+! jfield VelocityWidget KILOMETERS_PER_HOUR_STR totalChars velocity maxVelocity string totalDigits powerOfTenVelocity primitiveLongUtil offset offset2
+Global VelocityWidget__sinit = 0;
+! jfn VelocityWidget__clinit 0
+[ VelocityWidget__clinit;
+    if ((VelocityWidget__sinit ~= 0)) {
+        return 0;
+    }
+    VelocityWidget__sinit = 1;
+    BasicHud__clinit();
+    return 0;
+    return 0;
+];
+! jfn VelocityWidget__initFields 1
+[ VelocityWidget__initFields this;
+    VelocityWidget__uset_KILOMETERS_PER_HOUR_STR(this, jr_arrayStatic(jca_dcebb2be44d8a7f0));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    VelocityWidget__uset_totalChars(this, jr_alen(VelocityWidget__uget_KILOMETERS_PER_HOUR_STR(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    VelocityWidget__uset_string(this, jgetf_ZERO(PrimitiveLongSingleton__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    VelocityWidget__uset_totalDigits(this, 1);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    VelocityWidget__uset_offset(this, 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    VelocityWidget__uset_offset2(this, 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn VelocityWidget__init_4 5
+[ VelocityWidget__init_4 this p_powerOfTenVelocity p_location p_direction p_basicColor l_powerOfTenVelocity l_location l_direction l_basicColor;
+    l_powerOfTenVelocity = p_powerOfTenVelocity;
+    l_location = p_location;
+    l_direction = p_direction;
+    l_basicColor = p_basicColor;
+    BasicHud__init_4(this, l_location, l_direction, 2, l_basicColor);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    VelocityWidget__initFields(this);
+    VelocityWidget__uset_powerOfTenVelocity(this, l_powerOfTenVelocity);
+    VelocityWidget__uset_maxVelocity(this, l_powerOfTenVelocity);
+    VelocityWidget__uset_velocity(this, 0);
+    VelocityWidget__uset_primitiveLongUtil(this, PrimitiveLongUtil__s_createPowerOfTen_1__hI(l_powerOfTenVelocity));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    VelocityWidget__uset_updateMaxHeight(this, 14);
+    return 0;
+    return 0;
+];
+! jfn VelocityWidget__new_4 4
+[ VelocityWidget__new_4 p_powerOfTenVelocity p_location p_direction p_basicColor this;
+    VelocityWidget__clinit();
+    this = jnew(jcid_VelocityWidget, jsize_VelocityWidget);
+    VelocityWidget__init_4(this, p_powerOfTenVelocity, p_location, p_direction, p_basicColor);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn VelocityWidget__m_updateMeasurement_1__pO 2
+[ VelocityWidget__m_updateMeasurement_1__pO this p_graphics l_graphics l_font;
+    l_graphics = p_graphics;
+    l_font = jm_getFont_0(l_graphics);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    VelocityWidget__uset_updateMaxWidth(this, (jm_getSize_0(l_font) * (((5 + jm_getTotalDigits_1__hI(MathUtil__s_getInstance_0(), VelocityWidget__uget_powerOfTenVelocity(this))) + 1))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicHud__m_updateMeasurement_1__hO(this, l_graphics);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    VelocityWidget__uset_offset(this, (MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, jm_getMaxDigits_0(VelocityWidget__uget_primitiveLongUtil(this))) + MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, 2)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    VelocityWidget__uset_offset2(this, ((VelocityWidget__uget_offset(this) - MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, VelocityWidget__uget_totalDigits(this))) - MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, 2)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn VelocityWidget__m_get_0 1
+[ VelocityWidget__m_get_0 this;
+    return VelocityWidget__uget_velocity(this);
+    return 0;
+    return 0;
+];
+! jfn VelocityWidget__m_add_1__pI 2
+[ VelocityWidget__m_add_1__pI this p_value l_value;
+    l_value = p_value;
+    jm_set_1__hI(this, (VelocityWidget__uget_velocity(this) + l_value));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn VelocityWidget__m_set_1__pI 2
+[ VelocityWidget__m_set_1__pI this p_value l_value l_lastVelocity;
+    l_value = p_value;
+    l_lastVelocity = VelocityWidget__uget_velocity(this);
+    VelocityWidget__uset_velocity(this, l_value);
+    if ((VelocityWidget__uget_velocity(this) > VelocityWidget__uget_maxVelocity(this))) {
+        VelocityWidget__uset_velocity(this, 0);
+    }
+    if ((l_lastVelocity ~= VelocityWidget__uget_velocity(this))) {
+        VelocityWidget__uset_string(this, jm_getCharArray_1__hI(VelocityWidget__uget_primitiveLongUtil(this), (VelocityWidget__uget_velocity(this) * 18)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        if (jm_isAnyThreed_0(OpenGLFeatureUtil__s_getInstance_0())) {
+            VelocityWidget__uset_totalDigits(this, (jm_getCurrentTotalDigits_0(VelocityWidget__uget_primitiveLongUtil(this)) + 1));
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        else {
+            VelocityWidget__uset_totalDigits(this, jm_getCurrentTotalDigits_0(VelocityWidget__uget_primitiveLongUtil(this)));
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        VelocityWidget__uset_myFontProcessor(this, VelocityWidget__uget_updateMyFontProcessor(this));
+    }
+    return 0;
+    return 0;
+];
+! jfn VelocityWidget__m_reduce_1__pI 2
+[ VelocityWidget__m_reduce_1__pI this p_value l_value;
+    l_value = p_value;
+    jm_set_1__hI(this, (VelocityWidget__uget_velocity(this) - l_value));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn VelocityWidget__m_paint_1__pO 2
+[ VelocityWidget__m_paint_1__pO this p_graphics l_graphics;
+    l_graphics = p_graphics;
+    BasicHud__m_paintDXY_9__hOAIIAIIII(this, l_graphics, VelocityWidget__uget_string(this), 0, VelocityWidget__uget_totalDigits(this), VelocityWidget__uget_KILOMETERS_PER_HOUR_STR(this), 0, VelocityWidget__uget_totalChars(this), VelocityWidget__uget_offset2(this), VelocityWidget__uget_offset(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jarr jca_dcebb2be44d8a7f0 32 107 109 47 104
+! jcall BasicHud__clinit 0
+! jcall BasicHud__init_4 5
+! jcall BasicHud__m_paintDXY_9__hOAIIAIIII 10
+! jcall BasicHud__m_updateMeasurement_1__hO 2
+! jcall MathUtil__s_getInstance_0 0
+! jcall MyFontProcessor__s_defaultStringWidth_2__hOI 2
+! jcall OpenGLFeatureUtil__s_getInstance_0 0
+! jcall PrimitiveLongSingleton__s_getInstance_0 0
+! jcall PrimitiveLongUtil__s_createPowerOfTen_1__hI 1
+! jcall VelocityWidget__clinit 0
+! jcall VelocityWidget__initFields 1
+! jcall VelocityWidget__init_4 5
+! jcall VelocityWidget__uget_KILOMETERS_PER_HOUR_STR 1
+! jcall VelocityWidget__uget_maxVelocity 1
+! jcall VelocityWidget__uget_offset 1
+! jcall VelocityWidget__uget_offset2 1
+! jcall VelocityWidget__uget_powerOfTenVelocity 1
+! jcall VelocityWidget__uget_primitiveLongUtil 1
+! jcall VelocityWidget__uget_string 1
+! jcall VelocityWidget__uget_totalChars 1
+! jcall VelocityWidget__uget_totalDigits 1
+! jcall VelocityWidget__uget_updateMyFontProcessor 1
+! jcall VelocityWidget__uget_velocity 1
+! jcall VelocityWidget__uset_KILOMETERS_PER_HOUR_STR 2
+! jcall VelocityWidget__uset_maxVelocity 2
+! jcall VelocityWidget__uset_myFontProcessor 2
+! jcall VelocityWidget__uset_offset 2
+! jcall VelocityWidget__uset_offset2 2
+! jcall VelocityWidget__uset_powerOfTenVelocity 2
+! jcall VelocityWidget__uset_primitiveLongUtil 2
+! jcall VelocityWidget__uset_string 2
+! jcall VelocityWidget__uset_totalChars 2
+! jcall VelocityWidget__uset_totalDigits 2
+! jcall VelocityWidget__uset_updateMaxHeight 2
+! jcall VelocityWidget__uset_updateMaxWidth 2
+! jcall VelocityWidget__uset_velocity 2
+! jcall jgetf_ZERO 1
+! jcall jm_getCharArray_1__hI 2
+! jcall jm_getCurrentTotalDigits_0 1
+! jcall jm_getFont_0 1
+! jcall jm_getMaxDigits_0 1
+! jcall jm_getSize_0 1
+! jcall jm_getTotalDigits_1__hI 2
+! jcall jm_isAnyThreed_0 1
+! jcall jm_set_1__hI 2
+! jcall jnew 2
+! jcall jr_alen 1
+! jcall jr_arrayStatic 1
+

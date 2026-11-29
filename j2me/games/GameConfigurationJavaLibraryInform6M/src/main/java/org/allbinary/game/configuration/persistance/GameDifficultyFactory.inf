@@ -1,0 +1,89 @@
+! jpackage org.allbinary.game.configuration.persistance
+! jclass GameDifficultyFactory extends Object
+! jfield GameDifficultyFactory level
+Global GameDifficultyFactory__sinit = 0;
+Global GameDifficultyFactory__sv_instance = 0;
+! jfn GameDifficultyFactory__sget_instance 0
+[ GameDifficultyFactory__sget_instance;
+    GameDifficultyFactory__clinit();
+    return GameDifficultyFactory__sv_instance;
+    return 0;
+];
+! jfn GameDifficultyFactory__sset_instance 1
+[ GameDifficultyFactory__sset_instance v;
+    GameDifficultyFactory__clinit();
+    GameDifficultyFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn GameDifficultyFactory__clinit 0
+[ GameDifficultyFactory__clinit;
+    if ((GameDifficultyFactory__sinit ~= 0)) {
+        return 0;
+    }
+    GameDifficultyFactory__sinit = 1;
+    Object__clinit();
+    GameDifficultyFactory__sv_instance = GameDifficultyFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn GameDifficultyFactory__initFields 1
+[ GameDifficultyFactory__initFields this;
+    GameDifficultyFactory__uset_level(this, 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GameDifficultyFactory__init_0 1
+[ GameDifficultyFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return GameDifficultyFactory__initFields(this);
+    return 0;
+];
+! jfn GameDifficultyFactory__new_0 0
+[ GameDifficultyFactory__new_0 this;
+    GameDifficultyFactory__clinit();
+    this = jnew(jcid_GameDifficultyFactory, jsize_GameDifficultyFactory);
+    GameDifficultyFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn GameDifficultyFactory__s_getInstance_0 0
+[ GameDifficultyFactory__s_getInstance_0;
+    GameDifficultyFactory__clinit();
+    return GameDifficultyFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn GameDifficultyFactory__m_setLevel_1__pI 2
+[ GameDifficultyFactory__m_setLevel_1__pI this p_level l_level;
+    l_level = p_level;
+    GameDifficultyFactory__uset_level(this, l_level);
+    return 0;
+    return 0;
+];
+! jfn GameDifficultyFactory__m_getLevel_0 1
+[ GameDifficultyFactory__m_getLevel_0 this;
+    return GameDifficultyFactory__uget_level(this);
+    return 0;
+    return 0;
+];
+! jcall GameDifficultyFactory__clinit 0
+! jcall GameDifficultyFactory__initFields 1
+! jcall GameDifficultyFactory__init_0 1
+! jcall GameDifficultyFactory__new_0 0
+! jcall GameDifficultyFactory__sget_instance 0
+! jcall GameDifficultyFactory__uget_level 1
+! jcall GameDifficultyFactory__uset_level 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

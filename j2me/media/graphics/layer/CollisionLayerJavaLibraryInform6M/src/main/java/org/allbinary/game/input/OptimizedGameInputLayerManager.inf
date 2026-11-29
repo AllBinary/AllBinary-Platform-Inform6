@@ -1,0 +1,47 @@
+! jpackage org.allbinary.game.input
+! jclass OptimizedGameInputLayerManager extends LayerManager
+Global OptimizedGameInputLayerManager__sinit = 0;
+! jfn OptimizedGameInputLayerManager__clinit 0
+[ OptimizedGameInputLayerManager__clinit;
+    if ((OptimizedGameInputLayerManager__sinit ~= 0)) {
+        return 0;
+    }
+    OptimizedGameInputLayerManager__sinit = 1;
+    LayerManager__clinit();
+    return 0;
+    return 0;
+];
+! jfn OptimizedGameInputLayerManager__initFields 1
+[ OptimizedGameInputLayerManager__initFields this;
+    return 0;
+    return 0;
+];
+! jfn OptimizedGameInputLayerManager__init_0 1
+[ OptimizedGameInputLayerManager__init_0 this;
+    LayerManager__init_1(this, LayerManagerNoDebug__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    OptimizedGameInputLayerManager__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn OptimizedGameInputLayerManager__new_0 0
+[ OptimizedGameInputLayerManager__new_0 this;
+    OptimizedGameInputLayerManager__clinit();
+    this = jnew(jcid_OptimizedGameInputLayerManager, jsize_OptimizedGameInputLayerManager);
+    OptimizedGameInputLayerManager__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall LayerManagerNoDebug__s_getInstance_0 0
+! jcall LayerManager__clinit 0
+! jcall LayerManager__init_1 2
+! jcall OptimizedGameInputLayerManager__clinit 0
+! jcall OptimizedGameInputLayerManager__initFields 1
+! jcall OptimizedGameInputLayerManager__init_0 1
+! jcall jnew 2
+

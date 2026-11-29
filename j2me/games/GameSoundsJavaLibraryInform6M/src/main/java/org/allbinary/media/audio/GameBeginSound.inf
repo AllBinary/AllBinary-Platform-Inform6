@@ -1,0 +1,73 @@
+! jpackage org.allbinary.media.audio
+! jclass GameBeginSound extends CompositeSound
+Global GameBeginSound__sinit = 0;
+Global GameBeginSound__sv_soundInterface = 0;
+! jfn GameBeginSound__sget_soundInterface 0
+[ GameBeginSound__sget_soundInterface;
+    GameBeginSound__clinit();
+    return GameBeginSound__sv_soundInterface;
+    return 0;
+];
+! jfn GameBeginSound__sset_soundInterface 1
+[ GameBeginSound__sset_soundInterface v;
+    GameBeginSound__clinit();
+    GameBeginSound__sv_soundInterface = v;
+    return v;
+    return 0;
+];
+! jfn GameBeginSound__clinit 0
+[ GameBeginSound__clinit;
+    if ((GameBeginSound__sinit ~= 0)) {
+        return 0;
+    }
+    GameBeginSound__sinit = 1;
+    CompositeSound__clinit();
+    GameBeginSound__sv_soundInterface = GameBeginSound__new_0();
+    return 0;
+    return 0;
+];
+! jfn GameBeginSound__initFields 1
+[ GameBeginSound__initFields this;
+    return 0;
+    return 0;
+];
+! jfn GameBeginSound__init_0 1
+[ GameBeginSound__init_0 this;
+    CompositeSound__init_1(this, jr_str(jr_lit(jls_e9dd42fe4549831a)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GameBeginSound__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn GameBeginSound__new_0 0
+[ GameBeginSound__new_0 this;
+    GameBeginSound__clinit();
+    this = jnew(jcid_GameBeginSound, jsize_GameBeginSound);
+    GameBeginSound__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn GameBeginSound__s_getInstance_0 0
+[ GameBeginSound__s_getInstance_0;
+    GameBeginSound__clinit();
+    return GameBeginSound__sget_soundInterface();
+    return 0;
+    return 0;
+];
+! jstr jls_e9dd42fe4549831a 114 101 115 111 117 114 99 101 58 47 119 97 118 47 98 101 103 105 110 46 119 97 118
+! jcall CompositeSound__clinit 0
+! jcall CompositeSound__init_1 2
+! jcall GameBeginSound__clinit 0
+! jcall GameBeginSound__initFields 1
+! jcall GameBeginSound__init_0 1
+! jcall GameBeginSound__new_0 0
+! jcall GameBeginSound__sget_soundInterface 0
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

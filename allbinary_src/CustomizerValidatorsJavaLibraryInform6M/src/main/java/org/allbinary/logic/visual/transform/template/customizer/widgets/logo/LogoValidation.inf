@@ -1,0 +1,433 @@
+! jpackage org.allbinary.logic.visual.transform.template.customizer.widgets.logo
+! jclass LogoValidation extends Validation implements DomNodeInterface
+! jfield LogoValidation logUtil logoFileItem logoAbPath logoFile isFile
+Global LogoValidation__sinit = 0;
+! jfn LogoValidation__clinit 0
+[ LogoValidation__clinit;
+    if ((LogoValidation__sinit ~= 0)) {
+        return 0;
+    }
+    LogoValidation__sinit = 1;
+    Validation__clinit();
+    return 0;
+    return 0;
+];
+! jfn LogoValidation__initFields 1
+[ LogoValidation__initFields this;
+    LogoValidation__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn LogoValidation__init_0 1
+[ LogoValidation__init_0 this;
+    Validation__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    LogoValidation__initFields(this);
+    LogoValidation__uset_isFile(this, 0);
+    LogoValidation__uset_logoAbPath(this, 0);
+    LogoValidation__uset_logoFile(this, 0);
+    return 0;
+    return 0;
+];
+! jfn LogoValidation__new_0 0
+[ LogoValidation__new_0 this;
+    LogoValidation__clinit();
+    this = jnew(jcid_LogoValidation, jsize_LogoValidation);
+    LogoValidation__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn LogoValidation__init_1 2
+[ LogoValidation__init_1 this p_node l_node;
+    l_node = p_node;
+    Validation__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    LogoValidation__initFields(this);
+    LogoValidation__uset_isFile(this, 0);
+    LogoValidation__uset_logoAbPath(this, AbPath__new_2(jm_getNodeValue_0(DomSearchHelper__s_getNode_2__hSU(jgetf_IMAGEPATH(LogoData__s_getInstance_0()), jm_getChildNodes_0(l_node))), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    LogoValidation__uset_logoFile(this, jm_getNodeValue_0(DomSearchHelper__s_getNode_2__hSU(jgetf_IMAGEFILENAME(LogoData__s_getInstance_0()), jm_getChildNodes_0(l_node))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn LogoValidation__new_1 1
+[ LogoValidation__new_1 p_node this;
+    LogoValidation__clinit();
+    this = jnew(jcid_LogoValidation, jsize_LogoValidation);
+    LogoValidation__init_1(this, p_node);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn LogoValidation__init_b_1 2
+[ LogoValidation__init_b_1 this p_hashMap l_hashMap;
+    l_hashMap = p_hashMap;
+    Validation__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    LogoValidation__initFields(this);
+    LogoValidation__uset_isFile(this, 1);
+    jm_getFormData_1__hO(this, l_hashMap);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn LogoValidation__new_b_1 1
+[ LogoValidation__new_b_1 p_hashMap this;
+    LogoValidation__clinit();
+    this = jnew(jcid_LogoValidation, jsize_LogoValidation);
+    LogoValidation__init_b_1(this, p_hashMap);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn LogoValidation__m_getFormData_1__pO 2
+[ LogoValidation__m_getFormData_1__pO this p_hashMap l_hashMap l_stringBuffer;
+    l_hashMap = p_hashMap;
+    LogoValidation__uset_logoFileItem(this, jm_get_1__hS(l_hashMap, jgetf_IMAGE(LogoData__s_getInstance_0())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    LogoValidation__uset_logoAbPath(this, AbPath__new_2(jm_get_1__hS(l_hashMap, jgetf_IMAGEPATH(LogoData__s_getInstance_0())), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((LogoValidation__uget_logoFileItem(this) ~= 0)) {
+        LogoValidation__uset_logoFile(this, jm_generateFileName_1__hS(HttpRequestUtil__s_getInstance_0(), jm_getName_0(LogoValidation__uget_logoFileItem(this))));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+        l_stringBuffer = StringMaker__new_0();
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_7c65aed59cbd4d22)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jm_toString_0(l_hashMap));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_ca60e32bd563513a)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_append_1__hS(l_stringBuffer, LogoValidation__uget_logoFile(this));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_putF_3__hSOS(LogoValidation__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_f6057c061fcaea74)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn LogoValidation__m_isValid_0 1
+[ LogoValidation__m_isValid_0 this l_valid l_fileData l_e;
+    while (1) {
+        l_valid = 1;
+        l_fileData = FileData__s_getInstance_0();
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(LogoValidation__uget_logUtil(this), jr_str(jr_lit(jls_a06568226d11e0aa)), this, jgetf_IS_VALID(LogoValidation__uget_commonStrings(this)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        if ((~~ jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), jm_toString_0(LogoValidation__uget_logoAbPath(this)), 0, 512))) {
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+                jm_putF_3__hSOS(LogoValidation__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_b02c56f2590d3a18)), jm_toString_0(LogoValidation__uget_logoAbPath(this))), this, jgetf_IS_VALID(LogoValidation__uget_commonStrings(this)));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+            }
+            return 0;
+        }
+        if ((~~ jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), LogoValidation__uget_logoFile(this), jgetf_MINLEN(l_fileData), jgetf_MAXLEN(l_fileData)))) {
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+                jm_putF_3__hSOS(LogoValidation__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_800088ee33485b19)), LogoValidation__uget_logoFile(this)), this, jgetf_IS_VALID(LogoValidation__uget_commonStrings(this)));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+            }
+            return 0;
+        }
+        if (LogoValidation__uget_isFile(this)) {
+            if ((LogoValidation__uget_logoFileItem(this) == 0)) {
+                return 0;
+            }
+            if (((jm_getSize_0(LogoValidation__uget_logoFileItem(this)) > jgetf_MAXIMAGEFILESIZE(l_fileData)) || (jm_getSize_0(LogoValidation__uget_logoFileItem(this)) < jgetf_MINIMAGEFILESIZE(l_fileData)))) {
+                if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+                    jm_putF_3__hSOS(LogoValidation__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_de02702c47cedbf2)), jr_strOfLong(jgetf_MINIMAGEFILESIZE(l_fileData))), jr_str(jr_lit(jls_f1bd3fc29806ee6d))), jr_strOfLong(jgetf_MAXIMAGEFILESIZE(l_fileData))), this, jgetf_IS_VALID(LogoValidation__uget_commonStrings(this)));
+                    if ((jexc ~= 0)) {
+                        break;
+                    }
+                }
+                return 0;
+            }
+        }
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(LogoValidation__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_e299f98f737022ba)), jr_strOf(l_valid)), this, jgetf_IS_VALID(LogoValidation__uget_commonStrings(this)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        return l_valid;
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(LogoValidation__uget_logUtil(this), jr_str(jr_lit(jls_cf4fe4ac1f89af91)), this, jgetf_IS_VALID(LogoValidation__uget_commonStrings(this)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return 0;
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn LogoValidation__m_validationInfo_0 1
+[ LogoValidation__m_validationInfo_0 this l_stringBuffer l_e;
+    while (1) {
+        l_stringBuffer = StringMaker__new_0();
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_7c4a1bd7155c4891)));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        return jm_toString_0(l_stringBuffer);
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(LogoValidation__uget_logUtil(this), jr_str(jr_lit(jls_9ecf65e27f9ebd5e)), this, jr_str(jr_lit(jls_214e90bdefb51a26)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return jr_str(jr_lit(jls_ecb5124b1671ae89));
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn LogoValidation__m_toValidationInfoDoc_0 1
+[ LogoValidation__m_toValidationInfoDoc_0 this;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn LogoValidation__m_toValidationInfoNode_1__pO 2
+[ LogoValidation__m_toValidationInfoNode_1__pO this p_document l_document;
+    l_document = p_document;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn LogoValidation__m_toHashMap_0 1
+[ LogoValidation__m_toHashMap_0 this l_stringUtil l_hashMap;
+    l_stringUtil = StringUtil__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_hashMap = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_IMAGE(LogoData__s_getInstance_0()), jgetf_EMPTY_STRING(l_stringUtil));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((LogoValidation__uget_logoFile(this) ~= 0)) {
+        jm_put_2__hSS(l_hashMap, jgetf_IMAGEPATH(LogoData__s_getInstance_0()), jm_toString_0(LogoValidation__uget_logoAbPath(this)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_put_2__hSS(l_hashMap, jgetf_IMAGEFILENAME(LogoData__s_getInstance_0()), LogoValidation__uget_logoFile(this));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    else {
+        jm_put_2__hSN(l_hashMap, jgetf_IMAGEPATH(LogoData__s_getInstance_0()), 0);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_put_2__hSS(l_hashMap, jgetf_IMAGEFILENAME(LogoData__s_getInstance_0()), LogoValidation__uget_logoFile(this));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return l_hashMap;
+    return 0;
+    return 0;
+];
+! jfn LogoValidation__m_toXmlNode_1__pO 2
+[ LogoValidation__m_toXmlNode_1__pO this p_document l_document l_hashMap;
+    l_document = p_document;
+    l_hashMap = jm_toHashMap_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, jgetf_NAME(LogoData__s_getInstance_0()), l_hashMap);
+    return 0;
+    return 0;
+];
+! jfn LogoValidation__m_processLogoFile_0 1
+[ LogoValidation__m_processLogoFile_0 this l_stringBuffer;
+    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+        l_stringBuffer = StringMaker__new_0();
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_fc6e906317df7646)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jm_toString_0(LogoValidation__uget_logoAbPath(this)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_append_1__hS(l_stringBuffer, LogoValidation__uget_logoFile(this));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_putF_3__hSOS(LogoValidation__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_7243a79d6ea8bc5a)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    jm_saveFiles_1__hO(LogoImageFileUtil__new_2(LogoValidation__uget_logoAbPath(this), LogoValidation__uget_logoFile(this)), LogoValidation__uget_logoFileItem(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_214e90bdefb51a26 118 97 108 105 100 97 116 105 111 110 73 110 102 111 40 41
+! jstr jls_7243a79d6ea8bc5a 112 114 111 99 101 115 115 76 111 103 111 70 105 108 101 40 41
+! jstr jls_7c4a1bd7155c4891 76 111 103 111 32 105 115 32 110 111 116 32 118 97 108 105 100 46
+! jstr jls_7c65aed59cbd4d22 72 97 115 104 77 97 112 58 32
+! jstr jls_800088ee33485b19 108 111 103 111 70 105 108 101 32 105 115 32 105 110 118 97 108 105 100 58 32
+! jstr jls_9ecf65e27f9ebd5e 70 97 105 108 101 100 32 116 111 32 103 101 110 101 114 97 116 101 32 118 97 108 105 100 97 116 105 111 110 32 101 114 114 111 114 32 105 110 102 111
+! jstr jls_a06568226d11e0aa 76 111 103 111 86 97 108 105 100 97 116 105 111 110
+! jstr jls_b02c56f2590d3a18 108 111 103 111 80 97 116 104 32 105 115 32 105 110 118 97 108 105 100 58 32
+! jstr jls_ca60e32bd563513a 10 76 111 103 111 70 105 108 101 78 97 109 101 58 32
+! jstr jls_cf4fe4ac1f89af91 70 97 105 108 101 100 32 116 111 32 118 97 108 105 100 97 116 101 32 102 111 114 109
+! jstr jls_de02702c47cedbf2 73 109 97 103 101 32 70 105 108 101 32 73 115 32 78 111 116 32 84 104 101 32 82 105 103 104 116 32 83 105 122 101 46 32
+! jstr jls_e299f98f737022ba 76 111 103 111 32 86 97 108 105 100 97 116 105 111 110 58 32
+! jstr jls_ecb5124b1671ae89 69 114 114 111 114 32 86 97 108 105 100 97 116 105 110 103 32 70 111 114 109
+! jstr jls_f1bd3fc29806ee6d 60 32 62 32
+! jstr jls_f6057c061fcaea74 103 101 116 70 111 114 109 68 97 116 97 40 41
+! jstr jls_fc6e906317df7646 80 114 111 99 101 115 115 105 110 103 32 108 111 103 111 70 105 108 101 58 32
+! jcall AbPath__new_2 2
+! jcall DomSearchHelper__s_getNode_2__hSU 2
+! jcall FileData__s_getInstance_0 0
+! jcall HttpRequestUtil__s_getInstance_0 0
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall LogoData__s_getInstance_0 0
+! jcall LogoImageFileUtil__new_2 2
+! jcall LogoValidation__clinit 0
+! jcall LogoValidation__initFields 1
+! jcall LogoValidation__init_0 1
+! jcall LogoValidation__init_1 2
+! jcall LogoValidation__init_b_1 2
+! jcall LogoValidation__uget_commonStrings 1
+! jcall LogoValidation__uget_isFile 1
+! jcall LogoValidation__uget_logUtil 1
+! jcall LogoValidation__uget_logoAbPath 1
+! jcall LogoValidation__uget_logoFile 1
+! jcall LogoValidation__uget_logoFileItem 1
+! jcall LogoValidation__uset_isFile 2
+! jcall LogoValidation__uset_logUtil 2
+! jcall LogoValidation__uset_logoAbPath 2
+! jcall LogoValidation__uset_logoFile 2
+! jcall LogoValidation__uset_logoFileItem 2
+! jcall ModDomHelper__s_createNameValueNodes_3__hOSO 3
+! jcall StdUtil__s_getInstance_0 0
+! jcall StringMaker__new_0 0
+! jcall StringUtil__s_getInstance_0 0
+! jcall StringValidationUtil__s_getInstance_0 0
+! jcall Validation__clinit 0
+! jcall Validation__init_0 1
+! jcall jgetf_EMPTY_STRING 1
+! jcall jgetf_IMAGE 1
+! jcall jgetf_IMAGEFILENAME 1
+! jcall jgetf_IMAGEPATH 1
+! jcall jgetf_IS_VALID 1
+! jcall jgetf_MAXIMAGEFILESIZE 1
+! jcall jgetf_MAXLEN 1
+! jcall jgetf_MINIMAGEFILESIZE 1
+! jcall jgetf_MINLEN 1
+! jcall jgetf_NAME 1
+! jcall jgetf_SQLTAGSERROR 1
+! jcall jgetf_VIEW 1
+! jcall jm_append_1__hS 2
+! jcall jm_contains_1__hU 2
+! jcall jm_createHashMap_0 1
+! jcall jm_generateFileName_1__hS 2
+! jcall jm_getChildNodes_0 1
+! jcall jm_getFormData_1__hO 2
+! jcall jm_getName_0 1
+! jcall jm_getNodeValue_0 1
+! jcall jm_getSize_0 1
+! jcall jm_get_1__hS 2
+! jcall jm_isValidRequired_3__hSII 4
+! jcall jm_putF_3__hSOS 4
+! jcall jm_put_2__hSN 3
+! jcall jm_put_2__hSS 3
+! jcall jm_put_4__hSOSU 5
+! jcall jm_saveFiles_1__hO 2
+! jcall jm_toHashMap_0 1
+! jcall jm_toString_0 1
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_concat 2
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jr_strOf 1
+! jcall jr_strOfLong 1
+

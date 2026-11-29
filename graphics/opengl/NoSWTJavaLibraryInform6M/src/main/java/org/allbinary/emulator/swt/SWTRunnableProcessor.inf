@@ -1,0 +1,75 @@
+! jpackage org.allbinary.emulator.swt
+! jclass SWTRunnableProcessor extends SWTProcessor
+Global SWTRunnableProcessor__sinit = 0;
+Global SWTRunnableProcessor__sv_instanceR = 0;
+! jfn SWTRunnableProcessor__sget_instanceR 0
+[ SWTRunnableProcessor__sget_instanceR;
+    SWTRunnableProcessor__clinit();
+    return SWTRunnableProcessor__sv_instanceR;
+    return 0;
+];
+! jfn SWTRunnableProcessor__sset_instanceR 1
+[ SWTRunnableProcessor__sset_instanceR v;
+    SWTRunnableProcessor__clinit();
+    SWTRunnableProcessor__sv_instanceR = v;
+    return v;
+    return 0;
+];
+! jfn SWTRunnableProcessor__clinit 0
+[ SWTRunnableProcessor__clinit;
+    if ((SWTRunnableProcessor__sinit ~= 0)) {
+        return 0;
+    }
+    SWTRunnableProcessor__sinit = 1;
+    SWTProcessor__clinit();
+    SWTRunnableProcessor__sv_instanceR = SWTRunnableProcessor__new_0();
+    return 0;
+    return 0;
+];
+! jfn SWTRunnableProcessor__initFields 1
+[ SWTRunnableProcessor__initFields this;
+    return 0;
+    return 0;
+];
+! jfn SWTRunnableProcessor__init_0 1
+[ SWTRunnableProcessor__init_0 this;
+    SWTProcessor__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return SWTRunnableProcessor__initFields(this);
+    return 0;
+];
+! jfn SWTRunnableProcessor__new_0 0
+[ SWTRunnableProcessor__new_0 this;
+    SWTRunnableProcessor__clinit();
+    this = jnew(jcid_SWTRunnableProcessor, jsize_SWTRunnableProcessor);
+    SWTRunnableProcessor__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn SWTRunnableProcessor__s_getInstance_0 0
+[ SWTRunnableProcessor__s_getInstance_0;
+    SWTRunnableProcessor__clinit();
+    return SWTRunnableProcessor__sget_instanceR();
+    return 0;
+    return 0;
+];
+! jfn SWTRunnableProcessor__m_process_1__pO 2
+[ SWTRunnableProcessor__m_process_1__pO this p_display l_display;
+    l_display = p_display;
+    return 0;
+    return 0;
+];
+! jcall SWTProcessor__clinit 0
+! jcall SWTProcessor__init_0 1
+! jcall SWTRunnableProcessor__clinit 0
+! jcall SWTRunnableProcessor__initFields 1
+! jcall SWTRunnableProcessor__init_0 1
+! jcall SWTRunnableProcessor__new_0 0
+! jcall SWTRunnableProcessor__sget_instanceR 0
+! jcall jnew 2
+

@@ -1,0 +1,164 @@
+! jpackage views.business.context.modules.storefront.customizer.bodies.generic.title
+! jclass TitleBodyCustomizerView extends HttpStoreComponentView implements DomNodeInterface
+! jfield TitleBodyCustomizerView logUtil titleBody
+Global TitleBodyCustomizerView__sinit = 0;
+Global TitleBodyCustomizerView__sv_NAME = 0;
+! jfn TitleBodyCustomizerView__sget_NAME 0
+[ TitleBodyCustomizerView__sget_NAME;
+    TitleBodyCustomizerView__clinit();
+    return TitleBodyCustomizerView__sv_NAME;
+    return 0;
+];
+! jfn TitleBodyCustomizerView__sset_NAME 1
+[ TitleBodyCustomizerView__sset_NAME v;
+    TitleBodyCustomizerView__clinit();
+    TitleBodyCustomizerView__sv_NAME = v;
+    return v;
+    return 0;
+];
+! jfn TitleBodyCustomizerView__clinit 0
+[ TitleBodyCustomizerView__clinit;
+    if ((TitleBodyCustomizerView__sinit ~= 0)) {
+        return 0;
+    }
+    TitleBodyCustomizerView__sinit = 1;
+    HttpStoreComponentView__clinit();
+    TitleBodyCustomizerView__sv_NAME = jr_str(jr_lit(jls_6adf97f83acf6453));
+    return 0;
+    return 0;
+];
+! jfn TitleBodyCustomizerView__initFields 1
+[ TitleBodyCustomizerView__initFields this;
+    TitleBodyCustomizerView__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TitleBodyCustomizerView__init_1 2
+[ TitleBodyCustomizerView__init_1 this p_transformInfoInterface l_transformInfoInterface;
+    l_transformInfoInterface = p_transformInfoInterface;
+    HttpStoreComponentView__init_1(this, l_transformInfoInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TitleBodyCustomizerView__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn TitleBodyCustomizerView__new_1 1
+[ TitleBodyCustomizerView__new_1 p_transformInfoInterface this;
+    TitleBodyCustomizerView__clinit();
+    this = jnew(jcid_TitleBodyCustomizerView, jsize_TitleBodyCustomizerView);
+    TitleBodyCustomizerView__init_1(this, p_transformInfoInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn TitleBodyCustomizerView__m_addDomNodeInterfaces_0 1
+[ TitleBodyCustomizerView__m_addDomNodeInterfaces_0 this;
+    jm_addDomNodeInterface_1__hO(this, TitleBodyCustomizerView__uget_titleBody(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_addDomNodeInterface_1__hO(this, this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TitleBodyCustomizerView__m_toXmlNode_1__pO 2
+[ TitleBodyCustomizerView__m_toXmlNode_1__pO this p_document l_document l_pageName;
+    l_document = p_document;
+    l_pageName = jm_getPageNameHack_2__hSS(TransformTemplateCustomizerUtil__s_getInstance_0(), jm_getName_0(jm_getTransformInfoInterface_0(this)), jm_getStoreName_0(jm_getWeblisketSession_0(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if (jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_pageName)) {
+        l_pageName = TitleBodyCustomizerView__sget_NAME();
+    }
+    return ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_NAME(PageData__s_getInstance_0()), l_pageName);
+    return 0;
+    return 0;
+];
+! jfn TitleBodyCustomizerView__m_view_0 1
+[ TitleBodyCustomizerView__m_view_0 this l_success l_result l_e;
+    while (1) {
+        l_success = XmlDocumentHelper__s_toString_1__hU(jm_getDoc_0(this));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_result = jm_translate_1__hS(StoreTransformer__new_2(TitleBodyCustomizerView__uget_abeClientInformation(this), jm_getTransformInfoInterface_0(this)), l_success);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        return StringEscapeUtils__s_unescapeHtml3_1__hS(l_result);
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(TitleBodyCustomizerView__uget_logUtil(this), jgetf_EXCEPTION(TitleBodyCustomizerView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_e7d89f033c027be4)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        jthrow(l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_6adf97f83acf6453 78 111 110 101
+! jstr jls_e7d89f033c027be4 118 105 101 119 40 41
+! jcall HttpStoreComponentView__clinit 0
+! jcall HttpStoreComponentView__init_1 2
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall ModDomHelper__s_createNameValueNodes_3__hOSS 3
+! jcall PageData__s_getInstance_0 0
+! jcall StoreTransformer__new_2 2
+! jcall StringEscapeUtils__s_unescapeHtml3_1__hS 1
+! jcall StringValidationUtil__s_getInstance_0 0
+! jcall TitleBodyCustomizerView__clinit 0
+! jcall TitleBodyCustomizerView__initFields 1
+! jcall TitleBodyCustomizerView__init_1 2
+! jcall TitleBodyCustomizerView__sget_NAME 0
+! jcall TitleBodyCustomizerView__uget_abeClientInformation 1
+! jcall TitleBodyCustomizerView__uget_commonStrings 1
+! jcall TitleBodyCustomizerView__uget_logUtil 1
+! jcall TitleBodyCustomizerView__uget_titleBody 1
+! jcall TitleBodyCustomizerView__uset_logUtil 2
+! jcall TransformTemplateCustomizerUtil__s_getInstance_0 0
+! jcall XmlDocumentHelper__s_toString_1__hU 1
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_NAME 1
+! jcall jgetf_TAGHELPERERROR 1
+! jcall jm_addDomNodeInterface_1__hO 2
+! jcall jm_contains_1__hU 2
+! jcall jm_getDoc_0 1
+! jcall jm_getName_0 1
+! jcall jm_getPageNameHack_2__hSS 3
+! jcall jm_getStoreName_0 1
+! jcall jm_getTransformInfoInterface_0 1
+! jcall jm_getWeblisketSession_0 1
+! jcall jm_isEmpty_1__hS 2
+! jcall jm_put_4__hSOSU 5
+! jcall jm_translate_1__hS 2
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jthrow 1
+

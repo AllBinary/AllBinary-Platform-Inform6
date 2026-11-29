@@ -1,0 +1,47 @@
+! jpackage org.allbinary.game.midlet
+! jclass LicenseLoadingType extends Object
+Global LicenseLoadingType__sinit = 0;
+! jfn LicenseLoadingType__clinit 0
+[ LicenseLoadingType__clinit;
+    if ((LicenseLoadingType__sinit ~= 0)) {
+        return 0;
+    }
+    LicenseLoadingType__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn LicenseLoadingType__initFields 1
+[ LicenseLoadingType__initFields this;
+    return 0;
+    return 0;
+];
+! jfn LicenseLoadingType__init_1 2
+[ LicenseLoadingType__init_1 this p_name l_name;
+    l_name = p_name;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    LicenseLoadingType__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn LicenseLoadingType__new_1 1
+[ LicenseLoadingType__new_1 p_name this;
+    LicenseLoadingType__clinit();
+    this = jnew(jcid_LicenseLoadingType, jsize_LicenseLoadingType);
+    LicenseLoadingType__init_1(this, p_name);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall LicenseLoadingType__clinit 0
+! jcall LicenseLoadingType__initFields 1
+! jcall LicenseLoadingType__init_1 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

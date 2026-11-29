@@ -1,0 +1,56 @@
+! jpackage org.allbinary.graphics
+! jclass ScreenEmptyListener extends Object implements ScreenListenerInterface
+Global ScreenEmptyListener__sinit = 0;
+! jfn ScreenEmptyListener__clinit 0
+[ ScreenEmptyListener__clinit;
+    if ((ScreenEmptyListener__sinit ~= 0)) {
+        return 0;
+    }
+    ScreenEmptyListener__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn ScreenEmptyListener__initFields 1
+[ ScreenEmptyListener__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ScreenEmptyListener__init_0 1
+[ ScreenEmptyListener__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return ScreenEmptyListener__initFields(this);
+    return 0;
+];
+! jfn ScreenEmptyListener__new_0 0
+[ ScreenEmptyListener__new_0 this;
+    ScreenEmptyListener__clinit();
+    this = jnew(jcid_ScreenEmptyListener, jsize_ScreenEmptyListener);
+    ScreenEmptyListener__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ScreenEmptyListener__m_onFullScreen_1__pZ 2
+[ ScreenEmptyListener__m_onFullScreen_1__pZ this p_isFullScreen l_isFullScreen;
+    l_isFullScreen = p_isFullScreen;
+    return 0;
+    return 0;
+];
+! jfn ScreenEmptyListener__m_onFullScreenDisplay_0 1
+[ ScreenEmptyListener__m_onFullScreenDisplay_0 this;
+    return 0;
+    return 0;
+];
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall ScreenEmptyListener__clinit 0
+! jcall ScreenEmptyListener__initFields 1
+! jcall ScreenEmptyListener__init_0 1
+! jcall jnew 2
+

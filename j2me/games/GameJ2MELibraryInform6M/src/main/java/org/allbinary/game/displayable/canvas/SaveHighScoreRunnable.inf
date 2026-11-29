@@ -1,0 +1,116 @@
+! jpackage org.allbinary.game.displayable.canvas
+! jclass SaveHighScoreRunnable extends Object implements Runnable
+! jfield SaveHighScoreRunnable progressCanvas isLast textBox
+Global SaveHighScoreRunnable__sinit = 0;
+! jfn SaveHighScoreRunnable__clinit 0
+[ SaveHighScoreRunnable__clinit;
+    if ((SaveHighScoreRunnable__sinit ~= 0)) {
+        return 0;
+    }
+    SaveHighScoreRunnable__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn SaveHighScoreRunnable__initFields 1
+[ SaveHighScoreRunnable__initFields this;
+    SaveHighScoreRunnable__uset_progressCanvas(this, ProgressCanvasFactory__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn SaveHighScoreRunnable__init_2 3
+[ SaveHighScoreRunnable__init_2 this p_isLast p_textBox l_isLast l_textBox;
+    l_isLast = p_isLast;
+    l_textBox = p_textBox;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    SaveHighScoreRunnable__initFields(this);
+    SaveHighScoreRunnable__uset_isLast(this, l_isLast);
+    SaveHighScoreRunnable__uset_textBox(this, l_textBox);
+    return 0;
+    return 0;
+];
+! jfn SaveHighScoreRunnable__new_2 2
+[ SaveHighScoreRunnable__new_2 p_isLast p_textBox this;
+    SaveHighScoreRunnable__clinit();
+    this = jnew(jcid_SaveHighScoreRunnable, jsize_SaveHighScoreRunnable);
+    SaveHighScoreRunnable__init_2(this, p_isLast, p_textBox);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn SaveHighScoreRunnable__m_run_0 1
+[ SaveHighScoreRunnable__m_run_0 this l_logUtil l_e l_commonStrings;
+    l_logUtil = LogUtil__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    while (1) {
+        if (SaveHighScoreRunnable__uget_isLast(this)) {
+            jm_submit_0(SaveHighScoreRunnable__uget_textBox(this));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        else {
+            jm_saveHighScore_0(SaveHighScoreRunnable__uget_textBox(this));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        l_commonStrings = CommonStrings__s_getInstance_0();
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_a53108f7543b75ad)), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_end_0(SaveHighScoreRunnable__uget_progressCanvas(this));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_a53108f7543b75ad 114 117 110
+! jcall CommonStrings__s_getInstance_0 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall ProgressCanvasFactory__s_getInstance_0 0
+! jcall SaveHighScoreRunnable__clinit 0
+! jcall SaveHighScoreRunnable__initFields 1
+! jcall SaveHighScoreRunnable__init_2 3
+! jcall SaveHighScoreRunnable__uget_isLast 1
+! jcall SaveHighScoreRunnable__uget_progressCanvas 1
+! jcall SaveHighScoreRunnable__uget_textBox 1
+! jcall SaveHighScoreRunnable__uset_isLast 2
+! jcall SaveHighScoreRunnable__uset_progressCanvas 2
+! jcall SaveHighScoreRunnable__uset_textBox 2
+! jcall jgetf_EXCEPTION 1
+! jcall jm_end_0 1
+! jcall jm_put_4__hSOSU 5
+! jcall jm_saveHighScore_0 1
+! jcall jm_submit_0 1
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_lit 1
+! jcall jr_str 1
+

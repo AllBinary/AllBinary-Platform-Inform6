@@ -1,0 +1,128 @@
+! jpackage org.allbinary.content
+! jclass NotificationUtil extends Object
+! jfield NotificationUtil notificationManager
+Global NotificationUtil__sinit = 0;
+Global NotificationUtil__sv_SINGLETON = 0;
+! jfn NotificationUtil__sget_SINGLETON 0
+[ NotificationUtil__sget_SINGLETON;
+    NotificationUtil__clinit();
+    return NotificationUtil__sv_SINGLETON;
+    return 0;
+];
+! jfn NotificationUtil__sset_SINGLETON 1
+[ NotificationUtil__sset_SINGLETON v;
+    NotificationUtil__clinit();
+    NotificationUtil__sv_SINGLETON = v;
+    return v;
+    return 0;
+];
+! jfn NotificationUtil__clinit 0
+[ NotificationUtil__clinit;
+    if ((NotificationUtil__sinit ~= 0)) {
+        return 0;
+    }
+    NotificationUtil__sinit = 1;
+    Object__clinit();
+    NotificationUtil__sv_SINGLETON = NotificationUtil__new_0();
+    return 0;
+    return 0;
+];
+! jfn NotificationUtil__initFields 1
+[ NotificationUtil__initFields this;
+    NotificationUtil__uset_notificationManager(this, jm_getSystemService_1__hU(jm_getContext_0(ResourceUtil__s_getInstance_0()), Context__sget_NOTIFICATION_SERVICE()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn NotificationUtil__init_0 1
+[ NotificationUtil__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return NotificationUtil__initFields(this);
+    return 0;
+];
+! jfn NotificationUtil__new_0 0
+[ NotificationUtil__new_0 this;
+    NotificationUtil__clinit();
+    this = jnew(jcid_NotificationUtil, jsize_NotificationUtil);
+    NotificationUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn NotificationUtil__s_getInstance_0 0
+[ NotificationUtil__s_getInstance_0;
+    NotificationUtil__clinit();
+    return NotificationUtil__sget_SINGLETON();
+    return 0;
+    return 0;
+];
+! jfn NotificationUtil__m_notify_3__pOSS 4
+[ NotificationUtil__m_notify_3__pOSS this p_command p_resource p_message l_command l_resource l_message l_context l_intent l_integer l_notification l_pendingIntent;
+    l_command = p_command;
+    l_resource = p_resource;
+    l_message = p_message;
+    l_context = jm_getContext_0(ResourceUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_intent = jm_getIntent_1__hO(CommandUriAction__s_getInstance_0(), l_command);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_integer = jm_getResourceId_1__hS(ResourceUtil__s_getInstance_0(), l_resource);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_notification = Notification__new_3(jm_intValue_0(l_integer), l_message, System__s_currentTimeMillis_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_pendingIntent = PendingIntent__s_getActivity_4__hOIOI(l_context, 0, l_intent, 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setLatestEventInfo_4__hOSSO(l_notification, l_context, jm_getLabel_0(l_command), l_message, l_pendingIntent);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_notify_2__hIO(NotificationUtil__uget_notificationManager(this), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_command), l_notification);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall CommandUriAction__s_getInstance_0 0
+! jcall Context__sget_NOTIFICATION_SERVICE 0
+! jcall NotificationUtil__clinit 0
+! jcall NotificationUtil__initFields 1
+! jcall NotificationUtil__init_0 1
+! jcall NotificationUtil__new_0 0
+! jcall NotificationUtil__sget_SINGLETON 0
+! jcall NotificationUtil__uget_notificationManager 1
+! jcall NotificationUtil__uset_notificationManager 2
+! jcall Notification__new_3 3
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall PendingIntent__s_getActivity_4__hOIOI 4
+! jcall ResourceUtil__s_getInstance_0 0
+! jcall System__s_currentTimeMillis_0 0
+! jcall TsUtil__s_getInstance_0 0
+! jcall jm_getContext_0 1
+! jcall jm_getIntent_1__hO 2
+! jcall jm_getLabel_0 1
+! jcall jm_getResourceId_1__hS 2
+! jcall jm_getSystemService_1__hU 2
+! jcall jm_hashCode_1__hO 2
+! jcall jm_intValue_0 1
+! jcall jm_notify_2__hIO 3
+! jcall jm_setLatestEventInfo_4__hOSSO 5
+! jcall jnew 2
+

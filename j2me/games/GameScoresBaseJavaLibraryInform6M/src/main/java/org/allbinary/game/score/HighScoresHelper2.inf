@@ -1,0 +1,137 @@
+! jpackage org.allbinary.game.score
+! jclass HighScoresHelper2 extends HighScoresHelperBase
+! jfield HighScoresHelper2 circularIndexUtil selectedHighScores
+Global HighScoresHelper2__sinit = 0;
+! jfn HighScoresHelper2__clinit 0
+[ HighScoresHelper2__clinit;
+    if ((HighScoresHelper2__sinit ~= 0)) {
+        return 0;
+    }
+    HighScoresHelper2__sinit = 1;
+    HighScoresHelperBase__clinit();
+    return 0;
+    return 0;
+];
+! jfn HighScoresHelper2__initFields 1
+[ HighScoresHelper2__initFields this;
+    HighScoresHelper2__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstanceAt_2__hII(0, 0));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    HighScoresHelper2__uset_selectedHighScores(this, NullHighScoresSingletonFactory__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn HighScoresHelper2__init_0 1
+[ HighScoresHelper2__init_0 this;
+    HighScoresHelperBase__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return HighScoresHelper2__initFields(this);
+    return 0;
+];
+! jfn HighScoresHelper2__new_0 0
+[ HighScoresHelper2__new_0 this;
+    HighScoresHelper2__clinit();
+    this = jnew(jcid_HighScoresHelper2, jsize_HighScoresHelper2);
+    HighScoresHelper2__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn HighScoresHelper2__m_setSelectedHighScores_1__pO 2
+[ HighScoresHelper2__m_setSelectedHighScores_1__pO this p_selectedHighScores l_selectedHighScores;
+    l_selectedHighScores = p_selectedHighScores;
+    HighScoresHelper2__uset_selectedHighScores(this, l_selectedHighScores);
+    return 0;
+    return 0;
+];
+! jfn HighScoresHelper2__m_getSelectedHighScores_0 1
+[ HighScoresHelper2__m_getSelectedHighScores_0 this;
+    return HighScoresHelper2__uget_selectedHighScores(this);
+    return 0;
+    return 0;
+];
+! jfn HighScoresHelper2__m_setHighScoresArray_1__pA 2
+[ HighScoresHelper2__m_setHighScoresArray_1__pA this p_highScoresArrayP l_highScoresArrayP;
+    l_highScoresArrayP = p_highScoresArrayP;
+    HighScoresHelperBase__m_setHighScoresArray_1__hA(this, l_highScoresArrayP);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setSize_1__hI(HighScoresHelper2__uget_circularIndexUtil(this), jr_alen(HighScoresHelper2__uget_highScoresArrayP(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_selectHighScores_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn HighScoresHelper2__m_selectHighScores_0 1
+[ HighScoresHelper2__m_selectHighScores_0 this l_highScores l_index;
+    if ((jr_alen(HighScoresHelper2__uget_highScoresArrayP(this)) == 0)) {
+        jm_setSelectedHighScores_1__hU(this, NullHighScoresSingletonFactory__s_getInstance_0());
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        return 0;
+    }
+    jm_next_0(HighScoresHelper2__uget_circularIndexUtil(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_highScores = jr_aget(HighScoresHelper2__uget_highScoresArrayP(this), jm_getIndex_0(HighScoresHelper2__uget_circularIndexUtil(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_index = 0;
+    while (((jm_getTotal_0(l_highScores) < 1) && (l_index < jr_alen(HighScoresHelper2__uget_highScoresArrayP(this))))) {
+        l_highScores = jr_aget(HighScoresHelper2__uget_highScoresArrayP(this), jm_next_0(HighScoresHelper2__uget_circularIndexUtil(this)));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_index = (l_index + 1);
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setSelectedHighScores_1__hO(this, l_highScores);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall CircularIndexUtil__s_createInstanceAt_2__hII 2
+! jcall HighScoresHelper2__clinit 0
+! jcall HighScoresHelper2__initFields 1
+! jcall HighScoresHelper2__init_0 1
+! jcall HighScoresHelper2__uget_circularIndexUtil 1
+! jcall HighScoresHelper2__uget_highScoresArrayP 1
+! jcall HighScoresHelper2__uget_selectedHighScores 1
+! jcall HighScoresHelper2__uset_circularIndexUtil 2
+! jcall HighScoresHelper2__uset_selectedHighScores 2
+! jcall HighScoresHelperBase__clinit 0
+! jcall HighScoresHelperBase__init_0 1
+! jcall HighScoresHelperBase__m_setHighScoresArray_1__hA 2
+! jcall NullHighScoresSingletonFactory__s_getInstance_0 0
+! jcall jm_getIndex_0 1
+! jcall jm_getTotal_0 1
+! jcall jm_next_0 1
+! jcall jm_selectHighScores_0 1
+! jcall jm_setSelectedHighScores_1__hO 2
+! jcall jm_setSelectedHighScores_1__hU 2
+! jcall jm_setSize_1__hI 2
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_alen 1
+

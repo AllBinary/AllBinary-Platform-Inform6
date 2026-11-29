@@ -1,0 +1,141 @@
+! jpackage org.allbinary.logic.system.security
+! jclass AbKeys extends Object
+! jfield AbKeys logUtil
+Global AbKeys__sinit = 0;
+Global AbKeys__sv_instance = 0;
+! jfn AbKeys__sget_instance 0
+[ AbKeys__sget_instance;
+    AbKeys__clinit();
+    return AbKeys__sv_instance;
+    return 0;
+];
+! jfn AbKeys__sset_instance 1
+[ AbKeys__sset_instance v;
+    AbKeys__clinit();
+    AbKeys__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn AbKeys__clinit 0
+[ AbKeys__clinit;
+    if ((AbKeys__sinit ~= 0)) {
+        return 0;
+    }
+    AbKeys__sinit = 1;
+    Object__clinit();
+    AbKeys__sv_instance = AbKeys__new_0();
+    return 0;
+    return 0;
+];
+! jfn AbKeys__initFields 1
+[ AbKeys__initFields this;
+    AbKeys__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AbKeys__s_getInstance_0 0
+[ AbKeys__s_getInstance_0;
+    AbKeys__clinit();
+    return AbKeys__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn AbKeys__init_0 1
+[ AbKeys__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AbKeys__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn AbKeys__new_0 0
+[ AbKeys__new_0 this;
+    AbKeys__clinit();
+    this = jnew(jcid_AbKeys, jsize_AbKeys);
+    AbKeys__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AbKeys__m_getKey_2__pOS 3
+[ AbKeys__m_getKey_2__pOS this p_abeClientInformation p_keyName l_abeClientInformation l_keyName l_e;
+    l_abeClientInformation = p_abeClientInformation;
+    l_keyName = p_keyName;
+    while (1) {
+        jm_putF_3__hSOS(AbKeys__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_90dba19cdf98a78b)), l_keyName), this, jr_str(jr_lit(jls_b21f95dc9f41b038)));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if (((((jm_compareTo_1__hS(l_keyName, jr_str(jr_lit(jls_077d6e00050e4c0f))) == 0) || (jm_compareTo_1__hS(l_keyName, jr_str(jr_lit(jls_54ba95893e0ab4b6))) == 0)) || (jm_compareTo_1__hS(l_keyName, jr_str(jr_lit(jls_6f679699dfcabe18))) == 0)) || (jm_compareTo_1__hS(l_keyName, jr_str(jr_lit(jls_6b8b127240b31c81))) == 0))) {
+            return jr_str(jr_lit(jls_986a5f19259009b5));
+        }
+        return jm_getKey_1__hS(jm_getLicenseInstance_1__hO(AbeLicenseInterfaceFactory__s_getInstance_0(), l_abeClientInformation), l_keyName);
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_LicensingException)))) {
+        l_e = jexc;
+        jexc = 0;
+        jthrow(l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    else if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(AbKeys__uget_logUtil(this), jr_str(jr_lit(jls_ab7fa79c79d2d774)), this, jr_str(jr_lit(jls_4df1dd5020efd29f)), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jthrow(LicensingException__new_1(jr_str(jr_lit(jls_b39481896dc6bba3))));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_077d6e00050e4c0f 68 105 114 101 99 116 88 32 56
+! jstr jls_4df1dd5020efd29f 103 101 116 75 101 121 40 41
+! jstr jls_54ba95893e0ab4b6 68 105 114 101 99 116 88
+! jstr jls_6b8b127240b31c81 83 121 115 116 101 109 32 68 114 105 118 101 114 115
+! jstr jls_6f679699dfcabe18 76 111 119 32 76 101 118 101 108
+! jstr jls_90dba19cdf98a78b 71 101 116 116 105 110 103 32 75 101 121 58 32
+! jstr jls_986a5f19259009b5 84 101 109 112 32 70 111 114 32 73 110 112 117 116 32 76 105 98 114 97 114 121
+! jstr jls_ab7fa79c79d2d774 76 105 99 101 110 115 105 110 103 32 70 97 105 108 117 114 101
+! jstr jls_b21f95dc9f41b038 103 101 116 75 101 121
+! jstr jls_b39481896dc6bba3 85 110 107 110 111 119 110 32 76 105 99 101 110 115 101 32 70 97 105 108 117 114 101
+! jcall AbKeys__clinit 0
+! jcall AbKeys__initFields 1
+! jcall AbKeys__init_0 1
+! jcall AbKeys__new_0 0
+! jcall AbKeys__sget_instance 0
+! jcall AbKeys__uget_logUtil 1
+! jcall AbKeys__uset_logUtil 2
+! jcall AbeLicenseInterfaceFactory__s_getInstance_0 0
+! jcall LicensingException__new_1 1
+! jcall LogUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jm_compareTo_1__hS 2
+! jcall jm_getKey_1__hS 2
+! jcall jm_getLicenseInstance_1__hO 2
+! jcall jm_putF_3__hSOS 4
+! jcall jm_put_4__hSOSU 5
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_concat 2
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jthrow 1
+

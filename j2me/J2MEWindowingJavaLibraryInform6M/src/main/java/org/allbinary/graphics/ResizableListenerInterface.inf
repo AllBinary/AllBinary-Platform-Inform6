@@ -1,0 +1,14 @@
+! jpackage org.allbinary.graphics
+! jinterface ResizableListenerInterface
+! jabstract ResizableListenerInterface onResizable_1
+Global ResizableListenerInterface__sinit = 0;
+! jfn ResizableListenerInterface__clinit 0
+[ ResizableListenerInterface__clinit;
+    if ((ResizableListenerInterface__sinit ~= 0)) {
+        return 0;
+    }
+    ResizableListenerInterface__sinit = 1;
+    return 0;
+    return 0;
+];
+

@@ -1,0 +1,76 @@
+! jpackage org.allbinary.layer
+! jclass NullLayer extends Layer
+Global NullLayer__sinit = 0;
+Global NullLayer__sv_instance = 0;
+! jfn NullLayer__sget_instance 0
+[ NullLayer__sget_instance;
+    NullLayer__clinit();
+    return NullLayer__sv_instance;
+    return 0;
+];
+! jfn NullLayer__sset_instance 1
+[ NullLayer__sset_instance v;
+    NullLayer__clinit();
+    NullLayer__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn NullLayer__clinit 0
+[ NullLayer__clinit;
+    if ((NullLayer__sinit ~= 0)) {
+        return 0;
+    }
+    NullLayer__sinit = 1;
+    Layer__clinit();
+    NullLayer__sv_instance = NullLayer__new_0();
+    return 0;
+    return 0;
+];
+! jfn NullLayer__initFields 1
+[ NullLayer__initFields this;
+    return 0;
+    return 0;
+];
+! jfn NullLayer__s_getInstance_0 0
+[ NullLayer__s_getInstance_0;
+    NullLayer__clinit();
+    return NullLayer__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn NullLayer__init_0 1
+[ NullLayer__init_0 this;
+    Layer__init_2(this, 0, 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    NullLayer__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn NullLayer__new_0 0
+[ NullLayer__new_0 this;
+    NullLayer__clinit();
+    this = jnew(jcid_NullLayer, jsize_NullLayer);
+    NullLayer__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn NullLayer__m_paint_1__pO 2
+[ NullLayer__m_paint_1__pO this p_graphics l_graphics;
+    l_graphics = p_graphics;
+    return 0;
+    return 0;
+];
+! jcall Layer__clinit 0
+! jcall Layer__init_2 3
+! jcall NullLayer__clinit 0
+! jcall NullLayer__initFields 1
+! jcall NullLayer__init_0 1
+! jcall NullLayer__new_0 0
+! jcall NullLayer__sget_instance 0
+! jcall jnew 2
+

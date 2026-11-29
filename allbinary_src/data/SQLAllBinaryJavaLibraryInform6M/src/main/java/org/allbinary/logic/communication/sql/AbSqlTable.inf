@@ -1,0 +1,189 @@
+! jpackage org.allbinary.logic.communication.sql
+! jclass AbSqlTable extends AbSqlBasic
+! jfield AbSqlTable logUtil tableName METHOD_CREATED_TABLE METHOD_DROP_TABLE TABLE_CREATION_SUCCESS DROPPED_SUCCESS
+Global AbSqlTable__sinit = 0;
+! jfn AbSqlTable__clinit 0
+[ AbSqlTable__clinit;
+    if ((AbSqlTable__sinit ~= 0)) {
+        return 0;
+    }
+    AbSqlTable__sinit = 1;
+    AbSqlBasic__clinit();
+    return 0;
+    return 0;
+];
+! jfn AbSqlTable__initFields 1
+[ AbSqlTable__initFields this;
+    AbSqlTable__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AbSqlTable__uset_METHOD_CREATED_TABLE(this, jr_str(jr_lit(jls_003227a079bd00aa)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AbSqlTable__uset_METHOD_DROP_TABLE(this, jr_str(jr_lit(jls_79d7b0b7cab4fb88)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AbSqlTable__uset_TABLE_CREATION_SUCCESS(this, jr_str(jr_lit(jls_71c6d4c41a5d84ce)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AbSqlTable__uset_DROPPED_SUCCESS(this, jr_str(jr_lit(jls_b413acaf36a80c4a)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AbSqlTable__init_1 2
+[ AbSqlTable__init_1 this p_databaseConnectionInfoInterface l_databaseConnectionInfoInterface;
+    l_databaseConnectionInfoInterface = p_databaseConnectionInfoInterface;
+    AbSqlBasic__init_1(this, l_databaseConnectionInfoInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AbSqlTable__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn AbSqlTable__new_1 1
+[ AbSqlTable__new_1 p_databaseConnectionInfoInterface this;
+    AbSqlTable__clinit();
+    this = jnew(jcid_AbSqlTable, jsize_AbSqlTable);
+    AbSqlTable__init_1(this, p_databaseConnectionInfoInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AbSqlTable__m_setTableName_1__pS 2
+[ AbSqlTable__m_setTableName_1__pS this p_tableName l_tableName;
+    l_tableName = p_tableName;
+    AbSqlTable__uset_tableName(this, l_tableName);
+    return 0;
+    return 0;
+];
+! jfn AbSqlTable__m_getTableName_0 1
+[ AbSqlTable__m_getTableName_0 this;
+    return AbSqlTable__uget_tableName(this);
+    return 0;
+    return 0;
+];
+! jfn AbSqlTable__m_createTable_1__pS 2
+[ AbSqlTable__m_createTable_1__pS this p_data l_data l_e;
+    l_data = p_data;
+    while (1) {
+        jm_executeSQLStatement_1__hS(this, l_data);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(AbSqlTable__uget_logUtil(this), jr_concat(jr_concat(jr_concat(AbSqlTable__uget_TABLE_CREATION_SUCCESS(this), AbSqlTable__uget_tableName(this)), jr_str(jr_lit(jls_1db73c35146ea9b7))), l_data), this, AbSqlTable__uget_METHOD_CREATED_TABLE(this));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        return jr_concat(AbSqlTable__uget_tableName(this), jgetf_CREATE_RETURN(AbSqlTable__uget_sqlStrings(this)));
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(AbSqlTable__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_c9503f238efd8f7a)), AbSqlTable__uget_tableName(this)), jr_str(jr_lit(jls_1db73c35146ea9b7))), l_data), this, AbSqlTable__uget_METHOD_CREATED_TABLE(this), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return jr_concat(jr_concat(jr_str(jr_lit(jls_837605ea68ed45eb)), AbSqlTable__uget_tableName(this)), jr_str(jr_lit(jls_df85d15ade12baa6)));
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AbSqlTable__m_dropTable_0 1
+[ AbSqlTable__m_dropTable_0 this l_sqlStatement l_e;
+    l_sqlStatement = jr_concat(jgetf_DROP_TABLE(AbSqlTable__uget_sqlStrings(this)), AbSqlTable__uget_tableName(this));
+    while (1) {
+        jm_executeSQLStatement_1__hS(this, l_sqlStatement);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(AbSqlTable__uget_logUtil(this), jr_concat(jr_strOf(AbSqlTable__uget_SUCCESS_SQL_STATEMENT(this)), l_sqlStatement), this, AbSqlTable__uget_METHOD_DROP_TABLE(this));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        return jr_concat(AbSqlTable__uget_tableName(this), AbSqlTable__uget_DROPPED_SUCCESS(this));
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(AbSqlTable__uget_logUtil(this), jr_concat(jr_strOf(AbSqlTable__uget_FAILED_SQL_STATEMENT(this)), l_sqlStatement), this, AbSqlTable__uget_METHOD_DROP_TABLE(this), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return jr_concat(jr_concat(jr_str(jr_lit(jls_f09220326b8598b7)), AbSqlTable__uget_tableName(this)), jr_str(jr_lit(jls_df85d15ade12baa6)));
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_003227a079bd00aa 99 114 101 97 116 101 84 97 98 108 101 40 41
+! jstr jls_1db73c35146ea9b7 32 119 105 116 104 32 115 116 97 116 101 109 101 110 116 58 32
+! jstr jls_71c6d4c41a5d84ce 84 97 98 108 101 32 67 114 101 97 116 105 111 110 32 83 117 99 99 101 115 115 102 117 108 58 32
+! jstr jls_79d7b0b7cab4fb88 100 114 111 112 84 97 98 108 101 40 41
+! jstr jls_837605ea68ed45eb 70 97 105 108 101 100 32 116 111 32 67 114 101 97 116 101 32
+! jstr jls_b413acaf36a80c4a 32 68 114 111 112 112 101 100 32 83 117 99 99 101 115 115 102 117 108 108 121
+! jstr jls_c9503f238efd8f7a 84 97 98 108 101 32 67 114 101 97 116 105 111 110 32 70 97 105 108 101 100 58 32
+! jstr jls_df85d15ade12baa6 32 116 97 98 108 101 46
+! jstr jls_f09220326b8598b7 70 97 105 108 101 100 32 116 111 32 68 114 111 112 32
+! jcall AbSqlBasic__clinit 0
+! jcall AbSqlBasic__init_1 2
+! jcall AbSqlTable__clinit 0
+! jcall AbSqlTable__initFields 1
+! jcall AbSqlTable__init_1 2
+! jcall AbSqlTable__uget_DROPPED_SUCCESS 1
+! jcall AbSqlTable__uget_FAILED_SQL_STATEMENT 1
+! jcall AbSqlTable__uget_METHOD_CREATED_TABLE 1
+! jcall AbSqlTable__uget_METHOD_DROP_TABLE 1
+! jcall AbSqlTable__uget_SUCCESS_SQL_STATEMENT 1
+! jcall AbSqlTable__uget_TABLE_CREATION_SUCCESS 1
+! jcall AbSqlTable__uget_logUtil 1
+! jcall AbSqlTable__uget_sqlStrings 1
+! jcall AbSqlTable__uget_tableName 1
+! jcall AbSqlTable__uset_DROPPED_SUCCESS 2
+! jcall AbSqlTable__uset_METHOD_CREATED_TABLE 2
+! jcall AbSqlTable__uset_METHOD_DROP_TABLE 2
+! jcall AbSqlTable__uset_TABLE_CREATION_SUCCESS 2
+! jcall AbSqlTable__uset_logUtil 2
+! jcall AbSqlTable__uset_tableName 2
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall jgetf_CREATE_RETURN 1
+! jcall jgetf_DROP_TABLE 1
+! jcall jgetf_SQLLOGGING 1
+! jcall jgetf_SQLLOGGINGERROR 1
+! jcall jm_contains_1__hU 2
+! jcall jm_executeSQLStatement_1__hS 2
+! jcall jm_putF_3__hSOS 4
+! jcall jm_put_4__hSOSU 5
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_concat 2
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jr_strOf 1
+

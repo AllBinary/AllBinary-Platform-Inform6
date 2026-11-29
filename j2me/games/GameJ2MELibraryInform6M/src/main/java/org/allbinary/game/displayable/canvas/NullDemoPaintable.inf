@@ -1,0 +1,66 @@
+! jpackage org.allbinary.game.displayable.canvas
+! jclass NullDemoPaintable extends Object implements DemoPaintableInterface
+Global NullDemoPaintable__sinit = 0;
+Global NullDemoPaintable__sv_NULL_DEMO_PAINTABLE = 0;
+! jfn NullDemoPaintable__sget_NULL_DEMO_PAINTABLE 0
+[ NullDemoPaintable__sget_NULL_DEMO_PAINTABLE;
+    NullDemoPaintable__clinit();
+    return NullDemoPaintable__sv_NULL_DEMO_PAINTABLE;
+    return 0;
+];
+! jfn NullDemoPaintable__sset_NULL_DEMO_PAINTABLE 1
+[ NullDemoPaintable__sset_NULL_DEMO_PAINTABLE v;
+    NullDemoPaintable__clinit();
+    NullDemoPaintable__sv_NULL_DEMO_PAINTABLE = v;
+    return v;
+    return 0;
+];
+! jfn NullDemoPaintable__clinit 0
+[ NullDemoPaintable__clinit;
+    if ((NullDemoPaintable__sinit ~= 0)) {
+        return 0;
+    }
+    NullDemoPaintable__sinit = 1;
+    Object__clinit();
+    NullDemoPaintable__sv_NULL_DEMO_PAINTABLE = NullDemoPaintable__new_0();
+    return 0;
+    return 0;
+];
+! jfn NullDemoPaintable__initFields 1
+[ NullDemoPaintable__initFields this;
+    return 0;
+    return 0;
+];
+! jfn NullDemoPaintable__init_0 1
+[ NullDemoPaintable__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return NullDemoPaintable__initFields(this);
+    return 0;
+];
+! jfn NullDemoPaintable__new_0 0
+[ NullDemoPaintable__new_0 this;
+    NullDemoPaintable__clinit();
+    this = jnew(jcid_NullDemoPaintable, jsize_NullDemoPaintable);
+    NullDemoPaintable__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn NullDemoPaintable__m_showGamePaintable_0 1
+[ NullDemoPaintable__m_showGamePaintable_0 this;
+    return 0;
+    return 0;
+];
+! jcall NullDemoPaintable__clinit 0
+! jcall NullDemoPaintable__initFields 1
+! jcall NullDemoPaintable__init_0 1
+! jcall NullDemoPaintable__new_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

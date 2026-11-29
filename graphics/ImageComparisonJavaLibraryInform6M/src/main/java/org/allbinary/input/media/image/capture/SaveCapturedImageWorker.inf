@@ -1,0 +1,194 @@
+! jpackage org.allbinary.input.media.image.capture
+! jclass SaveCapturedImageWorker extends BasicEventHandler implements CapturedImageWorkerResultsListener
+! jfield SaveCapturedImageWorker logUtil commonStrings running capturedImageWorkerResultsEventVector
+Global SaveCapturedImageWorker__sinit = 0;
+! jfn SaveCapturedImageWorker__clinit 0
+[ SaveCapturedImageWorker__clinit;
+    if ((SaveCapturedImageWorker__sinit ~= 0)) {
+        return 0;
+    }
+    SaveCapturedImageWorker__sinit = 1;
+    BasicEventHandler__clinit();
+    return 0;
+    return 0;
+];
+! jfn SaveCapturedImageWorker__initFields 1
+[ SaveCapturedImageWorker__initFields this;
+    SaveCapturedImageWorker__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    SaveCapturedImageWorker__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    SaveCapturedImageWorker__uset_capturedImageWorkerResultsEventVector(this, BasicArrayListD__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn SaveCapturedImageWorker__init_0 1
+[ SaveCapturedImageWorker__init_0 this;
+    BasicEventHandler__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    SaveCapturedImageWorker__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn SaveCapturedImageWorker__new_0 0
+[ SaveCapturedImageWorker__new_0 this;
+    SaveCapturedImageWorker__clinit();
+    this = jnew(jcid_SaveCapturedImageWorker, jsize_SaveCapturedImageWorker);
+    SaveCapturedImageWorker__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn SaveCapturedImageWorker__m_isRunning_0 1
+[ SaveCapturedImageWorker__m_isRunning_0 this;
+    return SaveCapturedImageWorker__uget_running(this);
+    return 0;
+    return 0;
+];
+! jfn SaveCapturedImageWorker__m_setRunning_1__pZ 2
+[ SaveCapturedImageWorker__m_setRunning_1__pZ this p_running l_running;
+    l_running = p_running;
+    SaveCapturedImageWorker__uset_running(this, l_running);
+    return 0;
+    return 0;
+];
+! jfn SaveCapturedImageWorker__m_onCaptureEvent_1__pO 2
+[ SaveCapturedImageWorker__m_onCaptureEvent_1__pO this p_capturedImageEvent l_capturedImageEvent;
+    l_capturedImageEvent = p_capturedImageEvent;
+    jm_add_1__hO(SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector(this), l_capturedImageEvent);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_run_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn SaveCapturedImageWorker__m_onEvent_1__pO 2
+[ SaveCapturedImageWorker__m_onEvent_1__pO this p_allBinaryEventObject l_allBinaryEventObject;
+    l_allBinaryEventObject = p_allBinaryEventObject;
+    jm_onCaptureEvent_1__hO(this, l_allBinaryEventObject);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn SaveCapturedImageWorker__m_run_0 1
+[ SaveCapturedImageWorker__m_run_0 this l_timeHelper l_capturedImageWorkerResultsEvent l_screenBufferedImage l_e;
+    while (1) {
+        jm_putF_3__hSOS(SaveCapturedImageWorker__uget_logUtil(this), jgetf_START(SaveCapturedImageWorker__uget_commonStrings(this)), this, jgetf_RUN(SaveCapturedImageWorker__uget_commonStrings(this)));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_setRunning_1__hZ(this, 1);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_timeHelper = TimeDelayHelper__new_1(1000);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_setStartTimeTNT_0(l_timeHelper);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_capturedImageWorkerResultsEvent = (jm_get_1__hI(SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector(this), 0));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_screenBufferedImage = jm_getBufferedImage_0(l_capturedImageWorkerResultsEvent);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_save_2__hOU(CapturedImageInputOutput__new_0(), l_screenBufferedImage, jm_getFrame_0(l_capturedImageWorkerResultsEvent));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_remove_1__hO(SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector(this), l_capturedImageWorkerResultsEvent);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_putF_3__hSOS(SaveCapturedImageWorker__uget_logUtil(this), jr_concat(jgetf_ELAPSED(CommonLabels__s_getInstance_0()), jr_strOfLong(jm_getElapsedTNT_0(l_timeHelper))), this, jgetf_RUN(SaveCapturedImageWorker__uget_commonStrings(this)));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_setRunning_1__hZ(this, 0);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_putF_3__hSOS(SaveCapturedImageWorker__uget_logUtil(this), jgetf_END(SaveCapturedImageWorker__uget_commonStrings(this)), this, jgetf_RUN(SaveCapturedImageWorker__uget_commonStrings(this)));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(SaveCapturedImageWorker__uget_logUtil(this), jgetf_EXCEPTION(SaveCapturedImageWorker__uget_commonStrings(this)), this, jgetf_RUN(SaveCapturedImageWorker__uget_commonStrings(this)), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall BasicArrayListD__new_0 0
+! jcall BasicEventHandler__clinit 0
+! jcall BasicEventHandler__init_0 1
+! jcall CapturedImageInputOutput__new_0 0
+! jcall CommonLabels__s_getInstance_0 0
+! jcall CommonStrings__s_getInstance_0 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall SaveCapturedImageWorker__clinit 0
+! jcall SaveCapturedImageWorker__initFields 1
+! jcall SaveCapturedImageWorker__init_0 1
+! jcall SaveCapturedImageWorker__uget_capturedImageWorkerResultsEventVector 1
+! jcall SaveCapturedImageWorker__uget_commonStrings 1
+! jcall SaveCapturedImageWorker__uget_logUtil 1
+! jcall SaveCapturedImageWorker__uget_running 1
+! jcall SaveCapturedImageWorker__uset_capturedImageWorkerResultsEventVector 2
+! jcall SaveCapturedImageWorker__uset_commonStrings 2
+! jcall SaveCapturedImageWorker__uset_logUtil 2
+! jcall SaveCapturedImageWorker__uset_running 2
+! jcall TimeDelayHelper__new_1 1
+! jcall jgetf_ELAPSED 1
+! jcall jgetf_END 1
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_RUN 1
+! jcall jgetf_START 1
+! jcall jm_add_1__hO 2
+! jcall jm_getBufferedImage_0 1
+! jcall jm_getElapsedTNT_0 1
+! jcall jm_getFrame_0 1
+! jcall jm_get_1__hI 2
+! jcall jm_onCaptureEvent_1__hO 2
+! jcall jm_putF_3__hSOS 4
+! jcall jm_put_4__hSOSU 5
+! jcall jm_remove_1__hO 2
+! jcall jm_run_0 1
+! jcall jm_save_2__hOU 3
+! jcall jm_setRunning_1__hZ 2
+! jcall jm_setStartTimeTNT_0 1
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_concat 2
+! jcall jr_strOfLong 1
+

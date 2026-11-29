@@ -1,0 +1,52 @@
+! jpackage org.allbinary.media.graphics.geography.map
+! jclass NoGeographicMapCellPositionFactoryInitVisitor extends Object implements GeographicMapCellPositionFactoryInitVisitorInterface
+Global NoGeographicMapCellPositionFactoryInitVisitor__sinit = 0;
+! jfn NoGeographicMapCellPositionFactoryInitVisitor__clinit 0
+[ NoGeographicMapCellPositionFactoryInitVisitor__clinit;
+    if ((NoGeographicMapCellPositionFactoryInitVisitor__sinit ~= 0)) {
+        return 0;
+    }
+    NoGeographicMapCellPositionFactoryInitVisitor__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn NoGeographicMapCellPositionFactoryInitVisitor__initFields 1
+[ NoGeographicMapCellPositionFactoryInitVisitor__initFields this;
+    return 0;
+    return 0;
+];
+! jfn NoGeographicMapCellPositionFactoryInitVisitor__init_0 1
+[ NoGeographicMapCellPositionFactoryInitVisitor__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return NoGeographicMapCellPositionFactoryInitVisitor__initFields(this);
+    return 0;
+];
+! jfn NoGeographicMapCellPositionFactoryInitVisitor__new_0 0
+[ NoGeographicMapCellPositionFactoryInitVisitor__new_0 this;
+    NoGeographicMapCellPositionFactoryInitVisitor__clinit();
+    this = jnew(jcid_NoGeographicMapCellPositionFactoryInitVisitor, jsize_NoGeographicMapCellPositionFactoryInitVisitor);
+    NoGeographicMapCellPositionFactoryInitVisitor__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn NoGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO 3
+[ NoGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO this p_tiledLayer p_cellPosition l_tiledLayer l_cellPosition;
+    l_tiledLayer = p_tiledLayer;
+    l_cellPosition = p_cellPosition;
+    return 0;
+    return 0;
+];
+! jcall NoGeographicMapCellPositionFactoryInitVisitor__clinit 0
+! jcall NoGeographicMapCellPositionFactoryInitVisitor__initFields 1
+! jcall NoGeographicMapCellPositionFactoryInitVisitor__init_0 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

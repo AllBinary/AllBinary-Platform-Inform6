@@ -1,0 +1,63 @@
+! jpackage org.allbinary.game.layer.weapon
+! jclass DamageWeaponLayer extends WeaponLayer
+Global DamageWeaponLayer__sinit = 0;
+! jfn DamageWeaponLayer__clinit 0
+[ DamageWeaponLayer__clinit;
+    if ((DamageWeaponLayer__sinit ~= 0)) {
+        return 0;
+    }
+    DamageWeaponLayer__sinit = 1;
+    WeaponLayer__clinit();
+    return 0;
+    return 0;
+];
+! jfn DamageWeaponLayer__initFields 1
+[ DamageWeaponLayer__initFields this;
+    return 0;
+    return 0;
+];
+! jfn DamageWeaponLayer__init_11 12
+[ DamageWeaponLayer__init_11 this p_name p_remoteInfo p_movement p_animationInterface p_destroyedAnimationInterface p_rectangle p_viewPosition p_username p_actorSessionId p_id p_multiPlayerType l_name l_remoteInfo l_movement l_animationInterface l_destroyedAnimationInterface l_rectangle l_viewPosition l_username l_actorSessionId l_id l_multiPlayerType;
+    l_name = p_name;
+    l_remoteInfo = p_remoteInfo;
+    l_movement = p_movement;
+    l_animationInterface = p_animationInterface;
+    l_destroyedAnimationInterface = p_destroyedAnimationInterface;
+    l_rectangle = p_rectangle;
+    l_viewPosition = p_viewPosition;
+    l_username = p_username;
+    l_actorSessionId = p_actorSessionId;
+    l_id = p_id;
+    l_multiPlayerType = p_multiPlayerType;
+    WeaponLayer__init_8(this, l_name, l_remoteInfo, l_multiPlayerType, l_movement, l_animationInterface, l_destroyedAnimationInterface, l_rectangle, l_viewPosition);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    DamageWeaponLayer__initFields(this);
+    jm_setCollidableInferface_1__hO(this, CollidableDamageWeaponBehavior__new_1(1));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn DamageWeaponLayer__new_11 11
+[ DamageWeaponLayer__new_11 p_name p_remoteInfo p_movement p_animationInterface p_destroyedAnimationInterface p_rectangle p_viewPosition p_username p_actorSessionId p_id p_multiPlayerType this;
+    DamageWeaponLayer__clinit();
+    this = jnew(jcid_DamageWeaponLayer, jsize_DamageWeaponLayer);
+    DamageWeaponLayer__init_11(this, p_name, p_remoteInfo, p_movement, p_animationInterface, p_destroyedAnimationInterface, p_rectangle, p_viewPosition, p_username, p_actorSessionId, p_id, p_multiPlayerType);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall CollidableDamageWeaponBehavior__new_1 1
+! jcall DamageWeaponLayer__clinit 0
+! jcall DamageWeaponLayer__initFields 1
+! jcall DamageWeaponLayer__init_11 12
+! jcall WeaponLayer__clinit 0
+! jcall WeaponLayer__init_8 9
+! jcall jm_setCollidableInferface_1__hO 2
+! jcall jnew 2
+

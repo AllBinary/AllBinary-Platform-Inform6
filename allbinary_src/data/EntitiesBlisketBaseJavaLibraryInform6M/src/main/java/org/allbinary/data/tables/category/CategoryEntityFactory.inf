@@ -1,0 +1,117 @@
+! jpackage org.allbinary.data.tables.category
+! jclass CategoryEntityFactory extends Object
+! jfield CategoryEntityFactory logUtil
+Global CategoryEntityFactory__sinit = 0;
+Global CategoryEntityFactory__sv_instance = 0;
+! jfn CategoryEntityFactory__sget_instance 0
+[ CategoryEntityFactory__sget_instance;
+    CategoryEntityFactory__clinit();
+    return CategoryEntityFactory__sv_instance;
+    return 0;
+];
+! jfn CategoryEntityFactory__sset_instance 1
+[ CategoryEntityFactory__sset_instance v;
+    CategoryEntityFactory__clinit();
+    CategoryEntityFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn CategoryEntityFactory__clinit 0
+[ CategoryEntityFactory__clinit;
+    if ((CategoryEntityFactory__sinit ~= 0)) {
+        return 0;
+    }
+    CategoryEntityFactory__sinit = 1;
+    Object__clinit();
+    CategoryEntityFactory__sv_instance = CategoryEntityFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn CategoryEntityFactory__initFields 1
+[ CategoryEntityFactory__initFields this;
+    CategoryEntityFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn CategoryEntityFactory__s_getInstance_0 0
+[ CategoryEntityFactory__s_getInstance_0;
+    CategoryEntityFactory__clinit();
+    return CategoryEntityFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn CategoryEntityFactory__init_0 1
+[ CategoryEntityFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CategoryEntityFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn CategoryEntityFactory__new_0 0
+[ CategoryEntityFactory__new_0 this;
+    CategoryEntityFactory__clinit();
+    this = jnew(jcid_CategoryEntityFactory, jsize_CategoryEntityFactory);
+    CategoryEntityFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn CategoryEntityFactory__m_getCategoryEntityInstance_0 1
+[ CategoryEntityFactory__m_getCategoryEntityInstance_0 this l_e l_commonStrings;
+    while (1) {
+        return CategoryEntity__new_0();
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        l_commonStrings = CommonStrings__s_getInstance_0();
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(CategoryEntityFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_e23dda8e06c9a0b2)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return 0;
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_e23dda8e06c9a0b2 103 101 116 67 97 116 101 103 111 114 121 69 110 116 105 116 121 73 110 115 116 97 110 99 101 40 41
+! jcall CategoryEntityFactory__clinit 0
+! jcall CategoryEntityFactory__initFields 1
+! jcall CategoryEntityFactory__init_0 1
+! jcall CategoryEntityFactory__new_0 0
+! jcall CategoryEntityFactory__sget_instance 0
+! jcall CategoryEntityFactory__uget_logUtil 1
+! jcall CategoryEntityFactory__uset_logUtil 2
+! jcall CategoryEntity__new_0 0
+! jcall CommonStrings__s_getInstance_0 0
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jgetf_ENTITYFACTORYERROR 1
+! jcall jgetf_EXCEPTION 1
+! jcall jm_contains_1__hU 2
+! jcall jm_put_4__hSOSU 5
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_lit 1
+! jcall jr_str 1
+

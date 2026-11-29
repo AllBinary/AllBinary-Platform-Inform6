@@ -1,0 +1,55 @@
+! jpackage org.allbinary.game.collision
+! jclass CollidableAlwaysPickupNeverCollideBehavior extends CollidableNeverCollideBehavior
+Global CollidableAlwaysPickupNeverCollideBehavior__sinit = 0;
+! jfn CollidableAlwaysPickupNeverCollideBehavior__clinit 0
+[ CollidableAlwaysPickupNeverCollideBehavior__clinit;
+    if ((CollidableAlwaysPickupNeverCollideBehavior__sinit ~= 0)) {
+        return 0;
+    }
+    CollidableAlwaysPickupNeverCollideBehavior__sinit = 1;
+    CollidableNeverCollideBehavior__clinit();
+    return 0;
+    return 0;
+];
+! jfn CollidableAlwaysPickupNeverCollideBehavior__initFields 1
+[ CollidableAlwaysPickupNeverCollideBehavior__initFields this;
+    return 0;
+    return 0;
+];
+! jfn CollidableAlwaysPickupNeverCollideBehavior__init_0 1
+[ CollidableAlwaysPickupNeverCollideBehavior__init_0 this;
+    CollidableNeverCollideBehavior__init_1(this, 1);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CollidableAlwaysPickupNeverCollideBehavior__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn CollidableAlwaysPickupNeverCollideBehavior__new_0 0
+[ CollidableAlwaysPickupNeverCollideBehavior__new_0 this;
+    CollidableAlwaysPickupNeverCollideBehavior__clinit();
+    this = jnew(jcid_CollidableAlwaysPickupNeverCollideBehavior, jsize_CollidableAlwaysPickupNeverCollideBehavior);
+    CollidableAlwaysPickupNeverCollideBehavior__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn CollidableAlwaysPickupNeverCollideBehavior__m_getCollisionTypeWith_1__pO 2
+[ CollidableAlwaysPickupNeverCollideBehavior__m_getCollisionTypeWith_1__pO this p_layerInterface l_layerInterface;
+    l_layerInterface = p_layerInterface;
+    return jgetf_PICKUP(CollisionTypeFactory__s_getInstance_0());
+    return 0;
+    return 0;
+];
+! jcall CollidableAlwaysPickupNeverCollideBehavior__clinit 0
+! jcall CollidableAlwaysPickupNeverCollideBehavior__initFields 1
+! jcall CollidableAlwaysPickupNeverCollideBehavior__init_0 1
+! jcall CollidableNeverCollideBehavior__clinit 0
+! jcall CollidableNeverCollideBehavior__init_1 2
+! jcall CollisionTypeFactory__s_getInstance_0 0
+! jcall jgetf_PICKUP 1
+! jcall jnew 2
+

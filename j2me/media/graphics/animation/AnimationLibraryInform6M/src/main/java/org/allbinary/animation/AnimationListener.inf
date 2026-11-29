@@ -1,0 +1,14 @@
+! jpackage org.allbinary.animation
+! jinterface AnimationListener extends EventListenerInterface
+! jabstract AnimationListener onEnd_0
+Global AnimationListener__sinit = 0;
+! jfn AnimationListener__clinit 0
+[ AnimationListener__clinit;
+    if ((AnimationListener__sinit ~= 0)) {
+        return 0;
+    }
+    AnimationListener__sinit = 1;
+    return 0;
+    return 0;
+];
+

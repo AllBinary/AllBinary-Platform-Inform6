@@ -1,0 +1,91 @@
+! jpackage admin.taghelpers
+! jclass PaymentProcessHelperFactory extends Object implements TagHelperFactoryInterface
+Global PaymentProcessHelperFactory__sinit = 0;
+Global PaymentProcessHelperFactory__sv_CLASSNAME = 0;
+! jfn PaymentProcessHelperFactory__sget_CLASSNAME 0
+[ PaymentProcessHelperFactory__sget_CLASSNAME;
+    PaymentProcessHelperFactory__clinit();
+    return PaymentProcessHelperFactory__sv_CLASSNAME;
+    return 0;
+];
+! jfn PaymentProcessHelperFactory__sset_CLASSNAME 1
+[ PaymentProcessHelperFactory__sset_CLASSNAME v;
+    PaymentProcessHelperFactory__clinit();
+    PaymentProcessHelperFactory__sv_CLASSNAME = v;
+    return v;
+    return 0;
+];
+Global PaymentProcessHelperFactory__sv_FACTORYNAME = 0;
+! jfn PaymentProcessHelperFactory__sget_FACTORYNAME 0
+[ PaymentProcessHelperFactory__sget_FACTORYNAME;
+    PaymentProcessHelperFactory__clinit();
+    return PaymentProcessHelperFactory__sv_FACTORYNAME;
+    return 0;
+];
+! jfn PaymentProcessHelperFactory__sset_FACTORYNAME 1
+[ PaymentProcessHelperFactory__sset_FACTORYNAME v;
+    PaymentProcessHelperFactory__clinit();
+    PaymentProcessHelperFactory__sv_FACTORYNAME = v;
+    return v;
+    return 0;
+];
+! jfn PaymentProcessHelperFactory__clinit 0
+[ PaymentProcessHelperFactory__clinit;
+    if ((PaymentProcessHelperFactory__sinit ~= 0)) {
+        return 0;
+    }
+    PaymentProcessHelperFactory__sinit = 1;
+    Object__clinit();
+    PaymentProcessHelperFactory__sv_CLASSNAME = jr_str(jr_lit(jls_d2c563f9786e58d9));
+    PaymentProcessHelperFactory__sv_FACTORYNAME = jr_str(jr_lit(jls_9ff3257037a07941));
+    return 0;
+    return 0;
+];
+! jfn PaymentProcessHelperFactory__initFields 1
+[ PaymentProcessHelperFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn PaymentProcessHelperFactory__init_0 1
+[ PaymentProcessHelperFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PaymentProcessHelperFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn PaymentProcessHelperFactory__new_0 0
+[ PaymentProcessHelperFactory__new_0 this;
+    PaymentProcessHelperFactory__clinit();
+    this = jnew(jcid_PaymentProcessHelperFactory, jsize_PaymentProcessHelperFactory);
+    PaymentProcessHelperFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn PaymentProcessHelperFactory__m_getInstance_2__pOO 3
+[ PaymentProcessHelperFactory__m_getInstance_2__pOO this p_hashMap p_pageContext l_hashMap l_pageContext;
+    l_hashMap = p_hashMap;
+    l_pageContext = p_pageContext;
+    return HelperFactory__s_getInstance_4__hSSOO(PaymentProcessHelperFactory__uget_FACTORYNAME(this), PaymentProcessHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext);
+    return 0;
+    return 0;
+];
+! jstr jls_9ff3257037a07941 80 97 121 109 101 110 116 80 114 111 99 101 115 115 70 97 99 116 111 114 121
+! jstr jls_d2c563f9786e58d9 97 100 109 105 110 46 116 97 103 104 101 108 112 101 114 115 46 80 97 121 109 101 110 116 80 114 111 99 101 115 115 72 101 108 112 101 114
+! jcall HelperFactory__s_getInstance_4__hSSOO 4
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall PaymentProcessHelperFactory__clinit 0
+! jcall PaymentProcessHelperFactory__initFields 1
+! jcall PaymentProcessHelperFactory__init_0 1
+! jcall PaymentProcessHelperFactory__uget_CLASSNAME 1
+! jcall PaymentProcessHelperFactory__uget_FACTORYNAME 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

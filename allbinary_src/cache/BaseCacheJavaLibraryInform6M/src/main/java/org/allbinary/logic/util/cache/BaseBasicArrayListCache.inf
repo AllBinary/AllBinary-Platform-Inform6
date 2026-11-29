@@ -1,0 +1,79 @@
+! jpackage org.allbinary.logic.util.cache
+! jclass BaseBasicArrayListCache extends Object
+! jfield BaseBasicArrayListCache list
+Global BaseBasicArrayListCache__sinit = 0;
+! jfn BaseBasicArrayListCache__clinit 0
+[ BaseBasicArrayListCache__clinit;
+    if ((BaseBasicArrayListCache__sinit ~= 0)) {
+        return 0;
+    }
+    BaseBasicArrayListCache__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn BaseBasicArrayListCache__initFields 1
+[ BaseBasicArrayListCache__initFields this;
+    BaseBasicArrayListCache__uset_list(this, BasicArrayListD__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BaseBasicArrayListCache__init_0 1
+[ BaseBasicArrayListCache__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return BaseBasicArrayListCache__initFields(this);
+    return 0;
+];
+! jfn BaseBasicArrayListCache__new_0 0
+[ BaseBasicArrayListCache__new_0 this;
+    BaseBasicArrayListCache__clinit();
+    this = jnew(jcid_BaseBasicArrayListCache, jsize_BaseBasicArrayListCache);
+    BaseBasicArrayListCache__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn BaseBasicArrayListCache__m_log_0 1
+[ BaseBasicArrayListCache__m_log_0 this l_stringBuffer;
+    l_stringBuffer = StringMaker__new_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_2213f3abd15db4ef)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jm_size_0(BaseBasicArrayListCache__uget_list(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0;
+    return 0;
+];
+! jstr jls_2213f3abd15db4ef 83 58 32
+! jcall BaseBasicArrayListCache__clinit 0
+! jcall BaseBasicArrayListCache__initFields 1
+! jcall BaseBasicArrayListCache__init_0 1
+! jcall BaseBasicArrayListCache__uget_list 1
+! jcall BaseBasicArrayListCache__uset_list 2
+! jcall BasicArrayListD__new_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StringMaker__new_0 0
+! jcall jm_append_1__hS 2
+! jcall jm_appendint_1__hI 2
+! jcall jm_size_0 1
+! jcall jm_toString_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

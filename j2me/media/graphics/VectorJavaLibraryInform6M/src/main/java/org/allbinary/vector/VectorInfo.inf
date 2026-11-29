@@ -1,0 +1,115 @@
+! jpackage org.allbinary.vector
+! jclass VectorInfo extends Object
+! jfield VectorInfo width height points totalFrames
+Global VectorInfo__sinit = 0;
+! jfn VectorInfo__clinit 0
+[ VectorInfo__clinit;
+    if ((VectorInfo__sinit ~= 0)) {
+        return 0;
+    }
+    VectorInfo__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn VectorInfo__initFields 1
+[ VectorInfo__initFields this;
+    return 0;
+    return 0;
+];
+! jfn VectorInfo__init_4 5
+[ VectorInfo__init_4 this p_width p_height p_points p_totalFrames l_width l_height l_points l_totalFrames;
+    l_width = p_width;
+    l_height = p_height;
+    l_points = p_points;
+    l_totalFrames = p_totalFrames;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    VectorInfo__initFields(this);
+    VectorInfo__uset_width(this, l_width);
+    VectorInfo__uset_height(this, l_height);
+    VectorInfo__uset_points(this, l_points);
+    VectorInfo__uset_totalFrames(this, l_totalFrames);
+    return 0;
+    return 0;
+];
+! jfn VectorInfo__new_4 4
+[ VectorInfo__new_4 p_width p_height p_points p_totalFrames this;
+    VectorInfo__clinit();
+    this = jnew(jcid_VectorInfo, jsize_VectorInfo);
+    VectorInfo__init_4(this, p_width, p_height, p_points, p_totalFrames);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn VectorInfo__m_getWidth_0 1
+[ VectorInfo__m_getWidth_0 this;
+    return VectorInfo__uget_width(this);
+    return 0;
+    return 0;
+];
+! jfn VectorInfo__m_setWidth_1__pI 2
+[ VectorInfo__m_setWidth_1__pI this p_width l_width;
+    l_width = p_width;
+    VectorInfo__uset_width(this, l_width);
+    return 0;
+    return 0;
+];
+! jfn VectorInfo__m_getHeight_0 1
+[ VectorInfo__m_getHeight_0 this;
+    return VectorInfo__uget_height(this);
+    return 0;
+    return 0;
+];
+! jfn VectorInfo__m_setHeight_1__pI 2
+[ VectorInfo__m_setHeight_1__pI this p_height l_height;
+    l_height = p_height;
+    VectorInfo__uset_height(this, l_height);
+    return 0;
+    return 0;
+];
+! jfn VectorInfo__m_getPoints_0 1
+[ VectorInfo__m_getPoints_0 this;
+    return VectorInfo__uget_points(this);
+    return 0;
+    return 0;
+];
+! jfn VectorInfo__m_setPoints_1__pA 2
+[ VectorInfo__m_setPoints_1__pA this p_points l_points;
+    l_points = p_points;
+    VectorInfo__uset_points(this, l_points);
+    return 0;
+    return 0;
+];
+! jfn VectorInfo__m_getTotalFrames_0 1
+[ VectorInfo__m_getTotalFrames_0 this;
+    return VectorInfo__uget_totalFrames(this);
+    return 0;
+    return 0;
+];
+! jfn VectorInfo__m_setTotalFrames_1__pI 2
+[ VectorInfo__m_setTotalFrames_1__pI this p_totalFrames l_totalFrames;
+    l_totalFrames = p_totalFrames;
+    VectorInfo__uset_totalFrames(this, l_totalFrames);
+    return 0;
+    return 0;
+];
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall VectorInfo__clinit 0
+! jcall VectorInfo__initFields 1
+! jcall VectorInfo__init_4 5
+! jcall VectorInfo__uget_height 1
+! jcall VectorInfo__uget_points 1
+! jcall VectorInfo__uget_totalFrames 1
+! jcall VectorInfo__uget_width 1
+! jcall VectorInfo__uset_height 2
+! jcall VectorInfo__uset_points 2
+! jcall VectorInfo__uset_totalFrames 2
+! jcall VectorInfo__uset_width 2
+! jcall jnew 2
+

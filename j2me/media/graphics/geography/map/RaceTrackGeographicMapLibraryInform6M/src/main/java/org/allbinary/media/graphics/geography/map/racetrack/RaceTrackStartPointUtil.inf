@@ -1,0 +1,78 @@
+! jpackage org.allbinary.media.graphics.geography.map.racetrack
+! jclass RaceTrackStartPointUtil extends Object
+Global RaceTrackStartPointUtil__sinit = 0;
+! jfn RaceTrackStartPointUtil__clinit 0
+[ RaceTrackStartPointUtil__clinit;
+    if ((RaceTrackStartPointUtil__sinit ~= 0)) {
+        return 0;
+    }
+    RaceTrackStartPointUtil__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn RaceTrackStartPointUtil__initFields 1
+[ RaceTrackStartPointUtil__initFields this;
+    return 0;
+    return 0;
+];
+! jfn RaceTrackStartPointUtil__init_0 1
+[ RaceTrackStartPointUtil__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return RaceTrackStartPointUtil__initFields(this);
+    return 0;
+];
+! jfn RaceTrackStartPointUtil__new_0 0
+[ RaceTrackStartPointUtil__new_0 this;
+    RaceTrackStartPointUtil__clinit();
+    this = jnew(jcid_RaceTrackStartPointUtil, jsize_RaceTrackStartPointUtil);
+    RaceTrackStartPointUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn RaceTrackStartPointUtil__s_get_3__pOOI 3
+[ RaceTrackStartPointUtil__s_get_3__pOOI p_geographicMapInterface p_pathFindingInfo p_index l_geographicMapInterface l_pathFindingInfo l_index l_list l_startPathFindingNode l_geographicMapCellPosition l_point;
+    RaceTrackStartPointUtil__clinit();
+    l_geographicMapInterface = p_geographicMapInterface;
+    l_pathFindingInfo = p_pathFindingInfo;
+    l_index = p_index;
+    l_list = jm_getStartPathFindingNodeList_0(l_pathFindingInfo);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_startPathFindingNode = jm_get_1__hI(l_list, l_index);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_geographicMapCellPosition = jgetf_geographicMapCellPosition(l_startPathFindingNode);
+    l_point = jm_getPoint_0(l_geographicMapCellPosition);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return jm_createXY_2__hII(PointFactory__s_getInstance_0(), jm_getX_0(l_point), (jm_getY_0(l_point) + jm_getHalfCellHeight_0(jm_getAllBinaryTiledLayer_0(l_geographicMapInterface))));
+    return 0;
+    return 0;
+];
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall PointFactory__s_getInstance_0 0
+! jcall RaceTrackStartPointUtil__clinit 0
+! jcall RaceTrackStartPointUtil__initFields 1
+! jcall RaceTrackStartPointUtil__init_0 1
+! jcall jgetf_geographicMapCellPosition 1
+! jcall jm_createXY_2__hII 3
+! jcall jm_getAllBinaryTiledLayer_0 1
+! jcall jm_getHalfCellHeight_0 1
+! jcall jm_getPoint_0 1
+! jcall jm_getStartPathFindingNodeList_0 1
+! jcall jm_getX_0 1
+! jcall jm_getY_0 1
+! jcall jm_get_1__hI 2
+! jcall jnew 2
+

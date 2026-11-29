@@ -1,0 +1,76 @@
+! jpackage org.allbinary.media.image
+! jclass ImageCompleteUtil extends Object
+Global ImageCompleteUtil__sinit = 0;
+Global ImageCompleteUtil__sv_instance = 0;
+! jfn ImageCompleteUtil__sget_instance 0
+[ ImageCompleteUtil__sget_instance;
+    ImageCompleteUtil__clinit();
+    return ImageCompleteUtil__sv_instance;
+    return 0;
+];
+! jfn ImageCompleteUtil__sset_instance 1
+[ ImageCompleteUtil__sset_instance v;
+    ImageCompleteUtil__clinit();
+    ImageCompleteUtil__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn ImageCompleteUtil__clinit 0
+[ ImageCompleteUtil__clinit;
+    if ((ImageCompleteUtil__sinit ~= 0)) {
+        return 0;
+    }
+    ImageCompleteUtil__sinit = 1;
+    Object__clinit();
+    ImageCompleteUtil__sv_instance = ImageCompleteUtil__new_0();
+    return 0;
+    return 0;
+];
+! jfn ImageCompleteUtil__initFields 1
+[ ImageCompleteUtil__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ImageCompleteUtil__init_0 1
+[ ImageCompleteUtil__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return ImageCompleteUtil__initFields(this);
+    return 0;
+];
+! jfn ImageCompleteUtil__new_0 0
+[ ImageCompleteUtil__new_0 this;
+    ImageCompleteUtil__clinit();
+    this = jnew(jcid_ImageCompleteUtil, jsize_ImageCompleteUtil);
+    ImageCompleteUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ImageCompleteUtil__s_getInstance_0 0
+[ ImageCompleteUtil__s_getInstance_0;
+    ImageCompleteUtil__clinit();
+    return ImageCompleteUtil__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn ImageCompleteUtil__m_waitForImage_2__pOS 3
+[ ImageCompleteUtil__m_waitForImage_2__pOS this p_image p_name l_image l_name;
+    l_image = p_image;
+    l_name = p_name;
+    return 0;
+    return 0;
+];
+! jcall ImageCompleteUtil__clinit 0
+! jcall ImageCompleteUtil__initFields 1
+! jcall ImageCompleteUtil__init_0 1
+! jcall ImageCompleteUtil__new_0 0
+! jcall ImageCompleteUtil__sget_instance 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

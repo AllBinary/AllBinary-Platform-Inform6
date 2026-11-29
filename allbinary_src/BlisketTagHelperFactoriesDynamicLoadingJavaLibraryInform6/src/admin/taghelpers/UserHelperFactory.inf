@@ -1,0 +1,91 @@
+! jpackage admin.taghelpers
+! jclass UserHelperFactory extends Object implements TagHelperFactoryInterface
+Global UserHelperFactory__sinit = 0;
+Global UserHelperFactory__sv_CLASSNAME = 0;
+! jfn UserHelperFactory__sget_CLASSNAME 0
+[ UserHelperFactory__sget_CLASSNAME;
+    UserHelperFactory__clinit();
+    return UserHelperFactory__sv_CLASSNAME;
+    return 0;
+];
+! jfn UserHelperFactory__sset_CLASSNAME 1
+[ UserHelperFactory__sset_CLASSNAME v;
+    UserHelperFactory__clinit();
+    UserHelperFactory__sv_CLASSNAME = v;
+    return v;
+    return 0;
+];
+Global UserHelperFactory__sv_FACTORYNAME = 0;
+! jfn UserHelperFactory__sget_FACTORYNAME 0
+[ UserHelperFactory__sget_FACTORYNAME;
+    UserHelperFactory__clinit();
+    return UserHelperFactory__sv_FACTORYNAME;
+    return 0;
+];
+! jfn UserHelperFactory__sset_FACTORYNAME 1
+[ UserHelperFactory__sset_FACTORYNAME v;
+    UserHelperFactory__clinit();
+    UserHelperFactory__sv_FACTORYNAME = v;
+    return v;
+    return 0;
+];
+! jfn UserHelperFactory__clinit 0
+[ UserHelperFactory__clinit;
+    if ((UserHelperFactory__sinit ~= 0)) {
+        return 0;
+    }
+    UserHelperFactory__sinit = 1;
+    Object__clinit();
+    UserHelperFactory__sv_CLASSNAME = jr_str(jr_lit(jls_3ad6151768974acd));
+    UserHelperFactory__sv_FACTORYNAME = jr_str(jr_lit(jls_976551027fe84f37));
+    return 0;
+    return 0;
+];
+! jfn UserHelperFactory__initFields 1
+[ UserHelperFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn UserHelperFactory__init_0 1
+[ UserHelperFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UserHelperFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn UserHelperFactory__new_0 0
+[ UserHelperFactory__new_0 this;
+    UserHelperFactory__clinit();
+    this = jnew(jcid_UserHelperFactory, jsize_UserHelperFactory);
+    UserHelperFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn UserHelperFactory__m_getInstance_2__pOO 3
+[ UserHelperFactory__m_getInstance_2__pOO this p_hashMap p_pageContext l_hashMap l_pageContext;
+    l_hashMap = p_hashMap;
+    l_pageContext = p_pageContext;
+    return HelperFactory__s_getInstance_4__hSSOO(UserHelperFactory__uget_FACTORYNAME(this), UserHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext);
+    return 0;
+    return 0;
+];
+! jstr jls_3ad6151768974acd 97 100 109 105 110 46 116 97 103 104 101 108 112 101 114 115 46 85 115 101 114 72 101 108 112 101 114
+! jstr jls_976551027fe84f37 85 115 101 114 72 101 108 112 101 114 70 97 99 116 111 114 121
+! jcall HelperFactory__s_getInstance_4__hSSOO 4
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall UserHelperFactory__clinit 0
+! jcall UserHelperFactory__initFields 1
+! jcall UserHelperFactory__init_0 1
+! jcall UserHelperFactory__uget_CLASSNAME 1
+! jcall UserHelperFactory__uget_FACTORYNAME 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

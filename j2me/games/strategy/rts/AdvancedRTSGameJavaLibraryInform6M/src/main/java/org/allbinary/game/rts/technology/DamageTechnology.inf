@@ -1,0 +1,142 @@
+! jpackage org.allbinary.game.rts.technology
+! jclass DamageTechnology extends Object implements RTSInterface
+! jfield DamageTechnology level maxLevel
+Global DamageTechnology__sinit = 0;
+! jfn DamageTechnology__clinit 0
+[ DamageTechnology__clinit;
+    if ((DamageTechnology__sinit ~= 0)) {
+        return 0;
+    }
+    DamageTechnology__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn DamageTechnology__initFields 1
+[ DamageTechnology__initFields this;
+    return 0;
+    return 0;
+];
+! jfn DamageTechnology__init_1 2
+[ DamageTechnology__init_1 this p_maxLevel l_maxLevel;
+    l_maxLevel = p_maxLevel;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    DamageTechnology__initFields(this);
+    DamageTechnology__uset_maxLevel(this, l_maxLevel);
+    return 0;
+    return 0;
+];
+! jfn DamageTechnology__new_1 1
+[ DamageTechnology__new_1 p_maxLevel this;
+    DamageTechnology__clinit();
+    this = jnew(jcid_DamageTechnology, jsize_DamageTechnology);
+    DamageTechnology__init_1(this, p_maxLevel);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn DamageTechnology__m_isCompleted_0 1
+[ DamageTechnology__m_isCompleted_0 this;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn DamageTechnology__m_getPercentComplete_0 1
+[ DamageTechnology__m_getPercentComplete_0 this;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn DamageTechnology__m_getLevel_0 1
+[ DamageTechnology__m_getLevel_0 this;
+    return DamageTechnology__uget_level(this);
+    return 0;
+    return 0;
+];
+! jfn DamageTechnology__m_getMaxLevel_0 1
+[ DamageTechnology__m_getMaxLevel_0 this;
+    return DamageTechnology__uget_maxLevel(this);
+    return 0;
+    return 0;
+];
+! jfn DamageTechnology__m_getCost_0 1
+[ DamageTechnology__m_getCost_0 this;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn DamageTechnology__m_downgrade_0 1
+[ DamageTechnology__m_downgrade_0 this;
+    return 0;
+    return 0;
+];
+! jfn DamageTechnology__m_getDowngradeCost_0 1
+[ DamageTechnology__m_getDowngradeCost_0 this;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn DamageTechnology__m_isDowngradeable_0 1
+[ DamageTechnology__m_isDowngradeable_0 this;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn DamageTechnology__m_getUpgradeCost_0 1
+[ DamageTechnology__m_getUpgradeCost_0 this;
+    return (((jm_getLevel_0(this) * jm_getLevel_0(this))) * 1000);
+    return 0;
+    return 0;
+];
+! jfn DamageTechnology__m_isUpgradeable_0 1
+[ DamageTechnology__m_isUpgradeable_0 this;
+    if ((jm_getLevel_0(this) < jm_getMaxLevel_0(this))) {
+        return 1;
+    }
+    else {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn DamageTechnology__m_upgrade_0 1
+[ DamageTechnology__m_upgrade_0 this l_unitTechnologySingletonFactory;
+    DamageTechnology__uset_level(this, (DamageTechnology__uget_level(this) + 1));
+    l_unitTechnologySingletonFactory = UnitTechnologySingletonFactory__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setDamage_1__hI(l_unitTechnologySingletonFactory, (jm_getDamage_0(l_unitTechnologySingletonFactory) + ((jm_getLevel_0(this) * 100))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn DamageTechnology__m_isSelfUpgradeable_0 1
+[ DamageTechnology__m_isSelfUpgradeable_0 this;
+    return 0;
+    return 0;
+    return 0;
+];
+! jcall DamageTechnology__clinit 0
+! jcall DamageTechnology__initFields 1
+! jcall DamageTechnology__init_1 2
+! jcall DamageTechnology__uget_level 1
+! jcall DamageTechnology__uget_maxLevel 1
+! jcall DamageTechnology__uset_level 2
+! jcall DamageTechnology__uset_maxLevel 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall UnitTechnologySingletonFactory__s_getInstance_0 0
+! jcall jm_getDamage_0 1
+! jcall jm_getLevel_0 1
+! jcall jm_getMaxLevel_0 1
+! jcall jm_setDamage_1__hI 2
+! jcall jnew 2
+

@@ -1,0 +1,136 @@
+! jpackage org.allbinary.media.graphics.geography.map
+! jclass GeographicMapCellTypeFactory extends Object
+! jfield GeographicMapCellTypeFactory logUtil geographicMapCellTypeArray
+Global GeographicMapCellTypeFactory__sinit = 0;
+Global GeographicMapCellTypeFactory__sv_instance = 0;
+! jfn GeographicMapCellTypeFactory__sget_instance 0
+[ GeographicMapCellTypeFactory__sget_instance;
+    GeographicMapCellTypeFactory__clinit();
+    return GeographicMapCellTypeFactory__sv_instance;
+    return 0;
+];
+! jfn GeographicMapCellTypeFactory__sset_instance 1
+[ GeographicMapCellTypeFactory__sset_instance v;
+    GeographicMapCellTypeFactory__clinit();
+    GeographicMapCellTypeFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn GeographicMapCellTypeFactory__clinit 0
+[ GeographicMapCellTypeFactory__clinit;
+    if ((GeographicMapCellTypeFactory__sinit ~= 0)) {
+        return 0;
+    }
+    GeographicMapCellTypeFactory__sinit = 1;
+    Object__clinit();
+    GeographicMapCellTypeFactory__sv_instance = GeographicMapCellTypeFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn GeographicMapCellTypeFactory__initFields 1
+[ GeographicMapCellTypeFactory__initFields this;
+    GeographicMapCellTypeFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GeographicMapCellTypeFactory__uset_geographicMapCellTypeArray(this, jr_newArray(512));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GeographicMapCellTypeFactory__init_0 1
+[ GeographicMapCellTypeFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return GeographicMapCellTypeFactory__initFields(this);
+    return 0;
+];
+! jfn GeographicMapCellTypeFactory__new_0 0
+[ GeographicMapCellTypeFactory__new_0 this;
+    GeographicMapCellTypeFactory__clinit();
+    this = jnew(jcid_GeographicMapCellTypeFactory, jsize_GeographicMapCellTypeFactory);
+    GeographicMapCellTypeFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn GeographicMapCellTypeFactory__s_getInstance_0 0
+[ GeographicMapCellTypeFactory__s_getInstance_0;
+    GeographicMapCellTypeFactory__clinit();
+    return GeographicMapCellTypeFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn GeographicMapCellTypeFactory__m_get_1__pI 2
+[ GeographicMapCellTypeFactory__m_get_1__pI this p_type l_type;
+    l_type = p_type;
+    return jr_aget(GeographicMapCellTypeFactory__uget_geographicMapCellTypeArray(this), l_type);
+    return 0;
+    return 0;
+];
+! jfn GeographicMapCellTypeFactory__m_getGeographicMapCellTypeArray_0 1
+[ GeographicMapCellTypeFactory__m_getGeographicMapCellTypeArray_0 this;
+    return GeographicMapCellTypeFactory__uget_geographicMapCellTypeArray(this);
+    return 0;
+    return 0;
+];
+! jfn GeographicMapCellTypeFactory__m_getStartType_0 1
+[ GeographicMapCellTypeFactory__m_getStartType_0 this;
+    jthrow(RuntimeException__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GeographicMapCellTypeFactory__m_getEndType_0 1
+[ GeographicMapCellTypeFactory__m_getEndType_0 this;
+    jthrow(RuntimeException__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GeographicMapCellTypeFactory__m_getEmptyType_0 1
+[ GeographicMapCellTypeFactory__m_getEmptyType_0 this;
+    jthrow(RuntimeException__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GeographicMapCellTypeFactory__m_isPath_1__pO 2
+[ GeographicMapCellTypeFactory__m_isPath_1__pO this p_cellType l_cellType;
+    l_cellType = p_cellType;
+    jthrow(RuntimeException__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall GeographicMapCellTypeFactory__clinit 0
+! jcall GeographicMapCellTypeFactory__initFields 1
+! jcall GeographicMapCellTypeFactory__init_0 1
+! jcall GeographicMapCellTypeFactory__new_0 0
+! jcall GeographicMapCellTypeFactory__sget_instance 0
+! jcall GeographicMapCellTypeFactory__uget_geographicMapCellTypeArray 1
+! jcall GeographicMapCellTypeFactory__uset_geographicMapCellTypeArray 2
+! jcall GeographicMapCellTypeFactory__uset_logUtil 2
+! jcall LogUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall RuntimeException__new_0 0
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_newArray 1
+! jcall jthrow 1
+

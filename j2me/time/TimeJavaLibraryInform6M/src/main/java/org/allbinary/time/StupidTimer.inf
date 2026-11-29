@@ -1,0 +1,167 @@
+! jpackage org.allbinary.time
+! jclass StupidTimer extends Object
+! jfield StupidTimer logUtil commonStrings nullUtil threadObjectUtil
+Global StupidTimer__sinit = 0;
+! jfn StupidTimer__clinit 0
+[ StupidTimer__clinit;
+    if ((StupidTimer__sinit ~= 0)) {
+        return 0;
+    }
+    StupidTimer__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn StupidTimer__initFields 1
+[ StupidTimer__initFields this;
+    StupidTimer__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    StupidTimer__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    StupidTimer__uset_nullUtil(this, NullUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    StupidTimer__uset_threadObjectUtil(this, ThreadObjectUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn StupidTimer__init_0 1
+[ StupidTimer__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return StupidTimer__initFields(this);
+    return 0;
+];
+! jfn StupidTimer__new_0 0
+[ StupidTimer__new_0 this;
+    StupidTimer__clinit();
+    this = jnew(jcid_StupidTimer, jsize_StupidTimer);
+    StupidTimer__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn StupidTimer__m_visitBool_1__pO 2
+[ StupidTimer__m_visitBool_1__pO this p_visitorInterface l_visitorInterface l_result l_result2;
+    l_visitorInterface = p_visitorInterface;
+    l_result = jm_visit_1__hU(l_visitorInterface, jgetf_NULL_OBJECT(StupidTimer__uget_nullUtil(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_result2 = jm_booleanValue_0(l_result);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_result2;
+    return 0;
+    return 0;
+];
+! jfn StupidTimer__m_visit_2__pOO 3
+[ StupidTimer__m_visit_2__pOO this p_visitorInterface p_timeDelayHelper l_visitorInterface l_timeDelayHelper l_tookTooLong l_WAITING_FOR l_index;
+    l_visitorInterface = p_visitorInterface;
+    l_timeDelayHelper = p_timeDelayHelper;
+    l_tookTooLong = 0;
+    l_WAITING_FOR = jr_str(jr_lit(jls_bea38e181c1253c6));
+    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_WAITING_FOR), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_visitorInterface))), this, jgetf_VISIT(StupidTimer__uget_commonStrings(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_index = 0;
+    while (jm_visitBool_1__hO(this, l_visitorInterface)) {
+        if ((jirem(l_index, 10) == 0)) {
+            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), l_WAITING_FOR), l_index)), this, jgetf_VISIT(StupidTimer__uget_commonStrings(this)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        l_index = (l_index + 1);
+        jm_waitObjectFor_2__hOI(StupidTimer__uget_threadObjectUtil(this), this, 1800);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if (jm_isTimeTNT_0(l_timeDelayHelper)) {
+            l_tookTooLong = 1;
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if (l_tookTooLong) {
+        jm_put_4__hSOSO(StupidTimer__uget_logUtil(this), jgetf_EXCEPTION(StupidTimer__uget_commonStrings(this)), this, jgetf_VISIT(StupidTimer__uget_commonStrings(this)), Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_0907142e20a92179))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_visitorInterface)))));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    else {
+        PreLogUtil__s_put_3__hSOS(jm_toString_0(l_timeDelayHelper), this, jgetf_VISIT(StupidTimer__uget_commonStrings(this)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn StupidTimer__m_stopWaiting_0 1
+[ StupidTimer__m_stopWaiting_0 this;
+    jm_notifyObject_1__hO(StupidTimer__uget_threadObjectUtil(this), this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_0907142e20a92179 84 111 111 107 32 84 111 111 32 76 111 110 103 58 32
+! jstr jls_bea38e181c1253c6 87 97 105 116 105 110 103 32 102 111 114 58 32
+! jcall CommonStrings__s_getInstance_0 0
+! jcall Exception__new_1 1
+! jcall LogUtil__s_getInstance_0 0
+! jcall NullUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall PreLogUtil__s_put_3__hSOS 3
+! jcall StringMaker__new_0 0
+! jcall StringUtil__s_getInstance_0 0
+! jcall StupidTimer__clinit 0
+! jcall StupidTimer__initFields 1
+! jcall StupidTimer__init_0 1
+! jcall StupidTimer__uget_commonStrings 1
+! jcall StupidTimer__uget_logUtil 1
+! jcall StupidTimer__uget_nullUtil 1
+! jcall StupidTimer__uget_threadObjectUtil 1
+! jcall StupidTimer__uset_commonStrings 2
+! jcall StupidTimer__uset_logUtil 2
+! jcall StupidTimer__uset_nullUtil 2
+! jcall StupidTimer__uset_threadObjectUtil 2
+! jcall ThreadObjectUtil__s_getInstance_0 0
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_NULL_OBJECT 1
+! jcall jgetf_VISIT 1
+! jcall jirem 2
+! jcall jm_append_1__hS 2
+! jcall jm_appendint_1__hI 2
+! jcall jm_booleanValue_0 1
+! jcall jm_isTimeTNT_0 1
+! jcall jm_notifyObject_1__hO 2
+! jcall jm_put_4__hSOSO 5
+! jcall jm_toString_0 1
+! jcall jm_toString_1__hO 2
+! jcall jm_visitBool_1__hO 2
+! jcall jm_visit_1__hU 2
+! jcall jm_waitObjectFor_2__hOI 3
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

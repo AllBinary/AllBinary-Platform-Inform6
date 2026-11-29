@@ -1,0 +1,46 @@
+! jpackage org.allbinary.logic.visual.dhtml.html.input
+! jclass HtmlCheckBoxInput extends Object
+Global HtmlCheckBoxInput__sinit = 0;
+! jfn HtmlCheckBoxInput__clinit 0
+[ HtmlCheckBoxInput__clinit;
+    if ((HtmlCheckBoxInput__sinit ~= 0)) {
+        return 0;
+    }
+    HtmlCheckBoxInput__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn HtmlCheckBoxInput__initFields 1
+[ HtmlCheckBoxInput__initFields this;
+    return 0;
+    return 0;
+];
+! jfn HtmlCheckBoxInput__init_0 1
+[ HtmlCheckBoxInput__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    HtmlCheckBoxInput__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn HtmlCheckBoxInput__new_0 0
+[ HtmlCheckBoxInput__new_0 this;
+    HtmlCheckBoxInput__clinit();
+    this = jnew(jcid_HtmlCheckBoxInput, jsize_HtmlCheckBoxInput);
+    HtmlCheckBoxInput__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall HtmlCheckBoxInput__clinit 0
+! jcall HtmlCheckBoxInput__initFields 1
+! jcall HtmlCheckBoxInput__init_0 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

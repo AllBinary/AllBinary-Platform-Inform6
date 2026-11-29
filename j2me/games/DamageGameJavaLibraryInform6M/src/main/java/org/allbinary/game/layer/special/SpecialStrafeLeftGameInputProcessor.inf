@@ -1,0 +1,60 @@
+! jpackage org.allbinary.game.layer.special
+! jclass SpecialStrafeLeftGameInputProcessor extends SpecialGameInputProcessor
+Global SpecialStrafeLeftGameInputProcessor__sinit = 0;
+! jfn SpecialStrafeLeftGameInputProcessor__clinit 0
+[ SpecialStrafeLeftGameInputProcessor__clinit;
+    if ((SpecialStrafeLeftGameInputProcessor__sinit ~= 0)) {
+        return 0;
+    }
+    SpecialStrafeLeftGameInputProcessor__sinit = 1;
+    SpecialGameInputProcessor__clinit();
+    return 0;
+    return 0;
+];
+! jfn SpecialStrafeLeftGameInputProcessor__initFields 1
+[ SpecialStrafeLeftGameInputProcessor__initFields this;
+    return 0;
+    return 0;
+];
+! jfn SpecialStrafeLeftGameInputProcessor__init_1 2
+[ SpecialStrafeLeftGameInputProcessor__init_1 this p_collidableDestroyableDamageableLayer l_collidableDestroyableDamageableLayer;
+    l_collidableDestroyableDamageableLayer = p_collidableDestroyableDamageableLayer;
+    SpecialGameInputProcessor__init_1(this, l_collidableDestroyableDamageableLayer);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    SpecialStrafeLeftGameInputProcessor__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn SpecialStrafeLeftGameInputProcessor__new_1 1
+[ SpecialStrafeLeftGameInputProcessor__new_1 p_collidableDestroyableDamageableLayer this;
+    SpecialStrafeLeftGameInputProcessor__clinit();
+    this = jnew(jcid_SpecialStrafeLeftGameInputProcessor, jsize_SpecialStrafeLeftGameInputProcessor);
+    SpecialStrafeLeftGameInputProcessor__init_1(this, p_collidableDestroyableDamageableLayer);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn SpecialStrafeLeftGameInputProcessor__m_processEvent_2__pOO 3
+[ SpecialStrafeLeftGameInputProcessor__m_processEvent_2__pOO this p_allbinaryLayerManager p_gameKeyEvent l_allbinaryLayerManager l_gameKeyEvent;
+    l_allbinaryLayerManager = p_allbinaryLayerManager;
+    l_gameKeyEvent = p_gameKeyEvent;
+    jm_strafeLeft_0(SpecialStrafeLeftGameInputProcessor__uget_collidableDestroyableDamageableLayer(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall SpecialGameInputProcessor__clinit 0
+! jcall SpecialGameInputProcessor__init_1 2
+! jcall SpecialStrafeLeftGameInputProcessor__clinit 0
+! jcall SpecialStrafeLeftGameInputProcessor__initFields 1
+! jcall SpecialStrafeLeftGameInputProcessor__init_1 2
+! jcall SpecialStrafeLeftGameInputProcessor__uget_collidableDestroyableDamageableLayer 1
+! jcall jm_strafeLeft_0 1
+! jcall jnew 2
+

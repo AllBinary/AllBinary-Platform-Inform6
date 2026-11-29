@@ -1,0 +1,110 @@
+! jpackage org.allbinary.game.displayable.canvas
+! jclass GameCanvasPauseRunnable extends GameRunnable
+! jfield GameCanvasPauseRunnable logUtil allBinaryGameCanvas
+Global GameCanvasPauseRunnable__sinit = 0;
+! jfn GameCanvasPauseRunnable__clinit 0
+[ GameCanvasPauseRunnable__clinit;
+    if ((GameCanvasPauseRunnable__sinit ~= 0)) {
+        return 0;
+    }
+    GameCanvasPauseRunnable__sinit = 1;
+    GameRunnable__clinit();
+    return 0;
+    return 0;
+];
+! jfn GameCanvasPauseRunnable__initFields 1
+[ GameCanvasPauseRunnable__initFields this;
+    GameCanvasPauseRunnable__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GameCanvasPauseRunnable__init_1 2
+[ GameCanvasPauseRunnable__init_1 this p_allBinaryGameCanvas l_allBinaryGameCanvas;
+    l_allBinaryGameCanvas = p_allBinaryGameCanvas;
+    GameRunnable__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GameCanvasPauseRunnable__initFields(this);
+    GameCanvasPauseRunnable__uset_allBinaryGameCanvas(this, l_allBinaryGameCanvas);
+    return 0;
+    return 0;
+];
+! jfn GameCanvasPauseRunnable__new_1 1
+[ GameCanvasPauseRunnable__new_1 p_allBinaryGameCanvas this;
+    GameCanvasPauseRunnable__clinit();
+    this = jnew(jcid_GameCanvasPauseRunnable, jsize_GameCanvasPauseRunnable);
+    GameCanvasPauseRunnable__init_1(this, p_allBinaryGameCanvas);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn GameCanvasPauseRunnable__m_run_0 1
+[ GameCanvasPauseRunnable__m_run_0 this;
+    return 0;
+    return 0;
+];
+! jfn GameCanvasPauseRunnable__m_processLoopSleep_0 1
+[ GameCanvasPauseRunnable__m_processLoopSleep_0 this l_features l_isOpenGL l_e l_commonStrings;
+    while (1) {
+        l_features = Features__s_getInstance_0();
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_isOpenGL = jm_isDefault_1__hU(l_features, jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if (l_isOpenGL) {
+            jm_processSleep_0(GameCanvasPauseRunnable__uget_allBinaryGameCanvas(this));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        l_commonStrings = CommonStrings__s_getInstance_0();
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_put_4__hSOSU(GameCanvasPauseRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall CommonStrings__s_getInstance_0 0
+! jcall Features__s_getInstance_0 0
+! jcall GameCanvasPauseRunnable__clinit 0
+! jcall GameCanvasPauseRunnable__initFields 1
+! jcall GameCanvasPauseRunnable__init_1 2
+! jcall GameCanvasPauseRunnable__uget_allBinaryGameCanvas 1
+! jcall GameCanvasPauseRunnable__uget_logUtil 1
+! jcall GameCanvasPauseRunnable__uset_allBinaryGameCanvas 2
+! jcall GameCanvasPauseRunnable__uset_logUtil 2
+! jcall GameRunnable__clinit 0
+! jcall GameRunnable__init_0 1
+! jcall LogUtil__s_getInstance_0 0
+! jcall OpenGLFeatureFactory__s_getInstance_0 0
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_OPENGL 1
+! jcall jgetf_RUN 1
+! jcall jm_isDefault_1__hU 2
+! jcall jm_processSleep_0 1
+! jcall jm_put_4__hSOSU 5
+! jcall jnew 2
+! jcall jr_catch 1
+

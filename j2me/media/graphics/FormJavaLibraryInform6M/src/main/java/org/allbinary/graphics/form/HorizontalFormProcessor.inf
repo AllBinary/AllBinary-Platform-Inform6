@@ -1,0 +1,67 @@
+! jpackage org.allbinary.graphics.form
+! jclass HorizontalFormProcessor extends Processor
+! jfield HorizontalFormProcessor scrollCurrentSelectionForm
+Global HorizontalFormProcessor__sinit = 0;
+! jfn HorizontalFormProcessor__clinit 0
+[ HorizontalFormProcessor__clinit;
+    if ((HorizontalFormProcessor__sinit ~= 0)) {
+        return 0;
+    }
+    HorizontalFormProcessor__sinit = 1;
+    Processor__clinit();
+    return 0;
+    return 0;
+];
+! jfn HorizontalFormProcessor__initFields 1
+[ HorizontalFormProcessor__initFields this;
+    return 0;
+    return 0;
+];
+! jfn HorizontalFormProcessor__init_1 2
+[ HorizontalFormProcessor__init_1 this p_scrollCurrentSelectionForm l_scrollCurrentSelectionForm;
+    l_scrollCurrentSelectionForm = p_scrollCurrentSelectionForm;
+    Processor__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    HorizontalFormProcessor__initFields(this);
+    HorizontalFormProcessor__uset_scrollCurrentSelectionForm(this, l_scrollCurrentSelectionForm);
+    return 0;
+    return 0;
+];
+! jfn HorizontalFormProcessor__new_1 1
+[ HorizontalFormProcessor__new_1 p_scrollCurrentSelectionForm this;
+    HorizontalFormProcessor__clinit();
+    this = jnew(jcid_HorizontalFormProcessor, jsize_HorizontalFormProcessor);
+    HorizontalFormProcessor__init_1(this, p_scrollCurrentSelectionForm);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn HorizontalFormProcessor__m_process_0 1
+[ HorizontalFormProcessor__m_process_0 this;
+    jm_processHorizontalForm_0(HorizontalFormProcessor__uget_scrollCurrentSelectionForm(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jsetf_processor(HorizontalFormProcessor__uget_scrollCurrentSelectionForm(this), Processor__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall HorizontalFormProcessor__clinit 0
+! jcall HorizontalFormProcessor__initFields 1
+! jcall HorizontalFormProcessor__init_1 2
+! jcall HorizontalFormProcessor__uget_scrollCurrentSelectionForm 1
+! jcall HorizontalFormProcessor__uset_scrollCurrentSelectionForm 2
+! jcall Processor__clinit 0
+! jcall Processor__init_0 1
+! jcall Processor__s_getInstance_0 0
+! jcall jm_processHorizontalForm_0 1
+! jcall jnew 2
+! jcall jsetf_processor 2
+

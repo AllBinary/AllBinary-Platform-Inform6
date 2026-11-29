@@ -1,0 +1,182 @@
+! jpackage org.allbinary.logic.visual.dhtml.style.css.property.font
+! jclass FontFamilyValidation extends FontFamilyView implements ValidationInterface
+! jfield FontFamilyValidation logUtil
+Global FontFamilyValidation__sinit = 0;
+! jfn FontFamilyValidation__clinit 0
+[ FontFamilyValidation__clinit;
+    if ((FontFamilyValidation__sinit ~= 0)) {
+        return 0;
+    }
+    FontFamilyValidation__sinit = 1;
+    FontFamilyView__clinit();
+    return 0;
+    return 0;
+];
+! jfn FontFamilyValidation__initFields 1
+[ FontFamilyValidation__initFields this;
+    FontFamilyValidation__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn FontFamilyValidation__init_0 1
+[ FontFamilyValidation__init_0 this;
+    FontFamilyView__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    FontFamilyValidation__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn FontFamilyValidation__new_0 0
+[ FontFamilyValidation__new_0 this;
+    FontFamilyValidation__clinit();
+    this = jnew(jcid_FontFamilyValidation, jsize_FontFamilyValidation);
+    FontFamilyValidation__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn FontFamilyValidation__init_1 2
+[ FontFamilyValidation__init_1 this p_node l_node;
+    l_node = p_node;
+    FontFamilyView__init_1(this, l_node);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    FontFamilyValidation__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn FontFamilyValidation__new_1 1
+[ FontFamilyValidation__new_1 p_node this;
+    FontFamilyValidation__clinit();
+    this = jnew(jcid_FontFamilyValidation, jsize_FontFamilyValidation);
+    FontFamilyValidation__init_1(this, p_node);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn FontFamilyValidation__m_isValid_0 1
+[ FontFamilyValidation__m_isValid_0 this l_valid l_e;
+    while (1) {
+        l_valid = 1;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(FontFamilyValidation__uget_logUtil(this), jr_str(jr_lit(jls_27489bfc013694db)), this, jgetf_IS_VALID(FontFamilyValidation__uget_commonStrings(this)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(FontFamilyValidation__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_c40b29ba93f5a49f)), jr_strOf(l_valid)), this, jgetf_IS_VALID(FontFamilyValidation__uget_commonStrings(this)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        return l_valid;
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(FontFamilyValidation__uget_logUtil(this), jr_str(jr_lit(jls_5098e7fd8387788f)), this, jgetf_IS_VALID(FontFamilyValidation__uget_commonStrings(this)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return 0;
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn FontFamilyValidation__m_validationInfo_0 1
+[ FontFamilyValidation__m_validationInfo_0 this l_stringBuffer l_e;
+    while (1) {
+        l_stringBuffer = StringMaker__new_0();
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_e4ea87f6f00b9858)));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        return jm_toString_0(l_stringBuffer);
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(FontFamilyValidation__uget_logUtil(this), jr_str(jr_lit(jls_1b53119f0ad9ba5a)), this, jr_str(jr_lit(jls_214e90bdefb51a26)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return jr_str(jr_lit(jls_8717f89fed0c16f2));
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn FontFamilyValidation__m_toValidationInfoDoc_0 1
+[ FontFamilyValidation__m_toValidationInfoDoc_0 this;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn FontFamilyValidation__m_toValidationInfoNode_1__pO 2
+[ FontFamilyValidation__m_toValidationInfoNode_1__pO this p_document l_document;
+    l_document = p_document;
+    return 0;
+    return 0;
+    return 0;
+];
+! jstr jls_1b53119f0ad9ba5a 70 97 105 108 101 100 32 116 111 32 103 101 110 101 114 97 116 101 32 118 97 108 105 100 97 116 105 111 110 32 105 110 102 111 32 101 114 114 111 114
+! jstr jls_214e90bdefb51a26 118 97 108 105 100 97 116 105 111 110 73 110 102 111 40 41
+! jstr jls_27489bfc013694db 70 111 110 116 70 97 109 105 108 121 86 97 108 105 100 97 116 105 111 110
+! jstr jls_5098e7fd8387788f 70 97 105 108 101 100 32 116 111 32 118 97 108 105 100 97 116 101 32 100 97 116 97
+! jstr jls_8717f89fed0c16f2 69 114 114 111 114 32 86 97 108 105 100 97 116 105 110 103 32 68 97 116 97
+! jstr jls_c40b29ba93f5a49f 67 115 115 86 97 108 105 100 97 116 105 111 110 58 32
+! jstr jls_e4ea87f6f00b9858 67 115 115 32 70 111 110 116 32 70 97 109 105 108 121 32 80 114 111 112 101 114 116 121 32 86 97 108 105 100 97 116 105 111 110 32 69 114 114 111 114
+! jcall FontFamilyValidation__clinit 0
+! jcall FontFamilyValidation__initFields 1
+! jcall FontFamilyValidation__init_0 1
+! jcall FontFamilyValidation__init_1 2
+! jcall FontFamilyValidation__uget_commonStrings 1
+! jcall FontFamilyValidation__uget_logUtil 1
+! jcall FontFamilyValidation__uset_logUtil 2
+! jcall FontFamilyView__clinit 0
+! jcall FontFamilyView__init_0 1
+! jcall FontFamilyView__init_1 2
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall StringMaker__new_0 0
+! jcall jgetf_IS_VALID 1
+! jcall jgetf_VIEW 1
+! jcall jgetf_VIEWERROR 1
+! jcall jm_append_1__hS 2
+! jcall jm_contains_1__hU 2
+! jcall jm_putF_3__hSOS 4
+! jcall jm_put_4__hSOSU 5
+! jcall jm_toString_0 1
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_concat 2
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jr_strOf 1
+

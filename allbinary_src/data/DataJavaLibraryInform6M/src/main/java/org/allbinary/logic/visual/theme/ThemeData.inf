@@ -1,0 +1,97 @@
+! jpackage org.allbinary.logic.visual.theme
+! jclass ThemeData extends Object
+! jfield ThemeData NAME PATH PREVIEW_IMAGE_NAME PREVIEW_IMAGE_PATH
+Global ThemeData__sinit = 0;
+Global ThemeData__sv_instance = 0;
+! jfn ThemeData__sget_instance 0
+[ ThemeData__sget_instance;
+    ThemeData__clinit();
+    return ThemeData__sv_instance;
+    return 0;
+];
+! jfn ThemeData__sset_instance 1
+[ ThemeData__sset_instance v;
+    ThemeData__clinit();
+    ThemeData__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn ThemeData__clinit 0
+[ ThemeData__clinit;
+    if ((ThemeData__sinit ~= 0)) {
+        return 0;
+    }
+    ThemeData__sinit = 1;
+    Object__clinit();
+    ThemeData__sv_instance = ThemeData__new_0();
+    return 0;
+    return 0;
+];
+! jfn ThemeData__initFields 1
+[ ThemeData__initFields this;
+    ThemeData__uset_NAME(this, jr_str(jr_lit(jls_eb2eb85366c0cfae)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ThemeData__uset_PATH(this, jr_str(jr_lit(jls_ff717d402b68eb09)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ThemeData__uset_PREVIEW_IMAGE_NAME(this, jr_str(jr_lit(jls_e33869b09d60f9ac)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ThemeData__uset_PREVIEW_IMAGE_PATH(this, jr_str(jr_lit(jls_f08cff9158553b8b)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ThemeData__s_getInstance_0 0
+[ ThemeData__s_getInstance_0;
+    ThemeData__clinit();
+    return ThemeData__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn ThemeData__init_0 1
+[ ThemeData__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ThemeData__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn ThemeData__new_0 0
+[ ThemeData__new_0 this;
+    ThemeData__clinit();
+    this = jnew(jcid_ThemeData, jsize_ThemeData);
+    ThemeData__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jstr jls_e33869b09d60f9ac 84 72 69 77 69 95 80 82 69 86 73 69 87 95 73 77 65 71 69 95 78 65 77 69
+! jstr jls_eb2eb85366c0cfae 84 72 69 77 69 95 78 65 77 69
+! jstr jls_f08cff9158553b8b 84 72 69 77 69 95 80 82 69 86 73 69 87 95 73 77 65 71 69 95 80 65 84 72
+! jstr jls_ff717d402b68eb09 84 72 69 77 69 95 80 65 84 72
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall ThemeData__clinit 0
+! jcall ThemeData__initFields 1
+! jcall ThemeData__init_0 1
+! jcall ThemeData__new_0 0
+! jcall ThemeData__sget_instance 0
+! jcall ThemeData__uset_NAME 2
+! jcall ThemeData__uset_PATH 2
+! jcall ThemeData__uset_PREVIEW_IMAGE_NAME 2
+! jcall ThemeData__uset_PREVIEW_IMAGE_PATH 2
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

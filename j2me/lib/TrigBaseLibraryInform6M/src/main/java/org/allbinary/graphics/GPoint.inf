@@ -1,0 +1,197 @@
+! jpackage org.allbinary.graphics
+! jclass GPoint extends Object
+! jfield GPoint x y z
+Global GPoint__sinit = 0;
+Global GPoint__sv_POINT_LABEL = 0;
+! jfn GPoint__sget_POINT_LABEL 0
+[ GPoint__sget_POINT_LABEL;
+    GPoint__clinit();
+    return GPoint__sv_POINT_LABEL;
+    return 0;
+];
+! jfn GPoint__sset_POINT_LABEL 1
+[ GPoint__sset_POINT_LABEL v;
+    GPoint__clinit();
+    GPoint__sv_POINT_LABEL = v;
+    return v;
+    return 0;
+];
+! jfn GPoint__clinit 0
+[ GPoint__clinit;
+    if ((GPoint__sinit ~= 0)) {
+        return 0;
+    }
+    GPoint__sinit = 1;
+    Object__clinit();
+    GPoint__sv_POINT_LABEL = jr_str(jr_lit(jls_6211fafcf39bb03d));
+    return 0;
+    return 0;
+];
+! jfn GPoint__initFields 1
+[ GPoint__initFields this;
+    return 0;
+    return 0;
+];
+! jfn GPoint__s_getInstance_1__pO 1
+[ GPoint__s_getInstance_1__pO p_point l_point;
+    GPoint__clinit();
+    l_point = p_point;
+    return GPoint__new_3(jm_getX_0(l_point), jm_getY_0(l_point), jm_getZ_0(l_point));
+    return 0;
+    return 0;
+];
+! jfn GPoint__init_3 4
+[ GPoint__init_3 this p_x p_y p_z l_x l_y l_z;
+    l_x = p_x;
+    l_y = p_y;
+    l_z = p_z;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GPoint__initFields(this);
+    GPoint__uset_x(this, l_x);
+    GPoint__uset_y(this, l_y);
+    GPoint__uset_z(this, l_z);
+    return 0;
+    return 0;
+];
+! jfn GPoint__new_3 3
+[ GPoint__new_3 p_x p_y p_z this;
+    GPoint__clinit();
+    this = jnew(jcid_GPoint, jsize_GPoint);
+    GPoint__init_3(this, p_x, p_y, p_z);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn GPoint__m_getX_0 1
+[ GPoint__m_getX_0 this;
+    return GPoint__uget_x(this);
+    return 0;
+    return 0;
+];
+! jfn GPoint__m_getY_0 1
+[ GPoint__m_getY_0 this;
+    return GPoint__uget_y(this);
+    return 0;
+    return 0;
+];
+! jfn GPoint__m_getZ_0 1
+[ GPoint__m_getZ_0 this;
+    return GPoint__uget_z(this);
+    return 0;
+    return 0;
+];
+! jfn GPoint__m_getRawX_0 1
+[ GPoint__m_getRawX_0 this;
+    return GPoint__uget_x(this);
+    return 0;
+    return 0;
+];
+! jfn GPoint__m_getRawY_0 1
+[ GPoint__m_getRawY_0 this;
+    return GPoint__uget_y(this);
+    return 0;
+    return 0;
+];
+! jfn GPoint__m_getRawZ_0 1
+[ GPoint__m_getRawZ_0 this;
+    return GPoint__uget_z(this);
+    return 0;
+    return 0;
+];
+! jfn GPoint__m_toString_0 1
+[ GPoint__m_toString_0 this;
+    return GPoint__s_toStringStatic_3__hIII(jm_getX_0(this), jm_getY_0(this), jm_getZ_0(this));
+    return 0;
+    return 0;
+];
+! jfn GPoint__s_toStringStatic_3__pIII 3
+[ GPoint__s_toStringStatic_3__pIII p_x p_y p_z l_x l_y l_z l_stringBuffer l_positionStrings;
+    GPoint__clinit();
+    l_x = p_x;
+    l_y = p_y;
+    l_z = p_z;
+    l_stringBuffer = StringMaker__new_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_positionStrings = PositionStrings__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, GPoint__sget_POINT_LABEL());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_X_LABEL(l_positionStrings));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, l_x);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_Y_LABEL(l_positionStrings));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, l_y);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_Z_LABEL(l_positionStrings));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, l_z);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0;
+    return 0;
+];
+! jstr jls_6211fafcf39bb03d 80 111 105 110 116 58 32
+! jcall CommonSeps__s_getInstance_0 0
+! jcall GPoint__clinit 0
+! jcall GPoint__initFields 1
+! jcall GPoint__init_3 4
+! jcall GPoint__new_3 3
+! jcall GPoint__s_toStringStatic_3__hIII 3
+! jcall GPoint__sget_POINT_LABEL 0
+! jcall GPoint__uget_x 1
+! jcall GPoint__uget_y 1
+! jcall GPoint__uget_z 1
+! jcall GPoint__uset_x 2
+! jcall GPoint__uset_y 2
+! jcall GPoint__uset_z 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall PositionStrings__s_getInstance_0 0
+! jcall StringMaker__new_0 0
+! jcall jgetf_SPACE 1
+! jcall jgetf_X_LABEL 1
+! jcall jgetf_Y_LABEL 1
+! jcall jgetf_Z_LABEL 1
+! jcall jm_append_1__hS 2
+! jcall jm_appendint_1__hI 2
+! jcall jm_getX_0 1
+! jcall jm_getY_0 1
+! jcall jm_getZ_0 1
+! jcall jm_toString_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

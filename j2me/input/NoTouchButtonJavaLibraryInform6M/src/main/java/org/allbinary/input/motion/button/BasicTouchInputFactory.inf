@@ -1,0 +1,296 @@
+! jpackage org.allbinary.input.motion.button
+! jclass BasicTouchInputFactory extends Object
+! jfield BasicTouchInputFactory logUtil SPECIAL_BUTTON_SIX SPECIAL_BUTTON_FIVE SPECIAL_BUTTON_FOUR SPECIAL_BUTTON_THREE SPECIAL_BUTTON_TWO SPECIAL_BUTTON_ONE UP LEFT RIGHT DOWN NONE initialized list
+Global BasicTouchInputFactory__sinit = 0;
+Global BasicTouchInputFactory__sv_instance = 0;
+! jfn BasicTouchInputFactory__sget_instance 0
+[ BasicTouchInputFactory__sget_instance;
+    BasicTouchInputFactory__clinit();
+    return BasicTouchInputFactory__sv_instance;
+    return 0;
+];
+! jfn BasicTouchInputFactory__sset_instance 1
+[ BasicTouchInputFactory__sset_instance v;
+    BasicTouchInputFactory__clinit();
+    BasicTouchInputFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn BasicTouchInputFactory__clinit 0
+[ BasicTouchInputFactory__clinit;
+    if ((BasicTouchInputFactory__sinit ~= 0)) {
+        return 0;
+    }
+    BasicTouchInputFactory__sinit = 1;
+    Object__clinit();
+    BasicTouchInputFactory__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    return 0;
+    return 0;
+];
+! jfn BasicTouchInputFactory__initFields 1
+[ BasicTouchInputFactory__initFields this;
+    BasicTouchInputFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicTouchInputFactory__uset_SPECIAL_BUTTON_SIX(this, TouchButtonInput__new_2((jgetf_MAX(InputFactory__s_getInstance_0()) - 30), jr_str(jr_lit(jls_e5545f5bd7435abf))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicTouchInputFactory__uset_SPECIAL_BUTTON_FIVE(this, TouchButtonInput__new_2((jgetf_MAX(InputFactory__s_getInstance_0()) - 31), jr_str(jr_lit(jls_107dc56793687a1d))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicTouchInputFactory__uset_SPECIAL_BUTTON_FOUR(this, TouchButtonInput__new_2((jgetf_MAX(InputFactory__s_getInstance_0()) - 32), jr_str(jr_lit(jls_3b2cf978e453a153))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicTouchInputFactory__uset_SPECIAL_BUTTON_THREE(this, TouchButtonInput__new_2((jgetf_MAX(InputFactory__s_getInstance_0()) - 33), jr_str(jr_lit(jls_48b75b7b52e95554))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicTouchInputFactory__uset_SPECIAL_BUTTON_TWO(this, TouchButtonInput__new_2((jgetf_MAX(InputFactory__s_getInstance_0()) - 34), jr_str(jr_lit(jls_282befc6f5a16a3e))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicTouchInputFactory__uset_SPECIAL_BUTTON_ONE(this, TouchButtonInput__new_2((jgetf_MAX(InputFactory__s_getInstance_0()) - 35), jr_str(jr_lit(jls_fd8b8ef444b6d26c))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicTouchInputFactory__uset_UP(this, TouchButtonInput__new_2((jgetf_MAX(InputFactory__s_getInstance_0()) - 36), jr_str(jr_lit(jls_41f8d104632cd7a6))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicTouchInputFactory__uset_LEFT(this, TouchButtonInput__new_2((jgetf_MAX(InputFactory__s_getInstance_0()) - 37), jr_str(jr_lit(jls_186155137cf15ead))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicTouchInputFactory__uset_RIGHT(this, TouchButtonInput__new_2((jgetf_MAX(InputFactory__s_getInstance_0()) - 38), jr_str(jr_lit(jls_b73964ebb7858b8f))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicTouchInputFactory__uset_DOWN(this, TouchButtonInput__new_2((jgetf_MAX(InputFactory__s_getInstance_0()) - 39), jr_str(jr_lit(jls_417db8d6c4020a7b))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicTouchInputFactory__uset_NONE(this, TouchButtonInput__new_2((jgetf_MAX(InputFactory__s_getInstance_0()) - 40), jr_str(jr_lit(jls_b3b17725be46954e))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicTouchInputFactory__uset_initialized(this, 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicTouchInputFactory__uset_list(this, BasicArrayListD__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BasicTouchInputFactory__init_0 1
+[ BasicTouchInputFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return BasicTouchInputFactory__initFields(this);
+    return 0;
+];
+! jfn BasicTouchInputFactory__new_0 0
+[ BasicTouchInputFactory__new_0 this;
+    BasicTouchInputFactory__clinit();
+    this = jnew(jcid_BasicTouchInputFactory, jsize_BasicTouchInputFactory);
+    BasicTouchInputFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn BasicTouchInputFactory__s_getInstance_0 0
+[ BasicTouchInputFactory__s_getInstance_0;
+    BasicTouchInputFactory__clinit();
+    if ((BasicTouchInputFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))) {
+        BasicTouchInputFactory__sset_instance(BasicTouchInputFactory__new_0());
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return BasicTouchInputFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn BasicTouchInputFactory__m_init_1__pO 2
+[ BasicTouchInputFactory__m_init_1__pO this p_inputToGameKeyMapping l_inputToGameKeyMapping;
+    l_inputToGameKeyMapping = p_inputToGameKeyMapping;
+    if ((~~ BasicTouchInputFactory__uget_initialized(this))) {
+        BasicTouchInputFactory__uset_initialized(this, 1);
+        jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_UP(this));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_LEFT(this));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_RIGHT(this));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_DOWN(this));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_TWO(this));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_FOUR(this));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_THREE(this));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_ONE(this));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_FIVE(this));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_SIX(this));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_updateAllList_2__hOO(this, BasicTouchInputFactory__uget_list(this), l_inputToGameKeyMapping);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn BasicTouchInputFactory__m_updateAll_1__pO 2
+[ BasicTouchInputFactory__m_updateAll_1__pO this p_inputToGameKeyMapping l_inputToGameKeyMapping;
+    l_inputToGameKeyMapping = p_inputToGameKeyMapping;
+    jm_updateAllList_2__hOO(this, jm_getList_0(this), l_inputToGameKeyMapping);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BasicTouchInputFactory__m_updateAllList_2__pOO 3
+[ BasicTouchInputFactory__m_updateAllList_2__pOO this p_list p_inputToGameKeyMapping l_list l_inputToGameKeyMapping l_index jfirst_N71159 l_touchButtonInput;
+    l_list = p_list;
+    l_inputToGameKeyMapping = p_inputToGameKeyMapping;
+    jm_putF_3__hSOS(BasicTouchInputFactory__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_START(CommonLabels__s_getInstance_0())), jm_size_0(l_list))), this, jr_str(jr_lit(jls_5fc76a0915591875)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_index = (jm_size_0(l_list) - 1);
+    jfirst_N71159 = 1;
+    while (1) {
+        if ((~~ jfirst_N71159)) {
+            l_index = (l_index - 1);
+        }
+        jfirst_N71159 = 0;
+        if ((~~ (l_index >= 0))) {
+            break;
+        }
+        l_touchButtonInput = jm_get_1__hI(l_list, l_index);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_update_1__hO(l_touchButtonInput, l_inputToGameKeyMapping);
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BasicTouchInputFactory__m_getList_0 1
+[ BasicTouchInputFactory__m_getList_0 this;
+    return BasicTouchInputFactory__uget_list(this);
+    return 0;
+    return 0;
+];
+! jstr jls_107dc56793687a1d 66 117 116 116 111 110 32 53
+! jstr jls_186155137cf15ead 76 101 102 116 32 66 117 116 116 111 110
+! jstr jls_282befc6f5a16a3e 66 117 116 116 111 110 32 50
+! jstr jls_3b2cf978e453a153 66 117 116 116 111 110 32 52
+! jstr jls_417db8d6c4020a7b 68 111 119 110 32 66 117 116 116 111 110
+! jstr jls_41f8d104632cd7a6 85 112 32 66 117 116 116 111 110
+! jstr jls_48b75b7b52e95554 66 117 116 116 111 110 32 51
+! jstr jls_5fc76a0915591875 117 112 100 97 116 101 65 108 108
+! jstr jls_b3b17725be46954e 78 111 32 66 117 116 116 111 110
+! jstr jls_b73964ebb7858b8f 82 105 103 104 116 32 66 117 116 116 111 110
+! jstr jls_e5545f5bd7435abf 66 117 116 116 111 110 32 54
+! jstr jls_fd8b8ef444b6d26c 66 117 116 116 111 110 32 49
+! jcall BasicArrayListD__new_0 0
+! jcall BasicTouchInputFactory__clinit 0
+! jcall BasicTouchInputFactory__initFields 1
+! jcall BasicTouchInputFactory__init_0 1
+! jcall BasicTouchInputFactory__new_0 0
+! jcall BasicTouchInputFactory__sget_instance 0
+! jcall BasicTouchInputFactory__sset_instance 1
+! jcall BasicTouchInputFactory__uget_DOWN 1
+! jcall BasicTouchInputFactory__uget_LEFT 1
+! jcall BasicTouchInputFactory__uget_RIGHT 1
+! jcall BasicTouchInputFactory__uget_SPECIAL_BUTTON_FIVE 1
+! jcall BasicTouchInputFactory__uget_SPECIAL_BUTTON_FOUR 1
+! jcall BasicTouchInputFactory__uget_SPECIAL_BUTTON_ONE 1
+! jcall BasicTouchInputFactory__uget_SPECIAL_BUTTON_SIX 1
+! jcall BasicTouchInputFactory__uget_SPECIAL_BUTTON_THREE 1
+! jcall BasicTouchInputFactory__uget_SPECIAL_BUTTON_TWO 1
+! jcall BasicTouchInputFactory__uget_UP 1
+! jcall BasicTouchInputFactory__uget_initialized 1
+! jcall BasicTouchInputFactory__uget_list 1
+! jcall BasicTouchInputFactory__uget_logUtil 1
+! jcall BasicTouchInputFactory__uset_DOWN 2
+! jcall BasicTouchInputFactory__uset_LEFT 2
+! jcall BasicTouchInputFactory__uset_NONE 2
+! jcall BasicTouchInputFactory__uset_RIGHT 2
+! jcall BasicTouchInputFactory__uset_SPECIAL_BUTTON_FIVE 2
+! jcall BasicTouchInputFactory__uset_SPECIAL_BUTTON_FOUR 2
+! jcall BasicTouchInputFactory__uset_SPECIAL_BUTTON_ONE 2
+! jcall BasicTouchInputFactory__uset_SPECIAL_BUTTON_SIX 2
+! jcall BasicTouchInputFactory__uset_SPECIAL_BUTTON_THREE 2
+! jcall BasicTouchInputFactory__uset_SPECIAL_BUTTON_TWO 2
+! jcall BasicTouchInputFactory__uset_UP 2
+! jcall BasicTouchInputFactory__uset_initialized 2
+! jcall BasicTouchInputFactory__uset_list 2
+! jcall BasicTouchInputFactory__uset_logUtil 2
+! jcall CommonLabels__s_getInstance_0 0
+! jcall InputFactory__s_getInstance_0 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall NullUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StringMaker__new_0 0
+! jcall TouchButtonInput__new_2 2
+! jcall jgetf_MAX 1
+! jcall jgetf_NULL_OBJECT 1
+! jcall jgetf_START 1
+! jcall jm_add_1__hO 2
+! jcall jm_append_1__hS 2
+! jcall jm_appendint_1__hI 2
+! jcall jm_getList_0 1
+! jcall jm_get_1__hI 2
+! jcall jm_putF_3__hSOS 4
+! jcall jm_size_0 1
+! jcall jm_toString_0 1
+! jcall jm_updateAllList_2__hOO 3
+! jcall jm_update_1__hO 2
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

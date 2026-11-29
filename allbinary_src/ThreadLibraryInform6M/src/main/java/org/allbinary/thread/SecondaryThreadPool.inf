@@ -1,0 +1,127 @@
+! jpackage org.allbinary.thread
+! jclass SecondaryThreadPool extends ThreadPool
+Global SecondaryThreadPool__sinit = 0;
+Global SecondaryThreadPool__sv_instance = 0;
+! jfn SecondaryThreadPool__sget_instance 0
+[ SecondaryThreadPool__sget_instance;
+    SecondaryThreadPool__clinit();
+    return SecondaryThreadPool__sv_instance;
+    return 0;
+];
+! jfn SecondaryThreadPool__sset_instance 1
+[ SecondaryThreadPool__sset_instance v;
+    SecondaryThreadPool__clinit();
+    SecondaryThreadPool__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn SecondaryThreadPool__clinit 0
+[ SecondaryThreadPool__clinit;
+    if ((SecondaryThreadPool__sinit ~= 0)) {
+        return 0;
+    }
+    SecondaryThreadPool__sinit = 1;
+    ThreadPool__clinit();
+    SecondaryThreadPool__sv_instance = SecondaryThreadPool__new_3(jr_str(jr_lit(jls_0c7d6cf19426e01d)), 1, ThreadPool__sget_NORMAL_PRIORITY());
+    return 0;
+    return 0;
+];
+! jfn SecondaryThreadPool__initFields 1
+[ SecondaryThreadPool__initFields this;
+    return 0;
+    return 0;
+];
+! jfn SecondaryThreadPool__s_getInstance_0 0
+[ SecondaryThreadPool__s_getInstance_0;
+    SecondaryThreadPool__clinit();
+    return SecondaryThreadPool__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn SecondaryThreadPool__init_3 4
+[ SecondaryThreadPool__init_3 this p_poolName p_numThreads p_priority l_poolName l_numThreads l_priority;
+    l_poolName = p_poolName;
+    l_numThreads = p_numThreads;
+    l_priority = p_priority;
+    ThreadPool__init_3(this, l_poolName, l_numThreads, l_priority);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    SecondaryThreadPool__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn SecondaryThreadPool__new_3 3
+[ SecondaryThreadPool__new_3 p_poolName p_numThreads p_priority this;
+    SecondaryThreadPool__clinit();
+    this = jnew(jcid_SecondaryThreadPool, jsize_SecondaryThreadPool);
+    SecondaryThreadPool__init_3(this, p_poolName, p_numThreads, p_priority);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn SecondaryThreadPool__m_runTask_1__pO 2
+[ SecondaryThreadPool__m_runTask_1__pO this p_task l_task;
+    l_task = p_task;
+    jm_putF_3__hSOS(SecondaryThreadPool__uget_logUtil(this), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(StringMaker__new_0(), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_task)), System__s_currentTimeMillis_0())), this, jgetf_ADD_TASK(SecondaryThreadPool__uget_threadPoolStrings(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ThreadPool__m_runTask_1__hO(this, l_task);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn SecondaryThreadPool__m_startTask_1__pO 2
+[ SecondaryThreadPool__m_startTask_1__pO this p_task l_task;
+    l_task = p_task;
+    jm_putF_3__hSOS(SecondaryThreadPool__uget_logUtil(this), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_TASK(SecondaryThreadPool__uget_threadPoolStrings(this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_task)), System__s_currentTimeMillis_0())), this, jgetf_RUN(SecondaryThreadPool__uget_commonStrings(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn SecondaryThreadPool__m_completedTask_1__pO 2
+[ SecondaryThreadPool__m_completedTask_1__pO this p_task l_task;
+    l_task = p_task;
+    jm_putF_3__hSOS(SecondaryThreadPool__uget_logUtil(this), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_COMPLETE_TASK(SecondaryThreadPool__uget_threadPoolStrings(this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_task)), System__s_currentTimeMillis_0())), this, jgetf_RUN(SecondaryThreadPool__uget_commonStrings(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_0c7d6cf19426e01d 83 101 99 111 110 100 97 114 121
+! jcall SecondaryThreadPool__clinit 0
+! jcall SecondaryThreadPool__initFields 1
+! jcall SecondaryThreadPool__init_3 4
+! jcall SecondaryThreadPool__new_3 3
+! jcall SecondaryThreadPool__sget_instance 0
+! jcall SecondaryThreadPool__uget_commonStrings 1
+! jcall SecondaryThreadPool__uget_logUtil 1
+! jcall SecondaryThreadPool__uget_threadPoolStrings 1
+! jcall StringMaker__new_0 0
+! jcall StringUtil__s_getInstance_0 0
+! jcall System__s_currentTimeMillis_0 0
+! jcall ThreadPool__clinit 0
+! jcall ThreadPool__init_3 4
+! jcall ThreadPool__m_runTask_1__hO 2
+! jcall ThreadPool__sget_NORMAL_PRIORITY 0
+! jcall jgetf_ADD_TASK 1
+! jcall jgetf_COMPLETE_TASK 1
+! jcall jgetf_RUN 1
+! jcall jgetf_START_TASK 1
+! jcall jm_append_1__hS 2
+! jcall jm_appendlong_1__hL 2
+! jcall jm_putF_3__hSOS 4
+! jcall jm_toString_0 1
+! jcall jm_toString_1__hO 2
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

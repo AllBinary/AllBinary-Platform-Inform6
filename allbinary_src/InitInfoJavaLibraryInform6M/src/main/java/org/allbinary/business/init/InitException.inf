@@ -1,0 +1,70 @@
+! jpackage org.allbinary.business.init
+! jclass InitException extends Exception
+Global InitException__sinit = 0;
+! jfn InitException__clinit 0
+[ InitException__clinit;
+    if ((InitException__sinit ~= 0)) {
+        return 0;
+    }
+    InitException__sinit = 1;
+    Exception__clinit();
+    return 0;
+    return 0;
+];
+! jfn InitException__initFields 1
+[ InitException__initFields this;
+    return 0;
+    return 0;
+];
+! jfn InitException__init_0 1
+[ InitException__init_0 this;
+    Exception__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InitException__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn InitException__new_0 0
+[ InitException__new_0 this;
+    InitException__clinit();
+    this = jnew(jcid_InitException, jsize_InitException);
+    InitException__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn InitException__init_1 2
+[ InitException__init_1 this p_msg l_msg;
+    l_msg = p_msg;
+    Exception__init_1(this, l_msg);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InitException__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn InitException__new_1 1
+[ InitException__new_1 p_msg this;
+    InitException__clinit();
+    this = jnew(jcid_InitException, jsize_InitException);
+    InitException__init_1(this, p_msg);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall Exception__clinit 0
+! jcall Exception__init_0 1
+! jcall Exception__init_1 2
+! jcall InitException__clinit 0
+! jcall InitException__initFields 1
+! jcall InitException__init_0 1
+! jcall InitException__init_1 2
+! jcall jnew 2
+

@@ -1,0 +1,83 @@
+! jpackage org.allbinary.graphics.opengles
+! jclass ColorAttributePointerOpenGLProcessor extends ObjectThreedOpenGLProcessor
+Global ColorAttributePointerOpenGLProcessor__sinit = 0;
+Global ColorAttributePointerOpenGLProcessor__sv_instance = 0;
+! jfn ColorAttributePointerOpenGLProcessor__sget_instance 0
+[ ColorAttributePointerOpenGLProcessor__sget_instance;
+    ColorAttributePointerOpenGLProcessor__clinit();
+    return ColorAttributePointerOpenGLProcessor__sv_instance;
+    return 0;
+];
+! jfn ColorAttributePointerOpenGLProcessor__sset_instance 1
+[ ColorAttributePointerOpenGLProcessor__sset_instance v;
+    ColorAttributePointerOpenGLProcessor__clinit();
+    ColorAttributePointerOpenGLProcessor__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn ColorAttributePointerOpenGLProcessor__clinit 0
+[ ColorAttributePointerOpenGLProcessor__clinit;
+    if ((ColorAttributePointerOpenGLProcessor__sinit ~= 0)) {
+        return 0;
+    }
+    ColorAttributePointerOpenGLProcessor__sinit = 1;
+    ObjectThreedOpenGLProcessor__clinit();
+    ColorAttributePointerOpenGLProcessor__sv_instance = ColorAttributePointerOpenGLProcessor__new_0();
+    return 0;
+    return 0;
+];
+! jfn ColorAttributePointerOpenGLProcessor__initFields 1
+[ ColorAttributePointerOpenGLProcessor__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ColorAttributePointerOpenGLProcessor__s_getInstance_0 0
+[ ColorAttributePointerOpenGLProcessor__s_getInstance_0;
+    ColorAttributePointerOpenGLProcessor__clinit();
+    return ColorAttributePointerOpenGLProcessor__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn ColorAttributePointerOpenGLProcessor__init_0 1
+[ ColorAttributePointerOpenGLProcessor__init_0 this;
+    ObjectThreedOpenGLProcessor__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ColorAttributePointerOpenGLProcessor__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn ColorAttributePointerOpenGLProcessor__new_0 0
+[ ColorAttributePointerOpenGLProcessor__new_0 this;
+    ColorAttributePointerOpenGLProcessor__clinit();
+    this = jnew(jcid_ColorAttributePointerOpenGLProcessor, jsize_ColorAttributePointerOpenGLProcessor);
+    ColorAttributePointerOpenGLProcessor__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ColorAttributePointerOpenGLProcessor__m_process_2__pOO 3
+[ ColorAttributePointerOpenGLProcessor__m_process_2__pOO this p_gl p_anyType l_gl l_anyType;
+    l_gl = p_gl;
+    l_anyType = p_anyType;
+    jthrow(RuntimeException__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall ColorAttributePointerOpenGLProcessor__clinit 0
+! jcall ColorAttributePointerOpenGLProcessor__initFields 1
+! jcall ColorAttributePointerOpenGLProcessor__init_0 1
+! jcall ColorAttributePointerOpenGLProcessor__new_0 0
+! jcall ColorAttributePointerOpenGLProcessor__sget_instance 0
+! jcall ObjectThreedOpenGLProcessor__clinit 0
+! jcall ObjectThreedOpenGLProcessor__init_0 1
+! jcall RuntimeException__new_0 0
+! jcall jnew 2
+! jcall jthrow 1
+

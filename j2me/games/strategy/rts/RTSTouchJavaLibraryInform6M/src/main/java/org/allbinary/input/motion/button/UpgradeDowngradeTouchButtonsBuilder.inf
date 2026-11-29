@@ -1,0 +1,143 @@
+! jpackage org.allbinary.input.motion.button
+! jclass UpgradeDowngradeTouchButtonsBuilder extends BaseTouchInput
+! jfield UpgradeDowngradeTouchButtonsBuilder logUtil
+Global UpgradeDowngradeTouchButtonsBuilder__sinit = 0;
+! jfn UpgradeDowngradeTouchButtonsBuilder__clinit 0
+[ UpgradeDowngradeTouchButtonsBuilder__clinit;
+    if ((UpgradeDowngradeTouchButtonsBuilder__sinit ~= 0)) {
+        return 0;
+    }
+    UpgradeDowngradeTouchButtonsBuilder__sinit = 1;
+    BaseTouchInput__clinit();
+    return 0;
+    return 0;
+];
+! jfn UpgradeDowngradeTouchButtonsBuilder__initFields 1
+[ UpgradeDowngradeTouchButtonsBuilder__initFields this;
+    UpgradeDowngradeTouchButtonsBuilder__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn UpgradeDowngradeTouchButtonsBuilder__init_0 1
+[ UpgradeDowngradeTouchButtonsBuilder__init_0 this;
+    BaseTouchInput__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return UpgradeDowngradeTouchButtonsBuilder__initFields(this);
+    return 0;
+];
+! jfn UpgradeDowngradeTouchButtonsBuilder__new_0 0
+[ UpgradeDowngradeTouchButtonsBuilder__new_0 this;
+    UpgradeDowngradeTouchButtonsBuilder__clinit();
+    this = jnew(jcid_UpgradeDowngradeTouchButtonsBuilder, jsize_UpgradeDowngradeTouchButtonsBuilder);
+    UpgradeDowngradeTouchButtonsBuilder__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn UpgradeDowngradeTouchButtonsBuilder__m_getList_0 1
+[ UpgradeDowngradeTouchButtonsBuilder__m_getList_0 this l_list l_touchButtonLocationHelper l_cellPositionFactory l_basicTouchButtonCellPositionFactory l_commonButtons l_UP l_DOWN l_e;
+    while (1) {
+        jm_putF_3__hSOS(UpgradeDowngradeTouchButtonsBuilder__uget_logUtil(this), jgetf_START(UpgradeDowngradeTouchButtonsBuilder__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(UpgradeDowngradeTouchButtonsBuilder__uget_commonStrings(this)));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_list = BasicArrayListD__new_0();
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_touchButtonLocationHelper = TouchButtonLocationHelper__new_0();
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_cellPositionFactory = CellPositionFactory__s_getInstance_0();
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_basicTouchButtonCellPositionFactory = BasicTouchButtonCellPositionFactory__new_0();
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if (((jgetf_SECOND_FROM_TOP_LEFT(l_basicTouchButtonCellPositionFactory) ~= jgetf_NONE(l_cellPositionFactory)) && (jgetf_SECOND_FROM_TOP_RIGHT(l_basicTouchButtonCellPositionFactory) ~= jgetf_NONE(l_cellPositionFactory)))) {
+            l_commonButtons = CommonButtons__s_getInstance_0();
+            if ((jexc ~= 0)) {
+                break;
+            }
+            l_UP = TouchButton__s_createButton_6__hUUUUII(jgetf_SPECIAL_BUTTON_TWO(BasicTouchInputFactory__s_getInstance_0()), TouchButtonUpgradeResource__s_getInstance_0(), jgetf_NORMAL_BUTTON(l_commonButtons), jgetf_SECOND_FROM_TOP_LEFT(l_basicTouchButtonCellPositionFactory), jm_getColumnsRemainderHalf_0(l_touchButtonLocationHelper), jm_getRowsRemainderHalf_0(l_touchButtonLocationHelper));
+            if ((jexc ~= 0)) {
+                break;
+            }
+            l_DOWN = TouchButton__s_createButton_6__hUUUUII(jgetf_SPECIAL_BUTTON_ONE(BasicTouchInputFactory__s_getInstance_0()), TouchButtonDowngradeResource__s_getInstance_0(), jgetf_NORMAL_BUTTON(l_commonButtons), jgetf_SECOND_FROM_TOP_RIGHT(l_basicTouchButtonCellPositionFactory), jm_getColumnsRemainderHalf_0(l_touchButtonLocationHelper), jm_getRowsRemainderHalf_0(l_touchButtonLocationHelper));
+            if ((jexc ~= 0)) {
+                break;
+            }
+            jm_add_1__hO(l_list, l_UP);
+            if ((jexc ~= 0)) {
+                break;
+            }
+            jm_add_1__hO(l_list, l_DOWN);
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        return l_list;
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(UpgradeDowngradeTouchButtonsBuilder__uget_logUtil(this), jgetf_EXCEPTION(UpgradeDowngradeTouchButtonsBuilder__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(UpgradeDowngradeTouchButtonsBuilder__uget_commonStrings(this)), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        return jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0());
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall BaseTouchInput__clinit 0
+! jcall BaseTouchInput__init_0 1
+! jcall BasicArrayListD__new_0 0
+! jcall BasicArrayListUtil__s_getInstance_0 0
+! jcall BasicTouchButtonCellPositionFactory__new_0 0
+! jcall BasicTouchInputFactory__s_getInstance_0 0
+! jcall CellPositionFactory__s_getInstance_0 0
+! jcall CommonButtons__s_getInstance_0 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall TouchButtonDowngradeResource__s_getInstance_0 0
+! jcall TouchButtonLocationHelper__new_0 0
+! jcall TouchButtonUpgradeResource__s_getInstance_0 0
+! jcall TouchButton__s_createButton_6__hUUUUII 6
+! jcall UpgradeDowngradeTouchButtonsBuilder__clinit 0
+! jcall UpgradeDowngradeTouchButtonsBuilder__initFields 1
+! jcall UpgradeDowngradeTouchButtonsBuilder__init_0 1
+! jcall UpgradeDowngradeTouchButtonsBuilder__uget_commonStrings 1
+! jcall UpgradeDowngradeTouchButtonsBuilder__uget_logUtil 1
+! jcall UpgradeDowngradeTouchButtonsBuilder__uset_logUtil 2
+! jcall jgetf_CONSTRUCTOR 1
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_NONE 1
+! jcall jgetf_NORMAL_BUTTON 1
+! jcall jgetf_SECOND_FROM_TOP_LEFT 1
+! jcall jgetf_SECOND_FROM_TOP_RIGHT 1
+! jcall jgetf_SPECIAL_BUTTON_ONE 1
+! jcall jgetf_SPECIAL_BUTTON_TWO 1
+! jcall jgetf_START 1
+! jcall jm_add_1__hO 2
+! jcall jm_getColumnsRemainderHalf_0 1
+! jcall jm_getImmutableInstance_0 1
+! jcall jm_getRowsRemainderHalf_0 1
+! jcall jm_putF_3__hSOS 4
+! jcall jm_put_4__hSOSU 5
+! jcall jnew 2
+! jcall jr_catch 1
+

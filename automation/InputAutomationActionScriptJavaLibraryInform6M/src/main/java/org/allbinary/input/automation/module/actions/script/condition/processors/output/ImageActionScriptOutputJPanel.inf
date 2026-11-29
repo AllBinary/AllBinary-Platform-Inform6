@@ -1,0 +1,697 @@
+! jpackage org.allbinary.input.automation.module.actions.script.condition.processors.output
+! jclass ImageActionScriptOutputJPanel extends JPanel
+! jfield ImageActionScriptOutputJPanel logUtil commonStrings capturedImageActionScriptOutputInterface capturedImageActionJButton capturedImageActionJDialog displayJCheckBox itemTypesJList jLabel1 jScrollPane1 okJButton saveJCheckBox titleJLabel
+Global ImageActionScriptOutputJPanel__sinit = 0;
+! jfn ImageActionScriptOutputJPanel__clinit 0
+[ ImageActionScriptOutputJPanel__clinit;
+    if ((ImageActionScriptOutputJPanel__sinit ~= 0)) {
+        return 0;
+    }
+    ImageActionScriptOutputJPanel__sinit = 1;
+    JPanel__clinit();
+    return 0;
+    return 0;
+];
+! jfn ImageActionScriptOutputJPanel__initFields 1
+[ ImageActionScriptOutputJPanel__initFields this;
+    ImageActionScriptOutputJPanel__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ImageActionScriptOutputJPanel__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ImageActionScriptOutputJPanel__init_1 2
+[ ImageActionScriptOutputJPanel__init_1 this p_capturedImageActionScriptOutputInterface l_capturedImageActionScriptOutputInterface;
+    l_capturedImageActionScriptOutputInterface = p_capturedImageActionScriptOutputInterface;
+    JPanel__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ImageActionScriptOutputJPanel__initFields(this);
+    jm_putF_3__hSOS(ImageActionScriptOutputJPanel__uget_logUtil(this), jgetf_START(ImageActionScriptOutputJPanel__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(ImageActionScriptOutputJPanel__uget_commonStrings(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_initComponents_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ImageActionScriptOutputJPanel__uset_capturedImageActionScriptOutputInterface(this, l_capturedImageActionScriptOutputInterface);
+    jm_set_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ImageActionScriptOutputJPanel__new_1 1
+[ ImageActionScriptOutputJPanel__new_1 p_capturedImageActionScriptOutputInterface this;
+    ImageActionScriptOutputJPanel__clinit();
+    this = jnew(jcid_ImageActionScriptOutputJPanel, jsize_ImageActionScriptOutputJPanel);
+    ImageActionScriptOutputJPanel__init_1(this, p_capturedImageActionScriptOutputInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ImageActionScriptOutputJPanel__m_set_0 1
+[ ImageActionScriptOutputJPanel__m_set_0 this l_imageTypes l_vector l_selectedArray l_size l_index jfirst_N69214 l_imageType;
+    jm_setImageTypeJlistModel_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_imageTypes = jm_getImageTypes_0(ImageActionScriptOutputJPanel__uget_capturedImageActionScriptOutputInterface(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_vector = jm_getVector_0(l_imageTypes);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_selectedArray = jr_newArray(jm_size_0(l_vector));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_size = jm_size_0(l_vector);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_index = 0;
+    jfirst_N69214 = 1;
+    while (1) {
+        if ((~~ jfirst_N69214)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N69214 = 0;
+        if ((~~ (l_index < l_size))) {
+            break;
+        }
+        l_imageType = jm_get_1__hI(l_vector, l_index);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jr_aset(l_selectedArray, (l_index++), jm_getIndex_0(l_imageType));
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setSelectedIndices_1__hA(ImageActionScriptOutputJPanel__uget_itemTypesJList(this), l_selectedArray);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if (jm_isSaved_0(ImageActionScriptOutputJPanel__uget_capturedImageActionScriptOutputInterface(this))) {
+        jm_setSelected_1__hZ(ImageActionScriptOutputJPanel__uget_saveJCheckBox(this), 1);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if (jm_isSaved_0(ImageActionScriptOutputJPanel__uget_capturedImageActionScriptOutputInterface(this))) {
+        jm_setSelected_1__hZ(ImageActionScriptOutputJPanel__uget_displayJCheckBox(this), 1);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    jm_log_0(ImageActionScriptOutputJPanel__uget_capturedImageActionScriptOutputInterface(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ImageActionScriptOutputJPanel__m_update_0 1
+[ ImageActionScriptOutputJPanel__m_update_0 this l_anyType l_imageTypes;
+    l_anyType = jm_getSelectedValues_0(ImageActionScriptOutputJPanel__uget_itemTypesJList(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_imageTypes = ImageTypes__s_valueOf_1__hA(l_anyType);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setImageTypes_1__hO(ImageActionScriptOutputJPanel__uget_capturedImageActionScriptOutputInterface(this), l_imageTypes);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if (jm_isSelected_0(ImageActionScriptOutputJPanel__uget_saveJCheckBox(this))) {
+        jm_setSaved_1__hZ(ImageActionScriptOutputJPanel__uget_capturedImageActionScriptOutputInterface(this), 1);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    else {
+        jm_setSaved_1__hZ(ImageActionScriptOutputJPanel__uget_capturedImageActionScriptOutputInterface(this), 0);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if (jm_isSelected_0(ImageActionScriptOutputJPanel__uget_displayJCheckBox(this))) {
+        jm_setDisplay_1__hZ(ImageActionScriptOutputJPanel__uget_capturedImageActionScriptOutputInterface(this), 1);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    else {
+        jm_setDisplay_1__hZ(ImageActionScriptOutputJPanel__uget_capturedImageActionScriptOutputInterface(this), 0);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    jm_log_0(ImageActionScriptOutputJPanel__uget_capturedImageActionScriptOutputInterface(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ImageActionScriptOutputJPanel__m_setImageTypeJlistModel_0 1
+[ ImageActionScriptOutputJPanel__m_setImageTypeJlistModel_0 this l_defaultListModel l_vector l_size l_index jfirst_N70115 l_imageType;
+    l_defaultListModel = DefaultListModel__new_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_vector = InputImageType__s_getAllAsVector_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_size = jm_size_0(l_vector);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_index = 0;
+    jfirst_N70115 = 1;
+    while (1) {
+        if ((~~ jfirst_N70115)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N70115 = 0;
+        if ((~~ (l_index < l_size))) {
+            break;
+        }
+        l_imageType = jm_get_1__hI(l_vector, l_index);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_addElement_1__hS(l_defaultListModel, jm_getName_0(l_imageType));
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setModel_1__hO(ImageActionScriptOutputJPanel__uget_itemTypesJList(this), l_defaultListModel);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ImageActionScriptOutputJPanel__m_getCapturedImageActionJDialog_0 1
+[ ImageActionScriptOutputJPanel__m_getCapturedImageActionJDialog_0 this;
+    return ImageActionScriptOutputJPanel__uget_capturedImageActionJDialog(this);
+    return 0;
+    return 0;
+];
+! jfn ImageActionScriptOutputJPanel__m_setCapturedImageActionJDialog_1__pO 2
+[ ImageActionScriptOutputJPanel__m_setCapturedImageActionJDialog_1__pO this p_capturedImageActionJDialog l_capturedImageActionJDialog;
+    l_capturedImageActionJDialog = p_capturedImageActionJDialog;
+    ImageActionScriptOutputJPanel__uset_capturedImageActionJDialog(this, l_capturedImageActionJDialog);
+    return 0;
+    return 0;
+];
+! jfn ImageActionScriptOutputJPanel__m_initComponents_0 1
+[ ImageActionScriptOutputJPanel__m_initComponents_0 this l_capturedImageActionJDialogLayout l_layout;
+    ImageActionScriptOutputJPanel__uset_capturedImageActionJDialog(this, JDialog__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ImageActionScriptOutputJPanel__uset_titleJLabel(this, JLabel__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ImageActionScriptOutputJPanel__uset_okJButton(this, JButton__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ImageActionScriptOutputJPanel__uset_saveJCheckBox(this, JCheckBox__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ImageActionScriptOutputJPanel__uset_displayJCheckBox(this, JCheckBox__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ImageActionScriptOutputJPanel__uset_jScrollPane1(this, JScrollPane__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ImageActionScriptOutputJPanel__uset_itemTypesJList(this, JList__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ImageActionScriptOutputJPanel__uset_capturedImageActionJButton(this, JButton__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ImageActionScriptOutputJPanel__uset_jLabel1(this, JLabel__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setMinimumSize_1__hO(ImageActionScriptOutputJPanel__uget_capturedImageActionJDialog(this), Dimension__new_2(250, 250));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setText_1__hS(ImageActionScriptOutputJPanel__uget_titleJLabel(this), jr_str(jr_lit(jls_c2e94bdf3f3d2708)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setText_1__hS(ImageActionScriptOutputJPanel__uget_okJButton(this), jr_str(jr_lit(jls_e0aa021e21dddbd6)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_addActionListener_1__hO(ImageActionScriptOutputJPanel__uget_okJButton(this), ImageActionScriptOutputJPanel_1__new_1(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setText_1__hS(ImageActionScriptOutputJPanel__uget_saveJCheckBox(this), jr_str(jr_lit(jls_01e1464a8f77e1d8)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setBorder_1__hU(ImageActionScriptOutputJPanel__uget_saveJCheckBox(this), BorderFactory__s_createEmptyBorder_4__hIIII(0, 0, 0, 0));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setMargin_1__hO(ImageActionScriptOutputJPanel__uget_saveJCheckBox(this), Insets__new_4(0, 0, 0, 0));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setText_1__hS(ImageActionScriptOutputJPanel__uget_displayJCheckBox(this), jr_str(jr_lit(jls_b9987a246a537f4f)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setBorder_1__hU(ImageActionScriptOutputJPanel__uget_displayJCheckBox(this), BorderFactory__s_createEmptyBorder_4__hIIII(0, 0, 0, 0));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setMargin_1__hO(ImageActionScriptOutputJPanel__uget_displayJCheckBox(this), Insets__new_4(0, 0, 0, 0));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_addActionListener_1__hO(ImageActionScriptOutputJPanel__uget_displayJCheckBox(this), ImageActionScriptOutputJPanel_2__new_1(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setModel_1__hO(ImageActionScriptOutputJPanel__uget_itemTypesJList(this), ImageActionScriptOutputJPanel_3__new_1(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setViewportView_1__hO(ImageActionScriptOutputJPanel__uget_jScrollPane1(this), ImageActionScriptOutputJPanel__uget_itemTypesJList(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_capturedImageActionJDialogLayout = GroupLayout__new_1(jm_getContentPane_0(ImageActionScriptOutputJPanel__uget_capturedImageActionJDialog(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setLayout_1__hO(jm_getContentPane_0(ImageActionScriptOutputJPanel__uget_capturedImageActionJDialog(this)), l_capturedImageActionJDialogLayout);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setHorizontalGroup_1__hU(l_capturedImageActionJDialogLayout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_capturedImageActionJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_0(jm_addGroup_1__hU(jm_createSequentialGroup_0(l_capturedImageActionJDialogLayout), jm_addGroup_1__hU(jm_addGroup_1__hU(jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_capturedImageActionJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_1__hO(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_capturedImageActionJDialogLayout), 61, 61, 61), ImageActionScriptOutputJPanel__uget_titleJLabel(this))), jm_addGroup_1__hU(jm_addContainerGap_0(jm_createSequentialGroup_0(l_capturedImageActionJDialogLayout)), jm_addGroup_1__hU(jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_capturedImageActionJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_2__hOU(jm_addComponent_1__hO(jm_createParallelGroup_1__hU(l_capturedImageActionJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), ImageActionScriptOutputJPanel__uget_displayJCheckBox(this)), ImageActionScriptOutputJPanel__uget_saveJCheckBox(this), jgetf_TRAILING(GroupLayout__sget_Alignment()))), jm_addComponent_1__hO(jm_addGap_3__hIII(jm_createSequentialGroup_0(l_capturedImageActionJDialogLayout), 84, 84, 84), ImageActionScriptOutputJPanel__uget_okJButton(this))))), jm_addComponent_4__hOUII(jm_addContainerGap_0(jm_createSequentialGroup_0(l_capturedImageActionJDialogLayout)), ImageActionScriptOutputJPanel__uget_jScrollPane1(this), GroupLayout__sget_DEFAULT_SIZE(), 216, Short__sget_MAX_VALUE()))))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setVerticalGroup_1__hU(l_capturedImageActionJDialogLayout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_capturedImageActionJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_0(jm_addComponent_1__hO(jm_addGap_3__hIII(jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addComponent_4__hOUII(jm_addGap_3__hIII(jm_addComponent_1__hO(jm_createSequentialGroup_0(l_capturedImageActionJDialogLayout), ImageActionScriptOutputJPanel__uget_titleJLabel(this)), 5, 5, 5), ImageActionScriptOutputJPanel__uget_jScrollPane1(this), GroupLayout__sget_DEFAULT_SIZE(), 105, Short__sget_MAX_VALUE()), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ImageActionScriptOutputJPanel__uget_saveJCheckBox(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), ImageActionScriptOutputJPanel__uget_displayJCheckBox(this)), 9, 9, 9), ImageActionScriptOutputJPanel__uget_okJButton(this)))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ImageActionScriptOutputJPanel__u_setMinimumSize_1__hO(this, Dimension__new_2(100, 0));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setText_1__hS(ImageActionScriptOutputJPanel__uget_capturedImageActionJButton(this), jr_str(jr_lit(jls_7dce122004969d56)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_addActionListener_1__hO(ImageActionScriptOutputJPanel__uget_capturedImageActionJButton(this), ImageActionScriptOutputJPanel_4__new_1(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setText_1__hS(ImageActionScriptOutputJPanel__uget_jLabel1(this), jr_str(jr_lit(jls_5f2157751b9ded06)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_layout = GroupLayout__new_1(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setLayout_1__hO(this, l_layout);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setHorizontalGroup_1__hU(l_layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_1__hO(jm_addPreferredGap_3__hUUI(jm_addComponent_1__hO(jm_createSequentialGroup_0(l_layout), ImageActionScriptOutputJPanel__uget_jLabel1(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement()), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE()), ImageActionScriptOutputJPanel__uget_capturedImageActionJButton(this))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setVerticalGroup_1__hU(l_layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_1__hO(jm_addComponent_1__hO(jm_createParallelGroup_1__hU(l_layout, jgetf_BASELINE(GroupLayout__sget_Alignment())), ImageActionScriptOutputJPanel__uget_jLabel1(this)), ImageActionScriptOutputJPanel__uget_capturedImageActionJButton(this))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ImageActionScriptOutputJPanel__m_displayJCheckBoxActionPerformed_1__pO 2
+[ ImageActionScriptOutputJPanel__m_displayJCheckBoxActionPerformed_1__pO this p_evt l_evt;
+    l_evt = p_evt;
+    return 0;
+    return 0;
+];
+! jfn ImageActionScriptOutputJPanel__m_okJButtonActionPerformed_1__pO 2
+[ ImageActionScriptOutputJPanel__m_okJButtonActionPerformed_1__pO this p_evt l_evt;
+    l_evt = p_evt;
+    jm_update_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setVisible_1__hZ(jm_getCapturedImageActionJDialog_0(this), 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ImageActionScriptOutputJPanel__m_capturedImageActionJButtonActionPerformed_1__pO 2
+[ ImageActionScriptOutputJPanel__m_capturedImageActionJButtonActionPerformed_1__pO this p_evt l_evt;
+    l_evt = p_evt;
+    jm_setVisible_1__hZ(jm_getCapturedImageActionJDialog_0(this), 1);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jclass ImageActionScriptOutputJPanel_1 extends ActionListener
+! jfield ImageActionScriptOutputJPanel_1 jouter
+! jouter ImageActionScriptOutputJPanel_1 ImageActionScriptOutputJPanel
+! jfn ImageActionScriptOutputJPanel_1__clinit 0
+[ ImageActionScriptOutputJPanel_1__clinit;
+    return 0;
+    return 0;
+];
+! jfn ImageActionScriptOutputJPanel_1__initFields 1
+[ ImageActionScriptOutputJPanel_1__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ImageActionScriptOutputJPanel_1__new_1 1
+[ ImageActionScriptOutputJPanel_1__new_1 p_jouter this;
+    this = jnew(jcid_ImageActionScriptOutputJPanel_1, jsize_ImageActionScriptOutputJPanel_1);
+    ImageActionScriptOutputJPanel_1__uset_jouter(this, p_jouter);
+    ActionListener__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ImageActionScriptOutputJPanel_1__initFields(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ImageActionScriptOutputJPanel_1__m_actionPerformed_1__pO 2
+[ ImageActionScriptOutputJPanel_1__m_actionPerformed_1__pO this p_evt l_evt;
+    l_evt = p_evt;
+    ImageActionScriptOutputJPanel_1__u_okJButtonActionPerformed_1__hU(this, l_evt);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jclass ImageActionScriptOutputJPanel_2 extends ActionListener
+! jfield ImageActionScriptOutputJPanel_2 jouter
+! jouter ImageActionScriptOutputJPanel_2 ImageActionScriptOutputJPanel
+! jfn ImageActionScriptOutputJPanel_2__clinit 0
+[ ImageActionScriptOutputJPanel_2__clinit;
+    return 0;
+    return 0;
+];
+! jfn ImageActionScriptOutputJPanel_2__initFields 1
+[ ImageActionScriptOutputJPanel_2__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ImageActionScriptOutputJPanel_2__new_1 1
+[ ImageActionScriptOutputJPanel_2__new_1 p_jouter this;
+    this = jnew(jcid_ImageActionScriptOutputJPanel_2, jsize_ImageActionScriptOutputJPanel_2);
+    ImageActionScriptOutputJPanel_2__uset_jouter(this, p_jouter);
+    ActionListener__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ImageActionScriptOutputJPanel_2__initFields(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ImageActionScriptOutputJPanel_2__m_actionPerformed_1__pO 2
+[ ImageActionScriptOutputJPanel_2__m_actionPerformed_1__pO this p_evt l_evt;
+    l_evt = p_evt;
+    ImageActionScriptOutputJPanel_2__u_displayJCheckBoxActionPerformed_1__hU(this, l_evt);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jclass ImageActionScriptOutputJPanel_3 extends AbstractListModel
+! jfield ImageActionScriptOutputJPanel_3 jouter strings
+! jouter ImageActionScriptOutputJPanel_3 ImageActionScriptOutputJPanel
+! jfn ImageActionScriptOutputJPanel_3__clinit 0
+[ ImageActionScriptOutputJPanel_3__clinit;
+    return 0;
+    return 0;
+];
+! jfn ImageActionScriptOutputJPanel_3__initFields 1
+[ ImageActionScriptOutputJPanel_3__initFields this;
+    ImageActionScriptOutputJPanel_3__uset_strings(this, jr_ai5(jr_newArray(5), 0, jr_str(jr_lit(jls_f59e6f3afd2a3b47)), jr_str(jr_lit(jls_9eda28f01813fcf6)), jr_str(jr_lit(jls_db485602173cbb30)), jr_str(jr_lit(jls_7b900cd4899cc8d2)), jr_str(jr_lit(jls_75fa2337c55b341f))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ImageActionScriptOutputJPanel_3__new_1 1
+[ ImageActionScriptOutputJPanel_3__new_1 p_jouter this;
+    this = jnew(jcid_ImageActionScriptOutputJPanel_3, jsize_ImageActionScriptOutputJPanel_3);
+    ImageActionScriptOutputJPanel_3__uset_jouter(this, p_jouter);
+    AbstractListModel__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ImageActionScriptOutputJPanel_3__initFields(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ImageActionScriptOutputJPanel_3__m_getSize_0 1
+[ ImageActionScriptOutputJPanel_3__m_getSize_0 this;
+    return jr_alen(l_strings);
+    return 0;
+    return 0;
+];
+! jfn ImageActionScriptOutputJPanel_3__m_getElementAt_1__pI 2
+[ ImageActionScriptOutputJPanel_3__m_getElementAt_1__pI this p_i l_i;
+    l_i = p_i;
+    return jr_aget(l_strings, l_i);
+    return 0;
+    return 0;
+];
+! jclass ImageActionScriptOutputJPanel_4 extends ActionListener
+! jfield ImageActionScriptOutputJPanel_4 jouter
+! jouter ImageActionScriptOutputJPanel_4 ImageActionScriptOutputJPanel
+! jfn ImageActionScriptOutputJPanel_4__clinit 0
+[ ImageActionScriptOutputJPanel_4__clinit;
+    return 0;
+    return 0;
+];
+! jfn ImageActionScriptOutputJPanel_4__initFields 1
+[ ImageActionScriptOutputJPanel_4__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ImageActionScriptOutputJPanel_4__new_1 1
+[ ImageActionScriptOutputJPanel_4__new_1 p_jouter this;
+    this = jnew(jcid_ImageActionScriptOutputJPanel_4, jsize_ImageActionScriptOutputJPanel_4);
+    ImageActionScriptOutputJPanel_4__uset_jouter(this, p_jouter);
+    ActionListener__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ImageActionScriptOutputJPanel_4__initFields(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ImageActionScriptOutputJPanel_4__m_actionPerformed_1__pO 2
+[ ImageActionScriptOutputJPanel_4__m_actionPerformed_1__pO this p_evt l_evt;
+    l_evt = p_evt;
+    ImageActionScriptOutputJPanel_4__u_capturedImageActionJButtonActionPerformed_1__hU(this, l_evt);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_01e1464a8f77e1d8 83 97 118 101 32 84 111 32 70 105 108 101
+! jstr jls_5f2157751b9ded06 67 97 112 116 117 114 101 32 73 109 97 103 101 58
+! jstr jls_75fa2337c55b341f 73 116 101 109 32 53
+! jstr jls_7b900cd4899cc8d2 73 116 101 109 32 52
+! jstr jls_7dce122004969d56 69 100 105 116
+! jstr jls_9eda28f01813fcf6 73 116 101 109 32 50
+! jstr jls_b9987a246a537f4f 68 105 115 112 108 97 121
+! jstr jls_c2e94bdf3f3d2708 73 109 97 103 101 32 79 117 116 112 117 116 32 79 112 116 105 111 110 115
+! jstr jls_db485602173cbb30 73 116 101 109 32 51
+! jstr jls_e0aa021e21dddbd6 79 75
+! jstr jls_f59e6f3afd2a3b47 73 116 101 109 32 49
+! jcall AbstractListModel__init_0 1
+! jcall ActionListener__init_0 1
+! jcall BorderFactory__s_createEmptyBorder_4__hIIII 4
+! jcall CommonStrings__s_getInstance_0 0
+! jcall DefaultListModel__new_0 0
+! jcall Dimension__new_2 2
+! jcall GroupLayout__new_1 1
+! jcall GroupLayout__sget_Alignment 0
+! jcall GroupLayout__sget_DEFAULT_SIZE 0
+! jcall ImageActionScriptOutputJPanel_1__initFields 1
+! jcall ImageActionScriptOutputJPanel_1__new_1 1
+! jcall ImageActionScriptOutputJPanel_1__u_okJButtonActionPerformed_1__hU 2
+! jcall ImageActionScriptOutputJPanel_1__uset_jouter 2
+! jcall ImageActionScriptOutputJPanel_2__initFields 1
+! jcall ImageActionScriptOutputJPanel_2__new_1 1
+! jcall ImageActionScriptOutputJPanel_2__u_displayJCheckBoxActionPerformed_1__hU 2
+! jcall ImageActionScriptOutputJPanel_2__uset_jouter 2
+! jcall ImageActionScriptOutputJPanel_3__initFields 1
+! jcall ImageActionScriptOutputJPanel_3__new_1 1
+! jcall ImageActionScriptOutputJPanel_3__uset_jouter 2
+! jcall ImageActionScriptOutputJPanel_3__uset_strings 2
+! jcall ImageActionScriptOutputJPanel_4__initFields 1
+! jcall ImageActionScriptOutputJPanel_4__new_1 1
+! jcall ImageActionScriptOutputJPanel_4__u_capturedImageActionJButtonActionPerformed_1__hU 2
+! jcall ImageActionScriptOutputJPanel_4__uset_jouter 2
+! jcall ImageActionScriptOutputJPanel__clinit 0
+! jcall ImageActionScriptOutputJPanel__initFields 1
+! jcall ImageActionScriptOutputJPanel__init_1 2
+! jcall ImageActionScriptOutputJPanel__u_setMinimumSize_1__hO 2
+! jcall ImageActionScriptOutputJPanel__uget_capturedImageActionJButton 1
+! jcall ImageActionScriptOutputJPanel__uget_capturedImageActionJDialog 1
+! jcall ImageActionScriptOutputJPanel__uget_capturedImageActionScriptOutputInterface 1
+! jcall ImageActionScriptOutputJPanel__uget_commonStrings 1
+! jcall ImageActionScriptOutputJPanel__uget_displayJCheckBox 1
+! jcall ImageActionScriptOutputJPanel__uget_itemTypesJList 1
+! jcall ImageActionScriptOutputJPanel__uget_jLabel1 1
+! jcall ImageActionScriptOutputJPanel__uget_jScrollPane1 1
+! jcall ImageActionScriptOutputJPanel__uget_logUtil 1
+! jcall ImageActionScriptOutputJPanel__uget_okJButton 1
+! jcall ImageActionScriptOutputJPanel__uget_saveJCheckBox 1
+! jcall ImageActionScriptOutputJPanel__uget_titleJLabel 1
+! jcall ImageActionScriptOutputJPanel__uset_capturedImageActionJButton 2
+! jcall ImageActionScriptOutputJPanel__uset_capturedImageActionJDialog 2
+! jcall ImageActionScriptOutputJPanel__uset_capturedImageActionScriptOutputInterface 2
+! jcall ImageActionScriptOutputJPanel__uset_commonStrings 2
+! jcall ImageActionScriptOutputJPanel__uset_displayJCheckBox 2
+! jcall ImageActionScriptOutputJPanel__uset_itemTypesJList 2
+! jcall ImageActionScriptOutputJPanel__uset_jLabel1 2
+! jcall ImageActionScriptOutputJPanel__uset_jScrollPane1 2
+! jcall ImageActionScriptOutputJPanel__uset_logUtil 2
+! jcall ImageActionScriptOutputJPanel__uset_okJButton 2
+! jcall ImageActionScriptOutputJPanel__uset_saveJCheckBox 2
+! jcall ImageActionScriptOutputJPanel__uset_titleJLabel 2
+! jcall ImageTypes__s_valueOf_1__hA 1
+! jcall InputImageType__s_getAllAsVector_0 0
+! jcall Insets__new_4 4
+! jcall JButton__new_0 0
+! jcall JCheckBox__new_0 0
+! jcall JDialog__new_0 0
+! jcall JLabel__new_0 0
+! jcall JList__new_0 0
+! jcall JPanel__clinit 0
+! jcall JPanel__init_0 1
+! jcall JScrollPane__new_0 0
+! jcall LayoutStyle__sget_ComponentPlacement 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall Short__sget_MAX_VALUE 0
+! jcall jgetf_BASELINE 1
+! jcall jgetf_CONSTRUCTOR 1
+! jcall jgetf_LEADING 1
+! jcall jgetf_RELATED 1
+! jcall jgetf_START 1
+! jcall jgetf_TRAILING 1
+! jcall jm_addActionListener_1__hO 2
+! jcall jm_addComponent_1__hO 2
+! jcall jm_addComponent_2__hOU 3
+! jcall jm_addComponent_4__hOUII 5
+! jcall jm_addContainerGap_0 1
+! jcall jm_addElement_1__hS 2
+! jcall jm_addGap_3__hIII 4
+! jcall jm_addGroup_1__hU 2
+! jcall jm_addPreferredGap_1__hU 2
+! jcall jm_addPreferredGap_3__hUUI 4
+! jcall jm_createParallelGroup_1__hU 2
+! jcall jm_createSequentialGroup_0 1
+! jcall jm_getCapturedImageActionJDialog_0 1
+! jcall jm_getContentPane_0 1
+! jcall jm_getImageTypes_0 1
+! jcall jm_getIndex_0 1
+! jcall jm_getName_0 1
+! jcall jm_getSelectedValues_0 1
+! jcall jm_getVector_0 1
+! jcall jm_get_1__hI 2
+! jcall jm_initComponents_0 1
+! jcall jm_isSaved_0 1
+! jcall jm_isSelected_0 1
+! jcall jm_log_0 1
+! jcall jm_putF_3__hSOS 4
+! jcall jm_setBorder_1__hU 2
+! jcall jm_setDisplay_1__hZ 2
+! jcall jm_setHorizontalGroup_1__hU 2
+! jcall jm_setImageTypeJlistModel_0 1
+! jcall jm_setImageTypes_1__hO 2
+! jcall jm_setLayout_1__hO 2
+! jcall jm_setMargin_1__hO 2
+! jcall jm_setMinimumSize_1__hO 2
+! jcall jm_setModel_1__hO 2
+! jcall jm_setSaved_1__hZ 2
+! jcall jm_setSelectedIndices_1__hA 2
+! jcall jm_setSelected_1__hZ 2
+! jcall jm_setText_1__hS 2
+! jcall jm_setVerticalGroup_1__hU 2
+! jcall jm_setViewportView_1__hO 2
+! jcall jm_setVisible_1__hZ 2
+! jcall jm_set_0 1
+! jcall jm_size_0 1
+! jcall jm_update_0 1
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_ai5 7
+! jcall jr_alen 1
+! jcall jr_aset 3
+! jcall jr_lit 1
+! jcall jr_newArray 1
+! jcall jr_str 1
+

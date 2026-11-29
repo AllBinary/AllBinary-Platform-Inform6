@@ -1,0 +1,88 @@
+! jpackage org.allbinary.input.automation.module.game
+! jclass MagicGameObject extends MeteredGameObject implements MagicGameObjectInterface
+! jfield MagicGameObject MP_LABEL
+Global MagicGameObject__sinit = 0;
+! jfn MagicGameObject__clinit 0
+[ MagicGameObject__clinit;
+    if ((MagicGameObject__sinit ~= 0)) {
+        return 0;
+    }
+    MagicGameObject__sinit = 1;
+    MeteredGameObject__clinit();
+    return 0;
+    return 0;
+];
+! jfn MagicGameObject__initFields 1
+[ MagicGameObject__initFields this;
+    MagicGameObject__uset_MP_LABEL(this, jr_str(jr_lit(jls_33bac555acb71c44)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn MagicGameObject__init_4 5
+[ MagicGameObject__init_4 this p_bufferedImage p_minX p_maxX p_y l_bufferedImage l_minX l_maxX l_y;
+    l_bufferedImage = p_bufferedImage;
+    l_minX = p_minX;
+    l_maxX = p_maxX;
+    l_y = p_y;
+    MeteredGameObject__init_4(this, l_bufferedImage, l_minX, l_maxX, l_y);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MagicGameObject__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn MagicGameObject__new_4 4
+[ MagicGameObject__new_4 p_bufferedImage p_minX p_maxX p_y this;
+    MagicGameObject__clinit();
+    this = jnew(jcid_MagicGameObject, jsize_MagicGameObject);
+    MagicGameObject__init_4(this, p_bufferedImage, p_minX, p_maxX, p_y);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn MagicGameObject__m_toString_0 1
+[ MagicGameObject__m_toString_0 this l_stringBuffer;
+    l_stringBuffer = StringMaker__new_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, MagicGameObject__uget_MP_LABEL(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, MeteredGameObject__m_toString_0(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0;
+    return 0;
+];
+! jstr jls_33bac555acb71c44 77 80 58
+! jcall CommonSeps__s_getInstance_0 0
+! jcall MagicGameObject__clinit 0
+! jcall MagicGameObject__initFields 1
+! jcall MagicGameObject__init_4 5
+! jcall MagicGameObject__uget_MP_LABEL 1
+! jcall MagicGameObject__uset_MP_LABEL 2
+! jcall MeteredGameObject__clinit 0
+! jcall MeteredGameObject__init_4 5
+! jcall MeteredGameObject__m_toString_0 1
+! jcall StringMaker__new_0 0
+! jcall jgetf_NEW_LINE 1
+! jcall jm_append_1__hS 2
+! jcall jm_toString_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

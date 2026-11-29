@@ -1,0 +1,80 @@
+! jpackage org.allbinary.logic.java
+! jclass PrimitiveArrayToString extends Object
+Global PrimitiveArrayToString__sinit = 0;
+! jfn PrimitiveArrayToString__clinit 0
+[ PrimitiveArrayToString__clinit;
+    if ((PrimitiveArrayToString__sinit ~= 0)) {
+        return 0;
+    }
+    PrimitiveArrayToString__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn PrimitiveArrayToString__initFields 1
+[ PrimitiveArrayToString__initFields this;
+    return 0;
+    return 0;
+];
+! jfn PrimitiveArrayToString__init_0 1
+[ PrimitiveArrayToString__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return PrimitiveArrayToString__initFields(this);
+    return 0;
+];
+! jfn PrimitiveArrayToString__new_0 0
+[ PrimitiveArrayToString__new_0 this;
+    PrimitiveArrayToString__clinit();
+    this = jnew(jcid_PrimitiveArrayToString, jsize_PrimitiveArrayToString);
+    PrimitiveArrayToString__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn PrimitiveArrayToString__s_toString_1__pA 1
+[ PrimitiveArrayToString__s_toString_1__pA p_floats l_floats l_stringBuffer l_index jfirst_N66068;
+    PrimitiveArrayToString__clinit();
+    l_floats = p_floats;
+    l_stringBuffer = StringMaker__new_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_index = 0;
+    jfirst_N66068 = 1;
+    while (1) {
+        if ((~~ jfirst_N66068)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N66068 = 0;
+        if ((~~ (l_index < jr_alen(l_floats)))) {
+            break;
+        }
+        jm_appendfloat_1__hD(l_stringBuffer, jr_aget(l_floats, l_index));
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0;
+    return 0;
+];
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall PrimitiveArrayToString__clinit 0
+! jcall PrimitiveArrayToString__initFields 1
+! jcall PrimitiveArrayToString__init_0 1
+! jcall StringMaker__new_0 0
+! jcall jm_appendfloat_1__hD 2
+! jcall jm_toString_0 1
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_alen 1
+

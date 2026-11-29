@@ -1,0 +1,135 @@
+! jpackage org.allbinary.graphics.j2me.workarea.tools
+! jclass MouseStrings extends Object
+! jfield MouseStrings MOUSE_PRESSED MOUSE_RELEASED MOUSE_CLICKED MOUSE_DRAGGED MOUSE_MOVED MOUSE_PRESSED_LABEL MOUSE_RELEASED_LABEL MOUSE_CLICKED_LABEL MOUSE_DRAGGED_LABEL MOUSE_MOVED_LABEL
+Global MouseStrings__sinit = 0;
+Global MouseStrings__sv_instance = 0;
+! jfn MouseStrings__sget_instance 0
+[ MouseStrings__sget_instance;
+    MouseStrings__clinit();
+    return MouseStrings__sv_instance;
+    return 0;
+];
+! jfn MouseStrings__sset_instance 1
+[ MouseStrings__sset_instance v;
+    MouseStrings__clinit();
+    MouseStrings__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn MouseStrings__clinit 0
+[ MouseStrings__clinit;
+    if ((MouseStrings__sinit ~= 0)) {
+        return 0;
+    }
+    MouseStrings__sinit = 1;
+    Object__clinit();
+    MouseStrings__sv_instance = MouseStrings__new_0();
+    return 0;
+    return 0;
+];
+! jfn MouseStrings__initFields 1
+[ MouseStrings__initFields this;
+    MouseStrings__uset_MOUSE_PRESSED(this, jr_str(jr_lit(jls_eddd4f2e8d3ed745)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MouseStrings__uset_MOUSE_RELEASED(this, jr_str(jr_lit(jls_db6d211a59c807b0)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MouseStrings__uset_MOUSE_CLICKED(this, jr_str(jr_lit(jls_c613ee0e8fbf6a06)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MouseStrings__uset_MOUSE_DRAGGED(this, jr_str(jr_lit(jls_97c2e3220f357632)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MouseStrings__uset_MOUSE_MOVED(this, jr_str(jr_lit(jls_2b4ac83c9b6710eb)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MouseStrings__uset_MOUSE_PRESSED_LABEL(this, jr_concat(jr_str(jr_lit(jls_0c727a782f5704f3)), jgetf_COLON_SEP(CommonSeps__s_getInstance_0())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MouseStrings__uset_MOUSE_RELEASED_LABEL(this, jr_concat(jr_str(jr_lit(jls_33bd071d891ee2f9)), jgetf_COLON_SEP(CommonSeps__s_getInstance_0())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MouseStrings__uset_MOUSE_CLICKED_LABEL(this, jr_concat(jr_str(jr_lit(jls_9ff1a80c13bdc71d)), jgetf_COLON_SEP(CommonSeps__s_getInstance_0())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MouseStrings__uset_MOUSE_DRAGGED_LABEL(this, jr_concat(jr_str(jr_lit(jls_baa6ee401a035515)), jgetf_COLON_SEP(CommonSeps__s_getInstance_0())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MouseStrings__uset_MOUSE_MOVED_LABEL(this, jr_concat(jr_str(jr_lit(jls_c2770ad109c8063c)), jgetf_COLON_SEP(CommonSeps__s_getInstance_0())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn MouseStrings__init_0 1
+[ MouseStrings__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return MouseStrings__initFields(this);
+    return 0;
+];
+! jfn MouseStrings__new_0 0
+[ MouseStrings__new_0 this;
+    MouseStrings__clinit();
+    this = jnew(jcid_MouseStrings, jsize_MouseStrings);
+    MouseStrings__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn MouseStrings__s_getInstance_0 0
+[ MouseStrings__s_getInstance_0;
+    MouseStrings__clinit();
+    return MouseStrings__sget_instance();
+    return 0;
+    return 0;
+];
+! jstr jls_0c727a782f5704f3 77 111 117 115 101 80 114 101 115 115 101 100
+! jstr jls_2b4ac83c9b6710eb 109 111 117 115 101 77 111 118 101 100
+! jstr jls_33bd071d891ee2f9 77 111 117 115 101 82 101 108 101 97 115 101 100
+! jstr jls_97c2e3220f357632 109 111 117 115 101 68 114 97 103 103 101 100
+! jstr jls_9ff1a80c13bdc71d 77 111 117 115 101 67 108 105 99 107 101 100
+! jstr jls_baa6ee401a035515 77 111 117 115 101 68 114 97 103 103 101 100
+! jstr jls_c2770ad109c8063c 77 111 117 115 101 77 111 118 101 100
+! jstr jls_c613ee0e8fbf6a06 109 111 117 115 101 67 108 105 99 107 101 100
+! jstr jls_db6d211a59c807b0 109 111 117 115 101 82 101 108 101 97 115 101 100
+! jstr jls_eddd4f2e8d3ed745 109 111 117 115 101 80 114 101 115 115 101 100
+! jcall CommonSeps__s_getInstance_0 0
+! jcall MouseStrings__clinit 0
+! jcall MouseStrings__initFields 1
+! jcall MouseStrings__init_0 1
+! jcall MouseStrings__new_0 0
+! jcall MouseStrings__sget_instance 0
+! jcall MouseStrings__uset_MOUSE_CLICKED 2
+! jcall MouseStrings__uset_MOUSE_CLICKED_LABEL 2
+! jcall MouseStrings__uset_MOUSE_DRAGGED 2
+! jcall MouseStrings__uset_MOUSE_DRAGGED_LABEL 2
+! jcall MouseStrings__uset_MOUSE_MOVED 2
+! jcall MouseStrings__uset_MOUSE_MOVED_LABEL 2
+! jcall MouseStrings__uset_MOUSE_PRESSED 2
+! jcall MouseStrings__uset_MOUSE_PRESSED_LABEL 2
+! jcall MouseStrings__uset_MOUSE_RELEASED 2
+! jcall MouseStrings__uset_MOUSE_RELEASED_LABEL 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jgetf_COLON_SEP 1
+! jcall jnew 2
+! jcall jr_concat 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

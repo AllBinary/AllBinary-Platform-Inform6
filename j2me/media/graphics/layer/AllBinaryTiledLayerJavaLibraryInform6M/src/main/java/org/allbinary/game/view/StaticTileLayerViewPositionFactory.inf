@@ -1,0 +1,52 @@
+! jpackage org.allbinary.game.view
+! jclass StaticTileLayerViewPositionFactory extends Object implements ViewPositionFactoryInterface
+Global StaticTileLayerViewPositionFactory__sinit = 0;
+! jfn StaticTileLayerViewPositionFactory__clinit 0
+[ StaticTileLayerViewPositionFactory__clinit;
+    if ((StaticTileLayerViewPositionFactory__sinit ~= 0)) {
+        return 0;
+    }
+    StaticTileLayerViewPositionFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn StaticTileLayerViewPositionFactory__initFields 1
+[ StaticTileLayerViewPositionFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn StaticTileLayerViewPositionFactory__init_0 1
+[ StaticTileLayerViewPositionFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return StaticTileLayerViewPositionFactory__initFields(this);
+    return 0;
+];
+! jfn StaticTileLayerViewPositionFactory__new_0 0
+[ StaticTileLayerViewPositionFactory__new_0 this;
+    StaticTileLayerViewPositionFactory__clinit();
+    this = jnew(jcid_StaticTileLayerViewPositionFactory, jsize_StaticTileLayerViewPositionFactory);
+    StaticTileLayerViewPositionFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn StaticTileLayerViewPositionFactory__m_getInstance_0 1
+[ StaticTileLayerViewPositionFactory__m_getInstance_0 this;
+    return StaticTileLayerIntoPositionViewPosition__new_0();
+    return 0;
+    return 0;
+];
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StaticTileLayerIntoPositionViewPosition__new_0 0
+! jcall StaticTileLayerViewPositionFactory__clinit 0
+! jcall StaticTileLayerViewPositionFactory__initFields 1
+! jcall StaticTileLayerViewPositionFactory__init_0 1
+! jcall jnew 2
+

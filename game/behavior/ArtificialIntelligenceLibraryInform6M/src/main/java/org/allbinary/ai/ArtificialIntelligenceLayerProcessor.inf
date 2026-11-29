@@ -1,0 +1,75 @@
+! jpackage org.allbinary.ai
+! jclass ArtificialIntelligenceLayerProcessor extends LayerProcessor
+Global ArtificialIntelligenceLayerProcessor__sinit = 0;
+! jfn ArtificialIntelligenceLayerProcessor__clinit 0
+[ ArtificialIntelligenceLayerProcessor__clinit;
+    if ((ArtificialIntelligenceLayerProcessor__sinit ~= 0)) {
+        return 0;
+    }
+    ArtificialIntelligenceLayerProcessor__sinit = 1;
+    LayerProcessor__clinit();
+    return 0;
+    return 0;
+];
+! jfn ArtificialIntelligenceLayerProcessor__initFields 1
+[ ArtificialIntelligenceLayerProcessor__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ArtificialIntelligenceLayerProcessor__init_0 1
+[ ArtificialIntelligenceLayerProcessor__init_0 this;
+    LayerProcessor__init_1(this, ArtificialIntelligenceLayerManager__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ArtificialIntelligenceLayerProcessor__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn ArtificialIntelligenceLayerProcessor__new_0 0
+[ ArtificialIntelligenceLayerProcessor__new_0 this;
+    ArtificialIntelligenceLayerProcessor__clinit();
+    this = jnew(jcid_ArtificialIntelligenceLayerProcessor, jsize_ArtificialIntelligenceLayerProcessor);
+    ArtificialIntelligenceLayerProcessor__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ArtificialIntelligenceLayerProcessor__m_processAt_3__pOOI 4
+[ ArtificialIntelligenceLayerProcessor__m_processAt_3__pOOI this p_allBinaryLayerManager p_layerInterface p_index l_allBinaryLayerManager l_layerInterface l_index l_artificialIntelligenceCompositeInterface;
+    l_allBinaryLayerManager = p_allBinaryLayerManager;
+    l_layerInterface = p_layerInterface;
+    l_index = p_index;
+    l_artificialIntelligenceCompositeInterface = l_layerInterface;
+    jm_processAI_1__hO(jm_getArtificialIntelligenceInterface_0(l_artificialIntelligenceCompositeInterface), l_allBinaryLayerManager);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ArtificialIntelligenceLayerProcessor__m_isProcessorLayer_1__pO 2
+[ ArtificialIntelligenceLayerProcessor__m_isProcessorLayer_1__pO this p_layerInterface l_layerInterface;
+    l_layerInterface = p_layerInterface;
+    if (jm_implmentsArtificialIntelligenceCompositeInterface_0(l_layerInterface)) {
+        return 1;
+    }
+    else {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall ArtificialIntelligenceLayerManager__new_0 0
+! jcall ArtificialIntelligenceLayerProcessor__clinit 0
+! jcall ArtificialIntelligenceLayerProcessor__initFields 1
+! jcall ArtificialIntelligenceLayerProcessor__init_0 1
+! jcall LayerProcessor__clinit 0
+! jcall LayerProcessor__init_1 2
+! jcall jm_getArtificialIntelligenceInterface_0 1
+! jcall jm_implmentsArtificialIntelligenceCompositeInterface_0 1
+! jcall jm_processAI_1__hO 2
+! jcall jnew 2
+

@@ -1,0 +1,199 @@
+! jpackage org.allbinary.media.audio
+! jclass AllBinaryMediaManager extends Object
+Global AllBinaryMediaManager__sinit = 0;
+Global AllBinaryMediaManager__sv_THIS = 0;
+! jfn AllBinaryMediaManager__sget_THIS 0
+[ AllBinaryMediaManager__sget_THIS;
+    AllBinaryMediaManager__clinit();
+    return AllBinaryMediaManager__sv_THIS;
+    return 0;
+];
+! jfn AllBinaryMediaManager__sset_THIS 1
+[ AllBinaryMediaManager__sset_THIS v;
+    AllBinaryMediaManager__clinit();
+    AllBinaryMediaManager__sv_THIS = v;
+    return v;
+    return 0;
+];
+! jfn AllBinaryMediaManager__clinit 0
+[ AllBinaryMediaManager__clinit;
+    if ((AllBinaryMediaManager__sinit ~= 0)) {
+        return 0;
+    }
+    AllBinaryMediaManager__sinit = 1;
+    Object__clinit();
+    AllBinaryMediaManager__sv_THIS = jr_str(jr_lit(jls_f07af12c466d74ee));
+    return 0;
+    return 0;
+];
+! jfn AllBinaryMediaManager__initFields 1
+[ AllBinaryMediaManager__initFields this;
+    return 0;
+    return 0;
+];
+! jfn AllBinaryMediaManager__init_0 1
+[ AllBinaryMediaManager__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AllBinaryMediaManager__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn AllBinaryMediaManager__new_0 0
+[ AllBinaryMediaManager__new_0 this;
+    AllBinaryMediaManager__clinit();
+    this = jnew(jcid_AllBinaryMediaManager, jsize_AllBinaryMediaManager);
+    AllBinaryMediaManager__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AllBinaryMediaManager__s_isMuted_0 0
+[ AllBinaryMediaManager__s_isMuted_0;
+    AllBinaryMediaManager__clinit();
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn AllBinaryMediaManager__s_setMuted_1__pZ 1
+[ AllBinaryMediaManager__s_setMuted_1__pZ p_aMuted l_aMuted;
+    AllBinaryMediaManager__clinit();
+    l_aMuted = p_aMuted;
+    return 0;
+    return 0;
+];
+! jfn AllBinaryMediaManager__s_update_0 0
+[ AllBinaryMediaManager__s_update_0;
+    AllBinaryMediaManager__clinit();
+    return 1;
+    return 0;
+    return 0;
+];
+! jfn AllBinaryMediaManager__s_init_1__pO 1
+[ AllBinaryMediaManager__s_init_1__pO p_soundsFactoryInterface l_soundsFactoryInterface l_logUtil l_commonString;
+    AllBinaryMediaManager__clinit();
+    l_soundsFactoryInterface = p_soundsFactoryInterface;
+    l_logUtil = LogUtil__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_commonString = CommonStrings__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_putF_3__hSSS(l_logUtil, jgetf_START(l_commonString), AllBinaryMediaManager__sget_THIS(), jgetf_INIT(l_commonString));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_addNormalPortion_2__hIS(ProgressCanvasFactory__s_getInstance_0(), 50, jr_str(jr_lit(jls_d5ddfae94fbec629)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_init_0(Sounds__new_1(l_soundsFactoryInterface));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AllBinaryMediaManager__s_shutdown_1__pO 1
+[ AllBinaryMediaManager__s_shutdown_1__pO p_soundsFactoryInterface l_soundsFactoryInterface;
+    AllBinaryMediaManager__clinit();
+    l_soundsFactoryInterface = p_soundsFactoryInterface;
+    jm_stopAll_0(Sounds__new_1(l_soundsFactoryInterface));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_closeAll_0(Sounds__new_1(l_soundsFactoryInterface));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_gc_0(TsUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AllBinaryMediaManager__s_createPlayer_1__pS 1
+[ AllBinaryMediaManager__s_createPlayer_1__pS p_resource l_resource l_inputStream;
+    AllBinaryMediaManager__clinit();
+    l_resource = p_resource;
+    if (jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_SOUND(GameFeatureFactory__s_getInstance_0()))) {
+        if ((jm_compareTo_2__hSS(TsUtil__s_getInstance_0(), l_resource, Manager__sget_TONE_DEVICE_LOCATOR()) == 0)) {
+            return Manager__s_createPlayer_1__hS(l_resource);
+        }
+        else {
+            l_inputStream = jm_getResourceAsStream_1__hS(ResourceUtil__s_getInstance_0(), l_resource);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+            return jm_createPlayerFromInputStream_2__hOS(MIDPUtil__s_getInstance_0(), l_inputStream, jm_getName_0(jgetf_MIME_AUDIO_WAV(AudioContentTypeDataFactory__s_getInstance_0())));
+        }
+    }
+    else {
+        return NoPlayer__sget_NO_PLAYER();
+    }
+    return 0;
+    return 0;
+];
+! jfn AllBinaryMediaManager__s_playTone_3__pIII 3
+[ AllBinaryMediaManager__s_playTone_3__pIII p_frequency p_time p_volume l_frequency l_time l_volume;
+    AllBinaryMediaManager__clinit();
+    l_frequency = p_frequency;
+    l_time = p_time;
+    l_volume = p_volume;
+    if (jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_SOUND(GameFeatureFactory__s_getInstance_0()))) {
+        Manager__s_playTone_3__hIII(l_frequency, l_time, l_volume);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_d5ddfae94fbec629 77 101 100 105 97 32 77 97 110 97 103 101 114
+! jstr jls_f07af12c466d74ee 65 108 108 66 105 110 97 114 121 77 101 100 105 97 77 97 110 97 103 101 114 78 111 77 73 80 68 50
+! jcall AllBinaryMediaManager__clinit 0
+! jcall AllBinaryMediaManager__initFields 1
+! jcall AllBinaryMediaManager__init_0 1
+! jcall AllBinaryMediaManager__sget_THIS 0
+! jcall AudioContentTypeDataFactory__s_getInstance_0 0
+! jcall CommonStrings__s_getInstance_0 0
+! jcall Features__s_getInstance_0 0
+! jcall GameFeatureFactory__s_getInstance_0 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall MIDPUtil__s_getInstance_0 0
+! jcall Manager__s_createPlayer_1__hS 1
+! jcall Manager__s_playTone_3__hIII 3
+! jcall Manager__sget_TONE_DEVICE_LOCATOR 0
+! jcall NoPlayer__sget_NO_PLAYER 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall ProgressCanvasFactory__s_getInstance_0 0
+! jcall ResourceUtil__s_getInstance_0 0
+! jcall Sounds__new_1 1
+! jcall TsUtil__s_getInstance_0 0
+! jcall jgetf_INIT 1
+! jcall jgetf_MIME_AUDIO_WAV 1
+! jcall jgetf_SOUND 1
+! jcall jgetf_START 1
+! jcall jm_addNormalPortion_2__hIS 3
+! jcall jm_closeAll_0 1
+! jcall jm_compareTo_2__hSS 3
+! jcall jm_createPlayerFromInputStream_2__hOS 3
+! jcall jm_gc_0 1
+! jcall jm_getName_0 1
+! jcall jm_getResourceAsStream_1__hS 2
+! jcall jm_init_0 1
+! jcall jm_isFeature_1__hU 2
+! jcall jm_putF_3__hSSS 4
+! jcall jm_stopAll_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

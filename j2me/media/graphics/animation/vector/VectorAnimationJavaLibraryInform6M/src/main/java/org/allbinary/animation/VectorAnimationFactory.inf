@@ -1,0 +1,55 @@
+! jpackage org.allbinary.animation
+! jclass VectorAnimationFactory extends Object implements VectorAnimationFactoryInterface
+Global VectorAnimationFactory__sinit = 0;
+! jfn VectorAnimationFactory__clinit 0
+[ VectorAnimationFactory__clinit;
+    if ((VectorAnimationFactory__sinit ~= 0)) {
+        return 0;
+    }
+    VectorAnimationFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn VectorAnimationFactory__initFields 1
+[ VectorAnimationFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn VectorAnimationFactory__init_0 1
+[ VectorAnimationFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return VectorAnimationFactory__initFields(this);
+    return 0;
+];
+! jfn VectorAnimationFactory__new_0 0
+[ VectorAnimationFactory__new_0 this;
+    VectorAnimationFactory__clinit();
+    this = jnew(jcid_VectorAnimationFactory, jsize_VectorAnimationFactory);
+    VectorAnimationFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn VectorAnimationFactory__m_getInstance_2__pAO 3
+[ VectorAnimationFactory__m_getInstance_2__pAO this p_points p_basicColor l_points l_basicColor;
+    l_points = p_points;
+    l_basicColor = p_basicColor;
+    return VectorAnimation__new_3(l_points, l_basicColor, AnimationBehavior__s_getInstance_0());
+    return 0;
+    return 0;
+];
+! jcall AnimationBehavior__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall VectorAnimationFactory__clinit 0
+! jcall VectorAnimationFactory__initFields 1
+! jcall VectorAnimationFactory__init_0 1
+! jcall VectorAnimation__new_3 3
+! jcall jnew 2
+

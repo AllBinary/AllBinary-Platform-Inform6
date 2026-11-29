@@ -1,0 +1,70 @@
+! jpackage org.allbinary.input.motion.gesture.configuration
+! jclass MotionGestureConfigurationFactory extends Object
+Global MotionGestureConfigurationFactory__sinit = 0;
+Global MotionGestureConfigurationFactory__sv_config = 0;
+! jfn MotionGestureConfigurationFactory__sget_config 0
+[ MotionGestureConfigurationFactory__sget_config;
+    MotionGestureConfigurationFactory__clinit();
+    return MotionGestureConfigurationFactory__sv_config;
+    return 0;
+];
+! jfn MotionGestureConfigurationFactory__sset_config 1
+[ MotionGestureConfigurationFactory__sset_config v;
+    MotionGestureConfigurationFactory__clinit();
+    MotionGestureConfigurationFactory__sv_config = v;
+    return v;
+    return 0;
+];
+! jfn MotionGestureConfigurationFactory__clinit 0
+[ MotionGestureConfigurationFactory__clinit;
+    if ((MotionGestureConfigurationFactory__sinit ~= 0)) {
+        return 0;
+    }
+    MotionGestureConfigurationFactory__sinit = 1;
+    Object__clinit();
+    MotionGestureConfigurationFactory__sv_config = MotionGestureConfiguration__new_0();
+    return 0;
+    return 0;
+];
+! jfn MotionGestureConfigurationFactory__initFields 1
+[ MotionGestureConfigurationFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn MotionGestureConfigurationFactory__init_0 1
+[ MotionGestureConfigurationFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MotionGestureConfigurationFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn MotionGestureConfigurationFactory__new_0 0
+[ MotionGestureConfigurationFactory__new_0 this;
+    MotionGestureConfigurationFactory__clinit();
+    this = jnew(jcid_MotionGestureConfigurationFactory, jsize_MotionGestureConfigurationFactory);
+    MotionGestureConfigurationFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn MotionGestureConfigurationFactory__s_getInstance_0 0
+[ MotionGestureConfigurationFactory__s_getInstance_0;
+    MotionGestureConfigurationFactory__clinit();
+    return MotionGestureConfigurationFactory__sget_config();
+    return 0;
+    return 0;
+];
+! jcall MotionGestureConfigurationFactory__clinit 0
+! jcall MotionGestureConfigurationFactory__initFields 1
+! jcall MotionGestureConfigurationFactory__init_0 1
+! jcall MotionGestureConfigurationFactory__sget_config 0
+! jcall MotionGestureConfiguration__new_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

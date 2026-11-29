@@ -1,0 +1,69 @@
+! jpackage org.allbinary.graphics.opengles.shader
+! jclass SimpleShaderInitializer extends ShaderInitializer
+Global SimpleShaderInitializer__sinit = 0;
+Global SimpleShaderInitializer__sv_instanceC = 0;
+! jfn SimpleShaderInitializer__sget_instanceC 0
+[ SimpleShaderInitializer__sget_instanceC;
+    SimpleShaderInitializer__clinit();
+    return SimpleShaderInitializer__sv_instanceC;
+    return 0;
+];
+! jfn SimpleShaderInitializer__sset_instanceC 1
+[ SimpleShaderInitializer__sset_instanceC v;
+    SimpleShaderInitializer__clinit();
+    SimpleShaderInitializer__sv_instanceC = v;
+    return v;
+    return 0;
+];
+! jfn SimpleShaderInitializer__clinit 0
+[ SimpleShaderInitializer__clinit;
+    if ((SimpleShaderInitializer__sinit ~= 0)) {
+        return 0;
+    }
+    SimpleShaderInitializer__sinit = 1;
+    ShaderInitializer__clinit();
+    SimpleShaderInitializer__sv_instanceC = SimpleShaderInitializer__new_0();
+    return 0;
+    return 0;
+];
+! jfn SimpleShaderInitializer__initFields 1
+[ SimpleShaderInitializer__initFields this;
+    return 0;
+    return 0;
+];
+! jfn SimpleShaderInitializer__init_0 1
+[ SimpleShaderInitializer__init_0 this;
+    ShaderInitializer__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return SimpleShaderInitializer__initFields(this);
+    return 0;
+];
+! jfn SimpleShaderInitializer__new_0 0
+[ SimpleShaderInitializer__new_0 this;
+    SimpleShaderInitializer__clinit();
+    this = jnew(jcid_SimpleShaderInitializer, jsize_SimpleShaderInitializer);
+    SimpleShaderInitializer__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn SimpleShaderInitializer__s_getInstance_0 0
+[ SimpleShaderInitializer__s_getInstance_0;
+    SimpleShaderInitializer__clinit();
+    return SimpleShaderInitializer__sget_instanceC();
+    return 0;
+    return 0;
+];
+! jcall ShaderInitializer__clinit 0
+! jcall ShaderInitializer__init_0 1
+! jcall SimpleShaderInitializer__clinit 0
+! jcall SimpleShaderInitializer__initFields 1
+! jcall SimpleShaderInitializer__init_0 1
+! jcall SimpleShaderInitializer__new_0 0
+! jcall SimpleShaderInitializer__sget_instanceC 0
+! jcall jnew 2
+

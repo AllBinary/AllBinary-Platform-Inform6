@@ -1,0 +1,65 @@
+! jpackage org.allbinary.graphics.opengles.shader
+! jclass Shader extends Object
+! jfield Shader shaderName shaderStringList shaderAsString shaderHandle
+Global Shader__sinit = 0;
+! jfn Shader__clinit 0
+[ Shader__clinit;
+    if ((Shader__sinit ~= 0)) {
+        return 0;
+    }
+    Shader__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn Shader__initFields 1
+[ Shader__initFields this;
+    Shader__uset_shaderName(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    Shader__uset_shaderStringList(this, jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    Shader__uset_shaderAsString(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn Shader__init_0 1
+[ Shader__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return Shader__initFields(this);
+    return 0;
+];
+! jfn Shader__new_0 0
+[ Shader__new_0 this;
+    Shader__clinit();
+    this = jnew(jcid_Shader, jsize_Shader);
+    Shader__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall BasicArrayListUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall Shader__clinit 0
+! jcall Shader__initFields 1
+! jcall Shader__init_0 1
+! jcall Shader__uset_shaderAsString 2
+! jcall Shader__uset_shaderName 2
+! jcall Shader__uset_shaderStringList 2
+! jcall StringUtil__s_getInstance_0 0
+! jcall jgetf_EMPTY_STRING 1
+! jcall jm_getImmutableInstance_0 1
+! jcall jnew 2
+

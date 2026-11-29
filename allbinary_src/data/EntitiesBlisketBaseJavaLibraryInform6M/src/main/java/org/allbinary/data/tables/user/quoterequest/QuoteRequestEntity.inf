@@ -1,0 +1,346 @@
+! jpackage org.allbinary.data.tables.user.quoterequest
+! jclass QuoteRequestEntity extends AbSqlBean implements QuoteRequestEntityInterface
+! jfield QuoteRequestEntity logUtil tableName
+Global QuoteRequestEntity__sinit = 0;
+! jfn QuoteRequestEntity__clinit 0
+[ QuoteRequestEntity__clinit;
+    if ((QuoteRequestEntity__sinit ~= 0)) {
+        return 0;
+    }
+    QuoteRequestEntity__sinit = 1;
+    AbSqlBean__clinit();
+    return 0;
+    return 0;
+];
+! jfn QuoteRequestEntity__initFields 1
+[ QuoteRequestEntity__initFields this;
+    QuoteRequestEntity__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    QuoteRequestEntity__uset_tableName(this, jr_str(jr_lit(jls_21d73b1b0c4187cd)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn QuoteRequestEntity__init_0 1
+[ QuoteRequestEntity__init_0 this;
+    AbSqlBean__init_1(this, UserDbInitInfo__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    QuoteRequestEntity__initFields(this);
+    jm_setTableName_1__hS(this, QuoteRequestEntity__uget_tableName(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn QuoteRequestEntity__new_0 0
+[ QuoteRequestEntity__new_0 this;
+    QuoteRequestEntity__clinit();
+    this = jnew(jcid_QuoteRequestEntity, jsize_QuoteRequestEntity);
+    QuoteRequestEntity__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn QuoteRequestEntity__m_insert_1__pO 2
+[ QuoteRequestEntity__m_insert_1__pO this p_values l_values l_e;
+    l_values = p_values;
+    while (1) {
+        AbSqlBean__m_insert_1__hO(this, l_values);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOU(QuoteRequestEntity__uget_logUtil(this), jgetf_SUCCESS(QuoteRequestEntity__uget_commonStrings(this)), this, QuoteRequestEntity__uget_INSERT(this));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOUU(QuoteRequestEntity__uget_logUtil(this), jgetf_FAILURE(QuoteRequestEntity__uget_commonStrings(this)), this, QuoteRequestEntity__uget_INSERT(this), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn QuoteRequestEntity__m_get_2__pSI 3
+[ QuoteRequestEntity__m_get_2__pSI this p_userName p_id l_userName l_id l_row l_quoteRequestHashMap;
+    l_userName = p_userName;
+    l_id = p_id;
+    l_row = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hSS(l_row, UserData__sget_USERNAME(), l_userName);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hSS(l_row, jgetf_ID(QuoteRequestData__s_getInstance_0()), jr_strOfLong(l_id));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_quoteRequestHashMap = AbSqlBean__m_getRow_1__hO(this, l_row);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((l_quoteRequestHashMap ~= 0)) {
+        return QuoteRequest__new_1(l_quoteRequestHashMap);
+    }
+    else {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn QuoteRequestEntity__m_getIds_1__pS 2
+[ QuoteRequestEntity__m_getIds_1__pS this p_userName l_userName;
+    l_userName = p_userName;
+    return AbSqlBean__m_getColumnWhere_3__hSSS(this, jgetf_ID(QuoteRequestData__s_getInstance_0()), UserData__sget_USERNAME(), l_userName);
+    return 0;
+    return 0;
+];
+! jfn QuoteRequestEntity__m_deleteWhere_2__pSS 3
+[ QuoteRequestEntity__m_deleteWhere_2__pSS this p_key p_value l_key l_value l_e;
+    l_key = p_key;
+    l_value = p_value;
+    while (1) {
+        AbSqlBean__m_deleteWhere_2__hSS(this, l_key, l_value);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(QuoteRequestEntity__uget_logUtil(this), jgetf_SUCCESS(QuoteRequestEntity__uget_commonStrings(this)), this, jr_str(jr_lit(jls_3b1f1003ea0789fb)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(QuoteRequestEntity__uget_logUtil(this), jgetf_FAILURE(QuoteRequestEntity__uget_commonStrings(this)), this, jr_str(jr_lit(jls_3b1f1003ea0789fb)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn QuoteRequestEntity__m_createTableStatement_0 1
+[ QuoteRequestEntity__m_createTableStatement_0 this l_quoteRequestData l_stringBuffer;
+    l_quoteRequestData = QuoteRequestData__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_stringBuffer = StringMaker__new_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringBuffer, jgetf_CREATE_TABLE(QuoteRequestEntity__uget_sqlStrings(this))), QuoteRequestEntity__uget_tableName(this)), jgetf_START(QuoteRequestEntity__uget_sqlStrings(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(jm_append_1__hS(l_stringBuffer, jgetf_ID(l_quoteRequestData)), jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL(QuoteRequestEntity__uget_sqlTypeStrings(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, UserData__sget_USERNAME());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_MAX_CHAR_COLUMN_NOT_NULL(QuoteRequestEntity__uget_sqlTypeStrings(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_PROJECT_INFO(l_quoteRequestData));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_BLOB_NOT_NULL(QuoteRequestEntity__uget_sqlTypeStrings(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_CUSTOMER_COMMENTS(l_quoteRequestData));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_BLOB_NOT_NULL(QuoteRequestEntity__uget_sqlTypeStrings(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_BUDGET(l_quoteRequestData));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_BLOB_NOT_NULL(QuoteRequestEntity__uget_sqlTypeStrings(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_TIMEFRAME(l_quoteRequestData));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_BLOB_NOT_NULL(QuoteRequestEntity__uget_sqlTypeStrings(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_COMMENTS(l_quoteRequestData));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_BLOB_NOT_NULL(QuoteRequestEntity__uget_sqlTypeStrings(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_TIMECREATED(EntryData__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL(QuoteRequestEntity__uget_sqlTypeStrings(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_LASTMODIFIED(EntryData__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL(QuoteRequestEntity__uget_sqlTypeStrings(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_PRIMARY_KEY(QuoteRequestEntity__uget_sqlStrings(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_ID(l_quoteRequestData));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_END(QuoteRequestEntity__uget_sqlStrings(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0;
+    return 0;
+];
+! jfn QuoteRequestEntity__m_createTable_0 1
+[ QuoteRequestEntity__m_createTable_0 this;
+    return AbSqlBean__m_createTable_1__hO(this, jm_createTableStatement_0(this));
+    return 0;
+    return 0;
+];
+! jfn QuoteRequestEntity__m_dropTable_0 1
+[ QuoteRequestEntity__m_dropTable_0 this l_result;
+    l_result = jr_newString1(AbSqlBean__m_dropTable_0(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_result;
+    return 0;
+    return 0;
+];
+! jfn QuoteRequestEntity__m_update_2__pSO 3
+[ QuoteRequestEntity__m_update_2__pSO this p_userName p_updatedValues l_userName l_updatedValues;
+    l_userName = p_userName;
+    l_updatedValues = p_updatedValues;
+    AbSqlBean__m_updateWhere_3__hSSO(this, UserData__sget_USERNAME(), l_userName, l_updatedValues);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_21d73b1b0c4187cd 113 117 111 116 101 114 101 113 117 101 115 116
+! jstr jls_3b1f1003ea0789fb 100 101 108 101 116 101 87 104 101 114 101
+! jcall AbSqlBean__clinit 0
+! jcall AbSqlBean__init_1 2
+! jcall AbSqlBean__m_createTable_1__hO 2
+! jcall AbSqlBean__m_deleteWhere_2__hSS 3
+! jcall AbSqlBean__m_dropTable_0 1
+! jcall AbSqlBean__m_getColumnWhere_3__hSSS 4
+! jcall AbSqlBean__m_getRow_1__hO 2
+! jcall AbSqlBean__m_insert_1__hO 2
+! jcall AbSqlBean__m_updateWhere_3__hSSO 4
+! jcall EntryData__s_getInstance_0 0
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall QuoteRequestData__s_getInstance_0 0
+! jcall QuoteRequestEntity__clinit 0
+! jcall QuoteRequestEntity__initFields 1
+! jcall QuoteRequestEntity__init_0 1
+! jcall QuoteRequestEntity__uget_INSERT 1
+! jcall QuoteRequestEntity__uget_commonStrings 1
+! jcall QuoteRequestEntity__uget_logUtil 1
+! jcall QuoteRequestEntity__uget_sqlStrings 1
+! jcall QuoteRequestEntity__uget_sqlTypeStrings 1
+! jcall QuoteRequestEntity__uget_tableName 1
+! jcall QuoteRequestEntity__uset_logUtil 2
+! jcall QuoteRequestEntity__uset_tableName 2
+! jcall QuoteRequest__new_1 1
+! jcall StdUtil__s_getInstance_0 0
+! jcall StringMaker__new_0 0
+! jcall UserData__sget_USERNAME 0
+! jcall UserDbInitInfo__new_0 0
+! jcall jgetf_BLOB_NOT_NULL 1
+! jcall jgetf_BUDGET 1
+! jcall jgetf_COMMENTS 1
+! jcall jgetf_CREATE_TABLE 1
+! jcall jgetf_CUSTOMER_COMMENTS 1
+! jcall jgetf_END 1
+! jcall jgetf_FAILURE 1
+! jcall jgetf_ID 1
+! jcall jgetf_LASTMODIFIED 1
+! jcall jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL 1
+! jcall jgetf_MAX_CHAR_COLUMN_NOT_NULL 1
+! jcall jgetf_PRIMARY_KEY 1
+! jcall jgetf_PROJECT_INFO 1
+! jcall jgetf_SQLLOGGING 1
+! jcall jgetf_START 1
+! jcall jgetf_SUCCESS 1
+! jcall jgetf_TIMECREATED 1
+! jcall jgetf_TIMEFRAME 1
+! jcall jm_append_1__hS 2
+! jcall jm_contains_1__hU 2
+! jcall jm_createHashMap_0 1
+! jcall jm_createTableStatement_0 1
+! jcall jm_putF_3__hSOS 4
+! jcall jm_putF_3__hSOU 4
+! jcall jm_put_2__hSS 3
+! jcall jm_put_4__hSOSU 5
+! jcall jm_put_4__hSOUU 5
+! jcall jm_setTableName_1__hS 2
+! jcall jm_toString_0 1
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_lit 1
+! jcall jr_newString1 1
+! jcall jr_str 1
+! jcall jr_strOfLong 1
+

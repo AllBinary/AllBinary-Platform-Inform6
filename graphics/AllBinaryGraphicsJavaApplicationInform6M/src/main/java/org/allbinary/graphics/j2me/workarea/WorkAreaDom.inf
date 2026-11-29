@@ -1,0 +1,176 @@
+! jpackage org.allbinary.graphics.j2me.workarea
+! jclass WorkAreaDom extends Object
+! jfield WorkAreaDom name canvasNodeList
+Global WorkAreaDom__sinit = 0;
+Global WorkAreaDom__sv_WORKAREA = 0;
+! jfn WorkAreaDom__sget_WORKAREA 0
+[ WorkAreaDom__sget_WORKAREA;
+    WorkAreaDom__clinit();
+    return WorkAreaDom__sv_WORKAREA;
+    return 0;
+];
+! jfn WorkAreaDom__sset_WORKAREA 1
+[ WorkAreaDom__sset_WORKAREA v;
+    WorkAreaDom__clinit();
+    WorkAreaDom__sv_WORKAREA = v;
+    return v;
+    return 0;
+];
+Global WorkAreaDom__sv_NAME = 0;
+! jfn WorkAreaDom__sget_NAME 0
+[ WorkAreaDom__sget_NAME;
+    WorkAreaDom__clinit();
+    return WorkAreaDom__sv_NAME;
+    return 0;
+];
+! jfn WorkAreaDom__sset_NAME 1
+[ WorkAreaDom__sset_NAME v;
+    WorkAreaDom__clinit();
+    WorkAreaDom__sv_NAME = v;
+    return v;
+    return 0;
+];
+Global WorkAreaDom__sv_FRAMES = 0;
+! jfn WorkAreaDom__sget_FRAMES 0
+[ WorkAreaDom__sget_FRAMES;
+    WorkAreaDom__clinit();
+    return WorkAreaDom__sv_FRAMES;
+    return 0;
+];
+! jfn WorkAreaDom__sset_FRAMES 1
+[ WorkAreaDom__sset_FRAMES v;
+    WorkAreaDom__clinit();
+    WorkAreaDom__sv_FRAMES = v;
+    return v;
+    return 0;
+];
+! jfn WorkAreaDom__clinit 0
+[ WorkAreaDom__clinit;
+    if ((WorkAreaDom__sinit ~= 0)) {
+        return 0;
+    }
+    WorkAreaDom__sinit = 1;
+    Object__clinit();
+    WorkAreaDom__sv_WORKAREA = jr_str(jr_lit(jls_cc87076f96b53d2c));
+    WorkAreaDom__sv_NAME = jr_str(jr_lit(jls_b068931cc450442b));
+    WorkAreaDom__sv_FRAMES = jr_str(jr_lit(jls_dcdc1ac079a91d51));
+    return 0;
+    return 0;
+];
+! jfn WorkAreaDom__initFields 1
+[ WorkAreaDom__initFields this;
+    return 0;
+    return 0;
+];
+! jfn WorkAreaDom__init_1 2
+[ WorkAreaDom__init_1 this p_document l_document l_workAreaNodeList l_numberOfworkAreas l_numberOfNodes l_nameNode l_nameTextNode;
+    l_document = p_document;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    WorkAreaDom__initFields(this);
+    l_workAreaNodeList = jm_getElementsByTagName_1__hS(l_document, WorkAreaDom__uget_WORKAREA(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((l_workAreaNodeList ~= 0)) {
+        l_numberOfworkAreas = jm_getLength_0(l_workAreaNodeList);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        if ((l_numberOfworkAreas == 1)) {
+            l_numberOfNodes = jm_getLength_0(l_workAreaNodeList);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+            l_nameNode = jm_searchNodeList_2__hSU(DomHelper__s_getInstance_0(), WorkAreaDom__uget_NAME(this), jm_getChildNodes_0(jm_item_1__hI(l_workAreaNodeList, 0)));
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+            l_nameTextNode = jm_getFirstChild_0(l_nameNode);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+            WorkAreaDom__uset_name(this, jm_getNodeValue_0(l_nameTextNode));
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        else {
+            jthrow(Exception__new_1(jr_concat(jr_str(jr_lit(jls_328a121b73948561)), jr_strOfLong(l_numberOfworkAreas))));
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        WorkAreaDom__uset_canvasNodeList(this, jm_getChildrenWithoutTextNodes_2__hSU(DomHelper__s_getInstance_0(), WorkAreaDom__sget_FRAMES(), jm_getChildNodes_0(jm_item_1__hI(l_workAreaNodeList, 0))));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    else {
+        jthrow(Exception__new_1(jr_str(jr_lit(jls_1ff7adce5ea4ab69))));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn WorkAreaDom__new_1 1
+[ WorkAreaDom__new_1 p_document this;
+    WorkAreaDom__clinit();
+    this = jnew(jcid_WorkAreaDom, jsize_WorkAreaDom);
+    WorkAreaDom__init_1(this, p_document);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn WorkAreaDom__m_getName_0 1
+[ WorkAreaDom__m_getName_0 this;
+    return WorkAreaDom__uget_name(this);
+    return 0;
+    return 0;
+];
+! jfn WorkAreaDom__m_getCanvasNodes_0 1
+[ WorkAreaDom__m_getCanvasNodes_0 this;
+    return WorkAreaDom__uget_canvasNodeList(this);
+    return 0;
+    return 0;
+];
+! jstr jls_1ff7adce5ea4ab69 119 111 114 107 65 114 101 97 32 78 111 100 101 32 78 111 116 32 70 111 117 110 100
+! jstr jls_328a121b73948561 87 114 111 110 103 32 78 117 109 98 101 114 32 111 102 32 87 111 114 107 65 114 101 97 115 58 32
+! jstr jls_b068931cc450442b 110 97 109 101
+! jstr jls_cc87076f96b53d2c 119 111 114 107 65 114 101 97
+! jstr jls_dcdc1ac079a91d51 102 114 97 109 101 115
+! jcall DomHelper__s_getInstance_0 0
+! jcall Exception__new_1 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall WorkAreaDom__clinit 0
+! jcall WorkAreaDom__initFields 1
+! jcall WorkAreaDom__init_1 2
+! jcall WorkAreaDom__sget_FRAMES 0
+! jcall WorkAreaDom__uget_NAME 1
+! jcall WorkAreaDom__uget_WORKAREA 1
+! jcall WorkAreaDom__uget_canvasNodeList 1
+! jcall WorkAreaDom__uget_name 1
+! jcall WorkAreaDom__uset_canvasNodeList 2
+! jcall WorkAreaDom__uset_name 2
+! jcall jm_getChildNodes_0 1
+! jcall jm_getChildrenWithoutTextNodes_2__hSU 3
+! jcall jm_getElementsByTagName_1__hS 2
+! jcall jm_getFirstChild_0 1
+! jcall jm_getLength_0 1
+! jcall jm_getNodeValue_0 1
+! jcall jm_item_1__hI 2
+! jcall jm_searchNodeList_2__hSU 3
+! jcall jnew 2
+! jcall jr_concat 2
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jr_strOfLong 1
+! jcall jthrow 1
+

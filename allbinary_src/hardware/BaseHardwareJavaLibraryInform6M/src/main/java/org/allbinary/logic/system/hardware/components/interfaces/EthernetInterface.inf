@@ -1,0 +1,13 @@
+! jpackage org.allbinary.logic.system.hardware.components.interfaces
+! jinterface EthernetInterface
+Global EthernetInterface__sinit = 0;
+! jfn EthernetInterface__clinit 0
+[ EthernetInterface__clinit;
+    if ((EthernetInterface__sinit ~= 0)) {
+        return 0;
+    }
+    EthernetInterface__sinit = 1;
+    return 0;
+    return 0;
+];
+

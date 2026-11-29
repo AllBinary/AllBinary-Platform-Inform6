@@ -1,0 +1,90 @@
+! jpackage org.allbinary.logic.visual.transform.template.customizer.bodies
+! jclass BodyData extends Object
+! jfield BodyData NAME VIEWNAMEKEY MIN
+Global BodyData__sinit = 0;
+Global BodyData__sv_instance = 0;
+! jfn BodyData__sget_instance 0
+[ BodyData__sget_instance;
+    BodyData__clinit();
+    return BodyData__sv_instance;
+    return 0;
+];
+! jfn BodyData__sset_instance 1
+[ BodyData__sset_instance v;
+    BodyData__clinit();
+    BodyData__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn BodyData__clinit 0
+[ BodyData__clinit;
+    if ((BodyData__sinit ~= 0)) {
+        return 0;
+    }
+    BodyData__sinit = 1;
+    Object__clinit();
+    BodyData__sv_instance = BodyData__new_0();
+    return 0;
+    return 0;
+];
+! jfn BodyData__initFields 1
+[ BodyData__initFields this;
+    BodyData__uset_NAME(this, jr_str(jr_lit(jls_f13b1734b924e9f5)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BodyData__uset_VIEWNAMEKEY(this, jr_str(jr_lit(jls_ac101b32dda4448c)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BodyData__uset_MIN(this, 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BodyData__init_0 1
+[ BodyData__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BodyData__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn BodyData__new_0 0
+[ BodyData__new_0 this;
+    BodyData__clinit();
+    this = jnew(jcid_BodyData, jsize_BodyData);
+    BodyData__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn BodyData__s_getInstance_0 0
+[ BodyData__s_getInstance_0;
+    BodyData__clinit();
+    return BodyData__sget_instance();
+    return 0;
+    return 0;
+];
+! jstr jls_ac101b32dda4448c 66 111 100 121
+! jstr jls_f13b1734b924e9f5 66 79 68 89 95 78 65 77 69
+! jcall BodyData__clinit 0
+! jcall BodyData__initFields 1
+! jcall BodyData__init_0 1
+! jcall BodyData__new_0 0
+! jcall BodyData__sget_instance 0
+! jcall BodyData__uset_MIN 2
+! jcall BodyData__uset_NAME 2
+! jcall BodyData__uset_VIEWNAMEKEY 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

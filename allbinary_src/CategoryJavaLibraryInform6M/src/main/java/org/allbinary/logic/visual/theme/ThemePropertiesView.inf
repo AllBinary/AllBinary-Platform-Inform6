@@ -1,0 +1,66 @@
+! jpackage org.allbinary.logic.visual.theme
+! jclass ThemePropertiesView extends Object implements DomNodeInterface
+! jfield ThemePropertiesView themeInterface
+Global ThemePropertiesView__sinit = 0;
+! jfn ThemePropertiesView__clinit 0
+[ ThemePropertiesView__clinit;
+    if ((ThemePropertiesView__sinit ~= 0)) {
+        return 0;
+    }
+    ThemePropertiesView__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn ThemePropertiesView__initFields 1
+[ ThemePropertiesView__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ThemePropertiesView__init_1 2
+[ ThemePropertiesView__init_1 this p_themeInterface l_themeInterface;
+    l_themeInterface = p_themeInterface;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ThemePropertiesView__initFields(this);
+    ThemePropertiesView__uset_themeInterface(this, l_themeInterface);
+    return 0;
+    return 0;
+];
+! jfn ThemePropertiesView__new_1 1
+[ ThemePropertiesView__new_1 p_themeInterface this;
+    ThemePropertiesView__clinit();
+    this = jnew(jcid_ThemePropertiesView, jsize_ThemePropertiesView);
+    ThemePropertiesView__init_1(this, p_themeInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ThemePropertiesView__m_toXmlNode_1__pO 2
+[ ThemePropertiesView__m_toXmlNode_1__pO this p_document l_document l_node;
+    l_document = p_document;
+    l_node = ModDomHelper__s_createNameValueNodes_3__hOSU(l_document, jgetf_NAME(ThemeData__s_getInstance_0()), jm_toHashMap_0(ThemePropertiesView__uget_themeInterface(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_node;
+    return 0;
+    return 0;
+];
+! jcall ModDomHelper__s_createNameValueNodes_3__hOSU 3
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall ThemeData__s_getInstance_0 0
+! jcall ThemePropertiesView__clinit 0
+! jcall ThemePropertiesView__initFields 1
+! jcall ThemePropertiesView__init_1 2
+! jcall ThemePropertiesView__uget_themeInterface 1
+! jcall ThemePropertiesView__uset_themeInterface 2
+! jcall jgetf_NAME 1
+! jcall jm_toHashMap_0 1
+! jcall jnew 2
+

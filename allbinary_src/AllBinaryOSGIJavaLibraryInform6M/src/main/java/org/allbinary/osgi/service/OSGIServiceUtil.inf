@@ -1,0 +1,146 @@
+! jpackage org.allbinary.osgi.service
+! jclass OSGIServiceUtil extends Object
+! jfield OSGIServiceUtil logUtil
+Global OSGIServiceUtil__sinit = 0;
+Global OSGIServiceUtil__sv_instance = 0;
+! jfn OSGIServiceUtil__sget_instance 0
+[ OSGIServiceUtil__sget_instance;
+    OSGIServiceUtil__clinit();
+    return OSGIServiceUtil__sv_instance;
+    return 0;
+];
+! jfn OSGIServiceUtil__sset_instance 1
+[ OSGIServiceUtil__sset_instance v;
+    OSGIServiceUtil__clinit();
+    OSGIServiceUtil__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn OSGIServiceUtil__clinit 0
+[ OSGIServiceUtil__clinit;
+    if ((OSGIServiceUtil__sinit ~= 0)) {
+        return 0;
+    }
+    OSGIServiceUtil__sinit = 1;
+    Object__clinit();
+    OSGIServiceUtil__sv_instance = OSGIServiceUtil__new_0();
+    return 0;
+    return 0;
+];
+! jfn OSGIServiceUtil__initFields 1
+[ OSGIServiceUtil__initFields this;
+    OSGIServiceUtil__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn OSGIServiceUtil__s_getInstance_0 0
+[ OSGIServiceUtil__s_getInstance_0;
+    OSGIServiceUtil__clinit();
+    return OSGIServiceUtil__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn OSGIServiceUtil__init_0 1
+[ OSGIServiceUtil__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    OSGIServiceUtil__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn OSGIServiceUtil__new_0 0
+[ OSGIServiceUtil__new_0 this;
+    OSGIServiceUtil__clinit();
+    this = jnew(jcid_OSGIServiceUtil, jsize_OSGIServiceUtil);
+    OSGIServiceUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn OSGIServiceUtil__m_getServicesObjectVector_2__pOA 3
+[ OSGIServiceUtil__m_getServicesObjectVector_2__pOA this p_bundleContext p_serviceReferences l_bundleContext l_serviceReferences l_vector l_size l_index jfirst_N68816 l_serviceReference l_osgiServiceInterface;
+    l_bundleContext = p_bundleContext;
+    l_serviceReferences = p_serviceReferences;
+    l_vector = BasicArrayListD__new_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((l_serviceReferences ~= 0)) {
+        l_size = jr_alen(l_serviceReferences);
+        jm_putF_3__hSOS(OSGIServiceUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_1a23a488e68c456f)), jr_strOfLong(l_size)), this, jr_str(jr_lit(jls_03e269bd49ff2c83)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        l_index = 0;
+        jfirst_N68816 = 1;
+        while (1) {
+            if ((~~ jfirst_N68816)) {
+                l_index = (l_index + 1);
+            }
+            jfirst_N68816 = 0;
+            if ((~~ (l_index < l_size))) {
+                break;
+            }
+            l_serviceReference = jr_aget(l_serviceReferences, l_index);
+            if ((jexc ~= 0)) {
+                break;
+            }
+            if ((l_serviceReference ~= 0)) {
+                l_osgiServiceInterface = jm_getService_1__hO(l_bundleContext, l_serviceReference);
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                if ((l_osgiServiceInterface == 0)) {
+                    jthrow(Exception__new_1(jr_str(jr_lit(jls_cf460707932bc344))));
+                    if ((jexc ~= 0)) {
+                        break;
+                    }
+                }
+                jm_add_1__hO(l_vector, l_osgiServiceInterface);
+                if ((jexc ~= 0)) {
+                    break;
+                }
+            }
+        }
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return l_vector;
+    return 0;
+    return 0;
+];
+! jstr jls_03e269bd49ff2c83 103 101 116 83 101 114 118 105 99 101 115 79 98 106 101 99 116 86 101 99 116 111 114
+! jstr jls_1a23a488e68c456f 83 101 114 118 105 99 101 32 82 101 102 101 114 101 110 99 101 115 58 32
+! jstr jls_cf460707932bc344 78 111 32 83 101 114 118 105 99 101 32 70 111 114 32 82 101 102 101 114 101 110 99 101
+! jcall BasicArrayListD__new_0 0
+! jcall Exception__new_1 1
+! jcall LogUtil__s_getInstance_0 0
+! jcall OSGIServiceUtil__clinit 0
+! jcall OSGIServiceUtil__initFields 1
+! jcall OSGIServiceUtil__init_0 1
+! jcall OSGIServiceUtil__new_0 0
+! jcall OSGIServiceUtil__sget_instance 0
+! jcall OSGIServiceUtil__uget_logUtil 1
+! jcall OSGIServiceUtil__uset_logUtil 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jm_add_1__hO 2
+! jcall jm_getService_1__hO 2
+! jcall jm_putF_3__hSOS 4
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_alen 1
+! jcall jr_concat 2
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jr_strOfLong 1
+! jcall jthrow 1
+

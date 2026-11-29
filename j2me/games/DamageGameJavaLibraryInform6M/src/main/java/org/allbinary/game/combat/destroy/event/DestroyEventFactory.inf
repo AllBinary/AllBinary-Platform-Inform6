@@ -1,0 +1,58 @@
+! jpackage org.allbinary.game.combat.destroy.event
+! jclass DestroyEventFactory extends Object implements AllBinaryEventObjectFactoryInterface
+! jfield DestroyEventFactory combatGameCanvas
+Global DestroyEventFactory__sinit = 0;
+! jfn DestroyEventFactory__clinit 0
+[ DestroyEventFactory__clinit;
+    if ((DestroyEventFactory__sinit ~= 0)) {
+        return 0;
+    }
+    DestroyEventFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn DestroyEventFactory__initFields 1
+[ DestroyEventFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn DestroyEventFactory__init_1 2
+[ DestroyEventFactory__init_1 this p_combatGameCanvas l_combatGameCanvas;
+    l_combatGameCanvas = p_combatGameCanvas;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    DestroyEventFactory__initFields(this);
+    DestroyEventFactory__uset_combatGameCanvas(this, l_combatGameCanvas);
+    return 0;
+    return 0;
+];
+! jfn DestroyEventFactory__new_1 1
+[ DestroyEventFactory__new_1 p_combatGameCanvas this;
+    DestroyEventFactory__clinit();
+    this = jnew(jcid_DestroyEventFactory, jsize_DestroyEventFactory);
+    DestroyEventFactory__init_1(this, p_combatGameCanvas);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn DestroyEventFactory__m_getInstance_0 1
+[ DestroyEventFactory__m_getInstance_0 this;
+    return DestroyedEvent__new_1(DestroyEventFactory__uget_combatGameCanvas(this));
+    return 0;
+    return 0;
+];
+! jcall DestroyEventFactory__clinit 0
+! jcall DestroyEventFactory__initFields 1
+! jcall DestroyEventFactory__init_1 2
+! jcall DestroyEventFactory__uget_combatGameCanvas 1
+! jcall DestroyEventFactory__uset_combatGameCanvas 2
+! jcall DestroyedEvent__new_1 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

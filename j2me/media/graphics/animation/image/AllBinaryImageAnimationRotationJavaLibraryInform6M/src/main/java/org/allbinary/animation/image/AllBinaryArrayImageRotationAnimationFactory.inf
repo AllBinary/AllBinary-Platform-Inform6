@@ -1,0 +1,218 @@
+! jpackage org.allbinary.animation.image
+! jclass AllBinaryArrayImageRotationAnimationFactory extends BaseImageAnimationFactory
+! jfield AllBinaryArrayImageRotationAnimationFactory imageArray angleIncrement
+Global AllBinaryArrayImageRotationAnimationFactory__sinit = 0;
+! jfn AllBinaryArrayImageRotationAnimationFactory__clinit 0
+[ AllBinaryArrayImageRotationAnimationFactory__clinit;
+    if ((AllBinaryArrayImageRotationAnimationFactory__sinit ~= 0)) {
+        return 0;
+    }
+    AllBinaryArrayImageRotationAnimationFactory__sinit = 1;
+    BaseImageAnimationFactory__clinit();
+    return 0;
+    return 0;
+];
+! jfn AllBinaryArrayImageRotationAnimationFactory__initFields 1
+[ AllBinaryArrayImageRotationAnimationFactory__initFields this;
+    AllBinaryArrayImageRotationAnimationFactory__uset_imageArray(this, NullImage__sget_NULL_IMAGE_ARRAY());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AllBinaryArrayImageRotationAnimationFactory__s_createFactory_3__pOII 3
+[ AllBinaryArrayImageRotationAnimationFactory__s_createFactory_3__pOII p_image p_dx p_dy l_image l_dx l_dy l_arrayImageRotationAnimationFactory;
+    AllBinaryArrayImageRotationAnimationFactory__clinit();
+    l_image = p_image;
+    l_dx = p_dx;
+    l_dy = p_dy;
+    l_arrayImageRotationAnimationFactory = AllBinaryArrayImageRotationAnimationFactory__new_5(l_image, jm_getWidth_0(l_image), jm_getHeight_0(l_image), jidiv(jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()), jm_getGameControlFidelity_0(GameConfigurationCentral__s_getInstance_0())), AnimationBehaviorFactory__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_initDXY_2__hII(l_arrayImageRotationAnimationFactory, l_dx, l_dy);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_arrayImageRotationAnimationFactory;
+    return 0;
+    return 0;
+];
+! jfn AllBinaryArrayImageRotationAnimationFactory__s_createFactoryA_4__pOIII 4
+[ AllBinaryArrayImageRotationAnimationFactory__s_createFactoryA_4__pOIII p_image p_dx p_dy p_angleIncrement l_image l_dx l_dy l_angleIncrement l_arrayImageRotationAnimationFactory;
+    AllBinaryArrayImageRotationAnimationFactory__clinit();
+    l_image = p_image;
+    l_dx = p_dx;
+    l_dy = p_dy;
+    l_angleIncrement = p_angleIncrement;
+    l_arrayImageRotationAnimationFactory = AllBinaryArrayImageRotationAnimationFactory__new_5(l_image, jm_getWidth_0(l_image), jm_getHeight_0(l_image), l_angleIncrement, AnimationBehaviorFactory__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_initDXY_2__hII(l_arrayImageRotationAnimationFactory, l_dx, l_dy);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_arrayImageRotationAnimationFactory;
+    return 0;
+    return 0;
+];
+! jfn AllBinaryArrayImageRotationAnimationFactory__init_5 6
+[ AllBinaryArrayImageRotationAnimationFactory__init_5 this p_image p_width p_height p_angleIncrement p_animationBehaviorFactory l_image l_width l_height l_angleIncrement l_animationBehaviorFactory;
+    l_image = p_image;
+    l_width = p_width;
+    l_height = p_height;
+    l_angleIncrement = p_angleIncrement;
+    l_animationBehaviorFactory = p_animationBehaviorFactory;
+    BaseImageAnimationFactory__init_7(this, l_image, PrimitiveIntUtil__s_getArrayInstance_0(), l_width, l_height, 0, 0, l_animationBehaviorFactory);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AllBinaryArrayImageRotationAnimationFactory__initFields(this);
+    AllBinaryArrayImageRotationAnimationFactory__uset_angleIncrement(this, l_angleIncrement);
+    jm_init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AllBinaryArrayImageRotationAnimationFactory__new_5 5
+[ AllBinaryArrayImageRotationAnimationFactory__new_5 p_image p_width p_height p_angleIncrement p_animationBehaviorFactory this;
+    AllBinaryArrayImageRotationAnimationFactory__clinit();
+    this = jnew(jcid_AllBinaryArrayImageRotationAnimationFactory, jsize_AllBinaryArrayImageRotationAnimationFactory);
+    AllBinaryArrayImageRotationAnimationFactory__init_5(this, p_image, p_width, p_height, p_angleIncrement, p_animationBehaviorFactory);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AllBinaryArrayImageRotationAnimationFactory__m_init_0 1
+[ AllBinaryArrayImageRotationAnimationFactory__m_init_0 this;
+    jm_setImageArray_1__hU(this, jm_generate_3__hUII(ImageToRotationImageArrayUtil__s_getInstance_0(), jm_getImage_0(this), jm_getAngleIncrement_0(this), jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AllBinaryArrayImageRotationAnimationFactory__m_initDXY_2__pII 3
+[ AllBinaryArrayImageRotationAnimationFactory__m_initDXY_2__pII this p_dx p_dy l_dx l_dy;
+    l_dx = p_dx;
+    l_dy = p_dy;
+    jsetf_dx(AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this), l_dx);
+    jsetf_dy(AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this), l_dy);
+    jsetf_originalDx(AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this), l_dx);
+    jsetf_originalDy(AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this), l_dy);
+    return 0;
+    return 0;
+];
+! jfn AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI 2
+[ AllBinaryArrayImageRotationAnimationFactory__m_getInstance_1__pI this p_instanceId l_instanceId l_scaledImageArray l_size l_image l_index jfirst_N74391;
+    l_instanceId = p_instanceId;
+    l_scaledImageArray = jr_newArray(jr_alen(AllBinaryArrayImageRotationAnimationFactory__uget_imageArray(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_size = jr_alen(l_scaledImageArray);
+    l_image = jm_getImage_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_index = 0;
+    jfirst_N74391 = 1;
+    while (1) {
+        if ((~~ jfirst_N74391)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N74391 = 0;
+        if ((~~ (l_index < l_size))) {
+            break;
+        }
+        jr_aset(l_scaledImageArray, l_index, jm_createImage_5__hOIIII(AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(this), l_image, jm_getWidth_0(l_image), jm_getHeight_0(l_image), jgetf_scaleWidth(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties(this))));
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if (((jgetf_dx(AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)) ~= 0) || (jgetf_dy(AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)) ~= 0))) {
+        jm_processAdjust_1__hO(AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(this), this);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        return AdjustedImageArrayRotationAnimation__new_6(l_scaledImageArray, AngleInfo__s_getInstance_1__hI(jr_i16(jm_getAngleIncrement_0(this))), jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()), jgetf_dx(AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_dy(AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jm_getOrCreateInstance_0(AllBinaryArrayImageRotationAnimationFactory__uget_animationBehaviorFactory(this)));
+    }
+    else {
+        return ImageArrayRotationAnimation__new_4(l_scaledImageArray, AngleInfo__s_getInstance_1__hI(jr_i16(jm_getAngleIncrement_0(this))), jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()), jm_getOrCreateInstance_0(AllBinaryArrayImageRotationAnimationFactory__uget_animationBehaviorFactory(this)));
+    }
+    return 0;
+    return 0;
+];
+! jfn AllBinaryArrayImageRotationAnimationFactory__m_setImageArray_1__pA 2
+[ AllBinaryArrayImageRotationAnimationFactory__m_setImageArray_1__pA this p_imageArray l_imageArray;
+    l_imageArray = p_imageArray;
+    AllBinaryArrayImageRotationAnimationFactory__uset_imageArray(this, l_imageArray);
+    return 0;
+    return 0;
+];
+! jfn AllBinaryArrayImageRotationAnimationFactory__m_getAngleIncrement_0 1
+[ AllBinaryArrayImageRotationAnimationFactory__m_getAngleIncrement_0 this;
+    return AllBinaryArrayImageRotationAnimationFactory__uget_angleIncrement(this);
+    return 0;
+    return 0;
+];
+! jcall AdjustedImageArrayRotationAnimation__new_6 6
+! jcall AllBinaryArrayImageRotationAnimationFactory__clinit 0
+! jcall AllBinaryArrayImageRotationAnimationFactory__initFields 1
+! jcall AllBinaryArrayImageRotationAnimationFactory__init_5 6
+! jcall AllBinaryArrayImageRotationAnimationFactory__new_5 5
+! jcall AllBinaryArrayImageRotationAnimationFactory__uget_angleIncrement 1
+! jcall AllBinaryArrayImageRotationAnimationFactory__uget_animationBehaviorFactory 1
+! jcall AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil 1
+! jcall AllBinaryArrayImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor 1
+! jcall AllBinaryArrayImageRotationAnimationFactory__uget_imageArray 1
+! jcall AllBinaryArrayImageRotationAnimationFactory__uget_scaleProperties 1
+! jcall AllBinaryArrayImageRotationAnimationFactory__uset_angleIncrement 2
+! jcall AllBinaryArrayImageRotationAnimationFactory__uset_imageArray 2
+! jcall AngleFactory__s_getInstance_0 0
+! jcall AngleInfo__s_getInstance_1__hI 1
+! jcall AnimationBehaviorFactory__s_getInstance_0 0
+! jcall BaseImageAnimationFactory__clinit 0
+! jcall BaseImageAnimationFactory__init_7 8
+! jcall GameConfigurationCentral__s_getInstance_0 0
+! jcall ImageArrayRotationAnimation__new_4 4
+! jcall ImageToRotationImageArrayUtil__s_getInstance_0 0
+! jcall NullImage__sget_NULL_IMAGE_ARRAY 0
+! jcall PrimitiveIntUtil__s_getArrayInstance_0 0
+! jcall jgetf_TOTAL_ANGLE 1
+! jcall jgetf_dx 1
+! jcall jgetf_dy 1
+! jcall jgetf_scaleHeight 1
+! jcall jgetf_scaleWidth 1
+! jcall jidiv 2
+! jcall jm_createImage_5__hOIIII 6
+! jcall jm_generate_3__hUII 4
+! jcall jm_getAngleIncrement_0 1
+! jcall jm_getGameControlFidelity_0 1
+! jcall jm_getHeight_0 1
+! jcall jm_getImage_0 1
+! jcall jm_getOrCreateInstance_0 1
+! jcall jm_getWidth_0 1
+! jcall jm_initDXY_2__hII 3
+! jcall jm_init_0 1
+! jcall jm_processAdjust_1__hO 2
+! jcall jm_setImageArray_1__hU 2
+! jcall jnew 2
+! jcall jr_alen 1
+! jcall jr_aset 3
+! jcall jr_i16 1
+! jcall jr_newArray 1
+! jcall jsetf_dx 2
+! jcall jsetf_dy 2
+! jcall jsetf_originalDx 2
+! jcall jsetf_originalDy 2
+

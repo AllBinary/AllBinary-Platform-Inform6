@@ -1,0 +1,195 @@
+! jpackage org.allbinary.logic.visual.dhtml.html.table
+! jclass HtmlCell extends HtmlTag
+! jfield HtmlCell END START ENDTAG HEIGHT WIDTH height width before body after
+Global HtmlCell__sinit = 0;
+! jfn HtmlCell__clinit 0
+[ HtmlCell__clinit;
+    if ((HtmlCell__sinit ~= 0)) {
+        return 0;
+    }
+    HtmlCell__sinit = 1;
+    HtmlTag__clinit();
+    return 0;
+    return 0;
+];
+! jfn HtmlCell__initFields 1
+[ HtmlCell__initFields this;
+    HtmlCell__uset_END(this, jr_str(jr_lit(jls_cedf8da05466bb54)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    HtmlCell__uset_START(this, jr_str(jr_lit(jls_9aca3c19bda99f30)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    HtmlCell__uset_ENDTAG(this, jr_str(jr_lit(jls_9d8391103d027148)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    HtmlCell__uset_HEIGHT(this, jr_str(jr_lit(jls_b435e227d5dd201e)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    HtmlCell__uset_WIDTH(this, jr_str(jr_lit(jls_eaae26a6fb20ed3e)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn HtmlCell__init_4 5
+[ HtmlCell__init_4 this p_before p_width p_height p_after l_before l_width l_height l_after;
+    l_before = p_before;
+    l_width = p_width;
+    l_height = p_height;
+    l_after = p_after;
+    HtmlTag__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    HtmlCell__initFields(this);
+    HtmlCell__uset_before(this, jr_newString1(l_before));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    HtmlCell__uset_after(this, jr_newString1(l_after));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    HtmlCell__uset_height(this, jr_newString1(l_height));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    HtmlCell__uset_width(this, jr_newString1(l_width));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    HtmlCell__u_addAttribute_2__hSS(this, HtmlCell__uget_HEIGHT(this), HtmlCell__uget_height(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    HtmlCell__u_addAttribute_2__hSS(this, HtmlCell__uget_WIDTH(this), HtmlCell__uget_width(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn HtmlCell__new_4 4
+[ HtmlCell__new_4 p_before p_width p_height p_after this;
+    HtmlCell__clinit();
+    this = jnew(jcid_HtmlCell, jsize_HtmlCell);
+    HtmlCell__init_4(this, p_before, p_width, p_height, p_after);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn HtmlCell__m_addText_1__pS 2
+[ HtmlCell__m_addText_1__pS this p_body l_body;
+    l_body = p_body;
+    HtmlCell__uset_body(this, l_body);
+    return 0;
+    return 0;
+];
+! jfn HtmlCell__m_toString_0 1
+[ HtmlCell__m_toString_0 this l_stringUtil l_result l_attributeKeys l_attributeSize l_i jfirst_N67293 l_key l_value;
+    l_stringUtil = StringUtil__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_result = jgetf_EMPTY_STRING(l_stringUtil);
+    l_attributeKeys = jm_toArray_0(jm_keySet_0(HtmlCell__uget_otherAttributes(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_attributeSize = jr_alen(l_attributeKeys);
+    l_result = HtmlCell__uget_before(this);
+    l_result = jr_concat(l_result, HtmlCell__uget_START(this));
+    l_result = jr_concat(l_result, jr_str(jr_lit(jls_7215ee9c7d9dc229)));
+    l_i = 0;
+    jfirst_N67293 = 1;
+    while (1) {
+        if ((~~ jfirst_N67293)) {
+            l_i = (l_i + 1);
+        }
+        jfirst_N67293 = 0;
+        if ((~~ (l_i < l_attributeSize))) {
+            break;
+        }
+        l_key = jr_aget(l_attributeKeys, l_i);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_value = jm_get_1__hS(HtmlCell__uget_otherAttributes(this), l_key);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if (((l_value ~= 0) && (jm_compareTo_1__hS(l_value, jgetf_EMPTY_STRING(l_stringUtil)) ~= 0))) {
+            l_result = jr_concat(l_result, l_key);
+            l_result = jr_concat(l_result, jr_str(jr_lit(jls_a14be29cc67335fd)));
+            l_result = jr_concat(l_result, l_value);
+            l_result = jr_concat(l_result, jr_str(jr_lit(jls_242d52f44e3f33dd)));
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_result = jr_concat(l_result, HtmlCell__uget_END(this));
+    l_result = jr_concat(l_result, HtmlCell__uget_body(this));
+    l_result = jr_concat(l_result, HtmlCell__uget_ENDTAG(this));
+    l_result = jr_concat(l_result, HtmlCell__uget_after(this));
+    return l_result;
+    return 0;
+    return 0;
+];
+! jstr jls_242d52f44e3f33dd 34 32
+! jstr jls_7215ee9c7d9dc229 32
+! jstr jls_9aca3c19bda99f30 60 116 100 32
+! jstr jls_9d8391103d027148 60 47 116 100 62
+! jstr jls_a14be29cc67335fd 61 34
+! jstr jls_b435e227d5dd201e 104 101 105 103 104 116
+! jstr jls_cedf8da05466bb54 62
+! jstr jls_eaae26a6fb20ed3e 119 105 100 116 104
+! jcall HtmlCell__clinit 0
+! jcall HtmlCell__initFields 1
+! jcall HtmlCell__init_4 5
+! jcall HtmlCell__u_addAttribute_2__hSS 3
+! jcall HtmlCell__uget_END 1
+! jcall HtmlCell__uget_ENDTAG 1
+! jcall HtmlCell__uget_HEIGHT 1
+! jcall HtmlCell__uget_START 1
+! jcall HtmlCell__uget_WIDTH 1
+! jcall HtmlCell__uget_after 1
+! jcall HtmlCell__uget_before 1
+! jcall HtmlCell__uget_body 1
+! jcall HtmlCell__uget_height 1
+! jcall HtmlCell__uget_otherAttributes 1
+! jcall HtmlCell__uget_width 1
+! jcall HtmlCell__uset_END 2
+! jcall HtmlCell__uset_ENDTAG 2
+! jcall HtmlCell__uset_HEIGHT 2
+! jcall HtmlCell__uset_START 2
+! jcall HtmlCell__uset_WIDTH 2
+! jcall HtmlCell__uset_after 2
+! jcall HtmlCell__uset_before 2
+! jcall HtmlCell__uset_body 2
+! jcall HtmlCell__uset_height 2
+! jcall HtmlCell__uset_width 2
+! jcall HtmlTag__clinit 0
+! jcall HtmlTag__init_0 1
+! jcall StringUtil__s_getInstance_0 0
+! jcall jgetf_EMPTY_STRING 1
+! jcall jm_compareTo_1__hS 2
+! jcall jm_get_1__hS 2
+! jcall jm_keySet_0 1
+! jcall jm_toArray_0 1
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_alen 1
+! jcall jr_concat 2
+! jcall jr_lit 1
+! jcall jr_newString1 1
+! jcall jr_str 1
+

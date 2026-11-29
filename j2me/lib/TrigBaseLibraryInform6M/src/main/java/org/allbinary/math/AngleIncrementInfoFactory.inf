@@ -1,0 +1,110 @@
+! jpackage org.allbinary.math
+! jclass AngleIncrementInfoFactory extends Object
+! jfield AngleIncrementInfoFactory angleIncrementInfo
+Global AngleIncrementInfoFactory__sinit = 0;
+Global AngleIncrementInfoFactory__sv_instance = 0;
+! jfn AngleIncrementInfoFactory__sget_instance 0
+[ AngleIncrementInfoFactory__sget_instance;
+    AngleIncrementInfoFactory__clinit();
+    return AngleIncrementInfoFactory__sv_instance;
+    return 0;
+];
+! jfn AngleIncrementInfoFactory__sset_instance 1
+[ AngleIncrementInfoFactory__sset_instance v;
+    AngleIncrementInfoFactory__clinit();
+    AngleIncrementInfoFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn AngleIncrementInfoFactory__clinit 0
+[ AngleIncrementInfoFactory__clinit;
+    if ((AngleIncrementInfoFactory__sinit ~= 0)) {
+        return 0;
+    }
+    AngleIncrementInfoFactory__sinit = 1;
+    Object__clinit();
+    AngleIncrementInfoFactory__sv_instance = AngleIncrementInfoFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn AngleIncrementInfoFactory__initFields 1
+[ AngleIncrementInfoFactory__initFields this;
+    AngleIncrementInfoFactory__uset_angleIncrementInfo(this, jr_newArray(jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AngleIncrementInfoFactory__init_0 1
+[ AngleIncrementInfoFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return AngleIncrementInfoFactory__initFields(this);
+    return 0;
+];
+! jfn AngleIncrementInfoFactory__new_0 0
+[ AngleIncrementInfoFactory__new_0 this;
+    AngleIncrementInfoFactory__clinit();
+    this = jnew(jcid_AngleIncrementInfoFactory, jsize_AngleIncrementInfoFactory);
+    AngleIncrementInfoFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AngleIncrementInfoFactory__s_getInstance_0 0
+[ AngleIncrementInfoFactory__s_getInstance_0;
+    AngleIncrementInfoFactory__clinit();
+    return AngleIncrementInfoFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn AngleIncrementInfoFactory__m_getAt_1__pI 2
+[ AngleIncrementInfoFactory__m_getAt_1__pI this p_angleIncrement l_angleIncrement l_halfAngleIncrement l_angleIncrementInfo l_angleIncrementInfoCanBeNull;
+    l_angleIncrement = p_angleIncrement;
+    l_halfAngleIncrement = (jishr(l_angleIncrement, 1));
+    l_angleIncrementInfo = 0;
+    l_angleIncrementInfoCanBeNull = jr_aget(AngleIncrementInfoFactory__uget_angleIncrementInfo(this), l_halfAngleIncrement);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((l_angleIncrementInfoCanBeNull == 0)) {
+        l_angleIncrementInfo = AngleIncrementInfo__new_1(l_angleIncrement);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jr_aset(AngleIncrementInfoFactory__uget_angleIncrementInfo(this), l_halfAngleIncrement, l_angleIncrementInfo);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        return l_angleIncrementInfo;
+    }
+    else {
+        l_angleIncrementInfo = l_angleIncrementInfoCanBeNull;
+    }
+    return l_angleIncrementInfo;
+    return 0;
+    return 0;
+];
+! jcall AngleFactory__s_getInstance_0 0
+! jcall AngleIncrementInfoFactory__clinit 0
+! jcall AngleIncrementInfoFactory__initFields 1
+! jcall AngleIncrementInfoFactory__init_0 1
+! jcall AngleIncrementInfoFactory__new_0 0
+! jcall AngleIncrementInfoFactory__sget_instance 0
+! jcall AngleIncrementInfoFactory__uget_angleIncrementInfo 1
+! jcall AngleIncrementInfoFactory__uset_angleIncrementInfo 2
+! jcall AngleIncrementInfo__new_1 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jgetf_TOTAL_ANGLE 1
+! jcall jishr 2
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_aset 3
+! jcall jr_newArray 1
+

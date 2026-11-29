@@ -1,0 +1,62 @@
+! jpackage org.allbinary.logic.visual.transform.info
+! jclass TransformInfoInterfaceView extends Object implements DomNodeInterface
+! jfield TransformInfoInterfaceView transformInfoInterface
+Global TransformInfoInterfaceView__sinit = 0;
+! jfn TransformInfoInterfaceView__clinit 0
+[ TransformInfoInterfaceView__clinit;
+    if ((TransformInfoInterfaceView__sinit ~= 0)) {
+        return 0;
+    }
+    TransformInfoInterfaceView__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn TransformInfoInterfaceView__initFields 1
+[ TransformInfoInterfaceView__initFields this;
+    return 0;
+    return 0;
+];
+! jfn TransformInfoInterfaceView__init_1 2
+[ TransformInfoInterfaceView__init_1 this p_transformInfoInterface l_transformInfoInterface;
+    l_transformInfoInterface = p_transformInfoInterface;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TransformInfoInterfaceView__initFields(this);
+    TransformInfoInterfaceView__uset_transformInfoInterface(this, l_transformInfoInterface);
+    return 0;
+    return 0;
+];
+! jfn TransformInfoInterfaceView__new_1 1
+[ TransformInfoInterfaceView__new_1 p_transformInfoInterface this;
+    TransformInfoInterfaceView__clinit();
+    this = jnew(jcid_TransformInfoInterfaceView, jsize_TransformInfoInterfaceView);
+    TransformInfoInterfaceView__init_1(this, p_transformInfoInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn TransformInfoInterfaceView__m_toXmlNode_1__pO 2
+[ TransformInfoInterfaceView__m_toXmlNode_1__pO this p_document l_document;
+    l_document = p_document;
+    return ModDomHelper__s_createNameValueNodes_3__hOSU(l_document, jgetf_NAME(TransformInfoData__s_getInstance_0()), jm_toHashMap_0(TransformInfoInterfaceView__uget_transformInfoInterface(this)));
+    return 0;
+    return 0;
+];
+! jcall ModDomHelper__s_createNameValueNodes_3__hOSU 3
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall TransformInfoData__s_getInstance_0 0
+! jcall TransformInfoInterfaceView__clinit 0
+! jcall TransformInfoInterfaceView__initFields 1
+! jcall TransformInfoInterfaceView__init_1 2
+! jcall TransformInfoInterfaceView__uget_transformInfoInterface 1
+! jcall TransformInfoInterfaceView__uset_transformInfoInterface 2
+! jcall jgetf_NAME 1
+! jcall jm_toHashMap_0 1
+! jcall jnew 2
+

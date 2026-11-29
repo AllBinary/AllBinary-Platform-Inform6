@@ -1,0 +1,85 @@
+! jpackage org.allbinary.input.automation.actions.script
+! jclass JTreeInterfaceFactory extends Object
+! jfield JTreeInterfaceFactory jTreeInterface
+Global JTreeInterfaceFactory__sinit = 0;
+Global JTreeInterfaceFactory__sv_instance = 0;
+! jfn JTreeInterfaceFactory__sget_instance 0
+[ JTreeInterfaceFactory__sget_instance;
+    JTreeInterfaceFactory__clinit();
+    return JTreeInterfaceFactory__sv_instance;
+    return 0;
+];
+! jfn JTreeInterfaceFactory__sset_instance 1
+[ JTreeInterfaceFactory__sset_instance v;
+    JTreeInterfaceFactory__clinit();
+    JTreeInterfaceFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn JTreeInterfaceFactory__clinit 0
+[ JTreeInterfaceFactory__clinit;
+    if ((JTreeInterfaceFactory__sinit ~= 0)) {
+        return 0;
+    }
+    JTreeInterfaceFactory__sinit = 1;
+    Object__clinit();
+    JTreeInterfaceFactory__sv_instance = JTreeInterfaceFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn JTreeInterfaceFactory__initFields 1
+[ JTreeInterfaceFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn JTreeInterfaceFactory__init_0 1
+[ JTreeInterfaceFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return JTreeInterfaceFactory__initFields(this);
+    return 0;
+];
+! jfn JTreeInterfaceFactory__new_0 0
+[ JTreeInterfaceFactory__new_0 this;
+    JTreeInterfaceFactory__clinit();
+    this = jnew(jcid_JTreeInterfaceFactory, jsize_JTreeInterfaceFactory);
+    JTreeInterfaceFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn JTreeInterfaceFactory__s_getInstance_0 0
+[ JTreeInterfaceFactory__s_getInstance_0;
+    JTreeInterfaceFactory__clinit();
+    return JTreeInterfaceFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn JTreeInterfaceFactory__m_set_1__pO 2
+[ JTreeInterfaceFactory__m_set_1__pO this p_jTreeInterface l_jTreeInterface;
+    l_jTreeInterface = p_jTreeInterface;
+    JTreeInterfaceFactory__uset_jTreeInterface(this, l_jTreeInterface);
+    return 0;
+    return 0;
+];
+! jfn JTreeInterfaceFactory__m_getJTreeInterface_0 1
+[ JTreeInterfaceFactory__m_getJTreeInterface_0 this;
+    return JTreeInterfaceFactory__uget_jTreeInterface(this);
+    return 0;
+    return 0;
+];
+! jcall JTreeInterfaceFactory__clinit 0
+! jcall JTreeInterfaceFactory__initFields 1
+! jcall JTreeInterfaceFactory__init_0 1
+! jcall JTreeInterfaceFactory__new_0 0
+! jcall JTreeInterfaceFactory__sget_instance 0
+! jcall JTreeInterfaceFactory__uget_jTreeInterface 1
+! jcall JTreeInterfaceFactory__uset_jTreeInterface 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

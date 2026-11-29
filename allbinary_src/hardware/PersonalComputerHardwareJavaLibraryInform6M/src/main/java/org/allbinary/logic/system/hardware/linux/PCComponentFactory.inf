@@ -1,0 +1,200 @@
+! jpackage org.allbinary.logic.system.hardware.linux
+! jclass PCComponentFactory extends Object
+! jfield PCComponentFactory logUtil componentFactory
+Global PCComponentFactory__sinit = 0;
+Global PCComponentFactory__sv_instance = 0;
+! jfn PCComponentFactory__sget_instance 0
+[ PCComponentFactory__sget_instance;
+    PCComponentFactory__clinit();
+    return PCComponentFactory__sv_instance;
+    return 0;
+];
+! jfn PCComponentFactory__sset_instance 1
+[ PCComponentFactory__sset_instance v;
+    PCComponentFactory__clinit();
+    PCComponentFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn PCComponentFactory__clinit 0
+[ PCComponentFactory__clinit;
+    if ((PCComponentFactory__sinit ~= 0)) {
+        return 0;
+    }
+    PCComponentFactory__sinit = 1;
+    Object__clinit();
+    PCComponentFactory__sv_instance = PCComponentFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn PCComponentFactory__initFields 1
+[ PCComponentFactory__initFields this;
+    PCComponentFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCComponentFactory__uset_componentFactory(this, ComponentFactory__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn PCComponentFactory__s_getInstance_0 0
+[ PCComponentFactory__s_getInstance_0;
+    PCComponentFactory__clinit();
+    return PCComponentFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn PCComponentFactory__init_0 1
+[ PCComponentFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PCComponentFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn PCComponentFactory__new_0 0
+[ PCComponentFactory__new_0 this;
+    PCComponentFactory__clinit();
+    this = jnew(jcid_PCComponentFactory, jsize_PCComponentFactory);
+    PCComponentFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn PCComponentFactory__m_getInstance_2__pSS 3
+[ PCComponentFactory__m_getInstance_2__pSS this p_component p_componentData l_component l_componentData l_e l_commonStrings;
+    l_component = p_component;
+    l_componentData = p_componentData;
+    while (1) {
+        if ((l_component ~= 0)) {
+            if ((jm_compareTo_1__hS(l_component, jm_toString_0(jgetf_ETHERNET(PCComponentFactory__uget_componentFactory(this)))) == 0)) {
+                return Ethernet__new_1(l_componentData);
+            }
+            else if ((jm_compareTo_1__hS(l_component, jm_toString_0(jgetf_BRIDGE(PCComponentFactory__uget_componentFactory(this)))) == 0)) {
+                return Bridge__new_1(l_componentData);
+            }
+            else if ((jm_compareTo_1__hS(l_component, jm_toString_0(jgetf_IDE(PCComponentFactory__uget_componentFactory(this)))) == 0)) {
+                return HardDriveController__new_1(l_componentData);
+            }
+            else if ((jm_compareTo_1__hS(l_component, jm_toString_0(jgetf_MULTIMEDIA(PCComponentFactory__uget_componentFactory(this)))) == 0)) {
+                return Media__new_1(l_componentData);
+            }
+            else if ((jm_compareTo_1__hS(l_component, jm_toString_0(jgetf_SCSI(PCComponentFactory__uget_componentFactory(this)))) == 0)) {
+                return HardDriveController__new_1(l_componentData);
+            }
+            else if ((jm_compareTo_1__hS(l_component, jm_toString_0(jgetf_USB(PCComponentFactory__uget_componentFactory(this)))) == 0)) {
+                return Usb__new_1(l_componentData);
+            }
+            else if ((jm_compareTo_1__hS(l_component, jm_toString_0(jgetf_VGA(PCComponentFactory__uget_componentFactory(this)))) == 0)) {
+                return Video__new_1(l_componentData);
+            }
+            else if ((jm_compareTo_1__hS(l_component, jm_toString_0(jgetf_PCI(PCComponentFactory__uget_componentFactory(this)))) == 0)) {
+                return PCI__new_1(l_componentData);
+            }
+        }
+        return Unknown__new_1(l_componentData);
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        l_commonStrings = CommonStrings__s_getInstance_0();
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(PCComponentFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return Unknown__new_1(jgetf_EXCEPTION(l_commonStrings));
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn PCComponentFactory__m_getComponentType_1__pS 2
+[ PCComponentFactory__m_getComponentType_1__pS this p_component l_component;
+    l_component = p_component;
+    if ((jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_ETHERNET(PCComponentFactory__uget_componentFactory(this)))) >= 0)) {
+        return jm_toString_0(jgetf_ETHERNET(PCComponentFactory__uget_componentFactory(this)));
+    }
+    else if ((jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_BRIDGE(PCComponentFactory__uget_componentFactory(this)))) >= 0)) {
+        return jm_toString_0(jgetf_BRIDGE(PCComponentFactory__uget_componentFactory(this)));
+    }
+    else if ((jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_IDE(PCComponentFactory__uget_componentFactory(this)))) >= 0)) {
+        return jm_toString_0(jgetf_IDE(PCComponentFactory__uget_componentFactory(this)));
+    }
+    else if ((jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_MULTIMEDIA(PCComponentFactory__uget_componentFactory(this)))) >= 0)) {
+        return jm_toString_0(jgetf_MULTIMEDIA(PCComponentFactory__uget_componentFactory(this)));
+    }
+    else if ((jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_SCSI(PCComponentFactory__uget_componentFactory(this)))) >= 0)) {
+        return jm_toString_0(jgetf_SCSI(PCComponentFactory__uget_componentFactory(this)));
+    }
+    else if ((jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_USB(PCComponentFactory__uget_componentFactory(this)))) >= 0)) {
+        return jm_toString_0(jgetf_USB(PCComponentFactory__uget_componentFactory(this)));
+    }
+    else if ((jm_indexOf_1__hS(l_component, jm_toString_0(jgetf_VGA(PCComponentFactory__uget_componentFactory(this)))) >= 0)) {
+        return jm_toString_0(jgetf_VGA(PCComponentFactory__uget_componentFactory(this)));
+    }
+    else if ((jm_compareTo_1__hS(l_component, jm_toString_0(jgetf_PCI(PCComponentFactory__uget_componentFactory(this)))) == 0)) {
+        return jm_toString_0(jgetf_PCI(PCComponentFactory__uget_componentFactory(this)));
+    }
+    return jm_toString_0(jgetf_UNKNOWN(PCComponentFactory__uget_componentFactory(this)));
+    return 0;
+    return 0;
+];
+! jcall Bridge__new_1 1
+! jcall CommonStrings__s_getInstance_0 0
+! jcall ComponentFactory__s_getInstance_0 0
+! jcall Ethernet__new_1 1
+! jcall HardDriveController__new_1 1
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall Media__new_1 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall PCComponentFactory__clinit 0
+! jcall PCComponentFactory__initFields 1
+! jcall PCComponentFactory__init_0 1
+! jcall PCComponentFactory__new_0 0
+! jcall PCComponentFactory__sget_instance 0
+! jcall PCComponentFactory__uget_componentFactory 1
+! jcall PCComponentFactory__uget_logUtil 1
+! jcall PCComponentFactory__uset_componentFactory 2
+! jcall PCComponentFactory__uset_logUtil 2
+! jcall PCI__new_1 1
+! jcall Unknown__new_1 1
+! jcall Usb__new_1 1
+! jcall Video__new_1 1
+! jcall jgetf_BRIDGE 1
+! jcall jgetf_ETHERNET 1
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_FACTORYERROR 1
+! jcall jgetf_GET_INSTANCE 1
+! jcall jgetf_IDE 1
+! jcall jgetf_MULTIMEDIA 1
+! jcall jgetf_PCI 1
+! jcall jgetf_SCSI 1
+! jcall jgetf_UNKNOWN 1
+! jcall jgetf_USB 1
+! jcall jgetf_VGA 1
+! jcall jm_compareTo_1__hS 2
+! jcall jm_contains_1__hU 2
+! jcall jm_indexOf_1__hS 2
+! jcall jm_put_4__hSOSU 5
+! jcall jm_toString_0 1
+! jcall jnew 2
+! jcall jr_catch 1
+

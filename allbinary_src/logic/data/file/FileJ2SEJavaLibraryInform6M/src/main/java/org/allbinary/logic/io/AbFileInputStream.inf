@@ -1,0 +1,66 @@
+! jpackage org.allbinary.logic.io
+! jclass AbFileInputStream extends FileInputStream
+Global AbFileInputStream__sinit = 0;
+! jfn AbFileInputStream__clinit 0
+[ AbFileInputStream__clinit;
+    if ((AbFileInputStream__sinit ~= 0)) {
+        return 0;
+    }
+    AbFileInputStream__sinit = 1;
+    FileInputStream__clinit();
+    return 0;
+    return 0;
+];
+! jfn AbFileInputStream__initFields 1
+[ AbFileInputStream__initFields this;
+    return 0;
+    return 0;
+];
+! jfn AbFileInputStream__init_1 2
+[ AbFileInputStream__init_1 this p_name l_name;
+    l_name = p_name;
+    FileInputStream__init_1(this, l_name);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AbFileInputStream__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn AbFileInputStream__new_1 1
+[ AbFileInputStream__new_1 p_name this;
+    AbFileInputStream__clinit();
+    this = jnew(jcid_AbFileInputStream, jsize_AbFileInputStream);
+    AbFileInputStream__init_1(this, p_name);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AbFileInputStream__s_createFromAbFile_1__pO 1
+[ AbFileInputStream__s_createFromAbFile_1__pO p_file l_file;
+    AbFileInputStream__clinit();
+    l_file = p_file;
+    return AbFileInputStream__new_1(jm_getPath_0(AbFileNativeUtil__s_get_1__hO(l_file)));
+    return 0;
+    return 0;
+];
+! jfn AbFileInputStream__s_createFromFile_1__pO 1
+[ AbFileInputStream__s_createFromFile_1__pO p_file l_file;
+    AbFileInputStream__clinit();
+    l_file = p_file;
+    return AbFileInputStream__new_1(jm_getPath_0(l_file));
+    return 0;
+    return 0;
+];
+! jcall AbFileInputStream__clinit 0
+! jcall AbFileInputStream__initFields 1
+! jcall AbFileInputStream__init_1 2
+! jcall AbFileInputStream__new_1 1
+! jcall AbFileNativeUtil__s_get_1__hO 1
+! jcall FileInputStream__clinit 0
+! jcall FileInputStream__init_1 2
+! jcall jm_getPath_0 1
+! jcall jnew 2
+

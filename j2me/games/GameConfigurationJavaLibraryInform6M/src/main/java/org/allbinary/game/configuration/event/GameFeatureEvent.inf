@@ -1,0 +1,65 @@
+! jpackage org.allbinary.game.configuration.event
+! jclass GameFeatureEvent extends AllBinaryEventObject
+! jfield GameFeatureEvent whatChanged
+Global GameFeatureEvent__sinit = 0;
+! jfn GameFeatureEvent__clinit 0
+[ GameFeatureEvent__clinit;
+    if ((GameFeatureEvent__sinit ~= 0)) {
+        return 0;
+    }
+    GameFeatureEvent__sinit = 1;
+    AllBinaryEventObject__clinit();
+    return 0;
+    return 0;
+];
+! jfn GameFeatureEvent__initFields 1
+[ GameFeatureEvent__initFields this;
+    return 0;
+    return 0;
+];
+! jfn GameFeatureEvent__init_2 3
+[ GameFeatureEvent__init_2 this p_anyType p_whatChanged l_anyType l_whatChanged;
+    l_anyType = p_anyType;
+    l_whatChanged = p_whatChanged;
+    AllBinaryEventObject__init_1(this, l_anyType);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GameFeatureEvent__initFields(this);
+    GameFeatureEvent__uset_whatChanged(this, l_whatChanged);
+    return 0;
+    return 0;
+];
+! jfn GameFeatureEvent__new_2 2
+[ GameFeatureEvent__new_2 p_anyType p_whatChanged this;
+    GameFeatureEvent__clinit();
+    this = jnew(jcid_GameFeatureEvent, jsize_GameFeatureEvent);
+    GameFeatureEvent__init_2(this, p_anyType, p_whatChanged);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn GameFeatureEvent__m_getWhatChanged_0 1
+[ GameFeatureEvent__m_getWhatChanged_0 this;
+    return GameFeatureEvent__uget_whatChanged(this);
+    return 0;
+    return 0;
+];
+! jfn GameFeatureEvent__m_getGameOption_0 1
+[ GameFeatureEvent__m_getGameOption_0 this;
+    return jm_getSource_0(this);
+    return 0;
+    return 0;
+];
+! jcall AllBinaryEventObject__clinit 0
+! jcall AllBinaryEventObject__init_1 2
+! jcall GameFeatureEvent__clinit 0
+! jcall GameFeatureEvent__initFields 1
+! jcall GameFeatureEvent__init_2 3
+! jcall GameFeatureEvent__uget_whatChanged 1
+! jcall GameFeatureEvent__uset_whatChanged 2
+! jcall jm_getSource_0 1
+! jcall jnew 2
+

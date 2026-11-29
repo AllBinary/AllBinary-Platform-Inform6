@@ -1,0 +1,72 @@
+! jpackage org.allbinary.game.configuration.persistance
+! jclass GamePersistanceSingleton extends KeyValuePersistance
+Global GamePersistanceSingleton__sinit = 0;
+Global GamePersistanceSingleton__sv_GAME_PERSISTANCE = 0;
+! jfn GamePersistanceSingleton__sget_GAME_PERSISTANCE 0
+[ GamePersistanceSingleton__sget_GAME_PERSISTANCE;
+    GamePersistanceSingleton__clinit();
+    return GamePersistanceSingleton__sv_GAME_PERSISTANCE;
+    return 0;
+];
+! jfn GamePersistanceSingleton__sset_GAME_PERSISTANCE 1
+[ GamePersistanceSingleton__sset_GAME_PERSISTANCE v;
+    GamePersistanceSingleton__clinit();
+    GamePersistanceSingleton__sv_GAME_PERSISTANCE = v;
+    return v;
+    return 0;
+];
+! jfn GamePersistanceSingleton__clinit 0
+[ GamePersistanceSingleton__clinit;
+    if ((GamePersistanceSingleton__sinit ~= 0)) {
+        return 0;
+    }
+    GamePersistanceSingleton__sinit = 1;
+    KeyValuePersistance__clinit();
+    GamePersistanceSingleton__sv_GAME_PERSISTANCE = GamePersistanceSingleton__new_0();
+    return 0;
+    return 0;
+];
+! jfn GamePersistanceSingleton__initFields 1
+[ GamePersistanceSingleton__initFields this;
+    return 0;
+    return 0;
+];
+! jfn GamePersistanceSingleton__s_getInstance_0 0
+[ GamePersistanceSingleton__s_getInstance_0;
+    GamePersistanceSingleton__clinit();
+    return GamePersistanceSingleton__sget_GAME_PERSISTANCE();
+    return 0;
+    return 0;
+];
+! jfn GamePersistanceSingleton__init_0 1
+[ GamePersistanceSingleton__init_0 this;
+    KeyValuePersistance__init_1(this, jgetf_SAVED_GAME_RECORD_ID(GamePersistanceStrings__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GamePersistanceSingleton__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn GamePersistanceSingleton__new_0 0
+[ GamePersistanceSingleton__new_0 this;
+    GamePersistanceSingleton__clinit();
+    this = jnew(jcid_GamePersistanceSingleton, jsize_GamePersistanceSingleton);
+    GamePersistanceSingleton__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall GamePersistanceSingleton__clinit 0
+! jcall GamePersistanceSingleton__initFields 1
+! jcall GamePersistanceSingleton__init_0 1
+! jcall GamePersistanceSingleton__new_0 0
+! jcall GamePersistanceSingleton__sget_GAME_PERSISTANCE 0
+! jcall GamePersistanceStrings__s_getInstance_0 0
+! jcall KeyValuePersistance__clinit 0
+! jcall KeyValuePersistance__init_1 2
+! jcall jgetf_SAVED_GAME_RECORD_ID 1
+! jcall jnew 2
+

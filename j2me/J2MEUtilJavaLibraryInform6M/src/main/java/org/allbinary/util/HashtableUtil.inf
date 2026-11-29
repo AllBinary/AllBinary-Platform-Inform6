@@ -1,0 +1,170 @@
+! jpackage org.allbinary.util
+! jclass HashtableUtil extends Object
+! jfield HashtableUtil enumerationUtil
+Global HashtableUtil__sinit = 0;
+Global HashtableUtil__sv_instance = 0;
+! jfn HashtableUtil__sget_instance 0
+[ HashtableUtil__sget_instance;
+    HashtableUtil__clinit();
+    return HashtableUtil__sv_instance;
+    return 0;
+];
+! jfn HashtableUtil__sset_instance 1
+[ HashtableUtil__sset_instance v;
+    HashtableUtil__clinit();
+    HashtableUtil__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn HashtableUtil__clinit 0
+[ HashtableUtil__clinit;
+    if ((HashtableUtil__sinit ~= 0)) {
+        return 0;
+    }
+    HashtableUtil__sinit = 1;
+    Object__clinit();
+    HashtableUtil__sv_instance = HashtableUtil__new_0();
+    return 0;
+    return 0;
+];
+! jfn HashtableUtil__initFields 1
+[ HashtableUtil__initFields this;
+    HashtableUtil__uset_enumerationUtil(this, EnumerationUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn HashtableUtil__init_0 1
+[ HashtableUtil__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return HashtableUtil__initFields(this);
+    return 0;
+];
+! jfn HashtableUtil__new_0 0
+[ HashtableUtil__new_0 this;
+    HashtableUtil__clinit();
+    this = jnew(jcid_HashtableUtil, jsize_HashtableUtil);
+    HashtableUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn HashtableUtil__s_getInstance_0 0
+[ HashtableUtil__s_getInstance_0;
+    HashtableUtil__clinit();
+    return HashtableUtil__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn HashtableUtil__m_putAll_2__pOO 3
+[ HashtableUtil__m_putAll_2__pOO this p_fromHashtable p_hashtable l_fromHashtable l_hashtable l_enumeration l_keyCanBeNull l_valueCanBeNull;
+    l_fromHashtable = p_fromHashtable;
+    l_hashtable = p_hashtable;
+    l_enumeration = jm_keys_0(l_fromHashtable);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_keyCanBeNull = 0;
+    l_valueCanBeNull = 0;
+    while (jm_hasMoreElements_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration)) {
+        l_keyCanBeNull = jm_nextElement_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_valueCanBeNull = jm_get_1__hO(l_hashtable, l_keyCanBeNull);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if ((l_valueCanBeNull == 0)) {
+        }
+        else {
+            jm_put_2__hOO(l_hashtable, l_keyCanBeNull, l_valueCanBeNull);
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn HashtableUtil__m_getKeysAsArray_1__pO 2
+[ HashtableUtil__m_getKeysAsArray_1__pO this p_hashtable l_hashtable l_objectArray l_index l_enumeration;
+    l_hashtable = p_hashtable;
+    l_objectArray = jr_newArray(jm_size_0(l_hashtable));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_index = 0;
+    l_enumeration = jm_keys_0(l_hashtable);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    while (jm_hasMoreElements_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration)) {
+        jr_aset(l_objectArray, (l_index++), jm_nextElement_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration));
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_objectArray;
+    return 0;
+    return 0;
+];
+! jfn HashtableUtil__m_getKeysAsList_1__pO 2
+[ HashtableUtil__m_getKeysAsList_1__pO this p_hashtable l_hashtable l_list l_enumeration;
+    l_hashtable = p_hashtable;
+    l_list = BasicArrayListS__new_1(jm_size_0(l_hashtable));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_enumeration = jm_keys_0(l_hashtable);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    while (jm_hasMoreElements_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration)) {
+        jm_add_1__hU(l_list, jm_nextElement_1__hO(HashtableUtil__uget_enumerationUtil(this), l_enumeration));
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_list;
+    return 0;
+    return 0;
+];
+! jcall BasicArrayListS__new_1 1
+! jcall EnumerationUtil__s_getInstance_0 0
+! jcall HashtableUtil__clinit 0
+! jcall HashtableUtil__initFields 1
+! jcall HashtableUtil__init_0 1
+! jcall HashtableUtil__new_0 0
+! jcall HashtableUtil__sget_instance 0
+! jcall HashtableUtil__uget_enumerationUtil 1
+! jcall HashtableUtil__uset_enumerationUtil 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jm_add_1__hU 2
+! jcall jm_get_1__hO 2
+! jcall jm_hasMoreElements_1__hO 2
+! jcall jm_keys_0 1
+! jcall jm_nextElement_1__hO 2
+! jcall jm_put_2__hOO 3
+! jcall jm_size_0 1
+! jcall jnew 2
+! jcall jr_aset 3
+! jcall jr_newArray 1
+

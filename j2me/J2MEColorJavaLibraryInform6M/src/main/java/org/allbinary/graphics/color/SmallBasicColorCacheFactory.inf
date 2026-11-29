@@ -1,0 +1,153 @@
+! jpackage org.allbinary.graphics.color
+! jclass SmallBasicColorCacheFactory extends Object
+! jfield SmallBasicColorCacheFactory SIZE INDEX_TO_COLOR BASIC_COLOR_ARRAY colorIndex
+Global SmallBasicColorCacheFactory__sinit = 0;
+Global SmallBasicColorCacheFactory__sv_instance = 0;
+! jfn SmallBasicColorCacheFactory__sget_instance 0
+[ SmallBasicColorCacheFactory__sget_instance;
+    SmallBasicColorCacheFactory__clinit();
+    return SmallBasicColorCacheFactory__sv_instance;
+    return 0;
+];
+! jfn SmallBasicColorCacheFactory__sset_instance 1
+[ SmallBasicColorCacheFactory__sset_instance v;
+    SmallBasicColorCacheFactory__clinit();
+    SmallBasicColorCacheFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn SmallBasicColorCacheFactory__clinit 0
+[ SmallBasicColorCacheFactory__clinit;
+    if ((SmallBasicColorCacheFactory__sinit ~= 0)) {
+        return 0;
+    }
+    SmallBasicColorCacheFactory__sinit = 1;
+    Object__clinit();
+    SmallBasicColorCacheFactory__sv_instance = SmallBasicColorCacheFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn SmallBasicColorCacheFactory__initFields 1
+[ SmallBasicColorCacheFactory__initFields this;
+    SmallBasicColorCacheFactory__uset_SIZE(this, 255);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    SmallBasicColorCacheFactory__uset_INDEX_TO_COLOR(this, jr_newArray(SmallBasicColorCacheFactory__uget_SIZE(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    SmallBasicColorCacheFactory__uset_BASIC_COLOR_ARRAY(this, jr_newArray(SmallBasicColorCacheFactory__uget_SIZE(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    SmallBasicColorCacheFactory__uset_colorIndex(this, 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn SmallBasicColorCacheFactory__s_getInstance_0 0
+[ SmallBasicColorCacheFactory__s_getInstance_0;
+    SmallBasicColorCacheFactory__clinit();
+    return SmallBasicColorCacheFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn SmallBasicColorCacheFactory__init_0 1
+[ SmallBasicColorCacheFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    SmallBasicColorCacheFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn SmallBasicColorCacheFactory__new_0 0
+[ SmallBasicColorCacheFactory__new_0 this;
+    SmallBasicColorCacheFactory__clinit();
+    this = jnew(jcid_SmallBasicColorCacheFactory, jsize_SmallBasicColorCacheFactory);
+    SmallBasicColorCacheFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn SmallBasicColorCacheFactory__m_add_1__pO 2
+[ SmallBasicColorCacheFactory__m_add_1__pO this p_basicDefaultColor l_basicDefaultColor;
+    l_basicDefaultColor = p_basicDefaultColor;
+    jr_aset(SmallBasicColorCacheFactory__uget_BASIC_COLOR_ARRAY(this), SmallBasicColorCacheFactory__uget_colorIndex(this), l_basicDefaultColor);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jr_aset(SmallBasicColorCacheFactory__uget_INDEX_TO_COLOR(this), SmallBasicColorCacheFactory__uget_colorIndex(this), jm_intValue_0(l_basicDefaultColor));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    SmallBasicColorCacheFactory__uset_colorIndex(this, (SmallBasicColorCacheFactory__uget_colorIndex(this) + 1));
+    return 0;
+    return 0;
+];
+! jfn SmallBasicColorCacheFactory__m_getAndOrCreate_1__pI 2
+[ SmallBasicColorCacheFactory__m_getAndOrCreate_1__pI this p_colorAsInt l_colorAsInt l_basicColor l_index jfirst_N66862 l_ALPHA_MASK;
+    l_colorAsInt = p_colorAsInt;
+    l_basicColor = 0;
+    l_index = 0;
+    jfirst_N66862 = 1;
+    while (1) {
+        if ((~~ jfirst_N66862)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N66862 = 0;
+        if ((~~ (l_index < SmallBasicColorCacheFactory__uget_SIZE(this)))) {
+            break;
+        }
+        if ((jr_aget(SmallBasicColorCacheFactory__uget_INDEX_TO_COLOR(this), l_index) == l_colorAsInt)) {
+            return jr_aget(SmallBasicColorCacheFactory__uget_BASIC_COLOR_ARRAY(this), l_index);
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_ALPHA_MASK = $FF000000;
+    l_basicColor = jm_createInstanceAN_3__hIIS(BasicColorFactory__s_getInstance_0(), ((l_colorAsInt & l_ALPHA_MASK)), ((l_colorAsInt & 16777215)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_1__hO(this, l_basicColor);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_basicColor;
+    return 0;
+    return 0;
+];
+! jcall BasicColorFactory__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall SmallBasicColorCacheFactory__clinit 0
+! jcall SmallBasicColorCacheFactory__initFields 1
+! jcall SmallBasicColorCacheFactory__init_0 1
+! jcall SmallBasicColorCacheFactory__new_0 0
+! jcall SmallBasicColorCacheFactory__sget_instance 0
+! jcall SmallBasicColorCacheFactory__uget_BASIC_COLOR_ARRAY 1
+! jcall SmallBasicColorCacheFactory__uget_INDEX_TO_COLOR 1
+! jcall SmallBasicColorCacheFactory__uget_SIZE 1
+! jcall SmallBasicColorCacheFactory__uget_colorIndex 1
+! jcall SmallBasicColorCacheFactory__uset_BASIC_COLOR_ARRAY 2
+! jcall SmallBasicColorCacheFactory__uset_INDEX_TO_COLOR 2
+! jcall SmallBasicColorCacheFactory__uset_SIZE 2
+! jcall SmallBasicColorCacheFactory__uset_colorIndex 2
+! jcall StringUtil__s_getInstance_0 0
+! jcall jgetf_EMPTY_STRING 1
+! jcall jm_add_1__hO 2
+! jcall jm_createInstanceAN_3__hIIS 4
+! jcall jm_intValue_0 1
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_aset 3
+! jcall jr_newArray 1
+

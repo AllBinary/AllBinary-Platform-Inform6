@@ -1,0 +1,47 @@
+! jpackage org.allbinary.game.tick
+! jclass TickableLayerManager extends LayerManager
+Global TickableLayerManager__sinit = 0;
+! jfn TickableLayerManager__clinit 0
+[ TickableLayerManager__clinit;
+    if ((TickableLayerManager__sinit ~= 0)) {
+        return 0;
+    }
+    TickableLayerManager__sinit = 1;
+    LayerManager__clinit();
+    return 0;
+    return 0;
+];
+! jfn TickableLayerManager__initFields 1
+[ TickableLayerManager__initFields this;
+    return 0;
+    return 0;
+];
+! jfn TickableLayerManager__init_0 1
+[ TickableLayerManager__init_0 this;
+    LayerManager__init_1(this, LayerManagerNoDebug__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TickableLayerManager__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn TickableLayerManager__new_0 0
+[ TickableLayerManager__new_0 this;
+    TickableLayerManager__clinit();
+    this = jnew(jcid_TickableLayerManager, jsize_TickableLayerManager);
+    TickableLayerManager__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall LayerManagerNoDebug__s_getInstance_0 0
+! jcall LayerManager__clinit 0
+! jcall LayerManager__init_1 2
+! jcall TickableLayerManager__clinit 0
+! jcall TickableLayerManager__initFields 1
+! jcall TickableLayerManager__init_0 1
+! jcall jnew 2
+

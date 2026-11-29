@@ -1,0 +1,126 @@
+! jpackage org.allbinary.game.layer.geological.resources
+! jclass GeologicalGameResources extends BasicGameResources
+Global GeologicalGameResources__sinit = 0;
+Global GeologicalGameResources__sv_instance = 0;
+! jfn GeologicalGameResources__sget_instance 0
+[ GeologicalGameResources__sget_instance;
+    GeologicalGameResources__clinit();
+    return GeologicalGameResources__sv_instance;
+    return 0;
+];
+! jfn GeologicalGameResources__sset_instance 1
+[ GeologicalGameResources__sset_instance v;
+    GeologicalGameResources__clinit();
+    GeologicalGameResources__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn GeologicalGameResources__clinit 0
+[ GeologicalGameResources__clinit;
+    if ((GeologicalGameResources__sinit ~= 0)) {
+        return 0;
+    }
+    GeologicalGameResources__sinit = 1;
+    BasicGameResources__clinit();
+    GeologicalGameResources__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    return 0;
+    return 0;
+];
+! jfn GeologicalGameResources__initFields 1
+[ GeologicalGameResources__initFields this;
+    return 0;
+    return 0;
+];
+! jfn GeologicalGameResources__s_getInstance_0 0
+[ GeologicalGameResources__s_getInstance_0;
+    GeologicalGameResources__clinit();
+    if ((GeologicalGameResources__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))) {
+        GeologicalGameResources__sset_instance(GeologicalGameResources__new_0());
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return GeologicalGameResources__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn GeologicalGameResources__init_0 1
+[ GeologicalGameResources__init_0 this l_ROOT l_SMALL l_MEDIUM l_SIZE_FOUR l_SIZE_FIVE l_SIZE_SIX l_SIZE;
+    BasicGameResources__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GeologicalGameResources__initFields(this);
+    l_ROOT = jr_str(jr_lit(jls_a905dfb2db6bdeec));
+    l_SMALL = jr_str(jr_lit(jls_78d853c7a5d73d7d));
+    l_MEDIUM = l_SMALL;
+    l_SIZE_FOUR = l_SMALL;
+    l_SIZE_FIVE = l_SMALL;
+    l_SIZE_SIX = l_SMALL;
+    l_SIZE = jr_ai5(jr_newArray(5), 0, l_SMALL, l_MEDIUM, l_SIZE_FOUR, l_SIZE_FIVE, l_SIZE_SIX);
+    BasicGameResources__m_init_2__hSA(this, l_ROOT, l_SIZE);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GeologicalGameResources__new_0 0
+[ GeologicalGameResources__new_0 this;
+    GeologicalGameResources__clinit();
+    this = jnew(jcid_GeologicalGameResources, jsize_GeologicalGameResources);
+    GeologicalGameResources__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn GeologicalGameResources__m_append_2__pSS 3
+[ GeologicalGameResources__m_append_2__pSS this p_ROOT p_sizeString l_ROOT l_sizeString;
+    l_ROOT = p_ROOT;
+    l_sizeString = p_sizeString;
+    BasicGameResources__m_append_2__hSS(this, l_ROOT, l_sizeString);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GeologicalGameResources__m_getString_0 1
+[ GeologicalGameResources__m_getString_0 this;
+    if (AndroidUtil__s_isAndroid_0()) {
+        return jm_getStringForFeature_1__hU(GameGraphicsResourceUtil__s_getInstance_0(), jgetf_SPRITE_QUARTER_ROTATION_GRAPHICS(GraphicsFeatureFactory__s_getInstance_0()));
+    }
+    else {
+        return BasicGameResources__m_getString_0(this);
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_78d853c7a5d73d7d 95 50 48 95 98 121 95 50 48 46 112 110 103
+! jstr jls_a905dfb2db6bdeec 47 114 101 115 111 117 114 99 101
+! jcall AndroidUtil__s_isAndroid_0 0
+! jcall BasicGameResources__clinit 0
+! jcall BasicGameResources__init_0 1
+! jcall BasicGameResources__m_append_2__hSS 3
+! jcall BasicGameResources__m_getString_0 1
+! jcall BasicGameResources__m_init_2__hSA 3
+! jcall GameGraphicsResourceUtil__s_getInstance_0 0
+! jcall GeologicalGameResources__clinit 0
+! jcall GeologicalGameResources__initFields 1
+! jcall GeologicalGameResources__init_0 1
+! jcall GeologicalGameResources__new_0 0
+! jcall GeologicalGameResources__sget_instance 0
+! jcall GeologicalGameResources__sset_instance 1
+! jcall GraphicsFeatureFactory__s_getInstance_0 0
+! jcall NullUtil__s_getInstance_0 0
+! jcall jgetf_NULL_OBJECT 1
+! jcall jgetf_SPRITE_QUARTER_ROTATION_GRAPHICS 1
+! jcall jm_getStringForFeature_1__hU 2
+! jcall jnew 2
+! jcall jr_ai5 7
+! jcall jr_lit 1
+! jcall jr_newArray 1
+! jcall jr_str 1
+

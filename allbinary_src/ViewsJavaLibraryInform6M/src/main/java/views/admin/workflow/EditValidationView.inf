@@ -1,0 +1,197 @@
+! jpackage views.admin.workflow
+! jclass EditValidationView extends WorkFlowView implements ValidationComponentInterface
+! jfield EditValidationView logUtil workFlowName
+Global EditValidationView__sinit = 0;
+! jfn EditValidationView__clinit 0
+[ EditValidationView__clinit;
+    if ((EditValidationView__sinit ~= 0)) {
+        return 0;
+    }
+    EditValidationView__sinit = 1;
+    WorkFlowView__clinit();
+    return 0;
+    return 0;
+];
+! jfn EditValidationView__initFields 1
+[ EditValidationView__initFields this;
+    EditValidationView__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn EditValidationView__init_1 2
+[ EditValidationView__init_1 this p_transformInfoInterface l_transformInfoInterface l_httpTransformInfoInterface;
+    l_transformInfoInterface = p_transformInfoInterface;
+    WorkFlowView__init_1(this, l_transformInfoInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    EditValidationView__initFields(this);
+    l_httpTransformInfoInterface = jm_getTransformInfoInterface_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    EditValidationView__uset_workFlowName(this, jm_getParameter_1__hS(jm_getRequest_0(jm_getPageContext_0(l_httpTransformInfoInterface)), jgetf_NAME(WorkFlowData__s_getInstance_0())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn EditValidationView__new_1 1
+[ EditValidationView__new_1 p_transformInfoInterface this;
+    EditValidationView__clinit();
+    this = jnew(jcid_EditValidationView, jsize_EditValidationView);
+    EditValidationView__init_1(this, p_transformInfoInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn EditValidationView__m_isValid_0 1
+[ EditValidationView__m_isValid_0 this l_e;
+    while (1) {
+        if ((EditValidationView__uget_workFlowName(this) == 0)) {
+            return 0;
+        }
+        if ((jm_get_2__hSS(jm_create2_0(WorkFlowEntityFactory__s_getInstance_0()), EditValidationView__uget_workFlowName(this), jm_getStoreName_0(jm_getTransformInfoInterface_0(this))) == 0)) {
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+                jm_putF_3__hSOS(EditValidationView__uget_logUtil(this), jr_str(jr_lit(jls_96acb8aea1674829)), this, jgetf_IS_VALID(EditValidationView__uget_commonStrings(this)));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+            }
+            return 0;
+        }
+        return 1;
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(EditValidationView__uget_logUtil(this), jr_str(jr_lit(jls_cf4fe4ac1f89af91)), this, jgetf_IS_VALID(EditValidationView__uget_commonStrings(this)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return 0;
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn EditValidationView__m_validationInfo_0 1
+[ EditValidationView__m_validationInfo_0 this l_stringBuffer l_e;
+    while (1) {
+        l_stringBuffer = StringMaker__new_0();
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if ((EditValidationView__uget_workFlowName(this) == 0)) {
+            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_53a3a380e885dca1)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        if ((jm_get_2__hSS(jm_create2_0(WorkFlowEntityFactory__s_getInstance_0()), EditValidationView__uget_workFlowName(this), jm_getStoreName_0(jm_getTransformInfoInterface_0(this))) == 0)) {
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+                jm_putF_3__hSOS(EditValidationView__uget_logUtil(this), jr_str(jr_lit(jls_96acb8aea1674829)), this, jr_str(jr_lit(jls_214e90bdefb51a26)));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+            }
+            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_0e684cca914cb6c7)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        return jm_toString_0(l_stringBuffer);
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(EditValidationView__uget_logUtil(this), jr_str(jr_lit(jls_9ecf65e27f9ebd5e)), this, jr_str(jr_lit(jls_214e90bdefb51a26)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return jr_str(jr_lit(jls_ecb5124b1671ae89));
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn EditValidationView__m_toValidationInfoDoc_0 1
+[ EditValidationView__m_toValidationInfoDoc_0 this;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn EditValidationView__m_toValidationInfoNode_1__pO 2
+[ EditValidationView__m_toValidationInfoNode_1__pO this p_document l_document;
+    l_document = p_document;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn EditValidationView__m_getTransformInfoInterface_0 1
+[ EditValidationView__m_getTransformInfoInterface_0 this;
+    return WorkFlowView__m_getTransformInfoInterface_0(this);
+    return 0;
+    return 0;
+];
+! jstr jls_0e684cca914cb6c7 87 111 114 107 70 108 111 119 32 100 111 101 115 32 110 111 116 32 101 120 105 115 116 60 98 114 32 47 62
+! jstr jls_214e90bdefb51a26 118 97 108 105 100 97 116 105 111 110 73 110 102 111 40 41
+! jstr jls_53a3a380e885dca1 87 111 114 107 70 108 111 119 32 110 97 109 101 32 105 115 32 105 110 118 97 108 105 100 60 98 114 32 47 62
+! jstr jls_96acb8aea1674829 87 111 114 107 70 108 111 119 32 100 111 101 115 32 110 111 116 32 101 120 105 115 116 46
+! jstr jls_9ecf65e27f9ebd5e 70 97 105 108 101 100 32 116 111 32 103 101 110 101 114 97 116 101 32 118 97 108 105 100 97 116 105 111 110 32 101 114 114 111 114 32 105 110 102 111
+! jstr jls_cf4fe4ac1f89af91 70 97 105 108 101 100 32 116 111 32 118 97 108 105 100 97 116 101 32 102 111 114 109
+! jstr jls_ecb5124b1671ae89 69 114 114 111 114 32 86 97 108 105 100 97 116 105 110 103 32 70 111 114 109
+! jcall EditValidationView__clinit 0
+! jcall EditValidationView__initFields 1
+! jcall EditValidationView__init_1 2
+! jcall EditValidationView__uget_commonStrings 1
+! jcall EditValidationView__uget_logUtil 1
+! jcall EditValidationView__uget_workFlowName 1
+! jcall EditValidationView__uset_logUtil 2
+! jcall EditValidationView__uset_workFlowName 2
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall StringMaker__new_0 0
+! jcall WorkFlowData__s_getInstance_0 0
+! jcall WorkFlowEntityFactory__s_getInstance_0 0
+! jcall WorkFlowView__clinit 0
+! jcall WorkFlowView__init_1 2
+! jcall WorkFlowView__m_getTransformInfoInterface_0 1
+! jcall jgetf_IS_VALID 1
+! jcall jgetf_NAME 1
+! jcall jgetf_VIEW 1
+! jcall jgetf_VIEWERROR 1
+! jcall jm_append_1__hS 2
+! jcall jm_contains_1__hU 2
+! jcall jm_create2_0 1
+! jcall jm_getPageContext_0 1
+! jcall jm_getParameter_1__hS 2
+! jcall jm_getRequest_0 1
+! jcall jm_getStoreName_0 1
+! jcall jm_getTransformInfoInterface_0 1
+! jcall jm_get_2__hSS 3
+! jcall jm_putF_3__hSOS 4
+! jcall jm_put_4__hSOSU 5
+! jcall jm_toString_0 1
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_lit 1
+! jcall jr_str 1
+

@@ -1,0 +1,79 @@
+! jpackage org.allbinary.graphics.form
+! jclass ItemIndexDx extends Object
+Global ItemIndexDx__sinit = 0;
+Global ItemIndexDx__sv_instance = 0;
+! jfn ItemIndexDx__sget_instance 0
+[ ItemIndexDx__sget_instance;
+    ItemIndexDx__clinit();
+    return ItemIndexDx__sv_instance;
+    return 0;
+];
+! jfn ItemIndexDx__sset_instance 1
+[ ItemIndexDx__sset_instance v;
+    ItemIndexDx__clinit();
+    ItemIndexDx__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn ItemIndexDx__clinit 0
+[ ItemIndexDx__clinit;
+    if ((ItemIndexDx__sinit ~= 0)) {
+        return 0;
+    }
+    ItemIndexDx__sinit = 1;
+    Object__clinit();
+    ItemIndexDx__sv_instance = ItemIndexDx__new_0();
+    return 0;
+    return 0;
+];
+! jfn ItemIndexDx__initFields 1
+[ ItemIndexDx__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ItemIndexDx__init_0 1
+[ ItemIndexDx__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return ItemIndexDx__initFields(this);
+    return 0;
+];
+! jfn ItemIndexDx__new_0 0
+[ ItemIndexDx__new_0 this;
+    ItemIndexDx__clinit();
+    this = jnew(jcid_ItemIndexDx, jsize_ItemIndexDx);
+    ItemIndexDx__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ItemIndexDx__s_getInstance_0 0
+[ ItemIndexDx__s_getInstance_0;
+    ItemIndexDx__clinit();
+    return ItemIndexDx__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn ItemIndexDx__m_getDx_4__pIOII 5
+[ ItemIndexDx__m_getDx_4__pIOII this p_index p_item p_dx p_dy l_index l_item l_dx l_dy;
+    l_index = p_index;
+    l_item = p_item;
+    l_dx = p_dx;
+    l_dy = p_dy;
+    return 0;
+    return 0;
+    return 0;
+];
+! jcall ItemIndexDx__clinit 0
+! jcall ItemIndexDx__initFields 1
+! jcall ItemIndexDx__init_0 1
+! jcall ItemIndexDx__new_0 0
+! jcall ItemIndexDx__sget_instance 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

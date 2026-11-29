@@ -1,0 +1,14 @@
+! jpackage org.allbinary.game.displayable.canvas
+! jinterface DemoPaintableInterface
+! jabstract DemoPaintableInterface showGamePaintable_0
+Global DemoPaintableInterface__sinit = 0;
+! jfn DemoPaintableInterface__clinit 0
+[ DemoPaintableInterface__clinit;
+    if ((DemoPaintableInterface__sinit ~= 0)) {
+        return 0;
+    }
+    DemoPaintableInterface__sinit = 1;
+    return 0;
+    return 0;
+];
+

@@ -1,0 +1,115 @@
+! jpackage org.allbinary.data.tables.log
+! jclass LogTableEntityFactory extends Object
+! jfield LogTableEntityFactory logUtil
+Global LogTableEntityFactory__sinit = 0;
+Global LogTableEntityFactory__sv_instance = 0;
+! jfn LogTableEntityFactory__sget_instance 0
+[ LogTableEntityFactory__sget_instance;
+    LogTableEntityFactory__clinit();
+    return LogTableEntityFactory__sv_instance;
+    return 0;
+];
+! jfn LogTableEntityFactory__sset_instance 1
+[ LogTableEntityFactory__sset_instance v;
+    LogTableEntityFactory__clinit();
+    LogTableEntityFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn LogTableEntityFactory__clinit 0
+[ LogTableEntityFactory__clinit;
+    if ((LogTableEntityFactory__sinit ~= 0)) {
+        return 0;
+    }
+    LogTableEntityFactory__sinit = 1;
+    Object__clinit();
+    LogTableEntityFactory__sv_instance = LogTableEntityFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn LogTableEntityFactory__initFields 1
+[ LogTableEntityFactory__initFields this;
+    LogTableEntityFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn LogTableEntityFactory__s_getInstance_0 0
+[ LogTableEntityFactory__s_getInstance_0;
+    LogTableEntityFactory__clinit();
+    return LogTableEntityFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn LogTableEntityFactory__init_0 1
+[ LogTableEntityFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    LogTableEntityFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn LogTableEntityFactory__new_0 0
+[ LogTableEntityFactory__new_0 this;
+    LogTableEntityFactory__clinit();
+    this = jnew(jcid_LogTableEntityFactory, jsize_LogTableEntityFactory);
+    LogTableEntityFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn LogTableEntityFactory__m_getLogTableEntityInstance_0 1
+[ LogTableEntityFactory__m_getLogTableEntityInstance_0 this l_e l_commonStrings;
+    while (1) {
+        return LogTableEntity__new_0();
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            l_commonStrings = CommonStrings__s_getInstance_0();
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+            jm_put_4__hSOSU(LogTableEntityFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return 0;
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall CommonStrings__s_getInstance_0 0
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogTableEntityFactory__clinit 0
+! jcall LogTableEntityFactory__initFields 1
+! jcall LogTableEntityFactory__init_0 1
+! jcall LogTableEntityFactory__new_0 0
+! jcall LogTableEntityFactory__sget_instance 0
+! jcall LogTableEntityFactory__uget_logUtil 1
+! jcall LogTableEntityFactory__uset_logUtil 2
+! jcall LogTableEntity__new_0 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jgetf_ENTITYFACTORYERROR 1
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_GET_INSTANCE 1
+! jcall jm_contains_1__hU 2
+! jcall jm_put_4__hSOSU 5
+! jcall jnew 2
+! jcall jr_catch 1
+

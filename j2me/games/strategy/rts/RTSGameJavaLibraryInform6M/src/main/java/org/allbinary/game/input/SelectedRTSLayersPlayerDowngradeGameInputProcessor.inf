@@ -1,0 +1,60 @@
+! jpackage org.allbinary.game.input
+! jclass SelectedRTSLayersPlayerDowngradeGameInputProcessor extends SelectedRTSLayersPlayerGameInputProcessor
+Global SelectedRTSLayersPlayerDowngradeGameInputProcessor__sinit = 0;
+! jfn SelectedRTSLayersPlayerDowngradeGameInputProcessor__clinit 0
+[ SelectedRTSLayersPlayerDowngradeGameInputProcessor__clinit;
+    if ((SelectedRTSLayersPlayerDowngradeGameInputProcessor__sinit ~= 0)) {
+        return 0;
+    }
+    SelectedRTSLayersPlayerDowngradeGameInputProcessor__sinit = 1;
+    SelectedRTSLayersPlayerGameInputProcessor__clinit();
+    return 0;
+    return 0;
+];
+! jfn SelectedRTSLayersPlayerDowngradeGameInputProcessor__initFields 1
+[ SelectedRTSLayersPlayerDowngradeGameInputProcessor__initFields this;
+    return 0;
+    return 0;
+];
+! jfn SelectedRTSLayersPlayerDowngradeGameInputProcessor__init_1 2
+[ SelectedRTSLayersPlayerDowngradeGameInputProcessor__init_1 this p_selectedRTSLayersPlayerGameInput l_selectedRTSLayersPlayerGameInput;
+    l_selectedRTSLayersPlayerGameInput = p_selectedRTSLayersPlayerGameInput;
+    SelectedRTSLayersPlayerGameInputProcessor__init_1(this, l_selectedRTSLayersPlayerGameInput);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    SelectedRTSLayersPlayerDowngradeGameInputProcessor__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn SelectedRTSLayersPlayerDowngradeGameInputProcessor__new_1 1
+[ SelectedRTSLayersPlayerDowngradeGameInputProcessor__new_1 p_selectedRTSLayersPlayerGameInput this;
+    SelectedRTSLayersPlayerDowngradeGameInputProcessor__clinit();
+    this = jnew(jcid_SelectedRTSLayersPlayerDowngradeGameInputProcessor, jsize_SelectedRTSLayersPlayerDowngradeGameInputProcessor);
+    SelectedRTSLayersPlayerDowngradeGameInputProcessor__init_1(this, p_selectedRTSLayersPlayerGameInput);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn SelectedRTSLayersPlayerDowngradeGameInputProcessor__m_processEvent_2__pOO 3
+[ SelectedRTSLayersPlayerDowngradeGameInputProcessor__m_processEvent_2__pOO this p_allbinaryLayerManager p_gameKeyEvent l_allbinaryLayerManager l_gameKeyEvent;
+    l_allbinaryLayerManager = p_allbinaryLayerManager;
+    l_gameKeyEvent = p_gameKeyEvent;
+    jm_downgrade_0(SelectedRTSLayersPlayerDowngradeGameInputProcessor__uget_selectedRTSLayersPlayerGameInput(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall SelectedRTSLayersPlayerDowngradeGameInputProcessor__clinit 0
+! jcall SelectedRTSLayersPlayerDowngradeGameInputProcessor__initFields 1
+! jcall SelectedRTSLayersPlayerDowngradeGameInputProcessor__init_1 2
+! jcall SelectedRTSLayersPlayerDowngradeGameInputProcessor__uget_selectedRTSLayersPlayerGameInput 1
+! jcall SelectedRTSLayersPlayerGameInputProcessor__clinit 0
+! jcall SelectedRTSLayersPlayerGameInputProcessor__init_1 2
+! jcall jm_downgrade_0 1
+! jcall jnew 2
+

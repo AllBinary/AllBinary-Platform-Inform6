@@ -1,0 +1,79 @@
+! jpackage org.allbinary.logic.visual.dhtml.style.color
+! jclass ColorData extends Object
+! jfield ColorData NAME
+Global ColorData__sinit = 0;
+Global ColorData__sv_instance = 0;
+! jfn ColorData__sget_instance 0
+[ ColorData__sget_instance;
+    ColorData__clinit();
+    return ColorData__sv_instance;
+    return 0;
+];
+! jfn ColorData__sset_instance 1
+[ ColorData__sset_instance v;
+    ColorData__clinit();
+    ColorData__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn ColorData__clinit 0
+[ ColorData__clinit;
+    if ((ColorData__sinit ~= 0)) {
+        return 0;
+    }
+    ColorData__sinit = 1;
+    Object__clinit();
+    ColorData__sv_instance = ColorData__new_0();
+    return 0;
+    return 0;
+];
+! jfn ColorData__initFields 1
+[ ColorData__initFields this;
+    ColorData__uset_NAME(this, jr_str(jr_lit(jls_d2408f4a2426501d)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ColorData__s_getInstance_0 0
+[ ColorData__s_getInstance_0;
+    ColorData__clinit();
+    return ColorData__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn ColorData__init_0 1
+[ ColorData__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ColorData__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn ColorData__new_0 0
+[ ColorData__new_0 this;
+    ColorData__clinit();
+    this = jnew(jcid_ColorData, jsize_ColorData);
+    ColorData__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jstr jls_d2408f4a2426501d 67 79 76 79 82 95 78 65 77 69
+! jcall ColorData__clinit 0
+! jcall ColorData__initFields 1
+! jcall ColorData__init_0 1
+! jcall ColorData__new_0 0
+! jcall ColorData__sget_instance 0
+! jcall ColorData__uset_NAME 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

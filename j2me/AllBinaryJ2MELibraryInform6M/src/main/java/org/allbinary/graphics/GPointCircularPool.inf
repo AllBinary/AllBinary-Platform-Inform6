@@ -1,0 +1,80 @@
+! jpackage org.allbinary.graphics
+! jclass GPointCircularPool extends BaseCircularPool
+Global GPointCircularPool__sinit = 0;
+! jfn GPointCircularPool__clinit 0
+[ GPointCircularPool__clinit;
+    if ((GPointCircularPool__sinit ~= 0)) {
+        return 0;
+    }
+    GPointCircularPool__sinit = 1;
+    BaseCircularPool__clinit();
+    return 0;
+    return 0;
+];
+! jfn GPointCircularPool__initFields 1
+[ GPointCircularPool__initFields this;
+    return 0;
+    return 0;
+];
+! jfn GPointCircularPool__init_1 2
+[ GPointCircularPool__init_1 this p_size l_size l_index jfirst_N66444;
+    l_size = p_size;
+    BaseCircularPool__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GPointCircularPool__initFields(this);
+    GPointCircularPool__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(l_size));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GPointCircularPool__uset_OBJECT_ARRAY(this, jr_newArray(l_size));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_index = (l_size - 1);
+    jfirst_N66444 = 1;
+    while (1) {
+        if ((~~ jfirst_N66444)) {
+            l_index = (l_index - 1);
+        }
+        jfirst_N66444 = 0;
+        if ((~~ (l_index >= 0))) {
+            break;
+        }
+        jr_aset(GPointCircularPool__uget_OBJECT_ARRAY(this), l_index, CustomGPoint__s_getInstance3_2__hII(0, 0));
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GPointCircularPool__new_1 1
+[ GPointCircularPool__new_1 p_size this;
+    GPointCircularPool__clinit();
+    this = jnew(jcid_GPointCircularPool, jsize_GPointCircularPool);
+    GPointCircularPool__init_1(this, p_size);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall BaseCircularPool__clinit 0
+! jcall BaseCircularPool__init_0 1
+! jcall CircularIndexUtil__s_createInstance_1__hI 1
+! jcall CustomGPoint__s_getInstance3_2__hII 2
+! jcall GPointCircularPool__clinit 0
+! jcall GPointCircularPool__initFields 1
+! jcall GPointCircularPool__init_1 2
+! jcall GPointCircularPool__uget_OBJECT_ARRAY 1
+! jcall GPointCircularPool__uset_OBJECT_ARRAY 2
+! jcall GPointCircularPool__uset_circularIndexUtil 2
+! jcall jnew 2
+! jcall jr_aset 3
+! jcall jr_newArray 1
+

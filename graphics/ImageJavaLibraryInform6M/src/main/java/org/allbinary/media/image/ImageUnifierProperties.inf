@@ -1,0 +1,110 @@
+! jpackage org.allbinary.media.image
+! jclass ImageUnifierProperties extends Object
+! jfield ImageUnifierProperties rows columns imageUnifierCell
+Global ImageUnifierProperties__sinit = 0;
+! jfn ImageUnifierProperties__clinit 0
+[ ImageUnifierProperties__clinit;
+    if ((ImageUnifierProperties__sinit ~= 0)) {
+        return 0;
+    }
+    ImageUnifierProperties__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn ImageUnifierProperties__initFields 1
+[ ImageUnifierProperties__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ImageUnifierProperties__init_0 1
+[ ImageUnifierProperties__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ImageUnifierProperties__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn ImageUnifierProperties__new_0 0
+[ ImageUnifierProperties__new_0 this;
+    ImageUnifierProperties__clinit();
+    this = jnew(jcid_ImageUnifierProperties, jsize_ImageUnifierProperties);
+    ImageUnifierProperties__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ImageUnifierProperties__m_getWidth_0 1
+[ ImageUnifierProperties__m_getWidth_0 this;
+    return (jm_intValue_0(jm_getColumns_0(this)) * jm_intValue_0(jm_getWidth_0(jm_getImageUnifierCell_0(this))));
+    return 0;
+    return 0;
+];
+! jfn ImageUnifierProperties__m_getHeight_0 1
+[ ImageUnifierProperties__m_getHeight_0 this;
+    return (jm_intValue_0(jm_getRows_0(this)) * jm_intValue_0(jm_getHeight_0(jm_getImageUnifierCell_0(this))));
+    return 0;
+    return 0;
+];
+! jfn ImageUnifierProperties__m_getRows_0 1
+[ ImageUnifierProperties__m_getRows_0 this;
+    return ImageUnifierProperties__uget_rows(this);
+    return 0;
+    return 0;
+];
+! jfn ImageUnifierProperties__m_setRows_1__pO 2
+[ ImageUnifierProperties__m_setRows_1__pO this p_rows l_rows;
+    l_rows = p_rows;
+    ImageUnifierProperties__uset_rows(this, l_rows);
+    return 0;
+    return 0;
+];
+! jfn ImageUnifierProperties__m_getColumns_0 1
+[ ImageUnifierProperties__m_getColumns_0 this;
+    return ImageUnifierProperties__uget_columns(this);
+    return 0;
+    return 0;
+];
+! jfn ImageUnifierProperties__m_setColumns_1__pO 2
+[ ImageUnifierProperties__m_setColumns_1__pO this p_columns l_columns;
+    l_columns = p_columns;
+    ImageUnifierProperties__uset_columns(this, l_columns);
+    return 0;
+    return 0;
+];
+! jfn ImageUnifierProperties__m_getImageUnifierCell_0 1
+[ ImageUnifierProperties__m_getImageUnifierCell_0 this;
+    return ImageUnifierProperties__uget_imageUnifierCell(this);
+    return 0;
+    return 0;
+];
+! jfn ImageUnifierProperties__m_setImageUnifierCell_1__pO 2
+[ ImageUnifierProperties__m_setImageUnifierCell_1__pO this p_imageUnifierCell l_imageUnifierCell;
+    l_imageUnifierCell = p_imageUnifierCell;
+    ImageUnifierProperties__uset_imageUnifierCell(this, l_imageUnifierCell);
+    return 0;
+    return 0;
+];
+! jcall ImageUnifierProperties__clinit 0
+! jcall ImageUnifierProperties__initFields 1
+! jcall ImageUnifierProperties__init_0 1
+! jcall ImageUnifierProperties__uget_columns 1
+! jcall ImageUnifierProperties__uget_imageUnifierCell 1
+! jcall ImageUnifierProperties__uget_rows 1
+! jcall ImageUnifierProperties__uset_columns 2
+! jcall ImageUnifierProperties__uset_imageUnifierCell 2
+! jcall ImageUnifierProperties__uset_rows 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jm_getColumns_0 1
+! jcall jm_getHeight_0 1
+! jcall jm_getImageUnifierCell_0 1
+! jcall jm_getRows_0 1
+! jcall jm_getWidth_0 1
+! jcall jm_intValue_0 1
+! jcall jnew 2
+

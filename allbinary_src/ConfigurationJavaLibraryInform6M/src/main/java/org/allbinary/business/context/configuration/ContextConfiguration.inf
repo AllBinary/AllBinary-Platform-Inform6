@@ -1,0 +1,124 @@
+! jpackage org.allbinary.business.context.configuration
+! jclass ContextConfiguration extends Object implements ContextConfigurationInterface
+! jfield ContextConfiguration logUtil commonStrings emailServerConfigurationInterface
+Global ContextConfiguration__sinit = 0;
+! jfn ContextConfiguration__clinit 0
+[ ContextConfiguration__clinit;
+    if ((ContextConfiguration__sinit ~= 0)) {
+        return 0;
+    }
+    ContextConfiguration__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn ContextConfiguration__initFields 1
+[ ContextConfiguration__initFields this;
+    ContextConfiguration__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ContextConfiguration__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ContextConfiguration__init_0 1
+[ ContextConfiguration__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ContextConfiguration__initFields(this);
+    jm_putF_3__hSOS(ContextConfiguration__uget_logUtil(this), jgetf_START(ContextConfiguration__uget_commonStrings(this)), this, jr_str(jr_lit(jls_5594eeb2e845a752)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setEmailServerConfigurationInterface_1__hO(this, EmailServerConfiguration__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ContextConfiguration__new_0 0
+[ ContextConfiguration__new_0 this;
+    ContextConfiguration__clinit();
+    this = jnew(jcid_ContextConfiguration, jsize_ContextConfiguration);
+    ContextConfiguration__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ContextConfiguration__init_1 2
+[ ContextConfiguration__init_1 this p_hashMap l_hashMap;
+    l_hashMap = p_hashMap;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ContextConfiguration__initFields(this);
+    jm_putF_3__hSOS(ContextConfiguration__uget_logUtil(this), jgetf_START(ContextConfiguration__uget_commonStrings(this)), this, jr_str(jr_lit(jls_80a27ba7c5c7a12f)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setEmailServerConfigurationInterface_1__hO(this, EmailServerConfiguration__new_1(l_hashMap));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ContextConfiguration__new_1 1
+[ ContextConfiguration__new_1 p_hashMap this;
+    ContextConfiguration__clinit();
+    this = jnew(jcid_ContextConfiguration, jsize_ContextConfiguration);
+    ContextConfiguration__init_1(this, p_hashMap);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ContextConfiguration__m_getEmailServerConfigurationInterface_0 1
+[ ContextConfiguration__m_getEmailServerConfigurationInterface_0 this;
+    return ContextConfiguration__uget_emailServerConfigurationInterface(this);
+    return 0;
+    return 0;
+];
+! jfn ContextConfiguration__m_setEmailServerConfigurationInterface_1__pO 2
+[ ContextConfiguration__m_setEmailServerConfigurationInterface_1__pO this p_emailServerConfigurationInterface l_emailServerConfigurationInterface;
+    l_emailServerConfigurationInterface = p_emailServerConfigurationInterface;
+    ContextConfiguration__uset_emailServerConfigurationInterface(this, l_emailServerConfigurationInterface);
+    return 0;
+    return 0;
+];
+! jstr jls_5594eeb2e845a752 67 111 110 116 101 120 116 67 111 110 102 105 103 117 114 97 116 105 111 110
+! jstr jls_80a27ba7c5c7a12f 67 111 110 116 101 120 116 67 111 110 102 105 103 117 114 97 116 105 111 110 40 72 97 115 104 77 97 112 41
+! jcall CommonStrings__s_getInstance_0 0
+! jcall ContextConfiguration__clinit 0
+! jcall ContextConfiguration__initFields 1
+! jcall ContextConfiguration__init_0 1
+! jcall ContextConfiguration__init_1 2
+! jcall ContextConfiguration__uget_commonStrings 1
+! jcall ContextConfiguration__uget_emailServerConfigurationInterface 1
+! jcall ContextConfiguration__uget_logUtil 1
+! jcall ContextConfiguration__uset_commonStrings 2
+! jcall ContextConfiguration__uset_emailServerConfigurationInterface 2
+! jcall ContextConfiguration__uset_logUtil 2
+! jcall EmailServerConfiguration__new_0 0
+! jcall EmailServerConfiguration__new_1 1
+! jcall LogUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jgetf_START 1
+! jcall jm_putF_3__hSOS 4
+! jcall jm_setEmailServerConfigurationInterface_1__hO 2
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

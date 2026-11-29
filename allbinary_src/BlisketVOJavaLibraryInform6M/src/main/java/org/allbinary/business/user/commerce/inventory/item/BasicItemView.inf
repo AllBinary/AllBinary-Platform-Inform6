@@ -1,0 +1,229 @@
+! jpackage org.allbinary.business.user.commerce.inventory.item
+! jclass BasicItemView extends Object implements DomNodeInterface
+! jfield BasicItemView logUtil commonStrings basicItemData itemInterface vector
+Global BasicItemView__sinit = 0;
+! jfn BasicItemView__clinit 0
+[ BasicItemView__clinit;
+    if ((BasicItemView__sinit ~= 0)) {
+        return 0;
+    }
+    BasicItemView__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn BasicItemView__initFields 1
+[ BasicItemView__initFields this;
+    BasicItemView__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicItemView__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicItemView__uset_basicItemData(this, BasicItemData__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BasicItemView__init_2 3
+[ BasicItemView__init_2 this p_itemInterface p_vector l_itemInterface l_vector;
+    l_itemInterface = p_itemInterface;
+    l_vector = p_vector;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicItemView__initFields(this);
+    BasicItemView__uset_itemInterface(this, l_itemInterface);
+    BasicItemView__uset_vector(this, l_vector);
+    return 0;
+    return 0;
+];
+! jfn BasicItemView__new_2 2
+[ BasicItemView__new_2 p_itemInterface p_vector this;
+    BasicItemView__clinit();
+    this = jnew(jcid_BasicItemView, jsize_BasicItemView);
+    BasicItemView__init_2(this, p_itemInterface, p_vector);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn BasicItemView__m_toXmlNode_1__pO 2
+[ BasicItemView__m_toXmlNode_1__pO this p_document l_document l_hashMap l_EMPTY_STRING l_stringUtil l_keySet l_node l_nameArray l_size2 l_index jfirst_N70931 l_name l_value l_totalNode l_size jfirst_N71420 l_domNodeInterface l_customNode;
+    l_document = p_document;
+    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRODUCTSEARCHLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(BasicItemView__uget_logUtil(this), jgetf_START(BasicItemView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_9bed7bde36131d90)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    l_hashMap = jm_toHashMap_0(BasicItemView__uget_itemInterface(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_EMPTY_STRING = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_IMAGE(BasicItemView__uget_basicItemData(this)), l_EMPTY_STRING);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_stringUtil = StringUtil__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_keySet = jm_keySet_0(l_hashMap);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_node = jm_createElement_1__hS(l_document, jgetf_ITEM(BasicItemView__uget_basicItemData(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_nameArray = jm_toArray_0(l_keySet);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_size2 = jr_alen(l_nameArray);
+    l_index = 0;
+    jfirst_N70931 = 1;
+    while (1) {
+        if ((~~ jfirst_N70931)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N70931 = 0;
+        if ((~~ (l_index < l_size2))) {
+            break;
+        }
+        l_name = jr_aget(l_nameArray, l_index);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_value = jm_get_1__hS(l_hashMap, l_name);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_value = jm_getNonNull_1__hS(l_stringUtil, l_value);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, l_name, l_value));
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_totalNode = ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_TOTAL(BasicItemView__uget_basicItemData(this)), jm_toString_0(jm_getTotal_0(BasicItemView__uget_itemInterface(this))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_appendChild_1__hO(l_node, l_totalNode);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_size = jm_size_0(BasicItemView__uget_vector(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_index = 0;
+    jfirst_N71420 = 1;
+    while (1) {
+        if ((~~ jfirst_N71420)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N71420 = 0;
+        if ((~~ (l_index < l_size))) {
+            break;
+        }
+        l_domNodeInterface = jm_get_1__hI(BasicItemView__uget_vector(this), l_index);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_customNode = jm_toXmlNode_1__hO(l_domNodeInterface, l_document);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_appendChild_1__hO(l_node, l_customNode);
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_node;
+    return 0;
+    return 0;
+];
+! jfn BasicItemView__m_toXmlDoc_0 1
+[ BasicItemView__m_toXmlDoc_0 this;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn BasicItemView__m_view_0 1
+[ BasicItemView__m_view_0 this;
+    return 0;
+    return 0;
+    return 0;
+];
+! jstr jls_9bed7bde36131d90 116 111 88 109 108 78 111 100 101
+! jcall BasicItemData__s_getInstance_0 0
+! jcall BasicItemView__clinit 0
+! jcall BasicItemView__initFields 1
+! jcall BasicItemView__init_2 3
+! jcall BasicItemView__uget_basicItemData 1
+! jcall BasicItemView__uget_commonStrings 1
+! jcall BasicItemView__uget_itemInterface 1
+! jcall BasicItemView__uget_logUtil 1
+! jcall BasicItemView__uget_vector 1
+! jcall BasicItemView__uset_basicItemData 2
+! jcall BasicItemView__uset_commonStrings 2
+! jcall BasicItemView__uset_itemInterface 2
+! jcall BasicItemView__uset_logUtil 2
+! jcall BasicItemView__uset_vector 2
+! jcall CommonStrings__s_getInstance_0 0
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall ModDomHelper__s_createNameValueNodes_3__hOSS 3
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StringUtil__s_getInstance_0 0
+! jcall jgetf_EMPTY_STRING 1
+! jcall jgetf_IMAGE 1
+! jcall jgetf_ITEM 1
+! jcall jgetf_PRODUCTSEARCHLOGGING 1
+! jcall jgetf_START 1
+! jcall jgetf_TOTAL 1
+! jcall jm_appendChild_1__hO 2
+! jcall jm_appendChild_1__hU 2
+! jcall jm_contains_1__hU 2
+! jcall jm_createElement_1__hS 2
+! jcall jm_getNonNull_1__hS 2
+! jcall jm_getTotal_0 1
+! jcall jm_get_1__hI 2
+! jcall jm_get_1__hS 2
+! jcall jm_keySet_0 1
+! jcall jm_putF_3__hSOS 4
+! jcall jm_put_2__hSS 3
+! jcall jm_size_0 1
+! jcall jm_toArray_0 1
+! jcall jm_toHashMap_0 1
+! jcall jm_toString_0 1
+! jcall jm_toXmlNode_1__hO 2
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_alen 1
+! jcall jr_lit 1
+! jcall jr_str 1
+

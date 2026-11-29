@@ -1,0 +1,140 @@
+! jpackage org.allbinary.input.automation.module
+! jclass TestInputAutomationActionWorker extends AbstractInputAutomationWorker
+! jfield TestInputAutomationActionWorker logUtil sleep
+Global TestInputAutomationActionWorker__sinit = 0;
+! jfn TestInputAutomationActionWorker__clinit 0
+[ TestInputAutomationActionWorker__clinit;
+    if ((TestInputAutomationActionWorker__sinit ~= 0)) {
+        return 0;
+    }
+    TestInputAutomationActionWorker__sinit = 1;
+    AbstractInputAutomationWorker__clinit();
+    return 0;
+    return 0;
+];
+! jfn TestInputAutomationActionWorker__initFields 1
+[ TestInputAutomationActionWorker__initFields this;
+    TestInputAutomationActionWorker__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TestInputAutomationActionWorker__init_4 5
+[ TestInputAutomationActionWorker__init_4 this p_sleep p_inputAutomationActionInterface p_imageComparatorConstraintsInterface p_motionRectangleConstraintsInterface l_sleep l_inputAutomationActionInterface l_imageComparatorConstraintsInterface l_motionRectangleConstraintsInterface;
+    l_sleep = p_sleep;
+    l_inputAutomationActionInterface = p_inputAutomationActionInterface;
+    l_imageComparatorConstraintsInterface = p_imageComparatorConstraintsInterface;
+    l_motionRectangleConstraintsInterface = p_motionRectangleConstraintsInterface;
+    AbstractInputAutomationWorker__init_1(this, l_inputAutomationActionInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TestInputAutomationActionWorker__initFields(this);
+    jm_putF_3__hSOS(TestInputAutomationActionWorker__uget_logUtil(this), jr_str(jr_lit(jls_4ab1892aeab738bb)), this, jgetf_CONSTRUCTOR(TestInputAutomationActionWorker__uget_commonStrings(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TestInputAutomationActionWorker__uset_sleep(this, l_sleep);
+    return 0;
+    return 0;
+];
+! jfn TestInputAutomationActionWorker__new_4 4
+[ TestInputAutomationActionWorker__new_4 p_sleep p_inputAutomationActionInterface p_imageComparatorConstraintsInterface p_motionRectangleConstraintsInterface this;
+    TestInputAutomationActionWorker__clinit();
+    this = jnew(jcid_TestInputAutomationActionWorker, jsize_TestInputAutomationActionWorker);
+    TestInputAutomationActionWorker__init_4(this, p_sleep, p_inputAutomationActionInterface, p_imageComparatorConstraintsInterface, p_motionRectangleConstraintsInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn TestInputAutomationActionWorker__m_processBetweenWorkers_0 1
+[ TestInputAutomationActionWorker__m_processBetweenWorkers_0 this;
+    Thread__s_sleep_1__hI(2000);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TestInputAutomationActionWorker__m_process_0 1
+[ TestInputAutomationActionWorker__m_process_0 this l_hashtable l_set l_inputTypeNameArray l_size l_index jfirst_N71549 l_inputTypeNameString l_robot;
+    jm_putF_3__hSOS(TestInputAutomationActionWorker__uget_logUtil(this), jgetf_START(TestInputAutomationActionWorker__uget_commonStrings(this)), this, jgetf_PROCESS(TestInputAutomationActionWorker__uget_commonStrings(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_hashtable = jm_get_0(InputRobotFactory__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_set = jm_keySet_0(l_hashtable);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_inputTypeNameArray = jm_toArray_0(l_set);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_size = jr_alen(l_inputTypeNameArray);
+    l_index = 0;
+    jfirst_N71549 = 1;
+    while (1) {
+        if ((~~ jfirst_N71549)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N71549 = 0;
+        if ((~~ (l_index < l_size))) {
+            break;
+        }
+        l_inputTypeNameString = jr_aget(l_inputTypeNameArray, l_index);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_robot = jm_get_1__hS(l_hashtable, l_inputTypeNameString);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if ((TestInputAutomationActionWorker__uget_sleep(this) > 0)) {
+            Thread__s_sleep_1__hI(TestInputAutomationActionWorker__uget_sleep(this));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_4ab1892aeab738bb 66 97 115 105 99 84 101 115 116 65 116 116 97 99 107 87 111 114 100 101 114
+! jcall AbstractInputAutomationWorker__clinit 0
+! jcall AbstractInputAutomationWorker__init_1 2
+! jcall InputRobotFactory__s_getInstance_0 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall TestInputAutomationActionWorker__clinit 0
+! jcall TestInputAutomationActionWorker__initFields 1
+! jcall TestInputAutomationActionWorker__init_4 5
+! jcall TestInputAutomationActionWorker__uget_commonStrings 1
+! jcall TestInputAutomationActionWorker__uget_logUtil 1
+! jcall TestInputAutomationActionWorker__uget_sleep 1
+! jcall TestInputAutomationActionWorker__uset_logUtil 2
+! jcall TestInputAutomationActionWorker__uset_sleep 2
+! jcall Thread__s_sleep_1__hI 1
+! jcall jgetf_CONSTRUCTOR 1
+! jcall jgetf_PROCESS 1
+! jcall jgetf_START 1
+! jcall jm_get_0 1
+! jcall jm_get_1__hS 2
+! jcall jm_keySet_0 1
+! jcall jm_putF_3__hSOS 4
+! jcall jm_toArray_0 1
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_alen 1
+! jcall jr_lit 1
+! jcall jr_str 1
+

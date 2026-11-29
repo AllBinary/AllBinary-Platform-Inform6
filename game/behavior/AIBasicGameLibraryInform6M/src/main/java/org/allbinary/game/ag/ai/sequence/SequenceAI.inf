@@ -1,0 +1,159 @@
+! jpackage org.allbinary.game.ag.ai.sequence
+! jclass SequenceAI extends ArrayAI
+! jfield SequenceAI index
+Global SequenceAI__sinit = 0;
+Global SequenceAI__sv_SEQUENCE_AI = 0;
+! jfn SequenceAI__sget_SEQUENCE_AI 0
+[ SequenceAI__sget_SEQUENCE_AI;
+    SequenceAI__clinit();
+    return SequenceAI__sv_SEQUENCE_AI;
+    return 0;
+];
+! jfn SequenceAI__sset_SEQUENCE_AI 1
+[ SequenceAI__sset_SEQUENCE_AI v;
+    SequenceAI__clinit();
+    SequenceAI__sv_SEQUENCE_AI = v;
+    return v;
+    return 0;
+];
+! jfn SequenceAI__clinit 0
+[ SequenceAI__clinit;
+    if ((SequenceAI__sinit ~= 0)) {
+        return 0;
+    }
+    SequenceAI__sinit = 1;
+    ArrayAI__clinit();
+    SequenceAI__sv_SEQUENCE_AI = jr_str(jr_lit(jls_8bf696391916df1a));
+    return 0;
+    return 0;
+];
+! jfn SequenceAI__initFields 1
+[ SequenceAI__initFields this;
+    return 0;
+    return 0;
+];
+! jfn SequenceAI__init_3 4
+[ SequenceAI__init_3 this p_artificialIntelligenceInterfaceArray p_ownerLayerInterface p_gameInput l_artificialIntelligenceInterfaceArray l_ownerLayerInterface l_gameInput;
+    l_artificialIntelligenceInterfaceArray = p_artificialIntelligenceInterfaceArray;
+    l_ownerLayerInterface = p_ownerLayerInterface;
+    l_gameInput = p_gameInput;
+    ArrayAI__init_3(this, l_artificialIntelligenceInterfaceArray, l_ownerLayerInterface, l_gameInput);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    SequenceAI__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn SequenceAI__new_3 3
+[ SequenceAI__new_3 p_artificialIntelligenceInterfaceArray p_ownerLayerInterface p_gameInput this;
+    SequenceAI__clinit();
+    this = jnew(jcid_SequenceAI, jsize_SequenceAI);
+    SequenceAI__init_3(this, p_artificialIntelligenceInterfaceArray, p_ownerLayerInterface, p_gameInput);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn SequenceAI__m_processAI_1__pO 2
+[ SequenceAI__m_processAI_1__pO this p_allBinaryLayerManager l_allBinaryLayerManager;
+    l_allBinaryLayerManager = p_allBinaryLayerManager;
+    jm_processAI_1__hO(jr_aget(jm_getArtificialIntelligenceInterface_0(this), SequenceAI__uget_index(this)), l_allBinaryLayerManager);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn SequenceAI__m_next_0 1
+[ SequenceAI__m_next_0 this l_artificialIntelligenceInterface l_artificialIntelligenceTransitionInterface;
+    SequenceAI__uset_index(this, (SequenceAI__uget_index(this) + 1));
+    l_artificialIntelligenceInterface = jm_getSelectedArtificialIntelligenceInterface_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((jm_getId_0(l_artificialIntelligenceInterface) == ArtificialIntelligence__sget_AI_ID())) {
+        l_artificialIntelligenceTransitionInterface = l_artificialIntelligenceInterface;
+        jm_transition_0(l_artificialIntelligenceTransitionInterface);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn SequenceAI__m_getIndex_0 1
+[ SequenceAI__m_getIndex_0 this;
+    return SequenceAI__uget_index(this);
+    return 0;
+    return 0;
+];
+! jfn SequenceAI__m_setIndex_1__pI 2
+[ SequenceAI__m_setIndex_1__pI this p_index l_index;
+    l_index = p_index;
+    SequenceAI__uset_index(this, l_index);
+    return 0;
+    return 0;
+];
+! jfn SequenceAI__m_getSelectedArtificialIntelligenceInterface_0 1
+[ SequenceAI__m_getSelectedArtificialIntelligenceInterface_0 this;
+    return jr_aget(jm_getArtificialIntelligenceInterface_0(this), SequenceAI__uget_index(this));
+    return 0;
+    return 0;
+];
+! jfn SequenceAI__m_getName_0 1
+[ SequenceAI__m_getName_0 this;
+    return SequenceAI__sget_SEQUENCE_AI();
+    return 0;
+    return 0;
+];
+! jfn SequenceAI__m_toString_0 1
+[ SequenceAI__m_toString_0 this l_stringBuffer;
+    l_stringBuffer = StringMaker__new_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, ArrayAI__m_toString_0(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_cea2c35ee5baf9e1)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), jm_getSelectedArtificialIntelligenceInterface_0(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0;
+    return 0;
+];
+! jstr jls_8bf696391916df1a 83 101 113 117 101 110 99 101 32 65 73
+! jstr jls_cea2c35ee5baf9e1 32 83 101 108 101 99 116 101 100 32 65 73 58 32
+! jcall ArrayAI__clinit 0
+! jcall ArrayAI__init_3 4
+! jcall ArrayAI__m_toString_0 1
+! jcall ArtificialIntelligence__sget_AI_ID 0
+! jcall SequenceAI__clinit 0
+! jcall SequenceAI__initFields 1
+! jcall SequenceAI__init_3 4
+! jcall SequenceAI__sget_SEQUENCE_AI 0
+! jcall SequenceAI__uget_index 1
+! jcall SequenceAI__uset_index 2
+! jcall StringMaker__new_0 0
+! jcall StringUtil__s_getInstance_0 0
+! jcall jm_append_1__hS 2
+! jcall jm_getArtificialIntelligenceInterface_0 1
+! jcall jm_getId_0 1
+! jcall jm_getSelectedArtificialIntelligenceInterface_0 1
+! jcall jm_processAI_1__hO 2
+! jcall jm_toString_0 1
+! jcall jm_toString_1__hO 2
+! jcall jm_transition_0 1
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

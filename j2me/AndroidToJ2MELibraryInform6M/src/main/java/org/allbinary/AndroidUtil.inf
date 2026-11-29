@@ -1,0 +1,97 @@
+! jpackage org.allbinary
+! jclass AndroidUtil extends Object
+Global AndroidUtil__sinit = 0;
+Global AndroidUtil__sv_NULL_ACTIVITY = 0;
+! jfn AndroidUtil__sget_NULL_ACTIVITY 0
+[ AndroidUtil__sget_NULL_ACTIVITY;
+    AndroidUtil__clinit();
+    return AndroidUtil__sv_NULL_ACTIVITY;
+    return 0;
+];
+! jfn AndroidUtil__sset_NULL_ACTIVITY 1
+[ AndroidUtil__sset_NULL_ACTIVITY v;
+    AndroidUtil__clinit();
+    AndroidUtil__sv_NULL_ACTIVITY = v;
+    return v;
+    return 0;
+];
+Global AndroidUtil__sv_version = 0;
+! jfn AndroidUtil__sget_version 0
+[ AndroidUtil__sget_version;
+    AndroidUtil__clinit();
+    return AndroidUtil__sv_version;
+    return 0;
+];
+! jfn AndroidUtil__sset_version 1
+[ AndroidUtil__sset_version v;
+    AndroidUtil__clinit();
+    AndroidUtil__sv_version = v;
+    return v;
+    return 0;
+];
+! jfn AndroidUtil__clinit 0
+[ AndroidUtil__clinit;
+    if ((AndroidUtil__sinit ~= 0)) {
+        return 0;
+    }
+    AndroidUtil__sinit = 1;
+    Object__clinit();
+    AndroidUtil__sv_NULL_ACTIVITY = Activity__new_0();
+    AndroidUtil__sv_version = Integer__s_parseInt_1__hU(jgetf_SDK(Build__sget_VERSION()));
+    return 0;
+    return 0;
+];
+! jfn AndroidUtil__initFields 1
+[ AndroidUtil__initFields this;
+    return 0;
+    return 0;
+];
+! jfn AndroidUtil__init_0 1
+[ AndroidUtil__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return AndroidUtil__initFields(this);
+    return 0;
+];
+! jfn AndroidUtil__new_0 0
+[ AndroidUtil__new_0 this;
+    AndroidUtil__clinit();
+    this = jnew(jcid_AndroidUtil, jsize_AndroidUtil);
+    AndroidUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AndroidUtil__s_isMemoryRestrictive_0 0
+[ AndroidUtil__s_isMemoryRestrictive_0;
+    AndroidUtil__clinit();
+    if ((AndroidUtil__sget_version() < 30)) {
+        return 1;
+    }
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn AndroidUtil__s_isAndroid_0 0
+[ AndroidUtil__s_isAndroid_0;
+    AndroidUtil__clinit();
+    return 1;
+    return 0;
+    return 0;
+];
+! jcall Activity__new_0 0
+! jcall AndroidUtil__clinit 0
+! jcall AndroidUtil__initFields 1
+! jcall AndroidUtil__init_0 1
+! jcall AndroidUtil__sget_version 0
+! jcall Build__sget_VERSION 0
+! jcall Integer__s_parseInt_1__hU 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jgetf_SDK 1
+! jcall jnew 2
+

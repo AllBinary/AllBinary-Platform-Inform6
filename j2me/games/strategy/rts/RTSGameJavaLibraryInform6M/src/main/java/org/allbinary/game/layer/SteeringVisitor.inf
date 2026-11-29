@@ -1,0 +1,59 @@
+! jpackage org.allbinary.game.layer
+! jclass SteeringVisitor extends Visitor
+! jfield SteeringVisitor list
+Global SteeringVisitor__sinit = 0;
+! jfn SteeringVisitor__clinit 0
+[ SteeringVisitor__clinit;
+    if ((SteeringVisitor__sinit ~= 0)) {
+        return 0;
+    }
+    SteeringVisitor__sinit = 1;
+    Visitor__clinit();
+    return 0;
+    return 0;
+];
+! jfn SteeringVisitor__initFields 1
+[ SteeringVisitor__initFields this;
+    SteeringVisitor__uset_list(this, BasicArrayListD__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn SteeringVisitor__init_0 1
+[ SteeringVisitor__init_0 this;
+    Visitor__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return SteeringVisitor__initFields(this);
+    return 0;
+];
+! jfn SteeringVisitor__new_0 0
+[ SteeringVisitor__new_0 this;
+    SteeringVisitor__clinit();
+    this = jnew(jcid_SteeringVisitor, jsize_SteeringVisitor);
+    SteeringVisitor__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn SteeringVisitor__m_getList_0 1
+[ SteeringVisitor__m_getList_0 this;
+    return SteeringVisitor__uget_list(this);
+    return 0;
+    return 0;
+];
+! jcall BasicArrayListD__new_0 0
+! jcall SteeringVisitor__clinit 0
+! jcall SteeringVisitor__initFields 1
+! jcall SteeringVisitor__init_0 1
+! jcall SteeringVisitor__uget_list 1
+! jcall SteeringVisitor__uset_list 2
+! jcall Visitor__clinit 0
+! jcall Visitor__init_0 1
+! jcall jnew 2
+

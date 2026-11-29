@@ -1,0 +1,62 @@
+! jpackage org.allbinary.data.tables.user.address.billing
+! jclass BillingAddressesEntity extends StreetAddressesEntity
+! jfield BillingAddressesEntity TABLENAME
+Global BillingAddressesEntity__sinit = 0;
+! jfn BillingAddressesEntity__clinit 0
+[ BillingAddressesEntity__clinit;
+    if ((BillingAddressesEntity__sinit ~= 0)) {
+        return 0;
+    }
+    BillingAddressesEntity__sinit = 1;
+    StreetAddressesEntity__clinit();
+    return 0;
+    return 0;
+];
+! jfn BillingAddressesEntity__initFields 1
+[ BillingAddressesEntity__initFields this;
+    BillingAddressesEntity__uset_TABLENAME(this, jr_str(jr_lit(jls_8efdd10756595e9a)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BillingAddressesEntity__init_1 2
+[ BillingAddressesEntity__init_1 this p_userName l_userName;
+    l_userName = p_userName;
+    StreetAddressesEntity__init_1(this, l_userName);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BillingAddressesEntity__initFields(this);
+    BillingAddressesEntity__u_setTableName_1__hS(this, BillingAddressesEntity__uget_TABLENAME(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BillingAddressesEntity__new_1 1
+[ BillingAddressesEntity__new_1 p_userName this;
+    BillingAddressesEntity__clinit();
+    this = jnew(jcid_BillingAddressesEntity, jsize_BillingAddressesEntity);
+    BillingAddressesEntity__init_1(this, p_userName);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jstr jls_8efdd10756595e9a 98 105 108 108 105 110 103
+! jcall BillingAddressesEntity__clinit 0
+! jcall BillingAddressesEntity__initFields 1
+! jcall BillingAddressesEntity__init_1 2
+! jcall BillingAddressesEntity__u_setTableName_1__hS 2
+! jcall BillingAddressesEntity__uget_TABLENAME 1
+! jcall BillingAddressesEntity__uset_TABLENAME 2
+! jcall StreetAddressesEntity__clinit 0
+! jcall StreetAddressesEntity__init_1 2
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

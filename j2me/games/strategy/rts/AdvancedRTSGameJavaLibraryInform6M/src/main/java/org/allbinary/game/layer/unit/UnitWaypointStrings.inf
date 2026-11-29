@@ -1,0 +1,183 @@
+! jpackage org.allbinary.game.layer.unit
+! jclass UnitWaypointStrings extends Object
+! jfield UnitWaypointStrings PATHING WANDERING THINKING THINKING_ABOUT_TARGET TARGET KILL STOP WAYPOINT_DESTROYED_SHORT WAYPOINT_DESTROYED ALL_VISITED_SHORT ALL_VISITED ALREADY_THERE_SHORT ALREADY_THERE NEXT_PATH_NODE _ALL_VISITED_SHORT _ALREADY_THERE_SHORT VISITED_MOST_OF_THE_PATH RETURNING_AS_WAYPOINT_PATH_LIST
+Global UnitWaypointStrings__sinit = 0;
+Global UnitWaypointStrings__sv_instance = 0;
+! jfn UnitWaypointStrings__sget_instance 0
+[ UnitWaypointStrings__sget_instance;
+    UnitWaypointStrings__clinit();
+    return UnitWaypointStrings__sv_instance;
+    return 0;
+];
+! jfn UnitWaypointStrings__sset_instance 1
+[ UnitWaypointStrings__sset_instance v;
+    UnitWaypointStrings__clinit();
+    UnitWaypointStrings__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn UnitWaypointStrings__clinit 0
+[ UnitWaypointStrings__clinit;
+    if ((UnitWaypointStrings__sinit ~= 0)) {
+        return 0;
+    }
+    UnitWaypointStrings__sinit = 1;
+    Object__clinit();
+    UnitWaypointStrings__sv_instance = UnitWaypointStrings__new_0();
+    return 0;
+    return 0;
+];
+! jfn UnitWaypointStrings__initFields 1
+[ UnitWaypointStrings__initFields this;
+    UnitWaypointStrings__uset_PATHING(this, jr_str(jr_lit(jls_f25d53e989cc6f2b)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UnitWaypointStrings__uset_WANDERING(this, jr_str(jr_lit(jls_d5c9ad96bf3af705)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UnitWaypointStrings__uset_THINKING(this, jr_str(jr_lit(jls_e067b6f4f09910ce)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UnitWaypointStrings__uset_THINKING_ABOUT_TARGET(this, jr_str(jr_lit(jls_8410c099a753a87f)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UnitWaypointStrings__uset_TARGET(this, jr_str(jr_lit(jls_c41a31890959544c)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UnitWaypointStrings__uset_KILL(this, jr_str(jr_lit(jls_8d396992adb5f97f)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UnitWaypointStrings__uset_STOP(this, jr_str(jr_lit(jls_11a755d598c0c417)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UnitWaypointStrings__uset_WAYPOINT_DESTROYED_SHORT(this, jr_str(jr_lit(jls_25d8fb5ba86fe6ef)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UnitWaypointStrings__uset_WAYPOINT_DESTROYED(this, jr_str(jr_lit(jls_9bbd5beace6fd6c1)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UnitWaypointStrings__uset_ALL_VISITED_SHORT(this, jr_str(jr_lit(jls_168d3e51452f6d89)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UnitWaypointStrings__uset_ALL_VISITED(this, jr_str(jr_lit(jls_cc08dca8b45c8c75)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UnitWaypointStrings__uset_ALREADY_THERE_SHORT(this, jr_str(jr_lit(jls_8aabdf2b652c2163)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UnitWaypointStrings__uset_ALREADY_THERE(this, jr_str(jr_lit(jls_af92f5dfc1bcbed7)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UnitWaypointStrings__uset_NEXT_PATH_NODE(this, jr_concat(jgetf_NEXT(CommonLabels__s_getInstance_0()), jr_str(jr_lit(jls_33c829865d4d4e65))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UnitWaypointStrings__uset__ALL_VISITED_SHORT(this, jr_str(jr_lit(jls_0fee967358b9c24c)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UnitWaypointStrings__uset__ALREADY_THERE_SHORT(this, jr_str(jr_lit(jls_8ee8527cd8418b69)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UnitWaypointStrings__uset_VISITED_MOST_OF_THE_PATH(this, jr_str(jr_lit(jls_a4f954f152551786)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UnitWaypointStrings__uset_RETURNING_AS_WAYPOINT_PATH_LIST(this, jr_str(jr_lit(jls_e8fba28baf004b6a)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn UnitWaypointStrings__init_0 1
+[ UnitWaypointStrings__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return UnitWaypointStrings__initFields(this);
+    return 0;
+];
+! jfn UnitWaypointStrings__new_0 0
+[ UnitWaypointStrings__new_0 this;
+    UnitWaypointStrings__clinit();
+    this = jnew(jcid_UnitWaypointStrings, jsize_UnitWaypointStrings);
+    UnitWaypointStrings__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn UnitWaypointStrings__s_getInstance_0 0
+[ UnitWaypointStrings__s_getInstance_0;
+    UnitWaypointStrings__clinit();
+    return UnitWaypointStrings__sget_instance();
+    return 0;
+    return 0;
+];
+! jstr jls_0fee967358b9c24c 32 65 114 114 105 118 101 100
+! jstr jls_11a755d598c0c417 83 116 111 112
+! jstr jls_168d3e51452f6d89 65 114 114 105 118 101 100
+! jstr jls_25d8fb5ba86fe6ef 85 104 32 79 104
+! jstr jls_33c829865d4d4e65 32 80 97 116 104 32 78 111 100 101
+! jstr jls_8410c099a753a87f 72 109 109 109
+! jstr jls_8aabdf2b652c2163 65 103 97 105 110 63
+! jstr jls_8d396992adb5f97f 75 105 108 108 33
+! jstr jls_8ee8527cd8418b69 32 65 103 97 105 110 63
+! jstr jls_9bbd5beace6fd6c1 87 97 121 112 111 105 110 116 32 68 101 115 116 114 111 121 101 100
+! jstr jls_a4f954f152551786 32 118 105 115 105 116 101 100 32 109 111 115 116 32 111 102 32 116 104 101 32 112 97 116 104
+! jstr jls_af92f5dfc1bcbed7 65 108 114 101 97 100 121 32 84 104 101 114 101
+! jstr jls_c41a31890959544c 84 97 114 103 101 116
+! jstr jls_cc08dca8b45c8c75 65 108 108 32 86 105 115 105 116 101 100
+! jstr jls_d5c9ad96bf3af705 79 114 100 101 114 63
+! jstr jls_e067b6f4f09910ce 84 104 105 110 107 105 110 103
+! jstr jls_e8fba28baf004b6a 32 114 101 116 117 114 110 105 110 103 32 97 115 32 119 97 121 112 111 105 110 116 80 97 116 104 115 76 105 115 116 32 119 97 115 32 114 117 110 110 105 110 103 87 97 121 112 111 105 110 116 80 97 116 104 76 105 115 116
+! jstr jls_f25d53e989cc6f2b 80 97 116 104 105 110 103
+! jcall CommonLabels__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall UnitWaypointStrings__clinit 0
+! jcall UnitWaypointStrings__initFields 1
+! jcall UnitWaypointStrings__init_0 1
+! jcall UnitWaypointStrings__new_0 0
+! jcall UnitWaypointStrings__sget_instance 0
+! jcall UnitWaypointStrings__uset_ALL_VISITED 2
+! jcall UnitWaypointStrings__uset_ALL_VISITED_SHORT 2
+! jcall UnitWaypointStrings__uset_ALREADY_THERE 2
+! jcall UnitWaypointStrings__uset_ALREADY_THERE_SHORT 2
+! jcall UnitWaypointStrings__uset_KILL 2
+! jcall UnitWaypointStrings__uset_NEXT_PATH_NODE 2
+! jcall UnitWaypointStrings__uset_PATHING 2
+! jcall UnitWaypointStrings__uset_RETURNING_AS_WAYPOINT_PATH_LIST 2
+! jcall UnitWaypointStrings__uset_STOP 2
+! jcall UnitWaypointStrings__uset_TARGET 2
+! jcall UnitWaypointStrings__uset_THINKING 2
+! jcall UnitWaypointStrings__uset_THINKING_ABOUT_TARGET 2
+! jcall UnitWaypointStrings__uset_VISITED_MOST_OF_THE_PATH 2
+! jcall UnitWaypointStrings__uset_WANDERING 2
+! jcall UnitWaypointStrings__uset_WAYPOINT_DESTROYED 2
+! jcall UnitWaypointStrings__uset_WAYPOINT_DESTROYED_SHORT 2
+! jcall UnitWaypointStrings__uset__ALL_VISITED_SHORT 2
+! jcall UnitWaypointStrings__uset__ALREADY_THERE_SHORT 2
+! jcall jgetf_NEXT 1
+! jcall jnew 2
+! jcall jr_concat 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

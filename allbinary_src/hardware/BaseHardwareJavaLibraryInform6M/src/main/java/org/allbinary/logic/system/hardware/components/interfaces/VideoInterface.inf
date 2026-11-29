@@ -1,0 +1,13 @@
+! jpackage org.allbinary.logic.system.hardware.components.interfaces
+! jinterface VideoInterface
+Global VideoInterface__sinit = 0;
+! jfn VideoInterface__clinit 0
+[ VideoInterface__clinit;
+    if ((VideoInterface__sinit ~= 0)) {
+        return 0;
+    }
+    VideoInterface__sinit = 1;
+    return 0;
+    return 0;
+];
+

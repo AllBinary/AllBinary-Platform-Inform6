@@ -1,0 +1,242 @@
+! jpackage org.allbinary.data.tree.dom
+! jclass BasicUriResolver extends Object implements URIResolver
+! jfield BasicUriResolver logUtil uriResolverStrings extension
+Global BasicUriResolver__sinit = 0;
+! jfn BasicUriResolver__clinit 0
+[ BasicUriResolver__clinit;
+    if ((BasicUriResolver__sinit ~= 0)) {
+        return 0;
+    }
+    BasicUriResolver__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn BasicUriResolver__initFields 1
+[ BasicUriResolver__initFields this;
+    BasicUriResolver__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicUriResolver__uset_uriResolverStrings(this, URIResolverStrings__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BasicUriResolver__init_1 2
+[ BasicUriResolver__init_1 this p_extension l_extension;
+    l_extension = p_extension;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicUriResolver__initFields(this);
+    BasicUriResolver__uset_extension(this, l_extension);
+    return 0;
+    return 0;
+];
+! jfn BasicUriResolver__new_1 1
+[ BasicUriResolver__new_1 p_extension this;
+    BasicUriResolver__clinit();
+    this = jnew(jcid_BasicUriResolver, jsize_BasicUriResolver);
+    BasicUriResolver__init_1(this, p_extension);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn BasicUriResolver__m_getExtension_0 1
+[ BasicUriResolver__m_getExtension_0 this;
+    return BasicUriResolver__uget_extension(this);
+    return 0;
+    return 0;
+];
+! jfn BasicUriResolver__m_resolve_2__pSS 3
+[ BasicUriResolver__m_resolve_2__pSS this p_href p_base l_href l_base l_stringBuffer l_abPath l_e;
+    l_href = p_href;
+    l_base = p_base;
+    while (1) {
+        l_stringBuffer = StringMaker__new_0();
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getMainPath_0());
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_append_1__hS(l_stringBuffer, jgetf_XSLPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0()));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_append_1__hS(l_stringBuffer, l_href);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_abPath = AbFilePath__new_1(jm_toString_0(l_stringBuffer));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_XMLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
+            if ((jexc ~= 0)) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jgetf_ATTEMPT(BasicUriResolver__uget_uriResolverStrings(this)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, l_href);
+            if ((jexc ~= 0)) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jgetf_BASE(BasicUriResolver__uget_uriResolverStrings(this)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, l_base);
+            if ((jexc ~= 0)) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jgetf_NEW_PATH(BasicUriResolver__uget_uriResolverStrings(this)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jm_toString_0(l_abPath));
+            if ((jexc ~= 0)) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jgetf_NOTE(BasicUriResolver__uget_uriResolverStrings(this)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jgetf_XSLPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0()));
+            if ((jexc ~= 0)) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jgetf_URL_GLOBAL(BasicUriResolver__uget_uriResolverStrings(this)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jgetf_REQUIRED_EXTENSION(BasicUriResolver__uget_uriResolverStrings(this)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, BasicUriResolver__uget_extension(this));
+            if ((jexc ~= 0)) {
+                break;
+            }
+            jm_putF_3__hSOS(BasicUriResolver__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_RESOLVE(BasicUriResolver__uget_uriResolverStrings(this)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        return StreamSource__new_1(jm_getInputStream_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoTemplateData__s_getInstance_0())), l_abPath));
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_TransformerException)))) {
+        l_e = jexc;
+        jexc = 0;
+        jthrow(l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    else if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        jthrow(TransformerException__new_1(l_e));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BasicUriResolver__m_toString_0 1
+[ BasicUriResolver__m_toString_0 this l_stringBuffer l_e;
+    while (1) {
+        l_stringBuffer = StringMaker__new_0();
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getMainPath_0());
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_append_1__hS(l_stringBuffer, jgetf_XSLPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0()));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_append_1__hS(l_stringBuffer, jgetf_IMPORT_URL(BasicUriResolver__uget_uriResolverStrings(this)));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        return jm_toString_0(l_stringBuffer);
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        return jr_str(jr_lit(jls_089aed18d3063e37));
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_089aed18d3063e37 66 97 115 105 99 85 114 105 82 101 115 111 108 118 101 114 32 45 32 68 111 101 115 32 110 111 116 32 119 111 114 107 32 119 105 116 104 111 117 116 32 119 101 98 97 112 112 32 112 97 116 104 32 115 104 111 117 108 100 32 98 101 32 99 104 97 110 103 101 100
+! jcall AbFilePath__new_1 1
+! jcall BasicUriResolver__clinit 0
+! jcall BasicUriResolver__initFields 1
+! jcall BasicUriResolver__init_1 2
+! jcall BasicUriResolver__uget_extension 1
+! jcall BasicUriResolver__uget_logUtil 1
+! jcall BasicUriResolver__uget_uriResolverStrings 1
+! jcall BasicUriResolver__uset_extension 2
+! jcall BasicUriResolver__uset_logUtil 2
+! jcall BasicUriResolver__uset_uriResolverStrings 2
+! jcall CryptFileReader__new_2 2
+! jcall FREEBLISKET_PATH_GLOBALS__s_getInstance_0 0
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StreamSource__new_1 1
+! jcall StringMaker__new_0 0
+! jcall TransformInfoTemplateData__s_getInstance_0 0
+! jcall TransformerException__new_1 1
+! jcall URIResolverStrings__s_getInstance_0 0
+! jcall URLGLOBALS__s_getMainPath_0 0
+! jcall jgetf_ATTEMPT 1
+! jcall jgetf_BASE 1
+! jcall jgetf_ENCRYPTED_EXTENSION 1
+! jcall jgetf_IMPORT_URL 1
+! jcall jgetf_NEW_PATH 1
+! jcall jgetf_NOTE 1
+! jcall jgetf_REQUIRED_EXTENSION 1
+! jcall jgetf_RESOLVE 1
+! jcall jgetf_UNCRYPTED_EXTENSION 1
+! jcall jgetf_URL_GLOBAL 1
+! jcall jgetf_XMLLOGGING 1
+! jcall jgetf_XSLPATH 1
+! jcall jm_append_1__hS 2
+! jcall jm_contains_1__hU 2
+! jcall jm_delete_2__hII 3
+! jcall jm_getInputStream_1__hO 2
+! jcall jm_length_0 1
+! jcall jm_putF_3__hSOS 4
+! jcall jm_toString_0 1
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jthrow 1
+

@@ -1,0 +1,62 @@
+! jpackage org.allbinary.logic.visual.transform
+! jclass TransformInfoCustomUriTransformer extends BasicTransformer
+Global TransformInfoCustomUriTransformer__sinit = 0;
+! jfn TransformInfoCustomUriTransformer__clinit 0
+[ TransformInfoCustomUriTransformer__clinit;
+    if ((TransformInfoCustomUriTransformer__sinit ~= 0)) {
+        return 0;
+    }
+    TransformInfoCustomUriTransformer__sinit = 1;
+    BasicTransformer__clinit();
+    return 0;
+    return 0;
+];
+! jfn TransformInfoCustomUriTransformer__initFields 1
+[ TransformInfoCustomUriTransformer__initFields this;
+    return 0;
+    return 0;
+];
+! jfn TransformInfoCustomUriTransformer__init_2 3
+[ TransformInfoCustomUriTransformer__init_2 this p_abeClientInformation p_transformInfoInterface l_abeClientInformation l_transformInfoInterface l_transformInfoObjectConfigInterface;
+    l_abeClientInformation = p_abeClientInformation;
+    l_transformInfoInterface = p_transformInfoInterface;
+    BasicTransformer__init_2(this, l_abeClientInformation, l_transformInfoInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TransformInfoCustomUriTransformer__initFields(this);
+    l_transformInfoObjectConfigInterface = jm_getInstance_2__hOO(TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0(), l_abeClientInformation, l_transformInfoInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setURIResolver_1__hO(this, CustomUriResolver__new_2(jm_getImportUriPath_0(l_transformInfoObjectConfigInterface), jm_getURIResolver_0(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TransformInfoCustomUriTransformer__new_2 2
+[ TransformInfoCustomUriTransformer__new_2 p_abeClientInformation p_transformInfoInterface this;
+    TransformInfoCustomUriTransformer__clinit();
+    this = jnew(jcid_TransformInfoCustomUriTransformer, jsize_TransformInfoCustomUriTransformer);
+    TransformInfoCustomUriTransformer__init_2(this, p_abeClientInformation, p_transformInfoInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall BasicTransformer__clinit 0
+! jcall BasicTransformer__init_2 3
+! jcall CustomUriResolver__new_2 2
+! jcall TransformInfoCustomUriTransformer__clinit 0
+! jcall TransformInfoCustomUriTransformer__initFields 1
+! jcall TransformInfoCustomUriTransformer__init_2 3
+! jcall TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0 0
+! jcall jm_getImportUriPath_0 1
+! jcall jm_getInstance_2__hOO 3
+! jcall jm_getURIResolver_0 1
+! jcall jm_setURIResolver_1__hO 2
+! jcall jnew 2
+

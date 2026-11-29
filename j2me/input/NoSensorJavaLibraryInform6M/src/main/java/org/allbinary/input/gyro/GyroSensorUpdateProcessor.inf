@@ -1,0 +1,50 @@
+! jpackage org.allbinary.input.gyro
+! jclass GyroSensorUpdateProcessor extends Processor
+Global GyroSensorUpdateProcessor__sinit = 0;
+! jfn GyroSensorUpdateProcessor__clinit 0
+[ GyroSensorUpdateProcessor__clinit;
+    if ((GyroSensorUpdateProcessor__sinit ~= 0)) {
+        return 0;
+    }
+    GyroSensorUpdateProcessor__sinit = 1;
+    Processor__clinit();
+    return 0;
+    return 0;
+];
+! jfn GyroSensorUpdateProcessor__initFields 1
+[ GyroSensorUpdateProcessor__initFields this;
+    return 0;
+    return 0;
+];
+! jfn GyroSensorUpdateProcessor__init_0 1
+[ GyroSensorUpdateProcessor__init_0 this;
+    Processor__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return GyroSensorUpdateProcessor__initFields(this);
+    return 0;
+];
+! jfn GyroSensorUpdateProcessor__new_0 0
+[ GyroSensorUpdateProcessor__new_0 this;
+    GyroSensorUpdateProcessor__clinit();
+    this = jnew(jcid_GyroSensorUpdateProcessor, jsize_GyroSensorUpdateProcessor);
+    GyroSensorUpdateProcessor__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn GyroSensorUpdateProcessor__m_process_0 1
+[ GyroSensorUpdateProcessor__m_process_0 this;
+    return 0;
+    return 0;
+];
+! jcall GyroSensorUpdateProcessor__clinit 0
+! jcall GyroSensorUpdateProcessor__initFields 1
+! jcall GyroSensorUpdateProcessor__init_0 1
+! jcall Processor__clinit 0
+! jcall Processor__init_0 1
+! jcall jnew 2
+

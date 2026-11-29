@@ -1,0 +1,80 @@
+! jpackage org.allbinary.logic.io.file
+! jclass FilePathUtil extends Object
+Global FilePathUtil__sinit = 0;
+! jfn FilePathUtil__clinit 0
+[ FilePathUtil__clinit;
+    if ((FilePathUtil__sinit ~= 0)) {
+        return 0;
+    }
+    FilePathUtil__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn FilePathUtil__initFields 1
+[ FilePathUtil__initFields this;
+    return 0;
+    return 0;
+];
+! jfn FilePathUtil__init_0 1
+[ FilePathUtil__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    FilePathUtil__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn FilePathUtil__new_0 0
+[ FilePathUtil__new_0 this;
+    FilePathUtil__clinit();
+    this = jnew(jcid_FilePathUtil, jsize_FilePathUtil);
+    FilePathUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn FilePathUtil__s_adjust_1__pS 1
+[ FilePathUtil__s_adjust_1__pS p_path l_path l_abPathData l_stringValidationUtil l_filePathData;
+    FilePathUtil__clinit();
+    l_path = p_path;
+    l_abPathData = AbPathData__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_stringValidationUtil = StringValidationUtil__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_filePathData = FilePathData__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if (jm_isEmpty_1__hS(l_stringValidationUtil, l_path)) {
+        return jgetf_PATH_START(l_filePathData);
+    }
+    l_path = String__m_replaceChar_2(l_path, jgetf_SEPARATORCHAR(l_abPathData), jgetf_SEPARATORCHAR(l_filePathData));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_path;
+    return 0;
+    return 0;
+];
+! jcall AbPathData__s_getInstance_0 0
+! jcall FilePathData__s_getInstance_0 0
+! jcall FilePathUtil__clinit 0
+! jcall FilePathUtil__initFields 1
+! jcall FilePathUtil__init_0 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StringValidationUtil__s_getInstance_0 0
+! jcall String__m_replaceChar_2 3
+! jcall jgetf_PATH_START 1
+! jcall jgetf_SEPARATORCHAR 1
+! jcall jm_isEmpty_1__hS 2
+! jcall jnew 2
+

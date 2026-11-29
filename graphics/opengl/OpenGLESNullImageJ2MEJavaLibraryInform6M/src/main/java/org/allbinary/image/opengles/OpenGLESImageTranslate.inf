@@ -1,0 +1,85 @@
+! jpackage org.allbinary.image.opengles
+! jclass OpenGLESImageTranslate extends Object
+Global OpenGLESImageTranslate__sinit = 0;
+Global OpenGLESImageTranslate__sv_instance = 0;
+! jfn OpenGLESImageTranslate__sget_instance 0
+[ OpenGLESImageTranslate__sget_instance;
+    OpenGLESImageTranslate__clinit();
+    return OpenGLESImageTranslate__sv_instance;
+    return 0;
+];
+! jfn OpenGLESImageTranslate__sset_instance 1
+[ OpenGLESImageTranslate__sset_instance v;
+    OpenGLESImageTranslate__clinit();
+    OpenGLESImageTranslate__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn OpenGLESImageTranslate__clinit 0
+[ OpenGLESImageTranslate__clinit;
+    if ((OpenGLESImageTranslate__sinit ~= 0)) {
+        return 0;
+    }
+    OpenGLESImageTranslate__sinit = 1;
+    Object__clinit();
+    OpenGLESImageTranslate__sv_instance = OpenGLESImageTranslate__new_0();
+    return 0;
+    return 0;
+];
+! jfn OpenGLESImageTranslate__initFields 1
+[ OpenGLESImageTranslate__initFields this;
+    return 0;
+    return 0;
+];
+! jfn OpenGLESImageTranslate__init_0 1
+[ OpenGLESImageTranslate__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return OpenGLESImageTranslate__initFields(this);
+    return 0;
+];
+! jfn OpenGLESImageTranslate__new_0 0
+[ OpenGLESImageTranslate__new_0 this;
+    OpenGLESImageTranslate__clinit();
+    this = jnew(jcid_OpenGLESImageTranslate, jsize_OpenGLESImageTranslate);
+    OpenGLESImageTranslate__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn OpenGLESImageTranslate__s_getInstance_0 0
+[ OpenGLESImageTranslate__s_getInstance_0;
+    OpenGLESImageTranslate__clinit();
+    return OpenGLESImageTranslate__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn OpenGLESImageTranslate__m_translate_4__pOODD 5
+[ OpenGLESImageTranslate__m_translate_4__pOODD this p_gl p_openGLESImage p_x p_y l_gl l_openGLESImage l_x l_y;
+    l_gl = p_gl;
+    l_openGLESImage = p_openGLESImage;
+    l_x = p_x;
+    l_y = p_y;
+    return 0;
+    return 0;
+];
+! jfn OpenGLESImageTranslate__m_translate2_2__pOO 3
+[ OpenGLESImageTranslate__m_translate2_2__pOO this p_gl p_openGLESImage l_gl l_openGLESImage;
+    l_gl = p_gl;
+    l_openGLESImage = p_openGLESImage;
+    return 0;
+    return 0;
+];
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall OpenGLESImageTranslate__clinit 0
+! jcall OpenGLESImageTranslate__initFields 1
+! jcall OpenGLESImageTranslate__init_0 1
+! jcall OpenGLESImageTranslate__new_0 0
+! jcall OpenGLESImageTranslate__sget_instance 0
+! jcall jnew 2
+

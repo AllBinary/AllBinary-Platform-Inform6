@@ -1,0 +1,166 @@
+! jpackage org.allbinary.game.ag.layer.hud.basic.time
+! jclass HudTimer extends Object
+! jfield HudTimer startTime hundredthTime maxTime modifier hundrethsString totalDigits primitiveLongUtil MAX gameTickTimeDelayHelper
+Global HudTimer__sinit = 0;
+! jfn HudTimer__clinit 0
+[ HudTimer__clinit;
+    if ((HudTimer__sinit ~= 0)) {
+        return 0;
+    }
+    HudTimer__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn HudTimer__initFields 1
+[ HudTimer__initFields this;
+    HudTimer__uset_startTime(this, ($FFFFFFFF));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    HudTimer__uset_hundrethsString(this, jgetf_ZERO(PrimitiveLongSingleton__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    HudTimer__uset_totalDigits(this, 1);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    HudTimer__uset_MAX(this, jr_arrayStatic(jca_66477bcbad8f1440));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    HudTimer__uset_gameTickTimeDelayHelper(this, GameTickTimeDelayHelperFactory__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn HudTimer__init_1 2
+[ HudTimer__init_1 this p_maxTime l_maxTime;
+    l_maxTime = p_maxTime;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    HudTimer__initFields(this);
+    HudTimer__uset_primitiveLongUtil(this, PrimitiveLongUtil__s_createPowerOfTen_1__hI(l_maxTime));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    HudTimer__uset_maxTime(this, l_maxTime);
+    return 0;
+    return 0;
+];
+! jfn HudTimer__new_1 1
+[ HudTimer__new_1 p_maxTime this;
+    HudTimer__clinit();
+    this = jnew(jcid_HudTimer, jsize_HudTimer);
+    HudTimer__init_1(this, p_maxTime);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn HudTimer__m_start_0 1
+[ HudTimer__m_start_0 this;
+    HudTimer__uset_hundredthTime(this, 0);
+    HudTimer__uset_startTime(this, jgetf_startTime(HudTimer__uget_gameTickTimeDelayHelper(this)));
+    return 0;
+    return 0;
+];
+! jfn HudTimer__m_get_0 1
+[ HudTimer__m_get_0 this;
+    return HudTimer__uget_hundredthTime(this);
+    return 0;
+    return 0;
+];
+! jfn HudTimer__m_update_0 1
+[ HudTimer__m_update_0 this l_lastLowerTime l_currentTime;
+    l_lastLowerTime = HudTimer__uget_hundredthTime(this);
+    l_currentTime = ((((HudTimer__uget_modifier(this) + jgetf_startTime(HudTimer__uget_gameTickTimeDelayHelper(this)))) - HudTimer__uget_startTime(this)));
+    if ((l_currentTime < 0)) {
+        l_currentTime = 0;
+    }
+    HudTimer__uset_hundredthTime(this, jldiv(l_currentTime, 100));
+    if ((HudTimer__uget_hundredthTime(this) >= HudTimer__uget_maxTime(this))) {
+        if ((HudTimer__uget_startTime(this) > 0)) {
+            HudTimer__uset_hundrethsString(this, HudTimer__uget_MAX(this));
+        }
+    }
+    else if ((l_lastLowerTime ~= HudTimer__uget_hundredthTime(this))) {
+        HudTimer__uset_hundrethsString(this, jm_getCharArray_1__hI(HudTimer__uget_primitiveLongUtil(this), HudTimer__uget_hundredthTime(this)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        HudTimer__uset_totalDigits(this, jm_getCurrentTotalDigits_0(HudTimer__uget_primitiveLongUtil(this)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn HudTimer__m_reduce_1__pI 2
+[ HudTimer__m_reduce_1__pI this p_value l_value;
+    l_value = p_value;
+    HudTimer__uset_modifier(this, (HudTimer__uget_modifier(this) - l_value));
+    return 0;
+    return 0;
+];
+! jfn HudTimer__m_add_1__pI 2
+[ HudTimer__m_add_1__pI this p_value l_value;
+    l_value = p_value;
+    HudTimer__uset_modifier(this, (HudTimer__uget_modifier(this) + l_value));
+    return 0;
+    return 0;
+];
+! jfn HudTimer__m_getTimeChars_0 1
+[ HudTimer__m_getTimeChars_0 this;
+    return HudTimer__uget_hundrethsString(this);
+    return 0;
+    return 0;
+];
+! jfn HudTimer__m_getCurrentTotalDigits_0 1
+[ HudTimer__m_getCurrentTotalDigits_0 this;
+    return HudTimer__uget_totalDigits(this);
+    return 0;
+    return 0;
+];
+! jarr jca_66477bcbad8f1440 76 79 76
+! jcall GameTickTimeDelayHelperFactory__s_getInstance_0 0
+! jcall HudTimer__clinit 0
+! jcall HudTimer__initFields 1
+! jcall HudTimer__init_1 2
+! jcall HudTimer__uget_MAX 1
+! jcall HudTimer__uget_gameTickTimeDelayHelper 1
+! jcall HudTimer__uget_hundredthTime 1
+! jcall HudTimer__uget_hundrethsString 1
+! jcall HudTimer__uget_maxTime 1
+! jcall HudTimer__uget_modifier 1
+! jcall HudTimer__uget_primitiveLongUtil 1
+! jcall HudTimer__uget_startTime 1
+! jcall HudTimer__uget_totalDigits 1
+! jcall HudTimer__uset_MAX 2
+! jcall HudTimer__uset_gameTickTimeDelayHelper 2
+! jcall HudTimer__uset_hundredthTime 2
+! jcall HudTimer__uset_hundrethsString 2
+! jcall HudTimer__uset_maxTime 2
+! jcall HudTimer__uset_modifier 2
+! jcall HudTimer__uset_primitiveLongUtil 2
+! jcall HudTimer__uset_startTime 2
+! jcall HudTimer__uset_totalDigits 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall PrimitiveLongSingleton__s_getInstance_0 0
+! jcall PrimitiveLongUtil__s_createPowerOfTen_1__hI 1
+! jcall jgetf_ZERO 1
+! jcall jgetf_startTime 1
+! jcall jldiv 2
+! jcall jm_getCharArray_1__hI 2
+! jcall jm_getCurrentTotalDigits_0 1
+! jcall jnew 2
+! jcall jr_arrayStatic 1
+

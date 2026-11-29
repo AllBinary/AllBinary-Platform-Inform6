@@ -1,0 +1,122 @@
+! jpackage org.allbinary.logic.java.bool
+! jclass BooleanFactory extends Object
+! jfield BooleanFactory TRUE FALSE TRUE_STRING FALSE_STRING YES NO
+Global BooleanFactory__sinit = 0;
+Global BooleanFactory__sv_instance = 0;
+! jfn BooleanFactory__sget_instance 0
+[ BooleanFactory__sget_instance;
+    BooleanFactory__clinit();
+    return BooleanFactory__sv_instance;
+    return 0;
+];
+! jfn BooleanFactory__sset_instance 1
+[ BooleanFactory__sset_instance v;
+    BooleanFactory__clinit();
+    BooleanFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn BooleanFactory__clinit 0
+[ BooleanFactory__clinit;
+    if ((BooleanFactory__sinit ~= 0)) {
+        return 0;
+    }
+    BooleanFactory__sinit = 1;
+    Object__clinit();
+    BooleanFactory__sv_instance = BooleanFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn BooleanFactory__initFields 1
+[ BooleanFactory__initFields this;
+    BooleanFactory__uset_TRUE(this, Boolean__new_1(1));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BooleanFactory__uset_FALSE(this, Boolean__new_1(0));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BooleanFactory__uset_TRUE_STRING(this, jm_toString_0(BooleanFactory__uget_TRUE(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BooleanFactory__uset_FALSE_STRING(this, jm_toString_0(BooleanFactory__uget_FALSE(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BooleanFactory__uset_YES(this, jr_str(jr_lit(jls_a6105c0a611b41b0)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BooleanFactory__uset_NO(this, jr_str(jr_lit(jls_7fa3b767c460b54a)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BooleanFactory__init_0 1
+[ BooleanFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return BooleanFactory__initFields(this);
+    return 0;
+];
+! jfn BooleanFactory__new_0 0
+[ BooleanFactory__new_0 this;
+    BooleanFactory__clinit();
+    this = jnew(jcid_BooleanFactory, jsize_BooleanFactory);
+    BooleanFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn BooleanFactory__s_getInstance_0 0
+[ BooleanFactory__s_getInstance_0;
+    BooleanFactory__clinit();
+    return BooleanFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn BooleanFactory__m_toStringb_1__pZ 2
+[ BooleanFactory__m_toStringb_1__pZ this p_bool l_bool;
+    l_bool = p_bool;
+    if (l_bool) {
+        return BooleanFactory__uget_TRUE_STRING(this);
+    }
+    else {
+        return BooleanFactory__uget_FALSE_STRING(this);
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_7fa3b767c460b54a 110 111
+! jstr jls_a6105c0a611b41b0 121 101 115
+! jcall BooleanFactory__clinit 0
+! jcall BooleanFactory__initFields 1
+! jcall BooleanFactory__init_0 1
+! jcall BooleanFactory__new_0 0
+! jcall BooleanFactory__sget_instance 0
+! jcall BooleanFactory__uget_FALSE 1
+! jcall BooleanFactory__uget_FALSE_STRING 1
+! jcall BooleanFactory__uget_TRUE 1
+! jcall BooleanFactory__uget_TRUE_STRING 1
+! jcall BooleanFactory__uset_FALSE 2
+! jcall BooleanFactory__uset_FALSE_STRING 2
+! jcall BooleanFactory__uset_NO 2
+! jcall BooleanFactory__uset_TRUE 2
+! jcall BooleanFactory__uset_TRUE_STRING 2
+! jcall BooleanFactory__uset_YES 2
+! jcall Boolean__new_1 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jm_toString_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

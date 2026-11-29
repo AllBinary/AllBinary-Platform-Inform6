@@ -1,0 +1,85 @@
+! jpackage org.allbinary.android.activity
+! jclass NullProgressActivity extends Object implements ProgressActivityInterface
+Global NullProgressActivity__sinit = 0;
+Global NullProgressActivity__sv_NULL_PROGRESS_ACTIVITY = 0;
+! jfn NullProgressActivity__sget_NULL_PROGRESS_ACTIVITY 0
+[ NullProgressActivity__sget_NULL_PROGRESS_ACTIVITY;
+    NullProgressActivity__clinit();
+    return NullProgressActivity__sv_NULL_PROGRESS_ACTIVITY;
+    return 0;
+];
+! jfn NullProgressActivity__sset_NULL_PROGRESS_ACTIVITY 1
+[ NullProgressActivity__sset_NULL_PROGRESS_ACTIVITY v;
+    NullProgressActivity__clinit();
+    NullProgressActivity__sv_NULL_PROGRESS_ACTIVITY = v;
+    return v;
+    return 0;
+];
+! jfn NullProgressActivity__clinit 0
+[ NullProgressActivity__clinit;
+    if ((NullProgressActivity__sinit ~= 0)) {
+        return 0;
+    }
+    NullProgressActivity__sinit = 1;
+    Object__clinit();
+    NullProgressActivity__sv_NULL_PROGRESS_ACTIVITY = NullProgressActivity__new_0();
+    return 0;
+    return 0;
+];
+! jfn NullProgressActivity__initFields 1
+[ NullProgressActivity__initFields this;
+    return 0;
+    return 0;
+];
+! jfn NullProgressActivity__init_0 1
+[ NullProgressActivity__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return NullProgressActivity__initFields(this);
+    return 0;
+];
+! jfn NullProgressActivity__new_0 0
+[ NullProgressActivity__new_0 this;
+    NullProgressActivity__clinit();
+    this = jnew(jcid_NullProgressActivity, jsize_NullProgressActivity);
+    NullProgressActivity__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn NullProgressActivity__m_runOnUiThread_1__pO 2
+[ NullProgressActivity__m_runOnUiThread_1__pO this p_action l_action;
+    l_action = p_action;
+    return 0;
+    return 0;
+];
+! jfn NullProgressActivity__m_onDismissTitleProgressBar_0 1
+[ NullProgressActivity__m_onDismissTitleProgressBar_0 this;
+    return 0;
+    return 0;
+];
+! jfn NullProgressActivity__m_onShowTitleProgressBar_2__pIZ 3
+[ NullProgressActivity__m_onShowTitleProgressBar_2__pIZ this p_value p_indeterminate l_value l_indeterminate;
+    l_value = p_value;
+    l_indeterminate = p_indeterminate;
+    return 0;
+    return 0;
+];
+! jfn NullProgressActivity__m_onTitleProgressBarSetProgress_1__pI 2
+[ NullProgressActivity__m_onTitleProgressBarSetProgress_1__pI this p_value l_value;
+    l_value = p_value;
+    return 0;
+    return 0;
+];
+! jcall NullProgressActivity__clinit 0
+! jcall NullProgressActivity__initFields 1
+! jcall NullProgressActivity__init_0 1
+! jcall NullProgressActivity__new_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

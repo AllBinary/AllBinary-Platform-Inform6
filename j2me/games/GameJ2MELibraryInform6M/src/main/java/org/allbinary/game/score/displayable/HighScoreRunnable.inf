@@ -1,0 +1,149 @@
+! jpackage org.allbinary.game.score.displayable
+! jclass HighScoreRunnable extends ARunnable
+! jfield HighScoreRunnable highScoresCanvas
+Global HighScoreRunnable__sinit = 0;
+! jfn HighScoreRunnable__clinit 0
+[ HighScoreRunnable__clinit;
+    if ((HighScoreRunnable__sinit ~= 0)) {
+        return 0;
+    }
+    HighScoreRunnable__sinit = 1;
+    ARunnable__clinit();
+    return 0;
+    return 0;
+];
+! jfn HighScoreRunnable__initFields 1
+[ HighScoreRunnable__initFields this;
+    return 0;
+    return 0;
+];
+! jfn HighScoreRunnable__init_1 2
+[ HighScoreRunnable__init_1 this p_highScoresCanvas l_highScoresCanvas;
+    l_highScoresCanvas = p_highScoresCanvas;
+    ARunnable__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    HighScoreRunnable__initFields(this);
+    HighScoreRunnable__uset_highScoresCanvas(this, l_highScoresCanvas);
+    return 0;
+    return 0;
+];
+! jfn HighScoreRunnable__new_1 1
+[ HighScoreRunnable__new_1 p_highScoresCanvas this;
+    HighScoreRunnable__clinit();
+    this = jnew(jcid_HighScoreRunnable, jsize_HighScoreRunnable);
+    HighScoreRunnable__init_1(this, p_highScoresCanvas);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn HighScoreRunnable__m_run_0 1
+[ HighScoreRunnable__m_run_0 this l_commonStrings l_logUtil l_highScoresCanvas l_isHTML l_stringMaker l_systemWrapper l_currentTimeMillis l_e;
+    l_commonStrings = CommonStrings__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_logUtil = LogUtil__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_highScoresCanvas = HighScoreRunnable__uget_highScoresCanvas(this);
+    while (1) {
+        l_isHTML = J2MEUtil__s_isHTML_0();
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if ((~~ l_isHTML)) {
+            while ((~~ jgetf_hasPainted(l_highScoresCanvas))) {
+            }
+            jsetf_hasPainted(l_highScoresCanvas, 0);
+        }
+        l_stringMaker = StringMaker__new_0();
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_systemWrapper = ABSystemWrapper__s_getInstance_0();
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_currentTimeMillis = jm_currentTimeMillis_0(l_systemWrapper);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_putF_3__hSOS(l_logUtil, jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(l_stringMaker, jr_str(jr_lit(jls_8c1175fc89c96bcc))), l_currentTimeMillis)), this, jgetf_RUN(l_commonStrings));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_onChangeRepaint_1__hO(jgetf_repaintBehavior(l_highScoresCanvas), l_highScoresCanvas);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if ((~~ l_isHTML)) {
+            while ((~~ jgetf_hasPainted(l_highScoresCanvas))) {
+            }
+        }
+        jm_delete_2__hII(l_stringMaker, 0, jm_length_0(l_stringMaker));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_putF_3__hSOS(l_logUtil, jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(l_stringMaker, jr_str(jr_lit(jls_d934a15e2ca473bb))), l_currentTimeMillis)), this, jgetf_RUN(l_commonStrings));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_executeUpdate_0(l_highScoresCanvas);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_8c1175fc89c96bcc 72 105 103 104 83 99 111 114 101 115 67 97 110 118 97 115 32 45 32 82 101 113 117 101 115 116 32 114 101 112 97 105 110 116 32 116 111 32 98 101 32 115 117 114 101 58 32
+! jstr jls_d934a15e2ca473bb 72 105 103 104 83 99 111 114 101 115 67 97 110 118 97 115 32 45 32 78 111 119 32 116 104 97 116 32 116 104 101 32 99 97 110 118 97 115 32 104 97 115 32 99 111 109 112 108 101 116 101 100 32 114 101 112 97 105 110 116 32 103 111 32 97 104 101 97 100 32 97 110 100 32 102 101 116 99 104 32 116 104 101 32 115 99 111 114 101 115 58 32
+! jcall ABSystemWrapper__s_getInstance_0 0
+! jcall ARunnable__clinit 0
+! jcall ARunnable__init_0 1
+! jcall CommonStrings__s_getInstance_0 0
+! jcall HighScoreRunnable__clinit 0
+! jcall HighScoreRunnable__initFields 1
+! jcall HighScoreRunnable__init_1 2
+! jcall HighScoreRunnable__uget_highScoresCanvas 1
+! jcall HighScoreRunnable__uset_highScoresCanvas 2
+! jcall J2MEUtil__s_isHTML_0 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall StringMaker__new_0 0
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_RUN 1
+! jcall jgetf_hasPainted 1
+! jcall jgetf_repaintBehavior 1
+! jcall jm_append_1__hS 2
+! jcall jm_appendlong_1__hL 2
+! jcall jm_currentTimeMillis_0 1
+! jcall jm_delete_2__hII 3
+! jcall jm_executeUpdate_0 1
+! jcall jm_length_0 1
+! jcall jm_onChangeRepaint_1__hO 2
+! jcall jm_putF_3__hSOS 4
+! jcall jm_put_4__hSOSU 5
+! jcall jm_toString_0 1
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jsetf_hasPainted 2
+

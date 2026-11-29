@@ -1,0 +1,74 @@
+! jpackage org.allbinary.game.ag.layer.pickup.points
+! jclass PointsLayer extends AllBinaryLayer
+! jfield PointsLayer points
+Global PointsLayer__sinit = 0;
+! jfn PointsLayer__clinit 0
+[ PointsLayer__clinit;
+    if ((PointsLayer__sinit ~= 0)) {
+        return 0;
+    }
+    PointsLayer__sinit = 1;
+    AllBinaryLayer__clinit();
+    return 0;
+    return 0;
+];
+! jfn PointsLayer__initFields 1
+[ PointsLayer__initFields this;
+    return 0;
+    return 0;
+];
+! jfn PointsLayer__init_1 2
+[ PointsLayer__init_1 this p_points l_points;
+    l_points = p_points;
+    AllBinaryLayer__init_3(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), 0, 0), ViewPosition__s_getInstanceD_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PointsLayer__initFields(this);
+    PointsLayer__uset_points(this, l_points);
+    return 0;
+    return 0;
+];
+! jfn PointsLayer__new_1 1
+[ PointsLayer__new_1 p_points this;
+    PointsLayer__clinit();
+    this = jnew(jcid_PointsLayer, jsize_PointsLayer);
+    PointsLayer__init_1(this, p_points);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn PointsLayer__m_paint_1__pO 2
+[ PointsLayer__m_paint_1__pO this p_graphics l_graphics;
+    l_graphics = p_graphics;
+    return 0;
+    return 0;
+];
+! jfn PointsLayer__m_visit_1__pO 2
+[ PointsLayer__m_visit_1__pO this p_scoreableInterface l_scoreableInterface;
+    l_scoreableInterface = p_scoreableInterface;
+    jm_addPoints_1__hI(l_scoreableInterface, PointsLayer__uget_points(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall AllBinaryLayer__clinit 0
+! jcall AllBinaryLayer__init_3 4
+! jcall PointFactory__s_getInstance_0 0
+! jcall PointsLayer__clinit 0
+! jcall PointsLayer__initFields 1
+! jcall PointsLayer__init_1 2
+! jcall PointsLayer__uget_points 1
+! jcall PointsLayer__uset_points 2
+! jcall Rectangle__new_3 3
+! jcall StringUtil__s_getInstance_0 0
+! jcall ViewPosition__s_getInstanceD_0 0
+! jcall jgetf_EMPTY_STRING 1
+! jcall jgetf_ZERO_ZERO 1
+! jcall jm_addPoints_1__hI 2
+! jcall jnew 2
+

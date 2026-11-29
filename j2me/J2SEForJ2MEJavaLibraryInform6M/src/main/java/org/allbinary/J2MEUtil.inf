@@ -1,0 +1,67 @@
+! jpackage org.allbinary
+! jclass J2MEUtil extends Object
+Global J2MEUtil__sinit = 0;
+! jfn J2MEUtil__clinit 0
+[ J2MEUtil__clinit;
+    if ((J2MEUtil__sinit ~= 0)) {
+        return 0;
+    }
+    J2MEUtil__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn J2MEUtil__initFields 1
+[ J2MEUtil__initFields this;
+    return 0;
+    return 0;
+];
+! jfn J2MEUtil__init_0 1
+[ J2MEUtil__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    J2MEUtil__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn J2MEUtil__new_0 0
+[ J2MEUtil__new_0 this;
+    J2MEUtil__clinit();
+    this = jnew(jcid_J2MEUtil, jsize_J2MEUtil);
+    J2MEUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn J2MEUtil__s_isJ2ME_0 0
+[ J2MEUtil__s_isJ2ME_0;
+    J2MEUtil__clinit();
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn J2MEUtil__s_isJ2SE_0 0
+[ J2MEUtil__s_isJ2SE_0;
+    J2MEUtil__clinit();
+    return 1;
+    return 0;
+    return 0;
+];
+! jfn J2MEUtil__s_isHTML_0 0
+[ J2MEUtil__s_isHTML_0;
+    J2MEUtil__clinit();
+    return 0;
+    return 0;
+    return 0;
+];
+! jcall J2MEUtil__clinit 0
+! jcall J2MEUtil__initFields 1
+! jcall J2MEUtil__init_0 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

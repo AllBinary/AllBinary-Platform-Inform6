@@ -1,0 +1,61 @@
+! jpackage org.allbinary.canvas
+! jclass RunnableCanvasRefreshHelper extends Processor
+! jfield RunnableCanvasRefreshHelper runnableCanvas
+Global RunnableCanvasRefreshHelper__sinit = 0;
+! jfn RunnableCanvasRefreshHelper__clinit 0
+[ RunnableCanvasRefreshHelper__clinit;
+    if ((RunnableCanvasRefreshHelper__sinit ~= 0)) {
+        return 0;
+    }
+    RunnableCanvasRefreshHelper__sinit = 1;
+    Processor__clinit();
+    return 0;
+    return 0;
+];
+! jfn RunnableCanvasRefreshHelper__initFields 1
+[ RunnableCanvasRefreshHelper__initFields this;
+    return 0;
+    return 0;
+];
+! jfn RunnableCanvasRefreshHelper__init_1 2
+[ RunnableCanvasRefreshHelper__init_1 this p_runnableCanvas l_runnableCanvas;
+    l_runnableCanvas = p_runnableCanvas;
+    Processor__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    RunnableCanvasRefreshHelper__initFields(this);
+    RunnableCanvasRefreshHelper__uset_runnableCanvas(this, l_runnableCanvas);
+    return 0;
+    return 0;
+];
+! jfn RunnableCanvasRefreshHelper__new_1 1
+[ RunnableCanvasRefreshHelper__new_1 p_runnableCanvas this;
+    RunnableCanvasRefreshHelper__clinit();
+    this = jnew(jcid_RunnableCanvasRefreshHelper, jsize_RunnableCanvasRefreshHelper);
+    RunnableCanvasRefreshHelper__init_1(this, p_runnableCanvas);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn RunnableCanvasRefreshHelper__m_process_0 1
+[ RunnableCanvasRefreshHelper__m_process_0 this;
+    jm_repaint_0(RunnableCanvasRefreshHelper__uget_runnableCanvas(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall Processor__clinit 0
+! jcall Processor__init_0 1
+! jcall RunnableCanvasRefreshHelper__clinit 0
+! jcall RunnableCanvasRefreshHelper__initFields 1
+! jcall RunnableCanvasRefreshHelper__init_1 2
+! jcall RunnableCanvasRefreshHelper__uget_runnableCanvas 1
+! jcall RunnableCanvasRefreshHelper__uset_runnableCanvas 2
+! jcall jm_repaint_0 1
+! jcall jnew 2
+

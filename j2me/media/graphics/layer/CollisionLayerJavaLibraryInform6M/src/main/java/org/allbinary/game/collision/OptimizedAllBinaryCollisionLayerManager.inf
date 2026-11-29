@@ -1,0 +1,47 @@
+! jpackage org.allbinary.game.collision
+! jclass OptimizedAllBinaryCollisionLayerManager extends LayerManager
+Global OptimizedAllBinaryCollisionLayerManager__sinit = 0;
+! jfn OptimizedAllBinaryCollisionLayerManager__clinit 0
+[ OptimizedAllBinaryCollisionLayerManager__clinit;
+    if ((OptimizedAllBinaryCollisionLayerManager__sinit ~= 0)) {
+        return 0;
+    }
+    OptimizedAllBinaryCollisionLayerManager__sinit = 1;
+    LayerManager__clinit();
+    return 0;
+    return 0;
+];
+! jfn OptimizedAllBinaryCollisionLayerManager__initFields 1
+[ OptimizedAllBinaryCollisionLayerManager__initFields this;
+    return 0;
+    return 0;
+];
+! jfn OptimizedAllBinaryCollisionLayerManager__init_0 1
+[ OptimizedAllBinaryCollisionLayerManager__init_0 this;
+    LayerManager__init_1(this, LayerManagerNoDebug__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    OptimizedAllBinaryCollisionLayerManager__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn OptimizedAllBinaryCollisionLayerManager__new_0 0
+[ OptimizedAllBinaryCollisionLayerManager__new_0 this;
+    OptimizedAllBinaryCollisionLayerManager__clinit();
+    this = jnew(jcid_OptimizedAllBinaryCollisionLayerManager, jsize_OptimizedAllBinaryCollisionLayerManager);
+    OptimizedAllBinaryCollisionLayerManager__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall LayerManagerNoDebug__s_getInstance_0 0
+! jcall LayerManager__clinit 0
+! jcall LayerManager__init_1 2
+! jcall OptimizedAllBinaryCollisionLayerManager__clinit 0
+! jcall OptimizedAllBinaryCollisionLayerManager__initFields 1
+! jcall OptimizedAllBinaryCollisionLayerManager__init_0 1
+! jcall jnew 2
+

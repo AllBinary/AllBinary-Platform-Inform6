@@ -1,0 +1,91 @@
+! jpackage admin.taghelpers
+! jclass SpecialItemsHelperFactory extends Object implements TagHelperFactoryInterface
+Global SpecialItemsHelperFactory__sinit = 0;
+Global SpecialItemsHelperFactory__sv_CLASSNAME = 0;
+! jfn SpecialItemsHelperFactory__sget_CLASSNAME 0
+[ SpecialItemsHelperFactory__sget_CLASSNAME;
+    SpecialItemsHelperFactory__clinit();
+    return SpecialItemsHelperFactory__sv_CLASSNAME;
+    return 0;
+];
+! jfn SpecialItemsHelperFactory__sset_CLASSNAME 1
+[ SpecialItemsHelperFactory__sset_CLASSNAME v;
+    SpecialItemsHelperFactory__clinit();
+    SpecialItemsHelperFactory__sv_CLASSNAME = v;
+    return v;
+    return 0;
+];
+Global SpecialItemsHelperFactory__sv_FACTORYNAME = 0;
+! jfn SpecialItemsHelperFactory__sget_FACTORYNAME 0
+[ SpecialItemsHelperFactory__sget_FACTORYNAME;
+    SpecialItemsHelperFactory__clinit();
+    return SpecialItemsHelperFactory__sv_FACTORYNAME;
+    return 0;
+];
+! jfn SpecialItemsHelperFactory__sset_FACTORYNAME 1
+[ SpecialItemsHelperFactory__sset_FACTORYNAME v;
+    SpecialItemsHelperFactory__clinit();
+    SpecialItemsHelperFactory__sv_FACTORYNAME = v;
+    return v;
+    return 0;
+];
+! jfn SpecialItemsHelperFactory__clinit 0
+[ SpecialItemsHelperFactory__clinit;
+    if ((SpecialItemsHelperFactory__sinit ~= 0)) {
+        return 0;
+    }
+    SpecialItemsHelperFactory__sinit = 1;
+    Object__clinit();
+    SpecialItemsHelperFactory__sv_CLASSNAME = jr_str(jr_lit(jls_b9ab668346bdd257));
+    SpecialItemsHelperFactory__sv_FACTORYNAME = jr_str(jr_lit(jls_8b7c71b9a18d9072));
+    return 0;
+    return 0;
+];
+! jfn SpecialItemsHelperFactory__initFields 1
+[ SpecialItemsHelperFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn SpecialItemsHelperFactory__init_0 1
+[ SpecialItemsHelperFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    SpecialItemsHelperFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn SpecialItemsHelperFactory__new_0 0
+[ SpecialItemsHelperFactory__new_0 this;
+    SpecialItemsHelperFactory__clinit();
+    this = jnew(jcid_SpecialItemsHelperFactory, jsize_SpecialItemsHelperFactory);
+    SpecialItemsHelperFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn SpecialItemsHelperFactory__m_getInstance_2__pOO 3
+[ SpecialItemsHelperFactory__m_getInstance_2__pOO this p_hashMap p_pageContext l_hashMap l_pageContext;
+    l_hashMap = p_hashMap;
+    l_pageContext = p_pageContext;
+    return HelperFactory__s_getInstance_4__hSSOO(SpecialItemsHelperFactory__uget_FACTORYNAME(this), SpecialItemsHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext);
+    return 0;
+    return 0;
+];
+! jstr jls_8b7c71b9a18d9072 83 112 101 99 105 97 108 73 116 101 109 115 72 101 108 112 101 114 70 97 99 116 111 114 121
+! jstr jls_b9ab668346bdd257 97 100 109 105 110 46 116 97 103 104 101 108 112 101 114 115 46 83 112 101 99 105 97 108 73 116 101 109 115 72 101 108 112 101 114
+! jcall HelperFactory__s_getInstance_4__hSSOO 4
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall SpecialItemsHelperFactory__clinit 0
+! jcall SpecialItemsHelperFactory__initFields 1
+! jcall SpecialItemsHelperFactory__init_0 1
+! jcall SpecialItemsHelperFactory__uget_CLASSNAME 1
+! jcall SpecialItemsHelperFactory__uget_FACTORYNAME 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

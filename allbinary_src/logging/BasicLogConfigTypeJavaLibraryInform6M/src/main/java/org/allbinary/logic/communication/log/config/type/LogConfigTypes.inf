@@ -1,0 +1,62 @@
+! jpackage org.allbinary.logic.communication.log.config.type
+! jclass LogConfigTypes extends Object
+Global LogConfigTypes__sinit = 0;
+Global LogConfigTypes__sv_LOGGING = 0;
+! jfn LogConfigTypes__sget_LOGGING 0
+[ LogConfigTypes__sget_LOGGING;
+    LogConfigTypes__clinit();
+    return LogConfigTypes__sv_LOGGING;
+    return 0;
+];
+! jfn LogConfigTypes__sset_LOGGING 1
+[ LogConfigTypes__sset_LOGGING v;
+    LogConfigTypes__clinit();
+    LogConfigTypes__sv_LOGGING = v;
+    return v;
+    return 0;
+];
+! jfn LogConfigTypes__clinit 0
+[ LogConfigTypes__clinit;
+    if ((LogConfigTypes__sinit ~= 0)) {
+        return 0;
+    }
+    LogConfigTypes__sinit = 1;
+    Object__clinit();
+    LogConfigTypes__sv_LOGGING = BasicArrayListD__new_0();
+    return 0;
+    return 0;
+];
+! jfn LogConfigTypes__initFields 1
+[ LogConfigTypes__initFields this;
+    return 0;
+    return 0;
+];
+! jfn LogConfigTypes__init_0 1
+[ LogConfigTypes__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    LogConfigTypes__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn LogConfigTypes__new_0 0
+[ LogConfigTypes__new_0 this;
+    LogConfigTypes__clinit();
+    this = jnew(jcid_LogConfigTypes, jsize_LogConfigTypes);
+    LogConfigTypes__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall BasicArrayListD__new_0 0
+! jcall LogConfigTypes__clinit 0
+! jcall LogConfigTypes__initFields 1
+! jcall LogConfigTypes__init_0 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

@@ -1,0 +1,328 @@
+! jpackage org.allbinary.business.init.db
+! jclass DbConnectionInfo extends Object implements DatabaseConnectionInfoInterface
+! jfield DbConnectionInfo jdbcDriver name userName password schema server port url host SCHEMA_SEP USER_NAME_KEY PASSWORD_KEY
+Global DbConnectionInfo__sinit = 0;
+! jfn DbConnectionInfo__clinit 0
+[ DbConnectionInfo__clinit;
+    if ((DbConnectionInfo__sinit ~= 0)) {
+        return 0;
+    }
+    DbConnectionInfo__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn DbConnectionInfo__initFields 1
+[ DbConnectionInfo__initFields this;
+    DbConnectionInfo__uset_SCHEMA_SEP(this, jr_str(jr_lit(jls_2b42b6c29c15dfb0)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    DbConnectionInfo__uset_USER_NAME_KEY(this, jr_str(jr_lit(jls_74b6bab7edc13cc5)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    DbConnectionInfo__uset_PASSWORD_KEY(this, jr_str(jr_lit(jls_199e77ba29d82ca2)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn DbConnectionInfo__init_0 1
+[ DbConnectionInfo__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    DbConnectionInfo__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn DbConnectionInfo__new_0 0
+[ DbConnectionInfo__new_0 this;
+    DbConnectionInfo__clinit();
+    this = jnew(jcid_DbConnectionInfo, jsize_DbConnectionInfo);
+    DbConnectionInfo__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn DbConnectionInfo__m_updateUrl_0 1
+[ DbConnectionInfo__m_updateUrl_0 this l_stringBuffer;
+    jm_updateHost_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_stringBuffer = StringMaker__new_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1(l_stringBuffer, jr_strOf(jm_getHost_0(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_getName_0(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1(l_stringBuffer, jr_strOf(jm_getUserNameKey_0(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1(l_stringBuffer, jr_strOf(jm_getUserName_0(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1(l_stringBuffer, jr_strOf(jm_getPasswordKey_0(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1(l_stringBuffer, jr_strOf(jm_getPassword_0(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    DbConnectionInfo__uset_url(this, jm_toString_0(l_stringBuffer));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn DbConnectionInfo__m_getUrl_0 1
+[ DbConnectionInfo__m_getUrl_0 this;
+    return DbConnectionInfo__uget_url(this);
+    return 0;
+    return 0;
+];
+! jfn DbConnectionInfo__m_getJdbcDriver_0 1
+[ DbConnectionInfo__m_getJdbcDriver_0 this;
+    return DbConnectionInfo__uget_jdbcDriver(this);
+    return 0;
+    return 0;
+];
+! jfn DbConnectionInfo__m_getName_0 1
+[ DbConnectionInfo__m_getName_0 this;
+    return DbConnectionInfo__uget_name(this);
+    return 0;
+    return 0;
+];
+! jfn DbConnectionInfo__m_getUserName_0 1
+[ DbConnectionInfo__m_getUserName_0 this;
+    return DbConnectionInfo__uget_userName(this);
+    return 0;
+    return 0;
+];
+! jfn DbConnectionInfo__m_getPassword_0 1
+[ DbConnectionInfo__m_getPassword_0 this;
+    return DbConnectionInfo__uget_password(this);
+    return 0;
+    return 0;
+];
+! jfn DbConnectionInfo__m_updateHost_0 1
+[ DbConnectionInfo__m_updateHost_0 this l_stringBuffer;
+    l_stringBuffer = StringMaker__new_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1(l_stringBuffer, jr_strOf(jm_getSchema_0(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, DbConnectionInfo__uget_SCHEMA_SEP(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1(l_stringBuffer, jr_strOf(jm_getServer_0(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if (((jm_getPort_0(this) ~= 0) && (jm_length_0(jm_getPort_0(this)) > 1))) {
+        jm_append_1__hS(l_stringBuffer, jgetf_COLON(CommonSeps__s_getInstance_0()));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_append_1(l_stringBuffer, jr_strOf(jm_getPort_0(this)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SEPARATOR(AbPathData__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    DbConnectionInfo__uset_host(this, jm_toString_0(l_stringBuffer));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn DbConnectionInfo__m_getHost_0 1
+[ DbConnectionInfo__m_getHost_0 this;
+    return DbConnectionInfo__uget_host(this);
+    return 0;
+    return 0;
+];
+! jfn DbConnectionInfo__m_getSchema_0 1
+[ DbConnectionInfo__m_getSchema_0 this;
+    return DbConnectionInfo__uget_schema(this);
+    return 0;
+    return 0;
+];
+! jfn DbConnectionInfo__m_getServer_0 1
+[ DbConnectionInfo__m_getServer_0 this;
+    return DbConnectionInfo__uget_server(this);
+    return 0;
+    return 0;
+];
+! jfn DbConnectionInfo__m_getPort_0 1
+[ DbConnectionInfo__m_getPort_0 this;
+    return DbConnectionInfo__uget_port(this);
+    return 0;
+    return 0;
+];
+! jfn DbConnectionInfo__m_setJdbcDriver_1__pS 2
+[ DbConnectionInfo__m_setJdbcDriver_1__pS this p_value l_value;
+    l_value = p_value;
+    DbConnectionInfo__uset_jdbcDriver(this, l_value);
+    return 0;
+    return 0;
+];
+! jfn DbConnectionInfo__m_setName_1__pS 2
+[ DbConnectionInfo__m_setName_1__pS this p_value l_value;
+    l_value = p_value;
+    DbConnectionInfo__uset_name(this, l_value);
+    jm_updateUrl_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn DbConnectionInfo__m_setUserName_1__pS 2
+[ DbConnectionInfo__m_setUserName_1__pS this p_value l_value;
+    l_value = p_value;
+    DbConnectionInfo__uset_userName(this, l_value);
+    jm_updateUrl_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn DbConnectionInfo__m_setPassword_1__pS 2
+[ DbConnectionInfo__m_setPassword_1__pS this p_value l_value;
+    l_value = p_value;
+    DbConnectionInfo__uset_password(this, l_value);
+    jm_updateUrl_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn DbConnectionInfo__m_setSchema_1__pS 2
+[ DbConnectionInfo__m_setSchema_1__pS this p_value l_value;
+    l_value = p_value;
+    DbConnectionInfo__uset_schema(this, l_value);
+    jm_updateUrl_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn DbConnectionInfo__m_setServer_1__pS 2
+[ DbConnectionInfo__m_setServer_1__pS this p_value l_value;
+    l_value = p_value;
+    DbConnectionInfo__uset_server(this, l_value);
+    jm_updateUrl_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn DbConnectionInfo__m_setPort_1__pS 2
+[ DbConnectionInfo__m_setPort_1__pS this p_value l_value;
+    l_value = p_value;
+    DbConnectionInfo__uset_port(this, l_value);
+    jm_updateUrl_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn DbConnectionInfo__m_getUserNameKey_0 1
+[ DbConnectionInfo__m_getUserNameKey_0 this;
+    return DbConnectionInfo__uget_USER_NAME_KEY(this);
+    return 0;
+    return 0;
+];
+! jfn DbConnectionInfo__m_getPasswordKey_0 1
+[ DbConnectionInfo__m_getPasswordKey_0 this;
+    return DbConnectionInfo__uget_PASSWORD_KEY(this);
+    return 0;
+    return 0;
+];
+! jstr jls_199e77ba29d82ca2 38 112 97 115 115 119 111 114 100 61
+! jstr jls_2b42b6c29c15dfb0 58 47 47
+! jstr jls_74b6bab7edc13cc5 63 117 115 101 114 61
+! jcall AbPathData__s_getInstance_0 0
+! jcall CommonSeps__s_getInstance_0 0
+! jcall DbConnectionInfo__clinit 0
+! jcall DbConnectionInfo__initFields 1
+! jcall DbConnectionInfo__init_0 1
+! jcall DbConnectionInfo__uget_PASSWORD_KEY 1
+! jcall DbConnectionInfo__uget_SCHEMA_SEP 1
+! jcall DbConnectionInfo__uget_USER_NAME_KEY 1
+! jcall DbConnectionInfo__uget_host 1
+! jcall DbConnectionInfo__uget_jdbcDriver 1
+! jcall DbConnectionInfo__uget_name 1
+! jcall DbConnectionInfo__uget_password 1
+! jcall DbConnectionInfo__uget_port 1
+! jcall DbConnectionInfo__uget_schema 1
+! jcall DbConnectionInfo__uget_server 1
+! jcall DbConnectionInfo__uget_url 1
+! jcall DbConnectionInfo__uget_userName 1
+! jcall DbConnectionInfo__uset_PASSWORD_KEY 2
+! jcall DbConnectionInfo__uset_SCHEMA_SEP 2
+! jcall DbConnectionInfo__uset_USER_NAME_KEY 2
+! jcall DbConnectionInfo__uset_host 2
+! jcall DbConnectionInfo__uset_jdbcDriver 2
+! jcall DbConnectionInfo__uset_name 2
+! jcall DbConnectionInfo__uset_password 2
+! jcall DbConnectionInfo__uset_port 2
+! jcall DbConnectionInfo__uset_schema 2
+! jcall DbConnectionInfo__uset_server 2
+! jcall DbConnectionInfo__uset_url 2
+! jcall DbConnectionInfo__uset_userName 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StringMaker__new_0 0
+! jcall jgetf_COLON 1
+! jcall jgetf_SEPARATOR 1
+! jcall jm_append_1 2
+! jcall jm_append_1__hS 2
+! jcall jm_getHost_0 1
+! jcall jm_getName_0 1
+! jcall jm_getPasswordKey_0 1
+! jcall jm_getPassword_0 1
+! jcall jm_getPort_0 1
+! jcall jm_getSchema_0 1
+! jcall jm_getServer_0 1
+! jcall jm_getUserNameKey_0 1
+! jcall jm_getUserName_0 1
+! jcall jm_length_0 1
+! jcall jm_toString_0 1
+! jcall jm_updateHost_0 1
+! jcall jm_updateUrl_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jr_strOf 1
+

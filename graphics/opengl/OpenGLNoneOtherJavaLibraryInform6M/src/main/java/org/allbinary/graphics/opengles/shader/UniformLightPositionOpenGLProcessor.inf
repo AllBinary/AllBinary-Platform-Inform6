@@ -1,0 +1,55 @@
+! jpackage org.allbinary.graphics.opengles.shader
+! jclass UniformLightPositionOpenGLProcessor extends OpenGLObject3dProcessor
+Global UniformLightPositionOpenGLProcessor__sinit = 0;
+! jfn UniformLightPositionOpenGLProcessor__clinit 0
+[ UniformLightPositionOpenGLProcessor__clinit;
+    if ((UniformLightPositionOpenGLProcessor__sinit ~= 0)) {
+        return 0;
+    }
+    UniformLightPositionOpenGLProcessor__sinit = 1;
+    OpenGLObject3dProcessor__clinit();
+    return 0;
+    return 0;
+];
+! jfn UniformLightPositionOpenGLProcessor__initFields 1
+[ UniformLightPositionOpenGLProcessor__initFields this;
+    return 0;
+    return 0;
+];
+! jfn UniformLightPositionOpenGLProcessor__init_2 3
+[ UniformLightPositionOpenGLProcessor__init_2 this p_shaderComposite p_handleIndex l_shaderComposite l_handleIndex;
+    l_shaderComposite = p_shaderComposite;
+    l_handleIndex = p_handleIndex;
+    OpenGLObject3dProcessor__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UniformLightPositionOpenGLProcessor__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn UniformLightPositionOpenGLProcessor__new_2 2
+[ UniformLightPositionOpenGLProcessor__new_2 p_shaderComposite p_handleIndex this;
+    UniformLightPositionOpenGLProcessor__clinit();
+    this = jnew(jcid_UniformLightPositionOpenGLProcessor, jsize_UniformLightPositionOpenGLProcessor);
+    UniformLightPositionOpenGLProcessor__init_2(this, p_shaderComposite, p_handleIndex);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn UniformLightPositionOpenGLProcessor__m_process_2__pOO 3
+[ UniformLightPositionOpenGLProcessor__m_process_2__pOO this p_gl p_unused l_gl l_unused;
+    l_gl = p_gl;
+    l_unused = p_unused;
+    return 0;
+    return 0;
+];
+! jcall OpenGLObject3dProcessor__clinit 0
+! jcall OpenGLObject3dProcessor__init_0 1
+! jcall UniformLightPositionOpenGLProcessor__clinit 0
+! jcall UniformLightPositionOpenGLProcessor__initFields 1
+! jcall UniformLightPositionOpenGLProcessor__init_2 3
+! jcall jnew 2
+

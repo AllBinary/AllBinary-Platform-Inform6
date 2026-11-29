@@ -1,0 +1,235 @@
+! jpackage org.allbinary.input.motion.button
+! jclass TouchScreenFactory extends Object
+! jfield TouchScreenFactory logUtil touch multiTouch multiTouchDistinct touchScreenType
+Global TouchScreenFactory__sinit = 0;
+Global TouchScreenFactory__sv_SINGLETON = 0;
+! jfn TouchScreenFactory__sget_SINGLETON 0
+[ TouchScreenFactory__sget_SINGLETON;
+    TouchScreenFactory__clinit();
+    return TouchScreenFactory__sv_SINGLETON;
+    return 0;
+];
+! jfn TouchScreenFactory__sset_SINGLETON 1
+[ TouchScreenFactory__sset_SINGLETON v;
+    TouchScreenFactory__clinit();
+    TouchScreenFactory__sv_SINGLETON = v;
+    return v;
+    return 0;
+];
+! jfn TouchScreenFactory__clinit 0
+[ TouchScreenFactory__clinit;
+    if ((TouchScreenFactory__sinit ~= 0)) {
+        return 0;
+    }
+    TouchScreenFactory__sinit = 1;
+    Object__clinit();
+    TouchScreenFactory__sv_SINGLETON = TouchScreenFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn TouchScreenFactory__initFields 1
+[ TouchScreenFactory__initFields this;
+    TouchScreenFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TouchScreenFactory__uset_touchScreenType(this, jgetf_NOTOUCH(TouchScreenTypesFactory__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TouchScreenFactory__init_0 1
+[ TouchScreenFactory__init_0 this l_e l_commonStrings;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TouchScreenFactory__initFields(this);
+    while (1) {
+        jm_setTouch_1__hZ(this, 1);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_setMultiTouch_1__hZ(this, 0);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        l_commonStrings = CommonStrings__s_getInstance_0();
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_put_4__hSOSU(TouchScreenFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), TouchScreenFactory__sget_SINGLETON(), jgetf_GET_INSTANCE(l_commonStrings), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TouchScreenFactory__new_0 0
+[ TouchScreenFactory__new_0 this;
+    TouchScreenFactory__clinit();
+    this = jnew(jcid_TouchScreenFactory, jsize_TouchScreenFactory);
+    TouchScreenFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn TouchScreenFactory__s_getInstance_0 0
+[ TouchScreenFactory__s_getInstance_0;
+    TouchScreenFactory__clinit();
+    return TouchScreenFactory__sget_SINGLETON();
+    return 0;
+    return 0;
+];
+! jfn TouchScreenFactory__m_setMultiTouch_1__pZ 2
+[ TouchScreenFactory__m_setMultiTouch_1__pZ this p_multiTouch l_multiTouch;
+    l_multiTouch = p_multiTouch;
+    TouchScreenFactory__uset_multiTouch(this, l_multiTouch);
+    return 0;
+    return 0;
+];
+! jfn TouchScreenFactory__m_isMultiTouch_0 1
+[ TouchScreenFactory__m_isMultiTouch_0 this;
+    return TouchScreenFactory__uget_multiTouch(this);
+    return 0;
+    return 0;
+];
+! jfn TouchScreenFactory__m_setTouch_1__pZ 2
+[ TouchScreenFactory__m_setTouch_1__pZ this p_touch l_touch;
+    l_touch = p_touch;
+    TouchScreenFactory__uset_touch(this, l_touch);
+    return 0;
+    return 0;
+];
+! jfn TouchScreenFactory__m_isTouch_0 1
+[ TouchScreenFactory__m_isTouch_0 this;
+    return TouchScreenFactory__uget_touch(this);
+    return 0;
+    return 0;
+];
+! jfn TouchScreenFactory__m_setMultiTouchDistinct_1__pZ 2
+[ TouchScreenFactory__m_setMultiTouchDistinct_1__pZ this p_multiTouchDistinct l_multiTouchDistinct;
+    l_multiTouchDistinct = p_multiTouchDistinct;
+    TouchScreenFactory__uset_multiTouchDistinct(this, l_multiTouchDistinct);
+    return 0;
+    return 0;
+];
+! jfn TouchScreenFactory__m_isMultiTouchDistinct_0 1
+[ TouchScreenFactory__m_isMultiTouchDistinct_0 this;
+    return TouchScreenFactory__uget_multiTouchDistinct(this);
+    return 0;
+    return 0;
+];
+! jfn TouchScreenFactory__m_setTouchScreenType_1__pO 2
+[ TouchScreenFactory__m_setTouchScreenType_1__pO this p_touchScreenType l_touchScreenType;
+    l_touchScreenType = p_touchScreenType;
+    TouchScreenFactory__uset_touchScreenType(this, l_touchScreenType);
+    return 0;
+    return 0;
+];
+! jfn TouchScreenFactory__m_getTouchScreenType_0 1
+[ TouchScreenFactory__m_getTouchScreenType_0 this;
+    return TouchScreenFactory__uget_touchScreenType(this);
+    return 0;
+    return 0;
+];
+! jfn TouchScreenFactory__m_toString_0 1
+[ TouchScreenFactory__m_toString_0 this l_stringBuffer;
+    l_stringBuffer = StringMaker__new_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_45a002daa546efd5)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_appendboolean_1__hZ(l_stringBuffer, jm_isTouch_0(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_b5febe8e6d0ff241)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_appendboolean_1__hZ(l_stringBuffer, jm_isMultiTouch_0(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_c9905ae1794a75ba)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_appendboolean_1__hZ(l_stringBuffer, jm_isMultiTouchDistinct_0(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_f05e628887a1ff47)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), jm_getTouchScreenType_0(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0;
+    return 0;
+];
+! jstr jls_45a002daa546efd5 84 111 117 99 104 83 99 114 101 101 110 58 32
+! jstr jls_b5febe8e6d0ff241 32 77 117 108 116 105 84 111 117 99 104 58 32
+! jstr jls_c9905ae1794a75ba 32 68 105 115 116 105 110 99 116 32 77 117 108 116 105 84 111 117 99 104 58 32
+! jstr jls_f05e628887a1ff47 32 84 111 117 99 104 83 99 114 101 101 110 84 121 112 101 58 32
+! jcall CommonStrings__s_getInstance_0 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StringMaker__new_0 0
+! jcall StringUtil__s_getInstance_0 0
+! jcall TouchScreenFactory__clinit 0
+! jcall TouchScreenFactory__initFields 1
+! jcall TouchScreenFactory__init_0 1
+! jcall TouchScreenFactory__new_0 0
+! jcall TouchScreenFactory__sget_SINGLETON 0
+! jcall TouchScreenFactory__uget_logUtil 1
+! jcall TouchScreenFactory__uget_multiTouch 1
+! jcall TouchScreenFactory__uget_multiTouchDistinct 1
+! jcall TouchScreenFactory__uget_touch 1
+! jcall TouchScreenFactory__uget_touchScreenType 1
+! jcall TouchScreenFactory__uset_logUtil 2
+! jcall TouchScreenFactory__uset_multiTouch 2
+! jcall TouchScreenFactory__uset_multiTouchDistinct 2
+! jcall TouchScreenFactory__uset_touch 2
+! jcall TouchScreenFactory__uset_touchScreenType 2
+! jcall TouchScreenTypesFactory__s_getInstance_0 0
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_GET_INSTANCE 1
+! jcall jgetf_NOTOUCH 1
+! jcall jm_append_1__hS 2
+! jcall jm_appendboolean_1__hZ 2
+! jcall jm_getTouchScreenType_0 1
+! jcall jm_isMultiTouchDistinct_0 1
+! jcall jm_isMultiTouch_0 1
+! jcall jm_isTouch_0 1
+! jcall jm_put_4__hSOSU 5
+! jcall jm_setMultiTouch_1__hZ 2
+! jcall jm_setTouch_1__hZ 2
+! jcall jm_toString_0 1
+! jcall jm_toString_1__hO 2
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_lit 1
+! jcall jr_str 1
+

@@ -1,0 +1,55 @@
+! jpackage org.allbinary.game.ag.ai
+! jclass HorizontalRotationManeuverAIFactory extends Object implements ArtificialIntelligenceInterfaceFactoryInterface
+Global HorizontalRotationManeuverAIFactory__sinit = 0;
+! jfn HorizontalRotationManeuverAIFactory__clinit 0
+[ HorizontalRotationManeuverAIFactory__clinit;
+    if ((HorizontalRotationManeuverAIFactory__sinit ~= 0)) {
+        return 0;
+    }
+    HorizontalRotationManeuverAIFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn HorizontalRotationManeuverAIFactory__initFields 1
+[ HorizontalRotationManeuverAIFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn HorizontalRotationManeuverAIFactory__init_0 1
+[ HorizontalRotationManeuverAIFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return HorizontalRotationManeuverAIFactory__initFields(this);
+    return 0;
+];
+! jfn HorizontalRotationManeuverAIFactory__new_0 0
+[ HorizontalRotationManeuverAIFactory__new_0 this;
+    HorizontalRotationManeuverAIFactory__clinit();
+    this = jnew(jcid_HorizontalRotationManeuverAIFactory, jsize_HorizontalRotationManeuverAIFactory);
+    HorizontalRotationManeuverAIFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn HorizontalRotationManeuverAIFactory__m_getInstance_3__pOOO 4
+[ HorizontalRotationManeuverAIFactory__m_getInstance_3__pOOO this p_hashtable p_ownerLayerInterface p_gameInput l_hashtable l_ownerLayerInterface l_gameInput;
+    l_hashtable = p_hashtable;
+    l_ownerLayerInterface = p_ownerLayerInterface;
+    l_gameInput = p_gameInput;
+    return HorizontaRotationManeuverAI__new_2(l_ownerLayerInterface, l_gameInput);
+    return 0;
+    return 0;
+];
+! jcall HorizontaRotationManeuverAI__new_2 2
+! jcall HorizontalRotationManeuverAIFactory__clinit 0
+! jcall HorizontalRotationManeuverAIFactory__initFields 1
+! jcall HorizontalRotationManeuverAIFactory__init_0 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

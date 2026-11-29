@@ -1,0 +1,71 @@
+! jpackage org.allbinary.android.input.motion.api5
+! jclass GameInputMotionInfoAPI5 extends GameInputMotionInfo
+Global GameInputMotionInfoAPI5__sinit = 0;
+Global GameInputMotionInfoAPI5__sv_instance = 0;
+! jfn GameInputMotionInfoAPI5__sget_instance 0
+[ GameInputMotionInfoAPI5__sget_instance;
+    GameInputMotionInfoAPI5__clinit();
+    return GameInputMotionInfoAPI5__sv_instance;
+    return 0;
+];
+! jfn GameInputMotionInfoAPI5__sset_instance 1
+[ GameInputMotionInfoAPI5__sset_instance v;
+    GameInputMotionInfoAPI5__clinit();
+    GameInputMotionInfoAPI5__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn GameInputMotionInfoAPI5__clinit 0
+[ GameInputMotionInfoAPI5__clinit;
+    if ((GameInputMotionInfoAPI5__sinit ~= 0)) {
+        return 0;
+    }
+    GameInputMotionInfoAPI5__sinit = 1;
+    GameInputMotionInfo__clinit();
+    GameInputMotionInfoAPI5__sv_instance = GameInputMotionInfoAPI5__new_0();
+    return 0;
+    return 0;
+];
+! jfn GameInputMotionInfoAPI5__initFields 1
+[ GameInputMotionInfoAPI5__initFields this;
+    return 0;
+    return 0;
+];
+! jfn GameInputMotionInfoAPI5__s_getInstance_0 0
+[ GameInputMotionInfoAPI5__s_getInstance_0;
+    GameInputMotionInfoAPI5__clinit();
+    return GameInputMotionInfoAPI5__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn GameInputMotionInfoAPI5__init_0 1
+[ GameInputMotionInfoAPI5__init_0 this;
+    GameInputMotionInfo__init_2(this, Integer__sget_MAX_VALUE(), 10);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GameInputMotionInfoAPI5__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn GameInputMotionInfoAPI5__new_0 0
+[ GameInputMotionInfoAPI5__new_0 this;
+    GameInputMotionInfoAPI5__clinit();
+    this = jnew(jcid_GameInputMotionInfoAPI5, jsize_GameInputMotionInfoAPI5);
+    GameInputMotionInfoAPI5__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall GameInputMotionInfoAPI5__clinit 0
+! jcall GameInputMotionInfoAPI5__initFields 1
+! jcall GameInputMotionInfoAPI5__init_0 1
+! jcall GameInputMotionInfoAPI5__new_0 0
+! jcall GameInputMotionInfoAPI5__sget_instance 0
+! jcall GameInputMotionInfo__clinit 0
+! jcall GameInputMotionInfo__init_2 3
+! jcall Integer__sget_MAX_VALUE 0
+! jcall jnew 2
+

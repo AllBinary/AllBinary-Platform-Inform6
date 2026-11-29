@@ -1,0 +1,47 @@
+! jpackage org.allbinary.graphics.opengles
+! jclass OpenGLFeature extends Feature
+Global OpenGLFeature__sinit = 0;
+! jfn OpenGLFeature__clinit 0
+[ OpenGLFeature__clinit;
+    if ((OpenGLFeature__sinit ~= 0)) {
+        return 0;
+    }
+    OpenGLFeature__sinit = 1;
+    Feature__clinit();
+    return 0;
+    return 0;
+];
+! jfn OpenGLFeature__initFields 1
+[ OpenGLFeature__initFields this;
+    return 0;
+    return 0;
+];
+! jfn OpenGLFeature__init_1 2
+[ OpenGLFeature__init_1 this p_name l_name;
+    l_name = p_name;
+    Feature__init_1(this, l_name);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    OpenGLFeature__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn OpenGLFeature__new_1 1
+[ OpenGLFeature__new_1 p_name this;
+    OpenGLFeature__clinit();
+    this = jnew(jcid_OpenGLFeature, jsize_OpenGLFeature);
+    OpenGLFeature__init_1(this, p_name);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall Feature__clinit 0
+! jcall Feature__init_1 2
+! jcall OpenGLFeature__clinit 0
+! jcall OpenGLFeature__initFields 1
+! jcall OpenGLFeature__init_1 2
+! jcall jnew 2
+

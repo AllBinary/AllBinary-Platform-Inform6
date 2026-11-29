@@ -1,0 +1,271 @@
+! jpackage admin.taghelpers
+! jclass InventoryItemViewParentTagHelper extends Object
+Global InventoryItemViewParentTagHelper__sinit = 0;
+Global InventoryItemViewParentTagHelper__sv_instance = 0;
+! jfn InventoryItemViewParentTagHelper__sget_instance 0
+[ InventoryItemViewParentTagHelper__sget_instance;
+    InventoryItemViewParentTagHelper__clinit();
+    return InventoryItemViewParentTagHelper__sv_instance;
+    return 0;
+];
+! jfn InventoryItemViewParentTagHelper__sset_instance 1
+[ InventoryItemViewParentTagHelper__sset_instance v;
+    InventoryItemViewParentTagHelper__clinit();
+    InventoryItemViewParentTagHelper__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn InventoryItemViewParentTagHelper__clinit 0
+[ InventoryItemViewParentTagHelper__clinit;
+    if ((InventoryItemViewParentTagHelper__sinit ~= 0)) {
+        return 0;
+    }
+    InventoryItemViewParentTagHelper__sinit = 1;
+    Object__clinit();
+    InventoryItemViewParentTagHelper__sv_instance = InventoryItemViewParentTagHelper__new_0();
+    return 0;
+    return 0;
+];
+! jfn InventoryItemViewParentTagHelper__initFields 1
+[ InventoryItemViewParentTagHelper__initFields this;
+    return 0;
+    return 0;
+];
+! jfn InventoryItemViewParentTagHelper__init_0 1
+[ InventoryItemViewParentTagHelper__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return InventoryItemViewParentTagHelper__initFields(this);
+    return 0;
+];
+! jfn InventoryItemViewParentTagHelper__new_0 0
+[ InventoryItemViewParentTagHelper__new_0 this;
+    InventoryItemViewParentTagHelper__clinit();
+    this = jnew(jcid_InventoryItemViewParentTagHelper, jsize_InventoryItemViewParentTagHelper);
+    InventoryItemViewParentTagHelper__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn InventoryItemViewParentTagHelper__s_getInstance_0 0
+[ InventoryItemViewParentTagHelper__s_getInstance_0;
+    InventoryItemViewParentTagHelper__clinit();
+    return InventoryItemViewParentTagHelper__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn InventoryItemViewParentTagHelper__m_getInventoryItemView_1__pO 2
+[ InventoryItemViewParentTagHelper__m_getInventoryItemView_1__pO this p_inventoryTag l_inventoryTag l_validationViewHelper l_viewObject l_stringBuffer;
+    l_inventoryTag = p_inventoryTag;
+    if ((l_inventoryTag ~= 0)) {
+        jm_checkForValidationViewHelper_1__hU(this, jm_getHelper_0(l_inventoryTag));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        l_validationViewHelper = jm_getHelper_0(l_inventoryTag);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        l_viewObject = jm_getViewObject_0(l_validationViewHelper);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        if ((jm_getTypeId_0(l_viewObject) ~= InventoryItemView__sget_TYPE_ID())) {
+            l_stringBuffer = StringMaker__new_0();
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_29e8909c9c7e8e5d)));
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_203433bb15278a57)));
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_classNameOf(jm_getHelper_0(l_inventoryTag)));
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+            jthrow(Exception__new_1(jm_toString_0(l_stringBuffer)));
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return l_viewObject;
+    }
+    else {
+        jthrow(Exception__new_1(jr_str(jr_lit(jls_9921a217fc4e70b7))));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn InventoryItemViewParentTagHelper__m_getDownloadableInventoryItemView_1__pO 2
+[ InventoryItemViewParentTagHelper__m_getDownloadableInventoryItemView_1__pO this p_inventoryTag l_inventoryTag l_validationViewHelper l_viewObject l_stringBuffer;
+    l_inventoryTag = p_inventoryTag;
+    if ((l_inventoryTag ~= 0)) {
+        jm_checkForValidationViewHelper_1__hU(this, jm_getHelper_0(l_inventoryTag));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        l_validationViewHelper = jm_getHelper_0(l_inventoryTag);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        l_viewObject = jm_getViewObject_0(l_validationViewHelper);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        if ((jm_getTypeId_0(l_viewObject) ~= DownloadableInventoryItemView__sget_TYPE_ID())) {
+            l_stringBuffer = StringMaker__new_0();
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_29e8909c9c7e8e5d)));
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_e78a91c9551a877d)));
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_classNameOf(jm_getHelper_0(l_inventoryTag)));
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+            jthrow(Exception__new_1(jm_toString_0(l_stringBuffer)));
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return l_viewObject;
+    }
+    else {
+        jthrow(Exception__new_1(jr_str(jr_lit(jls_9921a217fc4e70b7))));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn InventoryItemViewParentTagHelper__m_getRequestMapInterface_1__pO 2
+[ InventoryItemViewParentTagHelper__m_getRequestMapInterface_1__pO this p_inventoryTag l_inventoryTag l_validationViewHelper l_viewObject l_stringBuffer;
+    l_inventoryTag = p_inventoryTag;
+    if ((l_inventoryTag ~= 0)) {
+        jm_checkForValidationViewHelper_1__hU(this, jm_getHelper_0(l_inventoryTag));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        l_validationViewHelper = jm_getHelper_0(l_inventoryTag);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        l_viewObject = jm_getViewObject_0(l_validationViewHelper);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        if (((jm_getTypeId_0(l_viewObject) ~= InventoryItemView__sget_TYPE_ID()) && (jm_getTypeId_0(l_viewObject) ~= DownloadableInventoryItemView__sget_TYPE_ID()))) {
+            l_stringBuffer = StringMaker__new_0();
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_29e8909c9c7e8e5d)));
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_8c375b6f1c1aa34b)));
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_classNameOf(jm_getHelper_0(l_inventoryTag)));
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+            jthrow(Exception__new_1(jm_toString_0(l_stringBuffer)));
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return l_viewObject;
+    }
+    else {
+        jthrow(Exception__new_1(jr_str(jr_lit(jls_9921a217fc4e70b7))));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn InventoryItemViewParentTagHelper__m_checkForValidationViewHelper_1__pO 2
+[ InventoryItemViewParentTagHelper__m_checkForValidationViewHelper_1__pO this p_helperObject l_helperObject l_stringBuffer;
+    l_helperObject = p_helperObject;
+    if ((~~ (jisa(jclass(l_helperObject), jcid_ValidationViewHelper)))) {
+        l_stringBuffer = StringMaker__new_0();
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_29e8909c9c7e8e5d)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_292bc1175c6b740b)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_4531a1e94b281398)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_classNameOf(l_helperObject));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jthrow(Exception__new_1(jm_toString_0(l_stringBuffer)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_203433bb15278a57 73 110 118 101 110 116 111 114 121 73 116 101 109 86 105 101 119 32 97 110 100 32 110 111 116 58 32
+! jstr jls_292bc1175c6b740b 86 97 108 105 100 97 116 105 111 110 86 105 101 119 72 101 108 112 101 114
+! jstr jls_29e8909c9c7e8e5d 77 117 115 116 32 104 97 118 101 32
+! jstr jls_4531a1e94b281398 97 110 100 32 110 111 116 58 32
+! jstr jls_8c375b6f1c1aa34b 115 112 101 99 105 102 105 99 32 84 89 80 69 95 73 68 32 97 110 100 32 110 111 116 58 32
+! jstr jls_9921a217fc4e70b7 77 117 115 116 32 104 97 118 101 32 112 97 114 101 110 116 32 116 97 103 46
+! jstr jls_e78a91c9551a877d 68 111 119 110 108 111 97 100 97 98 108 101 73 110 118 101 110 116 111 114 121 73 116 101 109 86 105 101 119 32 97 110 100 32 110 111 116 58 32
+! jcall DownloadableInventoryItemView__sget_TYPE_ID 0
+! jcall Exception__new_1 1
+! jcall InventoryItemViewParentTagHelper__clinit 0
+! jcall InventoryItemViewParentTagHelper__initFields 1
+! jcall InventoryItemViewParentTagHelper__init_0 1
+! jcall InventoryItemViewParentTagHelper__new_0 0
+! jcall InventoryItemViewParentTagHelper__sget_instance 0
+! jcall InventoryItemView__sget_TYPE_ID 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StringMaker__new_0 0
+! jcall jclass 1
+! jcall jisa 2
+! jcall jm_append_1__hS 2
+! jcall jm_checkForValidationViewHelper_1__hU 2
+! jcall jm_getHelper_0 1
+! jcall jm_getTypeId_0 1
+! jcall jm_getViewObject_0 1
+! jcall jm_toString_0 1
+! jcall jnew 2
+! jcall jr_classNameOf 1
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jthrow 1
+

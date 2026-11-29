@@ -1,0 +1,176 @@
+! jpackage org.allbinary.business.user.commerce.money.payment.gateway.modules.processor.authorizenet.aim
+! jclass AuthorizeNetAimData extends Object
+Global AuthorizeNetAimData__sinit = 0;
+Global AuthorizeNetAimData__sv_X_DELIM_DATA = 0;
+! jfn AuthorizeNetAimData__sget_X_DELIM_DATA 0
+[ AuthorizeNetAimData__sget_X_DELIM_DATA;
+    AuthorizeNetAimData__clinit();
+    return AuthorizeNetAimData__sv_X_DELIM_DATA;
+    return 0;
+];
+! jfn AuthorizeNetAimData__sset_X_DELIM_DATA 1
+[ AuthorizeNetAimData__sset_X_DELIM_DATA v;
+    AuthorizeNetAimData__clinit();
+    AuthorizeNetAimData__sv_X_DELIM_DATA = v;
+    return v;
+    return 0;
+];
+Global AuthorizeNetAimData__sv_X_DELIM_CHAR = 0;
+! jfn AuthorizeNetAimData__sget_X_DELIM_CHAR 0
+[ AuthorizeNetAimData__sget_X_DELIM_CHAR;
+    AuthorizeNetAimData__clinit();
+    return AuthorizeNetAimData__sv_X_DELIM_CHAR;
+    return 0;
+];
+! jfn AuthorizeNetAimData__sset_X_DELIM_CHAR 1
+[ AuthorizeNetAimData__sset_X_DELIM_CHAR v;
+    AuthorizeNetAimData__clinit();
+    AuthorizeNetAimData__sv_X_DELIM_CHAR = v;
+    return v;
+    return 0;
+];
+Global AuthorizeNetAimData__sv_X_ENCAP_CHAR = 0;
+! jfn AuthorizeNetAimData__sget_X_ENCAP_CHAR 0
+[ AuthorizeNetAimData__sget_X_ENCAP_CHAR;
+    AuthorizeNetAimData__clinit();
+    return AuthorizeNetAimData__sv_X_ENCAP_CHAR;
+    return 0;
+];
+! jfn AuthorizeNetAimData__sset_X_ENCAP_CHAR 1
+[ AuthorizeNetAimData__sset_X_ENCAP_CHAR v;
+    AuthorizeNetAimData__clinit();
+    AuthorizeNetAimData__sv_X_ENCAP_CHAR = v;
+    return v;
+    return 0;
+];
+Global AuthorizeNetAimData__sv_X_AUTHENTICATION_INDICATOR = 0;
+! jfn AuthorizeNetAimData__sget_X_AUTHENTICATION_INDICATOR 0
+[ AuthorizeNetAimData__sget_X_AUTHENTICATION_INDICATOR;
+    AuthorizeNetAimData__clinit();
+    return AuthorizeNetAimData__sv_X_AUTHENTICATION_INDICATOR;
+    return 0;
+];
+! jfn AuthorizeNetAimData__sset_X_AUTHENTICATION_INDICATOR 1
+[ AuthorizeNetAimData__sset_X_AUTHENTICATION_INDICATOR v;
+    AuthorizeNetAimData__clinit();
+    AuthorizeNetAimData__sv_X_AUTHENTICATION_INDICATOR = v;
+    return v;
+    return 0;
+];
+Global AuthorizeNetAimData__sv_X_CARDHOLDER_AUTHENTICATION_VALUE = 0;
+! jfn AuthorizeNetAimData__sget_X_CARDHOLDER_AUTHENTICATION_VALUE 0
+[ AuthorizeNetAimData__sget_X_CARDHOLDER_AUTHENTICATION_VALUE;
+    AuthorizeNetAimData__clinit();
+    return AuthorizeNetAimData__sv_X_CARDHOLDER_AUTHENTICATION_VALUE;
+    return 0;
+];
+! jfn AuthorizeNetAimData__sset_X_CARDHOLDER_AUTHENTICATION_VALUE 1
+[ AuthorizeNetAimData__sset_X_CARDHOLDER_AUTHENTICATION_VALUE v;
+    AuthorizeNetAimData__clinit();
+    AuthorizeNetAimData__sv_X_CARDHOLDER_AUTHENTICATION_VALUE = v;
+    return v;
+    return 0;
+];
+Global AuthorizeNetAimData__sv_X_DRIVERS_LICENSE_NUM = 0;
+! jfn AuthorizeNetAimData__sget_X_DRIVERS_LICENSE_NUM 0
+[ AuthorizeNetAimData__sget_X_DRIVERS_LICENSE_NUM;
+    AuthorizeNetAimData__clinit();
+    return AuthorizeNetAimData__sv_X_DRIVERS_LICENSE_NUM;
+    return 0;
+];
+! jfn AuthorizeNetAimData__sset_X_DRIVERS_LICENSE_NUM 1
+[ AuthorizeNetAimData__sset_X_DRIVERS_LICENSE_NUM v;
+    AuthorizeNetAimData__clinit();
+    AuthorizeNetAimData__sv_X_DRIVERS_LICENSE_NUM = v;
+    return v;
+    return 0;
+];
+Global AuthorizeNetAimData__sv_X_DRIVERS_LICENSE_STATE = 0;
+! jfn AuthorizeNetAimData__sget_X_DRIVERS_LICENSE_STATE 0
+[ AuthorizeNetAimData__sget_X_DRIVERS_LICENSE_STATE;
+    AuthorizeNetAimData__clinit();
+    return AuthorizeNetAimData__sv_X_DRIVERS_LICENSE_STATE;
+    return 0;
+];
+! jfn AuthorizeNetAimData__sset_X_DRIVERS_LICENSE_STATE 1
+[ AuthorizeNetAimData__sset_X_DRIVERS_LICENSE_STATE v;
+    AuthorizeNetAimData__clinit();
+    AuthorizeNetAimData__sv_X_DRIVERS_LICENSE_STATE = v;
+    return v;
+    return 0;
+];
+Global AuthorizeNetAimData__sv_X_DRIVERS_LICENSE_DOB = 0;
+! jfn AuthorizeNetAimData__sget_X_DRIVERS_LICENSE_DOB 0
+[ AuthorizeNetAimData__sget_X_DRIVERS_LICENSE_DOB;
+    AuthorizeNetAimData__clinit();
+    return AuthorizeNetAimData__sv_X_DRIVERS_LICENSE_DOB;
+    return 0;
+];
+! jfn AuthorizeNetAimData__sset_X_DRIVERS_LICENSE_DOB 1
+[ AuthorizeNetAimData__sset_X_DRIVERS_LICENSE_DOB v;
+    AuthorizeNetAimData__clinit();
+    AuthorizeNetAimData__sv_X_DRIVERS_LICENSE_DOB = v;
+    return v;
+    return 0;
+];
+! jfn AuthorizeNetAimData__clinit 0
+[ AuthorizeNetAimData__clinit;
+    if ((AuthorizeNetAimData__sinit ~= 0)) {
+        return 0;
+    }
+    AuthorizeNetAimData__sinit = 1;
+    Object__clinit();
+    AuthorizeNetAimData__sv_X_DELIM_DATA = jr_str(jr_lit(jls_3fae058e9c1bfa2c));
+    AuthorizeNetAimData__sv_X_DELIM_CHAR = jr_str(jr_lit(jls_d93b7f6ac9cbe33e));
+    AuthorizeNetAimData__sv_X_ENCAP_CHAR = jr_str(jr_lit(jls_4be0703c32990efe));
+    AuthorizeNetAimData__sv_X_AUTHENTICATION_INDICATOR = jr_str(jr_lit(jls_feb6a248b75acfac));
+    AuthorizeNetAimData__sv_X_CARDHOLDER_AUTHENTICATION_VALUE = jr_str(jr_lit(jls_62c1c88c73f33a11));
+    AuthorizeNetAimData__sv_X_DRIVERS_LICENSE_NUM = jr_str(jr_lit(jls_63b71b111e17df08));
+    AuthorizeNetAimData__sv_X_DRIVERS_LICENSE_STATE = jr_str(jr_lit(jls_d604d507883c471a));
+    AuthorizeNetAimData__sv_X_DRIVERS_LICENSE_DOB = jr_str(jr_lit(jls_f1017fb10b353876));
+    return 0;
+    return 0;
+];
+! jfn AuthorizeNetAimData__initFields 1
+[ AuthorizeNetAimData__initFields this;
+    return 0;
+    return 0;
+];
+! jfn AuthorizeNetAimData__init_0 1
+[ AuthorizeNetAimData__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AuthorizeNetAimData__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn AuthorizeNetAimData__new_0 0
+[ AuthorizeNetAimData__new_0 this;
+    AuthorizeNetAimData__clinit();
+    this = jnew(jcid_AuthorizeNetAimData, jsize_AuthorizeNetAimData);
+    AuthorizeNetAimData__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jstr jls_3fae058e9c1bfa2c 120 95 100 101 108 105 109 95 100 97 116 97
+! jstr jls_4be0703c32990efe 120 95 101 110 99 97 112 95 99 104 97 114
+! jstr jls_62c1c88c73f33a11 120 95 99 97 114 100 104 111 108 100 101 114 95 97 117 116 104 101 110 116 105 99 97 116 105 111 110 95 118 97 108 117 101
+! jstr jls_63b71b111e17df08 120 95 100 114 105 118 101 114 115 95 108 105 99 101 110 115 101 95 110 117 109
+! jstr jls_d604d507883c471a 120 95 100 114 105 118 101 114 115 95 108 105 99 101 110 115 101 95 115 116 97 116 101
+! jstr jls_d93b7f6ac9cbe33e 120 95 100 101 108 105 109 95 99 104 97 114
+! jstr jls_f1017fb10b353876 120 95 100 114 105 118 101 114 115 95 108 105 99 101 110 115 101 95 100 111 98
+! jstr jls_feb6a248b75acfac 120 95 97 117 116 104 101 110 116 105 99 97 116 105 111 110 95 105 110 100 105 99 97 116 111 114
+! jcall AuthorizeNetAimData__clinit 0
+! jcall AuthorizeNetAimData__initFields 1
+! jcall AuthorizeNetAimData__init_0 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

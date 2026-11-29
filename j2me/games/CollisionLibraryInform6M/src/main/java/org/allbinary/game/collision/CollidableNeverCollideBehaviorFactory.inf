@@ -1,0 +1,83 @@
+! jpackage org.allbinary.game.collision
+! jclass CollidableNeverCollideBehaviorFactory extends CollidableBaseBehaviorFactory
+! jfield CollidableNeverCollideBehaviorFactory instance
+Global CollidableNeverCollideBehaviorFactory__sinit = 0;
+Global CollidableNeverCollideBehaviorFactory__sv_instanceC = 0;
+! jfn CollidableNeverCollideBehaviorFactory__sget_instanceC 0
+[ CollidableNeverCollideBehaviorFactory__sget_instanceC;
+    CollidableNeverCollideBehaviorFactory__clinit();
+    return CollidableNeverCollideBehaviorFactory__sv_instanceC;
+    return 0;
+];
+! jfn CollidableNeverCollideBehaviorFactory__sset_instanceC 1
+[ CollidableNeverCollideBehaviorFactory__sset_instanceC v;
+    CollidableNeverCollideBehaviorFactory__clinit();
+    CollidableNeverCollideBehaviorFactory__sv_instanceC = v;
+    return v;
+    return 0;
+];
+! jfn CollidableNeverCollideBehaviorFactory__clinit 0
+[ CollidableNeverCollideBehaviorFactory__clinit;
+    if ((CollidableNeverCollideBehaviorFactory__sinit ~= 0)) {
+        return 0;
+    }
+    CollidableNeverCollideBehaviorFactory__sinit = 1;
+    CollidableBaseBehaviorFactory__clinit();
+    CollidableNeverCollideBehaviorFactory__sv_instanceC = CollidableNeverCollideBehaviorFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn CollidableNeverCollideBehaviorFactory__initFields 1
+[ CollidableNeverCollideBehaviorFactory__initFields this;
+    CollidableNeverCollideBehaviorFactory__uset_instance(this, CollidableNeverCollideBehavior__new_1(0));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn CollidableNeverCollideBehaviorFactory__init_0 1
+[ CollidableNeverCollideBehaviorFactory__init_0 this;
+    CollidableBaseBehaviorFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return CollidableNeverCollideBehaviorFactory__initFields(this);
+    return 0;
+];
+! jfn CollidableNeverCollideBehaviorFactory__new_0 0
+[ CollidableNeverCollideBehaviorFactory__new_0 this;
+    CollidableNeverCollideBehaviorFactory__clinit();
+    this = jnew(jcid_CollidableNeverCollideBehaviorFactory, jsize_CollidableNeverCollideBehaviorFactory);
+    CollidableNeverCollideBehaviorFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn CollidableNeverCollideBehaviorFactory__s_getInstance_0 0
+[ CollidableNeverCollideBehaviorFactory__s_getInstance_0;
+    CollidableNeverCollideBehaviorFactory__clinit();
+    return CollidableNeverCollideBehaviorFactory__sget_instanceC();
+    return 0;
+    return 0;
+];
+! jfn CollidableNeverCollideBehaviorFactory__m_createBehavior_0 1
+[ CollidableNeverCollideBehaviorFactory__m_createBehavior_0 this;
+    return CollidableNeverCollideBehaviorFactory__uget_instance(this);
+    return 0;
+    return 0;
+];
+! jcall CollidableBaseBehaviorFactory__clinit 0
+! jcall CollidableBaseBehaviorFactory__init_0 1
+! jcall CollidableNeverCollideBehaviorFactory__clinit 0
+! jcall CollidableNeverCollideBehaviorFactory__initFields 1
+! jcall CollidableNeverCollideBehaviorFactory__init_0 1
+! jcall CollidableNeverCollideBehaviorFactory__new_0 0
+! jcall CollidableNeverCollideBehaviorFactory__sget_instanceC 0
+! jcall CollidableNeverCollideBehaviorFactory__uget_instance 1
+! jcall CollidableNeverCollideBehaviorFactory__uset_instance 2
+! jcall CollidableNeverCollideBehavior__new_1 1
+! jcall jnew 2
+

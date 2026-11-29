@@ -1,0 +1,83 @@
+! jpackage org.allbinary.game.input
+! jclass InputProcessorFactory extends Object
+! jfield InputProcessorFactory inputProcessor
+Global InputProcessorFactory__sinit = 0;
+Global InputProcessorFactory__sv_instance = 0;
+! jfn InputProcessorFactory__sget_instance 0
+[ InputProcessorFactory__sget_instance;
+    InputProcessorFactory__clinit();
+    return InputProcessorFactory__sv_instance;
+    return 0;
+];
+! jfn InputProcessorFactory__sset_instance 1
+[ InputProcessorFactory__sset_instance v;
+    InputProcessorFactory__clinit();
+    InputProcessorFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn InputProcessorFactory__clinit 0
+[ InputProcessorFactory__clinit;
+    if ((InputProcessorFactory__sinit ~= 0)) {
+        return 0;
+    }
+    InputProcessorFactory__sinit = 1;
+    Object__clinit();
+    InputProcessorFactory__sv_instance = InputProcessorFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn InputProcessorFactory__initFields 1
+[ InputProcessorFactory__initFields this;
+    InputProcessorFactory__uset_inputProcessor(this, InputProcessor__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn InputProcessorFactory__init_0 1
+[ InputProcessorFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return InputProcessorFactory__initFields(this);
+    return 0;
+];
+! jfn InputProcessorFactory__new_0 0
+[ InputProcessorFactory__new_0 this;
+    InputProcessorFactory__clinit();
+    this = jnew(jcid_InputProcessorFactory, jsize_InputProcessorFactory);
+    InputProcessorFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn InputProcessorFactory__s_getInstance_0 0
+[ InputProcessorFactory__s_getInstance_0;
+    InputProcessorFactory__clinit();
+    return InputProcessorFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn InputProcessorFactory__m_getInputProcessor_0 1
+[ InputProcessorFactory__m_getInputProcessor_0 this;
+    return InputProcessorFactory__uget_inputProcessor(this);
+    return 0;
+    return 0;
+];
+! jcall InputProcessorFactory__clinit 0
+! jcall InputProcessorFactory__initFields 1
+! jcall InputProcessorFactory__init_0 1
+! jcall InputProcessorFactory__new_0 0
+! jcall InputProcessorFactory__sget_instance 0
+! jcall InputProcessorFactory__uget_inputProcessor 1
+! jcall InputProcessorFactory__uset_inputProcessor 2
+! jcall InputProcessor__new_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

@@ -1,0 +1,150 @@
+! jpackage org.allbinary.game.layer.special
+! jclass AnalogInputBuilder extends Object
+Global AnalogInputBuilder__sinit = 0;
+Global AnalogInputBuilder__sv_instance = 0;
+! jfn AnalogInputBuilder__sget_instance 0
+[ AnalogInputBuilder__sget_instance;
+    AnalogInputBuilder__clinit();
+    return AnalogInputBuilder__sv_instance;
+    return 0;
+];
+! jfn AnalogInputBuilder__sset_instance 1
+[ AnalogInputBuilder__sset_instance v;
+    AnalogInputBuilder__clinit();
+    AnalogInputBuilder__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn AnalogInputBuilder__clinit 0
+[ AnalogInputBuilder__clinit;
+    if ((AnalogInputBuilder__sinit ~= 0)) {
+        return 0;
+    }
+    AnalogInputBuilder__sinit = 1;
+    Object__clinit();
+    AnalogInputBuilder__sv_instance = AnalogInputBuilder__new_0();
+    return 0;
+    return 0;
+];
+! jfn AnalogInputBuilder__initFields 1
+[ AnalogInputBuilder__initFields this;
+    return 0;
+    return 0;
+];
+! jfn AnalogInputBuilder__init_0 1
+[ AnalogInputBuilder__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return AnalogInputBuilder__initFields(this);
+    return 0;
+];
+! jfn AnalogInputBuilder__new_0 0
+[ AnalogInputBuilder__new_0 this;
+    AnalogInputBuilder__clinit();
+    this = jnew(jcid_AnalogInputBuilder, jsize_AnalogInputBuilder);
+    AnalogInputBuilder__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AnalogInputBuilder__s_getInstance_0 0
+[ AnalogInputBuilder__s_getInstance_0;
+    AnalogInputBuilder__clinit();
+    return AnalogInputBuilder__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn AnalogInputBuilder__m_disable_2__pAO 3
+[ AnalogInputBuilder__m_disable_2__pAO this p_inputProcessorArray p_collidableDestroyableDamageableLayer l_inputProcessorArray l_collidableDestroyableDamageableLayer;
+    l_inputProcessorArray = p_inputProcessorArray;
+    l_collidableDestroyableDamageableLayer = p_collidableDestroyableDamageableLayer;
+    jr_aset(l_inputProcessorArray, Canvas__sget_UP(), SpecialUpGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jr_aset(l_inputProcessorArray, Canvas__sget_DOWN(), SpecialDownGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jr_aset(l_inputProcessorArray, Canvas__sget_RIGHT(), SpecialRightGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jr_aset(l_inputProcessorArray, Canvas__sget_LEFT(), SpecialLeftGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jr_aset(l_inputProcessorArray, Canvas__sget_KEY_NUM0(), Special1GameInputProcessor__new_1(l_collidableDestroyableDamageableLayer));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jr_aset(l_inputProcessorArray, Canvas__sget_KEY_NUM5(), Special3GameInputProcessor__new_1(l_collidableDestroyableDamageableLayer));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AnalogInputBuilder__m_enable_2__pAO 3
+[ AnalogInputBuilder__m_enable_2__pAO this p_inputProcessorArray p_collidableDestroyableDamageableLayer l_inputProcessorArray l_collidableDestroyableDamageableLayer;
+    l_inputProcessorArray = p_inputProcessorArray;
+    l_collidableDestroyableDamageableLayer = p_collidableDestroyableDamageableLayer;
+    jr_aset(l_inputProcessorArray, Canvas__sget_UP(), SpecialAnalogUpGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jr_aset(l_inputProcessorArray, Canvas__sget_DOWN(), SpecialAnalogDownGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jr_aset(l_inputProcessorArray, Canvas__sget_RIGHT(), SpecialAnalogRightGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jr_aset(l_inputProcessorArray, Canvas__sget_LEFT(), SpecialAnalogLeftGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jr_aset(l_inputProcessorArray, Canvas__sget_KEY_NUM0(), SpecialAnalogLeftTriggerGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jr_aset(l_inputProcessorArray, Canvas__sget_KEY_NUM5(), SpecialAnalogRightTriggerGameInputProcessor__new_1(l_collidableDestroyableDamageableLayer));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall AnalogInputBuilder__clinit 0
+! jcall AnalogInputBuilder__initFields 1
+! jcall AnalogInputBuilder__init_0 1
+! jcall AnalogInputBuilder__new_0 0
+! jcall AnalogInputBuilder__sget_instance 0
+! jcall Canvas__sget_DOWN 0
+! jcall Canvas__sget_KEY_NUM0 0
+! jcall Canvas__sget_KEY_NUM5 0
+! jcall Canvas__sget_LEFT 0
+! jcall Canvas__sget_RIGHT 0
+! jcall Canvas__sget_UP 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall Special1GameInputProcessor__new_1 1
+! jcall Special3GameInputProcessor__new_1 1
+! jcall SpecialAnalogDownGameInputProcessor__new_1 1
+! jcall SpecialAnalogLeftGameInputProcessor__new_1 1
+! jcall SpecialAnalogLeftTriggerGameInputProcessor__new_1 1
+! jcall SpecialAnalogRightGameInputProcessor__new_1 1
+! jcall SpecialAnalogRightTriggerGameInputProcessor__new_1 1
+! jcall SpecialAnalogUpGameInputProcessor__new_1 1
+! jcall SpecialDownGameInputProcessor__new_1 1
+! jcall SpecialLeftGameInputProcessor__new_1 1
+! jcall SpecialRightGameInputProcessor__new_1 1
+! jcall SpecialUpGameInputProcessor__new_1 1
+! jcall jnew 2
+! jcall jr_aset 3
+

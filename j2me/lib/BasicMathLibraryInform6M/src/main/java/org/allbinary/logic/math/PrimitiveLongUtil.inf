@@ -1,0 +1,195 @@
+! jpackage org.allbinary.logic.math
+! jclass PrimitiveLongUtil extends Object
+! jfield PrimitiveLongUtil logUtil powerOfTen maxValue maxDigits charArray currentTotalDigits primitiveLongSingleton
+Global PrimitiveLongUtil__sinit = 0;
+! jfn PrimitiveLongUtil__clinit 0
+[ PrimitiveLongUtil__clinit;
+    if ((PrimitiveLongUtil__sinit ~= 0)) {
+        return 0;
+    }
+    PrimitiveLongUtil__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn PrimitiveLongUtil__initFields 1
+[ PrimitiveLongUtil__initFields this;
+    PrimitiveLongUtil__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PrimitiveLongUtil__uset_primitiveLongSingleton(this, PrimitiveLongSingleton__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn PrimitiveLongUtil__s_createPowerOfTen_1__pI 1
+[ PrimitiveLongUtil__s_createPowerOfTen_1__pI p_powerOfTen l_powerOfTen l_primitiveLongUtil l_logUtil l_commonStrings;
+    PrimitiveLongUtil__clinit();
+    l_powerOfTen = p_powerOfTen;
+    l_primitiveLongUtil = PrimitiveLongUtil__new_2(l_powerOfTen, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((jirem(l_powerOfTen, 10) ~= 0)) {
+        l_logUtil = LogUtil__s_getInstance_0();
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        l_commonStrings = CommonStrings__s_getInstance_0();
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_put_4__hSOSO(l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_primitiveLongUtil, jgetf_CONSTRUCTOR(l_commonStrings), Exception__new_1(jr_str(jr_lit(jls_92c0befb64306f00))));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return l_primitiveLongUtil;
+    return 0;
+    return 0;
+];
+! jfn PrimitiveLongUtil__init_2 3
+[ PrimitiveLongUtil__init_2 this p_powerOfTen p_unused l_powerOfTen l_unused;
+    l_powerOfTen = p_powerOfTen;
+    l_unused = p_unused;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PrimitiveLongUtil__initFields(this);
+    PrimitiveLongUtil__uset_maxDigits(this, jm_getTotalDigits_1__hI(MathUtil__s_getInstance_0(), l_powerOfTen));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PrimitiveLongUtil__uset_powerOfTen(this, l_powerOfTen);
+    PrimitiveLongUtil__uset_maxValue(this, (((l_powerOfTen * 10)) - 1));
+    PrimitiveLongUtil__uset_charArray(this, jr_newArray(PrimitiveLongUtil__uget_maxDigits(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn PrimitiveLongUtil__new_2 2
+[ PrimitiveLongUtil__new_2 p_powerOfTen p_unused this;
+    PrimitiveLongUtil__clinit();
+    this = jnew(jcid_PrimitiveLongUtil, jsize_PrimitiveLongUtil);
+    PrimitiveLongUtil__init_2(this, p_powerOfTen, p_unused);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn PrimitiveLongUtil__m_getCharArray_1__pI 2
+[ PrimitiveLongUtil__m_getCharArray_1__pI this p_value l_value l_index l_div l_lastValue l_digit;
+    l_value = p_value;
+    if ((l_value < 10)) {
+        jm_setCurrentTotalDigits_1__hI(this, 1);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        return jr_aget(jgetf_NUMBER_CHAR_ARRAYS(PrimitiveLongUtil__uget_primitiveLongSingleton(this)), l_value);
+    }
+    if ((l_value > PrimitiveLongUtil__uget_maxValue(this))) {
+        jm_setCurrentTotalDigits_1__hI(this, 3);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        return jgetf_UNK(PrimitiveLongUtil__uget_primitiveLongSingleton(this));
+    }
+    l_index = 0;
+    l_div = PrimitiveLongUtil__uget_powerOfTen(this);
+    l_lastValue = 0;
+    while ((l_div >= 1)) {
+        l_digit = jidiv(((l_value - l_lastValue)), l_div);
+        if (((l_digit >= 0) && (l_digit < 10))) {
+            if (((l_digit == 0) && (l_index == 0))) {
+            }
+            else {
+                jr_aset(PrimitiveLongUtil__uget_charArray(this), (l_index++), jr_aget(jgetf_NUMBER_CHAR_ARRAY(PrimitiveLongUtil__uget_primitiveLongSingleton(this)), l_digit));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+            }
+            l_lastValue = (l_lastValue + (l_digit * l_div));
+        }
+        l_div = jidiv(l_div, 10);
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setCurrentTotalDigits_1__hI(this, l_index);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return PrimitiveLongUtil__uget_charArray(this);
+    return 0;
+    return 0;
+];
+! jfn PrimitiveLongUtil__m_setCurrentTotalDigits_1__pI 2
+[ PrimitiveLongUtil__m_setCurrentTotalDigits_1__pI this p_currentTotalDigits l_currentTotalDigits;
+    l_currentTotalDigits = p_currentTotalDigits;
+    PrimitiveLongUtil__uset_currentTotalDigits(this, l_currentTotalDigits);
+    return 0;
+    return 0;
+];
+! jfn PrimitiveLongUtil__m_getCurrentTotalDigits_0 1
+[ PrimitiveLongUtil__m_getCurrentTotalDigits_0 this;
+    return PrimitiveLongUtil__uget_currentTotalDigits(this);
+    return 0;
+    return 0;
+];
+! jfn PrimitiveLongUtil__m_getMaxDigits_0 1
+[ PrimitiveLongUtil__m_getMaxDigits_0 this;
+    return PrimitiveLongUtil__uget_maxDigits(this);
+    return 0;
+    return 0;
+];
+! jstr jls_92c0befb64306f00 77 97 120 32 109 117 115 116 32 98 101 32 112 111 119 101 114 32 111 102 32 49 48
+! jcall CommonStrings__s_getInstance_0 0
+! jcall Exception__new_1 1
+! jcall LogUtil__s_getInstance_0 0
+! jcall MathUtil__s_getInstance_0 0
+! jcall NullUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall PrimitiveLongSingleton__s_getInstance_0 0
+! jcall PrimitiveLongUtil__clinit 0
+! jcall PrimitiveLongUtil__initFields 1
+! jcall PrimitiveLongUtil__init_2 3
+! jcall PrimitiveLongUtil__new_2 2
+! jcall PrimitiveLongUtil__uget_charArray 1
+! jcall PrimitiveLongUtil__uget_currentTotalDigits 1
+! jcall PrimitiveLongUtil__uget_maxDigits 1
+! jcall PrimitiveLongUtil__uget_maxValue 1
+! jcall PrimitiveLongUtil__uget_powerOfTen 1
+! jcall PrimitiveLongUtil__uget_primitiveLongSingleton 1
+! jcall PrimitiveLongUtil__uset_charArray 2
+! jcall PrimitiveLongUtil__uset_currentTotalDigits 2
+! jcall PrimitiveLongUtil__uset_logUtil 2
+! jcall PrimitiveLongUtil__uset_maxDigits 2
+! jcall PrimitiveLongUtil__uset_maxValue 2
+! jcall PrimitiveLongUtil__uset_powerOfTen 2
+! jcall PrimitiveLongUtil__uset_primitiveLongSingleton 2
+! jcall jgetf_CONSTRUCTOR 1
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_NULL_OBJECT 1
+! jcall jgetf_NUMBER_CHAR_ARRAY 1
+! jcall jgetf_NUMBER_CHAR_ARRAYS 1
+! jcall jgetf_UNK 1
+! jcall jidiv 2
+! jcall jirem 2
+! jcall jm_getTotalDigits_1__hI 2
+! jcall jm_put_4__hSOSO 5
+! jcall jm_setCurrentTotalDigits_1__hI 2
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_aset 3
+! jcall jr_lit 1
+! jcall jr_newArray 1
+! jcall jr_str 1
+

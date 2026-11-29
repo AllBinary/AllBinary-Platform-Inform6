@@ -1,0 +1,84 @@
+! jpackage org.allbinary.game.displayable.canvas
+! jclass GameLimitedCommandTextItemArrayFactory extends Object
+! jfield GameLimitedCommandTextItemArrayFactory commandTextItemArrayFactory
+Global GameLimitedCommandTextItemArrayFactory__sinit = 0;
+Global GameLimitedCommandTextItemArrayFactory__sv_instance = 0;
+! jfn GameLimitedCommandTextItemArrayFactory__sget_instance 0
+[ GameLimitedCommandTextItemArrayFactory__sget_instance;
+    GameLimitedCommandTextItemArrayFactory__clinit();
+    return GameLimitedCommandTextItemArrayFactory__sv_instance;
+    return 0;
+];
+! jfn GameLimitedCommandTextItemArrayFactory__sset_instance 1
+[ GameLimitedCommandTextItemArrayFactory__sset_instance v;
+    GameLimitedCommandTextItemArrayFactory__clinit();
+    GameLimitedCommandTextItemArrayFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn GameLimitedCommandTextItemArrayFactory__clinit 0
+[ GameLimitedCommandTextItemArrayFactory__clinit;
+    if ((GameLimitedCommandTextItemArrayFactory__sinit ~= 0)) {
+        return 0;
+    }
+    GameLimitedCommandTextItemArrayFactory__sinit = 1;
+    Object__clinit();
+    GameLimitedCommandTextItemArrayFactory__sv_instance = GameLimitedCommandTextItemArrayFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn GameLimitedCommandTextItemArrayFactory__initFields 1
+[ GameLimitedCommandTextItemArrayFactory__initFields this;
+    GameLimitedCommandTextItemArrayFactory__uset_commandTextItemArrayFactory(this, CommandTextItemArrayFactory__new_1(LimitCommandsVisitor__new_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GameLimitedCommandTextItemArrayFactory__init_0 1
+[ GameLimitedCommandTextItemArrayFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return GameLimitedCommandTextItemArrayFactory__initFields(this);
+    return 0;
+];
+! jfn GameLimitedCommandTextItemArrayFactory__new_0 0
+[ GameLimitedCommandTextItemArrayFactory__new_0 this;
+    GameLimitedCommandTextItemArrayFactory__clinit();
+    this = jnew(jcid_GameLimitedCommandTextItemArrayFactory, jsize_GameLimitedCommandTextItemArrayFactory);
+    GameLimitedCommandTextItemArrayFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn GameLimitedCommandTextItemArrayFactory__s_getInstance_0 0
+[ GameLimitedCommandTextItemArrayFactory__s_getInstance_0;
+    GameLimitedCommandTextItemArrayFactory__clinit();
+    return GameLimitedCommandTextItemArrayFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn GameLimitedCommandTextItemArrayFactory__m_getCommandTextItemArrayFactory_0 1
+[ GameLimitedCommandTextItemArrayFactory__m_getCommandTextItemArrayFactory_0 this;
+    return GameLimitedCommandTextItemArrayFactory__uget_commandTextItemArrayFactory(this);
+    return 0;
+    return 0;
+];
+! jcall CommandTextItemArrayFactory__new_1 1
+! jcall GameLimitedCommandTextItemArrayFactory__clinit 0
+! jcall GameLimitedCommandTextItemArrayFactory__initFields 1
+! jcall GameLimitedCommandTextItemArrayFactory__init_0 1
+! jcall GameLimitedCommandTextItemArrayFactory__new_0 0
+! jcall GameLimitedCommandTextItemArrayFactory__sget_instance 0
+! jcall GameLimitedCommandTextItemArrayFactory__uget_commandTextItemArrayFactory 1
+! jcall GameLimitedCommandTextItemArrayFactory__uset_commandTextItemArrayFactory 2
+! jcall LimitCommandsVisitor__new_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

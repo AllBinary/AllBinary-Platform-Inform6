@@ -1,0 +1,77 @@
+! jpackage org.allbinary.content
+! jclass NotificationUtil extends Object
+Global NotificationUtil__sinit = 0;
+Global NotificationUtil__sv_SINGLETON = 0;
+! jfn NotificationUtil__sget_SINGLETON 0
+[ NotificationUtil__sget_SINGLETON;
+    NotificationUtil__clinit();
+    return NotificationUtil__sv_SINGLETON;
+    return 0;
+];
+! jfn NotificationUtil__sset_SINGLETON 1
+[ NotificationUtil__sset_SINGLETON v;
+    NotificationUtil__clinit();
+    NotificationUtil__sv_SINGLETON = v;
+    return v;
+    return 0;
+];
+! jfn NotificationUtil__clinit 0
+[ NotificationUtil__clinit;
+    if ((NotificationUtil__sinit ~= 0)) {
+        return 0;
+    }
+    NotificationUtil__sinit = 1;
+    Object__clinit();
+    NotificationUtil__sv_SINGLETON = NotificationUtil__new_0();
+    return 0;
+    return 0;
+];
+! jfn NotificationUtil__initFields 1
+[ NotificationUtil__initFields this;
+    return 0;
+    return 0;
+];
+! jfn NotificationUtil__init_0 1
+[ NotificationUtil__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return NotificationUtil__initFields(this);
+    return 0;
+];
+! jfn NotificationUtil__new_0 0
+[ NotificationUtil__new_0 this;
+    NotificationUtil__clinit();
+    this = jnew(jcid_NotificationUtil, jsize_NotificationUtil);
+    NotificationUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn NotificationUtil__s_getInstance_0 0
+[ NotificationUtil__s_getInstance_0;
+    NotificationUtil__clinit();
+    return NotificationUtil__sget_SINGLETON();
+    return 0;
+    return 0;
+];
+! jfn NotificationUtil__m_notify_3__pOSS 4
+[ NotificationUtil__m_notify_3__pOSS this p_command p_resource p_message l_command l_resource l_message;
+    l_command = p_command;
+    l_resource = p_resource;
+    l_message = p_message;
+    return 0;
+    return 0;
+];
+! jcall NotificationUtil__clinit 0
+! jcall NotificationUtil__initFields 1
+! jcall NotificationUtil__init_0 1
+! jcall NotificationUtil__new_0 0
+! jcall NotificationUtil__sget_SINGLETON 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

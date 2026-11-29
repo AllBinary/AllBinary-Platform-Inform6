@@ -1,0 +1,123 @@
+! jpackage org.allbinary.business.user
+! jclass NewUserFactory extends Object
+Global NewUserFactory__sinit = 0;
+! jfn NewUserFactory__clinit 0
+[ NewUserFactory__clinit;
+    if ((NewUserFactory__sinit ~= 0)) {
+        return 0;
+    }
+    NewUserFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn NewUserFactory__initFields 1
+[ NewUserFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn NewUserFactory__init_0 1
+[ NewUserFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    NewUserFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn NewUserFactory__new_0 0
+[ NewUserFactory__new_0 this;
+    NewUserFactory__clinit();
+    this = jnew(jcid_NewUserFactory, jsize_NewUserFactory);
+    NewUserFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn NewUserFactory__s_getInstance_0 0
+[ NewUserFactory__s_getInstance_0;
+    NewUserFactory__clinit();
+    return User__new_0();
+    return 0;
+    return 0;
+];
+! jfn NewUserFactory__s_getInstance_1__pO 1
+[ NewUserFactory__s_getInstance_1__pO p_transformInfoInterface l_transformInfoInterface l_httpTransformInfoInterface l_httpServletRequest l_hashMap l_role;
+    NewUserFactory__clinit();
+    l_transformInfoInterface = p_transformInfoInterface;
+    l_httpTransformInfoInterface = l_transformInfoInterface;
+    l_httpServletRequest = jm_getRequest_0(jm_getPageContext_0(l_httpTransformInfoInterface));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_hashMap = jm_toHashMap_0(RequestParams__new_1(l_httpServletRequest));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_role = jm_get_1__hS(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jm_toString_0(UserRoleData__sget_NAME()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hSS(l_hashMap, jm_toString_0(UserRoleData__sget_NAME()), l_role);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return CreateUserFactory__s_getInstance_1__hO(l_hashMap);
+    return 0;
+    return 0;
+];
+! jfn NewUserFactory__s_getInstance_2__pOO 2
+[ NewUserFactory__s_getInstance_2__pOO p_httpServletRequest p_propertiesHashMap l_httpServletRequest l_propertiesHashMap l_requestHashMap l_roleString;
+    NewUserFactory__clinit();
+    l_httpServletRequest = p_httpServletRequest;
+    l_propertiesHashMap = p_propertiesHashMap;
+    if ((l_propertiesHashMap ~= 0)) {
+        l_requestHashMap = jm_toHashMap_0(RequestParams__new_1(l_httpServletRequest));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        l_roleString = jm_get_1__hS(l_propertiesHashMap, jm_toString_0(UserRoleData__sget_NAME()));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_put_2__hSS(l_requestHashMap, jm_toString_0(UserRoleData__sget_NAME()), l_roleString);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        return CreateUserFactory__s_getInstance_1__hO(l_requestHashMap);
+    }
+    else {
+        jthrow(Exception__new_1(jr_str(jr_lit(jls_aa965fa5a964a836))));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_aa965fa5a964a836 78 117 108 108 32 72 97 115 104 77 97 112
+! jcall CreateUserFactory__s_getInstance_1__hO 1
+! jcall Exception__new_1 1
+! jcall NewUserFactory__clinit 0
+! jcall NewUserFactory__initFields 1
+! jcall NewUserFactory__init_0 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall RequestParams__new_1 1
+! jcall UserRoleData__sget_NAME 0
+! jcall User__new_0 0
+! jcall jm_getPageContext_0 1
+! jcall jm_getPropertiesHashMap_0 1
+! jcall jm_getRequest_0 1
+! jcall jm_get_1__hS 2
+! jcall jm_put_2__hSS 3
+! jcall jm_toHashMap_0 1
+! jcall jm_toString_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jthrow 1
+

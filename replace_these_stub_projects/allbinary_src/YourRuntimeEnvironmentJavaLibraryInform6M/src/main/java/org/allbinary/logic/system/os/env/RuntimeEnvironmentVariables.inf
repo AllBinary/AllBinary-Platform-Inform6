@@ -1,0 +1,457 @@
+! jpackage org.allbinary.logic.system.os.env
+! jclass RuntimeEnvironmentVariables extends Object
+! jfield RuntimeEnvironmentVariables logUtil commonStrings
+Global RuntimeEnvironmentVariables__sinit = 0;
+! jfn RuntimeEnvironmentVariables__clinit 0
+[ RuntimeEnvironmentVariables__clinit;
+    if ((RuntimeEnvironmentVariables__sinit ~= 0)) {
+        return 0;
+    }
+    RuntimeEnvironmentVariables__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn RuntimeEnvironmentVariables__initFields 1
+[ RuntimeEnvironmentVariables__initFields this;
+    RuntimeEnvironmentVariables__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    RuntimeEnvironmentVariables__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn RuntimeEnvironmentVariables__init_0 1
+[ RuntimeEnvironmentVariables__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    RuntimeEnvironmentVariables__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn RuntimeEnvironmentVariables__new_0 0
+[ RuntimeEnvironmentVariables__new_0 this;
+    RuntimeEnvironmentVariables__clinit();
+    this = jnew(jcid_RuntimeEnvironmentVariables, jsize_RuntimeEnvironmentVariables);
+    RuntimeEnvironmentVariables__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn RuntimeEnvironmentVariables__m_getTest1_0 1
+[ RuntimeEnvironmentVariables__m_getTest1_0 this;
+    return System__s_getProperty_1__hS(jr_str(jr_lit(jls_e01e80b77d854d9c)));
+    return 0;
+    return 0;
+];
+! jfn RuntimeEnvironmentVariables__m_getVariable_1__pS 2
+[ RuntimeEnvironmentVariables__m_getVariable_1__pS this p_var l_var l_environmentVariables;
+    l_var = p_var;
+    l_environmentVariables = jm_get_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return jm_getProperty_1__hS(l_environmentVariables, l_var);
+    return 0;
+    return 0;
+];
+! jfn RuntimeEnvironmentVariables__m_get_0 1
+[ RuntimeEnvironmentVariables__m_get_0 this l_process l_environmentVariables l_operatingSystemInterface l_osName l_linuxCommand l_windowsCommand l_solarisCommand l_operatingSystems l_processInputStreamReader l_bufferedReader l_keyValuePair l_index l_key l_value l_e;
+    while (1) {
+        l_process = 0;
+        l_environmentVariables = Properties__new_0();
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_operatingSystemInterface = jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0());
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_osName = jm_getName_0(l_operatingSystemInterface);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_linuxCommand = jr_str(jr_lit(jls_ff035a1dd7655da1));
+        l_windowsCommand = jr_str(jr_lit(jls_b29bd0ac97ab5dd4));
+        l_solarisCommand = l_linuxCommand;
+        l_operatingSystems = OperatingSystems__s_getInstance_0();
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if ((jm_compareTo_1__hS(l_osName, jgetf_LINUX(l_operatingSystems)) == 0)) {
+            l_process = jm_exec_1__hS(Runtime__s_getRuntime_0(), l_linuxCommand);
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        else if ((jm_indexOf_1__hS(l_osName, jgetf_WINDOWS(l_operatingSystems)) >= 0)) {
+            l_process = jm_exec_1__hS(Runtime__s_getRuntime_0(), l_windowsCommand);
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        else if ((jm_compareTo_1__hS(l_osName, jgetf_SOLARIS(l_operatingSystems)) == 0)) {
+            l_process = jm_exec_1__hS(Runtime__s_getRuntime_0(), l_solarisCommand);
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        else {
+            jthrow(Exception__new_0());
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        l_processInputStreamReader = InputStreamReader__new_1(jm_getInputStream_0(l_process));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_bufferedReader = BufferedReader__new_1(l_processInputStreamReader);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_keyValuePair = 0;
+        while ((((l_keyjm_readLine_0(l_bufferedReader)aluePair = jm_readLine_0(l_bufferedReader))) ~= 0)) {
+            l_index = String__m_indexOfChar_1(l_keyValuePair, 61);
+            if ((jexc ~= 0)) {
+                break;
+            }
+            l_key = jm_substring_2__hII(l_keyValuePair, 0, l_index);
+            if ((jexc ~= 0)) {
+                break;
+            }
+            l_value = jm_substring_1__hI(l_keyValuePair, (l_index + 1));
+            if ((jexc ~= 0)) {
+                break;
+            }
+            jm_put_2__hSS(l_environmentVariables, l_key, l_value);
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        if ((jexc ~= 0)) {
+            break;
+        }
+        return l_environmentVariables;
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_OSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(RuntimeEnvironmentVariables__uget_logUtil(this), jgetf_EXCEPTION(RuntimeEnvironmentVariables__uget_commonStrings(this)), this, jr_str(jr_lit(jls_712109514c51d857)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return 0;
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn RuntimeEnvironmentVariables__m_getTempDir_0 1
+[ RuntimeEnvironmentVariables__m_getTempDir_0 this l_e;
+    while (1) {
+        return System__s_getProperty_1__hS(jr_str(jr_lit(jls_72fe8961e9cad6df)));
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_OSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(RuntimeEnvironmentVariables__uget_logUtil(this), jgetf_EXCEPTION(RuntimeEnvironmentVariables__uget_commonStrings(this)), this, jr_str(jr_lit(jls_007fbc850202e475)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return 0;
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn RuntimeEnvironmentVariables__m_getLibraryPath_0 1
+[ RuntimeEnvironmentVariables__m_getLibraryPath_0 this l_e;
+    while (1) {
+        return System__s_getProperty_1__hS(jr_str(jr_lit(jls_23d614263166ca48)));
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_OSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(RuntimeEnvironmentVariables__uget_logUtil(this), jgetf_EXCEPTION(RuntimeEnvironmentVariables__uget_commonStrings(this)), this, jr_str(jr_lit(jls_dc1969cf39876422)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return 0;
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn RuntimeEnvironmentVariables__m_getClassPath_0 1
+[ RuntimeEnvironmentVariables__m_getClassPath_0 this l_e;
+    while (1) {
+        return System__s_getProperty_1__hS(jr_str(jr_lit(jls_64cf13a666c09982)));
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_OSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(RuntimeEnvironmentVariables__uget_logUtil(this), jgetf_EXCEPTION(RuntimeEnvironmentVariables__uget_commonStrings(this)), this, jr_str(jr_lit(jls_c550c84804a3e785)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return 0;
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn RuntimeEnvironmentVariables__m_updateLibraryPath_1__pS 2
+[ RuntimeEnvironmentVariables__m_updateLibraryPath_1__pS this p_libPath l_libPath l_existingPath l_e;
+    l_libPath = p_libPath;
+    while (1) {
+        l_existingPath = jm_getLibraryPath_0(this);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        System__s_setProperty_2__hSS(jr_str(jr_lit(jls_23d614263166ca48)), jr_concat(jr_concat(l_libPath, jr_str(jr_lit(jls_853ae90f0351324b))), l_existingPath));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_OSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(RuntimeEnvironmentVariables__uget_logUtil(this), jgetf_EXCEPTION(RuntimeEnvironmentVariables__uget_commonStrings(this)), this, jr_str(jr_lit(jls_656bd07d1160596b)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn RuntimeEnvironmentVariables__m_getUserHome_0 1
+[ RuntimeEnvironmentVariables__m_getUserHome_0 this l_e;
+    while (1) {
+        return System__s_getProperty_1__hS(jr_str(jr_lit(jls_0b46720a14b051e3)));
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_OSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(RuntimeEnvironmentVariables__uget_logUtil(this), jgetf_EXCEPTION(RuntimeEnvironmentVariables__uget_commonStrings(this)), this, jr_str(jr_lit(jls_fff9ca7b297b7abc)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return 0;
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn RuntimeEnvironmentVariables__m_getUserDir_0 1
+[ RuntimeEnvironmentVariables__m_getUserDir_0 this l_e;
+    while (1) {
+        return System__s_getProperty_1__hS(jr_str(jr_lit(jls_7048547f254b8054)));
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_OSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(RuntimeEnvironmentVariables__uget_logUtil(this), jgetf_EXCEPTION(RuntimeEnvironmentVariables__uget_commonStrings(this)), this, jr_str(jr_lit(jls_9a75a3bf1f38569e)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return 0;
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn RuntimeEnvironmentVariables__m_set_0 1
+[ RuntimeEnvironmentVariables__m_set_0 this l_e;
+    while (1) {
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_OSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(RuntimeEnvironmentVariables__uget_logUtil(this), jgetf_EXCEPTION(RuntimeEnvironmentVariables__uget_commonStrings(this)), this, jr_str(jr_lit(jls_712109514c51d857)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn RuntimeEnvironmentVariables__m_setVariable_2__pSS 3
+[ RuntimeEnvironmentVariables__m_setVariable_2__pSS this p_var p_val l_var l_val l_process l_operatingSystemInterface l_operatingSystems l_osName l_windowsCommand l_e;
+    l_var = p_var;
+    l_val = p_val;
+    while (1) {
+        l_process = 0;
+        l_operatingSystemInterface = jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0());
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_operatingSystems = OperatingSystems__s_getInstance_0();
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_osName = jm_getName_0(l_operatingSystemInterface);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_windowsCommand = jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_b29bd0ac97ab5dd4)), l_var), jr_str(jr_lit(jls_43ec3e5dee6e706a))), l_val);
+        if ((jm_compareTo_1__hS(l_osName, jgetf_LINUX(l_operatingSystems)) == 0)) {
+            jthrow(Exception__new_0());
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        else if ((jm_indexOf_1__hS(l_osName, jgetf_WINDOWS(l_operatingSystems)) >= 0)) {
+            l_process = jm_exec_1__hS(Runtime__s_getRuntime_0(), l_windowsCommand);
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        else if ((jm_compareTo_1__hS(l_osName, jgetf_SOLARIS(l_operatingSystems)) == 0)) {
+            jthrow(Exception__new_0());
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        else {
+            jthrow(Exception__new_0());
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_OSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(RuntimeEnvironmentVariables__uget_logUtil(this), jgetf_EXCEPTION(RuntimeEnvironmentVariables__uget_commonStrings(this)), this, jr_str(jr_lit(jls_04c376b7fdbc88bf)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_007fbc850202e475 103 101 116 84 101 109 112 68 105 114 40 41
+! jstr jls_04c376b7fdbc88bf 115 101 116 86 97 114 105 97 98 108 101 40 41
+! jstr jls_0b46720a14b051e3 117 115 101 114 46 104 111 109 101
+! jstr jls_23d614263166ca48 106 97 118 97 46 108 105 98 114 97 114 121 46 112 97 116 104
+! jstr jls_43ec3e5dee6e706a 61
+! jstr jls_64cf13a666c09982 106 97 118 97 46 99 108 97 115 115 46 112 97 116 104
+! jstr jls_656bd07d1160596b 117 112 100 97 116 101 76 105 98 114 97 114 121 80 97 116 104 40 41
+! jstr jls_7048547f254b8054 117 115 101 114 46 100 105 114
+! jstr jls_712109514c51d857 103 101 116 40 41
+! jstr jls_72fe8961e9cad6df 106 97 118 97 46 105 111 46 116 109 112 100 105 114
+! jstr jls_853ae90f0351324b 58
+! jstr jls_9a75a3bf1f38569e 103 101 116 85 115 101 114 68 105 114 40 41
+! jstr jls_b29bd0ac97ab5dd4 99 109 100 46 101 120 101 32 47 99 32 115 101 116
+! jstr jls_c550c84804a3e785 103 101 116 67 108 97 115 115 80 97 116 104 40 41
+! jstr jls_dc1969cf39876422 103 101 116 76 105 98 114 97 114 121 80 97 116 104 40 41
+! jstr jls_e01e80b77d854d9c 106 97 118 97 46 106 97 118 97 46 104 111 109 101
+! jstr jls_ff035a1dd7655da1 101 110 118
+! jstr jls_fff9ca7b297b7abc 103 101 116 85 115 101 114 72 111 109 101 40 41
+! jcall BufferedReader__new_1 1
+! jcall CommonStrings__s_getInstance_0 0
+! jcall Exception__new_0 0
+! jcall InputStreamReader__new_1 1
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall OperatingSystemFactory__s_getInstance_0 0
+! jcall OperatingSystems__s_getInstance_0 0
+! jcall Properties__new_0 0
+! jcall RuntimeEnvironmentVariables__clinit 0
+! jcall RuntimeEnvironmentVariables__initFields 1
+! jcall RuntimeEnvironmentVariables__init_0 1
+! jcall RuntimeEnvironmentVariables__uget_commonStrings 1
+! jcall RuntimeEnvironmentVariables__uget_logUtil 1
+! jcall RuntimeEnvironmentVariables__uset_commonStrings 2
+! jcall RuntimeEnvironmentVariables__uset_logUtil 2
+! jcall Runtime__s_getRuntime_0 0
+! jcall String__m_indexOfChar_1 2
+! jcall System__s_getProperty_1__hS 1
+! jcall System__s_setProperty_2__hSS 2
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_LINUX 1
+! jcall jgetf_OSERROR 1
+! jcall jgetf_SOLARIS 1
+! jcall jgetf_WINDOWS 1
+! jcall jm_compareTo_1__hS 2
+! jcall jm_contains_1__hU 2
+! jcall jm_exec_1__hS 2
+! jcall jm_getInputStream_0 1
+! jcall jm_getLibraryPath_0 1
+! jcall jm_getName_0 1
+! jcall jm_getOperatingSystemInstance_0 1
+! jcall jm_getProperty_1__hS 2
+! jcall jm_get_0 1
+! jcall jm_indexOf_1__hS 2
+! jcall jm_put_2__hSS 3
+! jcall jm_put_4__hSOSU 5
+! jcall jm_readLine_0 1
+! jcall jm_substring_1__hI 2
+! jcall jm_substring_2__hII 3
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_concat 2
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jthrow 1
+

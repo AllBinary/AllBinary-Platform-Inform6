@@ -1,0 +1,64 @@
+! jpackage org.allbinary.logic.visual.transform.info
+! jclass RootTransformInfoData extends Object
+Global RootTransformInfoData__sinit = 0;
+Global RootTransformInfoData__sv_NAME = 0;
+! jfn RootTransformInfoData__sget_NAME 0
+[ RootTransformInfoData__sget_NAME;
+    RootTransformInfoData__clinit();
+    return RootTransformInfoData__sv_NAME;
+    return 0;
+];
+! jfn RootTransformInfoData__sset_NAME 1
+[ RootTransformInfoData__sset_NAME v;
+    RootTransformInfoData__clinit();
+    RootTransformInfoData__sv_NAME = v;
+    return v;
+    return 0;
+];
+! jfn RootTransformInfoData__clinit 0
+[ RootTransformInfoData__clinit;
+    if ((RootTransformInfoData__sinit ~= 0)) {
+        return 0;
+    }
+    RootTransformInfoData__sinit = 1;
+    Object__clinit();
+    RootTransformInfoData__sv_NAME = jr_str(jr_lit(jls_308b35eec715f585));
+    return 0;
+    return 0;
+];
+! jfn RootTransformInfoData__initFields 1
+[ RootTransformInfoData__initFields this;
+    return 0;
+    return 0;
+];
+! jfn RootTransformInfoData__init_0 1
+[ RootTransformInfoData__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    RootTransformInfoData__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn RootTransformInfoData__new_0 0
+[ RootTransformInfoData__new_0 this;
+    RootTransformInfoData__clinit();
+    this = jnew(jcid_RootTransformInfoData, jsize_RootTransformInfoData);
+    RootTransformInfoData__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jstr jls_308b35eec715f585 82 79 79 84 95 84 82 65 78 83 70 79 82 77 95 73 78 70 79 95 78 65 77 69
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall RootTransformInfoData__clinit 0
+! jcall RootTransformInfoData__initFields 1
+! jcall RootTransformInfoData__init_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

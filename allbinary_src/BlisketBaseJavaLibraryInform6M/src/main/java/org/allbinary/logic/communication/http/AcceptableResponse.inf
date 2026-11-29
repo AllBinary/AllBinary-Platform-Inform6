@@ -1,0 +1,86 @@
+! jpackage org.allbinary.logic.communication.http
+! jclass AcceptableResponse extends Object
+! jfield AcceptableResponse logUtil commonStrings
+Global AcceptableResponse__sinit = 0;
+! jfn AcceptableResponse__clinit 0
+[ AcceptableResponse__clinit;
+    if ((AcceptableResponse__sinit ~= 0)) {
+        return 0;
+    }
+    AcceptableResponse__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn AcceptableResponse__initFields 1
+[ AcceptableResponse__initFields this;
+    AcceptableResponse__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AcceptableResponse__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AcceptableResponse__init_3 4
+[ AcceptableResponse__init_3 this p_candidate p_tagName p_index l_candidate l_tagName l_index l_acceptableResponseUtil;
+    l_candidate = p_candidate;
+    l_tagName = p_tagName;
+    l_index = p_index;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AcceptableResponse__initFields(this);
+    jm_putF_3__hSOS(AcceptableResponse__uget_logUtil(this), l_tagName, this, jgetf_CONSTRUCTOR(AcceptableResponse__uget_commonStrings(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_acceptableResponseUtil = AcceptableResponseUtil__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_addAt_2__hIS(jgetf_candidateVector(l_acceptableResponseUtil), l_index, l_candidate);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_addAt_2__hIS(jgetf_tagNameVector(l_acceptableResponseUtil), l_index, l_tagName);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AcceptableResponse__new_3 3
+[ AcceptableResponse__new_3 p_candidate p_tagName p_index this;
+    AcceptableResponse__clinit();
+    this = jnew(jcid_AcceptableResponse, jsize_AcceptableResponse);
+    AcceptableResponse__init_3(this, p_candidate, p_tagName, p_index);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall AcceptableResponseUtil__s_getInstance_0 0
+! jcall AcceptableResponse__clinit 0
+! jcall AcceptableResponse__initFields 1
+! jcall AcceptableResponse__init_3 4
+! jcall AcceptableResponse__uget_commonStrings 1
+! jcall AcceptableResponse__uget_logUtil 1
+! jcall AcceptableResponse__uset_commonStrings 2
+! jcall AcceptableResponse__uset_logUtil 2
+! jcall CommonStrings__s_getInstance_0 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jgetf_CONSTRUCTOR 1
+! jcall jgetf_candidateVector 1
+! jcall jgetf_tagNameVector 1
+! jcall jm_addAt_2__hIS 3
+! jcall jm_putF_3__hSOS 4
+! jcall jnew 2
+

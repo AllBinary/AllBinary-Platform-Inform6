@@ -1,0 +1,75 @@
+! jpackage org.allbinary.game.score
+! jclass NullHighScoresSingletonFactory extends Object
+Global NullHighScoresSingletonFactory__sinit = 0;
+Global NullHighScoresSingletonFactory__sv_SINGLETON = 0;
+! jfn NullHighScoresSingletonFactory__sget_SINGLETON 0
+[ NullHighScoresSingletonFactory__sget_SINGLETON;
+    NullHighScoresSingletonFactory__clinit();
+    return NullHighScoresSingletonFactory__sv_SINGLETON;
+    return 0;
+];
+! jfn NullHighScoresSingletonFactory__sset_SINGLETON 1
+[ NullHighScoresSingletonFactory__sset_SINGLETON v;
+    NullHighScoresSingletonFactory__clinit();
+    NullHighScoresSingletonFactory__sv_SINGLETON = v;
+    return v;
+    return 0;
+];
+! jfn NullHighScoresSingletonFactory__clinit 0
+[ NullHighScoresSingletonFactory__clinit;
+    if ((NullHighScoresSingletonFactory__sinit ~= 0)) {
+        return 0;
+    }
+    NullHighScoresSingletonFactory__sinit = 1;
+    Object__clinit();
+    NullHighScoresSingletonFactory__sv_SINGLETON = HighScores__new_3(jgetf_LOADING(CommonStrings__s_getInstance_0()), jr_str(jr_lit(jls_eeccb951aeb812ea)), jgetf_PERIODS(CommonStrings__s_getInstance_0()));
+    return 0;
+    return 0;
+];
+! jfn NullHighScoresSingletonFactory__initFields 1
+[ NullHighScoresSingletonFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn NullHighScoresSingletonFactory__init_0 1
+[ NullHighScoresSingletonFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return NullHighScoresSingletonFactory__initFields(this);
+    return 0;
+];
+! jfn NullHighScoresSingletonFactory__new_0 0
+[ NullHighScoresSingletonFactory__new_0 this;
+    NullHighScoresSingletonFactory__clinit();
+    this = jnew(jcid_NullHighScoresSingletonFactory, jsize_NullHighScoresSingletonFactory);
+    NullHighScoresSingletonFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn NullHighScoresSingletonFactory__s_getInstance_0 0
+[ NullHighScoresSingletonFactory__s_getInstance_0;
+    NullHighScoresSingletonFactory__clinit();
+    return NullHighScoresSingletonFactory__sget_SINGLETON();
+    return 0;
+    return 0;
+];
+! jstr jls_eeccb951aeb812ea 72 105 103 104 32 83 99 111 114 101 115 32 78 111 116 32 76 111 97 100 101 100
+! jcall CommonStrings__s_getInstance_0 0
+! jcall HighScores__new_3 3
+! jcall NullHighScoresSingletonFactory__clinit 0
+! jcall NullHighScoresSingletonFactory__initFields 1
+! jcall NullHighScoresSingletonFactory__init_0 1
+! jcall NullHighScoresSingletonFactory__sget_SINGLETON 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jgetf_LOADING 1
+! jcall jgetf_PERIODS 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

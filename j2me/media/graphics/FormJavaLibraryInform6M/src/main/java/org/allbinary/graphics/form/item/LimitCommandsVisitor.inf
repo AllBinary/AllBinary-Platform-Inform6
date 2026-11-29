@@ -1,0 +1,87 @@
+! jpackage org.allbinary.graphics.form.item
+! jclass LimitCommandsVisitor extends Visitor
+! jfield LimitCommandsVisitor isNotSmallDisplay
+Global LimitCommandsVisitor__sinit = 0;
+! jfn LimitCommandsVisitor__clinit 0
+[ LimitCommandsVisitor__clinit;
+    if ((LimitCommandsVisitor__sinit ~= 0)) {
+        return 0;
+    }
+    LimitCommandsVisitor__sinit = 1;
+    Visitor__clinit();
+    return 0;
+    return 0;
+];
+! jfn LimitCommandsVisitor__initFields 1
+[ LimitCommandsVisitor__initFields this;
+    return 0;
+    return 0;
+];
+! jfn LimitCommandsVisitor__init_0 1
+[ LimitCommandsVisitor__init_0 this l_displayInfo;
+    Visitor__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    LimitCommandsVisitor__initFields(this);
+    l_displayInfo = DisplayInfoSingleton__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    LimitCommandsVisitor__uset_isNotSmallDisplay(this, (((jm_isPortrait_0(l_displayInfo) && (jm_getLastHeight_0(l_displayInfo) > jgetf_SMALL_WIDTH(ScreenInfo__s_getInstance_0())))) || (((~~ jm_isPortrait_0(l_displayInfo)) && (jm_getLastHeight_0(l_displayInfo) > jgetf_SMALL_HEIGHT(ScreenInfo__s_getInstance_0()))))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn LimitCommandsVisitor__new_0 0
+[ LimitCommandsVisitor__new_0 this;
+    LimitCommandsVisitor__clinit();
+    this = jnew(jcid_LimitCommandsVisitor, jsize_LimitCommandsVisitor);
+    LimitCommandsVisitor__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn LimitCommandsVisitor__m_visit_1__pO 2
+[ LimitCommandsVisitor__m_visit_1__pO this p_anyType l_anyType l_command l_booleanFactory;
+    l_anyType = p_anyType;
+    l_command = l_anyType;
+    l_booleanFactory = BooleanFactory__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((((LimitCommandsVisitor__uget_isNotSmallDisplay(this) || (jm_getPriority_0(l_command) == 1)) || (l_command == jgetf_EXIT_COMMAND(GameCommandsFactory__s_getInstance_0()))) || (l_command == jgetf_EXIT_WITHOUT_PROGRESS_COMMAND(GameCommandsFactory__s_getInstance_0())))) {
+        return jgetf_TRUE(l_booleanFactory);
+    }
+    else {
+        return jgetf_FALSE(l_booleanFactory);
+    }
+    return 0;
+    return 0;
+];
+! jcall BooleanFactory__s_getInstance_0 0
+! jcall DisplayInfoSingleton__s_getInstance_0 0
+! jcall GameCommandsFactory__s_getInstance_0 0
+! jcall LimitCommandsVisitor__clinit 0
+! jcall LimitCommandsVisitor__initFields 1
+! jcall LimitCommandsVisitor__init_0 1
+! jcall LimitCommandsVisitor__uget_isNotSmallDisplay 1
+! jcall LimitCommandsVisitor__uset_isNotSmallDisplay 2
+! jcall ScreenInfo__s_getInstance_0 0
+! jcall Visitor__clinit 0
+! jcall Visitor__init_0 1
+! jcall jgetf_EXIT_COMMAND 1
+! jcall jgetf_EXIT_WITHOUT_PROGRESS_COMMAND 1
+! jcall jgetf_FALSE 1
+! jcall jgetf_SMALL_HEIGHT 1
+! jcall jgetf_SMALL_WIDTH 1
+! jcall jgetf_TRUE 1
+! jcall jm_getLastHeight_0 1
+! jcall jm_getPriority_0 1
+! jcall jm_isPortrait_0 1
+! jcall jnew 2
+

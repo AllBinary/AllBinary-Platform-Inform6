@@ -1,0 +1,186 @@
+! jpackage org.allbinary.logic.visual.dhtml.style.css.property
+! jclass CssProperty extends Object implements DomNodeInterface
+! jfield CssProperty logUtil propertyName cssPropertyValues
+Global CssProperty__sinit = 0;
+! jfn CssProperty__clinit 0
+[ CssProperty__clinit;
+    if ((CssProperty__sinit ~= 0)) {
+        return 0;
+    }
+    CssProperty__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn CssProperty__initFields 1
+[ CssProperty__initFields this;
+    CssProperty__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn CssProperty__init_1 2
+[ CssProperty__init_1 this p_name l_name;
+    l_name = p_name;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CssProperty__initFields(this);
+    CssProperty__uset_propertyName(this, l_name);
+    CssProperty__uset_cssPropertyValues(this, CssPropertyValues__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn CssProperty__new_1 1
+[ CssProperty__new_1 p_name this;
+    CssProperty__clinit();
+    this = jnew(jcid_CssProperty, jsize_CssProperty);
+    CssProperty__init_1(this, p_name);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn CssProperty__init_b_1 2
+[ CssProperty__init_b_1 this p_node l_node l_propertyNode l_propertyValuesNode;
+    l_node = p_node;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CssProperty__initFields(this);
+    l_propertyNode = DomSearchHelper__s_getNode_2__hSU(DomData__sget_VALUE(), jm_getChildNodes_0(l_node));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CssProperty__uset_propertyName(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_propertyNode));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_STYLE(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(CssProperty__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_ade219425cdcce27)), jm_getName_0(this)), this, jr_str(jr_lit(jls_244f5f0b93c50f42)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    l_propertyValuesNode = DomSearchHelper__s_getNode_2__hUU(jgetf_VALUES(CssPropertyData__s_getInstance_0()), jm_getChildNodes_0(l_node));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CssProperty__uset_cssPropertyValues(this, CssPropertyValues__new_1(l_propertyValuesNode));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn CssProperty__new_b_1 1
+[ CssProperty__new_b_1 p_node this;
+    CssProperty__clinit();
+    this = jnew(jcid_CssProperty, jsize_CssProperty);
+    CssProperty__init_b_1(this, p_node);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn CssProperty__m_getName_0 1
+[ CssProperty__m_getName_0 this;
+    return CssProperty__uget_propertyName(this);
+    return 0;
+    return 0;
+];
+! jfn CssProperty__m_toHashMap_0 1
+[ CssProperty__m_toHashMap_0 this l_hashMap;
+    l_hashMap = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_NAME(CssPropertyData__s_getInstance_0()), CssProperty__uget_propertyName(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_hashMap;
+    return 0;
+    return 0;
+];
+! jfn CssProperty__m_toXmlNode_1__pO 2
+[ CssProperty__m_toXmlNode_1__pO this p_document l_document l_hashMap l_node;
+    l_document = p_document;
+    l_hashMap = jm_toHashMap_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(CssProperty__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_d2c9c368966ef1c9)), jm_toString_0(l_hashMap)), this, jr_str(jr_lit(jls_22e5e39834359c16)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    l_node = ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, jgetf_NAME(CssPropertyData__s_getInstance_0()), CssProperty__uget_propertyName(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(CssProperty__uget_cssPropertyValues(this), l_document));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_node;
+    return 0;
+    return 0;
+];
+! jstr jls_22e5e39834359c16 116 111 88 109 108 78 111 100 101 40 41
+! jstr jls_244f5f0b93c50f42 67 115 115 80 114 111 112 101 114 116 121 40 41
+! jstr jls_ade219425cdcce27 78 97 109 101 58 32
+! jstr jls_d2c9c368966ef1c9 67 115 115 86 105 101 119 32 72 97 115 104 77 97 112 58 32
+! jcall CssPropertyData__s_getInstance_0 0
+! jcall CssPropertyValues__new_0 0
+! jcall CssPropertyValues__new_1 1
+! jcall CssProperty__clinit 0
+! jcall CssProperty__initFields 1
+! jcall CssProperty__init_1 2
+! jcall CssProperty__init_b_1 2
+! jcall CssProperty__uget_cssPropertyValues 1
+! jcall CssProperty__uget_logUtil 1
+! jcall CssProperty__uget_propertyName 1
+! jcall CssProperty__uset_cssPropertyValues 2
+! jcall CssProperty__uset_logUtil 2
+! jcall CssProperty__uset_propertyName 2
+! jcall DomData__sget_VALUE 0
+! jcall DomNodeHelper__s_getTextNodeValue_1__hO 1
+! jcall DomSearchHelper__s_getNode_2__hSU 2
+! jcall DomSearchHelper__s_getNode_2__hUU 2
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall ModDomHelper__s_createNameValueNodes_3__hOSS 3
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StdUtil__s_getInstance_0 0
+! jcall jgetf_NAME 1
+! jcall jgetf_STYLE 1
+! jcall jgetf_VALUES 1
+! jcall jgetf_VIEW 1
+! jcall jm_appendChild_1__hU 2
+! jcall jm_contains_1__hU 2
+! jcall jm_createHashMap_0 1
+! jcall jm_getChildNodes_0 1
+! jcall jm_getName_0 1
+! jcall jm_putF_3__hSOS 4
+! jcall jm_put_2__hSS 3
+! jcall jm_toHashMap_0 1
+! jcall jm_toString_0 1
+! jcall jm_toXmlNode_1__hO 2
+! jcall jnew 2
+! jcall jr_concat 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

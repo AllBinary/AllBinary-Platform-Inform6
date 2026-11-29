@@ -1,0 +1,73 @@
+! jpackage org.allbinary.thread
+! jclass SoundThreadPool extends Object
+Global SoundThreadPool__sinit = 0;
+Global SoundThreadPool__sv_instance = 0;
+! jfn SoundThreadPool__sget_instance 0
+[ SoundThreadPool__sget_instance;
+    SoundThreadPool__clinit();
+    return SoundThreadPool__sv_instance;
+    return 0;
+];
+! jfn SoundThreadPool__sset_instance 1
+[ SoundThreadPool__sset_instance v;
+    SoundThreadPool__clinit();
+    SoundThreadPool__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn SoundThreadPool__clinit 0
+[ SoundThreadPool__clinit;
+    if ((SoundThreadPool__sinit ~= 0)) {
+        return 0;
+    }
+    SoundThreadPool__sinit = 1;
+    Object__clinit();
+    SoundThreadPool__sv_instance = ThreadPool__new_3(jr_str(jr_lit(jls_9d07e0e08af7f96c)), 1, ThreadPool__sget_NORMAL_PRIORITY());
+    return 0;
+    return 0;
+];
+! jfn SoundThreadPool__initFields 1
+[ SoundThreadPool__initFields this;
+    return 0;
+    return 0;
+];
+! jfn SoundThreadPool__init_0 1
+[ SoundThreadPool__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return SoundThreadPool__initFields(this);
+    return 0;
+];
+! jfn SoundThreadPool__new_0 0
+[ SoundThreadPool__new_0 this;
+    SoundThreadPool__clinit();
+    this = jnew(jcid_SoundThreadPool, jsize_SoundThreadPool);
+    SoundThreadPool__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn SoundThreadPool__s_getInstance_0 0
+[ SoundThreadPool__s_getInstance_0;
+    SoundThreadPool__clinit();
+    return SoundThreadPool__sget_instance();
+    return 0;
+    return 0;
+];
+! jstr jls_9d07e0e08af7f96c 83 111 117 110 100
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall SoundThreadPool__clinit 0
+! jcall SoundThreadPool__initFields 1
+! jcall SoundThreadPool__init_0 1
+! jcall SoundThreadPool__sget_instance 0
+! jcall ThreadPool__new_3 3
+! jcall ThreadPool__sget_NORMAL_PRIORITY 0
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

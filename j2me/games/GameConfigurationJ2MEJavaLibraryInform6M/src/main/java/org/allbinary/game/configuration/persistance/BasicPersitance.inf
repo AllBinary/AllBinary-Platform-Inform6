@@ -1,0 +1,243 @@
+! jpackage org.allbinary.game.configuration.persistance
+! jclass BasicPersitance extends Object
+! jfield BasicPersitance logUtil commonStrings persistanceStrings platformRecordIdUtil recordId valueList idList
+Global BasicPersitance__sinit = 0;
+! jfn BasicPersitance__clinit 0
+[ BasicPersitance__clinit;
+    if ((BasicPersitance__sinit ~= 0)) {
+        return 0;
+    }
+    BasicPersitance__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn BasicPersitance__initFields 1
+[ BasicPersitance__initFields this;
+    BasicPersitance__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicPersitance__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicPersitance__uset_persistanceStrings(this, PersistanceStrings__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicPersitance__uset_platformRecordIdUtil(this, PlatformRecordIdUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicPersitance__uset_valueList(this, BasicArrayListD__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicPersitance__uset_idList(this, BasicArrayListD__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BasicPersitance__init_1 2
+[ BasicPersitance__init_1 this p_recordId l_recordId;
+    l_recordId = p_recordId;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicPersitance__initFields(this);
+    BasicPersitance__uset_recordId(this, l_recordId);
+    return 0;
+    return 0;
+];
+! jfn BasicPersitance__new_1 1
+[ BasicPersitance__new_1 p_recordId this;
+    BasicPersitance__clinit();
+    this = jnew(jcid_BasicPersitance, jsize_BasicPersitance);
+    BasicPersitance__init_1(this, p_recordId);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn BasicPersitance__m_deleteRecoreStore_1__pO 2
+[ BasicPersitance__m_deleteRecoreStore_1__pO this p_abeClientInformation l_abeClientInformation;
+    l_abeClientInformation = p_abeClientInformation;
+    RecordStore__s_deleteRecordStore_1__hO(jm_getRecordId_1__hO(this, l_abeClientInformation));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BasicPersitance__m_deleteAll_1__pO 2
+[ BasicPersitance__m_deleteAll_1__pO this p_abeClientInformation l_abeClientInformation l_size l_index jfirst_N69509 l_integer;
+    l_abeClientInformation = p_abeClientInformation;
+    l_size = jm_size_0(BasicPersitance__uget_idList(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_index = 0;
+    jfirst_N69509 = 1;
+    while (1) {
+        if ((~~ jfirst_N69509)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N69509 = 0;
+        if ((~~ (l_index < l_size))) {
+            break;
+        }
+        l_integer = jr_aget(jgetf_objectArray(BasicPersitance__uget_idList(this)), l_index);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_delete_2__hOI(this, l_abeClientInformation, jm_intValue_0(l_integer));
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_clear_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BasicPersitance__m_delete_2__pOI 3
+[ BasicPersitance__m_delete_2__pOI this p_abeClientInformation p_deleteId l_abeClientInformation l_deleteId l_recordStore l_e jsave_N69820;
+    l_abeClientInformation = p_abeClientInformation;
+    l_deleteId = p_deleteId;
+    l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE();
+    while (1) {
+        jm_putF_3__hSOS(BasicPersitance__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_DELETING_WITH_ID(BasicPersitance__uget_persistanceStrings(this))), l_deleteId)), this, jgetf_delete(BasicPersitance__uget_commonStrings(this)));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_deleteRecord_1__hI(l_recordStore, l_deleteId);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        jthrow(l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    jsave_N69820 = jexc;
+    jexc = 0;
+    if ((l_recordStore ~= 0)) {
+        PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(BasicPersitance__uget_persistanceStrings(this)), this, jgetf_delete(BasicPersitance__uget_commonStrings(this)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_closeRecordStore_0(l_recordStore);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc == 0)) {
+        jexc = jsave_N69820;
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BasicPersitance__m_getRecordId_1__pO 2
+[ BasicPersitance__m_getRecordId_1__pO this p_abeClientInformation l_abeClientInformation;
+    l_abeClientInformation = p_abeClientInformation;
+    return jm_getRecordId_2__hOS(BasicPersitance__uget_platformRecordIdUtil(this), l_abeClientInformation, BasicPersitance__uget_recordId(this));
+    return 0;
+    return 0;
+];
+! jfn BasicPersitance__m_getList_0 1
+[ BasicPersitance__m_getList_0 this;
+    return BasicPersitance__uget_valueList(this);
+    return 0;
+    return 0;
+];
+! jfn BasicPersitance__m_getIds_0 1
+[ BasicPersitance__m_getIds_0 this;
+    return BasicPersitance__uget_idList(this);
+    return 0;
+    return 0;
+];
+! jfn BasicPersitance__m_clear_0 1
+[ BasicPersitance__m_clear_0 this;
+    jm_clear_0(BasicPersitance__uget_valueList(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_clear_0(BasicPersitance__uget_idList(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall BasicArrayListD__new_0 0
+! jcall BasicPersitance__clinit 0
+! jcall BasicPersitance__initFields 1
+! jcall BasicPersitance__init_1 2
+! jcall BasicPersitance__uget_commonStrings 1
+! jcall BasicPersitance__uget_idList 1
+! jcall BasicPersitance__uget_logUtil 1
+! jcall BasicPersitance__uget_persistanceStrings 1
+! jcall BasicPersitance__uget_platformRecordIdUtil 1
+! jcall BasicPersitance__uget_recordId 1
+! jcall BasicPersitance__uget_valueList 1
+! jcall BasicPersitance__uset_commonStrings 2
+! jcall BasicPersitance__uset_idList 2
+! jcall BasicPersitance__uset_logUtil 2
+! jcall BasicPersitance__uset_persistanceStrings 2
+! jcall BasicPersitance__uset_platformRecordIdUtil 2
+! jcall BasicPersitance__uset_recordId 2
+! jcall BasicPersitance__uset_valueList 2
+! jcall CommonStrings__s_getInstance_0 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall NullRecordStore__sget_NULL_RECORD_STORE 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall PersistanceStrings__s_getInstance_0 0
+! jcall PlatformRecordIdUtil__s_getInstance_0 0
+! jcall PreLogUtil__s_put_3__hSOS 3
+! jcall RecordStore__s_deleteRecordStore_1__hO 1
+! jcall RecordStore__s_openRecordStore_2__hOZ 2
+! jcall StringMaker__new_0 0
+! jcall jgetf_CLOSING_RECORDSTORE 1
+! jcall jgetf_DELETING_WITH_ID 1
+! jcall jgetf_delete 1
+! jcall jgetf_objectArray 1
+! jcall jm_append_1__hS 2
+! jcall jm_appendint_1__hI 2
+! jcall jm_clear_0 1
+! jcall jm_closeRecordStore_0 1
+! jcall jm_deleteRecord_1__hI 2
+! jcall jm_delete_2__hOI 3
+! jcall jm_getRecordId_1__hO 2
+! jcall jm_getRecordId_2__hOS 3
+! jcall jm_intValue_0 1
+! jcall jm_putF_3__hSOS 4
+! jcall jm_size_0 1
+! jcall jm_toString_0 1
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_catch 1
+! jcall jthrow 1
+

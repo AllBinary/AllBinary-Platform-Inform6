@@ -1,0 +1,242 @@
+! jpackage org.allbinary.logic.communication.java.vm.stats
+! jclass JvmStatisticsData extends Object
+Global JvmStatisticsData__sinit = 0;
+Global JvmStatisticsData__sv_JVM_STATISTICS = 0;
+! jfn JvmStatisticsData__sget_JVM_STATISTICS 0
+[ JvmStatisticsData__sget_JVM_STATISTICS;
+    JvmStatisticsData__clinit();
+    return JvmStatisticsData__sv_JVM_STATISTICS;
+    return 0;
+];
+! jfn JvmStatisticsData__sset_JVM_STATISTICS 1
+[ JvmStatisticsData__sset_JVM_STATISTICS v;
+    JvmStatisticsData__clinit();
+    JvmStatisticsData__sv_JVM_STATISTICS = v;
+    return v;
+    return 0;
+];
+Global JvmStatisticsData__sv_NAME = 0;
+! jfn JvmStatisticsData__sget_NAME 0
+[ JvmStatisticsData__sget_NAME;
+    JvmStatisticsData__clinit();
+    return JvmStatisticsData__sv_NAME;
+    return 0;
+];
+! jfn JvmStatisticsData__sset_NAME 1
+[ JvmStatisticsData__sset_NAME v;
+    JvmStatisticsData__clinit();
+    JvmStatisticsData__sv_NAME = v;
+    return v;
+    return 0;
+];
+Global JvmStatisticsData__sv_TOTAL_MEMORY_BYTES = 0;
+! jfn JvmStatisticsData__sget_TOTAL_MEMORY_BYTES 0
+[ JvmStatisticsData__sget_TOTAL_MEMORY_BYTES;
+    JvmStatisticsData__clinit();
+    return JvmStatisticsData__sv_TOTAL_MEMORY_BYTES;
+    return 0;
+];
+! jfn JvmStatisticsData__sset_TOTAL_MEMORY_BYTES 1
+[ JvmStatisticsData__sset_TOTAL_MEMORY_BYTES v;
+    JvmStatisticsData__clinit();
+    JvmStatisticsData__sv_TOTAL_MEMORY_BYTES = v;
+    return v;
+    return 0;
+];
+Global JvmStatisticsData__sv_TOTAL_MEMORY_KILOBYTES = 0;
+! jfn JvmStatisticsData__sget_TOTAL_MEMORY_KILOBYTES 0
+[ JvmStatisticsData__sget_TOTAL_MEMORY_KILOBYTES;
+    JvmStatisticsData__clinit();
+    return JvmStatisticsData__sv_TOTAL_MEMORY_KILOBYTES;
+    return 0;
+];
+! jfn JvmStatisticsData__sset_TOTAL_MEMORY_KILOBYTES 1
+[ JvmStatisticsData__sset_TOTAL_MEMORY_KILOBYTES v;
+    JvmStatisticsData__clinit();
+    JvmStatisticsData__sv_TOTAL_MEMORY_KILOBYTES = v;
+    return v;
+    return 0;
+];
+Global JvmStatisticsData__sv_TOTAL_MEMORY_MEGABYTES = 0;
+! jfn JvmStatisticsData__sget_TOTAL_MEMORY_MEGABYTES 0
+[ JvmStatisticsData__sget_TOTAL_MEMORY_MEGABYTES;
+    JvmStatisticsData__clinit();
+    return JvmStatisticsData__sv_TOTAL_MEMORY_MEGABYTES;
+    return 0;
+];
+! jfn JvmStatisticsData__sset_TOTAL_MEMORY_MEGABYTES 1
+[ JvmStatisticsData__sset_TOTAL_MEMORY_MEGABYTES v;
+    JvmStatisticsData__clinit();
+    JvmStatisticsData__sv_TOTAL_MEMORY_MEGABYTES = v;
+    return v;
+    return 0;
+];
+Global JvmStatisticsData__sv_FREE_MEMORY_BYTES = 0;
+! jfn JvmStatisticsData__sget_FREE_MEMORY_BYTES 0
+[ JvmStatisticsData__sget_FREE_MEMORY_BYTES;
+    JvmStatisticsData__clinit();
+    return JvmStatisticsData__sv_FREE_MEMORY_BYTES;
+    return 0;
+];
+! jfn JvmStatisticsData__sset_FREE_MEMORY_BYTES 1
+[ JvmStatisticsData__sset_FREE_MEMORY_BYTES v;
+    JvmStatisticsData__clinit();
+    JvmStatisticsData__sv_FREE_MEMORY_BYTES = v;
+    return v;
+    return 0;
+];
+Global JvmStatisticsData__sv_FREE_MEMORY_KILOBYTES = 0;
+! jfn JvmStatisticsData__sget_FREE_MEMORY_KILOBYTES 0
+[ JvmStatisticsData__sget_FREE_MEMORY_KILOBYTES;
+    JvmStatisticsData__clinit();
+    return JvmStatisticsData__sv_FREE_MEMORY_KILOBYTES;
+    return 0;
+];
+! jfn JvmStatisticsData__sset_FREE_MEMORY_KILOBYTES 1
+[ JvmStatisticsData__sset_FREE_MEMORY_KILOBYTES v;
+    JvmStatisticsData__clinit();
+    JvmStatisticsData__sv_FREE_MEMORY_KILOBYTES = v;
+    return v;
+    return 0;
+];
+Global JvmStatisticsData__sv_FREE_MEMORY_MEGABYTES = 0;
+! jfn JvmStatisticsData__sget_FREE_MEMORY_MEGABYTES 0
+[ JvmStatisticsData__sget_FREE_MEMORY_MEGABYTES;
+    JvmStatisticsData__clinit();
+    return JvmStatisticsData__sv_FREE_MEMORY_MEGABYTES;
+    return 0;
+];
+! jfn JvmStatisticsData__sset_FREE_MEMORY_MEGABYTES 1
+[ JvmStatisticsData__sset_FREE_MEMORY_MEGABYTES v;
+    JvmStatisticsData__clinit();
+    JvmStatisticsData__sv_FREE_MEMORY_MEGABYTES = v;
+    return v;
+    return 0;
+];
+Global JvmStatisticsData__sv_MAX_MEMORY_BYTES = 0;
+! jfn JvmStatisticsData__sget_MAX_MEMORY_BYTES 0
+[ JvmStatisticsData__sget_MAX_MEMORY_BYTES;
+    JvmStatisticsData__clinit();
+    return JvmStatisticsData__sv_MAX_MEMORY_BYTES;
+    return 0;
+];
+! jfn JvmStatisticsData__sset_MAX_MEMORY_BYTES 1
+[ JvmStatisticsData__sset_MAX_MEMORY_BYTES v;
+    JvmStatisticsData__clinit();
+    JvmStatisticsData__sv_MAX_MEMORY_BYTES = v;
+    return v;
+    return 0;
+];
+Global JvmStatisticsData__sv_MAX_MEMORY_KILOBYTES = 0;
+! jfn JvmStatisticsData__sget_MAX_MEMORY_KILOBYTES 0
+[ JvmStatisticsData__sget_MAX_MEMORY_KILOBYTES;
+    JvmStatisticsData__clinit();
+    return JvmStatisticsData__sv_MAX_MEMORY_KILOBYTES;
+    return 0;
+];
+! jfn JvmStatisticsData__sset_MAX_MEMORY_KILOBYTES 1
+[ JvmStatisticsData__sset_MAX_MEMORY_KILOBYTES v;
+    JvmStatisticsData__clinit();
+    JvmStatisticsData__sv_MAX_MEMORY_KILOBYTES = v;
+    return v;
+    return 0;
+];
+Global JvmStatisticsData__sv_MAX_MEMORY_MEGABYTES = 0;
+! jfn JvmStatisticsData__sget_MAX_MEMORY_MEGABYTES 0
+[ JvmStatisticsData__sget_MAX_MEMORY_MEGABYTES;
+    JvmStatisticsData__clinit();
+    return JvmStatisticsData__sv_MAX_MEMORY_MEGABYTES;
+    return 0;
+];
+! jfn JvmStatisticsData__sset_MAX_MEMORY_MEGABYTES 1
+[ JvmStatisticsData__sset_MAX_MEMORY_MEGABYTES v;
+    JvmStatisticsData__clinit();
+    JvmStatisticsData__sv_MAX_MEMORY_MEGABYTES = v;
+    return v;
+    return 0;
+];
+Global JvmStatisticsData__sv_NUMBER_OF_THREADS = 0;
+! jfn JvmStatisticsData__sget_NUMBER_OF_THREADS 0
+[ JvmStatisticsData__sget_NUMBER_OF_THREADS;
+    JvmStatisticsData__clinit();
+    return JvmStatisticsData__sv_NUMBER_OF_THREADS;
+    return 0;
+];
+! jfn JvmStatisticsData__sset_NUMBER_OF_THREADS 1
+[ JvmStatisticsData__sset_NUMBER_OF_THREADS v;
+    JvmStatisticsData__clinit();
+    JvmStatisticsData__sv_NUMBER_OF_THREADS = v;
+    return v;
+    return 0;
+];
+! jfn JvmStatisticsData__clinit 0
+[ JvmStatisticsData__clinit;
+    if ((JvmStatisticsData__sinit ~= 0)) {
+        return 0;
+    }
+    JvmStatisticsData__sinit = 1;
+    Object__clinit();
+    JvmStatisticsData__sv_JVM_STATISTICS = jr_str(jr_lit(jls_23e2e829a711725a));
+    JvmStatisticsData__sv_NAME = jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str(jr_lit(jls_ad32e604e17467fc)));
+    JvmStatisticsData__sv_TOTAL_MEMORY_BYTES = jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str(jr_lit(jls_762d3b06df85d11e)));
+    JvmStatisticsData__sv_TOTAL_MEMORY_KILOBYTES = jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str(jr_lit(jls_b409b3d41ede8a48)));
+    JvmStatisticsData__sv_TOTAL_MEMORY_MEGABYTES = jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str(jr_lit(jls_54db8566bae9c2c3)));
+    JvmStatisticsData__sv_FREE_MEMORY_BYTES = jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str(jr_lit(jls_37d44bc6938859e4)));
+    JvmStatisticsData__sv_FREE_MEMORY_KILOBYTES = jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str(jr_lit(jls_004be76ac0550fe2)));
+    JvmStatisticsData__sv_FREE_MEMORY_MEGABYTES = jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str(jr_lit(jls_26635e30aac99f23)));
+    JvmStatisticsData__sv_MAX_MEMORY_BYTES = jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str(jr_lit(jls_31dd1414b846cd98)));
+    JvmStatisticsData__sv_MAX_MEMORY_KILOBYTES = jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str(jr_lit(jls_9d3da9295caa6443)));
+    JvmStatisticsData__sv_MAX_MEMORY_MEGABYTES = jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str(jr_lit(jls_816e8c55a0778879)));
+    JvmStatisticsData__sv_NUMBER_OF_THREADS = jr_concat(JvmStatisticsData__sget_JVM_STATISTICS(), jr_str(jr_lit(jls_65d565c53226558f)));
+    return 0;
+    return 0;
+];
+! jfn JvmStatisticsData__initFields 1
+[ JvmStatisticsData__initFields this;
+    return 0;
+    return 0;
+];
+! jfn JvmStatisticsData__init_0 1
+[ JvmStatisticsData__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    JvmStatisticsData__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn JvmStatisticsData__new_0 0
+[ JvmStatisticsData__new_0 this;
+    JvmStatisticsData__clinit();
+    this = jnew(jcid_JvmStatisticsData, jsize_JvmStatisticsData);
+    JvmStatisticsData__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jstr jls_004be76ac0550fe2 70 82 69 69 95 77 69 77 79 82 89 95 75 73 76 79 66 89 84 69 83
+! jstr jls_23e2e829a711725a 74 86 77 95 83 84 65 84 73 83 84 73 67 83 95
+! jstr jls_26635e30aac99f23 70 82 69 69 95 77 69 77 79 82 89 95 77 69 71 65 66 89 84 69 83
+! jstr jls_31dd1414b846cd98 77 65 88 95 77 69 77 79 82 89 95 66 89 84 69 83
+! jstr jls_37d44bc6938859e4 70 82 69 69 95 77 69 77 79 82 89 95 66 89 84 69 83
+! jstr jls_54db8566bae9c2c3 84 79 84 65 76 95 77 69 77 79 82 89 95 77 69 71 65 66 89 84 69 83
+! jstr jls_65d565c53226558f 78 85 77 66 69 82 95 79 70 95 84 72 82 69 65 68 83
+! jstr jls_762d3b06df85d11e 84 79 84 65 76 95 77 69 77 79 82 89 95 66 89 84 69 83
+! jstr jls_816e8c55a0778879 77 65 88 95 77 69 77 79 82 89 95 77 69 71 65 66 89 84 69 83
+! jstr jls_9d3da9295caa6443 77 65 88 95 77 69 77 79 82 89 95 75 73 76 79 66 89 84 69 83
+! jstr jls_ad32e604e17467fc 78 65 77 69
+! jstr jls_b409b3d41ede8a48 84 79 84 65 76 95 77 69 77 79 82 89 95 75 73 76 79 66 89 84 69 83
+! jcall JvmStatisticsData__clinit 0
+! jcall JvmStatisticsData__initFields 1
+! jcall JvmStatisticsData__init_0 1
+! jcall JvmStatisticsData__sget_JVM_STATISTICS 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+! jcall jr_concat 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

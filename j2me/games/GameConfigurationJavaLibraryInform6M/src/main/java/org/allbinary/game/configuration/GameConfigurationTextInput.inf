@@ -1,0 +1,188 @@
+! jpackage org.allbinary.game.configuration
+! jclass GameConfigurationTextInput extends Object
+! jfield GameConfigurationTextInput label text
+Global GameConfigurationTextInput__sinit = 0;
+Global GameConfigurationTextInput__sv_hashtable = 0;
+! jfn GameConfigurationTextInput__sget_hashtable 0
+[ GameConfigurationTextInput__sget_hashtable;
+    GameConfigurationTextInput__clinit();
+    return GameConfigurationTextInput__sv_hashtable;
+    return 0;
+];
+! jfn GameConfigurationTextInput__sset_hashtable 1
+[ GameConfigurationTextInput__sset_hashtable v;
+    GameConfigurationTextInput__clinit();
+    GameConfigurationTextInput__sv_hashtable = v;
+    return v;
+    return 0;
+];
+Global GameConfigurationTextInput__sv_SIMULATOR_IP = 0;
+! jfn GameConfigurationTextInput__sget_SIMULATOR_IP 0
+[ GameConfigurationTextInput__sget_SIMULATOR_IP;
+    GameConfigurationTextInput__clinit();
+    return GameConfigurationTextInput__sv_SIMULATOR_IP;
+    return 0;
+];
+! jfn GameConfigurationTextInput__sset_SIMULATOR_IP 1
+[ GameConfigurationTextInput__sset_SIMULATOR_IP v;
+    GameConfigurationTextInput__clinit();
+    GameConfigurationTextInput__sv_SIMULATOR_IP = v;
+    return v;
+    return 0;
+];
+Global GameConfigurationTextInput__sv_SIMULATOR_PORT = 0;
+! jfn GameConfigurationTextInput__sget_SIMULATOR_PORT 0
+[ GameConfigurationTextInput__sget_SIMULATOR_PORT;
+    GameConfigurationTextInput__clinit();
+    return GameConfigurationTextInput__sv_SIMULATOR_PORT;
+    return 0;
+];
+! jfn GameConfigurationTextInput__sset_SIMULATOR_PORT 1
+[ GameConfigurationTextInput__sset_SIMULATOR_PORT v;
+    GameConfigurationTextInput__clinit();
+    GameConfigurationTextInput__sv_SIMULATOR_PORT = v;
+    return v;
+    return 0;
+];
+! jfn GameConfigurationTextInput__clinit 0
+[ GameConfigurationTextInput__clinit;
+    if ((GameConfigurationTextInput__sinit ~= 0)) {
+        return 0;
+    }
+    GameConfigurationTextInput__sinit = 1;
+    Object__clinit();
+    GameConfigurationTextInput__sv_hashtable = jm_createHashtable_0(StdUtil__s_getInstance_0());
+    GameConfigurationTextInput__sv_SIMULATOR_IP = GameConfigurationTextInput__new_2(jr_str(jr_lit(jls_e8407fc3ad26c6de)), jr_str(jr_lit(jls_cc9d4028d80b7d9c)));
+    GameConfigurationTextInput__sv_SIMULATOR_PORT = GameConfigurationTextInput__new_2(jr_str(jr_lit(jls_10a4a4cc5d9513a4)), jr_str(jr_lit(jls_bcff3f632fd16ff0)));
+    return 0;
+    return 0;
+];
+! jfn GameConfigurationTextInput__initFields 1
+[ GameConfigurationTextInput__initFields this;
+    GameConfigurationTextInput__uset_label(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GameConfigurationTextInput__uset_text(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GameConfigurationTextInput__init_2 3
+[ GameConfigurationTextInput__init_2 this p_label p_text l_label l_text;
+    l_label = p_label;
+    l_text = p_text;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GameConfigurationTextInput__initFields(this);
+    jm_setText_1__hS(this, l_text);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setLabel_1__hS(this, l_label);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hOO(GameConfigurationTextInput__sget_hashtable(), jm_getLabel_0(this), this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GameConfigurationTextInput__new_2 2
+[ GameConfigurationTextInput__new_2 p_label p_text this;
+    GameConfigurationTextInput__clinit();
+    this = jnew(jcid_GameConfigurationTextInput, jsize_GameConfigurationTextInput);
+    GameConfigurationTextInput__init_2(this, p_label, p_text);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn GameConfigurationTextInput__s_update_1__pO 1
+[ GameConfigurationTextInput__s_update_1__pO p_textField l_textField l_anyType l_gameConfigurationTextInput;
+    GameConfigurationTextInput__clinit();
+    l_textField = p_textField;
+    l_anyType = jm_getLabel_0(l_textField);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_gameConfigurationTextInput = jm_get_1__hO(GameConfigurationTextInput__sget_hashtable(), l_anyType);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setText_1__hS(l_gameConfigurationTextInput, jm_getString_0(l_textField));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GameConfigurationTextInput__m_setText_1__pS 2
+[ GameConfigurationTextInput__m_setText_1__pS this p_text l_text;
+    l_text = p_text;
+    GameConfigurationTextInput__uset_text(this, l_text);
+    return 0;
+    return 0;
+];
+! jfn GameConfigurationTextInput__m_getText_0 1
+[ GameConfigurationTextInput__m_getText_0 this;
+    return GameConfigurationTextInput__uget_text(this);
+    return 0;
+    return 0;
+];
+! jfn GameConfigurationTextInput__m_setLabel_1__pS 2
+[ GameConfigurationTextInput__m_setLabel_1__pS this p_label l_label;
+    l_label = p_label;
+    GameConfigurationTextInput__uset_label(this, l_label);
+    return 0;
+    return 0;
+];
+! jfn GameConfigurationTextInput__m_getLabel_0 1
+[ GameConfigurationTextInput__m_getLabel_0 this;
+    return GameConfigurationTextInput__uget_label(this);
+    return 0;
+    return 0;
+];
+! jfn GameConfigurationTextInput__s_getHashtable_0 0
+[ GameConfigurationTextInput__s_getHashtable_0;
+    GameConfigurationTextInput__clinit();
+    return GameConfigurationTextInput__sget_hashtable();
+    return 0;
+    return 0;
+];
+! jstr jls_10a4a4cc5d9513a4 80 111 114 116 58 32
+! jstr jls_bcff3f632fd16ff0 56 48 49 48
+! jstr jls_cc9d4028d80b7d9c 49 57 50 46 49 54 56 46 49 46 51
+! jstr jls_e8407fc3ad26c6de 73 80 58 32
+! jcall GameConfigurationTextInput__clinit 0
+! jcall GameConfigurationTextInput__initFields 1
+! jcall GameConfigurationTextInput__init_2 3
+! jcall GameConfigurationTextInput__new_2 2
+! jcall GameConfigurationTextInput__sget_hashtable 0
+! jcall GameConfigurationTextInput__uget_label 1
+! jcall GameConfigurationTextInput__uget_text 1
+! jcall GameConfigurationTextInput__uset_label 2
+! jcall GameConfigurationTextInput__uset_text 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StdUtil__s_getInstance_0 0
+! jcall StringUtil__s_getInstance_0 0
+! jcall jgetf_EMPTY_STRING 1
+! jcall jm_createHashtable_0 1
+! jcall jm_getLabel_0 1
+! jcall jm_getString_0 1
+! jcall jm_get_1__hO 2
+! jcall jm_put_2__hOO 3
+! jcall jm_setLabel_1__hS 2
+! jcall jm_setText_1__hS 2
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

@@ -1,0 +1,228 @@
+! jpackage org.allbinary.game.score.remote
+! jclass XmlRpcRemoteHighScoresClient extends XmlRpcAbeClient
+! jfield XmlRpcRemoteHighScoresClient logUtil page
+Global XmlRpcRemoteHighScoresClient__sinit = 0;
+! jfn XmlRpcRemoteHighScoresClient__clinit 0
+[ XmlRpcRemoteHighScoresClient__clinit;
+    if ((XmlRpcRemoteHighScoresClient__sinit ~= 0)) {
+        return 0;
+    }
+    XmlRpcRemoteHighScoresClient__sinit = 1;
+    XmlRpcAbeClient__clinit();
+    return 0;
+    return 0;
+];
+! jfn XmlRpcRemoteHighScoresClient__initFields 1
+[ XmlRpcRemoteHighScoresClient__initFields this;
+    XmlRpcRemoteHighScoresClient__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn XmlRpcRemoteHighScoresClient__init_3 4
+[ XmlRpcRemoteHighScoresClient__init_3 this p_clientInfo p_page p_remoteMethod l_clientInfo l_page l_remoteMethod;
+    l_clientInfo = p_clientInfo;
+    l_page = p_page;
+    l_remoteMethod = p_remoteMethod;
+    XmlRpcAbeClient__init_2(this, l_clientInfo, l_remoteMethod);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    XmlRpcRemoteHighScoresClient__initFields(this);
+    XmlRpcRemoteHighScoresClient__uset_page(this, l_page);
+    jm_setServer_1__hI(this, 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn XmlRpcRemoteHighScoresClient__new_3 3
+[ XmlRpcRemoteHighScoresClient__new_3 p_clientInfo p_page p_remoteMethod this;
+    XmlRpcRemoteHighScoresClient__clinit();
+    this = jnew(jcid_XmlRpcRemoteHighScoresClient, jsize_XmlRpcRemoteHighScoresClient);
+    XmlRpcRemoteHighScoresClient__init_3(this, p_clientInfo, p_page, p_remoteMethod);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn XmlRpcRemoteHighScoresClient__m_get_2__pOO 3
+[ XmlRpcRemoteHighScoresClient__m_get_2__pOO this p_anyType p_cryptInterface l_anyType l_cryptInterface l_param l_serverUrl l_index l_stringBuffer l_xmlRpcClient l_hashtable l_result l_e;
+    l_anyType = p_anyType;
+    l_cryptInterface = p_cryptInterface;
+    while (1) {
+        l_param = BasicArrayListD__new_0();
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_serverUrl = jm_getLicenseServer_1__hI(XmlRpcRemoteHighScoresClient__u_getClientInfo_0(this), jm_getServer_0(this));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_index = String__m_lastIndexOfChar_1(l_serverUrl, 47);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_serverUrl = jr_concat(jm_substring_2__hII(l_serverUrl, 0, (l_index + 1)), XmlRpcRemoteHighScoresClient__uget_page(this));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_stringBuffer = StringMaker__new_0();
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_append_1__hU(l_stringBuffer, XmlRpcRemoteHighScoresClient__uget_TRYING(this));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_appendint_1__hI(l_stringBuffer, jm_getServer_0(this));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_append_1__hU(l_stringBuffer, XmlRpcRemoteHighScoresClient__uget_SEP(this));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_append_1__hS(l_stringBuffer, l_serverUrl);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_putF_3__hSOS(XmlRpcRemoteHighScoresClient__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_GET(XmlRpcRemoteHighScoresClient__uget_commonStrings(this)));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_xmlRpcClient = XmlRpcClient__new_1(l_serverUrl);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_setClient_1__hO(this, l_xmlRpcClient);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_setBasicAuthentication_2__hSS(l_xmlRpcClient, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_hashtable = l_anyType;
+        jm_putF_3__hSOS(XmlRpcRemoteHighScoresClient__uget_logUtil(this), jr_concat(jr_strOf(XmlRpcRemoteHighScoresClient__uget_CLIENT_INFO(this)), jm_toString_0(l_hashtable)), this, jgetf_GET(XmlRpcRemoteHighScoresClient__uget_commonStrings(this)));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_add_1__hO(l_param, l_hashtable);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_result = jm_executeWithCrypt_3__hUOO(l_xmlRpcClient, jm_getRemoteMethod_0(this), l_param, l_cryptInterface);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_putF_3__hSOS(XmlRpcRemoteHighScoresClient__uget_logUtil(this), jr_concat(jr_strOf(XmlRpcRemoteHighScoresClient__uget_RESULT(this)), jm_toString_0(l_result)), this, jgetf_GET(XmlRpcRemoteHighScoresClient__uget_commonStrings(this)));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        XmlRpcRemoteHighScoresClient__uset_isOnline(this, 1);
+        return l_result;
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_IOException)))) {
+        l_e = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(XmlRpcRemoteHighScoresClient__uget_logUtil(this), jr_concat(jr_strOf(XmlRpcRemoteHighScoresClient__uget_TRYING_OTHER_SERVERS(this)), jm_getStackTrace_1__hU(ExceptionUtil__s_getInstance_0(), l_e)), this, jgetf_GET(XmlRpcRemoteHighScoresClient__uget_commonStrings(this)), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        if ((~~ jm_startsWith_1__hU(jm_getMessage_0(l_e), XmlRpcRemoteHighScoresClient__uget_HOST_NOT_RESOLVED(this)))) {
+            return jm_tryAnother_1__hO(this, l_anyType);
+        }
+        else {
+            jthrow(Exception__new_1(XmlRpcRemoteHighScoresClient__uget_HOST_NOT_RESOLVED_MSG(this)));
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+    }
+    else if (((jexc ~= 0) && (jr_catch(jcid_XmlRpcException)))) {
+        l_e = jexc;
+        jexc = 0;
+        jm_put_4__hUOSU(XmlRpcRemoteHighScoresClient__uget_logUtil(this), XmlRpcRemoteHighScoresClient__uget_SERVER_REPORTED_ERROR(this), this, jgetf_GET(XmlRpcRemoteHighScoresClient__uget_commonStrings(this)), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        return jm_tryAnother_1__hO(this, l_anyType);
+    }
+    else if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        jm_put_4__hUOSU(XmlRpcRemoteHighScoresClient__uget_logUtil(this), XmlRpcRemoteHighScoresClient__uget_UNKNOWN_ERROR(this), this, jgetf_GET(XmlRpcRemoteHighScoresClient__uget_commonStrings(this)), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        return jm_tryAnother_1__hO(this, l_anyType);
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall BasicArrayListD__new_0 0
+! jcall ExceptionUtil__s_getInstance_0 0
+! jcall Exception__new_1 1
+! jcall LogUtil__s_getInstance_0 0
+! jcall StringMaker__new_0 0
+! jcall StringUtil__s_getInstance_0 0
+! jcall String__m_lastIndexOfChar_1 2
+! jcall XmlRpcAbeClient__clinit 0
+! jcall XmlRpcAbeClient__init_2 3
+! jcall XmlRpcClient__new_1 1
+! jcall XmlRpcRemoteHighScoresClient__clinit 0
+! jcall XmlRpcRemoteHighScoresClient__initFields 1
+! jcall XmlRpcRemoteHighScoresClient__init_3 4
+! jcall XmlRpcRemoteHighScoresClient__u_getClientInfo_0 1
+! jcall XmlRpcRemoteHighScoresClient__uget_CLIENT_INFO 1
+! jcall XmlRpcRemoteHighScoresClient__uget_HOST_NOT_RESOLVED 1
+! jcall XmlRpcRemoteHighScoresClient__uget_HOST_NOT_RESOLVED_MSG 1
+! jcall XmlRpcRemoteHighScoresClient__uget_RESULT 1
+! jcall XmlRpcRemoteHighScoresClient__uget_SEP 1
+! jcall XmlRpcRemoteHighScoresClient__uget_SERVER_REPORTED_ERROR 1
+! jcall XmlRpcRemoteHighScoresClient__uget_TRYING 1
+! jcall XmlRpcRemoteHighScoresClient__uget_TRYING_OTHER_SERVERS 1
+! jcall XmlRpcRemoteHighScoresClient__uget_UNKNOWN_ERROR 1
+! jcall XmlRpcRemoteHighScoresClient__uget_commonStrings 1
+! jcall XmlRpcRemoteHighScoresClient__uget_logUtil 1
+! jcall XmlRpcRemoteHighScoresClient__uget_page 1
+! jcall XmlRpcRemoteHighScoresClient__uset_isOnline 2
+! jcall XmlRpcRemoteHighScoresClient__uset_logUtil 2
+! jcall XmlRpcRemoteHighScoresClient__uset_page 2
+! jcall jgetf_EMPTY_STRING 1
+! jcall jgetf_GET 1
+! jcall jm_add_1__hO 2
+! jcall jm_append_1__hS 2
+! jcall jm_append_1__hU 2
+! jcall jm_appendint_1__hI 2
+! jcall jm_executeWithCrypt_3__hUOO 4
+! jcall jm_getLicenseServer_1__hI 2
+! jcall jm_getMessage_0 1
+! jcall jm_getRemoteMethod_0 1
+! jcall jm_getServer_0 1
+! jcall jm_getStackTrace_1__hU 2
+! jcall jm_putF_3__hSOS 4
+! jcall jm_put_4__hSOSU 5
+! jcall jm_put_4__hUOSU 5
+! jcall jm_setBasicAuthentication_2__hSS 3
+! jcall jm_setClient_1__hO 2
+! jcall jm_setServer_1__hI 2
+! jcall jm_startsWith_1__hU 2
+! jcall jm_substring_2__hII 3
+! jcall jm_toString_0 1
+! jcall jm_tryAnother_1__hO 2
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_concat 2
+! jcall jr_strOf 1
+! jcall jthrow 1
+

@@ -1,0 +1,408 @@
+! jpackage org.allbinary.business.user.commerce.inventory.item
+! jclass BasicItemValidation extends Validation
+! jfield BasicItemValidation logUtil MAXWEIGHT MAXPRICE itemInterface
+Global BasicItemValidation__sinit = 0;
+! jfn BasicItemValidation__clinit 0
+[ BasicItemValidation__clinit;
+    if ((BasicItemValidation__sinit ~= 0)) {
+        return 0;
+    }
+    BasicItemValidation__sinit = 1;
+    Validation__clinit();
+    return 0;
+    return 0;
+];
+! jfn BasicItemValidation__initFields 1
+[ BasicItemValidation__initFields this;
+    BasicItemValidation__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicItemValidation__uset_MAXWEIGHT(this, 14);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicItemValidation__uset_MAXPRICE(this, 14);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BasicItemValidation__init_1 2
+[ BasicItemValidation__init_1 this p_itemInterface l_itemInterface;
+    l_itemInterface = p_itemInterface;
+    Validation__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicItemValidation__initFields(this);
+    BasicItemValidation__uset_itemInterface(this, l_itemInterface);
+    return 0;
+    return 0;
+];
+! jfn BasicItemValidation__new_1 1
+[ BasicItemValidation__new_1 p_itemInterface this;
+    BasicItemValidation__clinit();
+    this = jnew(jcid_BasicItemValidation, jsize_BasicItemValidation);
+    BasicItemValidation__init_1(this, p_itemInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn BasicItemValidation__m_isValid_0 1
+[ BasicItemValidation__m_isValid_0 this l_stringValidationUtil l_e;
+    while (1) {
+        if ((((jm_getId_0(BasicItemValidation__uget_itemInterface(this)) == 0) || (jm_length_0(jm_getId_0(BasicItemValidation__uget_itemInterface(this))) < 1)) || (jm_length_0(jm_getId_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM()))) {
+            return 0;
+        }
+        l_stringValidationUtil = StringValidationUtil__s_getInstance_0();
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if (((jm_getId_0(BasicItemValidation__uget_itemInterface(this)) ~= 0) && (~~ jm_isNumber_1__hS(l_stringValidationUtil, jm_getId_0(BasicItemValidation__uget_itemInterface(this)))))) {
+            return 0;
+        }
+        if ((((jm_getNumber_0(BasicItemValidation__uget_itemInterface(this)) == 0) || (jm_length_0(jm_getNumber_0(BasicItemValidation__uget_itemInterface(this))) < 1)) || (jm_length_0(jm_getNumber_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM()))) {
+            return 0;
+        }
+        if (((jm_getNumber_0(BasicItemValidation__uget_itemInterface(this)) ~= 0) && (~~ jm_isNumber_1__hS(l_stringValidationUtil, jm_getNumber_0(BasicItemValidation__uget_itemInterface(this)))))) {
+            return 0;
+        }
+        if ((((jm_getInBaskets_0(BasicItemValidation__uget_itemInterface(this)) == 0) || (jm_length_0(jm_getInBaskets_0(BasicItemValidation__uget_itemInterface(this))) < 1)) || (jm_length_0(jm_getInBaskets_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM()))) {
+            return 0;
+        }
+        if (((jm_getInBaskets_0(BasicItemValidation__uget_itemInterface(this)) ~= 0) && (~~ jm_isNumber_1__hS(l_stringValidationUtil, jm_getInBaskets_0(BasicItemValidation__uget_itemInterface(this)))))) {
+            return 0;
+        }
+        if ((((jm_getWeight_0(BasicItemValidation__uget_itemInterface(this)) == 0) || (jm_length_0(jm_getWeight_0(BasicItemValidation__uget_itemInterface(this))) < 1)) || (jm_length_0(jm_getWeight_0(BasicItemValidation__uget_itemInterface(this))) > BasicItemValidation__uget_MAXWEIGHT(this)))) {
+            return 0;
+        }
+        if (((jm_getWeight_0(BasicItemValidation__uget_itemInterface(this)) ~= 0) && (~~ jm_isNumber_1__hS(l_stringValidationUtil, jm_getWeight_0(BasicItemValidation__uget_itemInterface(this)))))) {
+            return 0;
+        }
+        if ((((jm_getEnabled_0(BasicItemValidation__uget_itemInterface(this)) == 0) || (jm_length_0(jm_getEnabled_0(BasicItemValidation__uget_itemInterface(this))) < 1)) || (jm_length_0(jm_getEnabled_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING()))) {
+            return 0;
+        }
+        if ((((jm_getNewOrUsed_0(BasicItemValidation__uget_itemInterface(this)) == 0) || (jm_length_0(jm_getNewOrUsed_0(BasicItemValidation__uget_itemInterface(this))) < 1)) || (jm_length_0(jm_getNewOrUsed_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING()))) {
+            return 0;
+        }
+        if ((((jm_getSummary_0(BasicItemValidation__uget_itemInterface(this)) == 0) || (jm_length_0(jm_getSummary_0(BasicItemValidation__uget_itemInterface(this))) < 1)) || (jm_length_0(jm_getSummary_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING()))) {
+            return 0;
+        }
+        if ((((jm_getDescription_0(BasicItemValidation__uget_itemInterface(this)) == 0) || (jm_length_0(jm_getDescription_0(BasicItemValidation__uget_itemInterface(this))) < 1)) || (jm_length_0(jm_getDescription_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXBLOB()))) {
+            return 0;
+        }
+        if ((((jm_getKeywords_0(BasicItemValidation__uget_itemInterface(this)) == 0) || (jm_length_0(jm_getKeywords_0(BasicItemValidation__uget_itemInterface(this))) < 1)) || (jm_length_0(jm_getKeywords_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING()))) {
+            return 0;
+        }
+        if ((((jm_getCategory_0(BasicItemValidation__uget_itemInterface(this)) == 0) || (jm_length_0(jm_getCategory_0(BasicItemValidation__uget_itemInterface(this))) < 1)) || (jm_length_0(jm_getCategory_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING()))) {
+            return 0;
+        }
+        if ((((jm_getType_0(BasicItemValidation__uget_itemInterface(this)) == 0) || (jm_length_0(jm_getType_0(BasicItemValidation__uget_itemInterface(this))) < 1)) || (jm_length_0(jm_getType_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING()))) {
+            return 0;
+        }
+        if (((jm_getPrice_0(BasicItemValidation__uget_itemInterface(this)) == 0) || (~~ jm_isValid_0(jm_getPrice_0(BasicItemValidation__uget_itemInterface(this)))))) {
+            return 0;
+        }
+        if ((((jm_getCustoms_0(BasicItemValidation__uget_itemInterface(this)) == 0) || (jm_length_0(jm_getCustoms_0(BasicItemValidation__uget_itemInterface(this))) < 1)) || (jm_length_0(jm_getCustoms_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM()))) {
+            return 0;
+        }
+        if ((((jm_getDownloads_0(BasicItemValidation__uget_itemInterface(this)) == 0) || (jm_length_0(jm_getDownloads_0(BasicItemValidation__uget_itemInterface(this))) < 1)) || (jm_length_0(jm_getDownloads_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM()))) {
+            return 0;
+        }
+        if ((((jm_getGroups_0(BasicItemValidation__uget_itemInterface(this)) == 0) || (jm_length_0(jm_getGroups_0(BasicItemValidation__uget_itemInterface(this))) < 1)) || (jm_length_0(jm_getGroups_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM()))) {
+            return 0;
+        }
+        if ((((jm_getOptions_0(BasicItemValidation__uget_itemInterface(this)) == 0) || (jm_length_0(jm_getOptions_0(BasicItemValidation__uget_itemInterface(this))) < 1)) || (jm_length_0(jm_getOptions_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM()))) {
+            return 0;
+        }
+        if ((((jm_getPermissions_0(BasicItemValidation__uget_itemInterface(this)) == 0) || (jm_length_0(jm_getPermissions_0(BasicItemValidation__uget_itemInterface(this))) < 1)) || (jm_length_0(jm_getPermissions_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM()))) {
+            return 0;
+        }
+        if ((((jm_getSpecials_0(BasicItemValidation__uget_itemInterface(this)) == 0) || (jm_length_0(jm_getSpecials_0(BasicItemValidation__uget_itemInterface(this))) < 1)) || (jm_length_0(jm_getSpecials_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM()))) {
+            return 0;
+        }
+        return 1;
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(BasicItemValidation__uget_logUtil(this), jr_str(jr_lit(jls_cf4fe4ac1f89af91)), this, jgetf_IS_VALID(BasicItemValidation__uget_commonStrings(this)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return 0;
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BasicItemValidation__m_validationInfo_0 1
+[ BasicItemValidation__m_validationInfo_0 this l_stringBuffer l_stringValidationUtil l_e;
+    while (1) {
+        l_stringBuffer = StringMaker__new_0();
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if ((((jm_getId_0(BasicItemValidation__uget_itemInterface(this)) == 0) || (jm_length_0(jm_getId_0(BasicItemValidation__uget_itemInterface(this))) < 1)) || (jm_length_0(jm_getId_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM()))) {
+            jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_5267c5e7d210cbb6)), jr_strOfLong(AbSqlData__sget_MAXNUM())), jr_str(jr_lit(jls_f1d72af5de66c08e))));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        l_stringValidationUtil = StringValidationUtil__s_getInstance_0();
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if (((jm_getId_0(BasicItemValidation__uget_itemInterface(this)) ~= 0) && (~~ jm_isNumber_1__hS(l_stringValidationUtil, jm_getId_0(BasicItemValidation__uget_itemInterface(this)))))) {
+            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_902d46dffacbb3ac)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        if ((((jm_getNumber_0(BasicItemValidation__uget_itemInterface(this)) == 0) || (jm_length_0(jm_getNumber_0(BasicItemValidation__uget_itemInterface(this))) < 1)) || (jm_length_0(jm_getNumber_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM()))) {
+            jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_9f97bee6374d31ff)), jr_strOfLong(AbSqlData__sget_MAXNUM())), jr_str(jr_lit(jls_f1d72af5de66c08e))));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        if (((jm_getNumber_0(BasicItemValidation__uget_itemInterface(this)) ~= 0) && (~~ jm_isNumber_1__hS(l_stringValidationUtil, jm_getNumber_0(BasicItemValidation__uget_itemInterface(this)))))) {
+            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_5b201dcb22fcb211)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        if ((((jm_getInBaskets_0(BasicItemValidation__uget_itemInterface(this)) == 0) || (jm_length_0(jm_getInBaskets_0(BasicItemValidation__uget_itemInterface(this))) < 1)) || (jm_length_0(jm_getInBaskets_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM()))) {
+            jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_b48d2cf5e8a86c60)), jr_strOfLong(AbSqlData__sget_MAXNUM())), jr_str(jr_lit(jls_f1d72af5de66c08e))));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        if (((jm_getInBaskets_0(BasicItemValidation__uget_itemInterface(this)) ~= 0) && (~~ jm_isNumber_1__hS(l_stringValidationUtil, jm_getInBaskets_0(BasicItemValidation__uget_itemInterface(this)))))) {
+            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_21d50aac800ea649)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        if ((((jm_getWeight_0(BasicItemValidation__uget_itemInterface(this)) == 0) || (jm_length_0(jm_getWeight_0(BasicItemValidation__uget_itemInterface(this))) < 1)) || (jm_length_0(jm_getWeight_0(BasicItemValidation__uget_itemInterface(this))) > BasicItemValidation__uget_MAXWEIGHT(this)))) {
+            jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_fcb67b5bbc6c6284)), jr_strOfLong(BasicItemValidation__uget_MAXWEIGHT(this))), jr_str(jr_lit(jls_f1d72af5de66c08e))));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        if (((jm_getWeight_0(BasicItemValidation__uget_itemInterface(this)) ~= 0) && (~~ jm_isNumber_1__hS(l_stringValidationUtil, jm_getWeight_0(BasicItemValidation__uget_itemInterface(this)))))) {
+            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_c9853c3c6343f2a7)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        if ((((jm_getEnabled_0(BasicItemValidation__uget_itemInterface(this)) == 0) || (jm_length_0(jm_getEnabled_0(BasicItemValidation__uget_itemInterface(this))) < 1)) || (jm_length_0(jm_getEnabled_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING()))) {
+            jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_99e9a814ac880d4d)), jr_strOfLong(AbSqlData__sget_MAXSTRING())), jr_str(jr_lit(jls_31ba3e87fd90fc08))));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        if ((((jm_getNewOrUsed_0(BasicItemValidation__uget_itemInterface(this)) == 0) || (jm_length_0(jm_getNewOrUsed_0(BasicItemValidation__uget_itemInterface(this))) < 1)) || (jm_length_0(jm_getNewOrUsed_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING()))) {
+            jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_4105b5b58911f06d)), jr_strOfLong(AbSqlData__sget_MAXSTRING())), jr_str(jr_lit(jls_31ba3e87fd90fc08))));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        if ((((jm_getSummary_0(BasicItemValidation__uget_itemInterface(this)) == 0) || (jm_length_0(jm_getSummary_0(BasicItemValidation__uget_itemInterface(this))) < 1)) || (jm_length_0(jm_getSummary_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING()))) {
+            jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_011841b2d35407c8)), jr_strOfLong(AbSqlData__sget_MAXSTRING())), jr_str(jr_lit(jls_31ba3e87fd90fc08))));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        if ((((jm_getDescription_0(BasicItemValidation__uget_itemInterface(this)) == 0) || (jm_length_0(jm_getDescription_0(BasicItemValidation__uget_itemInterface(this))) < 1)) || (jm_length_0(jm_getDescription_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXBLOB()))) {
+            jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_32cf9669310b3ddd)), jr_strOfLong(AbSqlData__sget_MAXBLOB())), jr_str(jr_lit(jls_31ba3e87fd90fc08))));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        if ((((jm_getKeywords_0(BasicItemValidation__uget_itemInterface(this)) == 0) || (jm_length_0(jm_getKeywords_0(BasicItemValidation__uget_itemInterface(this))) < 1)) || (jm_length_0(jm_getKeywords_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING()))) {
+            jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_1275e0463c8d870f)), jr_strOfLong(AbSqlData__sget_MAXSTRING())), jr_str(jr_lit(jls_31ba3e87fd90fc08))));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        if ((((jm_getCategory_0(BasicItemValidation__uget_itemInterface(this)) == 0) || (jm_length_0(jm_getCategory_0(BasicItemValidation__uget_itemInterface(this))) < 1)) || (jm_length_0(jm_getCategory_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING()))) {
+            jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_090d8bd22ce077f4)), jr_strOfLong(AbSqlData__sget_MAXSTRING())), jr_str(jr_lit(jls_31ba3e87fd90fc08))));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        if ((((jm_getType_0(BasicItemValidation__uget_itemInterface(this)) == 0) || (jm_length_0(jm_getType_0(BasicItemValidation__uget_itemInterface(this))) < 1)) || (jm_length_0(jm_getType_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXSTRING()))) {
+            jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_aca5ecb135fca683)), jr_strOfLong(AbSqlData__sget_MAXSTRING())), jr_str(jr_lit(jls_31ba3e87fd90fc08))));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        if (((jm_getPrice_0(BasicItemValidation__uget_itemInterface(this)) == 0) || (~~ jm_isValid_0(jm_getPrice_0(BasicItemValidation__uget_itemInterface(this)))))) {
+            jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_64c133ec73790f48)), jr_strOfLong(BasicItemValidation__uget_MAXPRICE(this))), jr_str(jr_lit(jls_76fdc3ea2534e762))));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        if ((((jm_getCustoms_0(BasicItemValidation__uget_itemInterface(this)) == 0) || (jm_length_0(jm_getCustoms_0(BasicItemValidation__uget_itemInterface(this))) < 1)) || (jm_length_0(jm_getCustoms_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM()))) {
+            jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_be466bae9b3afb20)), jr_strOfLong(AbSqlData__sget_MAXNUM())), jr_str(jr_lit(jls_f1d72af5de66c08e))));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        if ((((jm_getDownloads_0(BasicItemValidation__uget_itemInterface(this)) == 0) || (jm_length_0(jm_getDownloads_0(BasicItemValidation__uget_itemInterface(this))) < 1)) || (jm_length_0(jm_getDownloads_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM()))) {
+            jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_70721be5ff9433e9)), jr_strOfLong(AbSqlData__sget_MAXNUM())), jr_str(jr_lit(jls_f1d72af5de66c08e))));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        if ((((jm_getGroups_0(BasicItemValidation__uget_itemInterface(this)) == 0) || (jm_length_0(jm_getGroups_0(BasicItemValidation__uget_itemInterface(this))) < 1)) || (jm_length_0(jm_getGroups_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM()))) {
+            jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_8d541d878f83039b)), jr_strOfLong(AbSqlData__sget_MAXNUM())), jr_str(jr_lit(jls_f1d72af5de66c08e))));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        if ((((jm_getOptions_0(BasicItemValidation__uget_itemInterface(this)) == 0) || (jm_length_0(jm_getOptions_0(BasicItemValidation__uget_itemInterface(this))) < 1)) || (jm_length_0(jm_getOptions_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM()))) {
+            jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_0d6a4b0bce776163)), jr_strOfLong(AbSqlData__sget_MAXNUM())), jr_str(jr_lit(jls_f1d72af5de66c08e))));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        if ((((jm_getPermissions_0(BasicItemValidation__uget_itemInterface(this)) == 0) || (jm_length_0(jm_getPermissions_0(BasicItemValidation__uget_itemInterface(this))) < 1)) || (jm_length_0(jm_getPermissions_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM()))) {
+            jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_b405edeaeacb983d)), jr_strOfLong(AbSqlData__sget_MAXNUM())), jr_str(jr_lit(jls_f1d72af5de66c08e))));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        if ((((jm_getSpecials_0(BasicItemValidation__uget_itemInterface(this)) == 0) || (jm_length_0(jm_getSpecials_0(BasicItemValidation__uget_itemInterface(this))) < 1)) || (jm_length_0(jm_getSpecials_0(BasicItemValidation__uget_itemInterface(this))) > AbSqlData__sget_MAXNUM()))) {
+            jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_str(jr_lit(jls_65f274c55f1617cd)), jr_strOfLong(AbSqlData__sget_MAXNUM())), jr_str(jr_lit(jls_f1d72af5de66c08e))));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        return jm_toString_0(l_stringBuffer);
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(BasicItemValidation__uget_logUtil(this), jr_str(jr_lit(jls_9ecf65e27f9ebd5e)), this, jr_str(jr_lit(jls_214e90bdefb51a26)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return jr_str(jr_lit(jls_ecb5124b1671ae89));
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BasicItemValidation__m_toValidationInfoDoc_0 1
+[ BasicItemValidation__m_toValidationInfoDoc_0 this;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn BasicItemValidation__m_toValidationInfoNode_1__pO 2
+[ BasicItemValidation__m_toValidationInfoNode_1__pO this p_document l_document;
+    l_document = p_document;
+    return 0;
+    return 0;
+    return 0;
+];
+! jstr jls_011841b2d35407c8 83 117 109 109 97 114 121 32 118 97 108 117 101 32 105 115 32 105 110 118 97 108 105 100 46 32 77 117 115 116 32 98 101 32 60 32
+! jstr jls_090d8bd22ce077f4 67 97 116 101 103 111 114 121 32 118 97 108 117 101 32 105 115 32 105 110 118 97 108 105 100 46 32 77 117 115 116 32 98 101 32 60 32
+! jstr jls_0d6a4b0bce776163 79 112 116 105 111 110 32 105 116 101 109 32 118 97 108 117 101 32 105 115 32 105 110 118 97 108 105 100 46 32 77 117 115 116 32 98 101 32 110 117 109 98 101 114 32 60 32
+! jstr jls_1275e0463c8d870f 75 101 121 119 111 114 100 115 32 118 97 108 117 101 32 105 115 32 105 110 118 97 108 105 100 46 32 77 117 115 116 32 98 101 32 60 32
+! jstr jls_214e90bdefb51a26 118 97 108 105 100 97 116 105 111 110 73 110 102 111 40 41
+! jstr jls_21d50aac800ea649 73 110 32 66 97 115 107 101 116 115 32 118 97 108 117 101 32 105 115 32 110 111 116 32 97 32 118 97 108 105 100 32 110 117 109 98 101 114 46 60 98 114 32 47 62
+! jstr jls_31ba3e87fd90fc08 32 97 110 100 32 62 32 48 32 99 104 97 114 97 99 116 101 114 115 32 108 111 110 103 46 60 98 114 32 47 62
+! jstr jls_32cf9669310b3ddd 68 101 115 99 114 105 112 116 105 111 110 32 118 97 108 117 101 32 105 115 32 105 110 118 97 108 105 100 46 32 77 117 115 116 32 98 101 32 60 32
+! jstr jls_4105b5b58911f06d 78 101 119 32 79 114 32 85 115 101 100 32 118 97 108 117 101 32 105 115 32 105 110 118 97 108 105 100 46 32 77 117 115 116 32 98 101 32 60 32
+! jstr jls_5267c5e7d210cbb6 73 100 32 105 115 32 105 110 118 97 108 105 100 46 32 77 117 115 116 32 98 101 32 110 117 109 98 101 114 32 60 32
+! jstr jls_5b201dcb22fcb211 78 117 109 98 101 114 32 111 102 32 105 116 101 109 115 32 118 97 108 117 101 32 105 115 32 110 111 116 32 97 32 118 97 108 105 100 32 110 117 109 98 101 114 46 60 98 114 32 47 62
+! jstr jls_64c133ec73790f48 80 114 105 99 101 32 118 97 108 117 101 32 105 115 32 105 110 118 97 108 105 100 46 32 77 117 115 116 32 98 101 32 60 32
+! jstr jls_65f274c55f1617cd 83 112 101 99 105 97 108 32 105 116 101 109 32 118 97 108 117 101 32 105 115 32 105 110 118 97 108 105 100 46 32 77 117 115 116 32 98 101 32 110 117 109 98 101 114 32 60 32
+! jstr jls_70721be5ff9433e9 68 111 119 110 108 111 97 100 97 98 108 101 32 105 116 101 109 32 118 97 108 117 101 32 105 115 32 105 110 118 97 108 105 100 46 32 77 117 115 116 32 98 101 32 110 117 109 98 101 114 32 60 32
+! jstr jls_76fdc3ea2534e762 32 97 110 100 32 62 32 48 32 105 110 32 108 101 110 103 116 104 46 60 98 114 32 47 62
+! jstr jls_8d541d878f83039b 71 114 111 117 112 32 105 116 101 109 32 118 97 108 117 101 32 105 115 32 105 110 118 97 108 105 100 46 32 77 117 115 116 32 98 101 32 110 117 109 98 101 114 32 60 32
+! jstr jls_902d46dffacbb3ac 73 100 32 105 115 32 105 110 118 97 108 105 100 46 32 77 117 115 116 32 98 101 32 62 32 48 46 60 98 114 32 47 62
+! jstr jls_99e9a814ac880d4d 70 111 114 32 83 97 108 101 32 118 97 108 117 101 32 105 115 32 105 110 118 97 108 105 100 46 32 77 117 115 116 32 98 101 32 60 32
+! jstr jls_9ecf65e27f9ebd5e 70 97 105 108 101 100 32 116 111 32 103 101 110 101 114 97 116 101 32 118 97 108 105 100 97 116 105 111 110 32 101 114 114 111 114 32 105 110 102 111
+! jstr jls_9f97bee6374d31ff 78 117 109 98 101 114 32 111 102 32 105 116 101 109 115 32 105 115 32 105 110 118 97 108 105 100 46 32 77 117 115 116 32 98 101 32 110 117 109 98 101 114 32 60 32
+! jstr jls_aca5ecb135fca683 84 121 112 101 32 118 97 108 117 101 32 105 115 32 105 110 118 97 108 105 100 46 32 77 117 115 116 32 98 101 32 60 32
+! jstr jls_b405edeaeacb983d 80 101 114 109 105 115 115 105 111 110 32 105 116 101 109 32 118 97 108 117 101 32 105 115 32 105 110 118 97 108 105 100 46 32 77 117 115 116 32 98 101 32 110 117 109 98 101 114 32 60 32
+! jstr jls_b48d2cf5e8a86c60 78 117 109 98 101 114 32 105 110 32 98 97 115 107 101 116 115 32 105 115 32 105 110 118 97 108 105 100 46 32 77 117 115 116 32 98 101 32 60 32
+! jstr jls_be466bae9b3afb20 67 117 115 116 111 109 32 105 116 101 109 115 32 118 97 108 117 101 32 105 115 32 105 110 118 97 108 105 100 46 32 77 117 115 116 32 98 101 32 110 117 109 98 101 114 32 60 32
+! jstr jls_c9853c3c6343f2a7 87 101 105 103 104 116 32 118 97 108 117 101 32 105 115 32 110 111 116 32 97 32 118 97 108 105 100 32 110 117 109 98 101 114 46 60 98 114 32 47 62
+! jstr jls_cf4fe4ac1f89af91 70 97 105 108 101 100 32 116 111 32 118 97 108 105 100 97 116 101 32 102 111 114 109
+! jstr jls_ecb5124b1671ae89 69 114 114 111 114 32 86 97 108 105 100 97 116 105 110 103 32 70 111 114 109
+! jstr jls_f1d72af5de66c08e 32 97 110 100 32 62 32 48 32 100 105 103 105 116 115 46 60 98 114 32 47 62
+! jstr jls_fcb67b5bbc6c6284 87 101 105 103 104 116 32 118 97 108 117 101 32 105 115 32 105 110 118 97 108 105 100 46 32 77 117 115 116 32 98 101 32 60 32
+! jcall AbSqlData__sget_MAXBLOB 0
+! jcall AbSqlData__sget_MAXNUM 0
+! jcall AbSqlData__sget_MAXSTRING 0
+! jcall BasicItemValidation__clinit 0
+! jcall BasicItemValidation__initFields 1
+! jcall BasicItemValidation__init_1 2
+! jcall BasicItemValidation__uget_MAXPRICE 1
+! jcall BasicItemValidation__uget_MAXWEIGHT 1
+! jcall BasicItemValidation__uget_commonStrings 1
+! jcall BasicItemValidation__uget_itemInterface 1
+! jcall BasicItemValidation__uget_logUtil 1
+! jcall BasicItemValidation__uset_MAXPRICE 2
+! jcall BasicItemValidation__uset_MAXWEIGHT 2
+! jcall BasicItemValidation__uset_itemInterface 2
+! jcall BasicItemValidation__uset_logUtil 2
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall StringMaker__new_0 0
+! jcall StringValidationUtil__s_getInstance_0 0
+! jcall Validation__clinit 0
+! jcall Validation__init_0 1
+! jcall jgetf_IS_VALID 1
+! jcall jgetf_SQLTAGSERROR 1
+! jcall jm_append_1__hS 2
+! jcall jm_contains_1__hU 2
+! jcall jm_getCategory_0 1
+! jcall jm_getCustoms_0 1
+! jcall jm_getDescription_0 1
+! jcall jm_getDownloads_0 1
+! jcall jm_getEnabled_0 1
+! jcall jm_getGroups_0 1
+! jcall jm_getId_0 1
+! jcall jm_getInBaskets_0 1
+! jcall jm_getKeywords_0 1
+! jcall jm_getNewOrUsed_0 1
+! jcall jm_getNumber_0 1
+! jcall jm_getOptions_0 1
+! jcall jm_getPermissions_0 1
+! jcall jm_getPrice_0 1
+! jcall jm_getSpecials_0 1
+! jcall jm_getSummary_0 1
+! jcall jm_getType_0 1
+! jcall jm_getWeight_0 1
+! jcall jm_isNumber_1__hS 2
+! jcall jm_isValid_0 1
+! jcall jm_length_0 1
+! jcall jm_put_4__hSOSU 5
+! jcall jm_toString_0 1
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_concat 2
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jr_strOfLong 1
+

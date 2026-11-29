@@ -1,0 +1,53 @@
+! jpackage org.allbinary.graphics.j2me.workarea.tools
+! jclass LinesGraphicItemFactory extends Object implements GraphicsItemInterfaceFactoryInterface
+Global LinesGraphicItemFactory__sinit = 0;
+! jfn LinesGraphicItemFactory__clinit 0
+[ LinesGraphicItemFactory__clinit;
+    if ((LinesGraphicItemFactory__sinit ~= 0)) {
+        return 0;
+    }
+    LinesGraphicItemFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn LinesGraphicItemFactory__initFields 1
+[ LinesGraphicItemFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn LinesGraphicItemFactory__init_0 1
+[ LinesGraphicItemFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return LinesGraphicItemFactory__initFields(this);
+    return 0;
+];
+! jfn LinesGraphicItemFactory__new_0 0
+[ LinesGraphicItemFactory__new_0 this;
+    LinesGraphicItemFactory__clinit();
+    this = jnew(jcid_LinesGraphicItemFactory, jsize_LinesGraphicItemFactory);
+    LinesGraphicItemFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn LinesGraphicItemFactory__m_getInstance_1__pO 2
+[ LinesGraphicItemFactory__m_getInstance_1__pO this p_canvasJPanel l_canvasJPanel;
+    l_canvasJPanel = p_canvasJPanel;
+    return LinesGraphicItem__new_0();
+    return 0;
+    return 0;
+];
+! jcall LinesGraphicItemFactory__clinit 0
+! jcall LinesGraphicItemFactory__initFields 1
+! jcall LinesGraphicItemFactory__init_0 1
+! jcall LinesGraphicItem__new_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

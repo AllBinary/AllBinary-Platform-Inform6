@@ -1,0 +1,71 @@
+! jpackage org.allbinary.business.context.modules.storefront.statistics.advertisements
+! jclass StoreFrontAdvertisementsStatistics extends Object implements StoreFrontAdvertisementsStatisticsInterface
+Global StoreFrontAdvertisementsStatistics__sinit = 0;
+! jfn StoreFrontAdvertisementsStatistics__clinit 0
+[ StoreFrontAdvertisementsStatistics__clinit;
+    if ((StoreFrontAdvertisementsStatistics__sinit ~= 0)) {
+        return 0;
+    }
+    StoreFrontAdvertisementsStatistics__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn StoreFrontAdvertisementsStatistics__initFields 1
+[ StoreFrontAdvertisementsStatistics__initFields this;
+    return 0;
+    return 0;
+];
+! jfn StoreFrontAdvertisementsStatistics__init_1 2
+[ StoreFrontAdvertisementsStatistics__init_1 this p_storeFrontInterface l_storeFrontInterface;
+    l_storeFrontInterface = p_storeFrontInterface;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    StoreFrontAdvertisementsStatistics__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn StoreFrontAdvertisementsStatistics__new_1 1
+[ StoreFrontAdvertisementsStatistics__new_1 p_storeFrontInterface this;
+    StoreFrontAdvertisementsStatistics__clinit();
+    this = jnew(jcid_StoreFrontAdvertisementsStatistics, jsize_StoreFrontAdvertisementsStatistics);
+    StoreFrontAdvertisementsStatistics__init_1(this, p_storeFrontInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn StoreFrontAdvertisementsStatistics__m_toHashMap_0 1
+[ StoreFrontAdvertisementsStatistics__m_toHashMap_0 this l_hashMap;
+    l_hashMap = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_hashMap;
+    return 0;
+    return 0;
+];
+! jfn StoreFrontAdvertisementsStatistics__m_toVector_0 1
+[ StoreFrontAdvertisementsStatistics__m_toVector_0 this;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn StoreFrontAdvertisementsStatistics__m_getKey_0 1
+[ StoreFrontAdvertisementsStatistics__m_getKey_0 this;
+    return 0;
+    return 0;
+    return 0;
+];
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StdUtil__s_getInstance_0 0
+! jcall StoreFrontAdvertisementsStatistics__clinit 0
+! jcall StoreFrontAdvertisementsStatistics__initFields 1
+! jcall StoreFrontAdvertisementsStatistics__init_1 2
+! jcall jm_createHashMap_0 1
+! jcall jnew 2
+

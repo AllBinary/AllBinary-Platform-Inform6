@@ -1,0 +1,56 @@
+! jpackage org.allbinary.game.collision
+! jclass CollidableBaseBehaviorFactory extends Object implements CollidableBaseBehaviorFactoryInterface
+Global CollidableBaseBehaviorFactory__sinit = 0;
+! jfn CollidableBaseBehaviorFactory__clinit 0
+[ CollidableBaseBehaviorFactory__clinit;
+    if ((CollidableBaseBehaviorFactory__sinit ~= 0)) {
+        return 0;
+    }
+    CollidableBaseBehaviorFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn CollidableBaseBehaviorFactory__initFields 1
+[ CollidableBaseBehaviorFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn CollidableBaseBehaviorFactory__init_0 1
+[ CollidableBaseBehaviorFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return CollidableBaseBehaviorFactory__initFields(this);
+    return 0;
+];
+! jfn CollidableBaseBehaviorFactory__new_0 0
+[ CollidableBaseBehaviorFactory__new_0 this;
+    CollidableBaseBehaviorFactory__clinit();
+    this = jnew(jcid_CollidableBaseBehaviorFactory, jsize_CollidableBaseBehaviorFactory);
+    CollidableBaseBehaviorFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn CollidableBaseBehaviorFactory__m_createBehavior_0 1
+[ CollidableBaseBehaviorFactory__m_createBehavior_0 this;
+    jthrow(RuntimeException__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall CollidableBaseBehaviorFactory__clinit 0
+! jcall CollidableBaseBehaviorFactory__initFields 1
+! jcall CollidableBaseBehaviorFactory__init_0 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall RuntimeException__new_0 0
+! jcall jnew 2
+! jcall jthrow 1
+

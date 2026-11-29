@@ -1,0 +1,204 @@
+! jpackage org.allbinary.game.combat.damage
+! jclass AnimationDamageFloaters extends DamageFloaters
+! jfield AnimationDamageFloaters logUtil layerInterface animationInterfaceArray circularIndexUtil dx dy
+Global AnimationDamageFloaters__sinit = 0;
+! jfn AnimationDamageFloaters__clinit 0
+[ AnimationDamageFloaters__clinit;
+    if ((AnimationDamageFloaters__sinit ~= 0)) {
+        return 0;
+    }
+    AnimationDamageFloaters__sinit = 1;
+    DamageFloaters__clinit();
+    return 0;
+    return 0;
+];
+! jfn AnimationDamageFloaters__initFields 1
+[ AnimationDamageFloaters__initFields this;
+    AnimationDamageFloaters__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AnimationDamageFloaters__init_4 5
+[ AnimationDamageFloaters__init_4 this p_layerInterface p_animationInterfaceArray p_dx p_dy l_layerInterface l_animationInterfaceArray l_dx l_dy l_index jfirst_N71420;
+    l_layerInterface = p_layerInterface;
+    l_animationInterfaceArray = p_animationInterfaceArray;
+    l_dx = p_dx;
+    l_dy = p_dy;
+    DamageFloaters__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AnimationDamageFloaters__initFields(this);
+    AnimationDamageFloaters__uset_animationInterfaceArray(this, l_animationInterfaceArray);
+    l_index = (jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(this)) - 1);
+    jfirst_N71420 = 1;
+    while (1) {
+        if ((~~ jfirst_N71420)) {
+            l_index = (l_index - 1);
+        }
+        jfirst_N71420 = 0;
+        if ((~~ (l_index >= 0))) {
+            break;
+        }
+        jm_setFrame_1__hI(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_index), (jm_getSize_0(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_index)) - 1));
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AnimationDamageFloaters__uset_layerInterface(this, l_layerInterface);
+    AnimationDamageFloaters__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(this))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AnimationDamageFloaters__uset_dx(this, l_dx);
+    AnimationDamageFloaters__uset_dy(this, l_dy);
+    return 0;
+    return 0;
+];
+! jfn AnimationDamageFloaters__new_4 4
+[ AnimationDamageFloaters__new_4 p_layerInterface p_animationInterfaceArray p_dx p_dy this;
+    AnimationDamageFloaters__clinit();
+    this = jnew(jcid_AnimationDamageFloaters, jsize_AnimationDamageFloaters);
+    AnimationDamageFloaters__init_4(this, p_layerInterface, p_animationInterfaceArray, p_dx, p_dy);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AnimationDamageFloaters__m_add_1__pI 2
+[ AnimationDamageFloaters__m_add_1__pI this p_damage l_damage l_i;
+    l_damage = p_damage;
+    l_i = jm_getIndex_0(AnimationDamageFloaters__uget_circularIndexUtil(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setFrame_1__hI(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_i), 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_next_0(AnimationDamageFloaters__uget_circularIndexUtil(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AnimationDamageFloaters__m_paint_1__pO 2
+[ AnimationDamageFloaters__m_paint_1__pO this p_graphics l_graphics l_viewPosition l_x l_y l_index jfirst_N72148 l_animationInterface l_delta l_e l_commonStrings l_canvasStrings;
+    l_graphics = p_graphics;
+    while (1) {
+        l_viewPosition = jm_getViewPosition_0(AnimationDamageFloaters__uget_layerInterface(this));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_x = jm_getX_0(l_viewPosition);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_y = jm_getY_0(l_viewPosition);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_index = 0;
+        jfirst_N72148 = 1;
+        while (1) {
+            if ((~~ jfirst_N72148)) {
+                l_index = (l_index + 1);
+            }
+            jfirst_N72148 = 0;
+            if ((~~ (l_index < jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(this))))) {
+                break;
+            }
+            l_animationInterface = jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_index);
+            if ((jexc ~= 0)) {
+                break;
+            }
+            if ((jm_getFrame_0(l_animationInterface) < (jm_getAnimationSize_0(l_animationInterface) - 1))) {
+                l_delta = (jm_getFrame_0(l_animationInterface) * 20);
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                jm_paintXY_3__hOII(l_animationInterface, l_graphics, (l_x + AnimationDamageFloaters__uget_dx(this)), ((l_y - l_delta) + AnimationDamageFloaters__uget_dy(this)));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                jm_nextFrame_0(l_animationInterface);
+                if ((jexc ~= 0)) {
+                    break;
+                }
+            }
+        }
+        if ((jexc ~= 0)) {
+            break;
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        l_commonStrings = CommonStrings__s_getInstance_0();
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        l_canvasStrings = CanvasStrings__s_getInstance_0();
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_put_4__hSOSU(AnimationDamageFloaters__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_PAINT(l_canvasStrings), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall AnimationDamageFloaters__clinit 0
+! jcall AnimationDamageFloaters__initFields 1
+! jcall AnimationDamageFloaters__init_4 5
+! jcall AnimationDamageFloaters__uget_animationInterfaceArray 1
+! jcall AnimationDamageFloaters__uget_circularIndexUtil 1
+! jcall AnimationDamageFloaters__uget_dx 1
+! jcall AnimationDamageFloaters__uget_dy 1
+! jcall AnimationDamageFloaters__uget_layerInterface 1
+! jcall AnimationDamageFloaters__uget_logUtil 1
+! jcall AnimationDamageFloaters__uset_animationInterfaceArray 2
+! jcall AnimationDamageFloaters__uset_circularIndexUtil 2
+! jcall AnimationDamageFloaters__uset_dx 2
+! jcall AnimationDamageFloaters__uset_dy 2
+! jcall AnimationDamageFloaters__uset_layerInterface 2
+! jcall AnimationDamageFloaters__uset_logUtil 2
+! jcall CanvasStrings__s_getInstance_0 0
+! jcall CircularIndexUtil__s_createInstance_1__hI 1
+! jcall CommonStrings__s_getInstance_0 0
+! jcall DamageFloaters__clinit 0
+! jcall DamageFloaters__init_0 1
+! jcall LogUtil__s_getInstance_0 0
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_PAINT 1
+! jcall jm_getAnimationSize_0 1
+! jcall jm_getFrame_0 1
+! jcall jm_getIndex_0 1
+! jcall jm_getSize_0 1
+! jcall jm_getViewPosition_0 1
+! jcall jm_getX_0 1
+! jcall jm_getY_0 1
+! jcall jm_nextFrame_0 1
+! jcall jm_next_0 1
+! jcall jm_paintXY_3__hOII 4
+! jcall jm_put_4__hSOSU 5
+! jcall jm_setFrame_1__hI 2
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_alen 1
+! jcall jr_catch 1
+

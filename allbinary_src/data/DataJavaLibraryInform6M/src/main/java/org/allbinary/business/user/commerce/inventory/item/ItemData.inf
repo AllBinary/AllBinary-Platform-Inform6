@@ -1,0 +1,63 @@
+! jpackage org.allbinary.business.user.commerce.inventory.item
+! jclass ItemData extends Object
+Global ItemData__sinit = 0;
+Global ItemData__sv_ITEM = 0;
+! jfn ItemData__sget_ITEM 0
+[ ItemData__sget_ITEM;
+    ItemData__clinit();
+    return ItemData__sv_ITEM;
+    return 0;
+];
+! jfn ItemData__sset_ITEM 1
+[ ItemData__sset_ITEM v;
+    ItemData__clinit();
+    ItemData__sv_ITEM = v;
+    return v;
+    return 0;
+];
+! jfn ItemData__clinit 0
+[ ItemData__clinit;
+    if ((ItemData__sinit ~= 0)) {
+        return 0;
+    }
+    ItemData__sinit = 1;
+    Object__clinit();
+    ItemData__sv_ITEM = jr_str(jr_lit(jls_2b911c015ed17a42));
+    return 0;
+    return 0;
+];
+! jfn ItemData__initFields 1
+[ ItemData__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ItemData__init_0 1
+[ ItemData__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return ItemData__initFields(this);
+    return 0;
+];
+! jfn ItemData__new_0 0
+[ ItemData__new_0 this;
+    ItemData__clinit();
+    this = jnew(jcid_ItemData, jsize_ItemData);
+    ItemData__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jstr jls_2b911c015ed17a42 73 84 69 77
+! jcall ItemData__clinit 0
+! jcall ItemData__initFields 1
+! jcall ItemData__init_0 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

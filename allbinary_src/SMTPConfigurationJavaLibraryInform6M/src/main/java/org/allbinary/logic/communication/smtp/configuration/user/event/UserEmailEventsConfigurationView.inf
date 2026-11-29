@@ -1,0 +1,232 @@
+! jpackage org.allbinary.logic.communication.smtp.configuration.user.event
+! jclass UserEmailEventsConfigurationView extends Object implements DomNodeInterface
+! jfield UserEmailEventsConfigurationView logUtil commonStrings userEmailEventsConfigurationInterface
+Global UserEmailEventsConfigurationView__sinit = 0;
+! jfn UserEmailEventsConfigurationView__clinit 0
+[ UserEmailEventsConfigurationView__clinit;
+    if ((UserEmailEventsConfigurationView__sinit ~= 0)) {
+        return 0;
+    }
+    UserEmailEventsConfigurationView__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn UserEmailEventsConfigurationView__initFields 1
+[ UserEmailEventsConfigurationView__initFields this;
+    UserEmailEventsConfigurationView__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UserEmailEventsConfigurationView__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn UserEmailEventsConfigurationView__init_1 2
+[ UserEmailEventsConfigurationView__init_1 this p_node l_node l_childNodeList l_emailEventConfigurationNodeVector l_size l_index jfirst_N69887 l_userEmailConfigurationNode l_userEmailEventConfigurationView;
+    l_node = p_node;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UserEmailEventsConfigurationView__initFields(this);
+    UserEmailEventsConfigurationView__uset_userEmailEventsConfigurationInterface(this, UserEmailEventsConfiguration__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_childNodeList = jm_getChildNodes_0(l_node);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_emailEventConfigurationNodeVector = DomSearchHelper__s_getAllNodesNoThrow_2__hSO(UserEmailEventConfigurationData__sget_NAME(), l_childNodeList);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_size = jm_size_0(l_emailEventConfigurationNodeVector);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_index = 0;
+    jfirst_N69887 = 1;
+    while (1) {
+        if ((~~ jfirst_N69887)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N69887 = 0;
+        if ((~~ (l_index < l_size))) {
+            break;
+        }
+        l_userEmailConfigurationNode = jm_get_1__hI(l_emailEventConfigurationNodeVector, l_index);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_userEmailEventConfigurationView = UserEmailEventConfigurationView__new_1(l_userEmailConfigurationNode);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_addUserEmailEventConfiguration_1__hU(UserEmailEventsConfigurationView__uget_userEmailEventsConfigurationInterface(this), jm_getUserEmailEventConfigurationInterface_0(l_userEmailEventConfigurationView));
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn UserEmailEventsConfigurationView__new_1 1
+[ UserEmailEventsConfigurationView__new_1 p_node this;
+    UserEmailEventsConfigurationView__clinit();
+    this = jnew(jcid_UserEmailEventsConfigurationView, jsize_UserEmailEventsConfigurationView);
+    UserEmailEventsConfigurationView__init_1(this, p_node);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn UserEmailEventsConfigurationView__init_b_1 2
+[ UserEmailEventsConfigurationView__init_b_1 this p_userEmailEventsConfigurationInterface l_userEmailEventsConfigurationInterface;
+    l_userEmailEventsConfigurationInterface = p_userEmailEventsConfigurationInterface;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UserEmailEventsConfigurationView__initFields(this);
+    UserEmailEventsConfigurationView__uset_userEmailEventsConfigurationInterface(this, l_userEmailEventsConfigurationInterface);
+    return 0;
+    return 0;
+];
+! jfn UserEmailEventsConfigurationView__new_b_1 1
+[ UserEmailEventsConfigurationView__new_b_1 p_userEmailEventsConfigurationInterface this;
+    UserEmailEventsConfigurationView__clinit();
+    this = jnew(jcid_UserEmailEventsConfigurationView, jsize_UserEmailEventsConfigurationView);
+    UserEmailEventsConfigurationView__init_b_1(this, p_userEmailEventsConfigurationInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn UserEmailEventsConfigurationView__m_getUserEmailEventsConfigurationInterface_0 1
+[ UserEmailEventsConfigurationView__m_getUserEmailEventsConfigurationInterface_0 this;
+    return UserEmailEventsConfigurationView__uget_userEmailEventsConfigurationInterface(this);
+    return 0;
+    return 0;
+];
+! jfn UserEmailEventsConfigurationView__m_toXmlNode_1__pO 2
+[ UserEmailEventsConfigurationView__m_toXmlNode_1__pO this p_document l_document l_userEmailConfigurationMapping l_node l_emailEventHashMap l_set l_eventNameArray l_size l_index jfirst_N70731 l_eventName l_userEmailEventsConfigurationInterface l_userEmailEventConfigurationView;
+    l_document = p_document;
+    l_userEmailConfigurationMapping = UserEmailEventsConfigurationMapping__new_1(UserEmailEventsConfigurationView__uget_userEmailEventsConfigurationInterface(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_node = jm_createElement_1__hS(l_document, UserEmailEventsConfigurationData__sget_NAME());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_emailEventHashMap = jm_getEventConfigurationHashMap_0(jm_getUserEmailEventsConfigurationInterface_0(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_set = jm_keySet_0(l_emailEventHashMap);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(UserEmailEventsConfigurationView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_47f2957b87076a87)), jr_strOfLong(jm_size_0(l_set))), this, jgetf_CONSTRUCTOR(UserEmailEventsConfigurationView__uget_commonStrings(this)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    l_eventNameArray = jm_toArray_0(l_set);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_size = jr_alen(l_eventNameArray);
+    l_index = 0;
+    jfirst_N70731 = 1;
+    while (1) {
+        if ((~~ jfirst_N70731)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N70731 = 0;
+        if ((~~ (l_index < l_size))) {
+            break;
+        }
+        l_eventName = jr_aget(l_eventNameArray, l_index);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_userEmailEventsConfigurationInterface = jm_get_1__hS(l_emailEventHashMap, l_eventName);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_userEmailEventConfigurationView = UserEmailEventConfigurationView__new_1(l_userEmailEventsConfigurationInterface);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_userEmailEventConfigurationView, l_document));
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_node;
+    return 0;
+    return 0;
+];
+! jstr jls_47f2957b87076a87 78 117 109 98 101 114 32 79 102 32 69 109 97 105 108 32 69 118 101 110 116 115 32 83 112 101 99 105 102 105 101 100 32 105 110 32 102 105 108 101 58 32
+! jcall CommonStrings__s_getInstance_0 0
+! jcall DomSearchHelper__s_getAllNodesNoThrow_2__hSO 2
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall UserEmailEventConfigurationData__sget_NAME 0
+! jcall UserEmailEventConfigurationView__new_1 1
+! jcall UserEmailEventsConfigurationData__sget_NAME 0
+! jcall UserEmailEventsConfigurationMapping__new_1 1
+! jcall UserEmailEventsConfigurationView__clinit 0
+! jcall UserEmailEventsConfigurationView__initFields 1
+! jcall UserEmailEventsConfigurationView__init_1 2
+! jcall UserEmailEventsConfigurationView__init_b_1 2
+! jcall UserEmailEventsConfigurationView__uget_commonStrings 1
+! jcall UserEmailEventsConfigurationView__uget_logUtil 1
+! jcall UserEmailEventsConfigurationView__uget_userEmailEventsConfigurationInterface 1
+! jcall UserEmailEventsConfigurationView__uset_commonStrings 2
+! jcall UserEmailEventsConfigurationView__uset_logUtil 2
+! jcall UserEmailEventsConfigurationView__uset_userEmailEventsConfigurationInterface 2
+! jcall UserEmailEventsConfiguration__new_0 0
+! jcall jgetf_CONSTRUCTOR 1
+! jcall jgetf_EMAILLOGGING 1
+! jcall jm_addUserEmailEventConfiguration_1__hU 2
+! jcall jm_appendChild_1__hU 2
+! jcall jm_contains_1__hU 2
+! jcall jm_createElement_1__hS 2
+! jcall jm_getChildNodes_0 1
+! jcall jm_getEventConfigurationHashMap_0 1
+! jcall jm_getUserEmailEventConfigurationInterface_0 1
+! jcall jm_getUserEmailEventsConfigurationInterface_0 1
+! jcall jm_get_1__hI 2
+! jcall jm_get_1__hS 2
+! jcall jm_keySet_0 1
+! jcall jm_putF_3__hSOS 4
+! jcall jm_size_0 1
+! jcall jm_toArray_0 1
+! jcall jm_toXmlNode_1__hO 2
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_alen 1
+! jcall jr_concat 2
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jr_strOfLong 1
+

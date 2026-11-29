@@ -1,0 +1,85 @@
+! jpackage org.allbinary.media.graphics.geography.map.racetrack.threed
+! jclass AllBinaryThreedTiledLayerFactory extends Object
+Global AllBinaryThreedTiledLayerFactory__sinit = 0;
+Global AllBinaryThreedTiledLayerFactory__sv_instance = 0;
+! jfn AllBinaryThreedTiledLayerFactory__sget_instance 0
+[ AllBinaryThreedTiledLayerFactory__sget_instance;
+    AllBinaryThreedTiledLayerFactory__clinit();
+    return AllBinaryThreedTiledLayerFactory__sv_instance;
+    return 0;
+];
+! jfn AllBinaryThreedTiledLayerFactory__sset_instance 1
+[ AllBinaryThreedTiledLayerFactory__sset_instance v;
+    AllBinaryThreedTiledLayerFactory__clinit();
+    AllBinaryThreedTiledLayerFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn AllBinaryThreedTiledLayerFactory__clinit 0
+[ AllBinaryThreedTiledLayerFactory__clinit;
+    if ((AllBinaryThreedTiledLayerFactory__sinit ~= 0)) {
+        return 0;
+    }
+    AllBinaryThreedTiledLayerFactory__sinit = 1;
+    Object__clinit();
+    AllBinaryThreedTiledLayerFactory__sv_instance = AllBinaryThreedTiledLayerFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn AllBinaryThreedTiledLayerFactory__initFields 1
+[ AllBinaryThreedTiledLayerFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn AllBinaryThreedTiledLayerFactory__init_0 1
+[ AllBinaryThreedTiledLayerFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return AllBinaryThreedTiledLayerFactory__initFields(this);
+    return 0;
+];
+! jfn AllBinaryThreedTiledLayerFactory__new_0 0
+[ AllBinaryThreedTiledLayerFactory__new_0 this;
+    AllBinaryThreedTiledLayerFactory__clinit();
+    this = jnew(jcid_AllBinaryThreedTiledLayerFactory, jsize_AllBinaryThreedTiledLayerFactory);
+    AllBinaryThreedTiledLayerFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AllBinaryThreedTiledLayerFactory__s_getInstance_0 0
+[ AllBinaryThreedTiledLayerFactory__s_getInstance_0;
+    AllBinaryThreedTiledLayerFactory__clinit();
+    return AllBinaryThreedTiledLayerFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn AllBinaryThreedTiledLayerFactory__m_getInstance_2__pOO 3
+[ AllBinaryThreedTiledLayerFactory__m_getInstance_2__pOO this p_raceTrackInfo p_raceTrackData l_raceTrackInfo l_raceTrackData;
+    l_raceTrackInfo = p_raceTrackInfo;
+    l_raceTrackData = p_raceTrackData;
+    jthrow(Exception__new_1(jr_str(jr_lit(jls_1b14f64204c582d2))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_1b14f64204c582d2 78 111 32 84 104 114 101 101 100
+! jcall AllBinaryThreedTiledLayerFactory__clinit 0
+! jcall AllBinaryThreedTiledLayerFactory__initFields 1
+! jcall AllBinaryThreedTiledLayerFactory__init_0 1
+! jcall AllBinaryThreedTiledLayerFactory__new_0 0
+! jcall AllBinaryThreedTiledLayerFactory__sget_instance 0
+! jcall Exception__new_1 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jthrow 1
+

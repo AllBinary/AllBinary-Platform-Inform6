@@ -1,0 +1,90 @@
+! jpackage org.allbinary.game.combat.damage
+! jclass DamageableBaseBehavior extends Object implements DamageableInterface
+Global DamageableBaseBehavior__sinit = 0;
+Global DamageableBaseBehavior__sv_instance = 0;
+! jfn DamageableBaseBehavior__sget_instance 0
+[ DamageableBaseBehavior__sget_instance;
+    DamageableBaseBehavior__clinit();
+    return DamageableBaseBehavior__sv_instance;
+    return 0;
+];
+! jfn DamageableBaseBehavior__sset_instance 1
+[ DamageableBaseBehavior__sset_instance v;
+    DamageableBaseBehavior__clinit();
+    DamageableBaseBehavior__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn DamageableBaseBehavior__clinit 0
+[ DamageableBaseBehavior__clinit;
+    if ((DamageableBaseBehavior__sinit ~= 0)) {
+        return 0;
+    }
+    DamageableBaseBehavior__sinit = 1;
+    Object__clinit();
+    DamageableBaseBehavior__sv_instance = DamageableBaseBehavior__new_0();
+    return 0;
+    return 0;
+];
+! jfn DamageableBaseBehavior__initFields 1
+[ DamageableBaseBehavior__initFields this;
+    return 0;
+    return 0;
+];
+! jfn DamageableBaseBehavior__init_0 1
+[ DamageableBaseBehavior__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return DamageableBaseBehavior__initFields(this);
+    return 0;
+];
+! jfn DamageableBaseBehavior__new_0 0
+[ DamageableBaseBehavior__new_0 this;
+    DamageableBaseBehavior__clinit();
+    this = jnew(jcid_DamageableBaseBehavior, jsize_DamageableBaseBehavior);
+    DamageableBaseBehavior__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn DamageableBaseBehavior__s_getInstance_0 0
+[ DamageableBaseBehavior__s_getInstance_0;
+    DamageableBaseBehavior__clinit();
+    return DamageableBaseBehavior__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn DamageableBaseBehavior__m_getName_0 1
+[ DamageableBaseBehavior__m_getName_0 this;
+    return jr_classNameOf(this);
+    return 0;
+    return 0;
+];
+! jfn DamageableBaseBehavior__m_damage_2__pII 3
+[ DamageableBaseBehavior__m_damage_2__pII this p_damage p_damageType l_damage l_damageType;
+    l_damage = p_damage;
+    l_damageType = p_damageType;
+    return 0;
+    return 0;
+];
+! jfn DamageableBaseBehavior__m_getDamage_1__pI 2
+[ DamageableBaseBehavior__m_getDamage_1__pI this p_damageType l_damageType;
+    l_damageType = p_damageType;
+    return 6000;
+    return 0;
+    return 0;
+];
+! jcall DamageableBaseBehavior__clinit 0
+! jcall DamageableBaseBehavior__initFields 1
+! jcall DamageableBaseBehavior__init_0 1
+! jcall DamageableBaseBehavior__new_0 0
+! jcall DamageableBaseBehavior__sget_instance 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+! jcall jr_classNameOf 1
+

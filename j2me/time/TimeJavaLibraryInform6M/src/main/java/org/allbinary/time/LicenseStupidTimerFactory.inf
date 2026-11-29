@@ -1,0 +1,69 @@
+! jpackage org.allbinary.time
+! jclass LicenseStupidTimerFactory extends Object
+Global LicenseStupidTimerFactory__sinit = 0;
+Global LicenseStupidTimerFactory__sv_instance = 0;
+! jfn LicenseStupidTimerFactory__sget_instance 0
+[ LicenseStupidTimerFactory__sget_instance;
+    LicenseStupidTimerFactory__clinit();
+    return LicenseStupidTimerFactory__sv_instance;
+    return 0;
+];
+! jfn LicenseStupidTimerFactory__sset_instance 1
+[ LicenseStupidTimerFactory__sset_instance v;
+    LicenseStupidTimerFactory__clinit();
+    LicenseStupidTimerFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn LicenseStupidTimerFactory__clinit 0
+[ LicenseStupidTimerFactory__clinit;
+    if ((LicenseStupidTimerFactory__sinit ~= 0)) {
+        return 0;
+    }
+    LicenseStupidTimerFactory__sinit = 1;
+    Object__clinit();
+    LicenseStupidTimerFactory__sv_instance = StupidTimer__new_0();
+    return 0;
+    return 0;
+];
+! jfn LicenseStupidTimerFactory__initFields 1
+[ LicenseStupidTimerFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn LicenseStupidTimerFactory__init_0 1
+[ LicenseStupidTimerFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return LicenseStupidTimerFactory__initFields(this);
+    return 0;
+];
+! jfn LicenseStupidTimerFactory__new_0 0
+[ LicenseStupidTimerFactory__new_0 this;
+    LicenseStupidTimerFactory__clinit();
+    this = jnew(jcid_LicenseStupidTimerFactory, jsize_LicenseStupidTimerFactory);
+    LicenseStupidTimerFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn LicenseStupidTimerFactory__s_getInstance_0 0
+[ LicenseStupidTimerFactory__s_getInstance_0;
+    LicenseStupidTimerFactory__clinit();
+    return LicenseStupidTimerFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jcall LicenseStupidTimerFactory__clinit 0
+! jcall LicenseStupidTimerFactory__initFields 1
+! jcall LicenseStupidTimerFactory__init_0 1
+! jcall LicenseStupidTimerFactory__sget_instance 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StupidTimer__new_0 0
+! jcall jnew 2
+

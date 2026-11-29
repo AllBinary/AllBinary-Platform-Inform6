@@ -1,0 +1,229 @@
+! jpackage org.allbinary.logic.io.path
+! jclass AbPathData extends Object
+! jfield AbPathData EXTENSION_SEP SEPARATORCHAR SEPARATOR
+Global AbPathData__sinit = 0;
+Global AbPathData__sv_instance = 0;
+! jfn AbPathData__sget_instance 0
+[ AbPathData__sget_instance;
+    AbPathData__clinit();
+    return AbPathData__sv_instance;
+    return 0;
+];
+! jfn AbPathData__sset_instance 1
+[ AbPathData__sset_instance v;
+    AbPathData__clinit();
+    AbPathData__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn AbPathData__clinit 0
+[ AbPathData__clinit;
+    if ((AbPathData__sinit ~= 0)) {
+        return 0;
+    }
+    AbPathData__sinit = 1;
+    Object__clinit();
+    AbPathData__sv_instance = AbPathData__new_0();
+    return 0;
+    return 0;
+];
+! jfn AbPathData__initFields 1
+[ AbPathData__initFields this;
+    AbPathData__uset_EXTENSION_SEP(this, jgetf_PERIOD(CommonSeps__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AbPathData__uset_SEPARATORCHAR(this, 47);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AbPathData__uset_SEPARATOR(this, jgetf_FORWARD_SLASH(CommonSeps__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AbPathData__s_getInstance_0 0
+[ AbPathData__s_getInstance_0;
+    AbPathData__clinit();
+    return AbPathData__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn AbPathData__init_0 1
+[ AbPathData__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AbPathData__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn AbPathData__new_0 0
+[ AbPathData__new_0 this;
+    AbPathData__clinit();
+    this = jnew(jcid_AbPathData, jsize_AbPathData);
+    AbPathData__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AbPathData__m_getExtensionIndex_1__pS 2
+[ AbPathData__m_getExtensionIndex_1__pS this p_filePath l_filePath l_indexOfFileExtensionDelmiter l_indexOfLatDelimiter;
+    l_filePath = p_filePath;
+    l_indexOfFileExtensionDelmiter = jm_lastIndexOf_1__hS(l_filePath, AbPathData__uget_EXTENSION_SEP(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_indexOfLatDelimiter = String__m_lastIndexOfChar_1(l_filePath, AbPathData__uget_SEPARATORCHAR(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((l_indexOfFileExtensionDelmiter < 0)) {
+        return ($FFFFFFFF);
+    }
+    if ((l_indexOfFileExtensionDelmiter < l_indexOfLatDelimiter)) {
+        return ($FFFFFFFF);
+    }
+    return l_indexOfFileExtensionDelmiter;
+    return 0;
+    return 0;
+];
+! jfn AbPathData__m_getExtensionWithDot_1__pS 2
+[ AbPathData__m_getExtensionWithDot_1__pS this p_filePath l_filePath l_indexOfFileExtensionDelmiter l_extension;
+    l_filePath = p_filePath;
+    l_indexOfFileExtensionDelmiter = jm_getExtensionIndex_1__hS(this, l_filePath);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_extension = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((l_indexOfFileExtensionDelmiter >= 0)) {
+        l_extension = jm_substring_1__hI(l_filePath, l_indexOfFileExtensionDelmiter);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return l_extension;
+    return 0;
+    return 0;
+];
+! jfn AbPathData__m_getExtension_1__pS 2
+[ AbPathData__m_getExtension_1__pS this p_filePath l_filePath l_indexOfFileExtensionDelmiter l_extension;
+    l_filePath = p_filePath;
+    l_indexOfFileExtensionDelmiter = jm_getExtensionIndex_1__hS(this, l_filePath);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_extension = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((l_indexOfFileExtensionDelmiter >= 0)) {
+        l_extension = jm_substring_1__hI(l_filePath, (l_indexOfFileExtensionDelmiter + 1));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return l_extension;
+    return 0;
+    return 0;
+];
+! jfn AbPathData__m_getNameFromPath_1__pS 2
+[ AbPathData__m_getNameFromPath_1__pS this p_path l_path l_endIndex l_categoryName;
+    l_path = p_path;
+    l_endIndex = String__m_lastIndexOfChar_1(l_path, AbPathData__uget_SEPARATORCHAR(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((l_endIndex < 0)) {
+        l_endIndex = jm_lastIndexOf_1__hU(l_path, jgetf_SEPARATORCHAR(FilePathData__s_getInstance_0()));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((l_endIndex < 0)) {
+        return l_path;
+    }
+    if ((jm_length_0(l_path) == (l_endIndex + 1))) {
+        l_categoryName = jm_substring_2__hII(l_path, 0, l_endIndex);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        return jm_getNameFromPath_1__hS(this, l_categoryName);
+    }
+    else {
+        l_categoryName = jm_substring_1__hI(l_path, (l_endIndex + 1));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        return l_categoryName;
+    }
+    return 0;
+    return 0;
+];
+! jfn AbPathData__m_removeNameFromPath_1__pS 2
+[ AbPathData__m_removeNameFromPath_1__pS this p_path l_path l_endIndex l_pathWithoutName;
+    l_path = p_path;
+    l_endIndex = String__m_lastIndexOfChar_1(l_path, AbPathData__uget_SEPARATORCHAR(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((l_endIndex < 0)) {
+        l_endIndex = jm_lastIndexOf_1__hU(l_path, jgetf_SEPARATORCHAR(FilePathData__s_getInstance_0()));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((l_endIndex < 0)) {
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+    }
+    if ((jm_length_0(l_path) == (l_endIndex + 1))) {
+        return jm_removeNameFromPath_1__hS(this, jm_substring_2__hII(l_path, 0, (l_endIndex - 1)));
+    }
+    else {
+        l_pathWithoutName = jm_substring_2__hII(l_path, 0, l_endIndex);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        return l_pathWithoutName;
+    }
+    return 0;
+    return 0;
+];
+! jcall AbPathData__clinit 0
+! jcall AbPathData__initFields 1
+! jcall AbPathData__init_0 1
+! jcall AbPathData__new_0 0
+! jcall AbPathData__sget_instance 0
+! jcall AbPathData__uget_EXTENSION_SEP 1
+! jcall AbPathData__uget_SEPARATORCHAR 1
+! jcall AbPathData__uset_EXTENSION_SEP 2
+! jcall AbPathData__uset_SEPARATOR 2
+! jcall AbPathData__uset_SEPARATORCHAR 2
+! jcall CommonSeps__s_getInstance_0 0
+! jcall FilePathData__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StringUtil__s_getInstance_0 0
+! jcall String__m_lastIndexOfChar_1 2
+! jcall jgetf_EMPTY_STRING 1
+! jcall jgetf_FORWARD_SLASH 1
+! jcall jgetf_PERIOD 1
+! jcall jgetf_SEPARATORCHAR 1
+! jcall jm_getExtensionIndex_1__hS 2
+! jcall jm_getNameFromPath_1__hS 2
+! jcall jm_lastIndexOf_1__hS 2
+! jcall jm_lastIndexOf_1__hU 2
+! jcall jm_length_0 1
+! jcall jm_removeNameFromPath_1__hS 2
+! jcall jm_substring_1__hI 2
+! jcall jm_substring_2__hII 3
+! jcall jnew 2
+

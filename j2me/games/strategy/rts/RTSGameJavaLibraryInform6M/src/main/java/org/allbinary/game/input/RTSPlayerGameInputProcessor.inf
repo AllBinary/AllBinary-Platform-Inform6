@@ -1,0 +1,50 @@
+! jpackage org.allbinary.game.input
+! jclass RTSPlayerGameInputProcessor extends GameInputProcessor
+! jfield RTSPlayerGameInputProcessor rtsPlayerGameInput
+Global RTSPlayerGameInputProcessor__sinit = 0;
+! jfn RTSPlayerGameInputProcessor__clinit 0
+[ RTSPlayerGameInputProcessor__clinit;
+    if ((RTSPlayerGameInputProcessor__sinit ~= 0)) {
+        return 0;
+    }
+    RTSPlayerGameInputProcessor__sinit = 1;
+    GameInputProcessor__clinit();
+    return 0;
+    return 0;
+];
+! jfn RTSPlayerGameInputProcessor__initFields 1
+[ RTSPlayerGameInputProcessor__initFields this;
+    return 0;
+    return 0;
+];
+! jfn RTSPlayerGameInputProcessor__init_1 2
+[ RTSPlayerGameInputProcessor__init_1 this p_rtsPlayerGameInput l_rtsPlayerGameInput;
+    l_rtsPlayerGameInput = p_rtsPlayerGameInput;
+    GameInputProcessor__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    RTSPlayerGameInputProcessor__initFields(this);
+    RTSPlayerGameInputProcessor__uset_rtsPlayerGameInput(this, l_rtsPlayerGameInput);
+    return 0;
+    return 0;
+];
+! jfn RTSPlayerGameInputProcessor__new_1 1
+[ RTSPlayerGameInputProcessor__new_1 p_rtsPlayerGameInput this;
+    RTSPlayerGameInputProcessor__clinit();
+    this = jnew(jcid_RTSPlayerGameInputProcessor, jsize_RTSPlayerGameInputProcessor);
+    RTSPlayerGameInputProcessor__init_1(this, p_rtsPlayerGameInput);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall GameInputProcessor__clinit 0
+! jcall GameInputProcessor__init_0 1
+! jcall RTSPlayerGameInputProcessor__clinit 0
+! jcall RTSPlayerGameInputProcessor__initFields 1
+! jcall RTSPlayerGameInputProcessor__init_1 2
+! jcall RTSPlayerGameInputProcessor__uset_rtsPlayerGameInput 2
+! jcall jnew 2
+

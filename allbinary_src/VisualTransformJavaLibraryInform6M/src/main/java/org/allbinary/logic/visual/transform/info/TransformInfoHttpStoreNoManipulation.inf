@@ -1,0 +1,82 @@
+! jpackage org.allbinary.logic.visual.transform.info
+! jclass TransformInfoHttpStoreNoManipulation extends TransformInfoHttpStore
+Global TransformInfoHttpStoreNoManipulation__sinit = 0;
+! jfn TransformInfoHttpStoreNoManipulation__clinit 0
+[ TransformInfoHttpStoreNoManipulation__clinit;
+    if ((TransformInfoHttpStoreNoManipulation__sinit ~= 0)) {
+        return 0;
+    }
+    TransformInfoHttpStoreNoManipulation__sinit = 1;
+    TransformInfoHttpStore__clinit();
+    return 0;
+    return 0;
+];
+! jfn TransformInfoHttpStoreNoManipulation__initFields 1
+[ TransformInfoHttpStoreNoManipulation__initFields this;
+    return 0;
+    return 0;
+];
+! jfn TransformInfoHttpStoreNoManipulation__init_2 3
+[ TransformInfoHttpStoreNoManipulation__init_2 this p_propertiesHashMap p_pageContext l_propertiesHashMap l_pageContext;
+    l_propertiesHashMap = p_propertiesHashMap;
+    l_pageContext = p_pageContext;
+    TransformInfoHttpStore__init_2(this, l_propertiesHashMap, l_pageContext);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TransformInfoHttpStoreNoManipulation__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn TransformInfoHttpStoreNoManipulation__new_2 2
+[ TransformInfoHttpStoreNoManipulation__new_2 p_propertiesHashMap p_pageContext this;
+    TransformInfoHttpStoreNoManipulation__clinit();
+    this = jnew(jcid_TransformInfoHttpStoreNoManipulation, jsize_TransformInfoHttpStoreNoManipulation);
+    TransformInfoHttpStoreNoManipulation__init_2(this, p_propertiesHashMap, p_pageContext);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn TransformInfoHttpStoreNoManipulation__m_setObjectConfigFile_1__pS 2
+[ TransformInfoHttpStoreNoManipulation__m_setObjectConfigFile_1__pS this p_value l_value;
+    l_value = p_value;
+    jm_setObjectConfigFileName_1__hS(this, l_value);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setObjectConfigInterface_1__hU(this, jm_getInstance_2__hOU(TransformInfoObjectConfigNoManipulationFactory__s_getInstance_0(), this, jm_getObjectConfigFilePath_0(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TransformInfoHttpStoreNoManipulation__m_setObjectConfig_1__pS 2
+[ TransformInfoHttpStoreNoManipulation__m_setObjectConfig_1__pS this p_value l_value;
+    l_value = p_value;
+    jthrow(Exception__new_1(jr_str(jr_lit(jls_5680a1cbb8a3dec0))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_5680a1cbb8a3dec0 83 104 111 117 108 100 32 110 111 116 32 115 101 116 32 102 114 111 109 32 99 111 110 102 105 103
+! jcall Exception__new_1 1
+! jcall TransformInfoHttpStoreNoManipulation__clinit 0
+! jcall TransformInfoHttpStoreNoManipulation__initFields 1
+! jcall TransformInfoHttpStoreNoManipulation__init_2 3
+! jcall TransformInfoHttpStore__clinit 0
+! jcall TransformInfoHttpStore__init_2 3
+! jcall TransformInfoObjectConfigNoManipulationFactory__s_getInstance_0 0
+! jcall jm_getInstance_2__hOU 3
+! jcall jm_getObjectConfigFilePath_0 1
+! jcall jm_setObjectConfigFileName_1__hS 2
+! jcall jm_setObjectConfigInterface_1__hU 2
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jthrow 1
+

@@ -1,0 +1,61 @@
+! jpackage org.allbinary.business.user.modules.admin
+! jclass AdminUserFactory extends Object implements UserFactoryInterface
+Global AdminUserFactory__sinit = 0;
+! jfn AdminUserFactory__clinit 0
+[ AdminUserFactory__clinit;
+    if ((AdminUserFactory__sinit ~= 0)) {
+        return 0;
+    }
+    AdminUserFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn AdminUserFactory__initFields 1
+[ AdminUserFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn AdminUserFactory__init_0 1
+[ AdminUserFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AdminUserFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn AdminUserFactory__new_0 0
+[ AdminUserFactory__new_0 this;
+    AdminUserFactory__clinit();
+    this = jnew(jcid_AdminUserFactory, jsize_AdminUserFactory);
+    AdminUserFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AdminUserFactory__m_getInstance_0 1
+[ AdminUserFactory__m_getInstance_0 this;
+    return AdminUser__new_0();
+    return 0;
+    return 0;
+];
+! jfn AdminUserFactory__m_getInstance_1__pO 2
+[ AdminUserFactory__m_getInstance_1__pO this p_hashMap l_hashMap;
+    l_hashMap = p_hashMap;
+    return AdminUser__new_1(l_hashMap);
+    return 0;
+    return 0;
+];
+! jcall AdminUserFactory__clinit 0
+! jcall AdminUserFactory__initFields 1
+! jcall AdminUserFactory__init_0 1
+! jcall AdminUser__new_0 0
+! jcall AdminUser__new_1 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

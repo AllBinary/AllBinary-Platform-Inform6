@@ -1,0 +1,80 @@
+! jpackage org.allbinary.logic.system.loader
+! jclass WebappClassLoaderInfo extends Object
+Global WebappClassLoaderInfo__sinit = 0;
+Global WebappClassLoaderInfo__sv_classLoader = 0;
+! jfn WebappClassLoaderInfo__sget_classLoader 0
+[ WebappClassLoaderInfo__sget_classLoader;
+    WebappClassLoaderInfo__clinit();
+    return WebappClassLoaderInfo__sv_classLoader;
+    return 0;
+];
+! jfn WebappClassLoaderInfo__sset_classLoader 1
+[ WebappClassLoaderInfo__sset_classLoader v;
+    WebappClassLoaderInfo__clinit();
+    WebappClassLoaderInfo__sv_classLoader = v;
+    return v;
+    return 0;
+];
+! jfn WebappClassLoaderInfo__clinit 0
+[ WebappClassLoaderInfo__clinit;
+    if ((WebappClassLoaderInfo__sinit ~= 0)) {
+        return 0;
+    }
+    WebappClassLoaderInfo__sinit = 1;
+    Object__clinit();
+    WebappClassLoaderInfo__sv_classLoader = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    return 0;
+    return 0;
+];
+! jfn WebappClassLoaderInfo__initFields 1
+[ WebappClassLoaderInfo__initFields this;
+    return 0;
+    return 0;
+];
+! jfn WebappClassLoaderInfo__init_0 1
+[ WebappClassLoaderInfo__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    WebappClassLoaderInfo__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn WebappClassLoaderInfo__new_0 0
+[ WebappClassLoaderInfo__new_0 this;
+    WebappClassLoaderInfo__clinit();
+    this = jnew(jcid_WebappClassLoaderInfo, jsize_WebappClassLoaderInfo);
+    WebappClassLoaderInfo__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn WebappClassLoaderInfo__s_setLoader_1__pO 1
+[ WebappClassLoaderInfo__s_setLoader_1__pO p_classLoader l_classLoader;
+    WebappClassLoaderInfo__clinit();
+    l_classLoader = p_classLoader;
+    WebappClassLoaderInfo__sset_classLoader(l_classLoader);
+    return 0;
+    return 0;
+];
+! jfn WebappClassLoaderInfo__s_getLoader_0 0
+[ WebappClassLoaderInfo__s_getLoader_0;
+    WebappClassLoaderInfo__clinit();
+    return WebappClassLoaderInfo__sget_classLoader();
+    return 0;
+    return 0;
+];
+! jcall NullUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall WebappClassLoaderInfo__clinit 0
+! jcall WebappClassLoaderInfo__initFields 1
+! jcall WebappClassLoaderInfo__init_0 1
+! jcall WebappClassLoaderInfo__sget_classLoader 0
+! jcall WebappClassLoaderInfo__sset_classLoader 1
+! jcall jgetf_NULL_OBJECT 1
+! jcall jnew 2
+

@@ -1,0 +1,52 @@
+! jpackage org.allbinary.midlet
+! jclass MidletFactoryInterface extends Object
+Global MidletFactoryInterface__sinit = 0;
+! jfn MidletFactoryInterface__clinit 0
+[ MidletFactoryInterface__clinit;
+    if ((MidletFactoryInterface__sinit ~= 0)) {
+        return 0;
+    }
+    MidletFactoryInterface__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn MidletFactoryInterface__initFields 1
+[ MidletFactoryInterface__initFields this;
+    return 0;
+    return 0;
+];
+! jfn MidletFactoryInterface__init_0 1
+[ MidletFactoryInterface__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return MidletFactoryInterface__initFields(this);
+    return 0;
+];
+! jfn MidletFactoryInterface__new_0 0
+[ MidletFactoryInterface__new_0 this;
+    MidletFactoryInterface__clinit();
+    this = jnew(jcid_MidletFactoryInterface, jsize_MidletFactoryInterface);
+    MidletFactoryInterface__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn MidletFactoryInterface__m_getInstance_0 1
+[ MidletFactoryInterface__m_getInstance_0 this;
+    return AllBinaryMidlet__s_getNullInstance_0();
+    return 0;
+    return 0;
+];
+! jcall AllBinaryMidlet__s_getNullInstance_0 0
+! jcall MidletFactoryInterface__clinit 0
+! jcall MidletFactoryInterface__initFields 1
+! jcall MidletFactoryInterface__init_0 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

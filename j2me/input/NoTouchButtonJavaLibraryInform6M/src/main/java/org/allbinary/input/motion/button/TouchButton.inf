@@ -1,0 +1,256 @@
+! jpackage org.allbinary.input.motion.button
+! jclass TouchButton extends Paintable
+! jfield TouchButton logUtil commonStrings touchButtonInput animationInterface rawRectangle xBorder yBorder rectangle cellPosition animationX animationY
+Global TouchButton__sinit = 0;
+! jfn TouchButton__clinit 0
+[ TouchButton__clinit;
+    if ((TouchButton__sinit ~= 0)) {
+        return 0;
+    }
+    TouchButton__sinit = 1;
+    Paintable__clinit();
+    return 0;
+    return 0;
+];
+! jfn TouchButton__initFields 1
+[ TouchButton__initFields this;
+    TouchButton__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TouchButton__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TouchButton__uset_rectangle(this, RectangleFactory__sget_SINGLETON());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TouchButton__init_6 7
+[ TouchButton__init_6 this p_touchButtonInput p_animationInterface p_rawRectangle p_cellPosition p_xBorder p_yBorder l_touchButtonInput l_animationInterface l_rawRectangle l_cellPosition l_xBorder l_yBorder;
+    l_touchButtonInput = p_touchButtonInput;
+    l_animationInterface = p_animationInterface;
+    l_rawRectangle = p_rawRectangle;
+    l_cellPosition = p_cellPosition;
+    l_xBorder = p_xBorder;
+    l_yBorder = p_yBorder;
+    Paintable__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TouchButton__initFields(this);
+    TouchButton__uset_touchButtonInput(this, l_touchButtonInput);
+    TouchButton__uset_animationInterface(this, l_animationInterface);
+    TouchButton__uset_rawRectangle(this, l_rawRectangle);
+    TouchButton__uset_cellPosition(this, l_cellPosition);
+    TouchButton__uset_xBorder(this, l_xBorder);
+    TouchButton__uset_yBorder(this, l_yBorder);
+    jm_updateRectangle_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_putF_3__hSOS(TouchButton__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_727d7a28a5b49fc4))), jm_toString_0(this))), this, jgetf_CONSTRUCTOR(TouchButton__uget_commonStrings(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TouchButton__new_6 6
+[ TouchButton__new_6 p_touchButtonInput p_animationInterface p_rawRectangle p_cellPosition p_xBorder p_yBorder this;
+    TouchButton__clinit();
+    this = jnew(jcid_TouchButton, jsize_TouchButton);
+    TouchButton__init_6(this, p_touchButtonInput, p_animationInterface, p_rawRectangle, p_cellPosition, p_xBorder, p_yBorder);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn TouchButton__m_paint_1__pO 2
+[ TouchButton__m_paint_1__pO this p_graphics l_graphics;
+    l_graphics = p_graphics;
+    jm_paintXY_3__hOII(TouchButton__uget_animationInterface(this), l_graphics, TouchButton__uget_animationX(this), TouchButton__uget_animationY(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TouchButton__m_updateRectangle_0 1
+[ TouchButton__m_updateRectangle_0 this l_x l_y l_pointFactory l_point l_e;
+    while (1) {
+        l_x = (jm_getWidth_0(TouchButton__uget_rawRectangle(this)) * jm_getColumn_0(TouchButton__uget_cellPosition(this)));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_y = (jm_getHeight_0(TouchButton__uget_rawRectangle(this)) * jm_getRow_0(TouchButton__uget_cellPosition(this)));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_pointFactory = PointFactory__s_getInstance_0();
+        if ((jexc ~= 0)) {
+            break;
+        }
+        TouchButton__uset_rectangle(this, Rectangle__new_3(jm_createXY_2__hII(l_pointFactory, (l_x + TouchButton__uget_xBorder(this)), (l_y + TouchButton__uget_yBorder(this))), jm_getWidth_0(TouchButton__uget_rawRectangle(this)), jm_getHeight_0(TouchButton__uget_rawRectangle(this))));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_point = jm_getPoint_0(TouchButton__uget_rectangle(this));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        TouchButton__uset_animationX(this, jm_getX_0(l_point));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        TouchButton__uset_animationY(this, jm_getY_0(l_point));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(TouchButton__uget_logUtil(this), jgetf_EXCEPTION(TouchButton__uget_commonStrings(this)), this, jr_str(jr_lit(jls_4b8e2cb570459553)), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TouchButton__m_getCellPositionP_0 1
+[ TouchButton__m_getCellPositionP_0 this;
+    return TouchButton__uget_cellPosition(this);
+    return 0;
+    return 0;
+];
+! jfn TouchButton__m_getRectangleP_0 1
+[ TouchButton__m_getRectangleP_0 this;
+    return TouchButton__uget_rectangle(this);
+    return 0;
+    return 0;
+];
+! jfn TouchButton__m_getTouchButtonInput_0 1
+[ TouchButton__m_getTouchButtonInput_0 this;
+    return TouchButton__uget_touchButtonInput(this);
+    return 0;
+    return 0;
+];
+! jfn TouchButton__m_toString_0 1
+[ TouchButton__m_toString_0 this l_stringBuffer l_stringUtil;
+    l_stringBuffer = StringMaker__new_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_stringUtil = StringUtil__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_9a3e13f2f3bfe984)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, TouchButton__uget_rectangle(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_baa0ced7bee90978)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, TouchButton__uget_cellPosition(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_91630ec4b0560aad)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, TouchButton__uget_xBorder(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_6c556e78b80ce41f)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, TouchButton__uget_yBorder(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0;
+    return 0;
+];
+! jstr jls_4b8e2cb570459553 117 112 100 97 116 101 82 101 99 116 97 110 103 108 101
+! jstr jls_6c556e78b80ce41f 32 121 66 111 114 100 101 114 58 32
+! jstr jls_727d7a28a5b49fc4 67 114 101 97 116 101 100 58 32
+! jstr jls_91630ec4b0560aad 32 120 66 111 114 100 101 114 58 32
+! jstr jls_9a3e13f2f3bfe984 84 111 117 99 104 66 117 116 116 111 110 58 32
+! jstr jls_baa0ced7bee90978 32 67 101 108 108 80 111 115 105 116 105 111 110 58 32
+! jcall CommonStrings__s_getInstance_0 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall Paintable__clinit 0
+! jcall Paintable__init_0 1
+! jcall PointFactory__s_getInstance_0 0
+! jcall RectangleFactory__sget_SINGLETON 0
+! jcall Rectangle__new_3 3
+! jcall StringMaker__new_0 0
+! jcall StringUtil__s_getInstance_0 0
+! jcall TouchButton__clinit 0
+! jcall TouchButton__initFields 1
+! jcall TouchButton__init_6 7
+! jcall TouchButton__uget_animationInterface 1
+! jcall TouchButton__uget_animationX 1
+! jcall TouchButton__uget_animationY 1
+! jcall TouchButton__uget_cellPosition 1
+! jcall TouchButton__uget_commonStrings 1
+! jcall TouchButton__uget_logUtil 1
+! jcall TouchButton__uget_rawRectangle 1
+! jcall TouchButton__uget_rectangle 1
+! jcall TouchButton__uget_touchButtonInput 1
+! jcall TouchButton__uget_xBorder 1
+! jcall TouchButton__uget_yBorder 1
+! jcall TouchButton__uset_animationInterface 2
+! jcall TouchButton__uset_animationX 2
+! jcall TouchButton__uset_animationY 2
+! jcall TouchButton__uset_cellPosition 2
+! jcall TouchButton__uset_commonStrings 2
+! jcall TouchButton__uset_logUtil 2
+! jcall TouchButton__uset_rawRectangle 2
+! jcall TouchButton__uset_rectangle 2
+! jcall TouchButton__uset_touchButtonInput 2
+! jcall TouchButton__uset_xBorder 2
+! jcall TouchButton__uset_yBorder 2
+! jcall jgetf_CONSTRUCTOR 1
+! jcall jgetf_EXCEPTION 1
+! jcall jm_append_1__hS 2
+! jcall jm_appendint_1__hI 2
+! jcall jm_createXY_2__hII 3
+! jcall jm_getColumn_0 1
+! jcall jm_getHeight_0 1
+! jcall jm_getPoint_0 1
+! jcall jm_getRow_0 1
+! jcall jm_getWidth_0 1
+! jcall jm_getX_0 1
+! jcall jm_getY_0 1
+! jcall jm_paintXY_3__hOII 4
+! jcall jm_putF_3__hSOS 4
+! jcall jm_put_4__hSOSU 5
+! jcall jm_toString_0 1
+! jcall jm_toString_1__hO 2
+! jcall jm_updateRectangle_0 1
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_lit 1
+! jcall jr_str 1
+

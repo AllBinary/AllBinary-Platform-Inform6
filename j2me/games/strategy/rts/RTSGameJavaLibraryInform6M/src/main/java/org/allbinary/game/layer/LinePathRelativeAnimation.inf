@@ -1,0 +1,87 @@
+! jpackage org.allbinary.game.layer
+! jclass LinePathRelativeAnimation extends LinePathAnimation
+Global LinePathRelativeAnimation__sinit = 0;
+Global LinePathRelativeAnimation__sv_instanceC = 0;
+! jfn LinePathRelativeAnimation__sget_instanceC 0
+[ LinePathRelativeAnimation__sget_instanceC;
+    LinePathRelativeAnimation__clinit();
+    return LinePathRelativeAnimation__sv_instanceC;
+    return 0;
+];
+! jfn LinePathRelativeAnimation__sset_instanceC 1
+[ LinePathRelativeAnimation__sset_instanceC v;
+    LinePathRelativeAnimation__clinit();
+    LinePathRelativeAnimation__sv_instanceC = v;
+    return v;
+    return 0;
+];
+! jfn LinePathRelativeAnimation__clinit 0
+[ LinePathRelativeAnimation__clinit;
+    if ((LinePathRelativeAnimation__sinit ~= 0)) {
+        return 0;
+    }
+    LinePathRelativeAnimation__sinit = 1;
+    LinePathAnimation__clinit();
+    LinePathRelativeAnimation__sv_instanceC = LinePathRelativeAnimation__new_0();
+    return 0;
+    return 0;
+];
+! jfn LinePathRelativeAnimation__initFields 1
+[ LinePathRelativeAnimation__initFields this;
+    return 0;
+    return 0;
+];
+! jfn LinePathRelativeAnimation__init_0 1
+[ LinePathRelativeAnimation__init_0 this;
+    LinePathAnimation__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return LinePathRelativeAnimation__initFields(this);
+    return 0;
+];
+! jfn LinePathRelativeAnimation__new_0 0
+[ LinePathRelativeAnimation__new_0 this;
+    LinePathRelativeAnimation__clinit();
+    this = jnew(jcid_LinePathRelativeAnimation, jsize_LinePathRelativeAnimation);
+    LinePathRelativeAnimation__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn LinePathRelativeAnimation__s_getInstance_0 0
+[ LinePathRelativeAnimation__s_getInstance_0;
+    LinePathRelativeAnimation__clinit();
+    return LinePathRelativeAnimation__sget_instanceC();
+    return 0;
+    return 0;
+];
+! jfn LinePathRelativeAnimation__m_paint_4__pOOOO 5
+[ LinePathRelativeAnimation__m_paint_4__pOOOO this p_graphics p_point p_nextPoint p_tiledLayer l_graphics l_point l_nextPoint l_tiledLayer;
+    l_graphics = p_graphics;
+    l_point = p_point;
+    l_nextPoint = p_nextPoint;
+    l_tiledLayer = p_tiledLayer;
+    jm_drawLine_4__hIIII(l_graphics, (jm_getX_0(l_nextPoint) - jm_getXP_0(l_tiledLayer)), (jm_getY_0(l_nextPoint) - jm_getYP_0(l_tiledLayer)), (jm_getX_0(l_point) - jm_getXP_0(l_tiledLayer)), (jm_getY_0(l_point) - jm_getYP_0(l_tiledLayer)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall LinePathAnimation__clinit 0
+! jcall LinePathAnimation__init_0 1
+! jcall LinePathRelativeAnimation__clinit 0
+! jcall LinePathRelativeAnimation__initFields 1
+! jcall LinePathRelativeAnimation__init_0 1
+! jcall LinePathRelativeAnimation__new_0 0
+! jcall LinePathRelativeAnimation__sget_instanceC 0
+! jcall jm_drawLine_4__hIIII 5
+! jcall jm_getXP_0 1
+! jcall jm_getX_0 1
+! jcall jm_getYP_0 1
+! jcall jm_getY_0 1
+! jcall jnew 2
+

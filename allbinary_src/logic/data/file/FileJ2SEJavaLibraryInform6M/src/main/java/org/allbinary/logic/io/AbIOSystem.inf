@@ -1,0 +1,98 @@
+! jpackage org.allbinary.logic.io
+! jclass AbIOSystem extends Object
+! jfield AbIOSystem type
+Global AbIOSystem__sinit = 0;
+Global AbIOSystem__sv_instance = 0;
+! jfn AbIOSystem__sget_instance 0
+[ AbIOSystem__sget_instance;
+    AbIOSystem__clinit();
+    return AbIOSystem__sv_instance;
+    return 0;
+];
+! jfn AbIOSystem__sset_instance 1
+[ AbIOSystem__sset_instance v;
+    AbIOSystem__clinit();
+    AbIOSystem__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn AbIOSystem__clinit 0
+[ AbIOSystem__clinit;
+    if ((AbIOSystem__sinit ~= 0)) {
+        return 0;
+    }
+    AbIOSystem__sinit = 1;
+    Object__clinit();
+    AbIOSystem__sv_instance = AbIOSystem__new_0();
+    return 0;
+    return 0;
+];
+! jfn AbIOSystem__initFields 1
+[ AbIOSystem__initFields this;
+    AbIOSystem__uset_type(this, jr_str(jr_lit(jls_a3a76ebef5a41e52)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AbIOSystem__init_0 1
+[ AbIOSystem__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return AbIOSystem__initFields(this);
+    return 0;
+];
+! jfn AbIOSystem__new_0 0
+[ AbIOSystem__new_0 this;
+    AbIOSystem__clinit();
+    this = jnew(jcid_AbIOSystem, jsize_AbIOSystem);
+    AbIOSystem__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AbIOSystem__s_getInstance_0 0
+[ AbIOSystem__s_getInstance_0;
+    AbIOSystem__clinit();
+    return AbIOSystem__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn AbIOSystem__m_getType_0 1
+[ AbIOSystem__m_getType_0 this;
+    return AbIOSystem__uget_type(this);
+    return 0;
+    return 0;
+];
+! jfn AbIOSystem__m_isType_1__pS 2
+[ AbIOSystem__m_isType_1__pS this p_type l_type;
+    l_type = p_type;
+    if ((jm_compareTo_1__hS(AbIOSystem__uget_type(this), l_type) == 0)) {
+        return 1;
+    }
+    else {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_a3a76ebef5a41e52 106 97 118 97 46 105 111
+! jcall AbIOSystem__clinit 0
+! jcall AbIOSystem__initFields 1
+! jcall AbIOSystem__init_0 1
+! jcall AbIOSystem__new_0 0
+! jcall AbIOSystem__sget_instance 0
+! jcall AbIOSystem__uget_type 1
+! jcall AbIOSystem__uset_type 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jm_compareTo_1__hS 2
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

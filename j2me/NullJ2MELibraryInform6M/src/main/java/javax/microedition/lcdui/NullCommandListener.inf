@@ -1,0 +1,68 @@
+! jpackage javax.microedition.lcdui
+! jclass NullCommandListener extends Object implements CommandListener
+Global NullCommandListener__sinit = 0;
+Global NullCommandListener__sv_NULL_COMMAND_LISTENER = 0;
+! jfn NullCommandListener__sget_NULL_COMMAND_LISTENER 0
+[ NullCommandListener__sget_NULL_COMMAND_LISTENER;
+    NullCommandListener__clinit();
+    return NullCommandListener__sv_NULL_COMMAND_LISTENER;
+    return 0;
+];
+! jfn NullCommandListener__sset_NULL_COMMAND_LISTENER 1
+[ NullCommandListener__sset_NULL_COMMAND_LISTENER v;
+    NullCommandListener__clinit();
+    NullCommandListener__sv_NULL_COMMAND_LISTENER = v;
+    return v;
+    return 0;
+];
+! jfn NullCommandListener__clinit 0
+[ NullCommandListener__clinit;
+    if ((NullCommandListener__sinit ~= 0)) {
+        return 0;
+    }
+    NullCommandListener__sinit = 1;
+    Object__clinit();
+    NullCommandListener__sv_NULL_COMMAND_LISTENER = NullCommandListener__new_0();
+    return 0;
+    return 0;
+];
+! jfn NullCommandListener__initFields 1
+[ NullCommandListener__initFields this;
+    return 0;
+    return 0;
+];
+! jfn NullCommandListener__init_0 1
+[ NullCommandListener__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return NullCommandListener__initFields(this);
+    return 0;
+];
+! jfn NullCommandListener__new_0 0
+[ NullCommandListener__new_0 this;
+    NullCommandListener__clinit();
+    this = jnew(jcid_NullCommandListener, jsize_NullCommandListener);
+    NullCommandListener__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn NullCommandListener__m_commandAction_2__pOO 3
+[ NullCommandListener__m_commandAction_2__pOO this p_c p_d l_c l_d;
+    l_c = p_c;
+    l_d = p_d;
+    return 0;
+    return 0;
+];
+! jcall NullCommandListener__clinit 0
+! jcall NullCommandListener__initFields 1
+! jcall NullCommandListener__init_0 1
+! jcall NullCommandListener__new_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

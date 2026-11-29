@@ -1,0 +1,149 @@
+! jpackage org.allbinary.game.input
+! jclass AndroidNumberKeyToJ2MECanvasNumberKey extends Object
+Global AndroidNumberKeyToJ2MECanvasNumberKey__sinit = 0;
+Global AndroidNumberKeyToJ2MECanvasNumberKey__sv_androidtoJavaMicroEditionKeyMap = 0;
+! jfn AndroidNumberKeyToJ2MECanvasNumberKey__sget_androidtoJavaMicroEditionKeyMap 0
+[ AndroidNumberKeyToJ2MECanvasNumberKey__sget_androidtoJavaMicroEditionKeyMap;
+    AndroidNumberKeyToJ2MECanvasNumberKey__clinit();
+    return AndroidNumberKeyToJ2MECanvasNumberKey__sv_androidtoJavaMicroEditionKeyMap;
+    return 0;
+];
+! jfn AndroidNumberKeyToJ2MECanvasNumberKey__sset_androidtoJavaMicroEditionKeyMap 1
+[ AndroidNumberKeyToJ2MECanvasNumberKey__sset_androidtoJavaMicroEditionKeyMap v;
+    AndroidNumberKeyToJ2MECanvasNumberKey__clinit();
+    AndroidNumberKeyToJ2MECanvasNumberKey__sv_androidtoJavaMicroEditionKeyMap = v;
+    return v;
+    return 0;
+];
+! jfn AndroidNumberKeyToJ2MECanvasNumberKey__clinit 0
+[ AndroidNumberKeyToJ2MECanvasNumberKey__clinit;
+    if ((AndroidNumberKeyToJ2MECanvasNumberKey__sinit ~= 0)) {
+        return 0;
+    }
+    AndroidNumberKeyToJ2MECanvasNumberKey__sinit = 1;
+    Object__clinit();
+    AndroidNumberKeyToJ2MECanvasNumberKey__sv_androidtoJavaMicroEditionKeyMap = jr_newArray(17);
+    return 0;
+    return 0;
+];
+! jfn AndroidNumberKeyToJ2MECanvasNumberKey__initFields 1
+[ AndroidNumberKeyToJ2MECanvasNumberKey__initFields this;
+    return 0;
+    return 0;
+];
+! jfn AndroidNumberKeyToJ2MECanvasNumberKey__s_init_0 0
+[ AndroidNumberKeyToJ2MECanvasNumberKey__s_init_0;
+    AndroidNumberKeyToJ2MECanvasNumberKey__clinit();
+    jr_aset(AndroidNumberKeyToJ2MECanvasNumberKey__sget_androidtoJavaMicroEditionKeyMap(), KeyEvent__sget_KEYCODE_0(), Canvas__sget_KEY_NUM0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jr_aset(AndroidNumberKeyToJ2MECanvasNumberKey__sget_androidtoJavaMicroEditionKeyMap(), KeyEvent__sget_KEYCODE_1(), Canvas__sget_KEY_NUM1());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jr_aset(AndroidNumberKeyToJ2MECanvasNumberKey__sget_androidtoJavaMicroEditionKeyMap(), KeyEvent__sget_KEYCODE_2(), Canvas__sget_KEY_NUM2());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jr_aset(AndroidNumberKeyToJ2MECanvasNumberKey__sget_androidtoJavaMicroEditionKeyMap(), KeyEvent__sget_KEYCODE_3(), Canvas__sget_KEY_NUM3());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jr_aset(AndroidNumberKeyToJ2MECanvasNumberKey__sget_androidtoJavaMicroEditionKeyMap(), KeyEvent__sget_KEYCODE_4(), Canvas__sget_KEY_NUM4());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jr_aset(AndroidNumberKeyToJ2MECanvasNumberKey__sget_androidtoJavaMicroEditionKeyMap(), KeyEvent__sget_KEYCODE_5(), Canvas__sget_KEY_NUM5());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jr_aset(AndroidNumberKeyToJ2MECanvasNumberKey__sget_androidtoJavaMicroEditionKeyMap(), KeyEvent__sget_KEYCODE_6(), Canvas__sget_KEY_NUM6());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jr_aset(AndroidNumberKeyToJ2MECanvasNumberKey__sget_androidtoJavaMicroEditionKeyMap(), KeyEvent__sget_KEYCODE_7(), Canvas__sget_KEY_NUM7());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jr_aset(AndroidNumberKeyToJ2MECanvasNumberKey__sget_androidtoJavaMicroEditionKeyMap(), KeyEvent__sget_KEYCODE_8(), Canvas__sget_KEY_NUM8());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jr_aset(AndroidNumberKeyToJ2MECanvasNumberKey__sget_androidtoJavaMicroEditionKeyMap(), KeyEvent__sget_KEYCODE_9(), Canvas__sget_KEY_NUM9());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AndroidNumberKeyToJ2MECanvasNumberKey__init_0 1
+[ AndroidNumberKeyToJ2MECanvasNumberKey__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AndroidNumberKeyToJ2MECanvasNumberKey__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn AndroidNumberKeyToJ2MECanvasNumberKey__new_0 0
+[ AndroidNumberKeyToJ2MECanvasNumberKey__new_0 this;
+    AndroidNumberKeyToJ2MECanvasNumberKey__clinit();
+    this = jnew(jcid_AndroidNumberKeyToJ2MECanvasNumberKey, jsize_AndroidNumberKeyToJ2MECanvasNumberKey);
+    AndroidNumberKeyToJ2MECanvasNumberKey__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AndroidNumberKeyToJ2MECanvasNumberKey__s_getKey_1__pI 1
+[ AndroidNumberKeyToJ2MECanvasNumberKey__s_getKey_1__pI p_key l_key l_value;
+    AndroidNumberKeyToJ2MECanvasNumberKey__clinit();
+    l_key = p_key;
+    if ((l_key < jr_alen(AndroidNumberKeyToJ2MECanvasNumberKey__sget_androidtoJavaMicroEditionKeyMap()))) {
+        l_value = jr_aget(AndroidNumberKeyToJ2MECanvasNumberKey__sget_androidtoJavaMicroEditionKeyMap(), l_key);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        if ((l_value ~= 0)) {
+            return l_value;
+        }
+    }
+    return l_key;
+    return 0;
+    return 0;
+];
+! jcall AndroidNumberKeyToJ2MECanvasNumberKey__clinit 0
+! jcall AndroidNumberKeyToJ2MECanvasNumberKey__initFields 1
+! jcall AndroidNumberKeyToJ2MECanvasNumberKey__init_0 1
+! jcall AndroidNumberKeyToJ2MECanvasNumberKey__sget_androidtoJavaMicroEditionKeyMap 0
+! jcall Canvas__sget_KEY_NUM0 0
+! jcall Canvas__sget_KEY_NUM1 0
+! jcall Canvas__sget_KEY_NUM2 0
+! jcall Canvas__sget_KEY_NUM3 0
+! jcall Canvas__sget_KEY_NUM4 0
+! jcall Canvas__sget_KEY_NUM5 0
+! jcall Canvas__sget_KEY_NUM6 0
+! jcall Canvas__sget_KEY_NUM7 0
+! jcall Canvas__sget_KEY_NUM8 0
+! jcall Canvas__sget_KEY_NUM9 0
+! jcall KeyEvent__sget_KEYCODE_0 0
+! jcall KeyEvent__sget_KEYCODE_1 0
+! jcall KeyEvent__sget_KEYCODE_2 0
+! jcall KeyEvent__sget_KEYCODE_3 0
+! jcall KeyEvent__sget_KEYCODE_4 0
+! jcall KeyEvent__sget_KEYCODE_5 0
+! jcall KeyEvent__sget_KEYCODE_6 0
+! jcall KeyEvent__sget_KEYCODE_7 0
+! jcall KeyEvent__sget_KEYCODE_8 0
+! jcall KeyEvent__sget_KEYCODE_9 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_alen 1
+! jcall jr_aset 3
+! jcall jr_newArray 1
+

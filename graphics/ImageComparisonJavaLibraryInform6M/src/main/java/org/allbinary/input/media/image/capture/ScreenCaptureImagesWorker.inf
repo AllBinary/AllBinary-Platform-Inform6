@@ -1,0 +1,208 @@
+! jpackage org.allbinary.input.media.image.capture
+! jclass ScreenCaptureImagesWorker extends BasicEventHandler implements CaptureWorkerInterface
+! jfield ScreenCaptureImagesWorker logUtil commonStrings running screenScavangerRobot
+Global ScreenCaptureImagesWorker__sinit = 0;
+Global ScreenCaptureImagesWorker__sv_index = 0;
+! jfn ScreenCaptureImagesWorker__sget_index 0
+[ ScreenCaptureImagesWorker__sget_index;
+    ScreenCaptureImagesWorker__clinit();
+    return ScreenCaptureImagesWorker__sv_index;
+    return 0;
+];
+! jfn ScreenCaptureImagesWorker__sset_index 1
+[ ScreenCaptureImagesWorker__sset_index v;
+    ScreenCaptureImagesWorker__clinit();
+    ScreenCaptureImagesWorker__sv_index = v;
+    return v;
+    return 0;
+];
+! jfn ScreenCaptureImagesWorker__clinit 0
+[ ScreenCaptureImagesWorker__clinit;
+    if ((ScreenCaptureImagesWorker__sinit ~= 0)) {
+        return 0;
+    }
+    ScreenCaptureImagesWorker__sinit = 1;
+    BasicEventHandler__clinit();
+    return 0;
+    return 0;
+];
+! jfn ScreenCaptureImagesWorker__initFields 1
+[ ScreenCaptureImagesWorker__initFields this;
+    ScreenCaptureImagesWorker__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ScreenCaptureImagesWorker__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ScreenCaptureImagesWorker__init_0 1
+[ ScreenCaptureImagesWorker__init_0 this;
+    BasicEventHandler__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ScreenCaptureImagesWorker__initFields(this);
+    ScreenCaptureImagesWorker__uset_screenScavangerRobot(this, ScreenScavangerRobot__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ScreenCaptureImagesWorker__sset_index(ProcessingFrameIndexFactory__s_next_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ScreenCaptureImagesWorker__new_0 0
+[ ScreenCaptureImagesWorker__new_0 this;
+    ScreenCaptureImagesWorker__clinit();
+    this = jnew(jcid_ScreenCaptureImagesWorker, jsize_ScreenCaptureImagesWorker);
+    ScreenCaptureImagesWorker__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ScreenCaptureImagesWorker__m_isRunning_0 1
+[ ScreenCaptureImagesWorker__m_isRunning_0 this;
+    return ScreenCaptureImagesWorker__uget_running(this);
+    return 0;
+    return 0;
+];
+! jfn ScreenCaptureImagesWorker__m_setRunning_1__pZ 2
+[ ScreenCaptureImagesWorker__m_setRunning_1__pZ this p_running l_running;
+    l_running = p_running;
+    ScreenCaptureImagesWorker__uset_running(this, l_running);
+    return 0;
+    return 0;
+];
+! jfn ScreenCaptureImagesWorker__m_setThread_1__pO 2
+[ ScreenCaptureImagesWorker__m_setThread_1__pO this p_thread l_thread;
+    l_thread = p_thread;
+    return 0;
+    return 0;
+];
+! jfn ScreenCaptureImagesWorker__m_run_0 1
+[ ScreenCaptureImagesWorker__m_run_0 this l_timeHelper l_bufferedImage l_frame l_capturedImageEvent l_e;
+    while (1) {
+        jm_putF_3__hSOS(ScreenCaptureImagesWorker__uget_logUtil(this), jgetf_START(ScreenCaptureImagesWorker__uget_commonStrings(this)), this, jgetf_RUN(ScreenCaptureImagesWorker__uget_commonStrings(this)));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_setRunning_1__hZ(this, 1);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_timeHelper = TimeDelayHelper__new_1(1000);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        while (ScreenCaptureImagesWorker__u_isRunning_0(this)) {
+            jm_setStartTimeTNT_0(l_timeHelper);
+            if ((jexc ~= 0)) {
+                break;
+            }
+            l_bufferedImage = jr_aget(jm_getScreenAsBufferedImages_0(ScreenCaptureImagesWorker__uget_screenScavangerRobot(this)), 0);
+            if ((jexc ~= 0)) {
+                break;
+            }
+            l_frame = Long__new_1(ScreenCaptureImagesWorker__uget_index(this));
+            if ((jexc ~= 0)) {
+                break;
+            }
+            ScreenCaptureImagesWorker__sset_index((ScreenCaptureImagesWorker__sget_index() + 1));
+            jm_add_1__hO(CapturedBufferedImagesCacheSingleton__s_getInstance_0(), BufferedImageFrameCacheable__new_2(l_bufferedImage, l_frame));
+            if ((jexc ~= 0)) {
+                break;
+            }
+            l_capturedImageEvent = CapturedImageWorkerResultsEvent__new_3(this, l_frame, l_bufferedImage);
+            if ((jexc ~= 0)) {
+                break;
+            }
+            ScreenCaptureImagesWorker__u_fireEvent_1__hO(this, l_capturedImageEvent);
+            if ((jexc ~= 0)) {
+                break;
+            }
+            jm_putF_3__hSOS(ScreenCaptureImagesWorker__uget_logUtil(this), jr_concat(jgetf_ELAPSED(CommonLabels__s_getInstance_0()), jr_strOfLong(jm_getElapsedTNT_0(l_timeHelper))), this, jgetf_RUN(ScreenCaptureImagesWorker__uget_commonStrings(this)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+            jm_setRunning_1__hZ(this, 0);
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_putF_3__hSOS(ScreenCaptureImagesWorker__uget_logUtil(this), jgetf_END(ScreenCaptureImagesWorker__uget_commonStrings(this)), this, jgetf_RUN(ScreenCaptureImagesWorker__uget_commonStrings(this)));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(ScreenCaptureImagesWorker__uget_logUtil(this), jgetf_EXCEPTION(ScreenCaptureImagesWorker__uget_commonStrings(this)), this, jgetf_RUN(ScreenCaptureImagesWorker__uget_commonStrings(this)), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall BasicEventHandler__clinit 0
+! jcall BasicEventHandler__init_0 1
+! jcall BufferedImageFrameCacheable__new_2 2
+! jcall CapturedBufferedImagesCacheSingleton__s_getInstance_0 0
+! jcall CapturedImageWorkerResultsEvent__new_3 3
+! jcall CommonLabels__s_getInstance_0 0
+! jcall CommonStrings__s_getInstance_0 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall Long__new_1 1
+! jcall ProcessingFrameIndexFactory__s_next_0 0
+! jcall ScreenCaptureImagesWorker__clinit 0
+! jcall ScreenCaptureImagesWorker__initFields 1
+! jcall ScreenCaptureImagesWorker__init_0 1
+! jcall ScreenCaptureImagesWorker__sget_index 0
+! jcall ScreenCaptureImagesWorker__sset_index 1
+! jcall ScreenCaptureImagesWorker__u_fireEvent_1__hO 2
+! jcall ScreenCaptureImagesWorker__u_isRunning_0 1
+! jcall ScreenCaptureImagesWorker__uget_commonStrings 1
+! jcall ScreenCaptureImagesWorker__uget_index 1
+! jcall ScreenCaptureImagesWorker__uget_logUtil 1
+! jcall ScreenCaptureImagesWorker__uget_running 1
+! jcall ScreenCaptureImagesWorker__uget_screenScavangerRobot 1
+! jcall ScreenCaptureImagesWorker__uset_commonStrings 2
+! jcall ScreenCaptureImagesWorker__uset_logUtil 2
+! jcall ScreenCaptureImagesWorker__uset_running 2
+! jcall ScreenCaptureImagesWorker__uset_screenScavangerRobot 2
+! jcall ScreenScavangerRobot__new_0 0
+! jcall TimeDelayHelper__new_1 1
+! jcall jgetf_ELAPSED 1
+! jcall jgetf_END 1
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_RUN 1
+! jcall jgetf_START 1
+! jcall jm_add_1__hO 2
+! jcall jm_getElapsedTNT_0 1
+! jcall jm_getScreenAsBufferedImages_0 1
+! jcall jm_putF_3__hSOS 4
+! jcall jm_put_4__hSOSU 5
+! jcall jm_setRunning_1__hZ 2
+! jcall jm_setStartTimeTNT_0 1
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_catch 1
+! jcall jr_concat 2
+! jcall jr_strOfLong 1
+

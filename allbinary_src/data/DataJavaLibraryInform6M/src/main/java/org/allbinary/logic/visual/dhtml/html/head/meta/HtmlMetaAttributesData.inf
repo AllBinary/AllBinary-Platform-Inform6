@@ -1,0 +1,85 @@
+! jpackage org.allbinary.logic.visual.dhtml.html.head.meta
+! jclass HtmlMetaAttributesData extends Object
+! jfield HtmlMetaAttributesData NAME_VALUE HTTP_EQUIV_VALUE
+Global HtmlMetaAttributesData__sinit = 0;
+Global HtmlMetaAttributesData__sv_instance = 0;
+! jfn HtmlMetaAttributesData__sget_instance 0
+[ HtmlMetaAttributesData__sget_instance;
+    HtmlMetaAttributesData__clinit();
+    return HtmlMetaAttributesData__sv_instance;
+    return 0;
+];
+! jfn HtmlMetaAttributesData__sset_instance 1
+[ HtmlMetaAttributesData__sset_instance v;
+    HtmlMetaAttributesData__clinit();
+    HtmlMetaAttributesData__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn HtmlMetaAttributesData__clinit 0
+[ HtmlMetaAttributesData__clinit;
+    if ((HtmlMetaAttributesData__sinit ~= 0)) {
+        return 0;
+    }
+    HtmlMetaAttributesData__sinit = 1;
+    Object__clinit();
+    HtmlMetaAttributesData__sv_instance = HtmlMetaAttributesData__new_0();
+    return 0;
+    return 0;
+];
+! jfn HtmlMetaAttributesData__initFields 1
+[ HtmlMetaAttributesData__initFields this;
+    HtmlMetaAttributesData__uset_NAME_VALUE(this, jr_str(jr_lit(jls_b068931cc450442b)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    HtmlMetaAttributesData__uset_HTTP_EQUIV_VALUE(this, jr_str(jr_lit(jls_62442550ba331bf5)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn HtmlMetaAttributesData__s_getInstance_0 0
+[ HtmlMetaAttributesData__s_getInstance_0;
+    HtmlMetaAttributesData__clinit();
+    return HtmlMetaAttributesData__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn HtmlMetaAttributesData__init_0 1
+[ HtmlMetaAttributesData__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    HtmlMetaAttributesData__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn HtmlMetaAttributesData__new_0 0
+[ HtmlMetaAttributesData__new_0 this;
+    HtmlMetaAttributesData__clinit();
+    this = jnew(jcid_HtmlMetaAttributesData, jsize_HtmlMetaAttributesData);
+    HtmlMetaAttributesData__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jstr jls_62442550ba331bf5 104 116 116 112 45 101 113 117 105 118
+! jstr jls_b068931cc450442b 110 97 109 101
+! jcall HtmlMetaAttributesData__clinit 0
+! jcall HtmlMetaAttributesData__initFields 1
+! jcall HtmlMetaAttributesData__init_0 1
+! jcall HtmlMetaAttributesData__new_0 0
+! jcall HtmlMetaAttributesData__sget_instance 0
+! jcall HtmlMetaAttributesData__uset_HTTP_EQUIV_VALUE 2
+! jcall HtmlMetaAttributesData__uset_NAME_VALUE 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

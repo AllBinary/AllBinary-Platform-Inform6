@@ -1,0 +1,399 @@
+! jpackage org.allbinary.business.user
+! jclass UserData extends Object
+Global UserData__sinit = 0;
+Global UserData__sv_MAXLEN = 0;
+! jfn UserData__sget_MAXLEN 0
+[ UserData__sget_MAXLEN;
+    UserData__clinit();
+    return UserData__sv_MAXLEN;
+    return 0;
+];
+! jfn UserData__sset_MAXLEN 1
+[ UserData__sset_MAXLEN v;
+    UserData__clinit();
+    UserData__sv_MAXLEN = v;
+    return v;
+    return 0;
+];
+Global UserData__sv_NAME = 0;
+! jfn UserData__sget_NAME 0
+[ UserData__sget_NAME;
+    UserData__clinit();
+    return UserData__sv_NAME;
+    return 0;
+];
+! jfn UserData__sset_NAME 1
+[ UserData__sset_NAME v;
+    UserData__clinit();
+    UserData__sv_NAME = v;
+    return v;
+    return 0;
+];
+Global UserData__sv_USERNAME = 0;
+! jfn UserData__sget_USERNAME 0
+[ UserData__sget_USERNAME;
+    UserData__clinit();
+    return UserData__sv_USERNAME;
+    return 0;
+];
+! jfn UserData__sset_USERNAME 1
+[ UserData__sset_USERNAME v;
+    UserData__clinit();
+    UserData__sv_USERNAME = v;
+    return v;
+    return 0;
+];
+Global UserData__sv_PASSWORD = 0;
+! jfn UserData__sget_PASSWORD 0
+[ UserData__sget_PASSWORD;
+    UserData__clinit();
+    return UserData__sv_PASSWORD;
+    return 0;
+];
+! jfn UserData__sset_PASSWORD 1
+[ UserData__sset_PASSWORD v;
+    UserData__clinit();
+    UserData__sv_PASSWORD = v;
+    return v;
+    return 0;
+];
+Global UserData__sv_PREFIXNAME = 0;
+! jfn UserData__sget_PREFIXNAME 0
+[ UserData__sget_PREFIXNAME;
+    UserData__clinit();
+    return UserData__sv_PREFIXNAME;
+    return 0;
+];
+! jfn UserData__sset_PREFIXNAME 1
+[ UserData__sset_PREFIXNAME v;
+    UserData__clinit();
+    UserData__sv_PREFIXNAME = v;
+    return v;
+    return 0;
+];
+Global UserData__sv_FIRSTNAME = 0;
+! jfn UserData__sget_FIRSTNAME 0
+[ UserData__sget_FIRSTNAME;
+    UserData__clinit();
+    return UserData__sv_FIRSTNAME;
+    return 0;
+];
+! jfn UserData__sset_FIRSTNAME 1
+[ UserData__sset_FIRSTNAME v;
+    UserData__clinit();
+    UserData__sv_FIRSTNAME = v;
+    return v;
+    return 0;
+];
+Global UserData__sv_LASTNAME = 0;
+! jfn UserData__sget_LASTNAME 0
+[ UserData__sget_LASTNAME;
+    UserData__clinit();
+    return UserData__sv_LASTNAME;
+    return 0;
+];
+! jfn UserData__sset_LASTNAME 1
+[ UserData__sset_LASTNAME v;
+    UserData__clinit();
+    UserData__sv_LASTNAME = v;
+    return v;
+    return 0;
+];
+Global UserData__sv_MIDDLENAME = 0;
+! jfn UserData__sget_MIDDLENAME 0
+[ UserData__sget_MIDDLENAME;
+    UserData__clinit();
+    return UserData__sv_MIDDLENAME;
+    return 0;
+];
+! jfn UserData__sset_MIDDLENAME 1
+[ UserData__sset_MIDDLENAME v;
+    UserData__clinit();
+    UserData__sv_MIDDLENAME = v;
+    return v;
+    return 0;
+];
+Global UserData__sv_SUFFIXNAME = 0;
+! jfn UserData__sget_SUFFIXNAME 0
+[ UserData__sget_SUFFIXNAME;
+    UserData__clinit();
+    return UserData__sv_SUFFIXNAME;
+    return 0;
+];
+! jfn UserData__sset_SUFFIXNAME 1
+[ UserData__sset_SUFFIXNAME v;
+    UserData__clinit();
+    UserData__sv_SUFFIXNAME = v;
+    return v;
+    return 0;
+];
+Global UserData__sv_COMPANY = 0;
+! jfn UserData__sget_COMPANY 0
+[ UserData__sget_COMPANY;
+    UserData__clinit();
+    return UserData__sv_COMPANY;
+    return 0;
+];
+! jfn UserData__sset_COMPANY 1
+[ UserData__sset_COMPANY v;
+    UserData__clinit();
+    UserData__sv_COMPANY = v;
+    return v;
+    return 0;
+];
+Global UserData__sv_POSITIONATCOMPANY = 0;
+! jfn UserData__sget_POSITIONATCOMPANY 0
+[ UserData__sget_POSITIONATCOMPANY;
+    UserData__clinit();
+    return UserData__sv_POSITIONATCOMPANY;
+    return 0;
+];
+! jfn UserData__sset_POSITIONATCOMPANY 1
+[ UserData__sset_POSITIONATCOMPANY v;
+    UserData__clinit();
+    UserData__sv_POSITIONATCOMPANY = v;
+    return v;
+    return 0;
+];
+Global UserData__sv_MAINEMAIL = 0;
+! jfn UserData__sget_MAINEMAIL 0
+[ UserData__sget_MAINEMAIL;
+    UserData__clinit();
+    return UserData__sv_MAINEMAIL;
+    return 0;
+];
+! jfn UserData__sset_MAINEMAIL 1
+[ UserData__sset_MAINEMAIL v;
+    UserData__clinit();
+    UserData__sv_MAINEMAIL = v;
+    return v;
+    return 0;
+];
+Global UserData__sv_SECONDARYEMAIL = 0;
+! jfn UserData__sget_SECONDARYEMAIL 0
+[ UserData__sget_SECONDARYEMAIL;
+    UserData__clinit();
+    return UserData__sv_SECONDARYEMAIL;
+    return 0;
+];
+! jfn UserData__sset_SECONDARYEMAIL 1
+[ UserData__sset_SECONDARYEMAIL v;
+    UserData__clinit();
+    UserData__sv_SECONDARYEMAIL = v;
+    return v;
+    return 0;
+];
+Global UserData__sv_HOMEPHONE = 0;
+! jfn UserData__sget_HOMEPHONE 0
+[ UserData__sget_HOMEPHONE;
+    UserData__clinit();
+    return UserData__sv_HOMEPHONE;
+    return 0;
+];
+! jfn UserData__sset_HOMEPHONE 1
+[ UserData__sset_HOMEPHONE v;
+    UserData__clinit();
+    UserData__sv_HOMEPHONE = v;
+    return v;
+    return 0;
+];
+Global UserData__sv_CELLPHONE = 0;
+! jfn UserData__sget_CELLPHONE 0
+[ UserData__sget_CELLPHONE;
+    UserData__clinit();
+    return UserData__sv_CELLPHONE;
+    return 0;
+];
+! jfn UserData__sset_CELLPHONE 1
+[ UserData__sset_CELLPHONE v;
+    UserData__clinit();
+    UserData__sv_CELLPHONE = v;
+    return v;
+    return 0;
+];
+Global UserData__sv_WORKPHONE = 0;
+! jfn UserData__sget_WORKPHONE 0
+[ UserData__sget_WORKPHONE;
+    UserData__clinit();
+    return UserData__sv_WORKPHONE;
+    return 0;
+];
+! jfn UserData__sset_WORKPHONE 1
+[ UserData__sset_WORKPHONE v;
+    UserData__clinit();
+    UserData__sv_WORKPHONE = v;
+    return v;
+    return 0;
+];
+Global UserData__sv_OTHERCONTACT = 0;
+! jfn UserData__sget_OTHERCONTACT 0
+[ UserData__sget_OTHERCONTACT;
+    UserData__clinit();
+    return UserData__sv_OTHERCONTACT;
+    return 0;
+];
+! jfn UserData__sset_OTHERCONTACT 1
+[ UserData__sset_OTHERCONTACT v;
+    UserData__clinit();
+    UserData__sv_OTHERCONTACT = v;
+    return v;
+    return 0;
+];
+Global UserData__sv_ELECTRONICDEVICE = 0;
+! jfn UserData__sget_ELECTRONICDEVICE 0
+[ UserData__sget_ELECTRONICDEVICE;
+    UserData__clinit();
+    return UserData__sv_ELECTRONICDEVICE;
+    return 0;
+];
+! jfn UserData__sset_ELECTRONICDEVICE 1
+[ UserData__sset_ELECTRONICDEVICE v;
+    UserData__clinit();
+    UserData__sv_ELECTRONICDEVICE = v;
+    return v;
+    return 0;
+];
+Global UserData__sv_FAX = 0;
+! jfn UserData__sget_FAX 0
+[ UserData__sget_FAX;
+    UserData__clinit();
+    return UserData__sv_FAX;
+    return 0;
+];
+! jfn UserData__sset_FAX 1
+[ UserData__sset_FAX v;
+    UserData__clinit();
+    UserData__sv_FAX = v;
+    return v;
+    return 0;
+];
+Global UserData__sv_SECRET = 0;
+! jfn UserData__sget_SECRET 0
+[ UserData__sget_SECRET;
+    UserData__clinit();
+    return UserData__sv_SECRET;
+    return 0;
+];
+! jfn UserData__sset_SECRET 1
+[ UserData__sset_SECRET v;
+    UserData__clinit();
+    UserData__sv_SECRET = v;
+    return v;
+    return 0;
+];
+Global UserData__sv_PERMISSIONS = 0;
+! jfn UserData__sget_PERMISSIONS 0
+[ UserData__sget_PERMISSIONS;
+    UserData__clinit();
+    return UserData__sv_PERMISSIONS;
+    return 0;
+];
+! jfn UserData__sset_PERMISSIONS 1
+[ UserData__sset_PERMISSIONS v;
+    UserData__clinit();
+    UserData__sv_PERMISSIONS = v;
+    return v;
+    return 0;
+];
+Global UserData__sv_CONFIGURATION = 0;
+! jfn UserData__sget_CONFIGURATION 0
+[ UserData__sget_CONFIGURATION;
+    UserData__clinit();
+    return UserData__sv_CONFIGURATION;
+    return 0;
+];
+! jfn UserData__sset_CONFIGURATION 1
+[ UserData__sset_CONFIGURATION v;
+    UserData__clinit();
+    UserData__sv_CONFIGURATION = v;
+    return v;
+    return 0;
+];
+! jfn UserData__clinit 0
+[ UserData__clinit;
+    if ((UserData__sinit ~= 0)) {
+        return 0;
+    }
+    UserData__sinit = 1;
+    Object__clinit();
+    UserData__sv_MAXLEN = 250;
+    UserData__sv_NAME = jr_str(jr_lit(jls_dea413a1ea83026a));
+    UserData__sv_USERNAME = jr_str(jr_lit(jls_a0e679af0b0fbd35));
+    UserData__sv_PASSWORD = jr_str(jr_lit(jls_2defe850a8b38e4f));
+    UserData__sv_PREFIXNAME = jr_str(jr_lit(jls_fe9ef0bf0e8b9d8e));
+    UserData__sv_FIRSTNAME = jr_str(jr_lit(jls_d41f0caa8abc5087));
+    UserData__sv_LASTNAME = jr_str(jr_lit(jls_c46d22924a4cb5d2));
+    UserData__sv_MIDDLENAME = jr_str(jr_lit(jls_5771ed7428480e52));
+    UserData__sv_SUFFIXNAME = jr_str(jr_lit(jls_7eb042f331a35489));
+    UserData__sv_COMPANY = jr_str(jr_lit(jls_032c1b7cfb8f75d1));
+    UserData__sv_POSITIONATCOMPANY = jr_str(jr_lit(jls_47c7da8e514750e1));
+    UserData__sv_MAINEMAIL = jr_str(jr_lit(jls_7f15eda46cf6fb05));
+    UserData__sv_SECONDARYEMAIL = jr_str(jr_lit(jls_70d5f2cc1e90e9e1));
+    UserData__sv_HOMEPHONE = jr_str(jr_lit(jls_b161813def77b05d));
+    UserData__sv_CELLPHONE = jr_str(jr_lit(jls_73d919b7d1873ff4));
+    UserData__sv_WORKPHONE = jr_str(jr_lit(jls_88dc31b07e59e771));
+    UserData__sv_OTHERCONTACT = jr_str(jr_lit(jls_e13f17afdb677d40));
+    UserData__sv_ELECTRONICDEVICE = jr_str(jr_lit(jls_0a3138898acf8539));
+    UserData__sv_FAX = jr_str(jr_lit(jls_67ae307eb116a31b));
+    UserData__sv_SECRET = jr_str(jr_lit(jls_b81e27966646df26));
+    UserData__sv_PERMISSIONS = jr_str(jr_lit(jls_ffc247f55847c5b0));
+    UserData__sv_CONFIGURATION = jr_str(jr_lit(jls_f01bf39f8dfd35e0));
+    return 0;
+    return 0;
+];
+! jfn UserData__initFields 1
+[ UserData__initFields this;
+    return 0;
+    return 0;
+];
+! jfn UserData__init_0 1
+[ UserData__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UserData__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn UserData__new_0 0
+[ UserData__new_0 this;
+    UserData__clinit();
+    this = jnew(jcid_UserData, jsize_UserData);
+    UserData__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jstr jls_032c1b7cfb8f75d1 67 85 83 84 79 77 69 82 95 67 79 77 80 65 78 89
+! jstr jls_0a3138898acf8539 67 85 83 84 79 77 69 82 95 69 76 69 67 84 82 79 78 73 67 95 68 69 86 73 67 69
+! jstr jls_2defe850a8b38e4f 67 85 83 84 79 77 69 82 95 80 65 83 83 87 79 82 68
+! jstr jls_47c7da8e514750e1 67 85 83 84 79 77 69 82 95 80 79 83 73 84 73 79 78 95 65 84 95 67 79 77 80 65 78 89
+! jstr jls_5771ed7428480e52 67 85 83 84 79 77 69 82 95 77 73 68 68 76 69 95 78 65 77 69
+! jstr jls_67ae307eb116a31b 67 85 83 84 79 77 69 82 95 70 65 88
+! jstr jls_70d5f2cc1e90e9e1 67 85 83 84 79 77 69 82 95 83 69 67 79 78 68 65 82 89 95 69 77 65 73 76
+! jstr jls_73d919b7d1873ff4 67 85 83 84 79 77 69 82 95 67 69 76 76 95 80 72 79 78 69
+! jstr jls_7eb042f331a35489 67 85 83 84 79 77 69 82 95 83 85 70 70 73 88 95 78 65 77 69
+! jstr jls_7f15eda46cf6fb05 67 85 83 84 79 77 69 82 95 77 65 73 78 95 69 77 65 73 76
+! jstr jls_88dc31b07e59e771 67 85 83 84 79 77 69 82 95 87 79 82 75 95 80 72 79 78 69
+! jstr jls_a0e679af0b0fbd35 67 85 83 84 79 77 69 82 95 85 83 69 82 95 78 65 77 69
+! jstr jls_b161813def77b05d 67 85 83 84 79 77 69 82 95 72 79 77 69 95 80 72 79 78 69
+! jstr jls_b81e27966646df26 67 85 83 84 79 77 69 82 95 83 69 67 82 69 84
+! jstr jls_c46d22924a4cb5d2 67 85 83 84 79 77 69 82 95 76 65 83 84 95 78 65 77 69
+! jstr jls_d41f0caa8abc5087 67 85 83 84 79 77 69 82 95 70 73 82 83 84 95 78 65 77 69
+! jstr jls_dea413a1ea83026a 85 83 69 82 95 78 65 77 69
+! jstr jls_e13f17afdb677d40 67 85 83 84 79 77 69 82 95 79 84 72 69 82 95 67 79 78 84 65 67 84
+! jstr jls_f01bf39f8dfd35e0 67 85 83 84 79 77 69 82 95 67 79 78 70 73 71 85 82 65 84 73 79 78
+! jstr jls_fe9ef0bf0e8b9d8e 67 85 83 84 79 77 69 82 95 80 82 69 70 73 88 95 78 65 77 69
+! jstr jls_ffc247f55847c5b0 67 85 83 84 79 77 69 82 95 80 69 82 77 73 83 83 73 79 78 83
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall UserData__clinit 0
+! jcall UserData__initFields 1
+! jcall UserData__init_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

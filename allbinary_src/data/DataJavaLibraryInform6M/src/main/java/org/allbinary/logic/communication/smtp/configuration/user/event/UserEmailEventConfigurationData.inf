@@ -1,0 +1,80 @@
+! jpackage org.allbinary.logic.communication.smtp.configuration.user.event
+! jclass UserEmailEventConfigurationData extends Object
+Global UserEmailEventConfigurationData__sinit = 0;
+Global UserEmailEventConfigurationData__sv_NAME = 0;
+! jfn UserEmailEventConfigurationData__sget_NAME 0
+[ UserEmailEventConfigurationData__sget_NAME;
+    UserEmailEventConfigurationData__clinit();
+    return UserEmailEventConfigurationData__sv_NAME;
+    return 0;
+];
+! jfn UserEmailEventConfigurationData__sset_NAME 1
+[ UserEmailEventConfigurationData__sset_NAME v;
+    UserEmailEventConfigurationData__clinit();
+    UserEmailEventConfigurationData__sv_NAME = v;
+    return v;
+    return 0;
+];
+Global UserEmailEventConfigurationData__sv_LISTENER_CLASSPATH = 0;
+! jfn UserEmailEventConfigurationData__sget_LISTENER_CLASSPATH 0
+[ UserEmailEventConfigurationData__sget_LISTENER_CLASSPATH;
+    UserEmailEventConfigurationData__clinit();
+    return UserEmailEventConfigurationData__sv_LISTENER_CLASSPATH;
+    return 0;
+];
+! jfn UserEmailEventConfigurationData__sset_LISTENER_CLASSPATH 1
+[ UserEmailEventConfigurationData__sset_LISTENER_CLASSPATH v;
+    UserEmailEventConfigurationData__clinit();
+    UserEmailEventConfigurationData__sv_LISTENER_CLASSPATH = v;
+    return v;
+    return 0;
+];
+! jfn UserEmailEventConfigurationData__clinit 0
+[ UserEmailEventConfigurationData__clinit;
+    if ((UserEmailEventConfigurationData__sinit ~= 0)) {
+        return 0;
+    }
+    UserEmailEventConfigurationData__sinit = 1;
+    Object__clinit();
+    UserEmailEventConfigurationData__sv_NAME = jr_str(jr_lit(jls_6815d5abf213c7f5));
+    UserEmailEventConfigurationData__sv_LISTENER_CLASSPATH = jr_str(jr_lit(jls_51a489e1408911b0));
+    return 0;
+    return 0;
+];
+! jfn UserEmailEventConfigurationData__initFields 1
+[ UserEmailEventConfigurationData__initFields this;
+    return 0;
+    return 0;
+];
+! jfn UserEmailEventConfigurationData__init_0 1
+[ UserEmailEventConfigurationData__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UserEmailEventConfigurationData__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn UserEmailEventConfigurationData__new_0 0
+[ UserEmailEventConfigurationData__new_0 this;
+    UserEmailEventConfigurationData__clinit();
+    this = jnew(jcid_UserEmailEventConfigurationData, jsize_UserEmailEventConfigurationData);
+    UserEmailEventConfigurationData__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jstr jls_51a489e1408911b0 69 77 65 73 76 95 69 86 69 78 84 95 67 79 78 70 73 71 85 82 65 84 73 79 78 95 76 73 83 84 69 78 69 82 95 67 76 65 83 83 80 65 84 72
+! jstr jls_6815d5abf213c7f5 69 77 65 73 76 95 69 86 69 78 84 95 67 79 78 70 73 71 85 82 65 84 73 79 78 95 78 65 77 69
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall UserEmailEventConfigurationData__clinit 0
+! jcall UserEmailEventConfigurationData__initFields 1
+! jcall UserEmailEventConfigurationData__init_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

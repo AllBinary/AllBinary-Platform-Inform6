@@ -1,0 +1,70 @@
+! jpackage org.allbinary.business.context.modules.storefront.statistics.inventory
+! jclass StoreFrontInventoryStatisticsView extends Object implements DomNodeInterface
+! jfield StoreFrontInventoryStatisticsView storeFrontInventoryStatisticsInterface
+Global StoreFrontInventoryStatisticsView__sinit = 0;
+! jfn StoreFrontInventoryStatisticsView__clinit 0
+[ StoreFrontInventoryStatisticsView__clinit;
+    if ((StoreFrontInventoryStatisticsView__sinit ~= 0)) {
+        return 0;
+    }
+    StoreFrontInventoryStatisticsView__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn StoreFrontInventoryStatisticsView__initFields 1
+[ StoreFrontInventoryStatisticsView__initFields this;
+    return 0;
+    return 0;
+];
+! jfn StoreFrontInventoryStatisticsView__init_1 2
+[ StoreFrontInventoryStatisticsView__init_1 this p_storeFrontInventoryStatisticsInterface l_storeFrontInventoryStatisticsInterface;
+    l_storeFrontInventoryStatisticsInterface = p_storeFrontInventoryStatisticsInterface;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    StoreFrontInventoryStatisticsView__initFields(this);
+    StoreFrontInventoryStatisticsView__uset_storeFrontInventoryStatisticsInterface(this, l_storeFrontInventoryStatisticsInterface);
+    return 0;
+    return 0;
+];
+! jfn StoreFrontInventoryStatisticsView__new_1 1
+[ StoreFrontInventoryStatisticsView__new_1 p_storeFrontInventoryStatisticsInterface this;
+    StoreFrontInventoryStatisticsView__clinit();
+    this = jnew(jcid_StoreFrontInventoryStatisticsView, jsize_StoreFrontInventoryStatisticsView);
+    StoreFrontInventoryStatisticsView__init_1(this, p_storeFrontInventoryStatisticsInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn StoreFrontInventoryStatisticsView__m_toXmlNode_1__pO 2
+[ StoreFrontInventoryStatisticsView__m_toXmlNode_1__pO this p_document l_document l_hashMap l_node;
+    l_document = p_document;
+    l_hashMap = jm_toHashMap_0(StoreFrontInventoryStatisticsView__uget_storeFrontInventoryStatisticsInterface(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_node = ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, jgetf_NAME(StoreFrontInventoryStatisticsData__s_getInstance_0()), l_hashMap);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_node;
+    return 0;
+    return 0;
+];
+! jcall ModDomHelper__s_createNameValueNodes_3__hOSO 3
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StoreFrontInventoryStatisticsData__s_getInstance_0 0
+! jcall StoreFrontInventoryStatisticsView__clinit 0
+! jcall StoreFrontInventoryStatisticsView__initFields 1
+! jcall StoreFrontInventoryStatisticsView__init_1 2
+! jcall StoreFrontInventoryStatisticsView__uget_storeFrontInventoryStatisticsInterface 1
+! jcall StoreFrontInventoryStatisticsView__uset_storeFrontInventoryStatisticsInterface 2
+! jcall jgetf_NAME 1
+! jcall jm_toHashMap_0 1
+! jcall jnew 2
+

@@ -1,0 +1,46 @@
+! jpackage org.allbinary.input.magnetic.field
+! jclass AllBinaryMagneticFieldSensor extends AllBinarySensor
+Global AllBinaryMagneticFieldSensor__sinit = 0;
+! jfn AllBinaryMagneticFieldSensor__clinit 0
+[ AllBinaryMagneticFieldSensor__clinit;
+    if ((AllBinaryMagneticFieldSensor__sinit ~= 0)) {
+        return 0;
+    }
+    AllBinaryMagneticFieldSensor__sinit = 1;
+    AllBinarySensor__clinit();
+    return 0;
+    return 0;
+];
+! jfn AllBinaryMagneticFieldSensor__initFields 1
+[ AllBinaryMagneticFieldSensor__initFields this;
+    return 0;
+    return 0;
+];
+! jfn AllBinaryMagneticFieldSensor__init_0 1
+[ AllBinaryMagneticFieldSensor__init_0 this;
+    AllBinarySensor__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AllBinaryMagneticFieldSensor__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn AllBinaryMagneticFieldSensor__new_0 0
+[ AllBinaryMagneticFieldSensor__new_0 this;
+    AllBinaryMagneticFieldSensor__clinit();
+    this = jnew(jcid_AllBinaryMagneticFieldSensor, jsize_AllBinaryMagneticFieldSensor);
+    AllBinaryMagneticFieldSensor__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall AllBinaryMagneticFieldSensor__clinit 0
+! jcall AllBinaryMagneticFieldSensor__initFields 1
+! jcall AllBinaryMagneticFieldSensor__init_0 1
+! jcall AllBinarySensor__clinit 0
+! jcall AllBinarySensor__init_0 1
+! jcall jnew 2
+

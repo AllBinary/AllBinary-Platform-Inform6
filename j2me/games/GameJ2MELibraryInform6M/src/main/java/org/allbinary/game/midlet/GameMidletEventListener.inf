@@ -1,0 +1,14 @@
+! jpackage org.allbinary.game.midlet
+! jinterface GameMidletEventListener extends EventListenerInterface
+! jabstract GameMidletEventListener onGameEnd_1
+Global GameMidletEventListener__sinit = 0;
+! jfn GameMidletEventListener__clinit 0
+[ GameMidletEventListener__clinit;
+    if ((GameMidletEventListener__sinit ~= 0)) {
+        return 0;
+    }
+    GameMidletEventListener__sinit = 1;
+    return 0;
+    return 0;
+];
+

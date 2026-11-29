@@ -1,0 +1,91 @@
+! jpackage org.allbinary.game.input.form
+! jclass PrimaryWaypointHelper extends Object
+! jfield PrimaryWaypointHelper waypointLayer
+Global PrimaryWaypointHelper__sinit = 0;
+Global PrimaryWaypointHelper__sv_instance = 0;
+! jfn PrimaryWaypointHelper__sget_instance 0
+[ PrimaryWaypointHelper__sget_instance;
+    PrimaryWaypointHelper__clinit();
+    return PrimaryWaypointHelper__sv_instance;
+    return 0;
+];
+! jfn PrimaryWaypointHelper__sset_instance 1
+[ PrimaryWaypointHelper__sset_instance v;
+    PrimaryWaypointHelper__clinit();
+    PrimaryWaypointHelper__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn PrimaryWaypointHelper__clinit 0
+[ PrimaryWaypointHelper__clinit;
+    if ((PrimaryWaypointHelper__sinit ~= 0)) {
+        return 0;
+    }
+    PrimaryWaypointHelper__sinit = 1;
+    Object__clinit();
+    PrimaryWaypointHelper__sv_instance = PrimaryWaypointHelper__new_0();
+    return 0;
+    return 0;
+];
+! jfn PrimaryWaypointHelper__initFields 1
+[ PrimaryWaypointHelper__initFields this;
+    PrimaryWaypointHelper__uset_waypointLayer(this, NullPathFindingLayer__sget_NULL_PATH_FINDING_LAYER());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn PrimaryWaypointHelper__s_getInstance_0 0
+[ PrimaryWaypointHelper__s_getInstance_0;
+    PrimaryWaypointHelper__clinit();
+    return PrimaryWaypointHelper__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn PrimaryWaypointHelper__init_0 1
+[ PrimaryWaypointHelper__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PrimaryWaypointHelper__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn PrimaryWaypointHelper__new_0 0
+[ PrimaryWaypointHelper__new_0 this;
+    PrimaryWaypointHelper__clinit();
+    this = jnew(jcid_PrimaryWaypointHelper, jsize_PrimaryWaypointHelper);
+    PrimaryWaypointHelper__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn PrimaryWaypointHelper__m_getWaypointLayer_0 1
+[ PrimaryWaypointHelper__m_getWaypointLayer_0 this;
+    return PrimaryWaypointHelper__uget_waypointLayer(this);
+    return 0;
+    return 0;
+];
+! jfn PrimaryWaypointHelper__m_setWaypointLayer_1__pO 2
+[ PrimaryWaypointHelper__m_setWaypointLayer_1__pO this p_waypointLayer l_waypointLayer;
+    l_waypointLayer = p_waypointLayer;
+    PrimaryWaypointHelper__uset_waypointLayer(this, l_waypointLayer);
+    return 0;
+    return 0;
+];
+! jcall NullPathFindingLayer__sget_NULL_PATH_FINDING_LAYER 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall PrimaryWaypointHelper__clinit 0
+! jcall PrimaryWaypointHelper__initFields 1
+! jcall PrimaryWaypointHelper__init_0 1
+! jcall PrimaryWaypointHelper__new_0 0
+! jcall PrimaryWaypointHelper__sget_instance 0
+! jcall PrimaryWaypointHelper__uget_waypointLayer 1
+! jcall PrimaryWaypointHelper__uset_waypointLayer 2
+! jcall jnew 2
+

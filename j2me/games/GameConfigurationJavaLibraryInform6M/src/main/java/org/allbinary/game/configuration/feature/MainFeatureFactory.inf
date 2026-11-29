@@ -1,0 +1,103 @@
+! jpackage org.allbinary.game.configuration.feature
+! jclass MainFeatureFactory extends Object
+! jfield MainFeatureFactory FULL_SCREEN TITLE_BAR STATIC LOAD_ONDEMAND LOAD_ALL
+Global MainFeatureFactory__sinit = 0;
+Global MainFeatureFactory__sv_instance = 0;
+! jfn MainFeatureFactory__sget_instance 0
+[ MainFeatureFactory__sget_instance;
+    MainFeatureFactory__clinit();
+    return MainFeatureFactory__sv_instance;
+    return 0;
+];
+! jfn MainFeatureFactory__sset_instance 1
+[ MainFeatureFactory__sset_instance v;
+    MainFeatureFactory__clinit();
+    MainFeatureFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn MainFeatureFactory__clinit 0
+[ MainFeatureFactory__clinit;
+    if ((MainFeatureFactory__sinit ~= 0)) {
+        return 0;
+    }
+    MainFeatureFactory__sinit = 1;
+    Object__clinit();
+    MainFeatureFactory__sv_instance = MainFeatureFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn MainFeatureFactory__initFields 1
+[ MainFeatureFactory__initFields this;
+    MainFeatureFactory__uset_FULL_SCREEN(this, Feature__new_1(jr_str(jr_lit(jls_8a8e57b1911b99b9))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MainFeatureFactory__uset_TITLE_BAR(this, Feature__new_1(jr_str(jr_lit(jls_3d3d0373dd51c7b5))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MainFeatureFactory__uset_STATIC(this, Feature__new_1(jr_str(jr_lit(jls_9660b3fe4923d269))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MainFeatureFactory__uset_LOAD_ONDEMAND(this, Feature__new_1(jr_str(jr_lit(jls_059a8db9ae78e72e))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MainFeatureFactory__uset_LOAD_ALL(this, Feature__new_1(jr_str(jr_lit(jls_e256a1015790e22d))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn MainFeatureFactory__init_0 1
+[ MainFeatureFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return MainFeatureFactory__initFields(this);
+    return 0;
+];
+! jfn MainFeatureFactory__new_0 0
+[ MainFeatureFactory__new_0 this;
+    MainFeatureFactory__clinit();
+    this = jnew(jcid_MainFeatureFactory, jsize_MainFeatureFactory);
+    MainFeatureFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn MainFeatureFactory__s_getInstance_0 0
+[ MainFeatureFactory__s_getInstance_0;
+    MainFeatureFactory__clinit();
+    return MainFeatureFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jstr jls_059a8db9ae78e72e 76 111 97 100 32 79 110 68 101 109 97 110 100
+! jstr jls_3d3d0373dd51c7b5 84 105 116 108 101 32 66 97 114
+! jstr jls_8a8e57b1911b99b9 70 117 108 108 32 83 99 114 101 101 110
+! jstr jls_9660b3fe4923d269 83 116 97 116 105 99 32 68 101 112 101 110 100 101 110 116 32 70 101 97 116 117 114 101
+! jstr jls_e256a1015790e22d 76 111 97 100 32 65 108 108
+! jcall Feature__new_1 1
+! jcall MainFeatureFactory__clinit 0
+! jcall MainFeatureFactory__initFields 1
+! jcall MainFeatureFactory__init_0 1
+! jcall MainFeatureFactory__new_0 0
+! jcall MainFeatureFactory__sget_instance 0
+! jcall MainFeatureFactory__uset_FULL_SCREEN 2
+! jcall MainFeatureFactory__uset_LOAD_ALL 2
+! jcall MainFeatureFactory__uset_LOAD_ONDEMAND 2
+! jcall MainFeatureFactory__uset_STATIC 2
+! jcall MainFeatureFactory__uset_TITLE_BAR 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

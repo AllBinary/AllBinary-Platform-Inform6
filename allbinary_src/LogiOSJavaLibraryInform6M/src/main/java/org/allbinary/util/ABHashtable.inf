@@ -1,0 +1,70 @@
+! jpackage org.allbinary.util
+! jclass ABHashtable extends Hashtable
+Global ABHashtable__sinit = 0;
+! jfn ABHashtable__clinit 0
+[ ABHashtable__clinit;
+    if ((ABHashtable__sinit ~= 0)) {
+        return 0;
+    }
+    ABHashtable__sinit = 1;
+    Hashtable__clinit();
+    return 0;
+    return 0;
+];
+! jfn ABHashtable__initFields 1
+[ ABHashtable__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ABHashtable__init_1 2
+[ ABHashtable__init_1 this p_initialCapacity l_initialCapacity;
+    l_initialCapacity = p_initialCapacity;
+    Hashtable__init_1(this, l_initialCapacity);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ABHashtable__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn ABHashtable__new_1 1
+[ ABHashtable__new_1 p_initialCapacity this;
+    ABHashtable__clinit();
+    this = jnew(jcid_ABHashtable, jsize_ABHashtable);
+    ABHashtable__init_1(this, p_initialCapacity);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ABHashtable__init_0 1
+[ ABHashtable__init_0 this;
+    Hashtable__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ABHashtable__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn ABHashtable__new_0 0
+[ ABHashtable__new_0 this;
+    ABHashtable__clinit();
+    this = jnew(jcid_ABHashtable, jsize_ABHashtable);
+    ABHashtable__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall ABHashtable__clinit 0
+! jcall ABHashtable__initFields 1
+! jcall ABHashtable__init_0 1
+! jcall ABHashtable__init_1 2
+! jcall Hashtable__clinit 0
+! jcall Hashtable__init_0 1
+! jcall Hashtable__init_1 2
+! jcall jnew 2
+

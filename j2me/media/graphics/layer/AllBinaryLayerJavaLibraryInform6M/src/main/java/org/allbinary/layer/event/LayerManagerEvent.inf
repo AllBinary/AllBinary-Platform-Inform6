@@ -1,0 +1,111 @@
+! jpackage org.allbinary.layer.event
+! jclass LayerManagerEvent extends AllBinaryEventObject
+! jfield LayerManagerEvent layerInterface crud
+Global LayerManagerEvent__sinit = 0;
+! jfn LayerManagerEvent__clinit 0
+[ LayerManagerEvent__clinit;
+    if ((LayerManagerEvent__sinit ~= 0)) {
+        return 0;
+    }
+    LayerManagerEvent__sinit = 1;
+    AllBinaryEventObject__clinit();
+    return 0;
+    return 0;
+];
+! jfn LayerManagerEvent__initFields 1
+[ LayerManagerEvent__initFields this;
+    LayerManagerEvent__uset_layerInterface(this, AllBinaryLayer__sget_NULL_ALLBINARY_LAYER());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn LayerManagerEvent__init_2 3
+[ LayerManagerEvent__init_2 this p_layerManager p_crud l_layerManager l_crud;
+    l_layerManager = p_layerManager;
+    l_crud = p_crud;
+    AllBinaryEventObject__init_1(this, l_layerManager);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    LayerManagerEvent__initFields(this);
+    LayerManagerEvent__uset_crud(this, l_crud);
+    return 0;
+    return 0;
+];
+! jfn LayerManagerEvent__new_2 2
+[ LayerManagerEvent__new_2 p_layerManager p_crud this;
+    LayerManagerEvent__clinit();
+    this = jnew(jcid_LayerManagerEvent, jsize_LayerManagerEvent);
+    LayerManagerEvent__init_2(this, p_layerManager, p_crud);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn LayerManagerEvent__m_getLayerInterface_0 1
+[ LayerManagerEvent__m_getLayerInterface_0 this;
+    return LayerManagerEvent__uget_layerInterface(this);
+    return 0;
+    return 0;
+];
+! jfn LayerManagerEvent__m_setLayerInterface_1__pO 2
+[ LayerManagerEvent__m_setLayerInterface_1__pO this p_layerInterface l_layerInterface;
+    l_layerInterface = p_layerInterface;
+    LayerManagerEvent__uset_layerInterface(this, l_layerInterface);
+    return 0;
+    return 0;
+];
+! jfn LayerManagerEvent__m_toString_0 1
+[ LayerManagerEvent__m_toString_0 this l_stringBuffer;
+    l_stringBuffer = StringMaker__new_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_fb9409898b6829f6)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_f53fc928687a8a73)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_toString_0(jm_getLayerInterface_0(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_1396d6a6471acb3c)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, LayerManagerEvent__uget_crud(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0;
+    return 0;
+];
+! jstr jls_1396d6a6471acb3c 10 67 82 85 68 58 32
+! jstr jls_f53fc928687a8a73 76 97 121 101 114 73 110 116 101 114 102 97 99 101 58 32
+! jstr jls_fb9409898b6829f6 76 97 121 101 114 77 97 110 97 103 101 114 69 118 101 110 116 58 32 10
+! jcall AllBinaryEventObject__clinit 0
+! jcall AllBinaryEventObject__init_1 2
+! jcall AllBinaryLayer__sget_NULL_ALLBINARY_LAYER 0
+! jcall LayerManagerEvent__clinit 0
+! jcall LayerManagerEvent__initFields 1
+! jcall LayerManagerEvent__init_2 3
+! jcall LayerManagerEvent__uget_crud 1
+! jcall LayerManagerEvent__uget_layerInterface 1
+! jcall LayerManagerEvent__uset_crud 2
+! jcall LayerManagerEvent__uset_layerInterface 2
+! jcall StringMaker__new_0 0
+! jcall jm_append_1__hS 2
+! jcall jm_getLayerInterface_0 1
+! jcall jm_toString_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

@@ -1,0 +1,212 @@
+! jpackage org.allbinary.android.input.motion.button
+! jclass TouchButtonAndroidResources extends Init
+Global TouchButtonAndroidResources__sinit = 0;
+! jfn TouchButtonAndroidResources__clinit 0
+[ TouchButtonAndroidResources__clinit;
+    if ((TouchButtonAndroidResources__sinit ~= 0)) {
+        return 0;
+    }
+    TouchButtonAndroidResources__sinit = 1;
+    Init__clinit();
+    return 0;
+    return 0;
+];
+! jfn TouchButtonAndroidResources__initFields 1
+[ TouchButtonAndroidResources__initFields this;
+    return 0;
+    return 0;
+];
+! jfn TouchButtonAndroidResources__init_0 1
+[ TouchButtonAndroidResources__init_0 this;
+    Init__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return TouchButtonAndroidResources__initFields(this);
+    return 0;
+];
+! jfn TouchButtonAndroidResources__new_0 0
+[ TouchButtonAndroidResources__new_0 this;
+    TouchButtonAndroidResources__clinit();
+    this = jnew(jcid_TouchButtonAndroidResources, jsize_TouchButtonAndroidResources);
+    TouchButtonAndroidResources__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn TouchButtonAndroidResources__m_init_0 1
+[ TouchButtonAndroidResources__m_init_0 this l_resourceUtil l_androidResources l_RESOURCE_STRING_ARRAY l_RESOURCE_ARRAY l_index jfirst_N70302;
+    l_resourceUtil = ResourceUtil__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_androidResources = AndroidResources__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_RESOURCE_STRING_ARRAY = jr_ai1(jr_ai8(jr_newArray(9), 0, TouchButtonBlankResource__s_getInstance_0(), TouchButtonGenericActionResource__s_getInstance_0(), TouchButtonStartResource__s_getInstance_0(), TouchButtonUpResource__s_getInstance_0(), TouchButtonDownResource__s_getInstance_0(), TouchButtonTurnLeftResource__s_getInstance_0(), TouchButtonTurnRightResource__s_getInstance_0(), TouchButtonStrafeLeftResource__s_getInstance_0()), 8, TouchButtonStrafeRightResource__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_RESOURCE_ARRAY = jr_newArray(jr_alen(l_RESOURCE_STRING_ARRAY));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((jgetf_STANDARD_BUTTON_SIZE(CommonButtons__s_getInstance_0()) == 128)) {
+        jr_aset(l_RESOURCE_ARRAY, 0, jgetf_touch_button_128_by_128(jgetf_raw(l_androidResources)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jr_aset(l_RESOURCE_ARRAY, 1, jgetf_touch_button_generic_action_128_by_128(jgetf_raw(l_androidResources)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jr_aset(l_RESOURCE_ARRAY, 2, jgetf_touch_button_start_128_by_128(jgetf_raw(l_androidResources)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jr_aset(l_RESOURCE_ARRAY, 3, jgetf_touch_button_up_arrow_128_by_128(jgetf_raw(l_androidResources)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jr_aset(l_RESOURCE_ARRAY, 4, jgetf_touch_button_down_arrow_128_by_128(jgetf_raw(l_androidResources)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jr_aset(l_RESOURCE_ARRAY, 5, jgetf_touch_button_turn_left_arrow_128_by_128(jgetf_raw(l_androidResources)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jr_aset(l_RESOURCE_ARRAY, 6, jgetf_touch_button_turn_right_arrow_128_by_128(jgetf_raw(l_androidResources)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jr_aset(l_RESOURCE_ARRAY, 7, jgetf_touch_button_strafe_left_arrow_128_by_128(jgetf_raw(l_androidResources)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jr_aset(l_RESOURCE_ARRAY, 8, jgetf_touch_button_strafe_right_arrow_128_by_128(jgetf_raw(l_androidResources)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        if (jm_isOverScan_0(jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0()))) {
+            jm_addResource_2__hSU(l_resourceUtil, jgetf_HINT(jr_aget(l_RESOURCE_STRING_ARRAY, 2)), Integer__s_valueOf_1__hI(jgetf_ouya_o(jgetf_raw(l_androidResources))));
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+    }
+    else {
+        jr_aset(l_RESOURCE_ARRAY, 0, jgetf_touch_button_64_by_64(jgetf_raw(l_androidResources)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jr_aset(l_RESOURCE_ARRAY, 1, jgetf_touch_button_generic_action_64_by_64(jgetf_raw(l_androidResources)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jr_aset(l_RESOURCE_ARRAY, 2, jgetf_touch_button_start_64_by_64(jgetf_raw(l_androidResources)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jr_aset(l_RESOURCE_ARRAY, 3, jgetf_touch_button_up_arrow_64_by_64(jgetf_raw(l_androidResources)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jr_aset(l_RESOURCE_ARRAY, 4, jgetf_touch_button_down_arrow_64_by_64(jgetf_raw(l_androidResources)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jr_aset(l_RESOURCE_ARRAY, 5, jgetf_touch_button_turn_left_arrow_64_by_64(jgetf_raw(l_androidResources)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jr_aset(l_RESOURCE_ARRAY, 6, jgetf_touch_button_turn_right_arrow_64_by_64(jgetf_raw(l_androidResources)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jr_aset(l_RESOURCE_ARRAY, 7, jgetf_touch_button_strafe_left_arrow_64_by_64(jgetf_raw(l_androidResources)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jr_aset(l_RESOURCE_ARRAY, 8, jgetf_touch_button_strafe_right_arrow_64_by_64(jgetf_raw(l_androidResources)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    l_index = 0;
+    jfirst_N70302 = 1;
+    while (1) {
+        if ((~~ jfirst_N70302)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N70302 = 0;
+        if ((~~ (l_index < jr_alen(l_RESOURCE_ARRAY)))) {
+            break;
+        }
+        jm_addResource_2__hSU(l_resourceUtil, jgetf_RESOURCE(jr_aget(l_RESOURCE_STRING_ARRAY, l_index)), Integer__s_valueOf_1__hI(jr_aget(l_RESOURCE_ARRAY, l_index)));
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall AndroidResources__s_getInstance_0 0
+! jcall CommonButtons__s_getInstance_0 0
+! jcall Init__clinit 0
+! jcall Init__init_0 1
+! jcall Integer__s_valueOf_1__hI 1
+! jcall OperatingSystemFactory__s_getInstance_0 0
+! jcall ResourceUtil__s_getInstance_0 0
+! jcall TouchButtonAndroidResources__clinit 0
+! jcall TouchButtonAndroidResources__initFields 1
+! jcall TouchButtonAndroidResources__init_0 1
+! jcall TouchButtonBlankResource__s_getInstance_0 0
+! jcall TouchButtonDownResource__s_getInstance_0 0
+! jcall TouchButtonGenericActionResource__s_getInstance_0 0
+! jcall TouchButtonStartResource__s_getInstance_0 0
+! jcall TouchButtonStrafeLeftResource__s_getInstance_0 0
+! jcall TouchButtonStrafeRightResource__s_getInstance_0 0
+! jcall TouchButtonTurnLeftResource__s_getInstance_0 0
+! jcall TouchButtonTurnRightResource__s_getInstance_0 0
+! jcall TouchButtonUpResource__s_getInstance_0 0
+! jcall jgetf_HINT 1
+! jcall jgetf_RESOURCE 1
+! jcall jgetf_STANDARD_BUTTON_SIZE 1
+! jcall jgetf_ouya_o 1
+! jcall jgetf_raw 1
+! jcall jgetf_touch_button_128_by_128 1
+! jcall jgetf_touch_button_64_by_64 1
+! jcall jgetf_touch_button_down_arrow_128_by_128 1
+! jcall jgetf_touch_button_down_arrow_64_by_64 1
+! jcall jgetf_touch_button_generic_action_128_by_128 1
+! jcall jgetf_touch_button_generic_action_64_by_64 1
+! jcall jgetf_touch_button_start_128_by_128 1
+! jcall jgetf_touch_button_start_64_by_64 1
+! jcall jgetf_touch_button_strafe_left_arrow_128_by_128 1
+! jcall jgetf_touch_button_strafe_left_arrow_64_by_64 1
+! jcall jgetf_touch_button_strafe_right_arrow_128_by_128 1
+! jcall jgetf_touch_button_strafe_right_arrow_64_by_64 1
+! jcall jgetf_touch_button_turn_left_arrow_128_by_128 1
+! jcall jgetf_touch_button_turn_left_arrow_64_by_64 1
+! jcall jgetf_touch_button_turn_right_arrow_128_by_128 1
+! jcall jgetf_touch_button_turn_right_arrow_64_by_64 1
+! jcall jgetf_touch_button_up_arrow_128_by_128 1
+! jcall jgetf_touch_button_up_arrow_64_by_64 1
+! jcall jm_addResource_2__hSU 3
+! jcall jm_getOperatingSystemInstance_0 1
+! jcall jm_isOverScan_0 1
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_ai1 3
+! jcall jr_ai8 10
+! jcall jr_alen 1
+! jcall jr_aset 3
+! jcall jr_newArray 1
+

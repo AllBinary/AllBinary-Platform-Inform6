@@ -1,0 +1,55 @@
+! jpackage org.allbinary.game.ag.ai.scroller
+! jclass HorizontalScreenPatrolFiringAIFactory extends Object implements ArtificialIntelligenceInterfaceFactoryInterface
+Global HorizontalScreenPatrolFiringAIFactory__sinit = 0;
+! jfn HorizontalScreenPatrolFiringAIFactory__clinit 0
+[ HorizontalScreenPatrolFiringAIFactory__clinit;
+    if ((HorizontalScreenPatrolFiringAIFactory__sinit ~= 0)) {
+        return 0;
+    }
+    HorizontalScreenPatrolFiringAIFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn HorizontalScreenPatrolFiringAIFactory__initFields 1
+[ HorizontalScreenPatrolFiringAIFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn HorizontalScreenPatrolFiringAIFactory__init_0 1
+[ HorizontalScreenPatrolFiringAIFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return HorizontalScreenPatrolFiringAIFactory__initFields(this);
+    return 0;
+];
+! jfn HorizontalScreenPatrolFiringAIFactory__new_0 0
+[ HorizontalScreenPatrolFiringAIFactory__new_0 this;
+    HorizontalScreenPatrolFiringAIFactory__clinit();
+    this = jnew(jcid_HorizontalScreenPatrolFiringAIFactory, jsize_HorizontalScreenPatrolFiringAIFactory);
+    HorizontalScreenPatrolFiringAIFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn HorizontalScreenPatrolFiringAIFactory__m_getInstance_3__pOOO 4
+[ HorizontalScreenPatrolFiringAIFactory__m_getInstance_3__pOOO this p_hashtable p_ownerLayerInterface p_gameInput l_hashtable l_ownerLayerInterface l_gameInput;
+    l_hashtable = p_hashtable;
+    l_ownerLayerInterface = p_ownerLayerInterface;
+    l_gameInput = p_gameInput;
+    return HorizontalScreenPatrolAI__new_3(l_hashtable, l_ownerLayerInterface, l_gameInput);
+    return 0;
+    return 0;
+];
+! jcall HorizontalScreenPatrolAI__new_3 3
+! jcall HorizontalScreenPatrolFiringAIFactory__clinit 0
+! jcall HorizontalScreenPatrolFiringAIFactory__initFields 1
+! jcall HorizontalScreenPatrolFiringAIFactory__init_0 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

@@ -1,0 +1,92 @@
+! jpackage org.allbinary.game.midlet
+! jclass DemoGameMidletStateFactory extends Object
+! jfield DemoGameMidletStateFactory NONE START_DEMO START_GAME START_INPUT_MAPPING
+Global DemoGameMidletStateFactory__sinit = 0;
+Global DemoGameMidletStateFactory__sv_STATE = 0;
+! jfn DemoGameMidletStateFactory__sget_STATE 0
+[ DemoGameMidletStateFactory__sget_STATE;
+    DemoGameMidletStateFactory__clinit();
+    return DemoGameMidletStateFactory__sv_STATE;
+    return 0;
+];
+! jfn DemoGameMidletStateFactory__sset_STATE 1
+[ DemoGameMidletStateFactory__sset_STATE v;
+    DemoGameMidletStateFactory__clinit();
+    DemoGameMidletStateFactory__sv_STATE = v;
+    return v;
+    return 0;
+];
+! jfn DemoGameMidletStateFactory__clinit 0
+[ DemoGameMidletStateFactory__clinit;
+    if ((DemoGameMidletStateFactory__sinit ~= 0)) {
+        return 0;
+    }
+    DemoGameMidletStateFactory__sinit = 1;
+    Object__clinit();
+    DemoGameMidletStateFactory__sv_STATE = DemoGameMidletStateFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn DemoGameMidletStateFactory__initFields 1
+[ DemoGameMidletStateFactory__initFields this;
+    DemoGameMidletStateFactory__uset_NONE(this, DemoGameMidletState__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    DemoGameMidletStateFactory__uset_START_DEMO(this, DemoGameMidletState__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    DemoGameMidletStateFactory__uset_START_GAME(this, DemoGameMidletState__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    DemoGameMidletStateFactory__uset_START_INPUT_MAPPING(this, DemoGameMidletState__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn DemoGameMidletStateFactory__init_0 1
+[ DemoGameMidletStateFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    DemoGameMidletStateFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn DemoGameMidletStateFactory__new_0 0
+[ DemoGameMidletStateFactory__new_0 this;
+    DemoGameMidletStateFactory__clinit();
+    this = jnew(jcid_DemoGameMidletStateFactory, jsize_DemoGameMidletStateFactory);
+    DemoGameMidletStateFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn DemoGameMidletStateFactory__s_getInstance_0 0
+[ DemoGameMidletStateFactory__s_getInstance_0;
+    DemoGameMidletStateFactory__clinit();
+    return DemoGameMidletStateFactory__sget_STATE();
+    return 0;
+    return 0;
+];
+! jcall DemoGameMidletStateFactory__clinit 0
+! jcall DemoGameMidletStateFactory__initFields 1
+! jcall DemoGameMidletStateFactory__init_0 1
+! jcall DemoGameMidletStateFactory__new_0 0
+! jcall DemoGameMidletStateFactory__sget_STATE 0
+! jcall DemoGameMidletStateFactory__uset_NONE 2
+! jcall DemoGameMidletStateFactory__uset_START_DEMO 2
+! jcall DemoGameMidletStateFactory__uset_START_GAME 2
+! jcall DemoGameMidletStateFactory__uset_START_INPUT_MAPPING 2
+! jcall DemoGameMidletState__new_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

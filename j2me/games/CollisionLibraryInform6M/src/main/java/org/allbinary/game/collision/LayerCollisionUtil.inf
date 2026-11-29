@@ -1,0 +1,110 @@
+! jpackage org.allbinary.game.collision
+! jclass LayerCollisionUtil extends Object
+! jfield LayerCollisionUtil collisionProcessor
+Global LayerCollisionUtil__sinit = 0;
+Global LayerCollisionUtil__sv_instance = 0;
+! jfn LayerCollisionUtil__sget_instance 0
+[ LayerCollisionUtil__sget_instance;
+    LayerCollisionUtil__clinit();
+    return LayerCollisionUtil__sv_instance;
+    return 0;
+];
+! jfn LayerCollisionUtil__sset_instance 1
+[ LayerCollisionUtil__sset_instance v;
+    LayerCollisionUtil__clinit();
+    LayerCollisionUtil__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn LayerCollisionUtil__clinit 0
+[ LayerCollisionUtil__clinit;
+    if ((LayerCollisionUtil__sinit ~= 0)) {
+        return 0;
+    }
+    LayerCollisionUtil__sinit = 1;
+    Object__clinit();
+    LayerCollisionUtil__sv_instance = LayerCollisionUtil__new_0();
+    return 0;
+    return 0;
+];
+! jfn LayerCollisionUtil__initFields 1
+[ LayerCollisionUtil__initFields this;
+    return 0;
+    return 0;
+];
+! jfn LayerCollisionUtil__s_getInstance_0 0
+[ LayerCollisionUtil__s_getInstance_0;
+    LayerCollisionUtil__clinit();
+    return LayerCollisionUtil__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn LayerCollisionUtil__init_0 1
+[ LayerCollisionUtil__init_0 this l_features l_gameFeatureFactory;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    LayerCollisionUtil__initFields(this);
+    l_features = Features__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_gameFeatureFactory = GameFeatureFactory__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((jm_isAnyThreed_0(OpenGLFeatureUtil__s_getInstance_0()) && (~~ jm_isFeature_1__hU(l_features, jgetf_COLLISIONS_FORCED_TWO_DIMENSIONAL(l_gameFeatureFactory))))) {
+        LayerCollisionUtil__uset_collisionProcessor(this, CollisionThreedProcessor__new_0());
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    else {
+        LayerCollisionUtil__uset_collisionProcessor(this, Collision2DProcessor__new_0());
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn LayerCollisionUtil__new_0 0
+[ LayerCollisionUtil__new_0 this;
+    LayerCollisionUtil__clinit();
+    this = jnew(jcid_LayerCollisionUtil, jsize_LayerCollisionUtil);
+    LayerCollisionUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn LayerCollisionUtil__m_isCollision_2__pOO 3
+[ LayerCollisionUtil__m_isCollision_2__pOO this p_myLayer p_myLayer2 l_myLayer l_myLayer2;
+    l_myLayer = p_myLayer;
+    l_myLayer2 = p_myLayer2;
+    return jm_isCollision_2__hOO(LayerCollisionUtil__uget_collisionProcessor(this), l_myLayer, l_myLayer2);
+    return 0;
+    return 0;
+];
+! jcall Collision2DProcessor__new_0 0
+! jcall CollisionThreedProcessor__new_0 0
+! jcall Features__s_getInstance_0 0
+! jcall GameFeatureFactory__s_getInstance_0 0
+! jcall LayerCollisionUtil__clinit 0
+! jcall LayerCollisionUtil__initFields 1
+! jcall LayerCollisionUtil__init_0 1
+! jcall LayerCollisionUtil__new_0 0
+! jcall LayerCollisionUtil__sget_instance 0
+! jcall LayerCollisionUtil__uget_collisionProcessor 1
+! jcall LayerCollisionUtil__uset_collisionProcessor 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall OpenGLFeatureUtil__s_getInstance_0 0
+! jcall jgetf_COLLISIONS_FORCED_TWO_DIMENSIONAL 1
+! jcall jm_isAnyThreed_0 1
+! jcall jm_isCollision_2__hOO 3
+! jcall jm_isFeature_1__hU 2
+! jcall jnew 2
+

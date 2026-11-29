@@ -1,0 +1,81 @@
+! jpackage org.allbinary.graphics.font
+! jclass FontDebugFactory extends Object
+Global FontDebugFactory__sinit = 0;
+Global FontDebugFactory__sv_instance = 0;
+! jfn FontDebugFactory__sget_instance 0
+[ FontDebugFactory__sget_instance;
+    FontDebugFactory__clinit();
+    return FontDebugFactory__sv_instance;
+    return 0;
+];
+! jfn FontDebugFactory__sset_instance 1
+[ FontDebugFactory__sset_instance v;
+    FontDebugFactory__clinit();
+    FontDebugFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn FontDebugFactory__clinit 0
+[ FontDebugFactory__clinit;
+    if ((FontDebugFactory__sinit ~= 0)) {
+        return 0;
+    }
+    FontDebugFactory__sinit = 1;
+    Object__clinit();
+    FontDebugFactory__sv_instance = FontDebugFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn FontDebugFactory__initFields 1
+[ FontDebugFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn FontDebugFactory__init_0 1
+[ FontDebugFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return FontDebugFactory__initFields(this);
+    return 0;
+];
+! jfn FontDebugFactory__new_0 0
+[ FontDebugFactory__new_0 this;
+    FontDebugFactory__clinit();
+    this = jnew(jcid_FontDebugFactory, jsize_FontDebugFactory);
+    FontDebugFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn FontDebugFactory__s_getInstance_0 0
+[ FontDebugFactory__s_getInstance_0;
+    FontDebugFactory__clinit();
+    return FontDebugFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn FontDebugFactory__m_setFont_2__pOO 3
+[ FontDebugFactory__m_setFont_2__pOO this p_font p_graphics l_font l_graphics;
+    l_font = p_font;
+    l_graphics = p_graphics;
+    jm_setFont_1__hO(l_graphics, l_font);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall FontDebugFactory__clinit 0
+! jcall FontDebugFactory__initFields 1
+! jcall FontDebugFactory__init_0 1
+! jcall FontDebugFactory__new_0 0
+! jcall FontDebugFactory__sget_instance 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jm_setFont_1__hO 2
+! jcall jnew 2
+

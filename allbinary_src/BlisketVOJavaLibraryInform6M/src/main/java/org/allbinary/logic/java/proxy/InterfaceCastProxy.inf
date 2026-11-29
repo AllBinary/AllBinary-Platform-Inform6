@@ -1,0 +1,93 @@
+! jpackage org.allbinary.logic.java.proxy
+! jclass InterfaceCastProxy extends Object implements InvocationHandler
+! jfield InterfaceCastProxy anyType
+Global InterfaceCastProxy__sinit = 0;
+! jfn InterfaceCastProxy__clinit 0
+[ InterfaceCastProxy__clinit;
+    if ((InterfaceCastProxy__sinit ~= 0)) {
+        return 0;
+    }
+    InterfaceCastProxy__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn InterfaceCastProxy__initFields 1
+[ InterfaceCastProxy__initFields this;
+    return 0;
+    return 0;
+];
+! jfn InterfaceCastProxy__init_1 2
+[ InterfaceCastProxy__init_1 this p_anyType l_anyType;
+    l_anyType = p_anyType;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InterfaceCastProxy__initFields(this);
+    InterfaceCastProxy__uset_anyType(this, l_anyType);
+    return 0;
+    return 0;
+];
+! jfn InterfaceCastProxy__new_1 1
+[ InterfaceCastProxy__new_1 p_anyType this;
+    InterfaceCastProxy__clinit();
+    this = jnew(jcid_InterfaceCastProxy, jsize_InterfaceCastProxy);
+    InterfaceCastProxy__init_1(this, p_anyType);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn InterfaceCastProxy__s_newInstance_1__pO 1
+[ InterfaceCastProxy__s_newInstance_1__pO p_anyType l_anyType;
+    InterfaceCastProxy__clinit();
+    l_anyType = p_anyType;
+    return Proxy__s_newProxyInstance_3__hUUO(jm_getClassLoader_0(jr_classNameOf(l_anyType)), jm_getInterfaces_0(jr_classNameOf(l_anyType)), InterfaceCastProxy__new_1(l_anyType));
+    return 0;
+    return 0;
+];
+! jfn InterfaceCastProxy__m_invoke_3__pOOA 4
+[ InterfaceCastProxy__m_invoke_3__pOOA this p_proxyObject p_proxyMethod p_proxyArgs l_proxyObject l_proxyMethod l_proxyArgs l_methodName l_realMethod;
+    l_proxyObject = p_proxyObject;
+    l_proxyMethod = p_proxyMethod;
+    l_proxyArgs = p_proxyArgs;
+    l_methodName = jm_getName_0(l_proxyMethod);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_realMethod = jm_getMethod_2__hSU(jr_classNameOf(InterfaceCastProxy__uget_anyType(this)), l_methodName, jm_getParameterTypes_0(l_proxyMethod));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((~~ jm_isAccessible_0(l_realMethod))) {
+        jm_setAccessible_1__hZ(l_realMethod, 1);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return jm_invoke_2__hOA(l_proxyMethod, InterfaceCastProxy__uget_anyType(this), l_proxyArgs);
+    return 0;
+    return 0;
+];
+! jcall InterfaceCastProxy__clinit 0
+! jcall InterfaceCastProxy__initFields 1
+! jcall InterfaceCastProxy__init_1 2
+! jcall InterfaceCastProxy__new_1 1
+! jcall InterfaceCastProxy__uget_anyType 1
+! jcall InterfaceCastProxy__uset_anyType 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall Proxy__s_newProxyInstance_3__hUUO 3
+! jcall jm_getClassLoader_0 1
+! jcall jm_getInterfaces_0 1
+! jcall jm_getMethod_2__hSU 3
+! jcall jm_getName_0 1
+! jcall jm_getParameterTypes_0 1
+! jcall jm_invoke_2__hOA 3
+! jcall jm_isAccessible_0 1
+! jcall jm_setAccessible_1__hZ 2
+! jcall jnew 2
+! jcall jr_classNameOf 1
+

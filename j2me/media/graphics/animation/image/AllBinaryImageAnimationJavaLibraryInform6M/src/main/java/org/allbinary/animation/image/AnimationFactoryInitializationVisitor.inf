@@ -1,0 +1,114 @@
+! jpackage org.allbinary.animation.image
+! jclass AnimationFactoryInitializationVisitor extends Object
+! jfield AnimationFactoryInitializationVisitor width height dx dy originalDx originalDy
+Global AnimationFactoryInitializationVisitor__sinit = 0;
+! jfn AnimationFactoryInitializationVisitor__clinit 0
+[ AnimationFactoryInitializationVisitor__clinit;
+    if ((AnimationFactoryInitializationVisitor__sinit ~= 0)) {
+        return 0;
+    }
+    AnimationFactoryInitializationVisitor__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn AnimationFactoryInitializationVisitor__initFields 1
+[ AnimationFactoryInitializationVisitor__initFields this;
+    return 0;
+    return 0;
+];
+! jfn AnimationFactoryInitializationVisitor__init_0 1
+[ AnimationFactoryInitializationVisitor__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return AnimationFactoryInitializationVisitor__initFields(this);
+    return 0;
+];
+! jfn AnimationFactoryInitializationVisitor__new_0 0
+[ AnimationFactoryInitializationVisitor__new_0 this;
+    AnimationFactoryInitializationVisitor__clinit();
+    this = jnew(jcid_AnimationFactoryInitializationVisitor, jsize_AnimationFactoryInitializationVisitor);
+    AnimationFactoryInitializationVisitor__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AnimationFactoryInitializationVisitor__m_visit_0 1
+[ AnimationFactoryInitializationVisitor__m_visit_0 this;
+    return 0;
+    return 0;
+];
+! jfn AnimationFactoryInitializationVisitor__m_toString_0 1
+[ AnimationFactoryInitializationVisitor__m_toString_0 this l_commonSeps l_commonLabels l_stringBuffer;
+    l_commonSeps = CommonSeps__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_commonLabels = CommonLabels__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_stringBuffer = StringMaker__new_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_appendfloat_1__hD(jm_append_1__hS(l_stringBuffer, jgetf_DX_LABEL(PositionStrings__s_getInstance_0())), jr_itof(AnimationFactoryInitializationVisitor__uget_dx(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_appendfloat_1__hD(jm_append_1__hS(l_stringBuffer, jgetf_DY_LABEL(PositionStrings__s_getInstance_0())), jr_itof(AnimationFactoryInitializationVisitor__uget_dy(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_WIDTH_LABEL(l_commonLabels));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, AnimationFactoryInitializationVisitor__uget_width(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(l_commonSeps));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_HEIGHT_LABEL(l_commonLabels));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, AnimationFactoryInitializationVisitor__uget_height(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0;
+    return 0;
+];
+! jcall AnimationFactoryInitializationVisitor__clinit 0
+! jcall AnimationFactoryInitializationVisitor__initFields 1
+! jcall AnimationFactoryInitializationVisitor__init_0 1
+! jcall AnimationFactoryInitializationVisitor__uget_dx 1
+! jcall AnimationFactoryInitializationVisitor__uget_dy 1
+! jcall AnimationFactoryInitializationVisitor__uget_height 1
+! jcall AnimationFactoryInitializationVisitor__uget_width 1
+! jcall CommonLabels__s_getInstance_0 0
+! jcall CommonSeps__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall PositionStrings__s_getInstance_0 0
+! jcall StringMaker__new_0 0
+! jcall jgetf_DX_LABEL 1
+! jcall jgetf_DY_LABEL 1
+! jcall jgetf_HEIGHT_LABEL 1
+! jcall jgetf_SPACE 1
+! jcall jgetf_WIDTH_LABEL 1
+! jcall jm_append_1__hS 2
+! jcall jm_appendfloat_1__hD 2
+! jcall jm_appendint_1__hI 2
+! jcall jm_toString_0 1
+! jcall jnew 2
+

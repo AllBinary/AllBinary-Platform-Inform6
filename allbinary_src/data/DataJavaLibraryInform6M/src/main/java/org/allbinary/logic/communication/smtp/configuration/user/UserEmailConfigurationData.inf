@@ -1,0 +1,64 @@
+! jpackage org.allbinary.logic.communication.smtp.configuration.user
+! jclass UserEmailConfigurationData extends Object
+Global UserEmailConfigurationData__sinit = 0;
+Global UserEmailConfigurationData__sv_NAME = 0;
+! jfn UserEmailConfigurationData__sget_NAME 0
+[ UserEmailConfigurationData__sget_NAME;
+    UserEmailConfigurationData__clinit();
+    return UserEmailConfigurationData__sv_NAME;
+    return 0;
+];
+! jfn UserEmailConfigurationData__sset_NAME 1
+[ UserEmailConfigurationData__sset_NAME v;
+    UserEmailConfigurationData__clinit();
+    UserEmailConfigurationData__sv_NAME = v;
+    return v;
+    return 0;
+];
+! jfn UserEmailConfigurationData__clinit 0
+[ UserEmailConfigurationData__clinit;
+    if ((UserEmailConfigurationData__sinit ~= 0)) {
+        return 0;
+    }
+    UserEmailConfigurationData__sinit = 1;
+    Object__clinit();
+    UserEmailConfigurationData__sv_NAME = jr_str(jr_lit(jls_72bcfa26baa8cfe7));
+    return 0;
+    return 0;
+];
+! jfn UserEmailConfigurationData__initFields 1
+[ UserEmailConfigurationData__initFields this;
+    return 0;
+    return 0;
+];
+! jfn UserEmailConfigurationData__init_0 1
+[ UserEmailConfigurationData__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UserEmailConfigurationData__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn UserEmailConfigurationData__new_0 0
+[ UserEmailConfigurationData__new_0 this;
+    UserEmailConfigurationData__clinit();
+    this = jnew(jcid_UserEmailConfigurationData, jsize_UserEmailConfigurationData);
+    UserEmailConfigurationData__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jstr jls_72bcfa26baa8cfe7 85 83 69 82 95 69 77 65 73 76 95 67 79 78 70 73 71 85 82 65 84 73 79 78 95 78 65 77 69
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall UserEmailConfigurationData__clinit 0
+! jcall UserEmailConfigurationData__initFields 1
+! jcall UserEmailConfigurationData__init_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

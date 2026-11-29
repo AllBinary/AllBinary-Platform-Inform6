@@ -1,0 +1,220 @@
+! jpackage org.allbinary.input.motion.gesture.configuration
+! jclass MotionGestureConfiguration extends Object
+! jfield MotionGestureConfiguration diagonalMotionGestureAllowed diagonalTolerance minimumMotionGesture button color executingActions mouseButtonMask activeCommands
+Global MotionGestureConfiguration__sinit = 0;
+! jfn MotionGestureConfiguration__clinit 0
+[ MotionGestureConfiguration__clinit;
+    if ((MotionGestureConfiguration__sinit ~= 0)) {
+        return 0;
+    }
+    MotionGestureConfiguration__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn MotionGestureConfiguration__initFields 1
+[ MotionGestureConfiguration__initFields this;
+    MotionGestureConfiguration__uset_diagonalMotionGestureAllowed(this, 1);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MotionGestureConfiguration__uset_diagonalTolerance(this, 7);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MotionGestureConfiguration__uset_minimumMotionGesture(this, 9);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MotionGestureConfiguration__uset_button(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MotionGestureConfiguration__uset_color(this, jgetf_BLUE(BasicColorFactory__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MotionGestureConfiguration__uset_executingActions(this, 1);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MotionGestureConfiguration__uset_mouseButtonMask(this, 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MotionGestureConfiguration__uset_activeCommands(this, BasicArrayListD__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn MotionGestureConfiguration__init_0 1
+[ MotionGestureConfiguration__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MotionGestureConfiguration__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn MotionGestureConfiguration__new_0 0
+[ MotionGestureConfiguration__new_0 this;
+    MotionGestureConfiguration__clinit();
+    this = jnew(jcid_MotionGestureConfiguration, jsize_MotionGestureConfiguration);
+    MotionGestureConfiguration__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn MotionGestureConfiguration__m_addMotionGestureAction_2__pOO 3
+[ MotionGestureConfiguration__m_addMotionGestureAction_2__pOO this p_list p_commandAction l_list l_commandAction;
+    l_list = p_list;
+    l_commandAction = p_commandAction;
+    jm_add_1__hO(MotionGestureConfiguration__uget_activeCommands(this), MotionGestureToMotionGestureActionAssociation__new_2(l_list, l_commandAction));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn MotionGestureConfiguration__m_clearMotionGestureAction_0 1
+[ MotionGestureConfiguration__m_clearMotionGestureAction_0 this;
+    jm_clear_0(MotionGestureConfiguration__uget_activeCommands(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn MotionGestureConfiguration__m_getAssociateCommandActionsList_0 1
+[ MotionGestureConfiguration__m_getAssociateCommandActionsList_0 this;
+    return MotionGestureConfiguration__uget_activeCommands(this);
+    return 0;
+    return 0;
+];
+! jfn MotionGestureConfiguration__m_isDiagonalMotionGestureAllowed_0 1
+[ MotionGestureConfiguration__m_isDiagonalMotionGestureAllowed_0 this;
+    return MotionGestureConfiguration__uget_diagonalMotionGestureAllowed(this);
+    return 0;
+    return 0;
+];
+! jfn MotionGestureConfiguration__m_isExecutingActionsAllowed_0 1
+[ MotionGestureConfiguration__m_isExecutingActionsAllowed_0 this;
+    return MotionGestureConfiguration__uget_executingActions(this);
+    return 0;
+    return 0;
+];
+! jfn MotionGestureConfiguration__m_setExecutingActionsAllowed_1__pZ 2
+[ MotionGestureConfiguration__m_setExecutingActionsAllowed_1__pZ this p_executingActionAllowed l_executingActionAllowed;
+    l_executingActionAllowed = p_executingActionAllowed;
+    MotionGestureConfiguration__uset_executingActions(this, l_executingActionAllowed);
+    return 0;
+    return 0;
+];
+! jfn MotionGestureConfiguration__m_setDiagonalMotionGestureAllowed_1__pZ 2
+[ MotionGestureConfiguration__m_setDiagonalMotionGestureAllowed_1__pZ this p_diagonalMotionGestureAllowed l_diagonalMotionGestureAllowed;
+    l_diagonalMotionGestureAllowed = p_diagonalMotionGestureAllowed;
+    MotionGestureConfiguration__uset_diagonalMotionGestureAllowed(this, l_diagonalMotionGestureAllowed);
+    return 0;
+    return 0;
+];
+! jfn MotionGestureConfiguration__m_getDiagonalTolerance_0 1
+[ MotionGestureConfiguration__m_getDiagonalTolerance_0 this;
+    return MotionGestureConfiguration__uget_diagonalTolerance(this);
+    return 0;
+    return 0;
+];
+! jfn MotionGestureConfiguration__m_setDiagonalTolerance_1__pI 2
+[ MotionGestureConfiguration__m_setDiagonalTolerance_1__pI this p_diagonalTolerance l_diagonalTolerance;
+    l_diagonalTolerance = p_diagonalTolerance;
+    MotionGestureConfiguration__uset_diagonalTolerance(this, l_diagonalTolerance);
+    return 0;
+    return 0;
+];
+! jfn MotionGestureConfiguration__m_getMinimumMotionGesture_0 1
+[ MotionGestureConfiguration__m_getMinimumMotionGesture_0 this;
+    return MotionGestureConfiguration__uget_minimumMotionGesture(this);
+    return 0;
+    return 0;
+];
+! jfn MotionGestureConfiguration__m_setMinimumMotionGesture_1__pI 2
+[ MotionGestureConfiguration__m_setMinimumMotionGesture_1__pI this p_minimumMotionGesture l_minimumMotionGesture;
+    l_minimumMotionGesture = p_minimumMotionGesture;
+    MotionGestureConfiguration__uset_minimumMotionGesture(this, l_minimumMotionGesture);
+    return 0;
+    return 0;
+];
+! jfn MotionGestureConfiguration__m_getButton_0 1
+[ MotionGestureConfiguration__m_getButton_0 this;
+    return MotionGestureConfiguration__uget_button(this);
+    return 0;
+    return 0;
+];
+! jfn MotionGestureConfiguration__m_setButton_1__pS 2
+[ MotionGestureConfiguration__m_setButton_1__pS this p_button l_button;
+    l_button = p_button;
+    MotionGestureConfiguration__uset_button(this, l_button);
+    return 0;
+    return 0;
+];
+! jfn MotionGestureConfiguration__m_getColor_0 1
+[ MotionGestureConfiguration__m_getColor_0 this;
+    return MotionGestureConfiguration__uget_color(this);
+    return 0;
+    return 0;
+];
+! jfn MotionGestureConfiguration__m_setColor_1__pO 2
+[ MotionGestureConfiguration__m_setColor_1__pO this p_color l_color;
+    l_color = p_color;
+    MotionGestureConfiguration__uset_color(this, l_color);
+    return 0;
+    return 0;
+];
+! jfn MotionGestureConfiguration__m_getMouseButtonMask_0 1
+[ MotionGestureConfiguration__m_getMouseButtonMask_0 this;
+    return MotionGestureConfiguration__uget_mouseButtonMask(this);
+    return 0;
+    return 0;
+];
+! jfn MotionGestureConfiguration__m_setMouseButtonMask_1__pI 2
+[ MotionGestureConfiguration__m_setMouseButtonMask_1__pI this p_mouseButtonMask l_mouseButtonMask;
+    l_mouseButtonMask = p_mouseButtonMask;
+    MotionGestureConfiguration__uset_mouseButtonMask(this, l_mouseButtonMask);
+    return 0;
+    return 0;
+];
+! jcall BasicArrayListD__new_0 0
+! jcall BasicColorFactory__s_getInstance_0 0
+! jcall MotionGestureConfiguration__clinit 0
+! jcall MotionGestureConfiguration__initFields 1
+! jcall MotionGestureConfiguration__init_0 1
+! jcall MotionGestureConfiguration__uget_activeCommands 1
+! jcall MotionGestureConfiguration__uget_button 1
+! jcall MotionGestureConfiguration__uget_color 1
+! jcall MotionGestureConfiguration__uget_diagonalMotionGestureAllowed 1
+! jcall MotionGestureConfiguration__uget_diagonalTolerance 1
+! jcall MotionGestureConfiguration__uget_executingActions 1
+! jcall MotionGestureConfiguration__uget_minimumMotionGesture 1
+! jcall MotionGestureConfiguration__uget_mouseButtonMask 1
+! jcall MotionGestureConfiguration__uset_activeCommands 2
+! jcall MotionGestureConfiguration__uset_button 2
+! jcall MotionGestureConfiguration__uset_color 2
+! jcall MotionGestureConfiguration__uset_diagonalMotionGestureAllowed 2
+! jcall MotionGestureConfiguration__uset_diagonalTolerance 2
+! jcall MotionGestureConfiguration__uset_executingActions 2
+! jcall MotionGestureConfiguration__uset_minimumMotionGesture 2
+! jcall MotionGestureConfiguration__uset_mouseButtonMask 2
+! jcall MotionGestureToMotionGestureActionAssociation__new_2 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StringUtil__s_getInstance_0 0
+! jcall jgetf_BLUE 1
+! jcall jgetf_EMPTY_STRING 1
+! jcall jm_add_1__hO 2
+! jcall jm_clear_0 1
+! jcall jnew 2
+

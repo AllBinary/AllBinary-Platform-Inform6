@@ -1,0 +1,124 @@
+! jpackage org.allbinary.logic.visual.transform.info.objectConfig
+! jclass OverrideStoreTransformInfoObjectConfig extends GenericStoreTransformInfoObjectConfig
+Global OverrideStoreTransformInfoObjectConfig__sinit = 0;
+! jfn OverrideStoreTransformInfoObjectConfig__clinit 0
+[ OverrideStoreTransformInfoObjectConfig__clinit;
+    if ((OverrideStoreTransformInfoObjectConfig__sinit ~= 0)) {
+        return 0;
+    }
+    OverrideStoreTransformInfoObjectConfig__sinit = 1;
+    GenericStoreTransformInfoObjectConfig__clinit();
+    return 0;
+    return 0;
+];
+! jfn OverrideStoreTransformInfoObjectConfig__initFields 1
+[ OverrideStoreTransformInfoObjectConfig__initFields this;
+    return 0;
+    return 0;
+];
+! jfn OverrideStoreTransformInfoObjectConfig__init_2 3
+[ OverrideStoreTransformInfoObjectConfig__init_2 this p_abeClientInformation p_transformInfoInterface l_abeClientInformation l_transformInfoInterface;
+    l_abeClientInformation = p_abeClientInformation;
+    l_transformInfoInterface = p_transformInfoInterface;
+    GenericStoreTransformInfoObjectConfig__init_2(this, l_abeClientInformation, l_transformInfoInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    OverrideStoreTransformInfoObjectConfig__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn OverrideStoreTransformInfoObjectConfig__new_2 2
+[ OverrideStoreTransformInfoObjectConfig__new_2 p_abeClientInformation p_transformInfoInterface this;
+    OverrideStoreTransformInfoObjectConfig__clinit();
+    this = jnew(jcid_OverrideStoreTransformInfoObjectConfig, jsize_OverrideStoreTransformInfoObjectConfig);
+    OverrideStoreTransformInfoObjectConfig__init_2(this, p_abeClientInformation, p_transformInfoInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn OverrideStoreTransformInfoObjectConfig__init_3 4
+[ OverrideStoreTransformInfoObjectConfig__init_3 this p_abeClientInformation p_transformInfoInterface p_document l_abeClientInformation l_transformInfoInterface l_document;
+    l_abeClientInformation = p_abeClientInformation;
+    l_transformInfoInterface = p_transformInfoInterface;
+    l_document = p_document;
+    GenericStoreTransformInfoObjectConfig__init_3(this, l_abeClientInformation, l_transformInfoInterface, l_document);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    OverrideStoreTransformInfoObjectConfig__initFields(this);
+    jm_setDocument_1__hO(this, jm_generate_1__hU(this, jm_toXmlDoc_0(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn OverrideStoreTransformInfoObjectConfig__new_3 3
+[ OverrideStoreTransformInfoObjectConfig__new_3 p_abeClientInformation p_transformInfoInterface p_document this;
+    OverrideStoreTransformInfoObjectConfig__clinit();
+    this = jnew(jcid_OverrideStoreTransformInfoObjectConfig, jsize_OverrideStoreTransformInfoObjectConfig);
+    OverrideStoreTransformInfoObjectConfig__init_3(this, p_abeClientInformation, p_transformInfoInterface, p_document);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn OverrideStoreTransformInfoObjectConfig__init_4 5
+[ OverrideStoreTransformInfoObjectConfig__init_4 this p_abeClientInformation p_transformInfoInterface p_name p_type l_abeClientInformation l_transformInfoInterface l_name l_type;
+    l_abeClientInformation = p_abeClientInformation;
+    l_transformInfoInterface = p_transformInfoInterface;
+    l_name = p_name;
+    l_type = p_type;
+    GenericStoreTransformInfoObjectConfig__init_4(this, l_abeClientInformation, l_transformInfoInterface, l_name, l_type);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    OverrideStoreTransformInfoObjectConfig__initFields(this);
+    jm_setDocument_1__hO(this, jm_generate_1__hU(this, jm_toXmlDoc_0(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn OverrideStoreTransformInfoObjectConfig__new_4 4
+[ OverrideStoreTransformInfoObjectConfig__new_4 p_abeClientInformation p_transformInfoInterface p_name p_type this;
+    OverrideStoreTransformInfoObjectConfig__clinit();
+    this = jnew(jcid_OverrideStoreTransformInfoObjectConfig, jsize_OverrideStoreTransformInfoObjectConfig);
+    OverrideStoreTransformInfoObjectConfig__init_4(this, p_abeClientInformation, p_transformInfoInterface, p_name, p_type);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn OverrideStoreTransformInfoObjectConfig__m_generate_1__pO 2
+[ OverrideStoreTransformInfoObjectConfig__m_generate_1__pO this p_objectConfigDocument l_objectConfigDocument l_newObjectConfigDocument;
+    l_objectConfigDocument = p_objectConfigDocument;
+    l_newObjectConfigDocument = GenericStoreTransformInfoObjectConfig__m_generate_1__hO(this, l_objectConfigDocument);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_newObjectConfigDocument;
+    return 0;
+    return 0;
+];
+! jcall GenericStoreTransformInfoObjectConfig__clinit 0
+! jcall GenericStoreTransformInfoObjectConfig__init_2 3
+! jcall GenericStoreTransformInfoObjectConfig__init_3 4
+! jcall GenericStoreTransformInfoObjectConfig__init_4 5
+! jcall GenericStoreTransformInfoObjectConfig__m_generate_1__hO 2
+! jcall OverrideStoreTransformInfoObjectConfig__clinit 0
+! jcall OverrideStoreTransformInfoObjectConfig__initFields 1
+! jcall OverrideStoreTransformInfoObjectConfig__init_2 3
+! jcall OverrideStoreTransformInfoObjectConfig__init_3 4
+! jcall OverrideStoreTransformInfoObjectConfig__init_4 5
+! jcall jm_generate_1__hU 2
+! jcall jm_setDocument_1__hO 2
+! jcall jm_toXmlDoc_0 1
+! jcall jnew 2
+

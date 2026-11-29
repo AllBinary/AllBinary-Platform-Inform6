@@ -1,0 +1,80 @@
+! jpackage org.allbinary.logic.io.path
+! jclass AbFilePath extends AbPath
+Global AbFilePath__sinit = 0;
+! jfn AbFilePath__clinit 0
+[ AbFilePath__clinit;
+    if ((AbFilePath__sinit ~= 0)) {
+        return 0;
+    }
+    AbFilePath__sinit = 1;
+    AbPath__clinit();
+    return 0;
+    return 0;
+];
+! jfn AbFilePath__initFields 1
+[ AbFilePath__initFields this;
+    return 0;
+    return 0;
+];
+! jfn AbFilePath__init_1 2
+[ AbFilePath__init_1 this p_aPath l_aPath l_pathData l_abPathUtil;
+    l_aPath = p_aPath;
+    AbPath__init_2(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AbFilePath__initFields(this);
+    l_pathData = AbPathData__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_abPathUtil = PathUtil__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AbFilePath__uset_schema(this, jm_getSchema_1__hS(this, l_aPath));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setName_1__hS(this, jm_getNameFromPath_1__hS(l_pathData, l_aPath));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setPath_1__hS(this, jm_adjust_1__hU(l_abPathUtil, jm_getPathFromPath_1__hS(this, jm_toString_0(jm_removeNameFromPath_1__hS(l_abPathUtil, l_aPath)))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AbFilePath__new_1 1
+[ AbFilePath__new_1 p_aPath this;
+    AbFilePath__clinit();
+    this = jnew(jcid_AbFilePath, jsize_AbFilePath);
+    AbFilePath__init_1(this, p_aPath);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall AbFilePath__clinit 0
+! jcall AbFilePath__initFields 1
+! jcall AbFilePath__init_1 2
+! jcall AbFilePath__uset_schema 2
+! jcall AbPathData__s_getInstance_0 0
+! jcall AbPath__clinit 0
+! jcall AbPath__init_2 3
+! jcall PathUtil__s_getInstance_0 0
+! jcall StringUtil__s_getInstance_0 0
+! jcall jgetf_EMPTY_STRING 1
+! jcall jm_adjust_1__hU 2
+! jcall jm_getNameFromPath_1__hS 2
+! jcall jm_getPathFromPath_1__hS 2
+! jcall jm_getSchema_1__hS 2
+! jcall jm_removeNameFromPath_1__hS 2
+! jcall jm_setName_1__hS 2
+! jcall jm_setPath_1__hS 2
+! jcall jm_toString_0 1
+! jcall jnew 2
+

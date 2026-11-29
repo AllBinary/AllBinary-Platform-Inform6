@@ -1,0 +1,134 @@
+! jpackage org.allbinary.media.image.comparison.color
+! jclass ColorDelta extends Object implements CacheableInterface
+! jfield ColorDelta rgb1 rgb2 key
+Global ColorDelta__sinit = 0;
+! jfn ColorDelta__clinit 0
+[ ColorDelta__clinit;
+    if ((ColorDelta__sinit ~= 0)) {
+        return 0;
+    }
+    ColorDelta__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn ColorDelta__initFields 1
+[ ColorDelta__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ColorDelta__init_2 3
+[ ColorDelta__init_2 this p_rgb1 p_rgb2 l_rgb1 l_rgb2;
+    l_rgb1 = p_rgb1;
+    l_rgb2 = p_rgb2;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ColorDelta__initFields(this);
+    jm_setRgb1_1__hI(this, l_rgb1);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setRgb2_1__hI(this, l_rgb2);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ColorDelta__uset_key(this, ColorDelta__s_getKey_2__hII(l_rgb1, l_rgb2));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ColorDelta__new_2 2
+[ ColorDelta__new_2 p_rgb1 p_rgb2 this;
+    ColorDelta__clinit();
+    this = jnew(jcid_ColorDelta, jsize_ColorDelta);
+    ColorDelta__init_2(this, p_rgb1, p_rgb2);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ColorDelta__m_getKey_0 1
+[ ColorDelta__m_getKey_0 this;
+    return ColorDelta__uget_key(this);
+    return 0;
+    return 0;
+];
+! jfn ColorDelta__s_getKey_2__pII 2
+[ ColorDelta__s_getKey_2__pII p_rgb1 p_rgb2 l_rgb1 l_rgb2;
+    ColorDelta__clinit();
+    l_rgb1 = p_rgb1;
+    l_rgb2 = p_rgb2;
+    return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_strOfLong(l_rgb1)), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), jr_strOfLong(l_rgb2)));
+    return 0;
+    return 0;
+];
+! jfn ColorDelta__m_getRgb1_0 1
+[ ColorDelta__m_getRgb1_0 this;
+    return ColorDelta__uget_rgb1(this);
+    return 0;
+    return 0;
+];
+! jfn ColorDelta__m_setRgb1_1__pI 2
+[ ColorDelta__m_setRgb1_1__pI this p_rgb1 l_rgb1;
+    l_rgb1 = p_rgb1;
+    ColorDelta__uset_rgb1(this, l_rgb1);
+    return 0;
+    return 0;
+];
+! jfn ColorDelta__m_getRgb2_0 1
+[ ColorDelta__m_getRgb2_0 this;
+    return ColorDelta__uget_rgb2(this);
+    return 0;
+    return 0;
+];
+! jfn ColorDelta__m_setRgb2_1__pI 2
+[ ColorDelta__m_setRgb2_1__pI this p_rgb2 l_rgb2;
+    l_rgb2 = p_rgb2;
+    ColorDelta__uset_rgb2(this, l_rgb2);
+    return 0;
+    return 0;
+];
+! jfn ColorDelta__m_toString_0 1
+[ ColorDelta__m_toString_0 this;
+    return jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_af18f21067e38b45))), jm_toString_1__hO(StringUtil__s_getInstance_0(), jm_getKey_0(this))), jr_str(jr_lit(jls_441d48ce0a650e64))), jm_getRgb1_0(this)), jr_str(jr_lit(jls_c4860ceb32e1c106))), jm_getRgb2_0(this)));
+    return 0;
+    return 0;
+];
+! jstr jls_441d48ce0a650e64 32 82 71 66 49 58 32
+! jstr jls_af18f21067e38b45 67 111 108 111 114 68 101 108 116 97 58 32
+! jstr jls_c4860ceb32e1c106 32 82 71 66 50 58 32
+! jcall ColorDelta__clinit 0
+! jcall ColorDelta__initFields 1
+! jcall ColorDelta__init_2 3
+! jcall ColorDelta__s_getKey_2__hII 2
+! jcall ColorDelta__uget_key 1
+! jcall ColorDelta__uget_rgb1 1
+! jcall ColorDelta__uget_rgb2 1
+! jcall ColorDelta__uset_key 2
+! jcall ColorDelta__uset_rgb1 2
+! jcall ColorDelta__uset_rgb2 2
+! jcall CommonSeps__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StringMaker__new_0 0
+! jcall StringUtil__s_getInstance_0 0
+! jcall jgetf_UNDERSCORE 1
+! jcall jm_append_1__hS 2
+! jcall jm_appendint_1__hI 2
+! jcall jm_getKey_0 1
+! jcall jm_getRgb1_0 1
+! jcall jm_getRgb2_0 1
+! jcall jm_setRgb1_1__hI 2
+! jcall jm_setRgb2_1__hI 2
+! jcall jm_toString_0 1
+! jcall jm_toString_1__hO 2
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jr_strOfLong 1
+

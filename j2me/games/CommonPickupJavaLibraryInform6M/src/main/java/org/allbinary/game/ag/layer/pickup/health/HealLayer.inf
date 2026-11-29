@@ -1,0 +1,84 @@
+! jpackage org.allbinary.game.ag.layer.pickup.health
+! jclass HealLayer extends AllBinaryLayer implements HealthVisitorInterface
+Global HealLayer__sinit = 0;
+! jfn HealLayer__clinit 0
+[ HealLayer__clinit;
+    if ((HealLayer__sinit ~= 0)) {
+        return 0;
+    }
+    HealLayer__sinit = 1;
+    AllBinaryLayer__clinit();
+    return 0;
+    return 0;
+];
+! jfn HealLayer__initFields 1
+[ HealLayer__initFields this;
+    return 0;
+    return 0;
+];
+! jfn HealLayer__init_0 1
+[ HealLayer__init_0 this;
+    AllBinaryLayer__init_3(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), 0, 0), ViewPosition__s_getInstanceD_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    HealLayer__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn HealLayer__new_0 0
+[ HealLayer__new_0 this;
+    HealLayer__clinit();
+    this = jnew(jcid_HealLayer, jsize_HealLayer);
+    HealLayer__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn HealLayer__m_paint_1__pO 2
+[ HealLayer__m_paint_1__pO this p_graphics l_graphics;
+    l_graphics = p_graphics;
+    return 0;
+    return 0;
+];
+! jfn HealLayer__m_visit_1__pO 2
+[ HealLayer__m_visit_1__pO this p_healthInterface l_healthInterface;
+    l_healthInterface = p_healthInterface;
+    if (jm_isAlive_0(l_healthInterface)) {
+        jm_healMax_0(l_healthInterface);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    else {
+        jm_putF_3__hSOS(HealLayer__uget_logUtil(this), jr_str(jr_lit(jls_fed3be9587fa3c68)), this, jr_str(jr_lit(jls_9de70f6546b2452f)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_9de70f6546b2452f 118 105 115 105 116
+! jstr jls_fed3be9587fa3c68 72 101 97 108 32 97 116 116 101 109 112 116 32 111 110 32 100 101 97 100 58 32 68 111 101 115 32 110 111 116 32 99 117 114 114 101 110 116 108 121 32 111 99 99 117 114
+! jcall AllBinaryLayer__clinit 0
+! jcall AllBinaryLayer__init_3 4
+! jcall HealLayer__clinit 0
+! jcall HealLayer__initFields 1
+! jcall HealLayer__init_0 1
+! jcall HealLayer__uget_logUtil 1
+! jcall PointFactory__s_getInstance_0 0
+! jcall Rectangle__new_3 3
+! jcall StringUtil__s_getInstance_0 0
+! jcall ViewPosition__s_getInstanceD_0 0
+! jcall jgetf_EMPTY_STRING 1
+! jcall jgetf_ZERO_ZERO 1
+! jcall jm_healMax_0 1
+! jcall jm_isAlive_0 1
+! jcall jm_putF_3__hSOS 4
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

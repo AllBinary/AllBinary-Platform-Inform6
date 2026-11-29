@@ -1,0 +1,67 @@
+! jpackage org.allbinary.input.gyro
+! jclass NoGyroSensor extends AllBinaryOrientationSensor implements AllBinarySensorListener
+Global NoGyroSensor__sinit = 0;
+! jfn NoGyroSensor__clinit 0
+[ NoGyroSensor__clinit;
+    if ((NoGyroSensor__sinit ~= 0)) {
+        return 0;
+    }
+    NoGyroSensor__sinit = 1;
+    AllBinaryOrientationSensor__clinit();
+    return 0;
+    return 0;
+];
+! jfn NoGyroSensor__initFields 1
+[ NoGyroSensor__initFields this;
+    return 0;
+    return 0;
+];
+! jfn NoGyroSensor__init_0 1
+[ NoGyroSensor__init_0 this;
+    AllBinaryOrientationSensor__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    NoGyroSensor__initFields(this);
+    jm_putF_3__hSOS(NoGyroSensor__uget_logUtil(this), jgetf_START(NoGyroSensor__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(NoGyroSensor__uget_commonStrings(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn NoGyroSensor__new_0 0
+[ NoGyroSensor__new_0 this;
+    NoGyroSensor__clinit();
+    this = jnew(jcid_NoGyroSensor, jsize_NoGyroSensor);
+    NoGyroSensor__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn NoGyroSensor__m_getOrientation_0 1
+[ NoGyroSensor__m_getOrientation_0 this;
+    return Orientation__sget_NONE();
+    return 0;
+    return 0;
+];
+! jfn NoGyroSensor__m_onSensorChange_0 1
+[ NoGyroSensor__m_onSensorChange_0 this;
+    return 0;
+    return 0;
+];
+! jcall AllBinaryOrientationSensor__clinit 0
+! jcall AllBinaryOrientationSensor__init_0 1
+! jcall NoGyroSensor__clinit 0
+! jcall NoGyroSensor__initFields 1
+! jcall NoGyroSensor__init_0 1
+! jcall NoGyroSensor__uget_commonStrings 1
+! jcall NoGyroSensor__uget_logUtil 1
+! jcall Orientation__sget_NONE 0
+! jcall jgetf_CONSTRUCTOR 1
+! jcall jgetf_START 1
+! jcall jm_putF_3__hSOS 4
+! jcall jnew 2
+

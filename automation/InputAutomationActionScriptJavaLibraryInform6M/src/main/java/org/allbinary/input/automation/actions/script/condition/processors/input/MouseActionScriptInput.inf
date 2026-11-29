@@ -1,0 +1,444 @@
+! jpackage org.allbinary.input.automation.actions.script.condition.processors.input
+! jclass MouseActionScriptInput extends BasicProfileActionScriptInput implements MouseActionScriptInputInterface
+! jfield MouseActionScriptInput logUtil point buttons mouseActionScriptInputJPanel
+Global MouseActionScriptInput__sinit = 0;
+Global MouseActionScriptInput__sv_NAME = 0;
+! jfn MouseActionScriptInput__sget_NAME 0
+[ MouseActionScriptInput__sget_NAME;
+    MouseActionScriptInput__clinit();
+    return MouseActionScriptInput__sv_NAME;
+    return 0;
+];
+! jfn MouseActionScriptInput__sset_NAME 1
+[ MouseActionScriptInput__sset_NAME v;
+    MouseActionScriptInput__clinit();
+    MouseActionScriptInput__sv_NAME = v;
+    return v;
+    return 0;
+];
+! jfn MouseActionScriptInput__clinit 0
+[ MouseActionScriptInput__clinit;
+    if ((MouseActionScriptInput__sinit ~= 0)) {
+        return 0;
+    }
+    MouseActionScriptInput__sinit = 1;
+    BasicProfileActionScriptInput__clinit();
+    MouseActionScriptInput__sv_NAME = jr_str(jr_lit(jls_f2a47c6809d88e17));
+    return 0;
+    return 0;
+];
+! jfn MouseActionScriptInput__initFields 1
+[ MouseActionScriptInput__initFields this;
+    MouseActionScriptInput__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn MouseActionScriptInput__init_1 2
+[ MouseActionScriptInput__init_1 this p_node l_node l_actionNode l_nodeList l_index jfirst_N70923 l_childNode l_buttons l_mouseXNode l_mouseXString l_mouseXInteger l_mouseYNode l_mouseYString l_mouseYInteger l_newPoint;
+    l_node = p_node;
+    BasicProfileActionScriptInput__init_2(this, MouseActionScriptInput__uget_NAME(this), l_node);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MouseActionScriptInput__initFields(this);
+    jm_putF_3__hSOS(MouseActionScriptInput__uget_logUtil(this), jgetf_START(MouseActionScriptInput__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(MouseActionScriptInput__uget_commonStrings(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MouseActionScriptInput__uset_point(this, Point__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_actionNode = DomSearchHelper__s_getNode_2__hSU(MouseActionScriptInputData__sget_NAME(), jm_getChildNodes_0(l_node));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((l_actionNode ~= 0)) {
+        l_nodeList = jm_getChildNodes_0(l_actionNode);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        l_index = 0;
+        jfirst_N70923 = 1;
+        while (1) {
+            if ((~~ jfirst_N70923)) {
+                l_index = (l_index + 1);
+            }
+            jfirst_N70923 = 0;
+            if ((~~ (l_index < jm_getLength_0(l_nodeList)))) {
+                break;
+            }
+            l_childNode = jm_item_1__hI(l_nodeList, l_index);
+            if ((jexc ~= 0)) {
+                break;
+            }
+            if ((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), MouseActionScriptInputData__sget_BUTTONS()) == 0)) {
+                l_buttons = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode);
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                jm_setButtonClicks_1__hI(this, jm_intValue_0(Integer__s_valueOfString_1(l_buttons)));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+            }
+            else if ((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), MouseActionScriptInputData__sget_MOVE()) == 0)) {
+                l_mouseXNode = DomSearchHelper__s_getNode_2__hSU(MouseActionScriptInputData__sget_MOVE_X(), jm_getChildNodes_0(l_childNode));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                l_mouseXString = DomNodeHelper__s_getTextNodeValue_1__hO(l_mouseXNode);
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                l_mouseXInteger = Integer__s_valueOfString_1(l_mouseXString);
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                l_mouseYNode = DomSearchHelper__s_getNode_2__hSU(MouseActionScriptInputData__sget_MOVE_Y(), jm_getChildNodes_0(l_childNode));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                l_mouseYString = DomNodeHelper__s_getTextNodeValue_1__hO(l_mouseYNode);
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                l_mouseYInteger = Integer__s_valueOfString_1(l_mouseYString);
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                l_newPoint = Point__new_2(jm_intValue_0(l_mouseXInteger), jm_intValue_0(l_mouseYInteger));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                jm_setPoint_1__hO(this, l_newPoint);
+                if ((jexc ~= 0)) {
+                    break;
+                }
+            }
+            else {
+                jthrow(Exception__new_1(jr_str(jr_lit(jls_ba48d1ecc0d959a1))));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+            }
+        }
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    else {
+        jthrow(Exception__new_1(jr_str(jr_lit(jls_8d2263421a460a6f))));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    jm_setAllowsChildren_1__hZ(this, 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MouseActionScriptInput__uset_mouseActionScriptInputJPanel(this, MouseActionScriptInputJPanel__new_1(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn MouseActionScriptInput__new_1 1
+[ MouseActionScriptInput__new_1 p_node this;
+    MouseActionScriptInput__clinit();
+    this = jnew(jcid_MouseActionScriptInput, jsize_MouseActionScriptInput);
+    MouseActionScriptInput__init_1(this, p_node);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn MouseActionScriptInput__init_0 1
+[ MouseActionScriptInput__init_0 this;
+    BasicProfileActionScriptInput__init_1(this, MouseActionScriptInput__uget_NAME(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MouseActionScriptInput__initFields(this);
+    MouseActionScriptInput__uset_point(this, Point__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setAllowsChildren_1__hZ(this, 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MouseActionScriptInput__uset_mouseActionScriptInputJPanel(this, MouseActionScriptInputJPanel__new_1(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn MouseActionScriptInput__new_0 0
+[ MouseActionScriptInput__new_0 this;
+    MouseActionScriptInput__clinit();
+    this = jnew(jcid_MouseActionScriptInput, jsize_MouseActionScriptInput);
+    MouseActionScriptInput__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn MouseActionScriptInput__m_setPoint_1__pO 2
+[ MouseActionScriptInput__m_setPoint_1__pO this p_point l_point;
+    l_point = p_point;
+    MouseActionScriptInput__uset_point(this, l_point);
+    return 0;
+    return 0;
+];
+! jfn MouseActionScriptInput__m_getPoint_0 1
+[ MouseActionScriptInput__m_getPoint_0 this;
+    return MouseActionScriptInput__uget_point(this);
+    return 0;
+    return 0;
+];
+! jfn MouseActionScriptInput__m_getButtonClicks_0 1
+[ MouseActionScriptInput__m_getButtonClicks_0 this;
+    return MouseActionScriptInput__uget_buttons(this);
+    return 0;
+    return 0;
+];
+! jfn MouseActionScriptInput__m_setButtonClicks_1__pI 2
+[ MouseActionScriptInput__m_setButtonClicks_1__pI this p_buttons l_buttons;
+    l_buttons = p_buttons;
+    MouseActionScriptInput__uset_buttons(this, l_buttons);
+    return 0;
+    return 0;
+];
+! jfn MouseActionScriptInput__m_showDialog_0 1
+[ MouseActionScriptInput__m_showDialog_0 this;
+    jm_setVisible_1__hZ(jm_getMouseActionJDialog_0(MouseActionScriptInput__uget_mouseActionScriptInputJPanel(this)), 1);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn MouseActionScriptInput__m_toHashMap_0 1
+[ MouseActionScriptInput__m_toHashMap_0 this l_hashMap;
+    l_hashMap = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hSS(l_hashMap, MouseActionScriptInputData__sget_BUTTONS(), jr_strOfLong(jm_getButtonClicks_0(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_putF_3__hSOS(MouseActionScriptInput__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_7c65aed59cbd4d22)), jm_toString_0(l_hashMap)), this, jr_str(jr_lit(jls_dbbcf098f17cc70c)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_hashMap;
+    return 0;
+    return 0;
+];
+! jfn MouseActionScriptInput__m_toXmlNode_1__pO 2
+[ MouseActionScriptInput__m_toXmlNode_1__pO this p_document l_document l_node l_mouseNode l_hashMap;
+    l_document = p_document;
+    l_node = BasicProfileActionScriptInput__m_toXmlNode_1__hO(this, l_document);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_mouseNode = ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, MouseActionScriptInputData__sget_NAME(), jm_toHashMap_0(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_appendChild_1__hO(l_node, l_mouseNode);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_hashMap = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hSS(l_hashMap, MouseActionScriptInputData__sget_MOVE_X(), jr_strOfLong(jgetf_x(jm_getPoint_0(this))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hSS(l_hashMap, MouseActionScriptInputData__sget_MOVE_Y(), jr_strOfLong(jgetf_y(jm_getPoint_0(this))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_appendChild_1__hU(l_mouseNode, ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, MouseActionScriptInputData__sget_MOVE(), l_hashMap));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_node;
+    return 0;
+    return 0;
+];
+! jfn MouseActionScriptInput__m_process_1__pO 2
+[ MouseActionScriptInput__m_process_1__pO this p_frame l_frame;
+    l_frame = p_frame;
+    MouseInputAutomationProcessor__s_process_1__hO(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn MouseActionScriptInput__m_log_0 1
+[ MouseActionScriptInput__m_log_0 this l_buttonStringBuffer l_booleanFactory;
+    l_buttonStringBuffer = StringMaker__new_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_buttonStringBuffer, jr_str(jr_lit(jls_67346dcc279a8dfa)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_booleanFactory = BooleanFactory__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if (((((jm_getButtonClicks_0(this) & InputEvent__sget_BUTTON1_MASK()))) ~= 0)) {
+        jm_append_1__hS(l_buttonStringBuffer, jgetf_TRUE_STRING(l_booleanFactory));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    else {
+        jm_append_1__hS(l_buttonStringBuffer, jgetf_FALSE_STRING(l_booleanFactory));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    jm_append_1__hS(l_buttonStringBuffer, jr_str(jr_lit(jls_3f9597f4be7aa651)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if (((((jm_getButtonClicks_0(this) & InputEvent__sget_BUTTON2_MASK()))) ~= 0)) {
+        jm_append_1__hS(l_buttonStringBuffer, jgetf_TRUE_STRING(l_booleanFactory));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    else {
+        jm_append_1__hS(l_buttonStringBuffer, jgetf_FALSE_STRING(l_booleanFactory));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    jm_append_1__hS(l_buttonStringBuffer, jr_str(jr_lit(jls_abe2177cc72bfb4f)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if (((((jm_getButtonClicks_0(this) & InputEvent__sget_BUTTON3_MASK()))) ~= 0)) {
+        jm_append_1__hS(l_buttonStringBuffer, jgetf_TRUE_STRING(l_booleanFactory));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    else {
+        jm_append_1__hS(l_buttonStringBuffer, jgetf_FALSE_STRING(l_booleanFactory));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    jm_putF_3__hSOS(MouseActionScriptInput__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_00e99779a9132a64)), jm_getName_0(jm_getInputRobotInterface_0(this))), jr_str(jr_lit(jls_0f22406d9ad2de10))), jr_strOf(jm_getPoint_0(this))), jr_str(jr_lit(jls_13d16a0311d9d25c))), jm_toString_0(l_buttonStringBuffer)), this, jr_str(jr_lit(jls_dc1d71bbb5c4d2a5)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_00e99779a9132a64 73 110 112 117 116 32 84 121 112 101 58 32
+! jstr jls_0f22406d9ad2de10 32 80 111 105 110 116 58 32
+! jstr jls_13d16a0311d9d25c 32 66 117 116 116 111 110 115 32 67 108 105 99 107 101 100 58 32
+! jstr jls_3f9597f4be7aa651 32 50 58 32
+! jstr jls_67346dcc279a8dfa 49 58 32
+! jstr jls_7c65aed59cbd4d22 72 97 115 104 77 97 112 58 32
+! jstr jls_8d2263421a460a6f 65 99 116 105 111 110 32 83 99 114 105 112 116 32 73 110 112 117 116 32 78 111 100 101 32 78 117 108 108
+! jstr jls_abe2177cc72bfb4f 32 51 58 32
+! jstr jls_ba48d1ecc0d959a1 65 99 116 105 111 110 32 83 99 114 105 112 116 32 73 110 112 117 116 32 85 110 107 110 111 119 110 32 78 111 100 101
+! jstr jls_dbbcf098f17cc70c 116 111 72 97 115 104 77 97 112 40 41
+! jstr jls_dc1d71bbb5c4d2a5 108 111 103
+! jstr jls_f2a47c6809d88e17 77 111 117 115 101
+! jcall BasicProfileActionScriptInput__clinit 0
+! jcall BasicProfileActionScriptInput__init_1 2
+! jcall BasicProfileActionScriptInput__init_2 3
+! jcall BasicProfileActionScriptInput__m_toXmlNode_1__hO 2
+! jcall BooleanFactory__s_getInstance_0 0
+! jcall DomNodeHelper__s_getTextNodeValue_1__hO 1
+! jcall DomSearchHelper__s_getNode_2__hSU 2
+! jcall Exception__new_1 1
+! jcall InputEvent__sget_BUTTON1_MASK 0
+! jcall InputEvent__sget_BUTTON2_MASK 0
+! jcall InputEvent__sget_BUTTON3_MASK 0
+! jcall Integer__s_valueOfString_1 1
+! jcall LogUtil__s_getInstance_0 0
+! jcall ModDomHelper__s_createNodeWithValueNodes_3__hOSO 3
+! jcall MouseActionScriptInputData__sget_BUTTONS 0
+! jcall MouseActionScriptInputData__sget_MOVE 0
+! jcall MouseActionScriptInputData__sget_MOVE_X 0
+! jcall MouseActionScriptInputData__sget_MOVE_Y 0
+! jcall MouseActionScriptInputData__sget_NAME 0
+! jcall MouseActionScriptInputJPanel__new_1 1
+! jcall MouseActionScriptInput__clinit 0
+! jcall MouseActionScriptInput__initFields 1
+! jcall MouseActionScriptInput__init_0 1
+! jcall MouseActionScriptInput__init_1 2
+! jcall MouseActionScriptInput__uget_NAME 1
+! jcall MouseActionScriptInput__uget_buttons 1
+! jcall MouseActionScriptInput__uget_commonStrings 1
+! jcall MouseActionScriptInput__uget_logUtil 1
+! jcall MouseActionScriptInput__uget_mouseActionScriptInputJPanel 1
+! jcall MouseActionScriptInput__uget_point 1
+! jcall MouseActionScriptInput__uset_buttons 2
+! jcall MouseActionScriptInput__uset_logUtil 2
+! jcall MouseActionScriptInput__uset_mouseActionScriptInputJPanel 2
+! jcall MouseActionScriptInput__uset_point 2
+! jcall MouseInputAutomationProcessor__s_process_1__hO 1
+! jcall Point__new_0 0
+! jcall Point__new_2 2
+! jcall StdUtil__s_getInstance_0 0
+! jcall StringMaker__new_0 0
+! jcall jgetf_CONSTRUCTOR 1
+! jcall jgetf_FALSE_STRING 1
+! jcall jgetf_START 1
+! jcall jgetf_TRUE_STRING 1
+! jcall jgetf_x 1
+! jcall jgetf_y 1
+! jcall jm_appendChild_1__hO 2
+! jcall jm_appendChild_1__hU 2
+! jcall jm_append_1__hS 2
+! jcall jm_compareTo_1__hS 2
+! jcall jm_createHashMap_0 1
+! jcall jm_getButtonClicks_0 1
+! jcall jm_getChildNodes_0 1
+! jcall jm_getInputRobotInterface_0 1
+! jcall jm_getLength_0 1
+! jcall jm_getMouseActionJDialog_0 1
+! jcall jm_getName_0 1
+! jcall jm_getNodeName_0 1
+! jcall jm_getPoint_0 1
+! jcall jm_intValue_0 1
+! jcall jm_item_1__hI 2
+! jcall jm_putF_3__hSOS 4
+! jcall jm_put_2__hSS 3
+! jcall jm_setAllowsChildren_1__hZ 2
+! jcall jm_setButtonClicks_1__hI 2
+! jcall jm_setPoint_1__hO 2
+! jcall jm_setVisible_1__hZ 2
+! jcall jm_toHashMap_0 1
+! jcall jm_toString_0 1
+! jcall jnew 2
+! jcall jr_concat 2
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jr_strOf 1
+! jcall jr_strOfLong 1
+! jcall jthrow 1
+

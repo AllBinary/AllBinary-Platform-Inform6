@@ -1,0 +1,101 @@
+! jpackage admin.taghelpers
+! jclass BasicTextEmailHelper extends TagHelper
+! jfield BasicTextEmailHelper abeClientInformation hashMap pageContext
+Global BasicTextEmailHelper__sinit = 0;
+! jfn BasicTextEmailHelper__clinit 0
+[ BasicTextEmailHelper__clinit;
+    if ((BasicTextEmailHelper__sinit ~= 0)) {
+        return 0;
+    }
+    BasicTextEmailHelper__sinit = 1;
+    TagHelper__clinit();
+    return 0;
+    return 0;
+];
+! jfn BasicTextEmailHelper__initFields 1
+[ BasicTextEmailHelper__initFields this;
+    BasicTextEmailHelper__uset_abeClientInformation(this, ServiceClientInformationInterfaceFactory__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BasicTextEmailHelper__init_2 3
+[ BasicTextEmailHelper__init_2 this p_hashMap p_pageContext l_hashMap l_pageContext;
+    l_hashMap = p_hashMap;
+    l_pageContext = p_pageContext;
+    TagHelper__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicTextEmailHelper__initFields(this);
+    BasicTextEmailHelper__uset_pageContext(this, l_pageContext);
+    BasicTextEmailHelper__uset_hashMap(this, l_hashMap);
+    return 0;
+    return 0;
+];
+! jfn BasicTextEmailHelper__new_2 2
+[ BasicTextEmailHelper__new_2 p_hashMap p_pageContext this;
+    BasicTextEmailHelper__clinit();
+    this = jnew(jcid_BasicTextEmailHelper, jsize_BasicTextEmailHelper);
+    BasicTextEmailHelper__init_2(this, p_hashMap, p_pageContext);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn BasicTextEmailHelper__m_send_0 1
+[ BasicTextEmailHelper__m_send_0 this l_adminEmailSubject l_adminEmailTextBody l_adminBasicEmailInfo l_adminEmailInfo l_adminUserEmailEventHandler;
+    l_adminEmailSubject = jm_get_1__hS(BasicTextEmailHelper__uget_hashMap(this), jr_str(jr_lit(jls_c7892ebbb1398866)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_adminEmailTextBody = jm_get_1__hS(BasicTextEmailHelper__uget_hashMap(this), jr_str(jr_lit(jls_ac101b32dda4448c)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_adminBasicEmailInfo = AdminEmailInfo__new_2(l_adminEmailSubject, l_adminEmailTextBody);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_adminEmailInfo = EmailInfo__new_1(l_adminBasicEmailInfo);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_adminUserEmailEventHandler = jm_getInstance_2__hOU(AdminUserEmailEventHandlerSingletons__s_getInstance_0(), BasicTextEmailHelper__uget_abeClientInformation(this), UserEmailEventNameData__sget_INSTALLER());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_receiveEmailInfo_2__hUO(l_adminUserEmailEventHandler, UserEmailEventNameData__sget_INSTALLER(), l_adminEmailInfo);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_ac101b32dda4448c 66 111 100 121
+! jstr jls_c7892ebbb1398866 83 117 98 106 101 99 116
+! jcall AdminEmailInfo__new_2 2
+! jcall AdminUserEmailEventHandlerSingletons__s_getInstance_0 0
+! jcall BasicTextEmailHelper__clinit 0
+! jcall BasicTextEmailHelper__initFields 1
+! jcall BasicTextEmailHelper__init_2 3
+! jcall BasicTextEmailHelper__uget_abeClientInformation 1
+! jcall BasicTextEmailHelper__uget_hashMap 1
+! jcall BasicTextEmailHelper__uset_abeClientInformation 2
+! jcall BasicTextEmailHelper__uset_hashMap 2
+! jcall BasicTextEmailHelper__uset_pageContext 2
+! jcall EmailInfo__new_1 1
+! jcall ServiceClientInformationInterfaceFactory__s_getInstance_0 0
+! jcall TagHelper__clinit 0
+! jcall TagHelper__init_0 1
+! jcall UserEmailEventNameData__sget_INSTALLER 0
+! jcall jm_getInstance_2__hOU 3
+! jcall jm_get_1__hS 2
+! jcall jm_receiveEmailInfo_2__hUO 3
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

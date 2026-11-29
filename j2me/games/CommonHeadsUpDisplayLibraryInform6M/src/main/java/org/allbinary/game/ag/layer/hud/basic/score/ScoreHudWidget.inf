@@ -1,0 +1,91 @@
+! jpackage org.allbinary.game.ag.layer.hud.basic.score
+! jclass ScoreHudWidget extends NumberStringHud
+Global ScoreHudWidget__sinit = 0;
+! jfn ScoreHudWidget__clinit 0
+[ ScoreHudWidget__clinit;
+    if ((ScoreHudWidget__sinit ~= 0)) {
+        return 0;
+    }
+    ScoreHudWidget__sinit = 1;
+    NumberStringHud__clinit();
+    return 0;
+    return 0;
+];
+! jfn ScoreHudWidget__initFields 1
+[ ScoreHudWidget__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ScoreHudWidget__s_getInstance_3__pIII 3
+[ ScoreHudWidget__s_getInstance_3__pIII p_maxscore p_location p_direction l_maxscore l_location l_direction;
+    ScoreHudWidget__clinit();
+    l_maxscore = p_maxscore;
+    l_location = p_location;
+    l_direction = p_direction;
+    return ScoreHudWidget__new_5(l_maxscore, l_location, l_direction, 2, jgetf_GREY(BasicColorFactory__s_getInstance_0()));
+    return 0;
+    return 0;
+];
+! jfn ScoreHudWidget__init_5 6
+[ ScoreHudWidget__init_5 this p_maxscore p_location p_direction p_bufferZone p_basicColor l_maxscore l_location l_direction l_bufferZone l_basicColor;
+    l_maxscore = p_maxscore;
+    l_location = p_location;
+    l_direction = p_direction;
+    l_bufferZone = p_bufferZone;
+    l_basicColor = p_basicColor;
+    NumberStringHud__init_6(this, jr_str(jr_lit(jls_a40f6ea3356d1a3f)), l_maxscore, l_location, l_direction, l_bufferZone, l_basicColor);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ScoreHudWidget__initFields(this);
+    ScoreHudWidget__uset_updateMaxHeight(this, 14);
+    return 0;
+    return 0;
+];
+! jfn ScoreHudWidget__new_5 5
+[ ScoreHudWidget__new_5 p_maxscore p_location p_direction p_bufferZone p_basicColor this;
+    ScoreHudWidget__clinit();
+    this = jnew(jcid_ScoreHudWidget, jsize_ScoreHudWidget);
+    ScoreHudWidget__init_5(this, p_maxscore, p_location, p_direction, p_bufferZone, p_basicColor);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ScoreHudWidget__m_updateMeasurement_1__pO 2
+[ ScoreHudWidget__m_updateMeasurement_1__pO this p_graphics l_graphics l_font;
+    l_graphics = p_graphics;
+    l_font = jm_getFont_0(l_graphics);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ScoreHudWidget__uset_updateMaxWidth(this, (jm_getSize_0(l_font) * 5));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    NumberStringHud__m_updateMeasurement_1__hO(this, l_graphics);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_a40f6ea3356d1a3f 80 116 115 32
+! jcall BasicColorFactory__s_getInstance_0 0
+! jcall NumberStringHud__clinit 0
+! jcall NumberStringHud__init_6 7
+! jcall NumberStringHud__m_updateMeasurement_1__hO 2
+! jcall ScoreHudWidget__clinit 0
+! jcall ScoreHudWidget__initFields 1
+! jcall ScoreHudWidget__init_5 6
+! jcall ScoreHudWidget__new_5 5
+! jcall ScoreHudWidget__uset_updateMaxHeight 2
+! jcall ScoreHudWidget__uset_updateMaxWidth 2
+! jcall jgetf_GREY 1
+! jcall jm_getFont_0 1
+! jcall jm_getSize_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

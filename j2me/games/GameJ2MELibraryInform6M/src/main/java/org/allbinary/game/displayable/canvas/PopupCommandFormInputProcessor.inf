@@ -1,0 +1,70 @@
+! jpackage org.allbinary.game.displayable.canvas
+! jclass PopupCommandFormInputProcessor extends CommandFormInputProcessor
+Global PopupCommandFormInputProcessor__sinit = 0;
+! jfn PopupCommandFormInputProcessor__clinit 0
+[ PopupCommandFormInputProcessor__clinit;
+    if ((PopupCommandFormInputProcessor__sinit ~= 0)) {
+        return 0;
+    }
+    PopupCommandFormInputProcessor__sinit = 1;
+    CommandFormInputProcessor__clinit();
+    return 0;
+    return 0;
+];
+! jfn PopupCommandFormInputProcessor__initFields 1
+[ PopupCommandFormInputProcessor__initFields this;
+    return 0;
+    return 0;
+];
+! jfn PopupCommandFormInputProcessor__init_5 6
+[ PopupCommandFormInputProcessor__init_5 this p_gameKeyEventList p_playerInputId p_gameCanvas p_form p_popupMenuInputProcessor l_gameKeyEventList l_playerInputId l_gameCanvas l_form l_popupMenuInputProcessor;
+    l_gameKeyEventList = p_gameKeyEventList;
+    l_playerInputId = p_playerInputId;
+    l_gameCanvas = p_gameCanvas;
+    l_form = p_form;
+    l_popupMenuInputProcessor = p_popupMenuInputProcessor;
+    CommandFormInputProcessor__init_4(this, l_gameKeyEventList, l_playerInputId, l_gameCanvas, l_form);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PopupCommandFormInputProcessor__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn PopupCommandFormInputProcessor__new_5 5
+[ PopupCommandFormInputProcessor__new_5 p_gameKeyEventList p_playerInputId p_gameCanvas p_form p_popupMenuInputProcessor this;
+    PopupCommandFormInputProcessor__clinit();
+    this = jnew(jcid_PopupCommandFormInputProcessor, jsize_PopupCommandFormInputProcessor);
+    PopupCommandFormInputProcessor__init_5(this, p_gameKeyEventList, p_playerInputId, p_gameCanvas, p_form, p_popupMenuInputProcessor);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn PopupCommandFormInputProcessor__m_processInput_1__pI 2
+[ PopupCommandFormInputProcessor__m_processInput_1__pI this p_key l_key;
+    l_key = p_key;
+    return CommandFormInputProcessor__m_processInput_1__hI(this, l_key);
+    return 0;
+    return 0;
+];
+! jfn PopupCommandFormInputProcessor__m_processMotionInput_1__pO 2
+[ PopupCommandFormInputProcessor__m_processMotionInput_1__pO this p_motionGestureEvent l_motionGestureEvent;
+    l_motionGestureEvent = p_motionGestureEvent;
+    CommandFormInputProcessor__m_processMotionInput_1__hO(this, l_motionGestureEvent);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall CommandFormInputProcessor__clinit 0
+! jcall CommandFormInputProcessor__init_4 5
+! jcall CommandFormInputProcessor__m_processInput_1__hI 2
+! jcall CommandFormInputProcessor__m_processMotionInput_1__hO 2
+! jcall PopupCommandFormInputProcessor__clinit 0
+! jcall PopupCommandFormInputProcessor__initFields 1
+! jcall PopupCommandFormInputProcessor__init_5 6
+! jcall jnew 2
+

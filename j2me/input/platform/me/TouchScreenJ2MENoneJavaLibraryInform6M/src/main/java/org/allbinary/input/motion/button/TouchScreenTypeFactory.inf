@@ -1,0 +1,80 @@
+! jpackage org.allbinary.input.motion.button
+! jclass TouchScreenTypeFactory extends Object
+Global TouchScreenTypeFactory__sinit = 0;
+Global TouchScreenTypeFactory__sv_instance = 0;
+! jfn TouchScreenTypeFactory__sget_instance 0
+[ TouchScreenTypeFactory__sget_instance;
+    TouchScreenTypeFactory__clinit();
+    return TouchScreenTypeFactory__sv_instance;
+    return 0;
+];
+! jfn TouchScreenTypeFactory__sset_instance 1
+[ TouchScreenTypeFactory__sset_instance v;
+    TouchScreenTypeFactory__clinit();
+    TouchScreenTypeFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn TouchScreenTypeFactory__clinit 0
+[ TouchScreenTypeFactory__clinit;
+    if ((TouchScreenTypeFactory__sinit ~= 0)) {
+        return 0;
+    }
+    TouchScreenTypeFactory__sinit = 1;
+    Object__clinit();
+    TouchScreenTypeFactory__sv_instance = TouchScreenTypeFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn TouchScreenTypeFactory__initFields 1
+[ TouchScreenTypeFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn TouchScreenTypeFactory__s_getInstance_0 0
+[ TouchScreenTypeFactory__s_getInstance_0;
+    TouchScreenTypeFactory__clinit();
+    return TouchScreenTypeFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn TouchScreenTypeFactory__init_0 1
+[ TouchScreenTypeFactory__init_0 this l_touchScreenFactory;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TouchScreenTypeFactory__initFields(this);
+    l_touchScreenFactory = TouchScreenFactory__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setTouch_1__hZ(l_touchScreenFactory, 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TouchScreenTypeFactory__new_0 0
+[ TouchScreenTypeFactory__new_0 this;
+    TouchScreenTypeFactory__clinit();
+    this = jnew(jcid_TouchScreenTypeFactory, jsize_TouchScreenTypeFactory);
+    TouchScreenTypeFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall TouchScreenFactory__s_getInstance_0 0
+! jcall TouchScreenTypeFactory__clinit 0
+! jcall TouchScreenTypeFactory__initFields 1
+! jcall TouchScreenTypeFactory__init_0 1
+! jcall TouchScreenTypeFactory__new_0 0
+! jcall TouchScreenTypeFactory__sget_instance 0
+! jcall jm_setTouch_1__hZ 2
+! jcall jnew 2
+

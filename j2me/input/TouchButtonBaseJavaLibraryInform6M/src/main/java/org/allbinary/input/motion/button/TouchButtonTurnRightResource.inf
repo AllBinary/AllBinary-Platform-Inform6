@@ -1,0 +1,74 @@
+! jpackage org.allbinary.input.motion.button
+! jclass TouchButtonTurnRightResource extends TouchButtonResource
+Global TouchButtonTurnRightResource__sinit = 0;
+Global TouchButtonTurnRightResource__sv_instance = 0;
+! jfn TouchButtonTurnRightResource__sget_instance 0
+[ TouchButtonTurnRightResource__sget_instance;
+    TouchButtonTurnRightResource__clinit();
+    return TouchButtonTurnRightResource__sv_instance;
+    return 0;
+];
+! jfn TouchButtonTurnRightResource__sset_instance 1
+[ TouchButtonTurnRightResource__sset_instance v;
+    TouchButtonTurnRightResource__clinit();
+    TouchButtonTurnRightResource__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn TouchButtonTurnRightResource__clinit 0
+[ TouchButtonTurnRightResource__clinit;
+    if ((TouchButtonTurnRightResource__sinit ~= 0)) {
+        return 0;
+    }
+    TouchButtonTurnRightResource__sinit = 1;
+    TouchButtonResource__clinit();
+    TouchButtonTurnRightResource__sv_instance = TouchButtonTurnRightResource__new_0();
+    return 0;
+    return 0;
+];
+! jfn TouchButtonTurnRightResource__initFields 1
+[ TouchButtonTurnRightResource__initFields this;
+    return 0;
+    return 0;
+];
+! jfn TouchButtonTurnRightResource__s_getInstance_0 0
+[ TouchButtonTurnRightResource__s_getInstance_0;
+    TouchButtonTurnRightResource__clinit();
+    return TouchButtonTurnRightResource__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn TouchButtonTurnRightResource__init_0 1
+[ TouchButtonTurnRightResource__init_0 this;
+    TouchButtonResource__init_2(this, jr_str(jr_lit(jls_d648a420952b0373)), jr_str(jr_lit(jls_cddb291082eb3c06)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TouchButtonTurnRightResource__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn TouchButtonTurnRightResource__new_0 0
+[ TouchButtonTurnRightResource__new_0 this;
+    TouchButtonTurnRightResource__clinit();
+    this = jnew(jcid_TouchButtonTurnRightResource, jsize_TouchButtonTurnRightResource);
+    TouchButtonTurnRightResource__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jstr jls_cddb291082eb3c06 47 116 111 117 99 104 95 98 117 116 116 111 110 95 116 117 114 110 95 114 105 103 104 116 95 97 114 114 111 119 95 104 105 110 116 95 54 52 95 98 121 95 54 52 46 112 110 103
+! jstr jls_d648a420952b0373 47 116 111 117 99 104 95 98 117 116 116 111 110 95 116 117 114 110 95 114 105 103 104 116 95 97 114 114 111 119 95 54 52 95 98 121 95 54 52 46 112 110 103
+! jcall TouchButtonResource__clinit 0
+! jcall TouchButtonResource__init_2 3
+! jcall TouchButtonTurnRightResource__clinit 0
+! jcall TouchButtonTurnRightResource__initFields 1
+! jcall TouchButtonTurnRightResource__init_0 1
+! jcall TouchButtonTurnRightResource__new_0 0
+! jcall TouchButtonTurnRightResource__sget_instance 0
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

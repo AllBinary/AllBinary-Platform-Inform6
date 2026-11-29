@@ -1,0 +1,103 @@
+! jpackage org.allbinary.logic.visual.dhtml.html.input
+! jclass HtmlLengthInput extends HtmlValueInput
+! jfield HtmlLengthInput MAXLENGTH SIZE length size
+Global HtmlLengthInput__sinit = 0;
+! jfn HtmlLengthInput__clinit 0
+[ HtmlLengthInput__clinit;
+    if ((HtmlLengthInput__sinit ~= 0)) {
+        return 0;
+    }
+    HtmlLengthInput__sinit = 1;
+    HtmlValueInput__clinit();
+    return 0;
+    return 0;
+];
+! jfn HtmlLengthInput__initFields 1
+[ HtmlLengthInput__initFields this;
+    HtmlLengthInput__uset_MAXLENGTH(this, jr_str(jr_lit(jls_1ee1fe71d351f943)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    HtmlLengthInput__uset_SIZE(this, jr_str(jr_lit(jls_62e5cef85d46f1a5)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn HtmlLengthInput__init_5 6
+[ HtmlLengthInput__init_5 this p_before p_type p_name p_value p_after l_before l_type l_name l_value l_after;
+    l_before = p_before;
+    l_type = p_type;
+    l_name = p_name;
+    l_value = p_value;
+    l_after = p_after;
+    HtmlValueInput__init_5(this, l_before, l_type, l_name, l_value, l_after);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    HtmlLengthInput__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn HtmlLengthInput__new_5 5
+[ HtmlLengthInput__new_5 p_before p_type p_name p_value p_after this;
+    HtmlLengthInput__clinit();
+    this = jnew(jcid_HtmlLengthInput, jsize_HtmlLengthInput);
+    HtmlLengthInput__init_5(this, p_before, p_type, p_name, p_value, p_after);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn HtmlLengthInput__m_setMaxLength_1__pO 2
+[ HtmlLengthInput__m_setMaxLength_1__pO this p_length l_length;
+    l_length = p_length;
+    HtmlLengthInput__uset_length(this, jr_newString1(jm_toString_0(l_length)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    HtmlLengthInput__u_addAttribute_2__hSI(this, HtmlLengthInput__uget_MAXLENGTH(this), jr_alen(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn HtmlLengthInput__m_setSize_1__pO 2
+[ HtmlLengthInput__m_setSize_1__pO this p_size l_size;
+    l_size = p_size;
+    HtmlLengthInput__uset_size(this, jr_newString1(jm_toString_0(l_size)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    HtmlLengthInput__u_addAttribute_2__hSO(this, HtmlLengthInput__uget_MAXLENGTH(this), HtmlLengthInput__uget_size(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_1ee1fe71d351f943 77 65 88 76 69 78 71 84 72
+! jstr jls_62e5cef85d46f1a5 83 73 90 69
+! jcall HtmlLengthInput__clinit 0
+! jcall HtmlLengthInput__initFields 1
+! jcall HtmlLengthInput__init_5 6
+! jcall HtmlLengthInput__u_addAttribute_2__hSI 3
+! jcall HtmlLengthInput__u_addAttribute_2__hSO 3
+! jcall HtmlLengthInput__uget_MAXLENGTH 1
+! jcall HtmlLengthInput__uget_size 1
+! jcall HtmlLengthInput__uset_MAXLENGTH 2
+! jcall HtmlLengthInput__uset_SIZE 2
+! jcall HtmlLengthInput__uset_length 2
+! jcall HtmlLengthInput__uset_size 2
+! jcall HtmlValueInput__clinit 0
+! jcall HtmlValueInput__init_5 6
+! jcall jm_toString_0 1
+! jcall jnew 2
+! jcall jr_alen 1
+! jcall jr_lit 1
+! jcall jr_newString1 1
+! jcall jr_str 1
+

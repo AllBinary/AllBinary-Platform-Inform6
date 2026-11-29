@@ -1,0 +1,93 @@
+! jpackage org.allbinary.logic.communication.http
+! jclass HttpData extends Object
+! jfield HttpData EQUALS PARAM_SEP URL_PARAM_SEP URL_LABEL
+Global HttpData__sinit = 0;
+Global HttpData__sv_instance = 0;
+! jfn HttpData__sget_instance 0
+[ HttpData__sget_instance;
+    HttpData__clinit();
+    return HttpData__sv_instance;
+    return 0;
+];
+! jfn HttpData__sset_instance 1
+[ HttpData__sset_instance v;
+    HttpData__clinit();
+    HttpData__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn HttpData__clinit 0
+[ HttpData__clinit;
+    if ((HttpData__sinit ~= 0)) {
+        return 0;
+    }
+    HttpData__sinit = 1;
+    Object__clinit();
+    HttpData__sv_instance = HttpData__new_0();
+    return 0;
+    return 0;
+];
+! jfn HttpData__initFields 1
+[ HttpData__initFields this;
+    HttpData__uset_URL_LABEL(this, jr_str(jr_lit(jls_040cb6176596217b)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn HttpData__s_getInstance_0 0
+[ HttpData__s_getInstance_0;
+    HttpData__clinit();
+    return HttpData__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn HttpData__init_0 1
+[ HttpData__init_0 this l_commonSeps;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    HttpData__initFields(this);
+    l_commonSeps = CommonSeps__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    HttpData__uset_EQUALS(this, jgetf_EQUALS(l_commonSeps));
+    HttpData__uset_PARAM_SEP(this, jgetf_AMPERSAND(l_commonSeps));
+    HttpData__uset_URL_PARAM_SEP(this, jgetf_QUESTION(l_commonSeps));
+    return 0;
+    return 0;
+];
+! jfn HttpData__new_0 0
+[ HttpData__new_0 this;
+    HttpData__clinit();
+    this = jnew(jcid_HttpData, jsize_HttpData);
+    HttpData__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jstr jls_040cb6176596217b 85 114 108 58 32
+! jcall CommonSeps__s_getInstance_0 0
+! jcall HttpData__clinit 0
+! jcall HttpData__initFields 1
+! jcall HttpData__init_0 1
+! jcall HttpData__new_0 0
+! jcall HttpData__sget_instance 0
+! jcall HttpData__uset_EQUALS 2
+! jcall HttpData__uset_PARAM_SEP 2
+! jcall HttpData__uset_URL_LABEL 2
+! jcall HttpData__uset_URL_PARAM_SEP 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jgetf_AMPERSAND 1
+! jcall jgetf_EQUALS 1
+! jcall jgetf_QUESTION 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

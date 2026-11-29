@@ -1,0 +1,465 @@
+! jpackage org.allbinary.dom
+! jclass DomHelper extends Object
+! jfield DomHelper logUtil
+Global DomHelper__sinit = 0;
+Global DomHelper__sv_instance = 0;
+! jfn DomHelper__sget_instance 0
+[ DomHelper__sget_instance;
+    DomHelper__clinit();
+    return DomHelper__sv_instance;
+    return 0;
+];
+! jfn DomHelper__sset_instance 1
+[ DomHelper__sset_instance v;
+    DomHelper__clinit();
+    DomHelper__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn DomHelper__clinit 0
+[ DomHelper__clinit;
+    if ((DomHelper__sinit ~= 0)) {
+        return 0;
+    }
+    DomHelper__sinit = 1;
+    Object__clinit();
+    DomHelper__sv_instance = DomHelper__new_0();
+    return 0;
+    return 0;
+];
+! jfn DomHelper__initFields 1
+[ DomHelper__initFields this;
+    DomHelper__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn DomHelper__s_getInstance_0 0
+[ DomHelper__s_getInstance_0;
+    DomHelper__clinit();
+    return DomHelper__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn DomHelper__init_0 1
+[ DomHelper__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    DomHelper__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn DomHelper__new_0 0
+[ DomHelper__new_0 this;
+    DomHelper__clinit();
+    this = jnew(jcid_DomHelper, jsize_DomHelper);
+    DomHelper__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn DomHelper__m_createDocument_0 1
+[ DomHelper__m_createDocument_0 this l_factory l_builder l_document l_e;
+    while (1) {
+        l_factory = DocumentBuilderFactory__s_newInstance_0();
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_builder = jm_newDocumentBuilder_0(l_factory);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_document = jm_newDocument_0(l_builder);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        return l_document;
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        return 0;
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn DomHelper__m_createDocument_1__pO 2
+[ DomHelper__m_createDocument_1__pO this p_xmlFile l_xmlFile l_factory l_builder l_document l_e;
+    l_xmlFile = p_xmlFile;
+    while (1) {
+        l_factory = DocumentBuilderFactory__s_newInstance_0();
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_builder = jm_newDocumentBuilder_0(l_factory);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_document = jm_parse_1__hO(l_builder, l_xmlFile);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        return l_document;
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        jthrow(l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn DomHelper__m_toString_1__pO 2
+[ DomHelper__m_toString_1__pO this p_document l_document l_domSource l_byteArrayOutputStream l_streamResult l_copyTransformerFactory l_copyTransformer l_e;
+    l_document = p_document;
+    while (1) {
+        l_domSource = DOMSource__new_1(l_document);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_byteArrayOutputStream = ByteArrayOutputStream__new_0();
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_streamResult = StreamResult__new_1(l_byteArrayOutputStream);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_copyTransformerFactory = TransformerFactory__s_newInstance_0();
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_copyTransformer = jm_newTransformer_0(l_copyTransformerFactory);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_transform_2__hOO(l_copyTransformer, l_domSource, l_streamResult);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        return jm_toString_0(l_byteArrayOutputStream);
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        jthrow(l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn DomHelper__m_save_2__pOO 3
+[ DomHelper__m_save_2__pOO this p_file p_document l_file l_document l_copyTransformerFactory l_copyTransformer l_domSource l_streamResult l_e;
+    l_file = p_file;
+    l_document = p_document;
+    while (1) {
+        l_copyTransformerFactory = TransformerFactory__s_newInstance_0();
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_copyTransformer = jm_newTransformer_0(l_copyTransformerFactory);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_domSource = DOMSource__new_1(l_document);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_createNewFile_0(l_file);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_streamResult = StreamResult__new_1(l_file);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_transform_2__hOO(l_copyTransformer, l_domSource, l_streamResult);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        jthrow(l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn DomHelper__m_getChildNodeList_2__pSO 3
+[ DomHelper__m_getChildNodeList_2__pSO this p_nodeName p_nodeList l_nodeName l_nodeList l_numberOfNodes l_index jfirst_N70216 l_node;
+    l_nodeName = p_nodeName;
+    l_nodeList = p_nodeList;
+    l_numberOfNodes = jm_getLength_0(l_nodeList);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_index = 0;
+    jfirst_N70216 = 1;
+    while (1) {
+        if ((~~ jfirst_N70216)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N70216 = 0;
+        if ((~~ (l_index < l_numberOfNodes))) {
+            break;
+        }
+        l_node = jm_item_1__hI(l_nodeList, l_index);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if ((jm_compareTo_1__hS(jm_getNodeName_0(l_node), l_nodeName) == 0)) {
+            return jm_getChildNodes_0(l_node);
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jthrow(Exception__new_1(jr_concat(l_nodeName, jr_str(jr_lit(jls_f1cda7e2d6396012)))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn DomHelper__m_getChildrenWithoutTextNodes_2__pSO 3
+[ DomHelper__m_getChildrenWithoutTextNodes_2__pSO this p_nodeName p_nodeList l_nodeName l_nodeList l_list l_childNodeList l_numberOfChildren l_index jfirst_N70668 l_node;
+    l_nodeName = p_nodeName;
+    l_nodeList = p_nodeList;
+    l_list = BasicArrayListD__new_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_childNodeList = jm_getChildNodeList_2__hSO(this, l_nodeName, l_nodeList);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_numberOfChildren = jm_getLength_0(l_childNodeList);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_index = 0;
+    jfirst_N70668 = 1;
+    while (1) {
+        if ((~~ jfirst_N70668)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N70668 = 0;
+        if ((~~ (l_index < l_numberOfChildren))) {
+            break;
+        }
+        l_node = jm_item_1__hI(l_childNodeList, l_index);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if ((jm_getNodeType_0(l_node) ~= Node__sget_TEXT_NODE())) {
+            jm_add_1__hO(l_list, l_node);
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_list;
+    return 0;
+    return 0;
+];
+! jfn DomHelper__m_getWithoutTextNodes_1__pO 2
+[ DomHelper__m_getWithoutTextNodes_1__pO this p_nodeList l_nodeList l_list l_numberOfChildren l_index jfirst_N71043 l_node;
+    l_nodeList = p_nodeList;
+    l_list = BasicArrayListD__new_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_numberOfChildren = jm_getLength_0(l_nodeList);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_index = 0;
+    jfirst_N71043 = 1;
+    while (1) {
+        if ((~~ jfirst_N71043)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N71043 = 0;
+        if ((~~ (l_index < l_numberOfChildren))) {
+            break;
+        }
+        l_node = jm_item_1__hI(l_nodeList, l_index);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if ((jm_getNodeType_0(l_node) ~= Node__sget_TEXT_NODE())) {
+            jm_add_1__hO(l_list, l_node);
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_list;
+    return 0;
+    return 0;
+];
+! jfn DomHelper__m_searchNodeList_2__pSO 3
+[ DomHelper__m_searchNodeList_2__pSO this p_nodeName p_nodeList l_nodeName l_nodeList l_numberOfNodes l_index jfirst_N71362 l_node;
+    l_nodeName = p_nodeName;
+    l_nodeList = p_nodeList;
+    l_numberOfNodes = jm_getLength_0(l_nodeList);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_index = 0;
+    jfirst_N71362 = 1;
+    while (1) {
+        if ((~~ jfirst_N71362)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N71362 = 0;
+        if ((~~ (l_index < l_numberOfNodes))) {
+            break;
+        }
+        l_node = jm_item_1__hI(l_nodeList, l_index);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_putF_3__hSOS(DomHelper__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_ebb4e5ecdd60cee3)), jr_strOf(jm_getNodeName_0(l_node))), this, jr_str(jr_lit(jls_1793892940ae8fcc)));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if ((jm_compareTo_1__hS(jm_getNodeName_0(l_node), l_nodeName) == 0)) {
+            return l_node;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jthrow(Exception__new_1(jr_concat(l_nodeName, jr_str(jr_lit(jls_5a08e00ca9d2521d)))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn DomHelper__m_searchNodeList_2__pSO 3
+[ DomHelper__m_searchNodeList_2__pSO this p_nodeName p_nodeList l_nodeName l_nodeList l_numberOfNodes l_index jfirst_N71768 l_node;
+    l_nodeName = p_nodeName;
+    l_nodeList = p_nodeList;
+    l_numberOfNodes = jm_size_0(l_nodeList);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_index = 0;
+    jfirst_N71768 = 1;
+    while (1) {
+        if ((~~ jfirst_N71768)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N71768 = 0;
+        if ((~~ (l_index < l_numberOfNodes))) {
+            break;
+        }
+        l_node = jm_get_1__hI(l_nodeList, l_index);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_putF_3__hSOS(DomHelper__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_ebb4e5ecdd60cee3)), jr_strOf(jm_getNodeName_0(l_node))), this, jr_str(jr_lit(jls_1793892940ae8fcc)));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if ((jm_compareTo_1__hS(jm_getNodeName_0(l_node), l_nodeName) == 0)) {
+            return l_node;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jthrow(Exception__new_1(jr_concat(l_nodeName, jr_str(jr_lit(jls_5a08e00ca9d2521d)))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_1793892940ae8fcc 115 101 97 114 99 104 78 111 100 101 76 105 115 116
+! jstr jls_5a08e00ca9d2521d 32 78 111 100 101 32 78 111 116 32 70 111 117 110 100 32 105 110 32 115 101 97 114 99 104
+! jstr jls_ebb4e5ecdd60cee3 78 111 100 101 78 97 109 101 58 32
+! jstr jls_f1cda7e2d6396012 32 78 111 100 101 32 78 111 116 32 70 111 117 110 100
+! jcall BasicArrayListD__new_0 0
+! jcall ByteArrayOutputStream__new_0 0
+! jcall DOMSource__new_1 1
+! jcall DocumentBuilderFactory__s_newInstance_0 0
+! jcall DomHelper__clinit 0
+! jcall DomHelper__initFields 1
+! jcall DomHelper__init_0 1
+! jcall DomHelper__new_0 0
+! jcall DomHelper__sget_instance 0
+! jcall DomHelper__uget_logUtil 1
+! jcall DomHelper__uset_logUtil 2
+! jcall Exception__new_1 1
+! jcall LogUtil__s_getInstance_0 0
+! jcall Node__sget_TEXT_NODE 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StreamResult__new_1 1
+! jcall TransformerFactory__s_newInstance_0 0
+! jcall jm_add_1__hO 2
+! jcall jm_compareTo_1__hS 2
+! jcall jm_createNewFile_0 1
+! jcall jm_getChildNodeList_2__hSO 3
+! jcall jm_getChildNodes_0 1
+! jcall jm_getLength_0 1
+! jcall jm_getNodeName_0 1
+! jcall jm_getNodeType_0 1
+! jcall jm_get_1__hI 2
+! jcall jm_item_1__hI 2
+! jcall jm_newDocumentBuilder_0 1
+! jcall jm_newDocument_0 1
+! jcall jm_newTransformer_0 1
+! jcall jm_parse_1__hO 2
+! jcall jm_putF_3__hSOS 4
+! jcall jm_size_0 1
+! jcall jm_toString_0 1
+! jcall jm_transform_2__hOO 3
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_concat 2
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jr_strOf 1
+! jcall jthrow 1
+

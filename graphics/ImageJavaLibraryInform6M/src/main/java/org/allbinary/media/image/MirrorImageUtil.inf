@@ -1,0 +1,253 @@
+! jpackage org.allbinary.media.image
+! jclass MirrorImageUtil extends Object
+! jfield MirrorImageUtil logUtil imageUtil
+Global MirrorImageUtil__sinit = 0;
+Global MirrorImageUtil__sv_instance = 0;
+! jfn MirrorImageUtil__sget_instance 0
+[ MirrorImageUtil__sget_instance;
+    MirrorImageUtil__clinit();
+    return MirrorImageUtil__sv_instance;
+    return 0;
+];
+! jfn MirrorImageUtil__sset_instance 1
+[ MirrorImageUtil__sset_instance v;
+    MirrorImageUtil__clinit();
+    MirrorImageUtil__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn MirrorImageUtil__clinit 0
+[ MirrorImageUtil__clinit;
+    if ((MirrorImageUtil__sinit ~= 0)) {
+        return 0;
+    }
+    MirrorImageUtil__sinit = 1;
+    Object__clinit();
+    MirrorImageUtil__sv_instance = MirrorImageUtil__new_0();
+    return 0;
+    return 0;
+];
+! jfn MirrorImageUtil__initFields 1
+[ MirrorImageUtil__initFields this;
+    MirrorImageUtil__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MirrorImageUtil__uset_imageUtil(this, ImageUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn MirrorImageUtil__s_getInstance_0 0
+[ MirrorImageUtil__s_getInstance_0;
+    MirrorImageUtil__clinit();
+    return MirrorImageUtil__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn MirrorImageUtil__init_0 1
+[ MirrorImageUtil__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MirrorImageUtil__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn MirrorImageUtil__new_0 0
+[ MirrorImageUtil__new_0 this;
+    MirrorImageUtil__clinit();
+    this = jnew(jcid_MirrorImageUtil, jsize_MirrorImageUtil);
+    MirrorImageUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn MirrorImageUtil__m_getImage_3__pOZZ 4
+[ MirrorImageUtil__m_getImage_3__pOZZ this p_bufferedImage p_verticle p_horizontal l_bufferedImage l_verticle l_horizontal l_newBufferedImage l_g l_tx l_op;
+    l_bufferedImage = p_bufferedImage;
+    l_verticle = p_verticle;
+    l_horizontal = p_horizontal;
+    jm_putF_3__hSOS(MirrorImageUtil__uget_logUtil(this), jr_str(jr_lit(jls_c2efe4bbd13e6cb0)), this, jr_str(jr_lit(jls_966fc8a50d2f6ebd)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_newBufferedImage = jm_create_2__hUU(MirrorImageUtil__uget_imageUtil(this), jm_getWidth_1__hN(l_bufferedImage, 0), jm_getHeight_1__hN(l_bufferedImage, 0));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_g = jm_createGraphics_0(l_newBufferedImage);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if (l_verticle) {
+        l_tx = AffineTransform__s_getScaleInstance_2__hII(1, ($FFFFFFFF));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_translate_2__hIU(l_tx, 0, (0 - jm_getHeight_1__hN(l_bufferedImage, 0)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        l_op = AffineTransformOp__new_2(l_tx, AffineTransformOp__sget_TYPE_NEAREST_NEIGHBOR());
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        l_bufferedImage = jm_filter_2__hON(l_op, l_bufferedImage, 0);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if (l_horizontal) {
+        l_tx = AffineTransform__s_getScaleInstance_2__hII(($FFFFFFFF), 1);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_translate_2__hUI(l_tx, (0 - jm_getWidth_1__hN(l_bufferedImage, 0)), 0);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        l_op = AffineTransformOp__new_2(l_tx, AffineTransformOp__sget_TYPE_NEAREST_NEIGHBOR());
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        l_bufferedImage = jm_filter_2__hON(l_op, l_bufferedImage, 0);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    jm_drawImage_6__hOIIUUN(l_g, l_bufferedImage, 0, 0, jm_getWidth_1__hN(l_bufferedImage, 0), jm_getHeight_1__hN(l_bufferedImage, 0), 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_dispose_0(l_g);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_newBufferedImage;
+    return 0;
+    return 0;
+];
+! jfn MirrorImageUtil__m_getImages_3__pOZZ 4
+[ MirrorImageUtil__m_getImages_3__pOZZ this p_bufferedImage p_verticle p_horizontal l_bufferedImage l_verticle l_horizontal l_width l_height l_cellHeight l_cellWidth l_numberOfFramesPerOrientation l_numberOfFrames l_bufferedImageArray l_y l_index jfirst_N70448 l_x jfirst_N70646;
+    l_bufferedImage = p_bufferedImage;
+    l_verticle = p_verticle;
+    l_horizontal = p_horizontal;
+    l_width = jm_getWidth_0(l_bufferedImage);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_height = jm_getHeight_0(l_bufferedImage);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_cellHeight = l_height;
+    l_cellWidth = l_height;
+    l_numberOfFramesPerOrientation = jidiv(l_width, l_cellWidth);
+    l_numberOfFrames = l_numberOfFramesPerOrientation;
+    if (l_verticle) {
+        l_numberOfFrames = (l_numberOfFrames * 2);
+    }
+    if (l_horizontal) {
+        l_numberOfFrames = (l_numberOfFrames * 2);
+    }
+    jm_putF_3__hSOS(MirrorImageUtil__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_f9511f38589a4cbc)), jr_strOfLong(l_numberOfFramesPerOrientation)), jr_str(jr_lit(jls_ab06fd58edd7ce26))), jr_strOfLong(l_numberOfFrames)), this, jr_str(jr_lit(jls_b80041aca0b9ef77)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_bufferedImageArray = jr_newArray(l_numberOfFrames);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_y = 0;
+    l_index = 0;
+    jfirst_N70448 = 1;
+    while (1) {
+        if ((~~ jfirst_N70448)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N70448 = 0;
+        if ((~~ (l_index < l_numberOfFramesPerOrientation))) {
+            break;
+        }
+        l_x = (l_index * l_cellWidth);
+        jr_aset(l_bufferedImageArray, l_index, jm_getSubimage_4__hIIII(l_bufferedImage, l_x, l_y, l_cellWidth, l_cellHeight));
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_index = 0;
+    jfirst_N70646 = 1;
+    while (1) {
+        if ((~~ jfirst_N70646)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N70646 = 0;
+        if ((~~ (l_index < l_numberOfFramesPerOrientation))) {
+            break;
+        }
+        jr_aset(l_bufferedImageArray, (l_index + l_numberOfFramesPerOrientation), jm_getImage_3__hOZZ(this, jr_aget(l_bufferedImageArray, l_index), l_verticle, l_horizontal));
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_bufferedImageArray;
+    return 0;
+    return 0;
+];
+! jstr jls_966fc8a50d2f6ebd 103 101 116 73 109 97 103 101
+! jstr jls_ab06fd58edd7ce26 32 110 117 109 98 101 114 79 102 70 114 97 109 101 115 58 32
+! jstr jls_b80041aca0b9ef77 103 101 116 73 109 97 103 101 115
+! jstr jls_c2efe4bbd13e6cb0 83 116 97 114 116 105 110 103
+! jstr jls_f9511f38589a4cbc 110 117 109 98 101 114 79 102 70 114 97 109 101 115 80 101 114 79 114 105 101 110 116 97 116 105 111 110 58 32
+! jcall AffineTransformOp__new_2 2
+! jcall AffineTransformOp__sget_TYPE_NEAREST_NEIGHBOR 0
+! jcall AffineTransform__s_getScaleInstance_2__hII 2
+! jcall ImageUtil__s_getInstance_0 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall MirrorImageUtil__clinit 0
+! jcall MirrorImageUtil__initFields 1
+! jcall MirrorImageUtil__init_0 1
+! jcall MirrorImageUtil__new_0 0
+! jcall MirrorImageUtil__sget_instance 0
+! jcall MirrorImageUtil__uget_imageUtil 1
+! jcall MirrorImageUtil__uget_logUtil 1
+! jcall MirrorImageUtil__uset_imageUtil 2
+! jcall MirrorImageUtil__uset_logUtil 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jidiv 2
+! jcall jm_createGraphics_0 1
+! jcall jm_create_2__hUU 3
+! jcall jm_dispose_0 1
+! jcall jm_drawImage_6__hOIIUUN 7
+! jcall jm_filter_2__hON 3
+! jcall jm_getHeight_0 1
+! jcall jm_getHeight_1__hN 2
+! jcall jm_getImage_3__hOZZ 4
+! jcall jm_getSubimage_4__hIIII 5
+! jcall jm_getWidth_0 1
+! jcall jm_getWidth_1__hN 2
+! jcall jm_putF_3__hSOS 4
+! jcall jm_translate_2__hIU 3
+! jcall jm_translate_2__hUI 3
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_aset 3
+! jcall jr_concat 2
+! jcall jr_lit 1
+! jcall jr_newArray 1
+! jcall jr_str 1
+! jcall jr_strOfLong 1
+

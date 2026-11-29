@@ -1,0 +1,59 @@
+! jpackage org.allbinary.game.ag.ai
+! jclass SpinnerAIFactory extends Object implements ArtificialIntelligenceInterfaceFactoryInterface
+Global SpinnerAIFactory__sinit = 0;
+! jfn SpinnerAIFactory__clinit 0
+[ SpinnerAIFactory__clinit;
+    if ((SpinnerAIFactory__sinit ~= 0)) {
+        return 0;
+    }
+    SpinnerAIFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn SpinnerAIFactory__initFields 1
+[ SpinnerAIFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn SpinnerAIFactory__init_0 1
+[ SpinnerAIFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return SpinnerAIFactory__initFields(this);
+    return 0;
+];
+! jfn SpinnerAIFactory__new_0 0
+[ SpinnerAIFactory__new_0 this;
+    SpinnerAIFactory__clinit();
+    this = jnew(jcid_SpinnerAIFactory, jsize_SpinnerAIFactory);
+    SpinnerAIFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn SpinnerAIFactory__m_getInstance_3__pOOO 4
+[ SpinnerAIFactory__m_getInstance_3__pOOO this p_hashtable p_ownerLayerInterface p_gameInput l_hashtable l_ownerLayerInterface l_gameInput l_direction;
+    l_hashtable = p_hashtable;
+    l_ownerLayerInterface = p_ownerLayerInterface;
+    l_gameInput = p_gameInput;
+    l_direction = jr_ai1(jr_newArray(1), 0, Canvas__sget_LEFT());
+    return SpinnerAI__new_3(l_direction, l_ownerLayerInterface, l_gameInput);
+    return 0;
+    return 0;
+];
+! jcall Canvas__sget_LEFT 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall SpinnerAIFactory__clinit 0
+! jcall SpinnerAIFactory__initFields 1
+! jcall SpinnerAIFactory__init_0 1
+! jcall SpinnerAI__new_3 3
+! jcall jnew 2
+! jcall jr_ai1 3
+! jcall jr_newArray 1
+

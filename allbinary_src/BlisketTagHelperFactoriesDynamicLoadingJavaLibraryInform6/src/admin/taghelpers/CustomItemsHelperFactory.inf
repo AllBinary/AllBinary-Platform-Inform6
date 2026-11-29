@@ -1,0 +1,91 @@
+! jpackage admin.taghelpers
+! jclass CustomItemsHelperFactory extends Object implements TagHelperFactoryInterface
+Global CustomItemsHelperFactory__sinit = 0;
+Global CustomItemsHelperFactory__sv_CLASSNAME = 0;
+! jfn CustomItemsHelperFactory__sget_CLASSNAME 0
+[ CustomItemsHelperFactory__sget_CLASSNAME;
+    CustomItemsHelperFactory__clinit();
+    return CustomItemsHelperFactory__sv_CLASSNAME;
+    return 0;
+];
+! jfn CustomItemsHelperFactory__sset_CLASSNAME 1
+[ CustomItemsHelperFactory__sset_CLASSNAME v;
+    CustomItemsHelperFactory__clinit();
+    CustomItemsHelperFactory__sv_CLASSNAME = v;
+    return v;
+    return 0;
+];
+Global CustomItemsHelperFactory__sv_FACTORYNAME = 0;
+! jfn CustomItemsHelperFactory__sget_FACTORYNAME 0
+[ CustomItemsHelperFactory__sget_FACTORYNAME;
+    CustomItemsHelperFactory__clinit();
+    return CustomItemsHelperFactory__sv_FACTORYNAME;
+    return 0;
+];
+! jfn CustomItemsHelperFactory__sset_FACTORYNAME 1
+[ CustomItemsHelperFactory__sset_FACTORYNAME v;
+    CustomItemsHelperFactory__clinit();
+    CustomItemsHelperFactory__sv_FACTORYNAME = v;
+    return v;
+    return 0;
+];
+! jfn CustomItemsHelperFactory__clinit 0
+[ CustomItemsHelperFactory__clinit;
+    if ((CustomItemsHelperFactory__sinit ~= 0)) {
+        return 0;
+    }
+    CustomItemsHelperFactory__sinit = 1;
+    Object__clinit();
+    CustomItemsHelperFactory__sv_CLASSNAME = jr_str(jr_lit(jls_4ed0773dd2eac224));
+    CustomItemsHelperFactory__sv_FACTORYNAME = jr_str(jr_lit(jls_7f5b707b76b46687));
+    return 0;
+    return 0;
+];
+! jfn CustomItemsHelperFactory__initFields 1
+[ CustomItemsHelperFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn CustomItemsHelperFactory__init_0 1
+[ CustomItemsHelperFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CustomItemsHelperFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn CustomItemsHelperFactory__new_0 0
+[ CustomItemsHelperFactory__new_0 this;
+    CustomItemsHelperFactory__clinit();
+    this = jnew(jcid_CustomItemsHelperFactory, jsize_CustomItemsHelperFactory);
+    CustomItemsHelperFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn CustomItemsHelperFactory__m_getInstance_2__pOO 3
+[ CustomItemsHelperFactory__m_getInstance_2__pOO this p_hashMap p_pageContext l_hashMap l_pageContext;
+    l_hashMap = p_hashMap;
+    l_pageContext = p_pageContext;
+    return HelperFactory__s_getInstance_4__hSSOO(CustomItemsHelperFactory__uget_FACTORYNAME(this), CustomItemsHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext);
+    return 0;
+    return 0;
+];
+! jstr jls_4ed0773dd2eac224 97 100 109 105 110 46 116 97 103 104 101 108 112 101 114 115 46 67 117 115 116 111 109 73 116 101 109 115 72 101 108 112 101 114
+! jstr jls_7f5b707b76b46687 67 117 115 116 111 109 73 116 101 109 115 101 108 112 101 114 70 97 99 116 111 114 121
+! jcall CustomItemsHelperFactory__clinit 0
+! jcall CustomItemsHelperFactory__initFields 1
+! jcall CustomItemsHelperFactory__init_0 1
+! jcall CustomItemsHelperFactory__uget_CLASSNAME 1
+! jcall CustomItemsHelperFactory__uget_FACTORYNAME 1
+! jcall HelperFactory__s_getInstance_4__hSSOO 4
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

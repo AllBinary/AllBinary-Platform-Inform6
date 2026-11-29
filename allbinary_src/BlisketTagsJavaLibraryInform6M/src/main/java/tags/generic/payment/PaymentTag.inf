@@ -1,0 +1,134 @@
+! jpackage tags.generic.payment
+! jclass PaymentTag extends StoreValidationTransformTag
+Global PaymentTag__sinit = 0;
+! jfn PaymentTag__clinit 0
+[ PaymentTag__clinit;
+    if ((PaymentTag__sinit ~= 0)) {
+        return 0;
+    }
+    PaymentTag__sinit = 1;
+    StoreValidationTransformTag__clinit();
+    return 0;
+    return 0;
+];
+! jfn PaymentTag__initFields 1
+[ PaymentTag__initFields this;
+    return 0;
+    return 0;
+];
+! jfn PaymentTag__init_0 1
+[ PaymentTag__init_0 this;
+    StoreValidationTransformTag__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PaymentTag__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn PaymentTag__new_0 0
+[ PaymentTag__new_0 this;
+    PaymentTag__clinit();
+    this = jnew(jcid_PaymentTag, jsize_PaymentTag);
+    PaymentTag__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn PaymentTag__m_doStartTag_0 1
+[ PaymentTag__m_doStartTag_0 this l_e;
+    while (1) {
+        jm_setName_1__hS(this, jr_str(jr_lit(jls_78348aebaf083896)));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_setObjectFile_1__hS(this, jr_str(jr_lit(jls_b9feb4fc07d2e497)));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if ((jm_getCommand_0(this) ~= 0)) {
+            if ((((jm_compareTo_1__hS(jm_getCommand_0(this), PaymentData__sget_VIEW()) == 0) || (jm_compareTo_1__hS(jm_getCommand_0(this), PaymentData__sget_CHANGE()) == 0)) || (jm_compareTo_1__hS(jm_getCommand_0(this), PaymentData__sget_ADDNEW()) == 0))) {
+            }
+            else if ((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_INSERT(PaymentTag__uget_commonStrings(this))) == 0)) {
+            }
+            else if ((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_DELETE(PaymentTag__uget_commonStrings(this))) == 0)) {
+                return PaymentTag__uget_EVAL_BODY_INCLUDE(this);
+            }
+            else if ((jm_compareTo_1__hS(jm_getCommand_0(this), PaymentData__sget_SELECT()) == 0)) {
+                return PaymentTag__uget_EVAL_BODY_INCLUDE(this);
+            }
+            else {
+                jthrow(Exception__new_1(jr_concat(jr_str(jr_lit(jls_1249c38411b28ec9)), jr_strOf(jm_getCommand_0(this)))));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+            }
+            return StoreValidationTransformTag__m_doStartTag_0(this);
+        }
+        jthrow(Exception__new_1(jr_str(jr_lit(jls_9dc8fcc0780ca77c))));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_LicensingException)))) {
+        l_e = jexc;
+        jexc = 0;
+        AbResponseHandler__s_sendJspTagLicensingRedirect_2__hUU(PaymentTag__uget_pageContext(this), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        return PaymentTag__uget_SKIP_BODY(this);
+    }
+    else if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        AbResponseHandler__s_sendJspTagRedirect_2__hUU(PaymentTag__uget_pageContext(this), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        return PaymentTag__uget_SKIP_BODY(this);
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_1249c38411b28ec9 78 111 32 83 117 99 104 32 86 105 101 119 32 67 111 109 109 97 110 100 58 32
+! jstr jls_78348aebaf083896 66 97 115 105 99 32 80 97 121 109 101 110 116 32 86 105 101 119
+! jstr jls_9dc8fcc0780ca77c 67 111 109 109 97 110 100 32 78 117 108 108
+! jstr jls_b9feb4fc07d2e497 118 105 101 119 115 46 103 101 110 101 114 105 99 46 112 97 121 109 101 110 116 46 86 97 108 105 100 97 116 105 111 110 86 105 101 119
+! jcall AbResponseHandler__s_sendJspTagLicensingRedirect_2__hUU 2
+! jcall AbResponseHandler__s_sendJspTagRedirect_2__hUU 2
+! jcall Exception__new_1 1
+! jcall PaymentData__sget_ADDNEW 0
+! jcall PaymentData__sget_CHANGE 0
+! jcall PaymentData__sget_SELECT 0
+! jcall PaymentData__sget_VIEW 0
+! jcall PaymentTag__clinit 0
+! jcall PaymentTag__initFields 1
+! jcall PaymentTag__init_0 1
+! jcall PaymentTag__uget_EVAL_BODY_INCLUDE 1
+! jcall PaymentTag__uget_SKIP_BODY 1
+! jcall PaymentTag__uget_commonStrings 1
+! jcall PaymentTag__uget_pageContext 1
+! jcall StoreValidationTransformTag__clinit 0
+! jcall StoreValidationTransformTag__init_0 1
+! jcall StoreValidationTransformTag__m_doStartTag_0 1
+! jcall jgetf_DELETE 1
+! jcall jgetf_INSERT 1
+! jcall jm_compareTo_1__hS 2
+! jcall jm_getCommand_0 1
+! jcall jm_setName_1__hS 2
+! jcall jm_setObjectFile_1__hS 2
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_concat 2
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jr_strOf 1
+! jcall jthrow 1
+

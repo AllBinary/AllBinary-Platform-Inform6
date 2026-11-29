@@ -1,0 +1,56 @@
+! jpackage org.allbinary.graphics.paint
+! jclass InitUpdatePaintable extends Paintable implements InitUpdatePaintableInterface
+Global InitUpdatePaintable__sinit = 0;
+! jfn InitUpdatePaintable__clinit 0
+[ InitUpdatePaintable__clinit;
+    if ((InitUpdatePaintable__sinit ~= 0)) {
+        return 0;
+    }
+    InitUpdatePaintable__sinit = 1;
+    Paintable__clinit();
+    return 0;
+    return 0;
+];
+! jfn InitUpdatePaintable__initFields 1
+[ InitUpdatePaintable__initFields this;
+    return 0;
+    return 0;
+];
+! jfn InitUpdatePaintable__init_0 1
+[ InitUpdatePaintable__init_0 this;
+    Paintable__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InitUpdatePaintable__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn InitUpdatePaintable__new_0 0
+[ InitUpdatePaintable__new_0 this;
+    InitUpdatePaintable__clinit();
+    this = jnew(jcid_InitUpdatePaintable, jsize_InitUpdatePaintable);
+    InitUpdatePaintable__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn InitUpdatePaintable__m_init_0 1
+[ InitUpdatePaintable__m_init_0 this;
+    return 0;
+    return 0;
+];
+! jfn InitUpdatePaintable__m_update_0 1
+[ InitUpdatePaintable__m_update_0 this;
+    return 0;
+    return 0;
+];
+! jcall InitUpdatePaintable__clinit 0
+! jcall InitUpdatePaintable__initFields 1
+! jcall InitUpdatePaintable__init_0 1
+! jcall Paintable__clinit 0
+! jcall Paintable__init_0 1
+! jcall jnew 2
+

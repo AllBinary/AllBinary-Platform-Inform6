@@ -1,0 +1,89 @@
+! jpackage org.allbinary.logic.visual.transform.info.objectConfig
+! jclass TransformInfoObjectConfigAndManipulatorFactoryBase extends Object implements TransformInfoObjectConfigAndManipulatorFactoryInterface
+! jfield TransformInfoObjectConfigAndManipulatorFactoryBase commonStrings
+Global TransformInfoObjectConfigAndManipulatorFactoryBase__sinit = 0;
+! jfn TransformInfoObjectConfigAndManipulatorFactoryBase__clinit 0
+[ TransformInfoObjectConfigAndManipulatorFactoryBase__clinit;
+    if ((TransformInfoObjectConfigAndManipulatorFactoryBase__sinit ~= 0)) {
+        return 0;
+    }
+    TransformInfoObjectConfigAndManipulatorFactoryBase__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn TransformInfoObjectConfigAndManipulatorFactoryBase__initFields 1
+[ TransformInfoObjectConfigAndManipulatorFactoryBase__initFields this;
+    TransformInfoObjectConfigAndManipulatorFactoryBase__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TransformInfoObjectConfigAndManipulatorFactoryBase__init_0 1
+[ TransformInfoObjectConfigAndManipulatorFactoryBase__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return TransformInfoObjectConfigAndManipulatorFactoryBase__initFields(this);
+    return 0;
+];
+! jfn TransformInfoObjectConfigAndManipulatorFactoryBase__new_0 0
+[ TransformInfoObjectConfigAndManipulatorFactoryBase__new_0 this;
+    TransformInfoObjectConfigAndManipulatorFactoryBase__clinit();
+    this = jnew(jcid_TransformInfoObjectConfigAndManipulatorFactoryBase, jsize_TransformInfoObjectConfigAndManipulatorFactoryBase);
+    TransformInfoObjectConfigAndManipulatorFactoryBase__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO 4
+[ TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO this p_abeClientInformation p_transformInfoInterface p_objectConfigFileAbPath l_abeClientInformation l_transformInfoInterface l_objectConfigFileAbPath;
+    l_abeClientInformation = p_abeClientInformation;
+    l_transformInfoInterface = p_transformInfoInterface;
+    l_objectConfigFileAbPath = p_objectConfigFileAbPath;
+    jthrow(RuntimeException__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_2__pOO 3
+[ TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_2__pOO this p_abeClientInformation p_transformInfoInterface l_abeClientInformation l_transformInfoInterface;
+    l_abeClientInformation = p_abeClientInformation;
+    l_transformInfoInterface = p_transformInfoInterface;
+    jthrow(RuntimeException__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO 4
+[ TransformInfoObjectConfigAndManipulatorFactoryBase__m_getInstance_3__pOOO this p_abeClientInformation p_transformInfoInterface p_document l_abeClientInformation l_transformInfoInterface l_document;
+    l_abeClientInformation = p_abeClientInformation;
+    l_transformInfoInterface = p_transformInfoInterface;
+    l_document = p_document;
+    jthrow(RuntimeException__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall CommonStrings__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall RuntimeException__new_0 0
+! jcall TransformInfoObjectConfigAndManipulatorFactoryBase__clinit 0
+! jcall TransformInfoObjectConfigAndManipulatorFactoryBase__initFields 1
+! jcall TransformInfoObjectConfigAndManipulatorFactoryBase__init_0 1
+! jcall TransformInfoObjectConfigAndManipulatorFactoryBase__uset_commonStrings 2
+! jcall jnew 2
+! jcall jthrow 1
+

@@ -1,0 +1,17 @@
+! jpackage org.allbinary.game.layer
+! jinterface GeographicMapCellPositionAreaInterface
+! jabstract GeographicMapCellPositionAreaInterface getNextSurroundingGeographicMapCellPosition_0
+! jabstract GeographicMapCellPositionAreaInterface getOccupyingGeographicMapCellPositionList_0
+! jabstract GeographicMapCellPositionAreaInterface getSurroundingGeographicMapCellPositionList_0
+! jabstract GeographicMapCellPositionAreaInterface update_1
+Global GeographicMapCellPositionAreaInterface__sinit = 0;
+! jfn GeographicMapCellPositionAreaInterface__clinit 0
+[ GeographicMapCellPositionAreaInterface__clinit;
+    if ((GeographicMapCellPositionAreaInterface__sinit ~= 0)) {
+        return 0;
+    }
+    GeographicMapCellPositionAreaInterface__sinit = 1;
+    return 0;
+    return 0;
+];
+

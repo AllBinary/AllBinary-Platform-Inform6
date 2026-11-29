@@ -1,0 +1,241 @@
+! jpackage org.allbinary.game.layer
+! jclass LayerPlacer extends Object
+! jfield LayerPlacer enumerationUtil layerInterfaceVisitor dimension
+Global LayerPlacer__sinit = 0;
+! jfn LayerPlacer__clinit 0
+[ LayerPlacer__clinit;
+    if ((LayerPlacer__sinit ~= 0)) {
+        return 0;
+    }
+    LayerPlacer__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn LayerPlacer__initFields 1
+[ LayerPlacer__initFields this;
+    LayerPlacer__uset_enumerationUtil(this, EnumerationUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn LayerPlacer__init_2 3
+[ LayerPlacer__init_2 this p_layerInterfaceVisitor p_dimension l_layerInterfaceVisitor l_dimension;
+    l_layerInterfaceVisitor = p_layerInterfaceVisitor;
+    l_dimension = p_dimension;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    LayerPlacer__initFields(this);
+    LayerPlacer__uset_layerInterfaceVisitor(this, l_layerInterfaceVisitor);
+    LayerPlacer__uset_dimension(this, l_dimension);
+    return 0;
+    return 0;
+];
+! jfn LayerPlacer__new_2 2
+[ LayerPlacer__new_2 p_layerInterfaceVisitor p_dimension this;
+    LayerPlacer__clinit();
+    this = jnew(jcid_LayerPlacer, jsize_LayerPlacer);
+    LayerPlacer__init_2(this, p_layerInterfaceVisitor, p_dimension);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn LayerPlacer__m_processList_1__pO 2
+[ LayerPlacer__m_processList_1__pO this p_list l_list l_size l_layerPlacementInterface l_index jfirst_N70008;
+    l_list = p_list;
+    l_size = jm_size_0(l_list);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_layerPlacementInterface = 0;
+    l_index = 0;
+    jfirst_N70008 = 1;
+    while (1) {
+        if ((~~ jfirst_N70008)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N70008 = 0;
+        if ((~~ (l_index < l_size))) {
+            break;
+        }
+        l_layerPlacementInterface = jr_aget(jgetf_objectArray(l_list), l_index);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_process_1__hO(this, l_layerPlacementInterface);
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn LayerPlacer__m_process_1__pO 2
+[ LayerPlacer__m_process_1__pO this p_layerPlacementInterface l_layerPlacementInterface l_relativePoint l_layerInterfaceFactory l_hashtable l_enumeration l_point l_layerHashtable l_x l_y l_z l_layerInterface;
+    l_layerPlacementInterface = p_layerPlacementInterface;
+    l_relativePoint = jm_getPoint_1__hO(this, l_layerPlacementInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_layerInterfaceFactory = LayerInterfaceFactory__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_hashtable = jm_getInstance_0(l_layerPlacementInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_enumeration = jm_keys_0(l_hashtable);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_point = 0;
+    l_layerHashtable = 0;
+    l_x = 0;
+    l_y = 0;
+    l_z = 0;
+    l_layerInterface = 0;
+    while (jm_hasMoreElements_1__hO(LayerPlacer__uget_enumerationUtil(this), l_enumeration)) {
+        l_point = jm_nextElement_1__hO(LayerPlacer__uget_enumerationUtil(this), l_enumeration);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_layerHashtable = jm_get_1__hO(l_hashtable, l_point);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_x = (jm_getX_0(l_point) + jm_getX_0(l_relativePoint));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_y = (jm_getY_0(l_point) + jm_getY_0(l_relativePoint));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_z = (jm_getZ_0(l_point) + jm_getZ_0(l_relativePoint));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_layerInterface = jm_getNexInstance_4__hOIII(l_layerInterfaceFactory, l_layerHashtable, l_x, l_y, l_z);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_visit_1__hO(LayerPlacer__uget_layerInterfaceVisitor(this), l_layerInterface);
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn LayerPlacer__m_getPoint_1__pO 2
+[ LayerPlacer__m_getPoint_1__pO this p_layerPlacementInterface l_layerPlacementInterface l_pointFactory l_layerPlacementType l_width l_height l_x l_y;
+    l_layerPlacementInterface = p_layerPlacementInterface;
+    l_pointFactory = PointFactory__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_layerPlacementType = jm_getLayerType_0(l_layerPlacementInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((l_layerPlacementType == jgetf_MAP(LayerPlacementTypeFactory__s_getInstance_0()))) {
+        l_width = jm_getWidth_0(l_layerPlacementInterface);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        l_height = jm_getHeight_0(l_layerPlacementInterface);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        l_x = (jidiv(((jm_getX_0(LayerPlacer__uget_dimension(this)) - l_width)), 2));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        l_y = (jidiv(((jm_getY_0(LayerPlacer__uget_dimension(this)) - l_height)), 2));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        return jm_createXY_2__hII(l_pointFactory, l_x, l_y);
+    }
+    else if ((l_layerPlacementType == jgetf_UP(LayerPlacementTypeFactory__s_getInstance_0()))) {
+        l_width = jm_getWidth_0(l_layerPlacementInterface);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        l_height = jm_getHeight_0(l_layerPlacementInterface);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        l_x = (jidiv(((jm_getX_0(LayerPlacer__uget_dimension(this)) - l_width)), 2));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        l_y = (0 - l_height);
+        return jm_createXY_2__hII(l_pointFactory, l_x, l_y);
+    }
+    else {
+        jthrow(Exception__new_1(jr_str(jr_lit(jls_49a30f699ffa04b3))));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_49a30f699ffa04b3 80 108 97 99 101 109 101 110 116 84 121 112 101 32 78 111 116 32 82 101 99 111 103 110 105 122 101 100
+! jcall EnumerationUtil__s_getInstance_0 0
+! jcall Exception__new_1 1
+! jcall LayerInterfaceFactory__s_getInstance_0 0
+! jcall LayerPlacementTypeFactory__s_getInstance_0 0
+! jcall LayerPlacer__clinit 0
+! jcall LayerPlacer__initFields 1
+! jcall LayerPlacer__init_2 3
+! jcall LayerPlacer__uget_dimension 1
+! jcall LayerPlacer__uget_enumerationUtil 1
+! jcall LayerPlacer__uget_layerInterfaceVisitor 1
+! jcall LayerPlacer__uset_dimension 2
+! jcall LayerPlacer__uset_enumerationUtil 2
+! jcall LayerPlacer__uset_layerInterfaceVisitor 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall PointFactory__s_getInstance_0 0
+! jcall jgetf_MAP 1
+! jcall jgetf_UP 1
+! jcall jgetf_objectArray 1
+! jcall jidiv 2
+! jcall jm_createXY_2__hII 3
+! jcall jm_getHeight_0 1
+! jcall jm_getInstance_0 1
+! jcall jm_getLayerType_0 1
+! jcall jm_getNexInstance_4__hOIII 5
+! jcall jm_getPoint_1__hO 2
+! jcall jm_getWidth_0 1
+! jcall jm_getX_0 1
+! jcall jm_getY_0 1
+! jcall jm_getZ_0 1
+! jcall jm_get_1__hO 2
+! jcall jm_hasMoreElements_1__hO 2
+! jcall jm_keys_0 1
+! jcall jm_nextElement_1__hO 2
+! jcall jm_process_1__hO 2
+! jcall jm_size_0 1
+! jcall jm_visit_1__hO 2
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jthrow 1
+

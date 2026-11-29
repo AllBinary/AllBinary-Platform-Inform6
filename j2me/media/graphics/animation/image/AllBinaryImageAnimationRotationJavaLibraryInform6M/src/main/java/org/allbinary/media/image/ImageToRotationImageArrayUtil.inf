@@ -1,0 +1,115 @@
+! jpackage org.allbinary.media.image
+! jclass ImageToRotationImageArrayUtil extends Object
+Global ImageToRotationImageArrayUtil__sinit = 0;
+Global ImageToRotationImageArrayUtil__sv_instance = 0;
+! jfn ImageToRotationImageArrayUtil__sget_instance 0
+[ ImageToRotationImageArrayUtil__sget_instance;
+    ImageToRotationImageArrayUtil__clinit();
+    return ImageToRotationImageArrayUtil__sv_instance;
+    return 0;
+];
+! jfn ImageToRotationImageArrayUtil__sset_instance 1
+[ ImageToRotationImageArrayUtil__sset_instance v;
+    ImageToRotationImageArrayUtil__clinit();
+    ImageToRotationImageArrayUtil__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn ImageToRotationImageArrayUtil__clinit 0
+[ ImageToRotationImageArrayUtil__clinit;
+    if ((ImageToRotationImageArrayUtil__sinit ~= 0)) {
+        return 0;
+    }
+    ImageToRotationImageArrayUtil__sinit = 1;
+    Object__clinit();
+    ImageToRotationImageArrayUtil__sv_instance = ImageToRotationImageArrayUtil__new_0();
+    return 0;
+    return 0;
+];
+! jfn ImageToRotationImageArrayUtil__initFields 1
+[ ImageToRotationImageArrayUtil__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ImageToRotationImageArrayUtil__s_getInstance_0 0
+[ ImageToRotationImageArrayUtil__s_getInstance_0;
+    ImageToRotationImageArrayUtil__clinit();
+    return ImageToRotationImageArrayUtil__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn ImageToRotationImageArrayUtil__init_0 1
+[ ImageToRotationImageArrayUtil__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ImageToRotationImageArrayUtil__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn ImageToRotationImageArrayUtil__new_0 0
+[ ImageToRotationImageArrayUtil__new_0 this;
+    ImageToRotationImageArrayUtil__clinit();
+    this = jnew(jcid_ImageToRotationImageArrayUtil, jsize_ImageToRotationImageArrayUtil);
+    ImageToRotationImageArrayUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ImageToRotationImageArrayUtil__m_generate_3__pOII 4
+[ ImageToRotationImageArrayUtil__m_generate_3__pOII this p_image p_angleIncrement p_totalAngle l_image l_angleIncrement l_totalAngle l_imageRotationUtil l_totalFrames l_imageArray l_index jfirst_N70815;
+    l_image = p_image;
+    l_angleIncrement = p_angleIncrement;
+    l_totalAngle = p_totalAngle;
+    l_imageRotationUtil = ImageRotationUtil__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_totalFrames = jidiv(l_totalAngle, l_angleIncrement);
+    l_imageArray = jr_newArray(l_totalFrames);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jr_aset(l_imageArray, 0, l_image);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_index = 1;
+    jfirst_N70815 = 1;
+    while (1) {
+        if ((~~ jfirst_N70815)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N70815 = 0;
+        if ((~~ (l_index < l_totalFrames))) {
+            break;
+        }
+        jr_aset(l_imageArray, l_index, jm_createRotatedImage_2__hOI(l_imageRotationUtil, l_image, (l_index * l_angleIncrement)));
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_imageArray;
+    return 0;
+    return 0;
+];
+! jcall ImageRotationUtil__s_getInstance_0 0
+! jcall ImageToRotationImageArrayUtil__clinit 0
+! jcall ImageToRotationImageArrayUtil__initFields 1
+! jcall ImageToRotationImageArrayUtil__init_0 1
+! jcall ImageToRotationImageArrayUtil__new_0 0
+! jcall ImageToRotationImageArrayUtil__sget_instance 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jidiv 2
+! jcall jm_createRotatedImage_2__hOI 3
+! jcall jnew 2
+! jcall jr_aset 3
+! jcall jr_newArray 1
+

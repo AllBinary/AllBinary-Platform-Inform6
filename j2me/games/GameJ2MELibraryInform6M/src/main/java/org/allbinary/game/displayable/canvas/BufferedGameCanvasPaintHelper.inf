@@ -1,0 +1,153 @@
+! jpackage org.allbinary.game.displayable.canvas
+! jclass BufferedGameCanvasPaintHelper extends ProcessPaintable
+! jfield BufferedGameCanvasPaintHelper gameCanvas offScreenImage previousImage circularIndexUtil drawCircularIndexUtil anchor
+Global BufferedGameCanvasPaintHelper__sinit = 0;
+Global BufferedGameCanvasPaintHelper__sv_MAX_IMAGES = 0;
+! jfn BufferedGameCanvasPaintHelper__sget_MAX_IMAGES 0
+[ BufferedGameCanvasPaintHelper__sget_MAX_IMAGES;
+    BufferedGameCanvasPaintHelper__clinit();
+    return BufferedGameCanvasPaintHelper__sv_MAX_IMAGES;
+    return 0;
+];
+! jfn BufferedGameCanvasPaintHelper__sset_MAX_IMAGES 1
+[ BufferedGameCanvasPaintHelper__sset_MAX_IMAGES v;
+    BufferedGameCanvasPaintHelper__clinit();
+    BufferedGameCanvasPaintHelper__sv_MAX_IMAGES = v;
+    return v;
+    return 0;
+];
+! jfn BufferedGameCanvasPaintHelper__clinit 0
+[ BufferedGameCanvasPaintHelper__clinit;
+    if ((BufferedGameCanvasPaintHelper__sinit ~= 0)) {
+        return 0;
+    }
+    BufferedGameCanvasPaintHelper__sinit = 1;
+    ProcessPaintable__clinit();
+    BufferedGameCanvasPaintHelper__sv_MAX_IMAGES = 4;
+    return 0;
+    return 0;
+];
+! jfn BufferedGameCanvasPaintHelper__initFields 1
+[ BufferedGameCanvasPaintHelper__initFields this;
+    BufferedGameCanvasPaintHelper__uset_gameCanvas(this, NullCanvas__sget_NULL_CANVAS());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BufferedGameCanvasPaintHelper__uset_offScreenImage(this, jr_newArray(BufferedGameCanvasPaintHelper__sget_MAX_IMAGES()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BufferedGameCanvasPaintHelper__uset_previousImage(this, NullImage__sget_NULL_IMAGE());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BufferedGameCanvasPaintHelper__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(BufferedGameCanvasPaintHelper__sget_MAX_IMAGES()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BufferedGameCanvasPaintHelper__uset_drawCircularIndexUtil(this, CircularIndexUtil__s_createInstanceAt_2__hII((BufferedGameCanvasPaintHelper__sget_MAX_IMAGES() - 1), BufferedGameCanvasPaintHelper__sget_MAX_IMAGES()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BufferedGameCanvasPaintHelper__uset_anchor(this, Anchor__sget_TOP_LEFT());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BufferedGameCanvasPaintHelper__init_1 2
+[ BufferedGameCanvasPaintHelper__init_1 this p_gameCanvas l_gameCanvas;
+    l_gameCanvas = p_gameCanvas;
+    ProcessPaintable__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BufferedGameCanvasPaintHelper__initFields(this);
+    jthrow(Exception__new_1(jr_str(jr_lit(jls_a08b284f60196a9e))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BufferedGameCanvasPaintHelper__new_1 1
+[ BufferedGameCanvasPaintHelper__new_1 p_gameCanvas this;
+    BufferedGameCanvasPaintHelper__clinit();
+    this = jnew(jcid_BufferedGameCanvasPaintHelper, jsize_BufferedGameCanvasPaintHelper);
+    BufferedGameCanvasPaintHelper__init_1(this, p_gameCanvas);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn BufferedGameCanvasPaintHelper__m_process_0 1
+[ BufferedGameCanvasPaintHelper__m_process_0 this l_myCanvas;
+    l_myCanvas = (BufferedGameCanvasPaintHelper__uget_gameCanvas(this));
+    jm_draw_1__hU(l_myCanvas, jm_getGraphics_0(jr_aget(BufferedGameCanvasPaintHelper__uget_offScreenImage(this), jm_getIndex_0(BufferedGameCanvasPaintHelper__uget_circularIndexUtil(this)))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_next_0(BufferedGameCanvasPaintHelper__uget_circularIndexUtil(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_next_0(BufferedGameCanvasPaintHelper__uget_drawCircularIndexUtil(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BufferedGameCanvasPaintHelper__m_paint_1__pO 2
+[ BufferedGameCanvasPaintHelper__m_paint_1__pO this p_graphics l_graphics;
+    l_graphics = p_graphics;
+    BufferedGameCanvasPaintHelper__uset_previousImage(this, jr_aget(BufferedGameCanvasPaintHelper__uget_offScreenImage(this), jm_getIndex_0(BufferedGameCanvasPaintHelper__uget_drawCircularIndexUtil(this))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_drawImage_4__hOIII(l_graphics, BufferedGameCanvasPaintHelper__uget_previousImage(this), 0, 0, BufferedGameCanvasPaintHelper__uget_anchor(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_a08b284f60196a9e 78 111 32 76 111 110 103 101 114 32 85 115 101 100
+! jcall Anchor__sget_TOP_LEFT 0
+! jcall BufferedGameCanvasPaintHelper__clinit 0
+! jcall BufferedGameCanvasPaintHelper__initFields 1
+! jcall BufferedGameCanvasPaintHelper__init_1 2
+! jcall BufferedGameCanvasPaintHelper__sget_MAX_IMAGES 0
+! jcall BufferedGameCanvasPaintHelper__uget_anchor 1
+! jcall BufferedGameCanvasPaintHelper__uget_circularIndexUtil 1
+! jcall BufferedGameCanvasPaintHelper__uget_drawCircularIndexUtil 1
+! jcall BufferedGameCanvasPaintHelper__uget_gameCanvas 1
+! jcall BufferedGameCanvasPaintHelper__uget_offScreenImage 1
+! jcall BufferedGameCanvasPaintHelper__uget_previousImage 1
+! jcall BufferedGameCanvasPaintHelper__uset_anchor 2
+! jcall BufferedGameCanvasPaintHelper__uset_circularIndexUtil 2
+! jcall BufferedGameCanvasPaintHelper__uset_drawCircularIndexUtil 2
+! jcall BufferedGameCanvasPaintHelper__uset_gameCanvas 2
+! jcall BufferedGameCanvasPaintHelper__uset_offScreenImage 2
+! jcall BufferedGameCanvasPaintHelper__uset_previousImage 2
+! jcall CircularIndexUtil__s_createInstanceAt_2__hII 2
+! jcall CircularIndexUtil__s_createInstance_1__hI 1
+! jcall Exception__new_1 1
+! jcall NullCanvas__sget_NULL_CANVAS 0
+! jcall NullImage__sget_NULL_IMAGE 0
+! jcall ProcessPaintable__clinit 0
+! jcall ProcessPaintable__init_0 1
+! jcall jm_drawImage_4__hOIII 5
+! jcall jm_draw_1__hU 2
+! jcall jm_getGraphics_0 1
+! jcall jm_getIndex_0 1
+! jcall jm_next_0 1
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_lit 1
+! jcall jr_newArray 1
+! jcall jr_str 1
+! jcall jthrow 1
+

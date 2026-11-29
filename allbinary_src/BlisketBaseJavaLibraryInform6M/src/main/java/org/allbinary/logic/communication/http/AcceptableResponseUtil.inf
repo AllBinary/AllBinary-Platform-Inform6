@@ -1,0 +1,113 @@
+! jpackage org.allbinary.logic.communication.http
+! jclass AcceptableResponseUtil extends Object
+! jfield AcceptableResponseUtil candidateVector tagNameVector
+Global AcceptableResponseUtil__sinit = 0;
+Global AcceptableResponseUtil__sv_instance = 0;
+! jfn AcceptableResponseUtil__sget_instance 0
+[ AcceptableResponseUtil__sget_instance;
+    AcceptableResponseUtil__clinit();
+    return AcceptableResponseUtil__sv_instance;
+    return 0;
+];
+! jfn AcceptableResponseUtil__sset_instance 1
+[ AcceptableResponseUtil__sset_instance v;
+    AcceptableResponseUtil__clinit();
+    AcceptableResponseUtil__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn AcceptableResponseUtil__clinit 0
+[ AcceptableResponseUtil__clinit;
+    if ((AcceptableResponseUtil__sinit ~= 0)) {
+        return 0;
+    }
+    AcceptableResponseUtil__sinit = 1;
+    Object__clinit();
+    AcceptableResponseUtil__sv_instance = AcceptableResponseUtil__new_0();
+    jm_hashCode_1__hU(TsUtil__s_getInstance_0(), jgetf_HTML(AcceptableResponseFactory__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AcceptableResponseUtil__initFields 1
+[ AcceptableResponseUtil__initFields this;
+    AcceptableResponseUtil__uset_candidateVector(this, BasicArrayListD__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AcceptableResponseUtil__uset_tagNameVector(this, BasicArrayListD__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AcceptableResponseUtil__init_0 1
+[ AcceptableResponseUtil__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return AcceptableResponseUtil__initFields(this);
+    return 0;
+];
+! jfn AcceptableResponseUtil__new_0 0
+[ AcceptableResponseUtil__new_0 this;
+    AcceptableResponseUtil__clinit();
+    this = jnew(jcid_AcceptableResponseUtil, jsize_AcceptableResponseUtil);
+    AcceptableResponseUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AcceptableResponseUtil__s_getInstance_0 0
+[ AcceptableResponseUtil__s_getInstance_0;
+    AcceptableResponseUtil__clinit();
+    return AcceptableResponseUtil__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn AcceptableResponseUtil__m_get_1__pI 2
+[ AcceptableResponseUtil__m_get_1__pI this p_index l_index;
+    l_index = p_index;
+    return jm_get_1__hI(AcceptableResponseUtil__uget_candidateVector(this), l_index);
+    return 0;
+    return 0;
+];
+! jfn AcceptableResponseUtil__m_getTagName_1__pI 2
+[ AcceptableResponseUtil__m_getTagName_1__pI this p_index l_index;
+    l_index = p_index;
+    return jm_get_1__hI(AcceptableResponseUtil__uget_tagNameVector(this), l_index);
+    return 0;
+    return 0;
+];
+! jfn AcceptableResponseUtil__m_size_0 1
+[ AcceptableResponseUtil__m_size_0 this;
+    return jm_size_0(AcceptableResponseUtil__uget_candidateVector(this));
+    return 0;
+    return 0;
+];
+! jcall AcceptableResponseFactory__s_getInstance_0 0
+! jcall AcceptableResponseUtil__clinit 0
+! jcall AcceptableResponseUtil__initFields 1
+! jcall AcceptableResponseUtil__init_0 1
+! jcall AcceptableResponseUtil__new_0 0
+! jcall AcceptableResponseUtil__sget_instance 0
+! jcall AcceptableResponseUtil__uget_candidateVector 1
+! jcall AcceptableResponseUtil__uget_tagNameVector 1
+! jcall AcceptableResponseUtil__uset_candidateVector 2
+! jcall AcceptableResponseUtil__uset_tagNameVector 2
+! jcall BasicArrayListD__new_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall TsUtil__s_getInstance_0 0
+! jcall jgetf_HTML 1
+! jcall jm_get_1__hI 2
+! jcall jm_hashCode_1__hU 2
+! jcall jm_size_0 1
+! jcall jnew 2
+

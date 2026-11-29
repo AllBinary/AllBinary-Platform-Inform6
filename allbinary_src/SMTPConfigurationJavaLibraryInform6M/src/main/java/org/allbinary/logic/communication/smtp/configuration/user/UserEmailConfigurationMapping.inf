@@ -1,0 +1,80 @@
+! jpackage org.allbinary.logic.communication.smtp.configuration.user
+! jclass UserEmailConfigurationMapping extends Object implements TableMappingInterface
+! jfield UserEmailConfigurationMapping userEmailConfigurationInterface
+Global UserEmailConfigurationMapping__sinit = 0;
+! jfn UserEmailConfigurationMapping__clinit 0
+[ UserEmailConfigurationMapping__clinit;
+    if ((UserEmailConfigurationMapping__sinit ~= 0)) {
+        return 0;
+    }
+    UserEmailConfigurationMapping__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn UserEmailConfigurationMapping__initFields 1
+[ UserEmailConfigurationMapping__initFields this;
+    return 0;
+    return 0;
+];
+! jfn UserEmailConfigurationMapping__init_1 2
+[ UserEmailConfigurationMapping__init_1 this p_userEmailConfigurationInterface l_userEmailConfigurationInterface;
+    l_userEmailConfigurationInterface = p_userEmailConfigurationInterface;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UserEmailConfigurationMapping__initFields(this);
+    UserEmailConfigurationMapping__uset_userEmailConfigurationInterface(this, l_userEmailConfigurationInterface);
+    return 0;
+    return 0;
+];
+! jfn UserEmailConfigurationMapping__new_1 1
+[ UserEmailConfigurationMapping__new_1 p_userEmailConfigurationInterface this;
+    UserEmailConfigurationMapping__clinit();
+    this = jnew(jcid_UserEmailConfigurationMapping, jsize_UserEmailConfigurationMapping);
+    UserEmailConfigurationMapping__init_1(this, p_userEmailConfigurationInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn UserEmailConfigurationMapping__m_toHashMap_0 1
+[ UserEmailConfigurationMapping__m_toHashMap_0 this l_hashMap;
+    l_hashMap = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_hashMap;
+    return 0;
+    return 0;
+];
+! jfn UserEmailConfigurationMapping__m_getKey_0 1
+[ UserEmailConfigurationMapping__m_getKey_0 this;
+    return UserEmailConfigurationData__sget_NAME();
+    return 0;
+    return 0;
+];
+! jfn UserEmailConfigurationMapping__m_toVector_0 1
+[ UserEmailConfigurationMapping__m_toVector_0 this l_vector;
+    l_vector = BasicArrayListD__new_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_vector;
+    return 0;
+    return 0;
+];
+! jcall BasicArrayListD__new_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StdUtil__s_getInstance_0 0
+! jcall UserEmailConfigurationData__sget_NAME 0
+! jcall UserEmailConfigurationMapping__clinit 0
+! jcall UserEmailConfigurationMapping__initFields 1
+! jcall UserEmailConfigurationMapping__init_1 2
+! jcall UserEmailConfigurationMapping__uset_userEmailConfigurationInterface 2
+! jcall jm_createHashMap_0 1
+! jcall jnew 2
+

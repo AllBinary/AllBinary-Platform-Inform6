@@ -1,0 +1,188 @@
+! jpackage org.allbinary.input.media.image
+! jclass InputImageType extends Object
+! jfield InputImageType name index
+Global InputImageType__sinit = 0;
+Global InputImageType__sv_hashMap = 0;
+! jfn InputImageType__sget_hashMap 0
+[ InputImageType__sget_hashMap;
+    InputImageType__clinit();
+    return InputImageType__sv_hashMap;
+    return 0;
+];
+! jfn InputImageType__sset_hashMap 1
+[ InputImageType__sset_hashMap v;
+    InputImageType__clinit();
+    InputImageType__sv_hashMap = v;
+    return v;
+    return 0;
+];
+Global InputImageType__sv_TYPE_VECTOR = 0;
+! jfn InputImageType__sget_TYPE_VECTOR 0
+[ InputImageType__sget_TYPE_VECTOR;
+    InputImageType__clinit();
+    return InputImageType__sv_TYPE_VECTOR;
+    return 0;
+];
+! jfn InputImageType__sset_TYPE_VECTOR 1
+[ InputImageType__sset_TYPE_VECTOR v;
+    InputImageType__clinit();
+    InputImageType__sv_TYPE_VECTOR = v;
+    return v;
+    return 0;
+];
+Global InputImageType__sv_CAPTURE = 0;
+! jfn InputImageType__sget_CAPTURE 0
+[ InputImageType__sget_CAPTURE;
+    InputImageType__clinit();
+    return InputImageType__sv_CAPTURE;
+    return 0;
+];
+! jfn InputImageType__sset_CAPTURE 1
+[ InputImageType__sset_CAPTURE v;
+    InputImageType__clinit();
+    InputImageType__sv_CAPTURE = v;
+    return v;
+    return 0;
+];
+Global InputImageType__sv_COMPARISON = 0;
+! jfn InputImageType__sget_COMPARISON 0
+[ InputImageType__sget_COMPARISON;
+    InputImageType__clinit();
+    return InputImageType__sv_COMPARISON;
+    return 0;
+];
+! jfn InputImageType__sset_COMPARISON 1
+[ InputImageType__sset_COMPARISON v;
+    InputImageType__clinit();
+    InputImageType__sv_COMPARISON = v;
+    return v;
+    return 0;
+];
+Global InputImageType__sv_MOTION = 0;
+! jfn InputImageType__sget_MOTION 0
+[ InputImageType__sget_MOTION;
+    InputImageType__clinit();
+    return InputImageType__sv_MOTION;
+    return 0;
+];
+! jfn InputImageType__sset_MOTION 1
+[ InputImageType__sset_MOTION v;
+    InputImageType__clinit();
+    InputImageType__sv_MOTION = v;
+    return v;
+    return 0;
+];
+! jfn InputImageType__clinit 0
+[ InputImageType__clinit;
+    if ((InputImageType__sinit ~= 0)) {
+        return 0;
+    }
+    InputImageType__sinit = 1;
+    Object__clinit();
+    InputImageType__sv_hashMap = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    InputImageType__sv_TYPE_VECTOR = BasicArrayListD__new_0();
+    InputImageType__sv_CAPTURE = InputImageType__new_2(jr_str(jr_lit(jls_44a50f07b4bdc577)), 0);
+    InputImageType__sv_COMPARISON = InputImageType__new_2(jr_str(jr_lit(jls_f6c0e3a1c3cfabd3)), 1);
+    InputImageType__sv_MOTION = InputImageType__new_2(jr_str(jr_lit(jls_8226588f03da49b8)), 2);
+    return 0;
+    return 0;
+];
+! jfn InputImageType__initFields 1
+[ InputImageType__initFields this;
+    return 0;
+    return 0;
+];
+! jfn InputImageType__init_2 3
+[ InputImageType__init_2 this p_name p_index l_name l_index;
+    l_name = p_name;
+    l_index = p_index;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InputImageType__initFields(this);
+    InputImageType__uset_name(this, l_name);
+    InputImageType__uset_index(this, l_index);
+    jm_add_1__hO(InputImageType__sget_TYPE_VECTOR(), this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hSO(InputImageType__sget_hashMap(), jm_getName_0(this), this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn InputImageType__new_2 2
+[ InputImageType__new_2 p_name p_index this;
+    InputImageType__clinit();
+    this = jnew(jcid_InputImageType, jsize_InputImageType);
+    InputImageType__init_2(this, p_name, p_index);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn InputImageType__m_toString_0 1
+[ InputImageType__m_toString_0 this;
+    return jr_concat(jr_str(jr_lit(jls_dd77541492cc31c9)), jm_getName_0(this));
+    return 0;
+    return 0;
+];
+! jfn InputImageType__m_getName_0 1
+[ InputImageType__m_getName_0 this;
+    return InputImageType__uget_name(this);
+    return 0;
+    return 0;
+];
+! jfn InputImageType__s_getInstance_1__pS 1
+[ InputImageType__s_getInstance_1__pS p_imageTypeString l_imageTypeString;
+    InputImageType__clinit();
+    l_imageTypeString = p_imageTypeString;
+    return jm_get_1__hS(InputImageType__sget_hashMap(), l_imageTypeString);
+    return 0;
+    return 0;
+];
+! jfn InputImageType__s_getAllAsVector_0 0
+[ InputImageType__s_getAllAsVector_0;
+    InputImageType__clinit();
+    return InputImageType__sget_TYPE_VECTOR();
+    return 0;
+    return 0;
+];
+! jfn InputImageType__m_getIndex_0 1
+[ InputImageType__m_getIndex_0 this;
+    return InputImageType__uget_index(this);
+    return 0;
+    return 0;
+];
+! jstr jls_44a50f07b4bdc577 67 97 112 116 117 114 101
+! jstr jls_8226588f03da49b8 77 111 116 105 111 110
+! jstr jls_dd77541492cc31c9 73 109 97 103 101 84 121 112 101 58 32
+! jstr jls_f6c0e3a1c3cfabd3 67 111 109 112 97 114 105 115 111 110
+! jcall BasicArrayListD__new_0 0
+! jcall InputImageType__clinit 0
+! jcall InputImageType__initFields 1
+! jcall InputImageType__init_2 3
+! jcall InputImageType__new_2 2
+! jcall InputImageType__sget_TYPE_VECTOR 0
+! jcall InputImageType__sget_hashMap 0
+! jcall InputImageType__uget_index 1
+! jcall InputImageType__uget_name 1
+! jcall InputImageType__uset_index 2
+! jcall InputImageType__uset_name 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StdUtil__s_getInstance_0 0
+! jcall jm_add_1__hO 2
+! jcall jm_createHashMap_0 1
+! jcall jm_getName_0 1
+! jcall jm_get_1__hS 2
+! jcall jm_put_2__hSO 3
+! jcall jnew 2
+! jcall jr_concat 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

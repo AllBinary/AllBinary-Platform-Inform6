@@ -1,0 +1,94 @@
+! jpackage org.allbinary.logic.io
+! jclass NullReader extends Reader
+Global NullReader__sinit = 0;
+Global NullReader__sv_NULL_READER = 0;
+! jfn NullReader__sget_NULL_READER 0
+[ NullReader__sget_NULL_READER;
+    NullReader__clinit();
+    return NullReader__sv_NULL_READER;
+    return 0;
+];
+! jfn NullReader__sset_NULL_READER 1
+[ NullReader__sset_NULL_READER v;
+    NullReader__clinit();
+    NullReader__sv_NULL_READER = v;
+    return v;
+    return 0;
+];
+! jfn NullReader__clinit 0
+[ NullReader__clinit;
+    if ((NullReader__sinit ~= 0)) {
+        return 0;
+    }
+    NullReader__sinit = 1;
+    Reader__clinit();
+    NullReader__sv_NULL_READER = NullReader__new_0();
+    return 0;
+    return 0;
+];
+! jfn NullReader__initFields 1
+[ NullReader__initFields this;
+    return 0;
+    return 0;
+];
+! jfn NullReader__init_0 1
+[ NullReader__init_0 this;
+    Reader__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return NullReader__initFields(this);
+    return 0;
+];
+! jfn NullReader__new_0 0
+[ NullReader__new_0 this;
+    NullReader__clinit();
+    this = jnew(jcid_NullReader, jsize_NullReader);
+    NullReader__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn NullReader__m_read_0 1
+[ NullReader__m_read_0 this;
+    return ($FFFFFFFF);
+    return 0;
+    return 0;
+];
+! jfn NullReader__m_read_3__pAII 4
+[ NullReader__m_read_3__pAII this p_cbuf p_off p_len l_cbuf l_off l_len;
+    l_cbuf = p_cbuf;
+    l_off = p_off;
+    l_len = p_len;
+    return ($FFFFFFFF);
+    return 0;
+    return 0;
+];
+! jfn NullReader__m_ready_0 1
+[ NullReader__m_ready_0 this;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn NullReader__m_skip_1__pL 2
+[ NullReader__m_skip_1__pL this p_n l_n;
+    l_n = p_n;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn NullReader__m_close_0 1
+[ NullReader__m_close_0 this;
+    return 0;
+    return 0;
+];
+! jcall NullReader__clinit 0
+! jcall NullReader__initFields 1
+! jcall NullReader__init_0 1
+! jcall NullReader__new_0 0
+! jcall Reader__clinit 0
+! jcall Reader__init_0 1
+! jcall jnew 2
+

@@ -1,0 +1,61 @@
+! jpackage org.allbinary.business.user.modules.customer.affiliate
+! jclass AffiliateUserFactory extends Object implements UserFactoryInterface
+Global AffiliateUserFactory__sinit = 0;
+! jfn AffiliateUserFactory__clinit 0
+[ AffiliateUserFactory__clinit;
+    if ((AffiliateUserFactory__sinit ~= 0)) {
+        return 0;
+    }
+    AffiliateUserFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn AffiliateUserFactory__initFields 1
+[ AffiliateUserFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn AffiliateUserFactory__init_0 1
+[ AffiliateUserFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AffiliateUserFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn AffiliateUserFactory__new_0 0
+[ AffiliateUserFactory__new_0 this;
+    AffiliateUserFactory__clinit();
+    this = jnew(jcid_AffiliateUserFactory, jsize_AffiliateUserFactory);
+    AffiliateUserFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AffiliateUserFactory__m_getInstance_0 1
+[ AffiliateUserFactory__m_getInstance_0 this;
+    return AffiliateUser__new_0();
+    return 0;
+    return 0;
+];
+! jfn AffiliateUserFactory__m_getInstance_1__pO 2
+[ AffiliateUserFactory__m_getInstance_1__pO this p_hashMap l_hashMap;
+    l_hashMap = p_hashMap;
+    return AffiliateUser__new_1(l_hashMap);
+    return 0;
+    return 0;
+];
+! jcall AffiliateUserFactory__clinit 0
+! jcall AffiliateUserFactory__initFields 1
+! jcall AffiliateUserFactory__init_0 1
+! jcall AffiliateUser__new_0 0
+! jcall AffiliateUser__new_1 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

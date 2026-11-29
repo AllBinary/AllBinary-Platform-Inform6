@@ -1,0 +1,75 @@
+! jpackage org.allbinary.game.score
+! jclass RemoteErrorHighScoresSingletonFactory extends Object
+Global RemoteErrorHighScoresSingletonFactory__sinit = 0;
+Global RemoteErrorHighScoresSingletonFactory__sv_SINGLETON = 0;
+! jfn RemoteErrorHighScoresSingletonFactory__sget_SINGLETON 0
+[ RemoteErrorHighScoresSingletonFactory__sget_SINGLETON;
+    RemoteErrorHighScoresSingletonFactory__clinit();
+    return RemoteErrorHighScoresSingletonFactory__sv_SINGLETON;
+    return 0;
+];
+! jfn RemoteErrorHighScoresSingletonFactory__sset_SINGLETON 1
+[ RemoteErrorHighScoresSingletonFactory__sset_SINGLETON v;
+    RemoteErrorHighScoresSingletonFactory__clinit();
+    RemoteErrorHighScoresSingletonFactory__sv_SINGLETON = v;
+    return v;
+    return 0;
+];
+! jfn RemoteErrorHighScoresSingletonFactory__clinit 0
+[ RemoteErrorHighScoresSingletonFactory__clinit;
+    if ((RemoteErrorHighScoresSingletonFactory__sinit ~= 0)) {
+        return 0;
+    }
+    RemoteErrorHighScoresSingletonFactory__sinit = 1;
+    Object__clinit();
+    RemoteErrorHighScoresSingletonFactory__sv_SINGLETON = HighScores__new_3(jgetf_LOADING(CommonStrings__s_getInstance_0()), jr_str(jr_lit(jls_fe8f7c113d703fa5)), jgetf_PERIODS(CommonStrings__s_getInstance_0()));
+    return 0;
+    return 0;
+];
+! jfn RemoteErrorHighScoresSingletonFactory__initFields 1
+[ RemoteErrorHighScoresSingletonFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn RemoteErrorHighScoresSingletonFactory__init_0 1
+[ RemoteErrorHighScoresSingletonFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return RemoteErrorHighScoresSingletonFactory__initFields(this);
+    return 0;
+];
+! jfn RemoteErrorHighScoresSingletonFactory__new_0 0
+[ RemoteErrorHighScoresSingletonFactory__new_0 this;
+    RemoteErrorHighScoresSingletonFactory__clinit();
+    this = jnew(jcid_RemoteErrorHighScoresSingletonFactory, jsize_RemoteErrorHighScoresSingletonFactory);
+    RemoteErrorHighScoresSingletonFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn RemoteErrorHighScoresSingletonFactory__s_getInstance_0 0
+[ RemoteErrorHighScoresSingletonFactory__s_getInstance_0;
+    RemoteErrorHighScoresSingletonFactory__clinit();
+    return RemoteErrorHighScoresSingletonFactory__sget_SINGLETON();
+    return 0;
+    return 0;
+];
+! jstr jls_fe8f7c113d703fa5 82 101 109 111 116 101 32 72 105 103 104 32 83 99 111 114 101 115 32 68 105 100 32 78 111 116 32 76 111 97 100
+! jcall CommonStrings__s_getInstance_0 0
+! jcall HighScores__new_3 3
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall RemoteErrorHighScoresSingletonFactory__clinit 0
+! jcall RemoteErrorHighScoresSingletonFactory__initFields 1
+! jcall RemoteErrorHighScoresSingletonFactory__init_0 1
+! jcall RemoteErrorHighScoresSingletonFactory__sget_SINGLETON 0
+! jcall jgetf_LOADING 1
+! jcall jgetf_PERIODS 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

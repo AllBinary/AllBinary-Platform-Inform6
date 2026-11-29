@@ -1,0 +1,235 @@
+! jpackage org.allbinary.game.input
+! jclass GameKeyMappingFactory extends Object
+! jfield GameKeyMappingFactory intKeyToGameKey
+Global GameKeyMappingFactory__sinit = 0;
+Global GameKeyMappingFactory__sv_instance = 0;
+! jfn GameKeyMappingFactory__sget_instance 0
+[ GameKeyMappingFactory__sget_instance;
+    GameKeyMappingFactory__clinit();
+    return GameKeyMappingFactory__sv_instance;
+    return 0;
+];
+! jfn GameKeyMappingFactory__sset_instance 1
+[ GameKeyMappingFactory__sset_instance v;
+    GameKeyMappingFactory__clinit();
+    GameKeyMappingFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn GameKeyMappingFactory__clinit 0
+[ GameKeyMappingFactory__clinit;
+    if ((GameKeyMappingFactory__sinit ~= 0)) {
+        return 0;
+    }
+    GameKeyMappingFactory__sinit = 1;
+    Object__clinit();
+    GameKeyMappingFactory__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    return 0;
+    return 0;
+];
+! jfn GameKeyMappingFactory__initFields 1
+[ GameKeyMappingFactory__initFields this;
+    GameKeyMappingFactory__uset_intKeyToGameKey(this, jr_newArray(jgetf_MAX(InputFactory__s_getInstance_0())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GameKeyMappingFactory__s_getInstance_0 0
+[ GameKeyMappingFactory__s_getInstance_0;
+    GameKeyMappingFactory__clinit();
+    if ((GameKeyMappingFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))) {
+        GameKeyMappingFactory__sset_instance(GameKeyMappingFactory__new_0());
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return GameKeyMappingFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn GameKeyMappingFactory__init_0 1
+[ GameKeyMappingFactory__init_0 this l_gameKeyFactory;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GameKeyMappingFactory__initFields(this);
+    l_gameKeyFactory = GameKeyFactory__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setGameKey_1__hU(this, jgetf_NONE(l_gameKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setGameKey_1__hU(this, jgetf_UP(l_gameKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setGameKey_1__hU(this, jgetf_DOWN(l_gameKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setGameKey_1__hU(this, jgetf_LEFT(l_gameKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setGameKey_1__hU(this, jgetf_RIGHT(l_gameKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setGameKey_1__hU(this, jgetf_KEY_POUND(l_gameKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setGameKey_1__hU(this, jgetf_KEY_STAR(l_gameKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setGameKey_1__hU(this, jgetf_KEY_NUM0(l_gameKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setGameKey_1__hU(this, jgetf_KEY_NUM1(l_gameKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setGameKey_1__hU(this, jgetf_KEY_NUM2(l_gameKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setGameKey_1__hU(this, jgetf_KEY_NUM3(l_gameKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setGameKey_1__hU(this, jgetf_KEY_NUM4(l_gameKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setGameKey_1__hU(this, jgetf_KEY_NUM5(l_gameKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setGameKey_1__hU(this, jgetf_KEY_NUM6(l_gameKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setGameKey_1__hU(this, jgetf_KEY_NUM7(l_gameKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setGameKey_1__hU(this, jgetf_KEY_NUM8(l_gameKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setGameKey_1__hU(this, jgetf_KEY_NUM9(l_gameKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setGameKey_1__hU(this, jgetf_GAME_A(l_gameKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setGameKey_1__hU(this, jgetf_GAME_B(l_gameKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setGameKey_1__hU(this, jgetf_GAME_C(l_gameKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setGameKey_1__hU(this, jgetf_GAME_D(l_gameKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setGameKey_1__hU(this, jgetf_FIRE(l_gameKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setGameKey_1__hU(this, jgetf_LEVEL_DOWN(l_gameKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setGameKey_1__hU(this, jgetf_LEVEL_UP(l_gameKeyFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GameKeyMappingFactory__new_0 0
+[ GameKeyMappingFactory__new_0 this;
+    GameKeyMappingFactory__clinit();
+    this = jnew(jcid_GameKeyMappingFactory, jsize_GameKeyMappingFactory);
+    GameKeyMappingFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn GameKeyMappingFactory__m_getGameKey_1__pI 2
+[ GameKeyMappingFactory__m_getGameKey_1__pI this p_key l_key;
+    l_key = p_key;
+    return jr_aget(GameKeyMappingFactory__uget_intKeyToGameKey(this), l_key);
+    return 0;
+    return 0;
+];
+! jfn GameKeyMappingFactory__m_setGameKey_1__pO 2
+[ GameKeyMappingFactory__m_setGameKey_1__pO this p_gameKey l_gameKey;
+    l_gameKey = p_gameKey;
+    jr_aset(GameKeyMappingFactory__uget_intKeyToGameKey(this), jm_getId_0(l_gameKey), l_gameKey);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall GameKeyFactory__s_getInstance_0 0
+! jcall GameKeyMappingFactory__clinit 0
+! jcall GameKeyMappingFactory__initFields 1
+! jcall GameKeyMappingFactory__init_0 1
+! jcall GameKeyMappingFactory__new_0 0
+! jcall GameKeyMappingFactory__sget_instance 0
+! jcall GameKeyMappingFactory__sset_instance 1
+! jcall GameKeyMappingFactory__uget_intKeyToGameKey 1
+! jcall GameKeyMappingFactory__uset_intKeyToGameKey 2
+! jcall InputFactory__s_getInstance_0 0
+! jcall NullUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jgetf_DOWN 1
+! jcall jgetf_FIRE 1
+! jcall jgetf_GAME_A 1
+! jcall jgetf_GAME_B 1
+! jcall jgetf_GAME_C 1
+! jcall jgetf_GAME_D 1
+! jcall jgetf_KEY_NUM0 1
+! jcall jgetf_KEY_NUM1 1
+! jcall jgetf_KEY_NUM2 1
+! jcall jgetf_KEY_NUM3 1
+! jcall jgetf_KEY_NUM4 1
+! jcall jgetf_KEY_NUM5 1
+! jcall jgetf_KEY_NUM6 1
+! jcall jgetf_KEY_NUM7 1
+! jcall jgetf_KEY_NUM8 1
+! jcall jgetf_KEY_NUM9 1
+! jcall jgetf_KEY_POUND 1
+! jcall jgetf_KEY_STAR 1
+! jcall jgetf_LEFT 1
+! jcall jgetf_LEVEL_DOWN 1
+! jcall jgetf_LEVEL_UP 1
+! jcall jgetf_MAX 1
+! jcall jgetf_NONE 1
+! jcall jgetf_NULL_OBJECT 1
+! jcall jgetf_RIGHT 1
+! jcall jgetf_UP 1
+! jcall jm_getId_0 1
+! jcall jm_setGameKey_1__hU 2
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_aset 3
+! jcall jr_newArray 1
+

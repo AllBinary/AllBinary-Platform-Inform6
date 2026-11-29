@@ -1,0 +1,71 @@
+! jpackage org.allbinary.business.time.modified
+! jclass TimeLastModified extends Time
+Global TimeLastModified__sinit = 0;
+! jfn TimeLastModified__clinit 0
+[ TimeLastModified__clinit;
+    if ((TimeLastModified__sinit ~= 0)) {
+        return 0;
+    }
+    TimeLastModified__sinit = 1;
+    Time__clinit();
+    return 0;
+    return 0;
+];
+! jfn TimeLastModified__initFields 1
+[ TimeLastModified__initFields this;
+    return 0;
+    return 0;
+];
+! jfn TimeLastModified__init_1 2
+[ TimeLastModified__init_1 this p_time l_time;
+    l_time = p_time;
+    Time__init_1(this, Long__s_parseLong_1__hS(l_time));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TimeLastModified__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn TimeLastModified__new_1 1
+[ TimeLastModified__new_1 p_time this;
+    TimeLastModified__clinit();
+    this = jnew(jcid_TimeLastModified, jsize_TimeLastModified);
+    TimeLastModified__init_1(this, p_time);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn TimeLastModified__init_b_1 2
+[ TimeLastModified__init_b_1 this p_time l_time;
+    l_time = p_time;
+    Time__init_1(this, l_time);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TimeLastModified__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn TimeLastModified__new_b_1 1
+[ TimeLastModified__new_b_1 p_time this;
+    TimeLastModified__clinit();
+    this = jnew(jcid_TimeLastModified, jsize_TimeLastModified);
+    TimeLastModified__init_b_1(this, p_time);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall Long__s_parseLong_1__hS 1
+! jcall TimeLastModified__clinit 0
+! jcall TimeLastModified__initFields 1
+! jcall TimeLastModified__init_1 2
+! jcall TimeLastModified__init_b_1 2
+! jcall Time__clinit 0
+! jcall Time__init_1 2
+! jcall jnew 2
+

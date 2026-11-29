@@ -1,0 +1,351 @@
+! jpackage org.allbinary.business.user.commerce.inventory.item.download
+! jclass DownloadItemData extends Object
+Global DownloadItemData__sinit = 0;
+Global DownloadItemData__sv_NAME = 0;
+! jfn DownloadItemData__sget_NAME 0
+[ DownloadItemData__sget_NAME;
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_NAME;
+    return 0;
+];
+! jfn DownloadItemData__sset_NAME 1
+[ DownloadItemData__sset_NAME v;
+    DownloadItemData__clinit();
+    DownloadItemData__sv_NAME = v;
+    return v;
+    return 0;
+];
+Global DownloadItemData__sv_ID = 0;
+! jfn DownloadItemData__sget_ID 0
+[ DownloadItemData__sget_ID;
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_ID;
+    return 0;
+];
+! jfn DownloadItemData__sset_ID 1
+[ DownloadItemData__sset_ID v;
+    DownloadItemData__clinit();
+    DownloadItemData__sv_ID = v;
+    return v;
+    return 0;
+];
+Global DownloadItemData__sv_SYSTEM = 0;
+! jfn DownloadItemData__sget_SYSTEM 0
+[ DownloadItemData__sget_SYSTEM;
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_SYSTEM;
+    return 0;
+];
+! jfn DownloadItemData__sset_SYSTEM 1
+[ DownloadItemData__sset_SYSTEM v;
+    DownloadItemData__clinit();
+    DownloadItemData__sv_SYSTEM = v;
+    return v;
+    return 0;
+];
+Global DownloadItemData__sv_PLATFORM = 0;
+! jfn DownloadItemData__sget_PLATFORM 0
+[ DownloadItemData__sget_PLATFORM;
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_PLATFORM;
+    return 0;
+];
+! jfn DownloadItemData__sset_PLATFORM 1
+[ DownloadItemData__sset_PLATFORM v;
+    DownloadItemData__clinit();
+    DownloadItemData__sv_PLATFORM = v;
+    return v;
+    return 0;
+];
+Global DownloadItemData__sv_SPECIAL_NAME = 0;
+! jfn DownloadItemData__sget_SPECIAL_NAME 0
+[ DownloadItemData__sget_SPECIAL_NAME;
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_SPECIAL_NAME;
+    return 0;
+];
+! jfn DownloadItemData__sset_SPECIAL_NAME 1
+[ DownloadItemData__sset_SPECIAL_NAME v;
+    DownloadItemData__clinit();
+    DownloadItemData__sv_SPECIAL_NAME = v;
+    return v;
+    return 0;
+];
+Global DownloadItemData__sv_VERSION = 0;
+! jfn DownloadItemData__sget_VERSION 0
+[ DownloadItemData__sget_VERSION;
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_VERSION;
+    return 0;
+];
+! jfn DownloadItemData__sset_VERSION 1
+[ DownloadItemData__sset_VERSION v;
+    DownloadItemData__clinit();
+    DownloadItemData__sv_VERSION = v;
+    return v;
+    return 0;
+];
+Global DownloadItemData__sv_CHANGES = 0;
+! jfn DownloadItemData__sget_CHANGES 0
+[ DownloadItemData__sget_CHANGES;
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_CHANGES;
+    return 0;
+];
+! jfn DownloadItemData__sset_CHANGES 1
+[ DownloadItemData__sset_CHANGES v;
+    DownloadItemData__clinit();
+    DownloadItemData__sv_CHANGES = v;
+    return v;
+    return 0;
+];
+Global DownloadItemData__sv_LICENSE_FILE = 0;
+! jfn DownloadItemData__sget_LICENSE_FILE 0
+[ DownloadItemData__sget_LICENSE_FILE;
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_LICENSE_FILE;
+    return 0;
+];
+! jfn DownloadItemData__sset_LICENSE_FILE 1
+[ DownloadItemData__sset_LICENSE_FILE v;
+    DownloadItemData__clinit();
+    DownloadItemData__sv_LICENSE_FILE = v;
+    return v;
+    return 0;
+];
+Global DownloadItemData__sv_FILE = 0;
+! jfn DownloadItemData__sget_FILE 0
+[ DownloadItemData__sget_FILE;
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_FILE;
+    return 0;
+];
+! jfn DownloadItemData__sset_FILE 1
+[ DownloadItemData__sset_FILE v;
+    DownloadItemData__clinit();
+    DownloadItemData__sv_FILE = v;
+    return v;
+    return 0;
+];
+Global DownloadItemData__sv_EXTRA_FILES = 0;
+! jfn DownloadItemData__sget_EXTRA_FILES 0
+[ DownloadItemData__sget_EXTRA_FILES;
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_EXTRA_FILES;
+    return 0;
+];
+! jfn DownloadItemData__sset_EXTRA_FILES 1
+[ DownloadItemData__sset_EXTRA_FILES v;
+    DownloadItemData__clinit();
+    DownloadItemData__sv_EXTRA_FILES = v;
+    return v;
+    return 0;
+];
+Global DownloadItemData__sv_SIZE = 0;
+! jfn DownloadItemData__sget_SIZE 0
+[ DownloadItemData__sget_SIZE;
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_SIZE;
+    return 0;
+];
+! jfn DownloadItemData__sset_SIZE 1
+[ DownloadItemData__sset_SIZE v;
+    DownloadItemData__clinit();
+    DownloadItemData__sv_SIZE = v;
+    return v;
+    return 0;
+];
+Global DownloadItemData__sv_VALID_TIME = 0;
+! jfn DownloadItemData__sget_VALID_TIME 0
+[ DownloadItemData__sget_VALID_TIME;
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_VALID_TIME;
+    return 0;
+];
+! jfn DownloadItemData__sset_VALID_TIME 1
+[ DownloadItemData__sset_VALID_TIME v;
+    DownloadItemData__clinit();
+    DownloadItemData__sv_VALID_TIME = v;
+    return v;
+    return 0;
+];
+Global DownloadItemData__sv_VALID_TIME_YEARS = 0;
+! jfn DownloadItemData__sget_VALID_TIME_YEARS 0
+[ DownloadItemData__sget_VALID_TIME_YEARS;
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_VALID_TIME_YEARS;
+    return 0;
+];
+! jfn DownloadItemData__sset_VALID_TIME_YEARS 1
+[ DownloadItemData__sset_VALID_TIME_YEARS v;
+    DownloadItemData__clinit();
+    DownloadItemData__sv_VALID_TIME_YEARS = v;
+    return v;
+    return 0;
+];
+Global DownloadItemData__sv_VALID_TIME_MONTHS = 0;
+! jfn DownloadItemData__sget_VALID_TIME_MONTHS 0
+[ DownloadItemData__sget_VALID_TIME_MONTHS;
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_VALID_TIME_MONTHS;
+    return 0;
+];
+! jfn DownloadItemData__sset_VALID_TIME_MONTHS 1
+[ DownloadItemData__sset_VALID_TIME_MONTHS v;
+    DownloadItemData__clinit();
+    DownloadItemData__sv_VALID_TIME_MONTHS = v;
+    return v;
+    return 0;
+];
+Global DownloadItemData__sv_VALID_TIME_DAYS = 0;
+! jfn DownloadItemData__sget_VALID_TIME_DAYS 0
+[ DownloadItemData__sget_VALID_TIME_DAYS;
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_VALID_TIME_DAYS;
+    return 0;
+];
+! jfn DownloadItemData__sset_VALID_TIME_DAYS 1
+[ DownloadItemData__sset_VALID_TIME_DAYS v;
+    DownloadItemData__clinit();
+    DownloadItemData__sv_VALID_TIME_DAYS = v;
+    return v;
+    return 0;
+];
+Global DownloadItemData__sv_VALID_TIME_HOURS = 0;
+! jfn DownloadItemData__sget_VALID_TIME_HOURS 0
+[ DownloadItemData__sget_VALID_TIME_HOURS;
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_VALID_TIME_HOURS;
+    return 0;
+];
+! jfn DownloadItemData__sset_VALID_TIME_HOURS 1
+[ DownloadItemData__sset_VALID_TIME_HOURS v;
+    DownloadItemData__clinit();
+    DownloadItemData__sv_VALID_TIME_HOURS = v;
+    return v;
+    return 0;
+];
+Global DownloadItemData__sv_VALID_TIME_MINUTES = 0;
+! jfn DownloadItemData__sget_VALID_TIME_MINUTES 0
+[ DownloadItemData__sget_VALID_TIME_MINUTES;
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_VALID_TIME_MINUTES;
+    return 0;
+];
+! jfn DownloadItemData__sset_VALID_TIME_MINUTES 1
+[ DownloadItemData__sset_VALID_TIME_MINUTES v;
+    DownloadItemData__clinit();
+    DownloadItemData__sv_VALID_TIME_MINUTES = v;
+    return v;
+    return 0;
+];
+Global DownloadItemData__sv_VALID_TIME_SECONDS = 0;
+! jfn DownloadItemData__sget_VALID_TIME_SECONDS 0
+[ DownloadItemData__sget_VALID_TIME_SECONDS;
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_VALID_TIME_SECONDS;
+    return 0;
+];
+! jfn DownloadItemData__sset_VALID_TIME_SECONDS 1
+[ DownloadItemData__sset_VALID_TIME_SECONDS v;
+    DownloadItemData__clinit();
+    DownloadItemData__sv_VALID_TIME_SECONDS = v;
+    return v;
+    return 0;
+];
+Global DownloadItemData__sv_RETRIES = 0;
+! jfn DownloadItemData__sget_RETRIES 0
+[ DownloadItemData__sget_RETRIES;
+    DownloadItemData__clinit();
+    return DownloadItemData__sv_RETRIES;
+    return 0;
+];
+! jfn DownloadItemData__sset_RETRIES 1
+[ DownloadItemData__sset_RETRIES v;
+    DownloadItemData__clinit();
+    DownloadItemData__sv_RETRIES = v;
+    return v;
+    return 0;
+];
+! jfn DownloadItemData__clinit 0
+[ DownloadItemData__clinit;
+    if ((DownloadItemData__sinit ~= 0)) {
+        return 0;
+    }
+    DownloadItemData__sinit = 1;
+    Object__clinit();
+    DownloadItemData__sv_NAME = jr_str(jr_lit(jls_fdbc86683594a39e));
+    DownloadItemData__sv_ID = jr_str(jr_lit(jls_9f9b24d9b6f51e8f));
+    DownloadItemData__sv_SYSTEM = jr_str(jr_lit(jls_8c052a5fb555725e));
+    DownloadItemData__sv_PLATFORM = jr_str(jr_lit(jls_44cfbfef5679cd93));
+    DownloadItemData__sv_SPECIAL_NAME = jr_str(jr_lit(jls_fbb74d387c4f306a));
+    DownloadItemData__sv_VERSION = jr_str(jr_lit(jls_1eac30935ac4fbbc));
+    DownloadItemData__sv_CHANGES = jr_str(jr_lit(jls_c2e4278468af7180));
+    DownloadItemData__sv_LICENSE_FILE = jr_str(jr_lit(jls_6f8510eedb1d479f));
+    DownloadItemData__sv_FILE = jr_str(jr_lit(jls_5a533bddf5c7f83d));
+    DownloadItemData__sv_EXTRA_FILES = jr_str(jr_lit(jls_8e60fb0d95f658c0));
+    DownloadItemData__sv_SIZE = jr_str(jr_lit(jls_97312f65f9eb4ef8));
+    DownloadItemData__sv_VALID_TIME = jr_str(jr_lit(jls_22ace2d1b228561b));
+    DownloadItemData__sv_VALID_TIME_YEARS = jr_str(jr_lit(jls_7101ccfe6e90c672));
+    DownloadItemData__sv_VALID_TIME_MONTHS = jr_str(jr_lit(jls_aa9a6f7f4ce5d0f9));
+    DownloadItemData__sv_VALID_TIME_DAYS = jr_str(jr_lit(jls_6448f4fdffd320be));
+    DownloadItemData__sv_VALID_TIME_HOURS = jr_str(jr_lit(jls_e6073d5cdc2203d5));
+    DownloadItemData__sv_VALID_TIME_MINUTES = jr_str(jr_lit(jls_0e2166cd8aad62b9));
+    DownloadItemData__sv_VALID_TIME_SECONDS = jr_str(jr_lit(jls_9dc1d710a0c7ec40));
+    DownloadItemData__sv_RETRIES = jr_str(jr_lit(jls_9dd12dfb669f6ce7));
+    return 0;
+    return 0;
+];
+! jfn DownloadItemData__initFields 1
+[ DownloadItemData__initFields this;
+    return 0;
+    return 0;
+];
+! jfn DownloadItemData__init_0 1
+[ DownloadItemData__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return DownloadItemData__initFields(this);
+    return 0;
+];
+! jfn DownloadItemData__new_0 0
+[ DownloadItemData__new_0 this;
+    DownloadItemData__clinit();
+    this = jnew(jcid_DownloadItemData, jsize_DownloadItemData);
+    DownloadItemData__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jstr jls_0e2166cd8aad62b9 68 79 87 78 76 79 65 68 73 84 69 77 95 86 65 76 73 68 95 84 73 77 69 95 77 73 78 85 84 69 83
+! jstr jls_1eac30935ac4fbbc 68 79 87 78 76 79 65 68 73 84 69 77 95 86 69 82 83 73 79 78
+! jstr jls_22ace2d1b228561b 68 79 87 78 76 79 65 68 73 84 69 77 95 86 65 76 73 68 95 84 73 77 69
+! jstr jls_44cfbfef5679cd93 68 79 87 78 76 79 65 68 73 84 69 77 95 80 76 65 84 70 79 82 77
+! jstr jls_5a533bddf5c7f83d 68 79 87 78 76 79 65 68 73 84 69 77 95 70 73 76 69
+! jstr jls_6448f4fdffd320be 68 79 87 78 76 79 65 68 73 84 69 77 95 86 65 76 73 68 95 84 73 77 69 95 68 65 89
+! jstr jls_6f8510eedb1d479f 68 79 87 78 76 79 65 68 73 84 69 77 95 76 73 67 69 78 83 69 95 70 73 76 69
+! jstr jls_7101ccfe6e90c672 68 79 87 78 76 79 65 68 73 84 69 77 95 86 65 76 73 68 95 84 73 77 69 95 89 69 65 82
+! jstr jls_8c052a5fb555725e 68 79 87 78 76 79 65 68 73 84 69 77 95 83 89 83 84 69 77
+! jstr jls_8e60fb0d95f658c0 68 79 87 78 76 79 65 68 73 84 69 77 95 69 88 84 82 65 95 70 73 76 69 83
+! jstr jls_97312f65f9eb4ef8 68 79 87 78 76 79 65 68 73 84 69 77 95 83 73 90 69
+! jstr jls_9dc1d710a0c7ec40 68 79 87 78 76 79 65 68 73 84 69 77 95 86 65 76 73 68 95 84 73 77 69 95 83 69 67 79 78 68 83
+! jstr jls_9dd12dfb669f6ce7 68 79 87 78 76 79 65 68 73 84 69 77 95 82 69 84 82 73 69 83
+! jstr jls_9f9b24d9b6f51e8f 68 79 87 78 76 79 65 68 73 84 69 77 95 73 68
+! jstr jls_aa9a6f7f4ce5d0f9 68 79 87 78 76 79 65 68 73 84 69 77 95 86 65 76 73 68 95 84 73 77 69 95 77 79 78 84 72
+! jstr jls_c2e4278468af7180 68 79 87 78 76 79 65 68 73 84 69 77 95 67 72 65 78 71 69 83
+! jstr jls_e6073d5cdc2203d5 68 79 87 78 76 79 65 68 73 84 69 77 95 86 65 76 73 68 95 84 73 77 69 95 72 79 85 82
+! jstr jls_fbb74d387c4f306a 68 79 87 78 76 79 65 68 73 84 69 77 95 83 80 69 67 73 65 76 95 78 65 77 69
+! jstr jls_fdbc86683594a39e 68 79 87 78 76 79 65 68 73 84 69 77 95 78 65 77 69
+! jcall DownloadItemData__clinit 0
+! jcall DownloadItemData__initFields 1
+! jcall DownloadItemData__init_0 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

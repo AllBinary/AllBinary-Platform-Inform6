@@ -1,0 +1,76 @@
+! jpackage org.osgi.framework
+! jclass BaseServiceReference extends Object implements ServiceReference
+Global BaseServiceReference__sinit = 0;
+! jfn BaseServiceReference__clinit 0
+[ BaseServiceReference__clinit;
+    if ((BaseServiceReference__sinit ~= 0)) {
+        return 0;
+    }
+    BaseServiceReference__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn BaseServiceReference__initFields 1
+[ BaseServiceReference__initFields this;
+    return 0;
+    return 0;
+];
+! jfn BaseServiceReference__init_0 1
+[ BaseServiceReference__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return BaseServiceReference__initFields(this);
+    return 0;
+];
+! jfn BaseServiceReference__new_0 0
+[ BaseServiceReference__new_0 this;
+    BaseServiceReference__clinit();
+    this = jnew(jcid_BaseServiceReference, jsize_BaseServiceReference);
+    BaseServiceReference__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn BaseServiceReference__m_getProperty_1__pS 2
+[ BaseServiceReference__m_getProperty_1__pS this p_key l_key;
+    l_key = p_key;
+    jthrow(RuntimeException__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BaseServiceReference__m_getPropertyKeys_0 1
+[ BaseServiceReference__m_getPropertyKeys_0 this;
+    jthrow(RuntimeException__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BaseServiceReference__m_compareTo_1__pO 2
+[ BaseServiceReference__m_compareTo_1__pO this p_o l_o;
+    l_o = p_o;
+    jthrow(RuntimeException__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall BaseServiceReference__clinit 0
+! jcall BaseServiceReference__initFields 1
+! jcall BaseServiceReference__init_0 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall RuntimeException__new_0 0
+! jcall jnew 2
+! jcall jthrow 1
+

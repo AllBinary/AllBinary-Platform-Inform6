@@ -1,0 +1,192 @@
+! jpackage org.allbinary.logic.io
+! jclass LineReader extends Object
+! jfield LineReader logUtil commonStrings fileName string index idFile idData
+Global LineReader__sinit = 0;
+! jfn LineReader__clinit 0
+[ LineReader__clinit;
+    if ((LineReader__sinit ~= 0)) {
+        return 0;
+    }
+    LineReader__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn LineReader__initFields 1
+[ LineReader__initFields this;
+    LineReader__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    LineReader__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    LineReader__uset_index(this, 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn LineReader__init_1 2
+[ LineReader__init_1 this p_fileName l_fileName l_bytes l_e;
+    l_fileName = p_fileName;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    LineReader__initFields(this);
+    while (1) {
+        l_bytes = jr_newArray(100000);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        LineReader__uset_fileName(this, l_fileName);
+        LineReader__uset_idFile(this, AbFileInputStream__new_1(l_fileName));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_read_1__hA(LineReader__uget_idFile(this), l_bytes);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        LineReader__uset_string(this, jr_newString1(l_bytes));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(LineReader__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_0fe046c9854bf1cf)), l_fileName), this, jr_str(jr_lit(jls_ee9a7b219f901012)), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn LineReader__new_1 1
+[ LineReader__new_1 p_fileName this;
+    LineReader__clinit();
+    this = jnew(jcid_LineReader, jsize_LineReader);
+    LineReader__init_1(this, p_fileName);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn LineReader__m_hasNext_0 1
+[ LineReader__m_hasNext_0 this l_nextIndex l_e;
+    while (1) {
+        l_nextIndex = jm_indexOf_2__hSI(LineReader__uget_string(this), jgetf_NEW_LINE(CommonSeps__s_getInstance_0()), LineReader__uget_index(this));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if ((l_nextIndex == ($FFFFFFFF))) {
+            return 0;
+        }
+        return 1;
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(LineReader__uget_logUtil(this), jgetf_EXCEPTION(LineReader__uget_commonStrings(this)), this, jr_str(jr_lit(jls_d9ca95405a230170)), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        return 0;
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn LineReader__m_next_0 1
+[ LineReader__m_next_0 this l_nextIndex l_temp l_e;
+    while (1) {
+        l_nextIndex = jm_indexOf_2__hSI(LineReader__uget_string(this), jgetf_NEW_LINE(CommonSeps__s_getInstance_0()), LineReader__uget_index(this));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if ((l_nextIndex == ($FFFFFFFF))) {
+            jthrow(Exception__new_1(jr_str(jr_lit(jls_b45d5d9b1b807efe))));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        l_temp = jm_substring_2__hII(LineReader__uget_string(this), LineReader__uget_index(this), l_nextIndex);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        LineReader__uset_index(this, (l_nextIndex + 1));
+        return l_temp;
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(LineReader__uget_logUtil(this), jgetf_EXCEPTION(LineReader__uget_commonStrings(this)), this, jr_str(jr_lit(jls_d0cab90d8d20d57e)), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jthrow(l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_0fe046c9854bf1cf 70 105 108 101 58 32
+! jstr jls_b45d5d9b1b807efe 110 101 120 116 40 41 32 115 104 111 117 108 100 32 104 97 118 101 32 98 101 101 110 32 99 97 108 108 101 100 32 102 105 114 115 116
+! jstr jls_d0cab90d8d20d57e 110 101 120 116
+! jstr jls_d9ca95405a230170 104 97 115 78 101 120 116
+! jstr jls_ee9a7b219f901012 76 105 110 101 82 101 97 100 101 114
+! jcall AbFileInputStream__new_1 1
+! jcall CommonSeps__s_getInstance_0 0
+! jcall CommonStrings__s_getInstance_0 0
+! jcall Exception__new_1 1
+! jcall LineReader__clinit 0
+! jcall LineReader__initFields 1
+! jcall LineReader__init_1 2
+! jcall LineReader__uget_commonStrings 1
+! jcall LineReader__uget_idFile 1
+! jcall LineReader__uget_index 1
+! jcall LineReader__uget_logUtil 1
+! jcall LineReader__uget_string 1
+! jcall LineReader__uset_commonStrings 2
+! jcall LineReader__uset_fileName 2
+! jcall LineReader__uset_idFile 2
+! jcall LineReader__uset_index 2
+! jcall LineReader__uset_logUtil 2
+! jcall LineReader__uset_string 2
+! jcall LogUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_NEW_LINE 1
+! jcall jm_indexOf_2__hSI 3
+! jcall jm_put_4__hSOSU 5
+! jcall jm_read_1__hA 2
+! jcall jm_substring_2__hII 3
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_concat 2
+! jcall jr_lit 1
+! jcall jr_newArray 1
+! jcall jr_newString1 1
+! jcall jr_str 1
+! jcall jthrow 1
+

@@ -1,0 +1,61 @@
+! jpackage org.allbinary.game.ag.layer.hud.basic
+! jclass NextUnremoveableProcessor extends Processor
+! jfield NextUnremoveableProcessor updateMeasurementProcessor
+Global NextUnremoveableProcessor__sinit = 0;
+! jfn NextUnremoveableProcessor__clinit 0
+[ NextUnremoveableProcessor__clinit;
+    if ((NextUnremoveableProcessor__sinit ~= 0)) {
+        return 0;
+    }
+    NextUnremoveableProcessor__sinit = 1;
+    Processor__clinit();
+    return 0;
+    return 0;
+];
+! jfn NextUnremoveableProcessor__initFields 1
+[ NextUnremoveableProcessor__initFields this;
+    return 0;
+    return 0;
+];
+! jfn NextUnremoveableProcessor__init_1 2
+[ NextUnremoveableProcessor__init_1 this p_updateMeasurementProcessor l_updateMeasurementProcessor;
+    l_updateMeasurementProcessor = p_updateMeasurementProcessor;
+    Processor__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    NextUnremoveableProcessor__initFields(this);
+    NextUnremoveableProcessor__uset_updateMeasurementProcessor(this, l_updateMeasurementProcessor);
+    return 0;
+    return 0;
+];
+! jfn NextUnremoveableProcessor__new_1 1
+[ NextUnremoveableProcessor__new_1 p_updateMeasurementProcessor this;
+    NextUnremoveableProcessor__clinit();
+    this = jnew(jcid_NextUnremoveableProcessor, jsize_NextUnremoveableProcessor);
+    NextUnremoveableProcessor__init_1(this, p_updateMeasurementProcessor);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn NextUnremoveableProcessor__m_process_0 1
+[ NextUnremoveableProcessor__m_process_0 this;
+    jm_setNextUnremoveableProcess_0(NextUnremoveableProcessor__uget_updateMeasurementProcessor(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall NextUnremoveableProcessor__clinit 0
+! jcall NextUnremoveableProcessor__initFields 1
+! jcall NextUnremoveableProcessor__init_1 2
+! jcall NextUnremoveableProcessor__uget_updateMeasurementProcessor 1
+! jcall NextUnremoveableProcessor__uset_updateMeasurementProcessor 2
+! jcall Processor__clinit 0
+! jcall Processor__init_0 1
+! jcall jm_setNextUnremoveableProcess_0 1
+! jcall jnew 2
+

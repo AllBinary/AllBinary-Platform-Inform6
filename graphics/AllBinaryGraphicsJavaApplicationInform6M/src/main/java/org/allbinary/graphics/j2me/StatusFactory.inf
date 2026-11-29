@@ -1,0 +1,122 @@
+! jpackage org.allbinary.graphics.j2me
+! jclass StatusFactory extends Object
+! jfield StatusFactory logUtil SETSTATUS STATUS_LABEL
+Global StatusFactory__sinit = 0;
+Global StatusFactory__sv_instance = 0;
+! jfn StatusFactory__sget_instance 0
+[ StatusFactory__sget_instance;
+    StatusFactory__clinit();
+    return StatusFactory__sv_instance;
+    return 0;
+];
+! jfn StatusFactory__sset_instance 1
+[ StatusFactory__sset_instance v;
+    StatusFactory__clinit();
+    StatusFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn StatusFactory__clinit 0
+[ StatusFactory__clinit;
+    if ((StatusFactory__sinit ~= 0)) {
+        return 0;
+    }
+    StatusFactory__sinit = 1;
+    Object__clinit();
+    StatusFactory__sv_instance = StatusFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn StatusFactory__initFields 1
+[ StatusFactory__initFields this;
+    StatusFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    StatusFactory__uset_SETSTATUS(this, jr_str(jr_lit(jls_37bfbdde861cda1a)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    StatusFactory__uset_STATUS_LABEL(this, jr_str(jr_lit(jls_b61406688e4a1806)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn StatusFactory__init_0 1
+[ StatusFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return StatusFactory__initFields(this);
+    return 0;
+];
+! jfn StatusFactory__new_0 0
+[ StatusFactory__new_0 this;
+    StatusFactory__clinit();
+    this = jnew(jcid_StatusFactory, jsize_StatusFactory);
+    StatusFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn StatusFactory__s_getInstance_0 0
+[ StatusFactory__s_getInstance_0;
+    StatusFactory__clinit();
+    return StatusFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn StatusFactory__m_setStatusNoLog_1__pS 2
+[ StatusFactory__m_setStatusNoLog_1__pS this p_status l_status;
+    l_status = p_status;
+    jm_setText_1__hS(MyFrame__sget_statusJLabel(), l_status);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn StatusFactory__m_setStatus_1__pS 2
+[ StatusFactory__m_setStatus_1__pS this p_status l_status;
+    l_status = p_status;
+    jm_setStatusNoLog_1__hS(this, l_status);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_putF_3__hSOS(StatusFactory__uget_logUtil(this), jr_concat(StatusFactory__uget_STATUS_LABEL(this), l_status), this, StatusFactory__uget_SETSTATUS(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_37bfbdde861cda1a 115 101 116 83 116 97 116 117 115
+! jstr jls_b61406688e4a1806 83 116 97 116 117 115 58 32
+! jcall LogUtil__s_getInstance_0 0
+! jcall MyFrame__sget_statusJLabel 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StatusFactory__clinit 0
+! jcall StatusFactory__initFields 1
+! jcall StatusFactory__init_0 1
+! jcall StatusFactory__new_0 0
+! jcall StatusFactory__sget_instance 0
+! jcall StatusFactory__uget_SETSTATUS 1
+! jcall StatusFactory__uget_STATUS_LABEL 1
+! jcall StatusFactory__uget_logUtil 1
+! jcall StatusFactory__uset_SETSTATUS 2
+! jcall StatusFactory__uset_STATUS_LABEL 2
+! jcall StatusFactory__uset_logUtil 2
+! jcall jm_putF_3__hSOS 4
+! jcall jm_setStatusNoLog_1__hS 2
+! jcall jm_setText_1__hS 2
+! jcall jnew 2
+! jcall jr_concat 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

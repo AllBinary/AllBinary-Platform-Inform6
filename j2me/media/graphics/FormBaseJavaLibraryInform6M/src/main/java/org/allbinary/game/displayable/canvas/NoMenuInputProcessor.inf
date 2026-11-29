@@ -1,0 +1,91 @@
+! jpackage org.allbinary.game.displayable.canvas
+! jclass NoMenuInputProcessor extends BasicMenuInputProcessor
+Global NoMenuInputProcessor__sinit = 0;
+Global NoMenuInputProcessor__sv_SINGLETON = 0;
+! jfn NoMenuInputProcessor__sget_SINGLETON 0
+[ NoMenuInputProcessor__sget_SINGLETON;
+    NoMenuInputProcessor__clinit();
+    return NoMenuInputProcessor__sv_SINGLETON;
+    return 0;
+];
+! jfn NoMenuInputProcessor__sset_SINGLETON 1
+[ NoMenuInputProcessor__sset_SINGLETON v;
+    NoMenuInputProcessor__clinit();
+    NoMenuInputProcessor__sv_SINGLETON = v;
+    return v;
+    return 0;
+];
+! jfn NoMenuInputProcessor__clinit 0
+[ NoMenuInputProcessor__clinit;
+    if ((NoMenuInputProcessor__sinit ~= 0)) {
+        return 0;
+    }
+    NoMenuInputProcessor__sinit = 1;
+    BasicMenuInputProcessor__clinit();
+    NoMenuInputProcessor__sv_SINGLETON = NoMenuInputProcessor__new_0();
+    return 0;
+    return 0;
+];
+! jfn NoMenuInputProcessor__initFields 1
+[ NoMenuInputProcessor__initFields this;
+    return 0;
+    return 0;
+];
+! jfn NoMenuInputProcessor__s_getInstance_0 0
+[ NoMenuInputProcessor__s_getInstance_0;
+    NoMenuInputProcessor__clinit();
+    return NoMenuInputProcessor__sget_SINGLETON();
+    return 0;
+    return 0;
+];
+! jfn NoMenuInputProcessor__init_0 1
+[ NoMenuInputProcessor__init_0 this;
+    BasicMenuInputProcessor__init_3(this, jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()), ($FFFFFFFF), NullCanvas__sget_NULL_CANVAS());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    NoMenuInputProcessor__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn NoMenuInputProcessor__new_0 0
+[ NoMenuInputProcessor__new_0 this;
+    NoMenuInputProcessor__clinit();
+    this = jnew(jcid_NoMenuInputProcessor, jsize_NoMenuInputProcessor);
+    NoMenuInputProcessor__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn NoMenuInputProcessor__m_onDownGameKeyEvent_1__pO 2
+[ NoMenuInputProcessor__m_onDownGameKeyEvent_1__pO this p_gameKeyEvent l_gameKeyEvent;
+    l_gameKeyEvent = p_gameKeyEvent;
+    return 0;
+    return 0;
+];
+! jfn NoMenuInputProcessor__m_onUpGameKeyEvent_1__pO 2
+[ NoMenuInputProcessor__m_onUpGameKeyEvent_1__pO this p_gameKeyEvent l_gameKeyEvent;
+    l_gameKeyEvent = p_gameKeyEvent;
+    return 0;
+    return 0;
+];
+! jfn NoMenuInputProcessor__m_onMotionGestureEvent_1__pO 2
+[ NoMenuInputProcessor__m_onMotionGestureEvent_1__pO this p_motionGestureEvent l_motionGestureEvent;
+    l_motionGestureEvent = p_motionGestureEvent;
+    return 0;
+    return 0;
+];
+! jcall BasicArrayListUtil__s_getInstance_0 0
+! jcall BasicMenuInputProcessor__clinit 0
+! jcall BasicMenuInputProcessor__init_3 4
+! jcall NoMenuInputProcessor__clinit 0
+! jcall NoMenuInputProcessor__initFields 1
+! jcall NoMenuInputProcessor__init_0 1
+! jcall NoMenuInputProcessor__new_0 0
+! jcall NoMenuInputProcessor__sget_SINGLETON 0
+! jcall NullCanvas__sget_NULL_CANVAS 0
+! jcall jm_getImmutableInstance_0 1
+! jcall jnew 2
+

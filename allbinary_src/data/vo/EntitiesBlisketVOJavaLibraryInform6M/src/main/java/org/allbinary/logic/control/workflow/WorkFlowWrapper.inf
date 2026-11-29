@@ -1,0 +1,208 @@
+! jpackage org.allbinary.logic.control.workflow
+! jclass WorkFlowWrapper extends Object implements WorkFlowInterface
+! jfield WorkFlowWrapper logUtil commonStrings anyType
+Global WorkFlowWrapper__sinit = 0;
+! jfn WorkFlowWrapper__clinit 0
+[ WorkFlowWrapper__clinit;
+    if ((WorkFlowWrapper__sinit ~= 0)) {
+        return 0;
+    }
+    WorkFlowWrapper__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn WorkFlowWrapper__initFields 1
+[ WorkFlowWrapper__initFields this;
+    WorkFlowWrapper__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    WorkFlowWrapper__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn WorkFlowWrapper__init_1 2
+[ WorkFlowWrapper__init_1 this p_anyType l_anyType;
+    l_anyType = p_anyType;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    WorkFlowWrapper__initFields(this);
+    WorkFlowWrapper__uset_anyType(this, l_anyType);
+    return 0;
+    return 0;
+];
+! jfn WorkFlowWrapper__new_1 1
+[ WorkFlowWrapper__new_1 p_anyType this;
+    WorkFlowWrapper__clinit();
+    this = jnew(jcid_WorkFlowWrapper, jsize_WorkFlowWrapper);
+    WorkFlowWrapper__init_1(this, p_anyType);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn WorkFlowWrapper__m_getWorkFlowObject_0 1
+[ WorkFlowWrapper__m_getWorkFlowObject_0 this;
+    return WorkFlowWrapper__uget_anyType(this);
+    return 0;
+    return 0;
+];
+! jfn WorkFlowWrapper__m_getName_0 1
+[ WorkFlowWrapper__m_getName_0 this l_helperClass l_method l_result l_e l_error;
+    while (1) {
+        l_helperClass = jr_classNameOf(WorkFlowWrapper__uget_anyType(this));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_method = jm_getMethod_2__hSN(l_helperClass, jr_str(jr_lit(jls_32132c89c9b17bc2)), 0);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_result = jm_invoke_2__hON(l_method, WorkFlowWrapper__uget_anyType(this), 0);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        return l_result;
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        l_error = jr_str(jr_lit(jls_79f26b40f048c6a9));
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(WorkFlowWrapper__uget_logUtil(this), jgetf_EXCEPTION(WorkFlowWrapper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_24af3616f1a4bfa7)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        jthrow(Exception__new_1(l_error));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn WorkFlowWrapper__m_getStoreName_0 1
+[ WorkFlowWrapper__m_getStoreName_0 this l_helperClass l_method l_result l_e l_error;
+    while (1) {
+        l_helperClass = jr_classNameOf(WorkFlowWrapper__uget_anyType(this));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_method = jm_getMethod_2__hSN(l_helperClass, jr_str(jr_lit(jls_9cc733130561756b)), 0);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_result = jm_invoke_2__hON(l_method, WorkFlowWrapper__uget_anyType(this), 0);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        return l_result;
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        l_error = jr_str(jr_lit(jls_79f26b40f048c6a9));
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(WorkFlowWrapper__uget_logUtil(this), jgetf_EXCEPTION(WorkFlowWrapper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_75e857dde0f1ee60)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        jthrow(Exception__new_1(l_error));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn WorkFlowWrapper__m_process_0 1
+[ WorkFlowWrapper__m_process_0 this l_helperClass l_method l_result l_e l_error;
+    while (1) {
+        l_helperClass = jr_classNameOf(WorkFlowWrapper__uget_anyType(this));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_method = jm_getMethod_2__hSN(l_helperClass, jgetf_PROCESS(WorkFlowWrapper__uget_commonStrings(this)), 0);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_result = jm_invoke_2__hON(l_method, WorkFlowWrapper__uget_anyType(this), 0);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        return l_result;
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        l_error = jr_str(jr_lit(jls_79f26b40f048c6a9));
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(WorkFlowWrapper__uget_logUtil(this), jgetf_EXCEPTION(WorkFlowWrapper__uget_commonStrings(this)), this, jgetf_PROCESS(WorkFlowWrapper__uget_commonStrings(this)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        jthrow(Exception__new_1(l_error));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_24af3616f1a4bfa7 103 101 116 78 97 109 101 40 41
+! jstr jls_32132c89c9b17bc2 103 101 116 78 97 109 101
+! jstr jls_75e857dde0f1ee60 103 101 116 83 116 111 114 101 78 97 109 101 40 41
+! jstr jls_79f26b40f048c6a9 82 101 102 108 101 99 116 105 111 110 32 69 120 99 101 112 116 105 111 110
+! jstr jls_9cc733130561756b 103 101 116 83 116 111 114 101 78 97 109 101
+! jcall CommonStrings__s_getInstance_0 0
+! jcall Exception__new_1 1
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall WorkFlowWrapper__clinit 0
+! jcall WorkFlowWrapper__initFields 1
+! jcall WorkFlowWrapper__init_1 2
+! jcall WorkFlowWrapper__uget_anyType 1
+! jcall WorkFlowWrapper__uget_commonStrings 1
+! jcall WorkFlowWrapper__uget_logUtil 1
+! jcall WorkFlowWrapper__uset_anyType 2
+! jcall WorkFlowWrapper__uset_commonStrings 2
+! jcall WorkFlowWrapper__uset_logUtil 2
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_PROCESS 1
+! jcall jgetf_SQLTAGSERROR 1
+! jcall jm_contains_1__hU 2
+! jcall jm_getMethod_2__hSN 3
+! jcall jm_invoke_2__hON 3
+! jcall jm_put_4__hSOSU 5
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_classNameOf 1
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jthrow 1
+

@@ -1,0 +1,278 @@
+! jpackage views.generic.order.history
+! jclass OrderHistoryView extends HttpStoreComponentView implements DomNodeInterface
+! jfield OrderHistoryView logUtil request shipped partiallyShipped processing preprocessing cancelled
+Global OrderHistoryView__sinit = 0;
+! jfn OrderHistoryView__clinit 0
+[ OrderHistoryView__clinit;
+    if ((OrderHistoryView__sinit ~= 0)) {
+        return 0;
+    }
+    OrderHistoryView__sinit = 1;
+    HttpStoreComponentView__clinit();
+    return 0;
+    return 0;
+];
+! jfn OrderHistoryView__initFields 1
+[ OrderHistoryView__initFields this;
+    OrderHistoryView__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn OrderHistoryView__init_1 2
+[ OrderHistoryView__init_1 this p_transformInfoInterface l_transformInfoInterface;
+    l_transformInfoInterface = p_transformInfoInterface;
+    HttpStoreComponentView__init_1(this, l_transformInfoInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    OrderHistoryView__initFields(this);
+    OrderHistoryView__uset_request(this, jm_getRequest_0(jm_getPageContext_0(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    OrderHistoryView__uset_preprocessing(this, jm_getParameter_1__hS(OrderHistoryView__uget_request(this), OrderHistoryData__sget_PREPROCESSINGNAME()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    OrderHistoryView__uset_shipped(this, jm_getParameter_1__hS(OrderHistoryView__uget_request(this), OrderHistoryData__sget_SHIPPEDNAME()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    OrderHistoryView__uset_partiallyShipped(this, jm_getParameter_1__hS(OrderHistoryView__uget_request(this), OrderHistoryData__sget_PARTIALLYSHIPPEDNAME()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    OrderHistoryView__uset_processing(this, jm_getParameter_1__hS(OrderHistoryView__uget_request(this), OrderHistoryData__sget_PROCESSINGNAME()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    OrderHistoryView__uset_cancelled(this, jm_getParameter_1__hS(OrderHistoryView__uget_request(this), OrderHistoryData__sget_CANCELLEDNAME()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn OrderHistoryView__new_1 1
+[ OrderHistoryView__new_1 p_transformInfoInterface this;
+    OrderHistoryView__clinit();
+    this = jnew(jcid_OrderHistoryView, jsize_OrderHistoryView);
+    OrderHistoryView__init_1(this, p_transformInfoInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn OrderHistoryView__m_toXmlNode_1__pO 2
+[ OrderHistoryView__m_toXmlNode_1__pO this p_document l_document l_node l_orderHistoryEntity l_orderReviewVector l_size l_index jfirst_N76422 l_orderHistory l_orderHistoryNode l_orderNode l_e;
+    l_document = p_document;
+    while (1) {
+        l_node = jm_createElement_1__hS(l_document, OrderData__sget_ORDERS());
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_orderHistoryEntity = OrderHistoryEntity__new_0();
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_orderReviewVector = jm_getOrders_1__hS(l_orderHistoryEntity, jm_getUserName_0(jm_getWeblisketSession_0(this)));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_size = jm_size_0(l_orderReviewVector);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_index = 0;
+        jfirst_N76422 = 1;
+        while (1) {
+            if ((~~ jfirst_N76422)) {
+                l_index = (l_index + 1);
+            }
+            jfirst_N76422 = 0;
+            if ((~~ (l_index < l_size))) {
+                break;
+            }
+            l_orderHistory = jm_get_1__hI(l_orderReviewVector, l_index);
+            if ((jexc ~= 0)) {
+                break;
+            }
+            l_orderHistoryNode = jm_toXmlNode_1__hO(l_orderHistory, l_document);
+            if ((jexc ~= 0)) {
+                break;
+            }
+            l_orderNode = jm_createElement_1__hS(l_document, jm_getPaymentMethod_0(l_orderHistory));
+            if ((jexc ~= 0)) {
+                break;
+            }
+            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_orderHistory, l_document));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(OrderHistoryView__uget_logUtil(this), jr_str(jr_lit(jls_a7e0188dd1a724af)), this, jr_str(jr_lit(jls_1bda80f2be4d3658)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_PREPROCESSINGNAME(), OrderHistoryData__sget_PREPROCESSING()));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_PROCESSINGNAME(), OrderHistoryData__sget_PROCESSING()));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_CANCELLEDNAME(), OrderHistoryData__sget_CANCELLED()));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_PARTIALLYSHIPPEDNAME(), OrderHistoryData__sget_PARTIALLYSHIPPED()));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSS(l_document, OrderHistoryData__sget_SHIPPEDNAME(), OrderHistoryData__sget_SHIPPED()));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_appendChild_1__hU(l_node, ModDomHelper__s_createNameValueNodes_3__hOSU(l_document, GLOBALS2__sget_VIEWNAME(), GLOBALS2__sget_VIEW()));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        return l_node;
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(OrderHistoryView__uget_logUtil(this), jgetf_FAILURE(OrderHistoryView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_9bed7bde36131d90)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        jthrow(l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn OrderHistoryView__m_addDomNodeInterfaces_0 1
+[ OrderHistoryView__m_addDomNodeInterfaces_0 this;
+    jm_addDomNodeInterface_1__hO(this, this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn OrderHistoryView__m_view_0 1
+[ OrderHistoryView__m_view_0 this l_e;
+    while (1) {
+        jm_addDomNodeInterfaces_0(this);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        return HttpStoreComponentView__m_view_0(this);
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(OrderHistoryView__uget_logUtil(this), jgetf_EXCEPTION(OrderHistoryView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_e7d89f033c027be4)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        jthrow(l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_1bda80f2be4d3658 118 105 101 119
+! jstr jls_9bed7bde36131d90 116 111 88 109 108 78 111 100 101
+! jstr jls_a7e0188dd1a724af 65 116 116 101 109 112 116 32 116 111 32 86 105 101 119 32 97 32 117 115 101 114 115 32 111 114 100 101 114 32 104 105 115 116 111 114 121
+! jstr jls_e7d89f033c027be4 118 105 101 119 40 41
+! jcall GLOBALS2__sget_VIEW 0
+! jcall GLOBALS2__sget_VIEWNAME 0
+! jcall HttpStoreComponentView__clinit 0
+! jcall HttpStoreComponentView__init_1 2
+! jcall HttpStoreComponentView__m_view_0 1
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall ModDomHelper__s_createNameValueNodes_3__hOSS 3
+! jcall ModDomHelper__s_createNameValueNodes_3__hOSU 3
+! jcall OrderData__sget_ORDERS 0
+! jcall OrderHistoryData__sget_CANCELLED 0
+! jcall OrderHistoryData__sget_CANCELLEDNAME 0
+! jcall OrderHistoryData__sget_PARTIALLYSHIPPED 0
+! jcall OrderHistoryData__sget_PARTIALLYSHIPPEDNAME 0
+! jcall OrderHistoryData__sget_PREPROCESSING 0
+! jcall OrderHistoryData__sget_PREPROCESSINGNAME 0
+! jcall OrderHistoryData__sget_PROCESSING 0
+! jcall OrderHistoryData__sget_PROCESSINGNAME 0
+! jcall OrderHistoryData__sget_SHIPPED 0
+! jcall OrderHistoryData__sget_SHIPPEDNAME 0
+! jcall OrderHistoryEntity__new_0 0
+! jcall OrderHistoryView__clinit 0
+! jcall OrderHistoryView__initFields 1
+! jcall OrderHistoryView__init_1 2
+! jcall OrderHistoryView__uget_commonStrings 1
+! jcall OrderHistoryView__uget_logUtil 1
+! jcall OrderHistoryView__uget_request 1
+! jcall OrderHistoryView__uset_cancelled 2
+! jcall OrderHistoryView__uset_logUtil 2
+! jcall OrderHistoryView__uset_partiallyShipped 2
+! jcall OrderHistoryView__uset_preprocessing 2
+! jcall OrderHistoryView__uset_processing 2
+! jcall OrderHistoryView__uset_request 2
+! jcall OrderHistoryView__uset_shipped 2
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_FAILURE 1
+! jcall jgetf_TAGHELPERERROR 1
+! jcall jgetf_VIEW 1
+! jcall jgetf_XSLLOGGINGERROR 1
+! jcall jm_addDomNodeInterface_1__hO 2
+! jcall jm_addDomNodeInterfaces_0 1
+! jcall jm_appendChild_1__hU 2
+! jcall jm_contains_1__hU 2
+! jcall jm_createElement_1__hS 2
+! jcall jm_getOrders_1__hS 2
+! jcall jm_getPageContext_0 1
+! jcall jm_getParameter_1__hS 2
+! jcall jm_getPaymentMethod_0 1
+! jcall jm_getRequest_0 1
+! jcall jm_getUserName_0 1
+! jcall jm_getWeblisketSession_0 1
+! jcall jm_get_1__hI 2
+! jcall jm_putF_3__hSOS 4
+! jcall jm_put_4__hSOSU 5
+! jcall jm_size_0 1
+! jcall jm_toXmlNode_1__hO 2
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jthrow 1
+

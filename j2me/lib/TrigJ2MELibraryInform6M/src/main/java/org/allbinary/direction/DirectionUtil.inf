@@ -1,0 +1,147 @@
+! jpackage org.allbinary.direction
+! jclass DirectionUtil extends Object
+! jfield DirectionUtil directionArray directionArray2
+Global DirectionUtil__sinit = 0;
+Global DirectionUtil__sv_instance = 0;
+! jfn DirectionUtil__sget_instance 0
+[ DirectionUtil__sget_instance;
+    DirectionUtil__clinit();
+    return DirectionUtil__sv_instance;
+    return 0;
+];
+! jfn DirectionUtil__sset_instance 1
+[ DirectionUtil__sset_instance v;
+    DirectionUtil__clinit();
+    DirectionUtil__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn DirectionUtil__clinit 0
+[ DirectionUtil__clinit;
+    if ((DirectionUtil__sinit ~= 0)) {
+        return 0;
+    }
+    DirectionUtil__sinit = 1;
+    Object__clinit();
+    DirectionUtil__sv_instance = DirectionUtil__new_0();
+    return 0;
+    return 0;
+];
+! jfn DirectionUtil__initFields 1
+[ DirectionUtil__initFields this;
+    DirectionUtil__uset_directionArray(this, jr_newArray(10));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    DirectionUtil__uset_directionArray2(this, jr_newArray(10));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn DirectionUtil__s_getInstance_0 0
+[ DirectionUtil__s_getInstance_0;
+    DirectionUtil__clinit();
+    return DirectionUtil__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn DirectionUtil__init_0 1
+[ DirectionUtil__init_0 this l_angleFactory l_directionFactory;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    DirectionUtil__initFields(this);
+    l_angleFactory = AngleFactory__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_directionFactory = DirectionFactory__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jr_aset(DirectionUtil__uget_directionArray(this), jm_getValue_0(jgetf_LEFT(l_directionFactory)), jgetf_LEFT(l_angleFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jr_aset(DirectionUtil__uget_directionArray(this), jm_getValue_0(jgetf_RIGHT(l_directionFactory)), jgetf_RIGHT(l_angleFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jr_aset(DirectionUtil__uget_directionArray(this), jm_getValue_0(jgetf_UP(l_directionFactory)), jgetf_UP(l_angleFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jr_aset(DirectionUtil__uget_directionArray(this), jm_getValue_0(jgetf_DOWN(l_directionFactory)), jgetf_DOWN(l_angleFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jr_aset(DirectionUtil__uget_directionArray2(this), jm_getValue_0(jgetf_LEFT(l_directionFactory)), jgetf_LEFT(l_angleFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jr_aset(DirectionUtil__uget_directionArray2(this), jm_getValue_0(jgetf_RIGHT(l_directionFactory)), jgetf_RIGHT(l_angleFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jr_aset(DirectionUtil__uget_directionArray2(this), jm_getValue_0(jgetf_UP(l_directionFactory)), jgetf_UP(l_angleFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jr_aset(DirectionUtil__uget_directionArray2(this), jm_getValue_0(jgetf_DOWN(l_directionFactory)), jgetf_DOWN(l_angleFactory));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn DirectionUtil__new_0 0
+[ DirectionUtil__new_0 this;
+    DirectionUtil__clinit();
+    this = jnew(jcid_DirectionUtil, jsize_DirectionUtil);
+    DirectionUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn DirectionUtil__m_getAngle_1__pO 2
+[ DirectionUtil__m_getAngle_1__pO this p_direction l_direction;
+    l_direction = p_direction;
+    return jr_aget(DirectionUtil__uget_directionArray2(this), jm_getValue_0(l_direction));
+    return 0;
+    return 0;
+];
+! jfn DirectionUtil__m_getFrameAngle_1__pO 2
+[ DirectionUtil__m_getFrameAngle_1__pO this p_direction l_direction;
+    l_direction = p_direction;
+    return jr_aget(DirectionUtil__uget_directionArray(this), jm_getValue_0(l_direction));
+    return 0;
+    return 0;
+];
+! jcall AngleFactory__s_getInstance_0 0
+! jcall DirectionFactory__s_getInstance_0 0
+! jcall DirectionUtil__clinit 0
+! jcall DirectionUtil__initFields 1
+! jcall DirectionUtil__init_0 1
+! jcall DirectionUtil__new_0 0
+! jcall DirectionUtil__sget_instance 0
+! jcall DirectionUtil__uget_directionArray 1
+! jcall DirectionUtil__uget_directionArray2 1
+! jcall DirectionUtil__uset_directionArray 2
+! jcall DirectionUtil__uset_directionArray2 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jgetf_DOWN 1
+! jcall jgetf_LEFT 1
+! jcall jgetf_RIGHT 1
+! jcall jgetf_UP 1
+! jcall jm_getValue_0 1
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_aset 3
+! jcall jr_newArray 1
+

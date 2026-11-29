@@ -1,0 +1,88 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryBaseLibraryPOMInform6</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryBaseLibraryPOMInform6</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <module>../CommonJavaLibraryInform6M</module>
+        <module>../TempBaseJavaLibraryInform6M</module>
+        
+        <module>../../allbinary_src/LogInform6M</module>
+        <module>../../allbinary_src/allbinary_src_designpatterns_srcInform6M</module>
+        <module>../../allbinary_src/data/BaseDataJavaLibraryInform6M</module>
+        <module>../../allbinary_src/cache/BaseCacheJavaLibraryInform6M</module>
+        <module>../../allbinary_src/logic/BasePreloaderJavaLibraryInform6M</module>
+        <module>../../allbinary_src/logic/BasePreloaderJ2MEJavaLibraryInform6M</module>
+
+        <module>../ExceptionHTMLJavaLibraryInform6M</module>
+        <module>../J2MEExceptionLibraryInform6M</module>
+        <module>../../allbinary_src/J2SEExceptionLibraryInform6M</module>
+        <module>../J2MEUtilJavaLibraryInform6M</module>
+        <module>../J2MEColorJavaLibraryInform6M</module>
+        <module>../EventJ2MELibraryInform6M</module>
+
+        <module>../../allbinary_src/LogNoPlatformJavaLibraryInform6M</module>
+        <module>../../allbinary_src/LogJ2MEJavaLibraryInform6M</module>
+        <module>../../allbinary_src/LogJ2SEJavaLibraryInform6M</module>
+        <!--<module>../../allbinary_src/LogAndroidJavaLibraryInform6M</module>-->
+        <module>../logging/LoggingNoneInform6M</module>
+        <module>../logging/LoggingJ2MEAllInform6M</module>
+        <module>../logging/LoggingJ2MEExceptionInform6M</module>
+        <!--<module>../logging/LoggingAndroidAllInform6M</module>-->
+        <!--
+        //While it is a possible dependency option it really does not fit here
+        //as such it is actually build in the final POM builds instead
+        <module>../logging/LoggingRemoteExceptionInform6M</module>  
+        -->
+        
+        <module>../J2MEWindowingJavaLibraryInform6M</module>
+        
+        <module>../lib/BaseMathLibraryInform6M</module>
+        <module>../lib/BasicMathLibraryInform6M</module>
+        
+        <module>../../allbinary_src/ThreadLibraryInform6M</module>
+        <!--<module>../../allbinary_src/ThreadHTMLLibraryInform6M</module>-->
+        <module>../../replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibraryInform6M</module>
+        <module>../../allbinary_src/ThreadJ2MELibraryInform6M</module>
+        <module>../time/TimeJavaLibraryInform6M</module>
+
+        <module>../statistics/ApplicationStatisticsJ2SELibraryInform6M</module>
+        <module>../statistics/ApplicationStatisticsJ2MELibraryInform6M</module>
+        <module>../statistics/ApplicationStatisticsJavaLibraryInform6M</module>
+
+        <module>../../allbinary_src/logging/BasicLogConfigTypeJavaLibraryInform6M</module>
+        <module>../../allbinary_src/logging/LogConfigTypeGameClientJavaLibraryInform6M</module>
+
+        <module>../../allbinary_src/hardware/HardwareLibraryPOInform6M</module>
+
+        <module>../lib/TrigBaseLibraryInform6M</module>
+
+    </modules>
+
+</project>
+

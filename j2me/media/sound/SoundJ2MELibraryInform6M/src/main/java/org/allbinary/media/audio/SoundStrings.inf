@@ -1,0 +1,108 @@
+! jpackage org.allbinary.media.audio
+! jclass SoundStrings extends Object
+! jfield SoundStrings STOP_ALL CLOSE_ALL SOUND INIT_SOUND STOPPING_SOUND CLOSING_SOUND
+Global SoundStrings__sinit = 0;
+Global SoundStrings__sv_instance = 0;
+! jfn SoundStrings__sget_instance 0
+[ SoundStrings__sget_instance;
+    SoundStrings__clinit();
+    return SoundStrings__sv_instance;
+    return 0;
+];
+! jfn SoundStrings__sset_instance 1
+[ SoundStrings__sset_instance v;
+    SoundStrings__clinit();
+    SoundStrings__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn SoundStrings__clinit 0
+[ SoundStrings__clinit;
+    if ((SoundStrings__sinit ~= 0)) {
+        return 0;
+    }
+    SoundStrings__sinit = 1;
+    Object__clinit();
+    SoundStrings__sv_instance = SoundStrings__new_0();
+    return 0;
+    return 0;
+];
+! jfn SoundStrings__initFields 1
+[ SoundStrings__initFields this;
+    SoundStrings__uset_STOP_ALL(this, jr_str(jr_lit(jls_092da92381b0a8ad)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    SoundStrings__uset_CLOSE_ALL(this, jr_str(jr_lit(jls_53d900ddc162a69e)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    SoundStrings__uset_SOUND(this, jr_str(jr_lit(jls_e88ef2136c9b2e35)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    SoundStrings__uset_INIT_SOUND(this, jr_str(jr_lit(jls_1a8569988a2a69a0)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    SoundStrings__uset_STOPPING_SOUND(this, jr_str(jr_lit(jls_26279d9e8185f653)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    SoundStrings__uset_CLOSING_SOUND(this, jr_str(jr_lit(jls_1cad6501d8df0059)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn SoundStrings__init_0 1
+[ SoundStrings__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return SoundStrings__initFields(this);
+    return 0;
+];
+! jfn SoundStrings__new_0 0
+[ SoundStrings__new_0 this;
+    SoundStrings__clinit();
+    this = jnew(jcid_SoundStrings, jsize_SoundStrings);
+    SoundStrings__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn SoundStrings__s_getInstance_0 0
+[ SoundStrings__s_getInstance_0;
+    SoundStrings__clinit();
+    return SoundStrings__sget_instance();
+    return 0;
+    return 0;
+];
+! jstr jls_092da92381b0a8ad 115 116 111 112 65 108 108
+! jstr jls_1a8569988a2a69a0 73 110 105 116 105 97 108 105 122 105 110 103 32 83 111 117 110 100 58 32
+! jstr jls_1cad6501d8df0059 67 108 111 115 105 110 103 32 83 111 117 110 100 58 32
+! jstr jls_26279d9e8185f653 83 116 111 112 112 105 110 103 32 83 111 117 110 100 58 32
+! jstr jls_53d900ddc162a69e 99 108 111 115 101 65 108 108
+! jstr jls_e88ef2136c9b2e35 32 83 111 117 110 100 58 32
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall SoundStrings__clinit 0
+! jcall SoundStrings__initFields 1
+! jcall SoundStrings__init_0 1
+! jcall SoundStrings__new_0 0
+! jcall SoundStrings__sget_instance 0
+! jcall SoundStrings__uset_CLOSE_ALL 2
+! jcall SoundStrings__uset_CLOSING_SOUND 2
+! jcall SoundStrings__uset_INIT_SOUND 2
+! jcall SoundStrings__uset_SOUND 2
+! jcall SoundStrings__uset_STOPPING_SOUND 2
+! jcall SoundStrings__uset_STOP_ALL 2
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

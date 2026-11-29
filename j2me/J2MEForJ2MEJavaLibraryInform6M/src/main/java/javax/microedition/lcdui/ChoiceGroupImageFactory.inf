@@ -1,0 +1,210 @@
+! jpackage javax.microedition.lcdui
+! jclass ChoiceGroupImageFactory extends Object
+! jfield ChoiceGroupImageFactory multiOff multiOn radioOff radioOn midpUtil imgMultiOffO imgMultiOnO imgRadioOffO imgRadioOnO imgMultiOff imgMultiOn imgRadioOff imgRadioOn imageArray
+Global ChoiceGroupImageFactory__sinit = 0;
+Global ChoiceGroupImageFactory__sv_instance = 0;
+! jfn ChoiceGroupImageFactory__sget_instance 0
+[ ChoiceGroupImageFactory__sget_instance;
+    ChoiceGroupImageFactory__clinit();
+    return ChoiceGroupImageFactory__sv_instance;
+    return 0;
+];
+! jfn ChoiceGroupImageFactory__sset_instance 1
+[ ChoiceGroupImageFactory__sset_instance v;
+    ChoiceGroupImageFactory__clinit();
+    ChoiceGroupImageFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn ChoiceGroupImageFactory__clinit 0
+[ ChoiceGroupImageFactory__clinit;
+    if ((ChoiceGroupImageFactory__sinit ~= 0)) {
+        return 0;
+    }
+    ChoiceGroupImageFactory__sinit = 1;
+    Object__clinit();
+    ChoiceGroupImageFactory__sv_instance = ChoiceGroupImageFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn ChoiceGroupImageFactory__initFields 1
+[ ChoiceGroupImageFactory__initFields this;
+    ChoiceGroupImageFactory__uset_multiOff(this, jr_ai1(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_newArray(105), 0, jr_i8(($FFFFFF89)), 80, 78, 71, 13, 10, 26, 10), 8, 0, 0, 0, 13, 73, 72, 68, 82), 16, 0, 0, 0, 10, 0, 0, 0, 11), 24, 2, 3, 0, 0, 0, 59, 0, jr_i8(($FFFFFFF4))), 32, jr_i8(($FFFFFF8B)), 0, 0, 0, 6, 80, 76, 84), 40, 69, jr_i8(($FFFFFFFF)), jr_i8(($FFFFFFFF)), jr_i8(($FFFFFFFF)), jr_i8(($FFFFFFBB)), jr_i8(($FFFFFFBB)), jr_i8(($FFFFFFBB)), jr_i8(($FFFFFFC7))), 48, 75, jr_i8(($FFFFFFDF)), jr_i8(($FFFFFFF8)), 0, 0, 0, 30, 73), 56, 68, 65, 84, 120, jr_i8(($FFFFFFDA)), 99, 96, 96), 64, 96, 96, 12, 101, jr_i8(($FFFFFFF8)), jr_i8(($FFFFFFCD)), jr_i8(($FFFFFFE0)), jr_i8(($FFFFFFC0))), 72, 32, jr_i8(($FFFFFFC0)), jr_i8(($FFFFFFC4)), jr_i8(($FFFFFFC0)), jr_i8(($FFFFFFC0)), jr_i8(($FFFFFF80)), 11, 51), 80, jr_i8(($FFFFFF86)), 50, jr_i8(($FFFFFFFC)), 6, 0, 63, 116, 3), 88, 1, 53, jr_i8(($FFFFFF94)), 39, jr_i8(($FFFFFFE6)), 0, 0, 0), 96, 0, 73, 69, 78, 68, jr_i8(($FFFFFFAE)), 66, 96), 104, jr_i8(($FFFFFF82))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ChoiceGroupImageFactory__uset_multiOn(this, jr_ai6(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_newArray(134), 0, jr_i8(($FFFFFF89)), 80, 78, 71, 13, 10, 26, 10), 8, 0, 0, 0, 13, 73, 72, 68, 82), 16, 0, 0, 0, 10, 0, 0, 0, 11), 24, 2, 3, 0, 0, 0, 59, 0, jr_i8(($FFFFFFF4))), 32, jr_i8(($FFFFFF8B)), 0, 0, 0, 12, 80, 76, 84), 40, 69, jr_i8(($FFFFFFFF)), jr_i8(($FFFFFFFF)), jr_i8(($FFFFFFFF)), jr_i8(($FFFFFFBB)), jr_i8(($FFFFFFBB)), jr_i8(($FFFFFFBB)), 106), 48, 106, 106, 2, 2, 2, 106, jr_i8(($FFFFFF99)), 14), 56, jr_i8(($FFFFFFD1)), 0, 0, 0, 53, 73, 68, 65), 64, 84, 120, jr_i8(($FFFFFFDA)), 99, 96, 96, 124, jr_i8(($FFFFFFC0))), 72, jr_i8(($FFFFFFF0)), jr_i8(($FFFFFFFF)), jr_i8(($FFFFFFB3)), 3, jr_i8(($FFFFFFD3)), 65, jr_i8(($FFFFFF91)), 15), 80, 76, 12, 108, 12, 76, 12, jr_i8(($FFFFFFFC)), 12), 88, 76, 12, 18, 12, 76, jr_i8(($FFFFFFBC)), 127, 24), 96, jr_i8(($FFFFFF98)), 126, 45, 96, 96, jr_i8(($FFFFFFF9)), jr_i8(($FFFFFFF5)), jr_i8(($FFFFFF93))), 104, jr_i8(($FFFFFF81)), jr_i8(($FFFFFFE9)), jr_i8(($FFFFFFBF)), 3, 3, jr_i8(($FFFFFFE3)), 127, jr_i8(($FFFFFF86))), 112, jr_i8(($FFFFFF8F)), 0, 5, 37, 12, jr_i8(($FFFFFFDE)), 1, jr_i8(($FFFFFF9D))), 120, jr_i8(($FFFFFFAD)), 100, 0, 0, 0, 0, 73, 69), 128, 78, 68, jr_i8(($FFFFFFAE)), 66, 96, jr_i8(($FFFFFF82))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ChoiceGroupImageFactory__uset_radioOff(this, jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_newArray(120), 0, jr_i8(($FFFFFF89)), 80, 78, 71, 13, 10, 26, 10), 8, 0, 0, 0, 13, 73, 72, 68, 82), 16, 0, 0, 0, 11, 0, 0, 0, 11), 24, 2, 3, 0, 0, 0, jr_i8(($FFFFFFD4)), jr_i8(($FFFFFFC2)), jr_i8(($FFFFFF9F))), 32, jr_i8(($FFFFFFB5)), 0, 0, 0, 9, 80, 76, 84), 40, 69, jr_i8(($FFFFFFFF)), jr_i8(($FFFFFFFF)), jr_i8(($FFFFFFFF)), jr_i8(($FFFFFFBB)), jr_i8(($FFFFFFBB)), jr_i8(($FFFFFFBB)), 106), 48, 106, 106, jr_i8(($FFFFFFD4)), 13, jr_i8(($FFFFFFFF)), jr_i8(($FFFFFFE8)), 0, 0), 56, 0, 42, 73, 68, 65, 84, 120, jr_i8(($FFFFFFDA))), 64, 99, 96, 90, jr_i8(($FFFFFFC5)), jr_i8(($FFFFFFC0)), 32, jr_i8(($FFFFFFC1)), 48), 72, jr_i8(($FFFFFF81)), 65, jr_i8(($FFFFFF81)), 65, jr_i8(($FFFFFF81)), 41, jr_i8(($FFFFFF81)), jr_i8(($FFFFFFE1))), 80, 5, 19, 3, 3, 3, 50, 102, 80), 88, 96, 80, 96, jr_i8(($FFFFFFFA)), jr_i8(($FFFFFFC1)), 80, jr_i8(($FFFFFFC0)), jr_i8(($FFFFFFC0))), 96, jr_i8(($FFFFFFB4)), jr_i8(($FFFFFF8A)), 1, 0, 113, 24, 5, 61), 104, 73, jr_i8(($FFFFFFBC)), jr_i8(($FFFFFF9C)), 98, 0, 0, 0, 0), 112, 73, 69, 78, 68, jr_i8(($FFFFFFAE)), 66, 96, jr_i8(($FFFFFF82))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ChoiceGroupImageFactory__uset_radioOn(this, jr_ai3(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_newArray(131), 0, jr_i8(($FFFFFF89)), 80, 78, 71, 13, 10, 26, 10), 8, 0, 0, 0, 13, 73, 72, 68, 82), 16, 0, 0, 0, 11, 0, 0, 0, 11), 24, 2, 3, 0, 0, 0, jr_i8(($FFFFFFD4)), jr_i8(($FFFFFFC2)), jr_i8(($FFFFFF9F))), 32, jr_i8(($FFFFFFB5)), 0, 0, 0, 12, 80, 76, 84), 40, 69, jr_i8(($FFFFFFFF)), jr_i8(($FFFFFFFF)), jr_i8(($FFFFFFFF)), jr_i8(($FFFFFFBB)), jr_i8(($FFFFFFBB)), jr_i8(($FFFFFFBB)), 106), 48, 106, 106, 2, 2, 2, 106, jr_i8(($FFFFFF99)), 14), 56, jr_i8(($FFFFFFD1)), 0, 0, 0, 50, 73, 68, 65), 64, 84, 120, jr_i8(($FFFFFFDA)), 5, jr_i8(($FFFFFFC1)), 65, 13, 0), 72, 32, 12, 4, jr_i8(($FFFFFFC1)), jr_i8(($FFFFFFED)), jr_i8(($FFFFFFF5)), jr_i8(($FFFFFF8B)), 1), 80, 18, 68, jr_i8(($FFFFFF9C)), 10, 52, 19, 94, 72), 88, 64, 17, 101, jr_i8(($FFFFFF86)), 44, jr_i8(($FFFFFFD4)), jr_i8(($FFFFFFE3)), 98), 96, jr_i8(($FFFFFFCC)), 89, 77, jr_i8(($FFFFFF9A)), 40, 2, 85, jr_i8(($FFFFFFA1))), 104, jr_i8(($FFFFFFB7)), jr_i8(($FFFFFFC1)), jr_i8(($FFFFFF98)), jr_i8(($FFFFFFC1)), 37, jr_i8(($FFFFFF8B)), 15, jr_i8(($FFFFFFD8))), 112, 119, 10, 41, 78, 26, jr_i8(($FFFFFFB1)), 59, 0), 120, 0, 0, 0, 73, 69, 78, 68, jr_i8(($FFFFFFAE))), 128, 66, 96, jr_i8(($FFFFFF82))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ChoiceGroupImageFactory__uset_midpUtil(this, MIDPUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ChoiceGroupImageFactory__uset_imgMultiOffO(this, jm_createImageFromByteArray_3__hAII(ChoiceGroupImageFactory__uget_midpUtil(this), ChoiceGroupImageFactory__uget_multiOff(this), 0, jr_alen(ChoiceGroupImageFactory__uget_multiOff(this))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ChoiceGroupImageFactory__uset_imgMultiOnO(this, jm_createImageFromByteArray_3__hAII(ChoiceGroupImageFactory__uget_midpUtil(this), ChoiceGroupImageFactory__uget_multiOn(this), 0, jr_alen(ChoiceGroupImageFactory__uget_multiOn(this))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ChoiceGroupImageFactory__uset_imgRadioOffO(this, jm_createImageFromByteArray_3__hAII(ChoiceGroupImageFactory__uget_midpUtil(this), ChoiceGroupImageFactory__uget_radioOff(this), 0, jr_alen(ChoiceGroupImageFactory__uget_radioOff(this))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ChoiceGroupImageFactory__uset_imgRadioOnO(this, jm_createImageFromByteArray_3__hAII(ChoiceGroupImageFactory__uget_midpUtil(this), ChoiceGroupImageFactory__uget_radioOn(this), 0, jr_alen(ChoiceGroupImageFactory__uget_radioOn(this))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ChoiceGroupImageFactory__uset_imgMultiOff(this, ChoiceGroupImageFactory__uget_imgMultiOffO(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ChoiceGroupImageFactory__uset_imgMultiOn(this, ChoiceGroupImageFactory__uget_imgMultiOnO(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ChoiceGroupImageFactory__uset_imgRadioOff(this, ChoiceGroupImageFactory__uget_imgRadioOffO(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ChoiceGroupImageFactory__uset_imgRadioOn(this, ChoiceGroupImageFactory__uget_imgRadioOnO(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ChoiceGroupImageFactory__uset_imageArray(this, jr_ai4(jr_newArray(4), 0, ChoiceGroupImageFactory__uget_imgMultiOff(this), ChoiceGroupImageFactory__uget_imgMultiOn(this), ChoiceGroupImageFactory__uget_imgRadioOff(this), ChoiceGroupImageFactory__uget_imgRadioOn(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ChoiceGroupImageFactory__init_0 1
+[ ChoiceGroupImageFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return ChoiceGroupImageFactory__initFields(this);
+    return 0;
+];
+! jfn ChoiceGroupImageFactory__new_0 0
+[ ChoiceGroupImageFactory__new_0 this;
+    ChoiceGroupImageFactory__clinit();
+    this = jnew(jcid_ChoiceGroupImageFactory, jsize_ChoiceGroupImageFactory);
+    ChoiceGroupImageFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ChoiceGroupImageFactory__s_getInstance_0 0
+[ ChoiceGroupImageFactory__s_getInstance_0;
+    ChoiceGroupImageFactory__clinit();
+    return ChoiceGroupImageFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn ChoiceGroupImageFactory__m_getImageArray_0 1
+[ ChoiceGroupImageFactory__m_getImageArray_0 this;
+    return ChoiceGroupImageFactory__uget_imageArray(this);
+    return 0;
+    return 0;
+];
+! jfn ChoiceGroupImageFactory__m_init_1__pA 2
+[ ChoiceGroupImageFactory__m_init_1__pA this p_imageArray l_imageArray;
+    l_imageArray = p_imageArray;
+    ChoiceGroupImageFactory__uset_imgMultiOff(this, jr_aget(l_imageArray, 0));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jr_aset(ChoiceGroupImageFactory__uget_imageArray(this), 0, ChoiceGroupImageFactory__uget_imgMultiOff(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ChoiceGroupImageFactory__uset_imgMultiOn(this, jr_aget(l_imageArray, 1));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jr_aset(ChoiceGroupImageFactory__uget_imageArray(this), 1, ChoiceGroupImageFactory__uget_imgMultiOn(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ChoiceGroupImageFactory__uset_imgRadioOff(this, jr_aget(l_imageArray, 2));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jr_aset(ChoiceGroupImageFactory__uget_imageArray(this), 2, ChoiceGroupImageFactory__uget_imgRadioOff(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ChoiceGroupImageFactory__uset_imgRadioOn(this, jr_aget(l_imageArray, 3));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jr_aset(ChoiceGroupImageFactory__uget_imageArray(this), 3, ChoiceGroupImageFactory__uget_imgRadioOn(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall ChoiceGroupImageFactory__clinit 0
+! jcall ChoiceGroupImageFactory__initFields 1
+! jcall ChoiceGroupImageFactory__init_0 1
+! jcall ChoiceGroupImageFactory__new_0 0
+! jcall ChoiceGroupImageFactory__sget_instance 0
+! jcall ChoiceGroupImageFactory__uget_imageArray 1
+! jcall ChoiceGroupImageFactory__uget_imgMultiOff 1
+! jcall ChoiceGroupImageFactory__uget_imgMultiOffO 1
+! jcall ChoiceGroupImageFactory__uget_imgMultiOn 1
+! jcall ChoiceGroupImageFactory__uget_imgMultiOnO 1
+! jcall ChoiceGroupImageFactory__uget_imgRadioOff 1
+! jcall ChoiceGroupImageFactory__uget_imgRadioOffO 1
+! jcall ChoiceGroupImageFactory__uget_imgRadioOn 1
+! jcall ChoiceGroupImageFactory__uget_imgRadioOnO 1
+! jcall ChoiceGroupImageFactory__uget_midpUtil 1
+! jcall ChoiceGroupImageFactory__uget_multiOff 1
+! jcall ChoiceGroupImageFactory__uget_multiOn 1
+! jcall ChoiceGroupImageFactory__uget_radioOff 1
+! jcall ChoiceGroupImageFactory__uget_radioOn 1
+! jcall ChoiceGroupImageFactory__uset_imageArray 2
+! jcall ChoiceGroupImageFactory__uset_imgMultiOff 2
+! jcall ChoiceGroupImageFactory__uset_imgMultiOffO 2
+! jcall ChoiceGroupImageFactory__uset_imgMultiOn 2
+! jcall ChoiceGroupImageFactory__uset_imgMultiOnO 2
+! jcall ChoiceGroupImageFactory__uset_imgRadioOff 2
+! jcall ChoiceGroupImageFactory__uset_imgRadioOffO 2
+! jcall ChoiceGroupImageFactory__uset_imgRadioOn 2
+! jcall ChoiceGroupImageFactory__uset_imgRadioOnO 2
+! jcall ChoiceGroupImageFactory__uset_midpUtil 2
+! jcall ChoiceGroupImageFactory__uset_multiOff 2
+! jcall ChoiceGroupImageFactory__uset_multiOn 2
+! jcall ChoiceGroupImageFactory__uset_radioOff 2
+! jcall ChoiceGroupImageFactory__uset_radioOn 2
+! jcall MIDPUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jm_createImageFromByteArray_3__hAII 4
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_ai1 3
+! jcall jr_ai3 5
+! jcall jr_ai4 6
+! jcall jr_ai6 8
+! jcall jr_ai8 10
+! jcall jr_alen 1
+! jcall jr_aset 3
+! jcall jr_i8 1
+! jcall jr_newArray 1
+

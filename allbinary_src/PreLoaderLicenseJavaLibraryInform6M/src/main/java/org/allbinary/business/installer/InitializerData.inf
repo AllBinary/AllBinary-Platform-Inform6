@@ -1,0 +1,376 @@
+! jpackage org.allbinary.business.installer
+! jclass InitializerData extends Object
+! jfield InitializerData DBUSER DBPASSWORD ADMINJDBCDRIVER ADMINSCHEMA ADMINSERVER ADMINPORT CUSTOMERJDBCDRIVER CUSTOMERNAME CUSTOMERUSERNAME CUSTOMERPASSWORD CUSTOMERSCHEMA CUSTOMERSERVER CUSTOMERPORT HISTORYJDBCDRIVER HISTORYNAME HISTORYUSERNAME HISTORYPASSWORD HISTORYSCHEMA HISTORYSERVER HISTORYPORT LOGJDBCDRIVER LOGNAME LOGUSERNAME LOGPASSWORD LOGSCHEMA LOGSERVER LOGPORT INVENTORYJDBCDRIVER INVENTORYNAME INVENTORYUSERNAME INVENTORYPASSWORD INVENTORYSCHEMA INVENTORYSERVER INVENTORYPORT STATICPAGESJDBCDRIVER STATICPAGESNAME STATICPAGESUSERNAME STATICPAGESPASSWORD STATICPAGESSCHEMA STATICPAGESSERVER STATICPAGESPORT
+Global InitializerData__sinit = 0;
+Global InitializerData__sv_instance = 0;
+! jfn InitializerData__sget_instance 0
+[ InitializerData__sget_instance;
+    InitializerData__clinit();
+    return InitializerData__sv_instance;
+    return 0;
+];
+! jfn InitializerData__sset_instance 1
+[ InitializerData__sset_instance v;
+    InitializerData__clinit();
+    InitializerData__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn InitializerData__clinit 0
+[ InitializerData__clinit;
+    if ((InitializerData__sinit ~= 0)) {
+        return 0;
+    }
+    InitializerData__sinit = 1;
+    Object__clinit();
+    InitializerData__sv_instance = InitializerData__new_0();
+    return 0;
+    return 0;
+];
+! jfn InitializerData__initFields 1
+[ InitializerData__initFields this;
+    InitializerData__uset_DBUSER(this, jr_str(jr_lit(jls_69993b52e5a2f86c)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InitializerData__uset_DBPASSWORD(this, jr_str(jr_lit(jls_ca9ad1b17433cb99)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InitializerData__uset_ADMINJDBCDRIVER(this, jr_str(jr_lit(jls_d947072724b0f3f5)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InitializerData__uset_ADMINSCHEMA(this, jr_str(jr_lit(jls_22c9f09c5819917a)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InitializerData__uset_ADMINSERVER(this, jr_str(jr_lit(jls_48894f24d47f6a20)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InitializerData__uset_ADMINPORT(this, jr_str(jr_lit(jls_df28c0785bcaa765)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InitializerData__uset_CUSTOMERJDBCDRIVER(this, jr_str(jr_lit(jls_06e0b65928ecd568)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InitializerData__uset_CUSTOMERNAME(this, jr_str(jr_lit(jls_6fb8383729085212)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InitializerData__uset_CUSTOMERUSERNAME(this, jr_str(jr_lit(jls_9d6f80b3db36c065)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InitializerData__uset_CUSTOMERPASSWORD(this, jr_str(jr_lit(jls_337772978466f8b3)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InitializerData__uset_CUSTOMERSCHEMA(this, jr_str(jr_lit(jls_a7a7c735ba762c8d)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InitializerData__uset_CUSTOMERSERVER(this, jr_str(jr_lit(jls_d4ba243dabe9b88e)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InitializerData__uset_CUSTOMERPORT(this, jr_str(jr_lit(jls_5ed4eeb6959580b5)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InitializerData__uset_HISTORYJDBCDRIVER(this, jr_str(jr_lit(jls_577dce28b2798208)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InitializerData__uset_HISTORYNAME(this, jr_str(jr_lit(jls_b688ca3573842f0e)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InitializerData__uset_HISTORYUSERNAME(this, jr_str(jr_lit(jls_2492fb0acbd35051)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InitializerData__uset_HISTORYPASSWORD(this, jr_str(jr_lit(jls_6fff903736c3dd2b)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InitializerData__uset_HISTORYSCHEMA(this, jr_str(jr_lit(jls_6fbd1c1209489f4c)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InitializerData__uset_HISTORYSERVER(this, jr_str(jr_lit(jls_4c66f56069bfbcf8)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InitializerData__uset_HISTORYPORT(this, jr_str(jr_lit(jls_5122b2855acce0a8)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InitializerData__uset_LOGJDBCDRIVER(this, jr_str(jr_lit(jls_519d582fcb67e353)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InitializerData__uset_LOGNAME(this, jr_str(jr_lit(jls_ce02ee4226da628e)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InitializerData__uset_LOGUSERNAME(this, jr_str(jr_lit(jls_d5ed0368d8d497d5)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InitializerData__uset_LOGPASSWORD(this, jr_str(jr_lit(jls_32cd2ae2d0f9b0f9)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InitializerData__uset_LOGSCHEMA(this, jr_str(jr_lit(jls_60ab8e888cc56edf)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InitializerData__uset_LOGSERVER(this, jr_str(jr_lit(jls_f864c43f09b2e6af)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InitializerData__uset_LOGPORT(this, jr_str(jr_lit(jls_e7d3f17f46ce6cbc)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InitializerData__uset_INVENTORYJDBCDRIVER(this, jr_str(jr_lit(jls_56e17f65647ef49c)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InitializerData__uset_INVENTORYNAME(this, jr_str(jr_lit(jls_04296390ff0464ee)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InitializerData__uset_INVENTORYUSERNAME(this, jr_str(jr_lit(jls_9b82d73b7706f91a)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InitializerData__uset_INVENTORYPASSWORD(this, jr_str(jr_lit(jls_640cd607feb787ac)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InitializerData__uset_INVENTORYSCHEMA(this, jr_str(jr_lit(jls_f5e7ab70a4ca09bf)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InitializerData__uset_INVENTORYSERVER(this, jr_str(jr_lit(jls_915119eb28f3e952)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InitializerData__uset_INVENTORYPORT(this, jr_str(jr_lit(jls_bc36242d42b454fa)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InitializerData__uset_STATICPAGESJDBCDRIVER(this, jr_str(jr_lit(jls_d3cb2d0d91a6dc71)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InitializerData__uset_STATICPAGESNAME(this, jr_str(jr_lit(jls_ad8515cf9b297811)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InitializerData__uset_STATICPAGESUSERNAME(this, jr_str(jr_lit(jls_aaf1eac0bc31e439)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InitializerData__uset_STATICPAGESPASSWORD(this, jr_str(jr_lit(jls_c143d413f0e53666)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InitializerData__uset_STATICPAGESSCHEMA(this, jr_str(jr_lit(jls_6d7aa8f578b64849)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InitializerData__uset_STATICPAGESSERVER(this, jr_str(jr_lit(jls_51375b030ffb78f5)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InitializerData__uset_STATICPAGESPORT(this, jr_str(jr_lit(jls_c5f4d731783cc33d)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn InitializerData__init_0 1
+[ InitializerData__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return InitializerData__initFields(this);
+    return 0;
+];
+! jfn InitializerData__new_0 0
+[ InitializerData__new_0 this;
+    InitializerData__clinit();
+    this = jnew(jcid_InitializerData, jsize_InitializerData);
+    InitializerData__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn InitializerData__s_getInstance_0 0
+[ InitializerData__s_getInstance_0;
+    InitializerData__clinit();
+    return InitializerData__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn InitializerData__m_getJdbcDriverSolutionInfo_0 1
+[ InitializerData__m_getJdbcDriverSolutionInfo_0 this l_stringBuffer;
+    l_stringBuffer = StringMaker__new_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_971a1e30e1750ea4)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_7614ebb5d37e92a3)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_e87dfa40898a005b)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_c026cc325251142f)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_475ec889cbb98147)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_459125f85c58c1ec)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_7465a01b49f8863d)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_92b39b3d14841c7b)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_95fb73f2738457a9)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0;
+    return 0;
+];
+! jstr jls_04296390ff0464ee 73 78 86 69 78 84 79 82 89 78 65 77 69
+! jstr jls_06e0b65928ecd568 67 85 83 84 79 77 69 82 95 74 68 66 67 68 82 73 86 69 82
+! jstr jls_22c9f09c5819917a 65 68 77 73 78 83 67 72 69 77 65
+! jstr jls_2492fb0acbd35051 72 73 83 84 79 82 89 85 83 69 82 78 65 77 69
+! jstr jls_32cd2ae2d0f9b0f9 76 79 71 80 65 83 83 87 79 82 68
+! jstr jls_337772978466f8b3 67 85 83 84 79 77 69 82 80 65 83 83 87 79 82 68
+! jstr jls_459125f85c58c1ec 50 46 32 84 104 101 32 74 68 66 67 32 100 114 105 118 101 114 32 121 111 117 32 115 112 101 99 105 102 105 101 100 32 100 111 101 115 32 110 111 116 32 101 120 105 116 46 60 98 114 47 62
+! jstr jls_475ec889cbb98147 83 111 108 117 116 105 111 110 32 51 58 32 65 100 100 32 116 104 101 32 74 68 66 67 32 100 114 105 118 101 114 32 116 111 32 116 104 101 32 87 69 66 45 73 78 70 47 108 105 98 32 100 105 114 101 99 116 111 114 121 32 119 104 101 114 101 32 121 111 117 32 105 110 115 116 97 108 108 101 100 32 116 104 105 115 32 119 101 98 97 112 112 46 60 98 114 47 62
+! jstr jls_48894f24d47f6a20 65 68 77 73 78 83 69 82 86 69 82
+! jstr jls_4c66f56069bfbcf8 72 73 83 84 79 82 89 83 69 82 86 69 82
+! jstr jls_5122b2855acce0a8 72 73 83 84 79 82 89 80 79 82 84
+! jstr jls_51375b030ffb78f5 83 84 65 84 73 67 80 65 71 69 83 83 69 82 86 69 82
+! jstr jls_519d582fcb67e353 76 79 71 95 74 68 66 67 68 82 73 86 69 82
+! jstr jls_56e17f65647ef49c 73 78 86 69 78 84 79 82 89 95 74 68 66 67 68 82 73 86 69 82
+! jstr jls_577dce28b2798208 72 73 83 84 79 82 89 95 74 68 66 67 68 82 73 86 69 82
+! jstr jls_5ed4eeb6959580b5 67 85 83 84 79 77 69 82 80 79 82 84
+! jstr jls_60ab8e888cc56edf 76 79 71 83 67 72 69 77 65
+! jstr jls_640cd607feb787ac 73 78 86 69 78 84 79 82 89 80 65 83 83 87 79 82 68
+! jstr jls_69993b52e5a2f86c 68 66 85 83 69 82
+! jstr jls_6d7aa8f578b64849 83 84 65 84 73 67 80 65 71 69 83 83 67 72 69 77 65
+! jstr jls_6fb8383729085212 67 85 83 84 79 77 69 82 78 65 77 69
+! jstr jls_6fbd1c1209489f4c 72 73 83 84 79 82 89 83 67 72 69 77 65
+! jstr jls_6fff903736c3dd2b 72 73 83 84 79 82 89 80 65 83 83 87 79 82 68
+! jstr jls_7465a01b49f8863d 83 111 108 117 116 105 111 110 58 32 71 101 116 32 97 32 74 68 66 67 32 100 114 105 118 101 114 46 32 60 98 114 47 62
+! jstr jls_7614ebb5d37e92a3 49 46 32 65 32 74 68 66 67 32 100 114 105 118 101 114 32 121 111 117 32 115 112 101 99 105 102 105 101 100 32 105 115 32 110 111 116 32 105 110 32 121 111 117 114 32 99 108 97 115 115 112 97 116 104 46 60 98 114 47 62
+! jstr jls_915119eb28f3e952 73 78 86 69 78 84 79 82 89 83 69 82 86 69 82
+! jstr jls_92b39b3d14841c7b 51 46 32 84 104 101 32 74 68 66 67 32 100 114 105 118 101 114 32 121 111 117 32 115 112 101 99 105 102 105 101 100 32 105 115 32 110 111 116 32 118 97 108 105 100 46 60 98 114 47 62
+! jstr jls_95fb73f2738457a9 83 111 108 117 116 105 111 110 58 32 85 115 101 32 97 32 118 97 108 105 100 32 74 68 66 67 32 100 114 105 118 101 114 46 60 112 47 62
+! jstr jls_971a1e30e1750ea4 84 104 101 32 102 111 108 108 111 119 105 110 103 32 100 101 115 99 114 105 98 101 115 32 116 104 101 32 112 111 115 115 105 98 108 101 32 112 114 111 98 108 101 109 115 32 97 110 100 32 115 111 108 117 116 105 111 110 115 32 114 101 103 97 114 100 105 110 103 32 116 104 101 32 74 100 98 99 32 68 114 105 118 101 114 32 101 114 114 111 114 40 115 41 58 60 112 47 62
+! jstr jls_9b82d73b7706f91a 73 78 86 69 78 84 79 82 89 85 83 69 82 78 65 77 69
+! jstr jls_9d6f80b3db36c065 67 85 83 84 79 77 69 82 85 83 69 82 78 65 77 69
+! jstr jls_a7a7c735ba762c8d 67 85 83 84 79 77 69 82 83 67 72 69 77 65
+! jstr jls_aaf1eac0bc31e439 83 84 65 84 73 67 80 65 71 69 83 85 83 69 82 78 65 77 69
+! jstr jls_ad8515cf9b297811 83 84 65 84 73 67 80 65 71 69 83 78 65 77 69
+! jstr jls_b688ca3573842f0e 72 73 83 84 79 82 89 78 65 77 69
+! jstr jls_bc36242d42b454fa 73 78 86 69 78 84 79 82 89 80 79 82 84
+! jstr jls_c026cc325251142f 83 111 108 117 116 105 111 110 32 50 58 32 65 100 100 32 116 104 101 32 100 105 114 101 99 116 111 114 121 32 116 104 97 116 32 99 111 110 116 97 105 110 115 32 116 104 101 32 74 68 66 67 32 100 114 105 118 101 114 32 116 111 32 116 104 101 32 99 108 97 115 115 112 97 116 104 46 60 98 114 47 62
+! jstr jls_c143d413f0e53666 83 84 65 84 73 67 80 65 71 69 83 80 65 83 83 87 79 82 68
+! jstr jls_c5f4d731783cc33d 83 84 65 84 73 67 80 65 71 69 83 80 79 82 84
+! jstr jls_ca9ad1b17433cb99 68 66 80 65 83 83 87 79 82 68
+! jstr jls_ce02ee4226da628e 76 79 71 78 65 77 69
+! jstr jls_d3cb2d0d91a6dc71 83 84 65 84 73 67 80 65 71 69 83 95 74 68 66 67 68 82 73 86 69 82
+! jstr jls_d4ba243dabe9b88e 67 85 83 84 79 77 69 82 83 69 82 86 69 82
+! jstr jls_d5ed0368d8d497d5 76 79 71 85 83 69 82 78 65 77 69
+! jstr jls_d947072724b0f3f5 65 68 77 73 78 95 74 68 66 67 68 82 73 86 69 82
+! jstr jls_df28c0785bcaa765 65 68 77 73 78 80 79 82 84
+! jstr jls_e7d3f17f46ce6cbc 76 79 71 80 79 82 84
+! jstr jls_e87dfa40898a005b 83 111 108 117 116 105 111 110 32 49 58 32 77 111 118 101 32 116 104 101 32 74 68 66 67 32 100 114 105 118 101 114 32 105 110 116 111 32 97 110 121 32 100 105 114 101 99 116 111 114 121 32 115 112 101 99 105 102 105 101 100 32 105 110 32 116 104 101 32 101 120 105 115 116 105 110 103 32 99 108 97 115 115 112 97 116 104 46 32 60 98 114 47 62
+! jstr jls_f5e7ab70a4ca09bf 73 78 86 69 78 84 79 82 89 83 67 72 69 77 65
+! jstr jls_f864c43f09b2e6af 76 79 71 83 69 82 86 69 82
+! jcall InitializerData__clinit 0
+! jcall InitializerData__initFields 1
+! jcall InitializerData__init_0 1
+! jcall InitializerData__new_0 0
+! jcall InitializerData__sget_instance 0
+! jcall InitializerData__uset_ADMINJDBCDRIVER 2
+! jcall InitializerData__uset_ADMINPORT 2
+! jcall InitializerData__uset_ADMINSCHEMA 2
+! jcall InitializerData__uset_ADMINSERVER 2
+! jcall InitializerData__uset_CUSTOMERJDBCDRIVER 2
+! jcall InitializerData__uset_CUSTOMERNAME 2
+! jcall InitializerData__uset_CUSTOMERPASSWORD 2
+! jcall InitializerData__uset_CUSTOMERPORT 2
+! jcall InitializerData__uset_CUSTOMERSCHEMA 2
+! jcall InitializerData__uset_CUSTOMERSERVER 2
+! jcall InitializerData__uset_CUSTOMERUSERNAME 2
+! jcall InitializerData__uset_DBPASSWORD 2
+! jcall InitializerData__uset_DBUSER 2
+! jcall InitializerData__uset_HISTORYJDBCDRIVER 2
+! jcall InitializerData__uset_HISTORYNAME 2
+! jcall InitializerData__uset_HISTORYPASSWORD 2
+! jcall InitializerData__uset_HISTORYPORT 2
+! jcall InitializerData__uset_HISTORYSCHEMA 2
+! jcall InitializerData__uset_HISTORYSERVER 2
+! jcall InitializerData__uset_HISTORYUSERNAME 2
+! jcall InitializerData__uset_INVENTORYJDBCDRIVER 2
+! jcall InitializerData__uset_INVENTORYNAME 2
+! jcall InitializerData__uset_INVENTORYPASSWORD 2
+! jcall InitializerData__uset_INVENTORYPORT 2
+! jcall InitializerData__uset_INVENTORYSCHEMA 2
+! jcall InitializerData__uset_INVENTORYSERVER 2
+! jcall InitializerData__uset_INVENTORYUSERNAME 2
+! jcall InitializerData__uset_LOGJDBCDRIVER 2
+! jcall InitializerData__uset_LOGNAME 2
+! jcall InitializerData__uset_LOGPASSWORD 2
+! jcall InitializerData__uset_LOGPORT 2
+! jcall InitializerData__uset_LOGSCHEMA 2
+! jcall InitializerData__uset_LOGSERVER 2
+! jcall InitializerData__uset_LOGUSERNAME 2
+! jcall InitializerData__uset_STATICPAGESJDBCDRIVER 2
+! jcall InitializerData__uset_STATICPAGESNAME 2
+! jcall InitializerData__uset_STATICPAGESPASSWORD 2
+! jcall InitializerData__uset_STATICPAGESPORT 2
+! jcall InitializerData__uset_STATICPAGESSCHEMA 2
+! jcall InitializerData__uset_STATICPAGESSERVER 2
+! jcall InitializerData__uset_STATICPAGESUSERNAME 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StringMaker__new_0 0
+! jcall jm_append_1__hS 2
+! jcall jm_toString_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

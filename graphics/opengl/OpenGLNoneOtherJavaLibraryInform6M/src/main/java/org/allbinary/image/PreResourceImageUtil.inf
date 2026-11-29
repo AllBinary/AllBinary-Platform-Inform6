@@ -1,0 +1,90 @@
+! jpackage org.allbinary.image
+! jclass PreResourceImageUtil extends Object
+Global PreResourceImageUtil__sinit = 0;
+Global PreResourceImageUtil__sv_instance = 0;
+! jfn PreResourceImageUtil__sget_instance 0
+[ PreResourceImageUtil__sget_instance;
+    PreResourceImageUtil__clinit();
+    return PreResourceImageUtil__sv_instance;
+    return 0;
+];
+! jfn PreResourceImageUtil__sset_instance 1
+[ PreResourceImageUtil__sset_instance v;
+    PreResourceImageUtil__clinit();
+    PreResourceImageUtil__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn PreResourceImageUtil__clinit 0
+[ PreResourceImageUtil__clinit;
+    if ((PreResourceImageUtil__sinit ~= 0)) {
+        return 0;
+    }
+    PreResourceImageUtil__sinit = 1;
+    Object__clinit();
+    PreResourceImageUtil__sv_instance = PreResourceImageUtil__new_0();
+    return 0;
+    return 0;
+];
+! jfn PreResourceImageUtil__initFields 1
+[ PreResourceImageUtil__initFields this;
+    return 0;
+    return 0;
+];
+! jfn PreResourceImageUtil__init_0 1
+[ PreResourceImageUtil__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return PreResourceImageUtil__initFields(this);
+    return 0;
+];
+! jfn PreResourceImageUtil__new_0 0
+[ PreResourceImageUtil__new_0 this;
+    PreResourceImageUtil__clinit();
+    this = jnew(jcid_PreResourceImageUtil, jsize_PreResourceImageUtil);
+    PreResourceImageUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn PreResourceImageUtil__s_getInstance_0 0
+[ PreResourceImageUtil__s_getInstance_0;
+    PreResourceImageUtil__clinit();
+    return PreResourceImageUtil__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn PreResourceImageUtil__m_encapsulate_1__pO 2
+[ PreResourceImageUtil__m_encapsulate_1__pO this p_image l_image;
+    l_image = p_image;
+    return l_image;
+    return 0;
+    return 0;
+];
+! jfn PreResourceImageUtil__m_updateGL_2__pOO 3
+[ PreResourceImageUtil__m_updateGL_2__pOO this p_gl p_image l_gl l_image;
+    l_gl = p_gl;
+    l_image = p_image;
+    return 0;
+    return 0;
+];
+! jfn PreResourceImageUtil__m_update_2__pOO 3
+[ PreResourceImageUtil__m_update_2__pOO this p_graphics p_image l_graphics l_image;
+    l_graphics = p_graphics;
+    l_image = p_image;
+    return 0;
+    return 0;
+];
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall PreResourceImageUtil__clinit 0
+! jcall PreResourceImageUtil__initFields 1
+! jcall PreResourceImageUtil__init_0 1
+! jcall PreResourceImageUtil__new_0 0
+! jcall PreResourceImageUtil__sget_instance 0
+! jcall jnew 2
+

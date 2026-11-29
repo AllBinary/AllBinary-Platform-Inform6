@@ -1,0 +1,107 @@
+! jpackage org.allbinary.media.audio
+! jclass MediaPlayerUtil extends Object
+! jfield MediaPlayerUtil logUtil
+Global MediaPlayerUtil__sinit = 0;
+Global MediaPlayerUtil__sv_instance = 0;
+! jfn MediaPlayerUtil__sget_instance 0
+[ MediaPlayerUtil__sget_instance;
+    MediaPlayerUtil__clinit();
+    return MediaPlayerUtil__sv_instance;
+    return 0;
+];
+! jfn MediaPlayerUtil__sset_instance 1
+[ MediaPlayerUtil__sset_instance v;
+    MediaPlayerUtil__clinit();
+    MediaPlayerUtil__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn MediaPlayerUtil__clinit 0
+[ MediaPlayerUtil__clinit;
+    if ((MediaPlayerUtil__sinit ~= 0)) {
+        return 0;
+    }
+    MediaPlayerUtil__sinit = 1;
+    Object__clinit();
+    MediaPlayerUtil__sv_instance = MediaPlayerUtil__new_0();
+    return 0;
+    return 0;
+];
+! jfn MediaPlayerUtil__initFields 1
+[ MediaPlayerUtil__initFields this;
+    MediaPlayerUtil__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn MediaPlayerUtil__init_0 1
+[ MediaPlayerUtil__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return MediaPlayerUtil__initFields(this);
+    return 0;
+];
+! jfn MediaPlayerUtil__new_0 0
+[ MediaPlayerUtil__new_0 this;
+    MediaPlayerUtil__clinit();
+    this = jnew(jcid_MediaPlayerUtil, jsize_MediaPlayerUtil);
+    MediaPlayerUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn MediaPlayerUtil__s_getInstance_0 0
+[ MediaPlayerUtil__s_getInstance_0;
+    MediaPlayerUtil__clinit();
+    return MediaPlayerUtil__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn MediaPlayerUtil__m_waitForMediaPlayer_1__pO 2
+[ MediaPlayerUtil__m_waitForMediaPlayer_1__pO this p_mediaPlayer l_mediaPlayer l_MESSAGE l_METHOD_NAME l_index;
+    l_mediaPlayer = p_mediaPlayer;
+    l_MESSAGE = jr_str(jr_lit(jls_d6a1342188e4f19b));
+    l_METHOD_NAME = jr_str(jr_lit(jls_49256b9819abacbb));
+    l_index = 0;
+    while ((jm_isPlaying_0(l_mediaPlayer) && (l_index < 50))) {
+        jm_putF_3__hSOS(MediaPlayerUtil__uget_logUtil(this), l_MESSAGE, this, l_METHOD_NAME);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        Thread__s_sleep_1__hI(100);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_index = (l_index + 1);
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_49256b9819abacbb 119 97 105 116
+! jstr jls_d6a1342188e4f19b 78 111 116 32 83 116 111 112 112 101 100 32 87 97 105 116 105 110 103
+! jcall LogUtil__s_getInstance_0 0
+! jcall MediaPlayerUtil__clinit 0
+! jcall MediaPlayerUtil__initFields 1
+! jcall MediaPlayerUtil__init_0 1
+! jcall MediaPlayerUtil__new_0 0
+! jcall MediaPlayerUtil__sget_instance 0
+! jcall MediaPlayerUtil__uget_logUtil 1
+! jcall MediaPlayerUtil__uset_logUtil 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall Thread__s_sleep_1__hI 1
+! jcall jm_isPlaying_0 1
+! jcall jm_putF_3__hSOS 4
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

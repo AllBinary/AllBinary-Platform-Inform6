@@ -1,0 +1,73 @@
+! jpackage org.allbinary.media.audio
+! jclass WorkSound extends CompositeSound
+Global WorkSound__sinit = 0;
+Global WorkSound__sv_soundInterface = 0;
+! jfn WorkSound__sget_soundInterface 0
+[ WorkSound__sget_soundInterface;
+    WorkSound__clinit();
+    return WorkSound__sv_soundInterface;
+    return 0;
+];
+! jfn WorkSound__sset_soundInterface 1
+[ WorkSound__sset_soundInterface v;
+    WorkSound__clinit();
+    WorkSound__sv_soundInterface = v;
+    return v;
+    return 0;
+];
+! jfn WorkSound__clinit 0
+[ WorkSound__clinit;
+    if ((WorkSound__sinit ~= 0)) {
+        return 0;
+    }
+    WorkSound__sinit = 1;
+    CompositeSound__clinit();
+    WorkSound__sv_soundInterface = WorkSound__new_0();
+    return 0;
+    return 0;
+];
+! jfn WorkSound__initFields 1
+[ WorkSound__initFields this;
+    return 0;
+    return 0;
+];
+! jfn WorkSound__init_0 1
+[ WorkSound__init_0 this;
+    CompositeSound__init_1(this, jr_str(jr_lit(jls_75b7742662c6c154)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    WorkSound__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn WorkSound__new_0 0
+[ WorkSound__new_0 this;
+    WorkSound__clinit();
+    this = jnew(jcid_WorkSound, jsize_WorkSound);
+    WorkSound__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn WorkSound__s_getInstance_0 0
+[ WorkSound__s_getInstance_0;
+    WorkSound__clinit();
+    return WorkSound__sget_soundInterface();
+    return 0;
+    return 0;
+];
+! jstr jls_75b7742662c6c154 114 101 115 111 117 114 99 101 58 47 119 97 118 47 119 111 114 107 46 119 97 118
+! jcall CompositeSound__clinit 0
+! jcall CompositeSound__init_1 2
+! jcall WorkSound__clinit 0
+! jcall WorkSound__initFields 1
+! jcall WorkSound__init_0 1
+! jcall WorkSound__new_0 0
+! jcall WorkSound__sget_soundInterface 0
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

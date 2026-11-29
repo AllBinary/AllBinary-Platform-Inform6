@@ -1,0 +1,76 @@
+! jpackage org.allbinary.game
+! jclass NullIntermissionEnableListener extends Object implements IntermissionEnableListenerInterface
+Global NullIntermissionEnableListener__sinit = 0;
+Global NullIntermissionEnableListener__sv_SINGLETON = 0;
+! jfn NullIntermissionEnableListener__sget_SINGLETON 0
+[ NullIntermissionEnableListener__sget_SINGLETON;
+    NullIntermissionEnableListener__clinit();
+    return NullIntermissionEnableListener__sv_SINGLETON;
+    return 0;
+];
+! jfn NullIntermissionEnableListener__sset_SINGLETON 1
+[ NullIntermissionEnableListener__sset_SINGLETON v;
+    NullIntermissionEnableListener__clinit();
+    NullIntermissionEnableListener__sv_SINGLETON = v;
+    return v;
+    return 0;
+];
+! jfn NullIntermissionEnableListener__clinit 0
+[ NullIntermissionEnableListener__clinit;
+    if ((NullIntermissionEnableListener__sinit ~= 0)) {
+        return 0;
+    }
+    NullIntermissionEnableListener__sinit = 1;
+    Object__clinit();
+    NullIntermissionEnableListener__sv_SINGLETON = NullIntermissionEnableListener__new_0();
+    return 0;
+    return 0;
+];
+! jfn NullIntermissionEnableListener__initFields 1
+[ NullIntermissionEnableListener__initFields this;
+    return 0;
+    return 0;
+];
+! jfn NullIntermissionEnableListener__s_getInstance_0 0
+[ NullIntermissionEnableListener__s_getInstance_0;
+    NullIntermissionEnableListener__clinit();
+    return NullIntermissionEnableListener__sget_SINGLETON();
+    return 0;
+    return 0;
+];
+! jfn NullIntermissionEnableListener__init_0 1
+[ NullIntermissionEnableListener__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    NullIntermissionEnableListener__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn NullIntermissionEnableListener__new_0 0
+[ NullIntermissionEnableListener__new_0 this;
+    NullIntermissionEnableListener__clinit();
+    this = jnew(jcid_NullIntermissionEnableListener, jsize_NullIntermissionEnableListener);
+    NullIntermissionEnableListener__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn NullIntermissionEnableListener__m_notifyIntermission_1__pZ 2
+[ NullIntermissionEnableListener__m_notifyIntermission_1__pZ this p_enable l_enable;
+    l_enable = p_enable;
+    return 0;
+    return 0;
+];
+! jcall NullIntermissionEnableListener__clinit 0
+! jcall NullIntermissionEnableListener__initFields 1
+! jcall NullIntermissionEnableListener__init_0 1
+! jcall NullIntermissionEnableListener__new_0 0
+! jcall NullIntermissionEnableListener__sget_SINGLETON 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

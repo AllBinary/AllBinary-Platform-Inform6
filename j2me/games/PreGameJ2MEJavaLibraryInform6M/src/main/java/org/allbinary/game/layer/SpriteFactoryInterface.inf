@@ -1,0 +1,14 @@
+! jpackage org.allbinary.game.layer
+! jinterface SpriteFactoryInterface
+! jabstract SpriteFactoryInterface createSprite_3
+Global SpriteFactoryInterface__sinit = 0;
+! jfn SpriteFactoryInterface__clinit 0
+[ SpriteFactoryInterface__clinit;
+    if ((SpriteFactoryInterface__sinit ~= 0)) {
+        return 0;
+    }
+    SpriteFactoryInterface__sinit = 1;
+    return 0;
+    return 0;
+];
+

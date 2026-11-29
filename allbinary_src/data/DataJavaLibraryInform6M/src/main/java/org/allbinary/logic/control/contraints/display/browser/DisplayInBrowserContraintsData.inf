@@ -1,0 +1,128 @@
+! jpackage org.allbinary.logic.control.contraints.display.browser
+! jclass DisplayInBrowserContraintsData extends Object
+Global DisplayInBrowserContraintsData__sinit = 0;
+Global DisplayInBrowserContraintsData__sv_NAME = 0;
+! jfn DisplayInBrowserContraintsData__sget_NAME 0
+[ DisplayInBrowserContraintsData__sget_NAME;
+    DisplayInBrowserContraintsData__clinit();
+    return DisplayInBrowserContraintsData__sv_NAME;
+    return 0;
+];
+! jfn DisplayInBrowserContraintsData__sset_NAME 1
+[ DisplayInBrowserContraintsData__sset_NAME v;
+    DisplayInBrowserContraintsData__clinit();
+    DisplayInBrowserContraintsData__sv_NAME = v;
+    return v;
+    return 0;
+];
+Global DisplayInBrowserContraintsData__sv_FRAMEABLE = 0;
+! jfn DisplayInBrowserContraintsData__sget_FRAMEABLE 0
+[ DisplayInBrowserContraintsData__sget_FRAMEABLE;
+    DisplayInBrowserContraintsData__clinit();
+    return DisplayInBrowserContraintsData__sv_FRAMEABLE;
+    return 0;
+];
+! jfn DisplayInBrowserContraintsData__sset_FRAMEABLE 1
+[ DisplayInBrowserContraintsData__sset_FRAMEABLE v;
+    DisplayInBrowserContraintsData__clinit();
+    DisplayInBrowserContraintsData__sv_FRAMEABLE = v;
+    return v;
+    return 0;
+];
+Global DisplayInBrowserContraintsData__sv_MOUNTABLE = 0;
+! jfn DisplayInBrowserContraintsData__sget_MOUNTABLE 0
+[ DisplayInBrowserContraintsData__sget_MOUNTABLE;
+    DisplayInBrowserContraintsData__clinit();
+    return DisplayInBrowserContraintsData__sv_MOUNTABLE;
+    return 0;
+];
+! jfn DisplayInBrowserContraintsData__sset_MOUNTABLE 1
+[ DisplayInBrowserContraintsData__sset_MOUNTABLE v;
+    DisplayInBrowserContraintsData__clinit();
+    DisplayInBrowserContraintsData__sv_MOUNTABLE = v;
+    return v;
+    return 0;
+];
+Global DisplayInBrowserContraintsData__sv_QUICKFRAMEABLE = 0;
+! jfn DisplayInBrowserContraintsData__sget_QUICKFRAMEABLE 0
+[ DisplayInBrowserContraintsData__sget_QUICKFRAMEABLE;
+    DisplayInBrowserContraintsData__clinit();
+    return DisplayInBrowserContraintsData__sv_QUICKFRAMEABLE;
+    return 0;
+];
+! jfn DisplayInBrowserContraintsData__sset_QUICKFRAMEABLE 1
+[ DisplayInBrowserContraintsData__sset_QUICKFRAMEABLE v;
+    DisplayInBrowserContraintsData__clinit();
+    DisplayInBrowserContraintsData__sv_QUICKFRAMEABLE = v;
+    return v;
+    return 0;
+];
+Global DisplayInBrowserContraintsData__sv_MOUNTABLELINK = 0;
+! jfn DisplayInBrowserContraintsData__sget_MOUNTABLELINK 0
+[ DisplayInBrowserContraintsData__sget_MOUNTABLELINK;
+    DisplayInBrowserContraintsData__clinit();
+    return DisplayInBrowserContraintsData__sv_MOUNTABLELINK;
+    return 0;
+];
+! jfn DisplayInBrowserContraintsData__sset_MOUNTABLELINK 1
+[ DisplayInBrowserContraintsData__sset_MOUNTABLELINK v;
+    DisplayInBrowserContraintsData__clinit();
+    DisplayInBrowserContraintsData__sv_MOUNTABLELINK = v;
+    return v;
+    return 0;
+];
+! jfn DisplayInBrowserContraintsData__clinit 0
+[ DisplayInBrowserContraintsData__clinit;
+    if ((DisplayInBrowserContraintsData__sinit ~= 0)) {
+        return 0;
+    }
+    DisplayInBrowserContraintsData__sinit = 1;
+    Object__clinit();
+    DisplayInBrowserContraintsData__sv_NAME = jr_str(jr_lit(jls_de4522b37035b9e7));
+    DisplayInBrowserContraintsData__sv_FRAMEABLE = jr_str(jr_lit(jls_e3d56899e5539492));
+    DisplayInBrowserContraintsData__sv_MOUNTABLE = jr_str(jr_lit(jls_b02a97ba9a07ed57));
+    DisplayInBrowserContraintsData__sv_QUICKFRAMEABLE = jr_str(jr_lit(jls_6c137a8d459a8e15));
+    DisplayInBrowserContraintsData__sv_MOUNTABLELINK = jr_str(jr_lit(jls_135d9ce3e8b4cbe0));
+    return 0;
+    return 0;
+];
+! jfn DisplayInBrowserContraintsData__initFields 1
+[ DisplayInBrowserContraintsData__initFields this;
+    return 0;
+    return 0;
+];
+! jfn DisplayInBrowserContraintsData__init_0 1
+[ DisplayInBrowserContraintsData__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    DisplayInBrowserContraintsData__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn DisplayInBrowserContraintsData__new_0 0
+[ DisplayInBrowserContraintsData__new_0 this;
+    DisplayInBrowserContraintsData__clinit();
+    this = jnew(jcid_DisplayInBrowserContraintsData, jsize_DisplayInBrowserContraintsData);
+    DisplayInBrowserContraintsData__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jstr jls_135d9ce3e8b4cbe0 68 73 83 80 76 65 89 66 82 79 87 83 69 82 67 79 78 83 84 82 65 73 78 84 83 95 77 79 85 78 84 65 66 76 69 76 73 78 75
+! jstr jls_6c137a8d459a8e15 68 73 83 80 76 65 89 66 82 79 87 83 69 82 67 79 78 83 84 82 65 73 78 84 83 95 81 85 73 67 75 70 82 65 77 69 65 66 76 69
+! jstr jls_b02a97ba9a07ed57 68 73 83 80 76 65 89 66 82 79 87 83 69 82 67 79 78 83 84 82 65 73 78 84 83 95 77 79 85 78 84 65 66 76 69
+! jstr jls_de4522b37035b9e7 68 73 83 80 76 65 89 66 82 79 87 83 69 82 67 79 78 83 84 82 65 73 78 84 83 95 78 65 77 69
+! jstr jls_e3d56899e5539492 68 73 83 80 76 65 89 66 82 79 87 83 69 82 67 79 78 83 84 82 65 73 78 84 83 95 70 82 65 77 69 65 66 76 69
+! jcall DisplayInBrowserContraintsData__clinit 0
+! jcall DisplayInBrowserContraintsData__initFields 1
+! jcall DisplayInBrowserContraintsData__init_0 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

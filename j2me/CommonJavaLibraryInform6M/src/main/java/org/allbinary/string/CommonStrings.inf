@@ -1,0 +1,389 @@
+! jpackage org.allbinary.string
+! jclass CommonStrings extends Object
+! jfield CommonStrings EMPTY CREATE_IMAGE PLEASE_WAIT PLEASE_WAIT_FOR_SERVER PERIODS LOADING CONSTRUCTOR START END EXCEPTION EXCEPTION_LABEL CLEANUP INIT CLOSE UP DOWN LEFT RIGHT DIRECTION_NAME CREATE REMOVE UPDATE DELETE delete LOAD SAVE ADD DROP INSERT VISIT START_METHOD_NAME END_METHOD_NAME GET PROCESS GET_INSTANCE GET_LIST RUN START_RUNNABLE RUNNING END_RUNNABLE DISABLE ENABLE SUCCESS FAILURE NOT_IMPLEMENTED UNKNOWN ON_EVENT IS_VALID TOSTRING ADD_LISTENER REMOVE_LISTENER SIZE
+Global CommonStrings__sinit = 0;
+Global CommonStrings__sv_instance = 0;
+! jfn CommonStrings__sget_instance 0
+[ CommonStrings__sget_instance;
+    CommonStrings__clinit();
+    return CommonStrings__sv_instance;
+    return 0;
+];
+! jfn CommonStrings__sset_instance 1
+[ CommonStrings__sset_instance v;
+    CommonStrings__clinit();
+    CommonStrings__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn CommonStrings__clinit 0
+[ CommonStrings__clinit;
+    if ((CommonStrings__sinit ~= 0)) {
+        return 0;
+    }
+    CommonStrings__sinit = 1;
+    Object__clinit();
+    CommonStrings__sv_instance = CommonStrings__new_0();
+    return 0;
+    return 0;
+];
+! jfn CommonStrings__initFields 1
+[ CommonStrings__initFields this;
+    CommonStrings__uset_EMPTY(this, jr_str(jr_lit(jls_ce2c8aed9c2fa0cf)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommonStrings__uset_CREATE_IMAGE(this, jr_str(jr_lit(jls_b9eb1b4185d1c330)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommonStrings__uset_PLEASE_WAIT(this, jr_str(jr_lit(jls_e7bf7d83a37666fd)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommonStrings__uset_PLEASE_WAIT_FOR_SERVER(this, jr_str(jr_lit(jls_e0016eee696c72e7)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommonStrings__uset_PERIODS(this, jr_str(jr_lit(jls_2f43b42fd833d1e7)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommonStrings__uset_LOADING(this, jr_str(jr_lit(jls_8524de963f07201e)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommonStrings__uset_CONSTRUCTOR(this, jr_str(jr_lit(jls_678d0a4421b60dc5)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommonStrings__uset_START(this, jr_str(jr_lit(jls_a6122a65eaa676f7)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommonStrings__uset_END(this, jr_str(jr_lit(jls_87557f11575c0ad7)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommonStrings__uset_EXCEPTION(this, jr_str(jr_lit(jls_b0d4998a26f5b574)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommonStrings__uset_EXCEPTION_LABEL(this, jr_str(jr_lit(jls_0351423b6e08d795)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommonStrings__uset_CLEANUP(this, jr_str(jr_lit(jls_ecfb9f08f09baba9)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommonStrings__uset_INIT(this, jr_str(jr_lit(jls_e37f0136aa3ffaf1)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommonStrings__uset_CLOSE(this, jr_str(jr_lit(jls_716f6b30598ba309)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommonStrings__uset_UP(this, jr_str(jr_lit(jls_46c48bec0d282018)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommonStrings__uset_DOWN(this, jr_str(jr_lit(jls_74e8333ad11685ff)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommonStrings__uset_LEFT(this, jr_str(jr_lit(jls_811882fecd5c7618)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommonStrings__uset_RIGHT(this, jr_str(jr_lit(jls_7c4f29407893c334)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommonStrings__uset_DIRECTION_NAME(this, jr_ai4(jr_newArray(4), 0, CommonStrings__uget_DOWN(this), CommonStrings__uget_LEFT(this), CommonStrings__uget_RIGHT(this), CommonStrings__uget_UP(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommonStrings__uset_CREATE(this, jr_str(jr_lit(jls_686e697538050e46)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommonStrings__uset_REMOVE(this, jr_str(jr_lit(jls_1063e38cb53d94d3)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommonStrings__uset_UPDATE(this, jr_str(jr_lit(jls_06933067aafd4842)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommonStrings__uset_DELETE(this, jr_str(jr_lit(jls_f2a6c498fb90ee34)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommonStrings__uset_delete(this, jr_str(jr_lit(jls_099af53f601532db)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommonStrings__uset_LOAD(this, jr_str(jr_lit(jls_ec4d1eb36b22d197)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommonStrings__uset_SAVE(this, jr_str(jr_lit(jls_43781db5c40ecc39)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommonStrings__uset_ADD(this, jr_str(jr_lit(jls_ec211f7c20af43e7)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommonStrings__uset_DROP(this, jr_str(jr_lit(jls_3e679cff5b3a6f6f)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommonStrings__uset_INSERT(this, jr_str(jr_lit(jls_a458be0f08b7e4ff)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommonStrings__uset_VISIT(this, jr_str(jr_lit(jls_9de70f6546b2452f)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommonStrings__uset_START_METHOD_NAME(this, CommonStrings__uget_START(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommonStrings__uset_END_METHOD_NAME(this, jr_str(jr_lit(jls_7f021a1415b86f2d)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommonStrings__uset_GET(this, jr_str(jr_lit(jls_b5eda0a74558a342)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommonStrings__uset_PROCESS(this, jr_str(jr_lit(jls_5075140835d0bc50)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommonStrings__uset_GET_INSTANCE(this, jr_str(jr_lit(jls_8bab01028acb0200)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommonStrings__uset_GET_LIST(this, jr_str(jr_lit(jls_674989dde38b2494)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommonStrings__uset_RUN(this, jr_str(jr_lit(jls_a53108f7543b75ad)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommonStrings__uset_START_RUNNABLE(this, jr_str(jr_lit(jls_0518627ebf5729f1)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommonStrings__uset_RUNNING(this, jr_str(jr_lit(jls_5bda814c4aedb126)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommonStrings__uset_END_RUNNABLE(this, jr_str(jr_lit(jls_caecb2aaa2bdb555)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommonStrings__uset_DISABLE(this, jr_str(jr_lit(jls_0aaa87422396fdd6)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommonStrings__uset_ENABLE(this, jr_str(jr_lit(jls_208f156d4a803025)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommonStrings__uset_SUCCESS(this, jr_str(jr_lit(jls_6ae6fad9f7fba356)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommonStrings__uset_FAILURE(this, jr_str(jr_lit(jls_b0d0cf9f80227209)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommonStrings__uset_NOT_IMPLEMENTED(this, jr_str(jr_lit(jls_257b7c54b549ebc8)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommonStrings__uset_UNKNOWN(this, jr_str(jr_lit(jls_88183b946cc5f0e8)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommonStrings__uset_ON_EVENT(this, jr_str(jr_lit(jls_ab428135c2c08fa9)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommonStrings__uset_IS_VALID(this, jr_str(jr_lit(jls_ce74825b5a01c99b)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommonStrings__uset_TOSTRING(this, jr_str(jr_lit(jls_c424b4614133c28b)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommonStrings__uset_ADD_LISTENER(this, jr_str(jr_lit(jls_bf450389ac6a61f1)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommonStrings__uset_REMOVE_LISTENER(this, jr_str(jr_lit(jls_5145d9651a8f34d4)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommonStrings__uset_SIZE(this, jr_str(jr_lit(jls_f7bd60b75b29d79b)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn CommonStrings__init_0 1
+[ CommonStrings__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return CommonStrings__initFields(this);
+    return 0;
+];
+! jfn CommonStrings__new_0 0
+[ CommonStrings__new_0 this;
+    CommonStrings__clinit();
+    this = jnew(jcid_CommonStrings, jsize_CommonStrings);
+    CommonStrings__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn CommonStrings__s_getInstance_0 0
+[ CommonStrings__s_getInstance_0;
+    CommonStrings__clinit();
+    return CommonStrings__sget_instance();
+    return 0;
+    return 0;
+];
+! jstr jls_0351423b6e08d795 69 120 99 101 112 116 105 111 110 58 32
+! jstr jls_0518627ebf5729f1 83 116 97 114 116 32 82 117 110 110 97 98 108 101
+! jstr jls_06933067aafd4842 85 112 100 97 116 101
+! jstr jls_099af53f601532db 100 101 108 101 116 101
+! jstr jls_0aaa87422396fdd6 100 105 115 97 98 108 101
+! jstr jls_1063e38cb53d94d3 82 101 109 111 118 101
+! jstr jls_208f156d4a803025 101 110 97 98 108 101
+! jstr jls_257b7c54b549ebc8 78 111 116 32 73 109 112 108 101 109 101 110 116 101 100
+! jstr jls_2f43b42fd833d1e7 46 46 46
+! jstr jls_3e679cff5b3a6f6f 68 114 111 112
+! jstr jls_43781db5c40ecc39 115 97 118 101
+! jstr jls_46c48bec0d282018 117 112
+! jstr jls_5075140835d0bc50 112 114 111 99 101 115 115
+! jstr jls_5145d9651a8f34d4 114 101 109 111 118 101 76 105 115 116 101 110 101 114
+! jstr jls_5bda814c4aedb126 82 117 110 110 105 110 103
+! jstr jls_674989dde38b2494 103 101 116 76 105 115 116
+! jstr jls_678d0a4421b60dc5 67 111 110 115 116 114 117 99 116 111 114
+! jstr jls_686e697538050e46 67 114 101 97 116 101
+! jstr jls_6ae6fad9f7fba356 67 111 109 109 97 110 100 32 83 117 99 99 101 115 115
+! jstr jls_716f6b30598ba309 99 108 111 115 101
+! jstr jls_74e8333ad11685ff 100 111 119 110
+! jstr jls_7c4f29407893c334 114 105 103 104 116
+! jstr jls_7f021a1415b86f2d 101 110 100
+! jstr jls_811882fecd5c7618 108 101 102 116
+! jstr jls_8524de963f07201e 76 111 97 100 105 110 103 46 46 46
+! jstr jls_87557f11575c0ad7 69 110 100
+! jstr jls_88183b946cc5f0e8 85 110 107 110 111 119 110
+! jstr jls_8bab01028acb0200 103 101 116 73 110 115 116 97 110 99 101
+! jstr jls_9de70f6546b2452f 118 105 115 105 116
+! jstr jls_a458be0f08b7e4ff 73 110 115 101 114 116
+! jstr jls_a53108f7543b75ad 114 117 110
+! jstr jls_a6122a65eaa676f7 83 116 97 114 116
+! jstr jls_ab428135c2c08fa9 111 110 69 118 101 110 116
+! jstr jls_b0d0cf9f80227209 67 111 109 109 97 110 100 32 70 97 105 108 101 100
+! jstr jls_b0d4998a26f5b574 69 120 99 101 112 116 105 111 110
+! jstr jls_b5eda0a74558a342 103 101 116
+! jstr jls_b9eb1b4185d1c330 99 114 101 97 116 101 73 109 97 103 101
+! jstr jls_bf450389ac6a61f1 97 100 100 76 105 115 116 101 110 101 114
+! jstr jls_c424b4614133c28b 116 111 83 116 114 105 110 103
+! jstr jls_caecb2aaa2bdb555 69 110 100 32 82 117 110 110 97 98 108 101
+! jstr jls_ce2c8aed9c2fa0cf 69 109 112 116 121
+! jstr jls_ce74825b5a01c99b 105 115 86 97 108 105 100
+! jstr jls_e0016eee696c72e7 80 108 101 97 115 101 32 87 97 105 116 32 71 101 116 116 105 110 103 32 68 97 116 97 32 70 114 111 109 32 83 101 114 118 101 114 46 46 46
+! jstr jls_e37f0136aa3ffaf1 105 110 105 116
+! jstr jls_e7bf7d83a37666fd 80 108 101 97 115 101 32 87 97 105 116
+! jstr jls_ec211f7c20af43e7 65 100 100
+! jstr jls_ec4d1eb36b22d197 108 111 97 100
+! jstr jls_ecfb9f08f09baba9 99 108 101 97 110 117 112
+! jstr jls_f2a6c498fb90ee34 68 101 108 101 116 101
+! jstr jls_f7bd60b75b29d79b 115 105 122 101
+! jcall CommonStrings__clinit 0
+! jcall CommonStrings__initFields 1
+! jcall CommonStrings__init_0 1
+! jcall CommonStrings__new_0 0
+! jcall CommonStrings__sget_instance 0
+! jcall CommonStrings__uget_DOWN 1
+! jcall CommonStrings__uget_LEFT 1
+! jcall CommonStrings__uget_RIGHT 1
+! jcall CommonStrings__uget_START 1
+! jcall CommonStrings__uget_UP 1
+! jcall CommonStrings__uset_ADD 2
+! jcall CommonStrings__uset_ADD_LISTENER 2
+! jcall CommonStrings__uset_CLEANUP 2
+! jcall CommonStrings__uset_CLOSE 2
+! jcall CommonStrings__uset_CONSTRUCTOR 2
+! jcall CommonStrings__uset_CREATE 2
+! jcall CommonStrings__uset_CREATE_IMAGE 2
+! jcall CommonStrings__uset_DELETE 2
+! jcall CommonStrings__uset_DIRECTION_NAME 2
+! jcall CommonStrings__uset_DISABLE 2
+! jcall CommonStrings__uset_DOWN 2
+! jcall CommonStrings__uset_DROP 2
+! jcall CommonStrings__uset_EMPTY 2
+! jcall CommonStrings__uset_ENABLE 2
+! jcall CommonStrings__uset_END 2
+! jcall CommonStrings__uset_END_METHOD_NAME 2
+! jcall CommonStrings__uset_END_RUNNABLE 2
+! jcall CommonStrings__uset_EXCEPTION 2
+! jcall CommonStrings__uset_EXCEPTION_LABEL 2
+! jcall CommonStrings__uset_FAILURE 2
+! jcall CommonStrings__uset_GET 2
+! jcall CommonStrings__uset_GET_INSTANCE 2
+! jcall CommonStrings__uset_GET_LIST 2
+! jcall CommonStrings__uset_INIT 2
+! jcall CommonStrings__uset_INSERT 2
+! jcall CommonStrings__uset_IS_VALID 2
+! jcall CommonStrings__uset_LEFT 2
+! jcall CommonStrings__uset_LOAD 2
+! jcall CommonStrings__uset_LOADING 2
+! jcall CommonStrings__uset_NOT_IMPLEMENTED 2
+! jcall CommonStrings__uset_ON_EVENT 2
+! jcall CommonStrings__uset_PERIODS 2
+! jcall CommonStrings__uset_PLEASE_WAIT 2
+! jcall CommonStrings__uset_PLEASE_WAIT_FOR_SERVER 2
+! jcall CommonStrings__uset_PROCESS 2
+! jcall CommonStrings__uset_REMOVE 2
+! jcall CommonStrings__uset_REMOVE_LISTENER 2
+! jcall CommonStrings__uset_RIGHT 2
+! jcall CommonStrings__uset_RUN 2
+! jcall CommonStrings__uset_RUNNING 2
+! jcall CommonStrings__uset_SAVE 2
+! jcall CommonStrings__uset_SIZE 2
+! jcall CommonStrings__uset_START 2
+! jcall CommonStrings__uset_START_METHOD_NAME 2
+! jcall CommonStrings__uset_START_RUNNABLE 2
+! jcall CommonStrings__uset_SUCCESS 2
+! jcall CommonStrings__uset_TOSTRING 2
+! jcall CommonStrings__uset_UNKNOWN 2
+! jcall CommonStrings__uset_UP 2
+! jcall CommonStrings__uset_UPDATE 2
+! jcall CommonStrings__uset_VISIT 2
+! jcall CommonStrings__uset_delete 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+! jcall jr_ai4 6
+! jcall jr_lit 1
+! jcall jr_newArray 1
+! jcall jr_str 1
+

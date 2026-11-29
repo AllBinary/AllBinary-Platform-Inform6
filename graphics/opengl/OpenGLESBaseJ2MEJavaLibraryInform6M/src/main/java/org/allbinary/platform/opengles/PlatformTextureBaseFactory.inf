@@ -1,0 +1,79 @@
+! jpackage org.allbinary.platform.opengles
+! jclass PlatformTextureBaseFactory extends Object
+! jfield PlatformTextureBaseFactory commonStrings
+Global PlatformTextureBaseFactory__sinit = 0;
+Global PlatformTextureBaseFactory__sv_NULL_PLATFORM_TEXTURE_BASE_FACTORY = 0;
+! jfn PlatformTextureBaseFactory__sget_NULL_PLATFORM_TEXTURE_BASE_FACTORY 0
+[ PlatformTextureBaseFactory__sget_NULL_PLATFORM_TEXTURE_BASE_FACTORY;
+    PlatformTextureBaseFactory__clinit();
+    return PlatformTextureBaseFactory__sv_NULL_PLATFORM_TEXTURE_BASE_FACTORY;
+    return 0;
+];
+! jfn PlatformTextureBaseFactory__sset_NULL_PLATFORM_TEXTURE_BASE_FACTORY 1
+[ PlatformTextureBaseFactory__sset_NULL_PLATFORM_TEXTURE_BASE_FACTORY v;
+    PlatformTextureBaseFactory__clinit();
+    PlatformTextureBaseFactory__sv_NULL_PLATFORM_TEXTURE_BASE_FACTORY = v;
+    return v;
+    return 0;
+];
+! jfn PlatformTextureBaseFactory__clinit 0
+[ PlatformTextureBaseFactory__clinit;
+    if ((PlatformTextureBaseFactory__sinit ~= 0)) {
+        return 0;
+    }
+    PlatformTextureBaseFactory__sinit = 1;
+    Object__clinit();
+    PlatformTextureBaseFactory__sv_NULL_PLATFORM_TEXTURE_BASE_FACTORY = PlatformTextureBaseFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn PlatformTextureBaseFactory__initFields 1
+[ PlatformTextureBaseFactory__initFields this;
+    PlatformTextureBaseFactory__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn PlatformTextureBaseFactory__init_0 1
+[ PlatformTextureBaseFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return PlatformTextureBaseFactory__initFields(this);
+    return 0;
+];
+! jfn PlatformTextureBaseFactory__new_0 0
+[ PlatformTextureBaseFactory__new_0 this;
+    PlatformTextureBaseFactory__clinit();
+    this = jnew(jcid_PlatformTextureBaseFactory, jsize_PlatformTextureBaseFactory);
+    PlatformTextureBaseFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn PlatformTextureBaseFactory__m_load_6__pOIIOIZ 7
+[ PlatformTextureBaseFactory__m_load_6__pOIIOIZ this p_gl p_target p_level p_image p_border p_flip l_gl l_target l_level l_image l_border l_flip;
+    l_gl = p_gl;
+    l_target = p_target;
+    l_level = p_level;
+    l_image = p_image;
+    l_border = p_border;
+    l_flip = p_flip;
+    return 0;
+    return 0;
+];
+! jcall CommonStrings__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall PlatformTextureBaseFactory__clinit 0
+! jcall PlatformTextureBaseFactory__initFields 1
+! jcall PlatformTextureBaseFactory__init_0 1
+! jcall PlatformTextureBaseFactory__new_0 0
+! jcall PlatformTextureBaseFactory__uset_commonStrings 2
+! jcall jnew 2
+

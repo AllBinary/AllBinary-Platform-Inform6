@@ -1,0 +1,122 @@
+! jpackage org.allbinary.game.ag.ai
+! jclass LurchRotationAI extends LurchAI
+! jfield LurchRotationAI rotationAnimationInterface
+Global LurchRotationAI__sinit = 0;
+! jfn LurchRotationAI__clinit 0
+[ LurchRotationAI__clinit;
+    if ((LurchRotationAI__sinit ~= 0)) {
+        return 0;
+    }
+    LurchRotationAI__sinit = 1;
+    LurchAI__clinit();
+    return 0;
+    return 0;
+];
+! jfn LurchRotationAI__initFields 1
+[ LurchRotationAI__initFields this;
+    return 0;
+    return 0;
+];
+! jfn LurchRotationAI__init_2 3
+[ LurchRotationAI__init_2 this p_ownerLayerInterface p_gameInput l_ownerLayerInterface l_gameInput l_rotationAnimationInterfaceCompositeInterface;
+    l_ownerLayerInterface = p_ownerLayerInterface;
+    l_gameInput = p_gameInput;
+    LurchAI__init_2(this, l_ownerLayerInterface, l_gameInput);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    LurchRotationAI__initFields(this);
+    l_rotationAnimationInterfaceCompositeInterface = jm_getOwnerLayerInterface_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    LurchRotationAI__uset_rotationAnimationInterface(this, jm_getRotationAnimationInterface_0(l_rotationAnimationInterfaceCompositeInterface));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_update_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn LurchRotationAI__new_2 2
+[ LurchRotationAI__new_2 p_ownerLayerInterface p_gameInput this;
+    LurchRotationAI__clinit();
+    this = jnew(jcid_LurchRotationAI, jsize_LurchRotationAI);
+    LurchRotationAI__init_2(this, p_ownerLayerInterface, p_gameInput);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn LurchRotationAI__m_reverse_0 1
+[ LurchRotationAI__m_reverse_0 this;
+    LurchAI__m_reverse_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_update_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn LurchRotationAI__m_update_0 1
+[ LurchRotationAI__m_update_0 this l_rotationAnimationInterface l_angleIncrementInfo l_rotationAnimationInterfaceCompositeInterface;
+    if ((LurchRotationAI__uget_currentRelativeAngle(this) == 0)) {
+        l_rotationAnimationInterface = LurchRotationAI__uget_rotationAnimationInterface(this);
+        l_angleIncrementInfo = jm_getAngleIncrementInfo_0(jm_getAngleInfoP_0(l_rotationAnimationInterface));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        l_rotationAnimationInterfaceCompositeInterface = jm_getOwnerLayerInterface_0(this);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_setFrame_1__hI(l_rotationAnimationInterfaceCompositeInterface, jm_intValue_0(jgetf_RIGHT_FRAME(l_angleIncrementInfo)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    else if ((LurchRotationAI__uget_currentRelativeAngle(this) == 180)) {
+        l_rotationAnimationInterface = LurchRotationAI__uget_rotationAnimationInterface(this);
+        l_angleIncrementInfo = jm_getAngleIncrementInfo_0(jm_getAngleInfoP_0(l_rotationAnimationInterface));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        l_rotationAnimationInterfaceCompositeInterface = jm_getOwnerLayerInterface_0(this);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_setFrame_1__hI(l_rotationAnimationInterfaceCompositeInterface, jm_intValue_0(jgetf_LEFT_FRAME(l_angleIncrementInfo)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jcall LurchAI__clinit 0
+! jcall LurchAI__init_2 3
+! jcall LurchAI__m_reverse_0 1
+! jcall LurchRotationAI__clinit 0
+! jcall LurchRotationAI__initFields 1
+! jcall LurchRotationAI__init_2 3
+! jcall LurchRotationAI__uget_currentRelativeAngle 1
+! jcall LurchRotationAI__uget_rotationAnimationInterface 1
+! jcall LurchRotationAI__uset_rotationAnimationInterface 2
+! jcall jgetf_LEFT_FRAME 1
+! jcall jgetf_RIGHT_FRAME 1
+! jcall jm_getAngleIncrementInfo_0 1
+! jcall jm_getAngleInfoP_0 1
+! jcall jm_getOwnerLayerInterface_0 1
+! jcall jm_getRotationAnimationInterface_0 1
+! jcall jm_intValue_0 1
+! jcall jm_setFrame_1__hI 2
+! jcall jm_update_0 1
+! jcall jnew 2
+

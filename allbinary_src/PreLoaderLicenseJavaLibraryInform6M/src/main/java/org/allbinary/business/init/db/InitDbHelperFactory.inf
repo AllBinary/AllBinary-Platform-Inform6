@@ -1,0 +1,112 @@
+! jpackage org.allbinary.business.init.db
+! jclass InitDbHelperFactory extends Object
+Global InitDbHelperFactory__sinit = 0;
+Global InitDbHelperFactory__sv_CLASSNAME = 0;
+! jfn InitDbHelperFactory__sget_CLASSNAME 0
+[ InitDbHelperFactory__sget_CLASSNAME;
+    InitDbHelperFactory__clinit();
+    return InitDbHelperFactory__sv_CLASSNAME;
+    return 0;
+];
+! jfn InitDbHelperFactory__sset_CLASSNAME 1
+[ InitDbHelperFactory__sset_CLASSNAME v;
+    InitDbHelperFactory__clinit();
+    InitDbHelperFactory__sv_CLASSNAME = v;
+    return v;
+    return 0;
+];
+! jfn InitDbHelperFactory__clinit 0
+[ InitDbHelperFactory__clinit;
+    if ((InitDbHelperFactory__sinit ~= 0)) {
+        return 0;
+    }
+    InitDbHelperFactory__sinit = 1;
+    Object__clinit();
+    InitDbHelperFactory__sv_CLASSNAME = jr_str(jr_lit(jls_81e8f9d63cffffbc));
+    return 0;
+    return 0;
+];
+! jfn InitDbHelperFactory__initFields 1
+[ InitDbHelperFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn InitDbHelperFactory__init_0 1
+[ InitDbHelperFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InitDbHelperFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn InitDbHelperFactory__new_0 0
+[ InitDbHelperFactory__new_0 this;
+    InitDbHelperFactory__clinit();
+    this = jnew(jcid_InitDbHelperFactory, jsize_InitDbHelperFactory);
+    InitDbHelperFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn InitDbHelperFactory__s_getInstance_2__pOO 2
+[ InitDbHelperFactory__s_getInstance_2__pOO p_abeClientInformation p_databaseConnectionInfoInterface l_abeClientInformation l_databaseConnectionInfoInterface l_params l_classes l_anyType;
+    InitDbHelperFactory__clinit();
+    l_abeClientInformation = p_abeClientInformation;
+    l_databaseConnectionInfoInterface = p_databaseConnectionInfoInterface;
+    l_params = jr_newArray(1);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_classes = jr_newArray(1);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jr_aset(l_classes, 0, jr_str(jr_lit(jls_165845d33ca3df23)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jr_aset(l_params, 0, l_databaseConnectionInfoInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_anyType = jm_getInstance_4__hOSAA(AbeFactory__s_getInstance_0(), l_abeClientInformation, InitDbHelperFactory__uget_CLASSNAME(0), l_classes, l_params);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_anyType;
+    return 0;
+    return 0;
+];
+! jfn InitDbHelperFactory__s_getInstance_1__pO 1
+[ InitDbHelperFactory__s_getInstance_1__pO p_abeClientInformation l_abeClientInformation l_anyType;
+    InitDbHelperFactory__clinit();
+    l_abeClientInformation = p_abeClientInformation;
+    l_anyType = jm_getInstance_4__hOSNN(AbeFactory__s_getInstance_0(), l_abeClientInformation, InitDbHelperFactory__uget_CLASSNAME(0), 0, 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_anyType;
+    return 0;
+    return 0;
+];
+! jstr jls_165845d33ca3df23 68 97 116 97 98 97 115 101 67 111 110 110 101 99 116 105 111 110 73 110 102 111 73 110 116 101 114 102 97 99 101
+! jstr jls_81e8f9d63cffffbc 111 114 103 46 97 108 108 98 105 110 97 114 121 46 98 117 115 105 110 101 115 115 46 105 110 115 116 97 108 108 101 114 46 73 110 105 116 68 98 67 114 121 112 116 101 100
+! jcall AbeFactory__s_getInstance_0 0
+! jcall InitDbHelperFactory__clinit 0
+! jcall InitDbHelperFactory__initFields 1
+! jcall InitDbHelperFactory__init_0 1
+! jcall InitDbHelperFactory__uget_CLASSNAME 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jm_getInstance_4__hOSAA 5
+! jcall jm_getInstance_4__hOSNN 5
+! jcall jnew 2
+! jcall jr_aset 3
+! jcall jr_lit 1
+! jcall jr_newArray 1
+! jcall jr_str 1
+

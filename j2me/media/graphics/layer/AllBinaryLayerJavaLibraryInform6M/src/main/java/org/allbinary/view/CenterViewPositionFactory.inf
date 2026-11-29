@@ -1,0 +1,45 @@
+! jpackage org.allbinary.view
+! jclass CenterViewPositionFactory extends CenterStaticViewPositionFactory
+Global CenterViewPositionFactory__sinit = 0;
+! jfn CenterViewPositionFactory__clinit 0
+[ CenterViewPositionFactory__clinit;
+    if ((CenterViewPositionFactory__sinit ~= 0)) {
+        return 0;
+    }
+    CenterViewPositionFactory__sinit = 1;
+    CenterStaticViewPositionFactory__clinit();
+    return 0;
+    return 0;
+];
+! jfn CenterViewPositionFactory__initFields 1
+[ CenterViewPositionFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn CenterViewPositionFactory__init_0 1
+[ CenterViewPositionFactory__init_0 this;
+    CenterStaticViewPositionFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return CenterViewPositionFactory__initFields(this);
+    return 0;
+];
+! jfn CenterViewPositionFactory__new_0 0
+[ CenterViewPositionFactory__new_0 this;
+    CenterViewPositionFactory__clinit();
+    this = jnew(jcid_CenterViewPositionFactory, jsize_CenterViewPositionFactory);
+    CenterViewPositionFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall CenterStaticViewPositionFactory__clinit 0
+! jcall CenterStaticViewPositionFactory__init_0 1
+! jcall CenterViewPositionFactory__clinit 0
+! jcall CenterViewPositionFactory__initFields 1
+! jcall CenterViewPositionFactory__init_0 1
+! jcall jnew 2
+

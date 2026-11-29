@@ -1,0 +1,78 @@
+! jpackage org.allbinary.logic.util.cache
+! jclass PoolTypeFactory extends Object
+! jfield PoolTypeFactory VECTOR_POOL
+Global PoolTypeFactory__sinit = 0;
+Global PoolTypeFactory__sv_instance = 0;
+! jfn PoolTypeFactory__sget_instance 0
+[ PoolTypeFactory__sget_instance;
+    PoolTypeFactory__clinit();
+    return PoolTypeFactory__sv_instance;
+    return 0;
+];
+! jfn PoolTypeFactory__sset_instance 1
+[ PoolTypeFactory__sset_instance v;
+    PoolTypeFactory__clinit();
+    PoolTypeFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn PoolTypeFactory__clinit 0
+[ PoolTypeFactory__clinit;
+    if ((PoolTypeFactory__sinit ~= 0)) {
+        return 0;
+    }
+    PoolTypeFactory__sinit = 1;
+    Object__clinit();
+    PoolTypeFactory__sv_instance = PoolTypeFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn PoolTypeFactory__initFields 1
+[ PoolTypeFactory__initFields this;
+    PoolTypeFactory__uset_VECTOR_POOL(this, PoolType__new_1(jgetf_NO_CACHE(CacheTypeFactory__s_getInstance_0())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn PoolTypeFactory__init_0 1
+[ PoolTypeFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return PoolTypeFactory__initFields(this);
+    return 0;
+];
+! jfn PoolTypeFactory__new_0 0
+[ PoolTypeFactory__new_0 this;
+    PoolTypeFactory__clinit();
+    this = jnew(jcid_PoolTypeFactory, jsize_PoolTypeFactory);
+    PoolTypeFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn PoolTypeFactory__s_getInstance_0 0
+[ PoolTypeFactory__s_getInstance_0;
+    PoolTypeFactory__clinit();
+    return PoolTypeFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jcall CacheTypeFactory__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall PoolTypeFactory__clinit 0
+! jcall PoolTypeFactory__initFields 1
+! jcall PoolTypeFactory__init_0 1
+! jcall PoolTypeFactory__new_0 0
+! jcall PoolTypeFactory__sget_instance 0
+! jcall PoolTypeFactory__uset_VECTOR_POOL 2
+! jcall PoolType__new_1 1
+! jcall jgetf_NO_CACHE 1
+! jcall jnew 2
+

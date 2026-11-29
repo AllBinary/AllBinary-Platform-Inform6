@@ -1,0 +1,53 @@
+! jpackage org.allbinary.media.graphics.geography.map
+! jclass GeographicMapCellPositionBaseFactory extends Object
+Global GeographicMapCellPositionBaseFactory__sinit = 0;
+! jfn GeographicMapCellPositionBaseFactory__clinit 0
+[ GeographicMapCellPositionBaseFactory__clinit;
+    if ((GeographicMapCellPositionBaseFactory__sinit ~= 0)) {
+        return 0;
+    }
+    GeographicMapCellPositionBaseFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn GeographicMapCellPositionBaseFactory__initFields 1
+[ GeographicMapCellPositionBaseFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn GeographicMapCellPositionBaseFactory__init_0 1
+[ GeographicMapCellPositionBaseFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return GeographicMapCellPositionBaseFactory__initFields(this);
+    return 0;
+];
+! jfn GeographicMapCellPositionBaseFactory__new_0 0
+[ GeographicMapCellPositionBaseFactory__new_0 this;
+    GeographicMapCellPositionBaseFactory__clinit();
+    this = jnew(jcid_GeographicMapCellPositionBaseFactory, jsize_GeographicMapCellPositionBaseFactory);
+    GeographicMapCellPositionBaseFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn GeographicMapCellPositionBaseFactory__m_getInstance_1__pO 2
+[ GeographicMapCellPositionBaseFactory__m_getInstance_1__pO this p_geographicMapInterface l_geographicMapInterface;
+    l_geographicMapInterface = p_geographicMapInterface;
+    return BasicGeographicMapCellPositionFactory__new_1(l_geographicMapInterface);
+    return 0;
+    return 0;
+];
+! jcall BasicGeographicMapCellPositionFactory__new_1 1
+! jcall GeographicMapCellPositionBaseFactory__clinit 0
+! jcall GeographicMapCellPositionBaseFactory__initFields 1
+! jcall GeographicMapCellPositionBaseFactory__init_0 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

@@ -1,0 +1,47 @@
+! jpackage org.allbinary.game.configuration.feature
+! jclass TouchFeature extends Feature
+Global TouchFeature__sinit = 0;
+! jfn TouchFeature__clinit 0
+[ TouchFeature__clinit;
+    if ((TouchFeature__sinit ~= 0)) {
+        return 0;
+    }
+    TouchFeature__sinit = 1;
+    Feature__clinit();
+    return 0;
+    return 0;
+];
+! jfn TouchFeature__initFields 1
+[ TouchFeature__initFields this;
+    return 0;
+    return 0;
+];
+! jfn TouchFeature__init_1 2
+[ TouchFeature__init_1 this p_name l_name;
+    l_name = p_name;
+    Feature__init_1(this, l_name);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TouchFeature__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn TouchFeature__new_1 1
+[ TouchFeature__new_1 p_name this;
+    TouchFeature__clinit();
+    this = jnew(jcid_TouchFeature, jsize_TouchFeature);
+    TouchFeature__init_1(this, p_name);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall Feature__clinit 0
+! jcall Feature__init_1 2
+! jcall TouchFeature__clinit 0
+! jcall TouchFeature__initFields 1
+! jcall TouchFeature__init_1 2
+! jcall jnew 2
+

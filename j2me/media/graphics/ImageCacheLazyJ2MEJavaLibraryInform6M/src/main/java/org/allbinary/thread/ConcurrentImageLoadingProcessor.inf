@@ -1,0 +1,192 @@
+! jpackage org.allbinary.thread
+! jclass ConcurrentImageLoadingProcessor extends BaseImageLoadingProcessor
+! jfield ConcurrentImageLoadingProcessor logUtil runnable
+Global ConcurrentImageLoadingProcessor__sinit = 0;
+! jfn ConcurrentImageLoadingProcessor__clinit 0
+[ ConcurrentImageLoadingProcessor__clinit;
+    if ((ConcurrentImageLoadingProcessor__sinit ~= 0)) {
+        return 0;
+    }
+    ConcurrentImageLoadingProcessor__sinit = 1;
+    BaseImageLoadingProcessor__clinit();
+    return 0;
+    return 0;
+];
+! jfn ConcurrentImageLoadingProcessor__initFields 1
+[ ConcurrentImageLoadingProcessor__initFields this;
+    ConcurrentImageLoadingProcessor__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ConcurrentImageLoadingProcessor__init_1 2
+[ ConcurrentImageLoadingProcessor__init_1 this p_imageCache l_imageCache;
+    l_imageCache = p_imageCache;
+    BaseImageLoadingProcessor__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ConcurrentImageLoadingProcessor__initFields(this);
+    ConcurrentImageLoadingProcessor__uset_runnable(this, ImageCacheRunnable__new_2(this, l_imageCache));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ConcurrentImageLoadingProcessor__new_1 1
+[ ConcurrentImageLoadingProcessor__new_1 p_imageCache this;
+    ConcurrentImageLoadingProcessor__clinit();
+    this = jnew(jcid_ConcurrentImageLoadingProcessor, jsize_ConcurrentImageLoadingProcessor);
+    ConcurrentImageLoadingProcessor__init_1(this, p_imageCache);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ConcurrentImageLoadingProcessor__m_runTask_0 1
+[ ConcurrentImageLoadingProcessor__m_runTask_0 this;
+    if ((~~ jm_isRunning_0(ConcurrentImageLoadingProcessor__uget_runnable(this)))) {
+        jm_runTask_1__hO(ImageThreadPool__s_getInstance_0(), ConcurrentImageLoadingProcessor__uget_runnable(this));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jclass ImageCacheRunnable extends BaseImageLoadingProcessor
+! jfield ImageCacheRunnable jouter imageCache
+! jouter ImageCacheRunnable ConcurrentImageLoadingProcessor
+Global ImageCacheRunnable__sinit = 0;
+! jfn ImageCacheRunnable__clinit 0
+[ ImageCacheRunnable__clinit;
+    if ((ImageCacheRunnable__sinit ~= 0)) {
+        return 0;
+    }
+    ImageCacheRunnable__sinit = 1;
+    BaseImageLoadingProcessor__clinit();
+    return 0;
+    return 0;
+];
+! jfn ImageCacheRunnable__initFields 1
+[ ImageCacheRunnable__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ConcurrentImageLoadingProcessor__init_1 2
+[ ConcurrentImageLoadingProcessor__init_1 this p_imageCache l_imageCache;
+    l_imageCache = p_imageCache;
+    BaseImageLoadingProcessor__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ConcurrentImageLoadingProcessor__initFields(this);
+    ConcurrentImageLoadingProcessor__uset_imageCache(this, l_imageCache);
+    return 0;
+    return 0;
+];
+! jfn ConcurrentImageLoadingProcessor__new_1 1
+[ ConcurrentImageLoadingProcessor__new_1 p_imageCache this;
+    ConcurrentImageLoadingProcessor__clinit();
+    this = jnew(jcid_ConcurrentImageLoadingProcessor, jsize_ConcurrentImageLoadingProcessor);
+    ConcurrentImageLoadingProcessor__init_1(this, p_imageCache);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ConcurrentImageLoadingProcessor__m_run_0 1
+[ ConcurrentImageLoadingProcessor__m_run_0 this l_logUtil l_progressCanvas l_e l_commonStrings;
+    l_logUtil = LogUtil__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    while (1) {
+        jm_setRunning_1__hZ(this, 1);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_waitForLoadNow_0(ConcurrentImageLoadingProcessor__uget_imageCache(this));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_loadImages_0(ConcurrentImageLoadingProcessor__uget_imageCache(this));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_loadRemainingAnimations_0(ConcurrentImageLoadingProcessor__uget_imageCache(this));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_setRunning_1__hZ(this, 0);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_progressCanvas = ProgressCanvasFactory__s_getInstance_0();
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if ((~~ jgetf_inProgress(l_progressCanvas))) {
+            jm_endFromInitialLazyLoadingComplete_0(l_progressCanvas);
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        jm_setRunning_1__hZ(this, 0);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        l_commonStrings = CommonStrings__s_getInstance_0();
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall BaseImageLoadingProcessor__clinit 0
+! jcall BaseImageLoadingProcessor__init_0 1
+! jcall CommonStrings__s_getInstance_0 0
+! jcall ConcurrentImageLoadingProcessor__clinit 0
+! jcall ConcurrentImageLoadingProcessor__initFields 1
+! jcall ConcurrentImageLoadingProcessor__init_1 2
+! jcall ConcurrentImageLoadingProcessor__uget_imageCache 1
+! jcall ConcurrentImageLoadingProcessor__uget_runnable 1
+! jcall ConcurrentImageLoadingProcessor__uset_imageCache 2
+! jcall ConcurrentImageLoadingProcessor__uset_logUtil 2
+! jcall ConcurrentImageLoadingProcessor__uset_runnable 2
+! jcall ImageCacheRunnable__new_2 2
+! jcall ImageThreadPool__s_getInstance_0 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall ProgressCanvasFactory__s_getInstance_0 0
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_RUN 1
+! jcall jgetf_inProgress 1
+! jcall jm_endFromInitialLazyLoadingComplete_0 1
+! jcall jm_isRunning_0 1
+! jcall jm_loadImages_0 1
+! jcall jm_loadRemainingAnimations_0 1
+! jcall jm_put_4__hSOSU 5
+! jcall jm_runTask_1__hO 2
+! jcall jm_setRunning_1__hZ 2
+! jcall jm_waitForLoadNow_0 1
+! jcall jnew 2
+! jcall jr_catch 1
+

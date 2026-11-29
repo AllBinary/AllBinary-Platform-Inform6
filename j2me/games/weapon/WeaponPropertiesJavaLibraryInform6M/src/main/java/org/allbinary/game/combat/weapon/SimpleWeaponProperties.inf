@@ -1,0 +1,115 @@
+! jpackage org.allbinary.game.combat.weapon
+! jclass SimpleWeaponProperties extends Object
+! jfield SimpleWeaponProperties damage dissipation range
+Global SimpleWeaponProperties__sinit = 0;
+! jfn SimpleWeaponProperties__clinit 0
+[ SimpleWeaponProperties__clinit;
+    if ((SimpleWeaponProperties__sinit ~= 0)) {
+        return 0;
+    }
+    SimpleWeaponProperties__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn SimpleWeaponProperties__initFields 1
+[ SimpleWeaponProperties__initFields this;
+    return 0;
+    return 0;
+];
+! jfn SimpleWeaponProperties__init_0 1
+[ SimpleWeaponProperties__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return SimpleWeaponProperties__initFields(this);
+    return 0;
+];
+! jfn SimpleWeaponProperties__new_0 0
+[ SimpleWeaponProperties__new_0 this;
+    SimpleWeaponProperties__clinit();
+    this = jnew(jcid_SimpleWeaponProperties, jsize_SimpleWeaponProperties);
+    SimpleWeaponProperties__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn SimpleWeaponProperties__m_set_1__pO 2
+[ SimpleWeaponProperties__m_set_1__pO this p_simpleWeaponProperties l_simpleWeaponProperties;
+    l_simpleWeaponProperties = p_simpleWeaponProperties;
+    jm_setDamage_1__hI(this, jm_getDamage_0(l_simpleWeaponProperties));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setDissipation_1__hI(this, jm_getDissipation_0(l_simpleWeaponProperties));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setRange_1__hI(this, jm_getRange_0(l_simpleWeaponProperties));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn SimpleWeaponProperties__m_setDamage_1__pI 2
+[ SimpleWeaponProperties__m_setDamage_1__pI this p_damage l_damage;
+    l_damage = p_damage;
+    SimpleWeaponProperties__uset_damage(this, l_damage);
+    return 0;
+    return 0;
+];
+! jfn SimpleWeaponProperties__m_getDamage_0 1
+[ SimpleWeaponProperties__m_getDamage_0 this;
+    return SimpleWeaponProperties__uget_damage(this);
+    return 0;
+    return 0;
+];
+! jfn SimpleWeaponProperties__m_setDissipation_1__pI 2
+[ SimpleWeaponProperties__m_setDissipation_1__pI this p_dissipation l_dissipation;
+    l_dissipation = p_dissipation;
+    SimpleWeaponProperties__uset_dissipation(this, l_dissipation);
+    return 0;
+    return 0;
+];
+! jfn SimpleWeaponProperties__m_getDissipation_0 1
+[ SimpleWeaponProperties__m_getDissipation_0 this;
+    return SimpleWeaponProperties__uget_dissipation(this);
+    return 0;
+    return 0;
+];
+! jfn SimpleWeaponProperties__m_getRange_0 1
+[ SimpleWeaponProperties__m_getRange_0 this;
+    return SimpleWeaponProperties__uget_range(this);
+    return 0;
+    return 0;
+];
+! jfn SimpleWeaponProperties__m_setRange_1__pI 2
+[ SimpleWeaponProperties__m_setRange_1__pI this p_range l_range;
+    l_range = p_range;
+    SimpleWeaponProperties__uset_range(this, l_range);
+    return 0;
+    return 0;
+];
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall SimpleWeaponProperties__clinit 0
+! jcall SimpleWeaponProperties__initFields 1
+! jcall SimpleWeaponProperties__init_0 1
+! jcall SimpleWeaponProperties__uget_damage 1
+! jcall SimpleWeaponProperties__uget_dissipation 1
+! jcall SimpleWeaponProperties__uget_range 1
+! jcall SimpleWeaponProperties__uset_damage 2
+! jcall SimpleWeaponProperties__uset_dissipation 2
+! jcall SimpleWeaponProperties__uset_range 2
+! jcall jm_getDamage_0 1
+! jcall jm_getDissipation_0 1
+! jcall jm_getRange_0 1
+! jcall jm_setDamage_1__hI 2
+! jcall jm_setDissipation_1__hI 2
+! jcall jm_setRange_1__hI 2
+! jcall jnew 2
+

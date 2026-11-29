@@ -1,0 +1,321 @@
+! jpackage org.allbinary.game.configuration
+! jclass GameConfiguration extends Object
+! jfield GameConfiguration name defaultValue value minValue maxValue modifiable
+Global GameConfiguration__sinit = 0;
+Global GameConfiguration__sv_MIN_VALUE = 0;
+! jfn GameConfiguration__sget_MIN_VALUE 0
+[ GameConfiguration__sget_MIN_VALUE;
+    GameConfiguration__clinit();
+    return GameConfiguration__sv_MIN_VALUE;
+    return 0;
+];
+! jfn GameConfiguration__sset_MIN_VALUE 1
+[ GameConfiguration__sset_MIN_VALUE v;
+    GameConfiguration__clinit();
+    GameConfiguration__sv_MIN_VALUE = v;
+    return v;
+    return 0;
+];
+! jfn GameConfiguration__clinit 0
+[ GameConfiguration__clinit;
+    if ((GameConfiguration__sinit ~= 0)) {
+        return 0;
+    }
+    GameConfiguration__sinit = 1;
+    Object__clinit();
+    GameConfiguration__sv_MIN_VALUE = Integer__new_1(Integer__sget_MIN_VALUE());
+    return 0;
+    return 0;
+];
+! jfn GameConfiguration__initFields 1
+[ GameConfiguration__initFields this;
+    GameConfiguration__uset_name(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GameConfiguration__uset_defaultValue(this, jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 0));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GameConfiguration__uset_value(this, GameConfiguration__sget_MIN_VALUE());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GameConfiguration__uset_minValue(this, GameConfiguration__uget_defaultValue(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GameConfiguration__uset_maxValue(this, GameConfiguration__uget_defaultValue(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GameConfiguration__uset_modifiable(this, jgetf_TRUE(BooleanFactory__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GameConfiguration__init_4 5
+[ GameConfiguration__init_4 this p_name p_defaultValue p_minValue p_maxValue l_name l_defaultValue l_minValue l_maxValue;
+    l_name = p_name;
+    l_defaultValue = p_defaultValue;
+    l_minValue = p_minValue;
+    l_maxValue = p_maxValue;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GameConfiguration__initFields(this);
+    jm_setName_1__hS(this, l_name);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setDefaultValue_1__hO(this, l_defaultValue);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GameConfiguration__uset_value(this, jm_getDefaultValue_0(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setMinValue_1__hO(this, l_minValue);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setMaxValue_1__hO(this, l_maxValue);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hSO(jm_getHashtable_0(GameConfigurationSingleton__s_getInstance_0()), jm_getName_0(this), this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GameConfiguration__new_4 4
+[ GameConfiguration__new_4 p_name p_defaultValue p_minValue p_maxValue this;
+    GameConfiguration__clinit();
+    this = jnew(jcid_GameConfiguration, jsize_GameConfiguration);
+    GameConfiguration__init_4(this, p_name, p_defaultValue, p_minValue, p_maxValue);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn GameConfiguration__m_setValue_1__pO 2
+[ GameConfiguration__m_setValue_1__pO this p_value l_value l_oldValue;
+    l_value = p_value;
+    if ((GameConfiguration__uget_value(this) ~= l_value)) {
+        l_oldValue = GameConfiguration__uget_value(this);
+        GameConfiguration__uset_value(this, l_value);
+        jm_fireEvent_1__hO(GameFeatureEventHandler__s_getInstance_0(), GameFeatureEvent__new_2(this, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), GameConfiguration__uget_name(this)), jr_str(jr_lit(jls_2f1c2c7ffcbfc80a))), jm_intValue_0(l_oldValue)), jr_str(jr_lit(jls_3501c7e67e015090))), jm_intValue_0(GameConfiguration__uget_value(this))))));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn GameConfiguration__m_getValue_0 1
+[ GameConfiguration__m_getValue_0 this;
+    return GameConfiguration__uget_value(this);
+    return 0;
+    return 0;
+];
+! jfn GameConfiguration__m_setMaxValue_1__pO 2
+[ GameConfiguration__m_setMaxValue_1__pO this p_maxValue l_maxValue;
+    l_maxValue = p_maxValue;
+    GameConfiguration__uset_maxValue(this, l_maxValue);
+    return 0;
+    return 0;
+];
+! jfn GameConfiguration__m_getMaxValue_0 1
+[ GameConfiguration__m_getMaxValue_0 this;
+    return GameConfiguration__uget_maxValue(this);
+    return 0;
+    return 0;
+];
+! jfn GameConfiguration__m_setMinValue_1__pO 2
+[ GameConfiguration__m_setMinValue_1__pO this p_minValue l_minValue;
+    l_minValue = p_minValue;
+    GameConfiguration__uset_minValue(this, l_minValue);
+    return 0;
+    return 0;
+];
+! jfn GameConfiguration__m_getMinValue_0 1
+[ GameConfiguration__m_getMinValue_0 this;
+    return GameConfiguration__uget_minValue(this);
+    return 0;
+    return 0;
+];
+! jfn GameConfiguration__m_setName_1__pS 2
+[ GameConfiguration__m_setName_1__pS this p_name l_name;
+    l_name = p_name;
+    GameConfiguration__uset_name(this, l_name);
+    return 0;
+    return 0;
+];
+! jfn GameConfiguration__m_getName_0 1
+[ GameConfiguration__m_getName_0 this;
+    return GameConfiguration__uget_name(this);
+    return 0;
+    return 0;
+];
+! jfn GameConfiguration__m_setDefaultValue_1__pO 2
+[ GameConfiguration__m_setDefaultValue_1__pO this p_defaultValue l_defaultValue;
+    l_defaultValue = p_defaultValue;
+    GameConfiguration__uset_defaultValue(this, l_defaultValue);
+    return 0;
+    return 0;
+];
+! jfn GameConfiguration__m_getDefaultValue_0 1
+[ GameConfiguration__m_getDefaultValue_0 this;
+    return GameConfiguration__uget_defaultValue(this);
+    return 0;
+    return 0;
+];
+! jfn GameConfiguration__m_setDefault_0 1
+[ GameConfiguration__m_setDefault_0 this;
+    jm_setValue_1__hO(this, jm_getDefaultValue_0(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GameConfiguration__m_toString_0 1
+[ GameConfiguration__m_toString_0 this l_stringBuffer;
+    l_stringBuffer = StringMaker__new_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_ade219425cdcce27)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, GameConfiguration__uget_name(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_4261a30e9212dc20)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jm_intValue_0(jm_getMinValue_0(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_2a9ad37cf738642d)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jm_intValue_0(jm_getMaxValue_0(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_fd76f8f0567c8829)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jm_intValue_0(jm_getValue_0(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_3b63f4ec34ed3495)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jm_intValue_0(jm_getDefaultValue_0(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_5d3de125213d4a9e)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_appendboolean_1__hZ(l_stringBuffer, jm_booleanValue_0(jm_isModifiable_0(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0;
+    return 0;
+];
+! jfn GameConfiguration__m_setModifiable_1__pO 2
+[ GameConfiguration__m_setModifiable_1__pO this p_modifiable l_modifiable;
+    l_modifiable = p_modifiable;
+    GameConfiguration__uset_modifiable(this, l_modifiable);
+    return 0;
+    return 0;
+];
+! jfn GameConfiguration__m_isModifiable_0 1
+[ GameConfiguration__m_isModifiable_0 this;
+    return GameConfiguration__uget_modifiable(this);
+    return 0;
+    return 0;
+];
+! jstr jls_2a9ad37cf738642d 32 77 97 120 58 32
+! jstr jls_2f1c2c7ffcbfc80a 32 118 97 108 117 101 58 32 102 114 111 109 58 32
+! jstr jls_3501c7e67e015090 32 116 111 32
+! jstr jls_3b63f4ec34ed3495 32 68 101 102 97 117 108 116 58 32
+! jstr jls_4261a30e9212dc20 32 77 105 110 58 32
+! jstr jls_5d3de125213d4a9e 32 77 111 100 105 102 105 97 98 108 101 58 32
+! jstr jls_ade219425cdcce27 78 97 109 101 58 32
+! jstr jls_fd76f8f0567c8829 32 86 97 108 117 101 58 32
+! jcall BooleanFactory__s_getInstance_0 0
+! jcall GameConfigurationSingleton__s_getInstance_0 0
+! jcall GameConfiguration__clinit 0
+! jcall GameConfiguration__initFields 1
+! jcall GameConfiguration__init_4 5
+! jcall GameConfiguration__sget_MIN_VALUE 0
+! jcall GameConfiguration__uget_defaultValue 1
+! jcall GameConfiguration__uget_maxValue 1
+! jcall GameConfiguration__uget_minValue 1
+! jcall GameConfiguration__uget_modifiable 1
+! jcall GameConfiguration__uget_name 1
+! jcall GameConfiguration__uget_value 1
+! jcall GameConfiguration__uset_defaultValue 2
+! jcall GameConfiguration__uset_maxValue 2
+! jcall GameConfiguration__uset_minValue 2
+! jcall GameConfiguration__uset_modifiable 2
+! jcall GameConfiguration__uset_name 2
+! jcall GameConfiguration__uset_value 2
+! jcall GameFeatureEventHandler__s_getInstance_0 0
+! jcall GameFeatureEvent__new_2 2
+! jcall Integer__new_1 1
+! jcall Integer__sget_MIN_VALUE 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall SmallIntegerSingletonFactory__s_getInstance_0 0
+! jcall StringMaker__new_0 0
+! jcall StringUtil__s_getInstance_0 0
+! jcall jgetf_EMPTY_STRING 1
+! jcall jgetf_TRUE 1
+! jcall jm_append_1__hS 2
+! jcall jm_appendboolean_1__hZ 2
+! jcall jm_appendint_1__hI 2
+! jcall jm_booleanValue_0 1
+! jcall jm_fireEvent_1__hO 2
+! jcall jm_getAt_1__hI 2
+! jcall jm_getDefaultValue_0 1
+! jcall jm_getHashtable_0 1
+! jcall jm_getMaxValue_0 1
+! jcall jm_getMinValue_0 1
+! jcall jm_getName_0 1
+! jcall jm_getValue_0 1
+! jcall jm_intValue_0 1
+! jcall jm_isModifiable_0 1
+! jcall jm_put_2__hSO 3
+! jcall jm_setDefaultValue_1__hO 2
+! jcall jm_setMaxValue_1__hO 2
+! jcall jm_setMinValue_1__hO 2
+! jcall jm_setName_1__hS 2
+! jcall jm_setValue_1__hO 2
+! jcall jm_toString_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

@@ -1,0 +1,112 @@
+! jpackage views.business.context.modules.storefront.generator
+! jclass PreviewGeneratorStoreFrontContextView extends GeneratorStoreFrontContextView
+! jfield PreviewGeneratorStoreFrontContextView logUtil
+Global PreviewGeneratorStoreFrontContextView__sinit = 0;
+! jfn PreviewGeneratorStoreFrontContextView__clinit 0
+[ PreviewGeneratorStoreFrontContextView__clinit;
+    if ((PreviewGeneratorStoreFrontContextView__sinit ~= 0)) {
+        return 0;
+    }
+    PreviewGeneratorStoreFrontContextView__sinit = 1;
+    GeneratorStoreFrontContextView__clinit();
+    return 0;
+    return 0;
+];
+! jfn PreviewGeneratorStoreFrontContextView__initFields 1
+[ PreviewGeneratorStoreFrontContextView__initFields this;
+    PreviewGeneratorStoreFrontContextView__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn PreviewGeneratorStoreFrontContextView__init_1 2
+[ PreviewGeneratorStoreFrontContextView__init_1 this p_transformInfoInterface l_transformInfoInterface;
+    l_transformInfoInterface = p_transformInfoInterface;
+    GeneratorStoreFrontContextView__init_1(this, l_transformInfoInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PreviewGeneratorStoreFrontContextView__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn PreviewGeneratorStoreFrontContextView__new_1 1
+[ PreviewGeneratorStoreFrontContextView__new_1 p_transformInfoInterface this;
+    PreviewGeneratorStoreFrontContextView__clinit();
+    this = jnew(jcid_PreviewGeneratorStoreFrontContextView, jsize_PreviewGeneratorStoreFrontContextView);
+    PreviewGeneratorStoreFrontContextView__init_1(this, p_transformInfoInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn PreviewGeneratorStoreFrontContextView__m_view_0 1
+[ PreviewGeneratorStoreFrontContextView__m_view_0 this l_httpTransformInfoInterface l_e;
+    while (1) {
+        l_httpTransformInfoInterface = jm_getTransformInfoInterface_0(this);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_put_2__hSS(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jgetf_PARTIAL(TransformInfoData__s_getInstance_0()), jr_concat(jgetf_SPACE(CommonSeps__s_getInstance_0()), jgetf_PREVIEW(TransformInfosData__s_getInstance_0())));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        return jm_view_1__hS(this, jgetf_PREVIEW(TransformInfosData__s_getInstance_0()));
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(PreviewGeneratorStoreFrontContextView__uget_logUtil(this), jgetf_EXCEPTION(PreviewGeneratorStoreFrontContextView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_e7d89f033c027be4)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        jthrow(l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_e7d89f033c027be4 118 105 101 119 40 41
+! jcall CommonSeps__s_getInstance_0 0
+! jcall GeneratorStoreFrontContextView__clinit 0
+! jcall GeneratorStoreFrontContextView__init_1 2
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall PreviewGeneratorStoreFrontContextView__clinit 0
+! jcall PreviewGeneratorStoreFrontContextView__initFields 1
+! jcall PreviewGeneratorStoreFrontContextView__init_1 2
+! jcall PreviewGeneratorStoreFrontContextView__uget_commonStrings 1
+! jcall PreviewGeneratorStoreFrontContextView__uget_logUtil 1
+! jcall PreviewGeneratorStoreFrontContextView__uset_logUtil 2
+! jcall TransformInfoData__s_getInstance_0 0
+! jcall TransformInfosData__s_getInstance_0 0
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_PARTIAL 1
+! jcall jgetf_PREVIEW 1
+! jcall jgetf_SPACE 1
+! jcall jgetf_TAGHELPERERROR 1
+! jcall jm_contains_1__hU 2
+! jcall jm_getPropertiesHashMap_0 1
+! jcall jm_getTransformInfoInterface_0 1
+! jcall jm_put_2__hSS 3
+! jcall jm_put_4__hSOSU 5
+! jcall jm_view_1__hS 2
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_concat 2
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jthrow 1
+

@@ -1,0 +1,61 @@
+! jpackage org.allbinary.business.user.modules.admin.store.customer
+! jclass CustomerStoreAdminUserFactory extends Object implements UserFactoryInterface
+Global CustomerStoreAdminUserFactory__sinit = 0;
+! jfn CustomerStoreAdminUserFactory__clinit 0
+[ CustomerStoreAdminUserFactory__clinit;
+    if ((CustomerStoreAdminUserFactory__sinit ~= 0)) {
+        return 0;
+    }
+    CustomerStoreAdminUserFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn CustomerStoreAdminUserFactory__initFields 1
+[ CustomerStoreAdminUserFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn CustomerStoreAdminUserFactory__init_0 1
+[ CustomerStoreAdminUserFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CustomerStoreAdminUserFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn CustomerStoreAdminUserFactory__new_0 0
+[ CustomerStoreAdminUserFactory__new_0 this;
+    CustomerStoreAdminUserFactory__clinit();
+    this = jnew(jcid_CustomerStoreAdminUserFactory, jsize_CustomerStoreAdminUserFactory);
+    CustomerStoreAdminUserFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn CustomerStoreAdminUserFactory__m_getInstance_0 1
+[ CustomerStoreAdminUserFactory__m_getInstance_0 this;
+    return CustomerStoreAdminUser__new_0();
+    return 0;
+    return 0;
+];
+! jfn CustomerStoreAdminUserFactory__m_getInstance_1__pO 2
+[ CustomerStoreAdminUserFactory__m_getInstance_1__pO this p_hashMap l_hashMap;
+    l_hashMap = p_hashMap;
+    return CustomerStoreAdminUser__new_1(l_hashMap);
+    return 0;
+    return 0;
+];
+! jcall CustomerStoreAdminUserFactory__clinit 0
+! jcall CustomerStoreAdminUserFactory__initFields 1
+! jcall CustomerStoreAdminUserFactory__init_0 1
+! jcall CustomerStoreAdminUser__new_0 0
+! jcall CustomerStoreAdminUser__new_1 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

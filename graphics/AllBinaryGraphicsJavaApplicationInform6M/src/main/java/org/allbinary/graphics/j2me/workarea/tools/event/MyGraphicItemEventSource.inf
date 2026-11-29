@@ -1,0 +1,118 @@
+! jpackage org.allbinary.graphics.j2me.workarea.tools.event
+! jclass MyGraphicItemEventSource extends Object
+! jfield MyGraphicItemEventSource command treeNode angle
+Global MyGraphicItemEventSource__sinit = 0;
+! jfn MyGraphicItemEventSource__clinit 0
+[ MyGraphicItemEventSource__clinit;
+    if ((MyGraphicItemEventSource__sinit ~= 0)) {
+        return 0;
+    }
+    MyGraphicItemEventSource__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn MyGraphicItemEventSource__initFields 1
+[ MyGraphicItemEventSource__initFields this;
+    MyGraphicItemEventSource__uset_angle(this, $00000000);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn MyGraphicItemEventSource__init_2 3
+[ MyGraphicItemEventSource__init_2 this p_command p_treeNode l_command l_treeNode;
+    l_command = p_command;
+    l_treeNode = p_treeNode;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MyGraphicItemEventSource__initFields(this);
+    MyGraphicItemEventSource__uset_command(this, l_command);
+    MyGraphicItemEventSource__uset_treeNode(this, l_treeNode);
+    return 0;
+    return 0;
+];
+! jfn MyGraphicItemEventSource__new_2 2
+[ MyGraphicItemEventSource__new_2 p_command p_treeNode this;
+    MyGraphicItemEventSource__clinit();
+    this = jnew(jcid_MyGraphicItemEventSource, jsize_MyGraphicItemEventSource);
+    MyGraphicItemEventSource__init_2(this, p_command, p_treeNode);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn MyGraphicItemEventSource__init_3 4
+[ MyGraphicItemEventSource__init_3 this p_command p_angle p_treeNode l_command l_angle l_treeNode;
+    l_command = p_command;
+    l_angle = p_angle;
+    l_treeNode = p_treeNode;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MyGraphicItemEventSource__initFields(this);
+    MyGraphicItemEventSource__uset_command(this, l_command);
+    MyGraphicItemEventSource__uset_treeNode(this, l_treeNode);
+    jm_setAngle_1__hD(this, l_angle);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn MyGraphicItemEventSource__new_3 3
+[ MyGraphicItemEventSource__new_3 p_command p_angle p_treeNode this;
+    MyGraphicItemEventSource__clinit();
+    this = jnew(jcid_MyGraphicItemEventSource, jsize_MyGraphicItemEventSource);
+    MyGraphicItemEventSource__init_3(this, p_command, p_angle, p_treeNode);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn MyGraphicItemEventSource__m_getCommand_0 1
+[ MyGraphicItemEventSource__m_getCommand_0 this;
+    return MyGraphicItemEventSource__uget_command(this);
+    return 0;
+    return 0;
+];
+! jfn MyGraphicItemEventSource__m_getTreeNode_0 1
+[ MyGraphicItemEventSource__m_getTreeNode_0 this;
+    return MyGraphicItemEventSource__uget_treeNode(this);
+    return 0;
+    return 0;
+];
+! jfn MyGraphicItemEventSource__m_getAngle_0 1
+[ MyGraphicItemEventSource__m_getAngle_0 this;
+    return MyGraphicItemEventSource__uget_angle(this);
+    return 0;
+    return 0;
+];
+! jfn MyGraphicItemEventSource__m_setAngle_1__pD 2
+[ MyGraphicItemEventSource__m_setAngle_1__pD this p_angle l_angle;
+    l_angle = p_angle;
+    MyGraphicItemEventSource__uset_angle(this, l_angle);
+    return 0;
+    return 0;
+];
+! jcall MyGraphicItemEventSource__clinit 0
+! jcall MyGraphicItemEventSource__initFields 1
+! jcall MyGraphicItemEventSource__init_2 3
+! jcall MyGraphicItemEventSource__init_3 4
+! jcall MyGraphicItemEventSource__uget_angle 1
+! jcall MyGraphicItemEventSource__uget_command 1
+! jcall MyGraphicItemEventSource__uget_treeNode 1
+! jcall MyGraphicItemEventSource__uset_angle 2
+! jcall MyGraphicItemEventSource__uset_command 2
+! jcall MyGraphicItemEventSource__uset_treeNode 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jm_setAngle_1__hD 2
+! jcall jnew 2
+

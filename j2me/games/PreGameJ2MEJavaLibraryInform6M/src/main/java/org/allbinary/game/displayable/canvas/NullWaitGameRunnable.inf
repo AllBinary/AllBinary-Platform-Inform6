@@ -1,0 +1,69 @@
+! jpackage org.allbinary.game.displayable.canvas
+! jclass NullWaitGameRunnable extends GameRunnable
+Global NullWaitGameRunnable__sinit = 0;
+Global NullWaitGameRunnable__sv_instance = 0;
+! jfn NullWaitGameRunnable__sget_instance 0
+[ NullWaitGameRunnable__sget_instance;
+    NullWaitGameRunnable__clinit();
+    return NullWaitGameRunnable__sv_instance;
+    return 0;
+];
+! jfn NullWaitGameRunnable__sset_instance 1
+[ NullWaitGameRunnable__sset_instance v;
+    NullWaitGameRunnable__clinit();
+    NullWaitGameRunnable__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn NullWaitGameRunnable__clinit 0
+[ NullWaitGameRunnable__clinit;
+    if ((NullWaitGameRunnable__sinit ~= 0)) {
+        return 0;
+    }
+    NullWaitGameRunnable__sinit = 1;
+    GameRunnable__clinit();
+    NullWaitGameRunnable__sv_instance = NullWaitGameRunnable__new_0();
+    return 0;
+    return 0;
+];
+! jfn NullWaitGameRunnable__initFields 1
+[ NullWaitGameRunnable__initFields this;
+    return 0;
+    return 0;
+];
+! jfn NullWaitGameRunnable__init_0 1
+[ NullWaitGameRunnable__init_0 this;
+    GameRunnable__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return NullWaitGameRunnable__initFields(this);
+    return 0;
+];
+! jfn NullWaitGameRunnable__new_0 0
+[ NullWaitGameRunnable__new_0 this;
+    NullWaitGameRunnable__clinit();
+    this = jnew(jcid_NullWaitGameRunnable, jsize_NullWaitGameRunnable);
+    NullWaitGameRunnable__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn NullWaitGameRunnable__s_getInstance_0 0
+[ NullWaitGameRunnable__s_getInstance_0;
+    NullWaitGameRunnable__clinit();
+    return NullWaitGameRunnable__sget_instance();
+    return 0;
+    return 0;
+];
+! jcall GameRunnable__clinit 0
+! jcall GameRunnable__init_0 1
+! jcall NullWaitGameRunnable__clinit 0
+! jcall NullWaitGameRunnable__initFields 1
+! jcall NullWaitGameRunnable__init_0 1
+! jcall NullWaitGameRunnable__new_0 0
+! jcall NullWaitGameRunnable__sget_instance 0
+! jcall jnew 2
+

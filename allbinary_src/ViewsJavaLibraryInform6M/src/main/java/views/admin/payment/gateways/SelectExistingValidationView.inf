@@ -1,0 +1,109 @@
+! jpackage views.admin.payment.gateways
+! jclass SelectExistingValidationView extends HttpStoreComponentView implements ValidationComponentInterface
+Global SelectExistingValidationView__sinit = 0;
+! jfn SelectExistingValidationView__clinit 0
+[ SelectExistingValidationView__clinit;
+    if ((SelectExistingValidationView__sinit ~= 0)) {
+        return 0;
+    }
+    SelectExistingValidationView__sinit = 1;
+    HttpStoreComponentView__clinit();
+    return 0;
+    return 0;
+];
+! jfn SelectExistingValidationView__initFields 1
+[ SelectExistingValidationView__initFields this;
+    return 0;
+    return 0;
+];
+! jfn SelectExistingValidationView__init_1 2
+[ SelectExistingValidationView__init_1 this p_transformInfoInterface l_transformInfoInterface;
+    l_transformInfoInterface = p_transformInfoInterface;
+    HttpStoreComponentView__init_1(this, l_transformInfoInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    SelectExistingValidationView__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn SelectExistingValidationView__new_1 1
+[ SelectExistingValidationView__new_1 p_transformInfoInterface this;
+    SelectExistingValidationView__clinit();
+    this = jnew(jcid_SelectExistingValidationView, jsize_SelectExistingValidationView);
+    SelectExistingValidationView__init_1(this, p_transformInfoInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn SelectExistingValidationView__m_isValid_0 1
+[ SelectExistingValidationView__m_isValid_0 this;
+    return 1;
+    return 0;
+    return 0;
+];
+! jfn SelectExistingValidationView__m_toValidationInfoDoc_0 1
+[ SelectExistingValidationView__m_toValidationInfoDoc_0 this;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn SelectExistingValidationView__m_toValidationInfoNode_1__pO 2
+[ SelectExistingValidationView__m_toValidationInfoNode_1__pO this p_document l_document;
+    l_document = p_document;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn SelectExistingValidationView__m_validationInfo_0 1
+[ SelectExistingValidationView__m_validationInfo_0 this;
+    jthrow(Exception__new_1(jr_str(jr_lit(jls_a34f2628e4ee4eb6))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn SelectExistingValidationView__m_toXmlDoc_0 1
+[ SelectExistingValidationView__m_toXmlDoc_0 this;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn SelectExistingValidationView__m_toXmlNode_1__pO 2
+[ SelectExistingValidationView__m_toXmlNode_1__pO this p_document l_document;
+    l_document = p_document;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn SelectExistingValidationView__m_view_0 1
+[ SelectExistingValidationView__m_view_0 this;
+    return jm_view_0(SelectExistingView__new_1(jm_getTransformInfoInterface_0(this)));
+    return 0;
+    return 0;
+];
+! jfn SelectExistingValidationView__m_getTransformInfoInterface_0 1
+[ SelectExistingValidationView__m_getTransformInfoInterface_0 this;
+    return HttpStoreComponentView__m_getTransformInfoInterface_0(this);
+    return 0;
+    return 0;
+];
+! jstr jls_a34f2628e4ee4eb6 118 97 108 105 100 97 116 105 111 110 73 110 102 111
+! jcall Exception__new_1 1
+! jcall HttpStoreComponentView__clinit 0
+! jcall HttpStoreComponentView__init_1 2
+! jcall HttpStoreComponentView__m_getTransformInfoInterface_0 1
+! jcall SelectExistingValidationView__clinit 0
+! jcall SelectExistingValidationView__initFields 1
+! jcall SelectExistingValidationView__init_1 2
+! jcall SelectExistingView__new_1 1
+! jcall jm_getTransformInfoInterface_0 1
+! jcall jm_view_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jthrow 1
+

@@ -1,0 +1,128 @@
+! jpackage org.allbinary.logic.communication.ftp.configuration
+! jclass FtpConfigurationData extends Object
+Global FtpConfigurationData__sinit = 0;
+Global FtpConfigurationData__sv_NAME = 0;
+! jfn FtpConfigurationData__sget_NAME 0
+[ FtpConfigurationData__sget_NAME;
+    FtpConfigurationData__clinit();
+    return FtpConfigurationData__sv_NAME;
+    return 0;
+];
+! jfn FtpConfigurationData__sset_NAME 1
+[ FtpConfigurationData__sset_NAME v;
+    FtpConfigurationData__clinit();
+    FtpConfigurationData__sv_NAME = v;
+    return v;
+    return 0;
+];
+Global FtpConfigurationData__sv_SERVER = 0;
+! jfn FtpConfigurationData__sget_SERVER 0
+[ FtpConfigurationData__sget_SERVER;
+    FtpConfigurationData__clinit();
+    return FtpConfigurationData__sv_SERVER;
+    return 0;
+];
+! jfn FtpConfigurationData__sset_SERVER 1
+[ FtpConfigurationData__sset_SERVER v;
+    FtpConfigurationData__clinit();
+    FtpConfigurationData__sv_SERVER = v;
+    return v;
+    return 0;
+];
+Global FtpConfigurationData__sv_PATH = 0;
+! jfn FtpConfigurationData__sget_PATH 0
+[ FtpConfigurationData__sget_PATH;
+    FtpConfigurationData__clinit();
+    return FtpConfigurationData__sv_PATH;
+    return 0;
+];
+! jfn FtpConfigurationData__sset_PATH 1
+[ FtpConfigurationData__sset_PATH v;
+    FtpConfigurationData__clinit();
+    FtpConfigurationData__sv_PATH = v;
+    return v;
+    return 0;
+];
+Global FtpConfigurationData__sv_USERNAME = 0;
+! jfn FtpConfigurationData__sget_USERNAME 0
+[ FtpConfigurationData__sget_USERNAME;
+    FtpConfigurationData__clinit();
+    return FtpConfigurationData__sv_USERNAME;
+    return 0;
+];
+! jfn FtpConfigurationData__sset_USERNAME 1
+[ FtpConfigurationData__sset_USERNAME v;
+    FtpConfigurationData__clinit();
+    FtpConfigurationData__sv_USERNAME = v;
+    return v;
+    return 0;
+];
+Global FtpConfigurationData__sv_PASSWORD = 0;
+! jfn FtpConfigurationData__sget_PASSWORD 0
+[ FtpConfigurationData__sget_PASSWORD;
+    FtpConfigurationData__clinit();
+    return FtpConfigurationData__sv_PASSWORD;
+    return 0;
+];
+! jfn FtpConfigurationData__sset_PASSWORD 1
+[ FtpConfigurationData__sset_PASSWORD v;
+    FtpConfigurationData__clinit();
+    FtpConfigurationData__sv_PASSWORD = v;
+    return v;
+    return 0;
+];
+! jfn FtpConfigurationData__clinit 0
+[ FtpConfigurationData__clinit;
+    if ((FtpConfigurationData__sinit ~= 0)) {
+        return 0;
+    }
+    FtpConfigurationData__sinit = 1;
+    Object__clinit();
+    FtpConfigurationData__sv_NAME = jr_str(jr_lit(jls_0a1a1f07e93dd850));
+    FtpConfigurationData__sv_SERVER = jr_str(jr_lit(jls_65e60cc4aedcb173));
+    FtpConfigurationData__sv_PATH = jr_str(jr_lit(jls_59ffbc4bd4f437a9));
+    FtpConfigurationData__sv_USERNAME = jr_str(jr_lit(jls_20a9792d1024372d));
+    FtpConfigurationData__sv_PASSWORD = jr_str(jr_lit(jls_e99572db80648d69));
+    return 0;
+    return 0;
+];
+! jfn FtpConfigurationData__initFields 1
+[ FtpConfigurationData__initFields this;
+    return 0;
+    return 0;
+];
+! jfn FtpConfigurationData__init_0 1
+[ FtpConfigurationData__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    FtpConfigurationData__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn FtpConfigurationData__new_0 0
+[ FtpConfigurationData__new_0 this;
+    FtpConfigurationData__clinit();
+    this = jnew(jcid_FtpConfigurationData, jsize_FtpConfigurationData);
+    FtpConfigurationData__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jstr jls_0a1a1f07e93dd850 70 84 80 95 78 65 77 69
+! jstr jls_20a9792d1024372d 70 84 80 95 85 83 69 82 78 65 77 69
+! jstr jls_59ffbc4bd4f437a9 70 84 80 95 80 65 84 72
+! jstr jls_65e60cc4aedcb173 70 84 80 95 83 69 82 86 69 82
+! jstr jls_e99572db80648d69 70 84 80 95 80 65 83 83 87 79 82 68
+! jcall FtpConfigurationData__clinit 0
+! jcall FtpConfigurationData__initFields 1
+! jcall FtpConfigurationData__init_0 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

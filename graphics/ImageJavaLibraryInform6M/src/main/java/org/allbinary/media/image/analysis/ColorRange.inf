@@ -1,0 +1,256 @@
+! jpackage org.allbinary.media.image.analysis
+! jclass ColorRange extends Object implements ColorRangeInterface
+! jfield ColorRange minRed maxRed minGreen maxGreen minBlue maxBlue
+Global ColorRange__sinit = 0;
+! jfn ColorRange__clinit 0
+[ ColorRange__clinit;
+    if ((ColorRange__sinit ~= 0)) {
+        return 0;
+    }
+    ColorRange__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn ColorRange__initFields 1
+[ ColorRange__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ColorRange__init_0 1
+[ ColorRange__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ColorRange__initFields(this);
+    ColorRange__uset_minRed(this, 0);
+    ColorRange__uset_maxRed(this, 0);
+    ColorRange__uset_minGreen(this, 0);
+    ColorRange__uset_maxGreen(this, 0);
+    ColorRange__uset_minBlue(this, 0);
+    ColorRange__uset_maxBlue(this, 0);
+    return 0;
+    return 0;
+];
+! jfn ColorRange__new_0 0
+[ ColorRange__new_0 this;
+    ColorRange__clinit();
+    this = jnew(jcid_ColorRange, jsize_ColorRange);
+    ColorRange__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ColorRange__m_getMinRed_0 1
+[ ColorRange__m_getMinRed_0 this;
+    return ColorRange__uget_minRed(this);
+    return 0;
+    return 0;
+];
+! jfn ColorRange__m_setMinRed_1__pI 2
+[ ColorRange__m_setMinRed_1__pI this p_minRed l_minRed;
+    l_minRed = p_minRed;
+    ColorRange__uset_minRed(this, l_minRed);
+    return 0;
+    return 0;
+];
+! jfn ColorRange__m_getMaxRed_0 1
+[ ColorRange__m_getMaxRed_0 this;
+    return ColorRange__uget_maxRed(this);
+    return 0;
+    return 0;
+];
+! jfn ColorRange__m_setMaxRed_1__pI 2
+[ ColorRange__m_setMaxRed_1__pI this p_maxRed l_maxRed;
+    l_maxRed = p_maxRed;
+    ColorRange__uset_maxRed(this, l_maxRed);
+    return 0;
+    return 0;
+];
+! jfn ColorRange__m_getMinGreen_0 1
+[ ColorRange__m_getMinGreen_0 this;
+    return ColorRange__uget_minGreen(this);
+    return 0;
+    return 0;
+];
+! jfn ColorRange__m_setMinGreen_1__pI 2
+[ ColorRange__m_setMinGreen_1__pI this p_minGreen l_minGreen;
+    l_minGreen = p_minGreen;
+    ColorRange__uset_minGreen(this, l_minGreen);
+    return 0;
+    return 0;
+];
+! jfn ColorRange__m_getMaxGreen_0 1
+[ ColorRange__m_getMaxGreen_0 this;
+    return ColorRange__uget_maxGreen(this);
+    return 0;
+    return 0;
+];
+! jfn ColorRange__m_setMaxGreen_1__pI 2
+[ ColorRange__m_setMaxGreen_1__pI this p_maxGreen l_maxGreen;
+    l_maxGreen = p_maxGreen;
+    ColorRange__uset_maxGreen(this, l_maxGreen);
+    return 0;
+    return 0;
+];
+! jfn ColorRange__m_getMinBlue_0 1
+[ ColorRange__m_getMinBlue_0 this;
+    return ColorRange__uget_minBlue(this);
+    return 0;
+    return 0;
+];
+! jfn ColorRange__m_setMinBlue_1__pI 2
+[ ColorRange__m_setMinBlue_1__pI this p_minBlue l_minBlue;
+    l_minBlue = p_minBlue;
+    ColorRange__uset_minBlue(this, l_minBlue);
+    return 0;
+    return 0;
+];
+! jfn ColorRange__m_getMaxBlue_0 1
+[ ColorRange__m_getMaxBlue_0 this;
+    return ColorRange__uget_maxBlue(this);
+    return 0;
+    return 0;
+];
+! jfn ColorRange__m_setMaxBlue_1__pI 2
+[ ColorRange__m_setMaxBlue_1__pI this p_maxBlue l_maxBlue;
+    l_maxBlue = p_maxBlue;
+    ColorRange__uset_maxBlue(this, l_maxBlue);
+    return 0;
+    return 0;
+];
+! jfn ColorRange__m_isInRange_1__pO 2
+[ ColorRange__m_isInRange_1__pO this p_color l_color;
+    l_color = p_color;
+    if (((((((jm_getRed_0(l_color) >= jm_getMinRed_0(this)) && (jm_getRed_0(l_color) <= jm_getMaxRed_0(this))) && (jm_getGreen_0(l_color) >= jm_getMinGreen_0(this))) && (jm_getGreen_0(l_color) <= jm_getMaxGreen_0(this))) && (jm_getBlue_0(l_color) >= jm_getMinBlue_0(this))) && (jm_getBlue_0(l_color) <= jm_getMaxBlue_0(this)))) {
+        return 1;
+    }
+    else {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ColorRange__m_toString_0 1
+[ ColorRange__m_toString_0 this l_stringBuffer;
+    l_stringBuffer = StringMaker__new_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_26d46b090701f267)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jm_getMinRed_0(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_84fae31593bb6a21)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jm_getMaxRed_0(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_90eb5a5f61dada71)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jm_getMinGreen_0(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_cf9a7fcd83a1701c)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jm_getMaxGreen_0(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_af6957fb0df41784)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jm_getMinGreen_0(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_1e6161f4dd203ba3)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jm_getMaxBlue_0(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0;
+    return 0;
+];
+! jstr jls_1e6161f4dd203ba3 103 101 116 77 97 120 66 108 117 101 40 41 58 32
+! jstr jls_26d46b090701f267 103 101 116 77 105 110 82 101 100 40 41 58 32
+! jstr jls_84fae31593bb6a21 103 101 116 77 97 120 82 101 100 40 41 58 32
+! jstr jls_90eb5a5f61dada71 103 101 116 77 105 110 71 114 101 101 110 40 41 58 32
+! jstr jls_af6957fb0df41784 103 101 116 77 105 110 66 108 117 101 40 41 58 32
+! jstr jls_cf9a7fcd83a1701c 103 101 116 77 97 120 71 114 101 101 110 40 41 58 32
+! jcall ColorRange__clinit 0
+! jcall ColorRange__initFields 1
+! jcall ColorRange__init_0 1
+! jcall ColorRange__uget_maxBlue 1
+! jcall ColorRange__uget_maxGreen 1
+! jcall ColorRange__uget_maxRed 1
+! jcall ColorRange__uget_minBlue 1
+! jcall ColorRange__uget_minGreen 1
+! jcall ColorRange__uget_minRed 1
+! jcall ColorRange__uset_maxBlue 2
+! jcall ColorRange__uset_maxGreen 2
+! jcall ColorRange__uset_maxRed 2
+! jcall ColorRange__uset_minBlue 2
+! jcall ColorRange__uset_minGreen 2
+! jcall ColorRange__uset_minRed 2
+! jcall CommonSeps__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StringMaker__new_0 0
+! jcall jgetf_NEW_LINE 1
+! jcall jm_append_1__hS 2
+! jcall jm_appendint_1__hI 2
+! jcall jm_getBlue_0 1
+! jcall jm_getGreen_0 1
+! jcall jm_getMaxBlue_0 1
+! jcall jm_getMaxGreen_0 1
+! jcall jm_getMaxRed_0 1
+! jcall jm_getMinBlue_0 1
+! jcall jm_getMinGreen_0 1
+! jcall jm_getMinRed_0 1
+! jcall jm_getRed_0 1
+! jcall jm_toString_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

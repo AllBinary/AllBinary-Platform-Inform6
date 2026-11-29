@@ -1,0 +1,46 @@
+! jpackage org.allbinary.media.image.search
+! jclass StatisticalMatchConstraints extends Object
+Global StatisticalMatchConstraints__sinit = 0;
+! jfn StatisticalMatchConstraints__clinit 0
+[ StatisticalMatchConstraints__clinit;
+    if ((StatisticalMatchConstraints__sinit ~= 0)) {
+        return 0;
+    }
+    StatisticalMatchConstraints__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn StatisticalMatchConstraints__initFields 1
+[ StatisticalMatchConstraints__initFields this;
+    return 0;
+    return 0;
+];
+! jfn StatisticalMatchConstraints__init_0 1
+[ StatisticalMatchConstraints__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    StatisticalMatchConstraints__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn StatisticalMatchConstraints__new_0 0
+[ StatisticalMatchConstraints__new_0 this;
+    StatisticalMatchConstraints__clinit();
+    this = jnew(jcid_StatisticalMatchConstraints, jsize_StatisticalMatchConstraints);
+    StatisticalMatchConstraints__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StatisticalMatchConstraints__clinit 0
+! jcall StatisticalMatchConstraints__initFields 1
+! jcall StatisticalMatchConstraints__init_0 1
+! jcall jnew 2
+

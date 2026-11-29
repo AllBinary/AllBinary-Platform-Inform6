@@ -1,0 +1,107 @@
+! jpackage org.allbinary.thread
+! jclass ImageThreadPool extends ThreadPool
+! jfield ImageThreadPool logUtil
+Global ImageThreadPool__sinit = 0;
+Global ImageThreadPool__sv_instance = 0;
+! jfn ImageThreadPool__sget_instance 0
+[ ImageThreadPool__sget_instance;
+    ImageThreadPool__clinit();
+    return ImageThreadPool__sv_instance;
+    return 0;
+];
+! jfn ImageThreadPool__sset_instance 1
+[ ImageThreadPool__sset_instance v;
+    ImageThreadPool__clinit();
+    ImageThreadPool__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn ImageThreadPool__clinit 0
+[ ImageThreadPool__clinit;
+    if ((ImageThreadPool__sinit ~= 0)) {
+        return 0;
+    }
+    ImageThreadPool__sinit = 1;
+    ThreadPool__clinit();
+    ImageThreadPool__sv_instance = ImageThreadPool__new_3(jr_str(jr_lit(jls_bee06c41c25aaa92)), 1, ThreadPool__sget_NORMAL_PRIORITY());
+    return 0;
+    return 0;
+];
+! jfn ImageThreadPool__initFields 1
+[ ImageThreadPool__initFields this;
+    ImageThreadPool__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ImageThreadPool__s_getInstance_0 0
+[ ImageThreadPool__s_getInstance_0;
+    ImageThreadPool__clinit();
+    return ImageThreadPool__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn ImageThreadPool__init_3 4
+[ ImageThreadPool__init_3 this p_poolName p_numThreads p_priority l_poolName l_numThreads l_priority;
+    l_poolName = p_poolName;
+    l_numThreads = p_numThreads;
+    l_priority = p_priority;
+    ThreadPool__init_3(this, l_poolName, l_numThreads, l_priority);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ImageThreadPool__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn ImageThreadPool__new_3 3
+[ ImageThreadPool__new_3 p_poolName p_numThreads p_priority this;
+    ImageThreadPool__clinit();
+    this = jnew(jcid_ImageThreadPool, jsize_ImageThreadPool);
+    ImageThreadPool__init_3(this, p_poolName, p_numThreads, p_priority);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ImageThreadPool__m_runTask_1__pO 2
+[ ImageThreadPool__m_runTask_1__pO this p_task l_task;
+    l_task = p_task;
+    ThreadPool__m_runTask_1__hO(this, l_task);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ImageThreadPool__m_startTask_1__pO 2
+[ ImageThreadPool__m_startTask_1__pO this p_task l_task;
+    l_task = p_task;
+    return 0;
+    return 0;
+];
+! jfn ImageThreadPool__m_completedTask_1__pO 2
+[ ImageThreadPool__m_completedTask_1__pO this p_task l_task;
+    l_task = p_task;
+    return 0;
+    return 0;
+];
+! jstr jls_bee06c41c25aaa92 73 109 97 103 101 76 111 97 100 101 114
+! jcall ImageThreadPool__clinit 0
+! jcall ImageThreadPool__initFields 1
+! jcall ImageThreadPool__init_3 4
+! jcall ImageThreadPool__new_3 3
+! jcall ImageThreadPool__sget_instance 0
+! jcall ImageThreadPool__uset_logUtil 2
+! jcall LogUtil__s_getInstance_0 0
+! jcall ThreadPool__clinit 0
+! jcall ThreadPool__init_3 4
+! jcall ThreadPool__m_runTask_1__hO 2
+! jcall ThreadPool__sget_NORMAL_PRIORITY 0
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

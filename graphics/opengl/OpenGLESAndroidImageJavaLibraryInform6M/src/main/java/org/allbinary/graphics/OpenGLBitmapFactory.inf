@@ -1,0 +1,106 @@
+! jpackage org.allbinary.graphics
+! jclass OpenGLBitmapFactory extends PlatformBitmapBaseFactory
+! jfield OpenGLBitmapFactory ARGB_8888
+Global OpenGLBitmapFactory__sinit = 0;
+Global OpenGLBitmapFactory__sv_instance = 0;
+! jfn OpenGLBitmapFactory__sget_instance 0
+[ OpenGLBitmapFactory__sget_instance;
+    OpenGLBitmapFactory__clinit();
+    return OpenGLBitmapFactory__sv_instance;
+    return 0;
+];
+! jfn OpenGLBitmapFactory__sset_instance 1
+[ OpenGLBitmapFactory__sset_instance v;
+    OpenGLBitmapFactory__clinit();
+    OpenGLBitmapFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn OpenGLBitmapFactory__clinit 0
+[ OpenGLBitmapFactory__clinit;
+    if ((OpenGLBitmapFactory__sinit ~= 0)) {
+        return 0;
+    }
+    OpenGLBitmapFactory__sinit = 1;
+    PlatformBitmapBaseFactory__clinit();
+    OpenGLBitmapFactory__sv_instance = OpenGLBitmapFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn OpenGLBitmapFactory__initFields 1
+[ OpenGLBitmapFactory__initFields this;
+    OpenGLBitmapFactory__uset_ARGB_8888(this, OpenGLBitmapConfig__new_1(jgetf_ARGB_8888(Bitmap__sget_Config())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn OpenGLBitmapFactory__init_0 1
+[ OpenGLBitmapFactory__init_0 this;
+    PlatformBitmapBaseFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return OpenGLBitmapFactory__initFields(this);
+    return 0;
+];
+! jfn OpenGLBitmapFactory__new_0 0
+[ OpenGLBitmapFactory__new_0 this;
+    OpenGLBitmapFactory__clinit();
+    this = jnew(jcid_OpenGLBitmapFactory, jsize_OpenGLBitmapFactory);
+    OpenGLBitmapFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn OpenGLBitmapFactory__s_getInstance_0 0
+[ OpenGLBitmapFactory__s_getInstance_0;
+    OpenGLBitmapFactory__clinit();
+    return OpenGLBitmapFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn OpenGLBitmapFactory__m_createBitmap_3__pIIO 4
+[ OpenGLBitmapFactory__m_createBitmap_3__pIIO this p_width p_height p_config l_width l_height l_config;
+    l_width = p_width;
+    l_height = p_height;
+    l_config = p_config;
+    return OpenGLBitmap__new_1(Bitmap__s_createBitmap_3__hIIU(l_width, l_height, jgetf_bitmapConfig(l_config)));
+    return 0;
+    return 0;
+];
+! jfn OpenGLBitmapFactory__m_decodeStream_1__pO 2
+[ OpenGLBitmapFactory__m_decodeStream_1__pO this p_inputStream l_inputStream;
+    l_inputStream = p_inputStream;
+    return OpenGLBitmap__new_1(BitmapFactory__s_decodeStream_1__hO(l_inputStream));
+    return 0;
+    return 0;
+];
+! jfn OpenGLBitmapFactory__m_createBitmap_1__pO 2
+[ OpenGLBitmapFactory__m_createBitmap_1__pO this p_image l_image;
+    l_image = p_image;
+    return OpenGLBitmap__new_1(jm_getBitmap_0((l_image)));
+    return 0;
+    return 0;
+];
+! jcall BitmapFactory__s_decodeStream_1__hO 1
+! jcall Bitmap__s_createBitmap_3__hIIU 3
+! jcall Bitmap__sget_Config 0
+! jcall OpenGLBitmapConfig__new_1 1
+! jcall OpenGLBitmapFactory__clinit 0
+! jcall OpenGLBitmapFactory__initFields 1
+! jcall OpenGLBitmapFactory__init_0 1
+! jcall OpenGLBitmapFactory__new_0 0
+! jcall OpenGLBitmapFactory__sget_instance 0
+! jcall OpenGLBitmapFactory__uset_ARGB_8888 2
+! jcall OpenGLBitmap__new_1 1
+! jcall PlatformBitmapBaseFactory__clinit 0
+! jcall PlatformBitmapBaseFactory__init_0 1
+! jcall jgetf_ARGB_8888 1
+! jcall jgetf_bitmapConfig 1
+! jcall jm_getBitmap_0 1
+! jcall jnew 2
+

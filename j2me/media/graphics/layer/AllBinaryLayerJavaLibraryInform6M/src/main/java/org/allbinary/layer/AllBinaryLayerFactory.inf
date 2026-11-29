@@ -1,0 +1,61 @@
+! jpackage org.allbinary.layer
+! jclass AllBinaryLayerFactory extends Object implements AllBinaryLayerFactoryInterface
+! jfield AllBinaryLayerFactory rectangle
+Global AllBinaryLayerFactory__sinit = 0;
+! jfn AllBinaryLayerFactory__clinit 0
+[ AllBinaryLayerFactory__clinit;
+    if ((AllBinaryLayerFactory__sinit ~= 0)) {
+        return 0;
+    }
+    AllBinaryLayerFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn AllBinaryLayerFactory__initFields 1
+[ AllBinaryLayerFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn AllBinaryLayerFactory__init_1 2
+[ AllBinaryLayerFactory__init_1 this p_rectangle l_rectangle;
+    l_rectangle = p_rectangle;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AllBinaryLayerFactory__initFields(this);
+    AllBinaryLayerFactory__uset_rectangle(this, l_rectangle);
+    return 0;
+    return 0;
+];
+! jfn AllBinaryLayerFactory__new_1 1
+[ AllBinaryLayerFactory__new_1 p_rectangle this;
+    AllBinaryLayerFactory__clinit();
+    this = jnew(jcid_AllBinaryLayerFactory, jsize_AllBinaryLayerFactory);
+    AllBinaryLayerFactory__init_1(this, p_rectangle);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AllBinaryLayerFactory__m_getInstance_0 1
+[ AllBinaryLayerFactory__m_getInstance_0 this;
+    return AllBinaryLayer__new_3(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), AllBinaryLayerFactory__uget_rectangle(this), ViewPosition__s_getInstanceD_0());
+    return 0;
+    return 0;
+];
+! jcall AllBinaryLayerFactory__clinit 0
+! jcall AllBinaryLayerFactory__initFields 1
+! jcall AllBinaryLayerFactory__init_1 2
+! jcall AllBinaryLayerFactory__uget_rectangle 1
+! jcall AllBinaryLayerFactory__uset_rectangle 2
+! jcall AllBinaryLayer__new_3 3
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StringUtil__s_getInstance_0 0
+! jcall ViewPosition__s_getInstanceD_0 0
+! jcall jgetf_EMPTY_STRING 1
+! jcall jnew 2
+

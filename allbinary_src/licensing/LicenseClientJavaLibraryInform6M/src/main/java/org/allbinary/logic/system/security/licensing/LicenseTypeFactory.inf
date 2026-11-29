@@ -1,0 +1,110 @@
+! jpackage org.allbinary.logic.system.security.licensing
+! jclass LicenseTypeFactory extends Object
+! jfield LicenseTypeFactory UNKNOWN DEMO NORMAL
+Global LicenseTypeFactory__sinit = 0;
+Global LicenseTypeFactory__sv_instance = 0;
+! jfn LicenseTypeFactory__sget_instance 0
+[ LicenseTypeFactory__sget_instance;
+    LicenseTypeFactory__clinit();
+    return LicenseTypeFactory__sv_instance;
+    return 0;
+];
+! jfn LicenseTypeFactory__sset_instance 1
+[ LicenseTypeFactory__sset_instance v;
+    LicenseTypeFactory__clinit();
+    LicenseTypeFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn LicenseTypeFactory__clinit 0
+[ LicenseTypeFactory__clinit;
+    if ((LicenseTypeFactory__sinit ~= 0)) {
+        return 0;
+    }
+    LicenseTypeFactory__sinit = 1;
+    Object__clinit();
+    LicenseTypeFactory__sv_instance = LicenseTypeFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn LicenseTypeFactory__initFields 1
+[ LicenseTypeFactory__initFields this;
+    LicenseTypeFactory__uset_UNKNOWN(this, LicenseType__new_1(jgetf_UNKNOWN(CommonStrings__s_getInstance_0())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    LicenseTypeFactory__uset_DEMO(this, LicenseType__new_1(jr_str(jr_lit(jls_f0258b6685684c11))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    LicenseTypeFactory__uset_NORMAL(this, LicenseType__new_1(jr_str(jr_lit(jls_960b44c579bc2f68))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn LicenseTypeFactory__init_0 1
+[ LicenseTypeFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return LicenseTypeFactory__initFields(this);
+    return 0;
+];
+! jfn LicenseTypeFactory__new_0 0
+[ LicenseTypeFactory__new_0 this;
+    LicenseTypeFactory__clinit();
+    this = jnew(jcid_LicenseTypeFactory, jsize_LicenseTypeFactory);
+    LicenseTypeFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn LicenseTypeFactory__s_getInstance_0 0
+[ LicenseTypeFactory__s_getInstance_0;
+    LicenseTypeFactory__clinit();
+    return LicenseTypeFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn LicenseTypeFactory__m_getInstance_1__pS 2
+[ LicenseTypeFactory__m_getInstance_1__pS this p_name l_name;
+    l_name = p_name;
+    if ((jm_compareTo_1__hS(jm_getName_0(LicenseTypeFactory__uget_DEMO(this)), l_name) == 0)) {
+        return LicenseTypeFactory__uget_DEMO(this);
+    }
+    else if ((jm_compareTo_1__hS(jm_getName_0(LicenseTypeFactory__uget_NORMAL(this)), l_name) == 0)) {
+        return LicenseTypeFactory__uget_NORMAL(this);
+    }
+    return LicenseTypeFactory__uget_UNKNOWN(this);
+    return 0;
+    return 0;
+];
+! jstr jls_960b44c579bc2f68 78 111 114 109 97 108
+! jstr jls_f0258b6685684c11 68 101 109 111
+! jcall CommonStrings__s_getInstance_0 0
+! jcall LicenseTypeFactory__clinit 0
+! jcall LicenseTypeFactory__initFields 1
+! jcall LicenseTypeFactory__init_0 1
+! jcall LicenseTypeFactory__new_0 0
+! jcall LicenseTypeFactory__sget_instance 0
+! jcall LicenseTypeFactory__uget_DEMO 1
+! jcall LicenseTypeFactory__uget_NORMAL 1
+! jcall LicenseTypeFactory__uget_UNKNOWN 1
+! jcall LicenseTypeFactory__uset_DEMO 2
+! jcall LicenseTypeFactory__uset_NORMAL 2
+! jcall LicenseTypeFactory__uset_UNKNOWN 2
+! jcall LicenseType__new_1 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jgetf_UNKNOWN 1
+! jcall jm_compareTo_1__hS 2
+! jcall jm_getName_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

@@ -1,0 +1,118 @@
+! jpackage org.allbinary.animation
+! jclass FixedPoint extends Object
+! jfield FixedPoint ONE
+Global FixedPoint__sinit = 0;
+Global FixedPoint__sv_instance = 0;
+! jfn FixedPoint__sget_instance 0
+[ FixedPoint__sget_instance;
+    FixedPoint__clinit();
+    return FixedPoint__sv_instance;
+    return 0;
+];
+! jfn FixedPoint__sset_instance 1
+[ FixedPoint__sset_instance v;
+    FixedPoint__clinit();
+    FixedPoint__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn FixedPoint__clinit 0
+[ FixedPoint__clinit;
+    if ((FixedPoint__sinit ~= 0)) {
+        return 0;
+    }
+    FixedPoint__sinit = 1;
+    Object__clinit();
+    FixedPoint__sv_instance = FixedPoint__new_0();
+    return 0;
+    return 0;
+];
+! jfn FixedPoint__initFields 1
+[ FixedPoint__initFields this;
+    FixedPoint__uset_ONE(this, jishl(1, 16));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn FixedPoint__init_0 1
+[ FixedPoint__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return FixedPoint__initFields(this);
+    return 0;
+];
+! jfn FixedPoint__new_0 0
+[ FixedPoint__new_0 this;
+    FixedPoint__clinit();
+    this = jnew(jcid_FixedPoint, jsize_FixedPoint);
+    FixedPoint__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn FixedPoint__s_getInstance_0 0
+[ FixedPoint__s_getInstance_0;
+    FixedPoint__clinit();
+    return FixedPoint__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn FixedPoint__m_toFixed_1__pD 2
+[ FixedPoint__m_toFixed_1__pD this p_val l_val;
+    l_val = p_val;
+    return jr_d2i((jr_fmul(l_val, $47800000)));
+    return 0;
+    return 0;
+];
+! jfn FixedPoint__m_toFixed_1__pD 2
+[ FixedPoint__m_toFixed_1__pD this p_val l_val;
+    l_val = p_val;
+    return jr_d2i((jr_fmul(l_val, $47800000)));
+    return 0;
+    return 0;
+];
+! jfn FixedPoint__m_mul_2__pII 3
+[ FixedPoint__m_mul_2__pII this p_a p_b l_a l_b;
+    l_a = p_a;
+    l_b = p_b;
+    return (jlshr(((l_a * l_b)), 16));
+    return 0;
+    return 0;
+];
+! jfn FixedPoint__m_div_2__pII 3
+[ FixedPoint__m_div_2__pII this p_a p_b l_a l_b;
+    l_a = p_a;
+    l_b = p_b;
+    return (jldiv((jlshl((l_a), 16)), l_b));
+    return 0;
+    return 0;
+];
+! jfn FixedPoint__m_toInt_1__pI 2
+[ FixedPoint__m_toInt_1__pI this p_fixed l_fixed;
+    l_fixed = p_fixed;
+    return jishr(l_fixed, 16);
+    return 0;
+    return 0;
+];
+! jcall FixedPoint__clinit 0
+! jcall FixedPoint__initFields 1
+! jcall FixedPoint__init_0 1
+! jcall FixedPoint__new_0 0
+! jcall FixedPoint__sget_instance 0
+! jcall FixedPoint__uset_ONE 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jishl 2
+! jcall jishr 2
+! jcall jldiv 2
+! jcall jlshl 2
+! jcall jlshr 2
+! jcall jnew 2
+! jcall jr_d2i 1
+

@@ -1,0 +1,113 @@
+! jpackage org.allbinary.input.motion.gesture
+! jclass TrackballMotionGestureFactory extends Object
+! jfield TrackballMotionGestureFactory LEFT RIGHT UP DOWN
+Global TrackballMotionGestureFactory__sinit = 0;
+Global TrackballMotionGestureFactory__sv_instance = 0;
+! jfn TrackballMotionGestureFactory__sget_instance 0
+[ TrackballMotionGestureFactory__sget_instance;
+    TrackballMotionGestureFactory__clinit();
+    return TrackballMotionGestureFactory__sv_instance;
+    return 0;
+];
+! jfn TrackballMotionGestureFactory__sset_instance 1
+[ TrackballMotionGestureFactory__sset_instance v;
+    TrackballMotionGestureFactory__clinit();
+    TrackballMotionGestureFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn TrackballMotionGestureFactory__clinit 0
+[ TrackballMotionGestureFactory__clinit;
+    if ((TrackballMotionGestureFactory__sinit ~= 0)) {
+        return 0;
+    }
+    TrackballMotionGestureFactory__sinit = 1;
+    Object__clinit();
+    TrackballMotionGestureFactory__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    return 0;
+    return 0;
+];
+! jfn TrackballMotionGestureFactory__initFields 1
+[ TrackballMotionGestureFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn TrackballMotionGestureFactory__s_getInstance_0 0
+[ TrackballMotionGestureFactory__s_getInstance_0;
+    TrackballMotionGestureFactory__clinit();
+    if ((TrackballMotionGestureFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))) {
+        TrackballMotionGestureFactory__sset_instance(TrackballMotionGestureFactory__new_0());
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return TrackballMotionGestureFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn TrackballMotionGestureFactory__init_0 1
+[ TrackballMotionGestureFactory__init_0 this l_MAX;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TrackballMotionGestureFactory__initFields(this);
+    l_MAX = jgetf_MAX(InputFactory__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TrackballMotionGestureFactory__uset_LEFT(this, MotionGestureInput__new_2((l_MAX - 26), jr_str(jr_lit(jls_e8978f09b569566c))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TrackballMotionGestureFactory__uset_RIGHT(this, MotionGestureInput__new_2((l_MAX - 27), jr_str(jr_lit(jls_f9cfb0624b4204bd))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TrackballMotionGestureFactory__uset_UP(this, MotionGestureInput__new_2((l_MAX - 28), jr_str(jr_lit(jls_8b7f32d87a80e963))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TrackballMotionGestureFactory__uset_DOWN(this, MotionGestureInput__new_2((l_MAX - 29), jr_str(jr_lit(jls_dade2ca291c20b67))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TrackballMotionGestureFactory__new_0 0
+[ TrackballMotionGestureFactory__new_0 this;
+    TrackballMotionGestureFactory__clinit();
+    this = jnew(jcid_TrackballMotionGestureFactory, jsize_TrackballMotionGestureFactory);
+    TrackballMotionGestureFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jstr jls_8b7f32d87a80e963 85 112 32 84 114 97 99 107 98 97 108 108
+! jstr jls_dade2ca291c20b67 68 32 84 114 97 99 107 98 97 108 108
+! jstr jls_e8978f09b569566c 76 32 84 114 97 99 107 98 97 108 108
+! jstr jls_f9cfb0624b4204bd 82 32 84 114 97 99 107 98 97 108 108
+! jcall InputFactory__s_getInstance_0 0
+! jcall MotionGestureInput__new_2 2
+! jcall NullUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall TrackballMotionGestureFactory__clinit 0
+! jcall TrackballMotionGestureFactory__initFields 1
+! jcall TrackballMotionGestureFactory__init_0 1
+! jcall TrackballMotionGestureFactory__new_0 0
+! jcall TrackballMotionGestureFactory__sget_instance 0
+! jcall TrackballMotionGestureFactory__sset_instance 1
+! jcall TrackballMotionGestureFactory__uset_DOWN 2
+! jcall TrackballMotionGestureFactory__uset_LEFT 2
+! jcall TrackballMotionGestureFactory__uset_RIGHT 2
+! jcall TrackballMotionGestureFactory__uset_UP 2
+! jcall jgetf_MAX 1
+! jcall jgetf_NULL_OBJECT 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

@@ -1,0 +1,133 @@
+! jpackage org.allbinary.business.context.configuration
+! jclass ContextConfigurationView extends Object implements DomNodeInterface
+! jfield ContextConfigurationView contextConfigurationInterface
+Global ContextConfigurationView__sinit = 0;
+! jfn ContextConfigurationView__clinit 0
+[ ContextConfigurationView__clinit;
+    if ((ContextConfigurationView__sinit ~= 0)) {
+        return 0;
+    }
+    ContextConfigurationView__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn ContextConfigurationView__initFields 1
+[ ContextConfigurationView__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ContextConfigurationView__init_1 2
+[ ContextConfigurationView__init_1 this p_node l_node l_childNodeList l_emailConfigurationNode l_emailServerConfigurationView;
+    l_node = p_node;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ContextConfigurationView__initFields(this);
+    l_childNodeList = jm_getChildNodes_0(l_node);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ContextConfigurationView__uset_contextConfigurationInterface(this, ContextConfiguration__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_emailConfigurationNode = DomSearchHelper__s_getNode_2__hSO(EmailServerConfigurationData__sget_NAME(), l_childNodeList);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_emailServerConfigurationView = EmailServerConfigurationView__new_1(l_emailConfigurationNode);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setEmailServerConfigurationInterface_1__hO(ContextConfigurationView__uget_contextConfigurationInterface(this), jm_getEmailConfigurationInterface_0(l_emailServerConfigurationView));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ContextConfigurationView__new_1 1
+[ ContextConfigurationView__new_1 p_node this;
+    ContextConfigurationView__clinit();
+    this = jnew(jcid_ContextConfigurationView, jsize_ContextConfigurationView);
+    ContextConfigurationView__init_1(this, p_node);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ContextConfigurationView__init_b_1 2
+[ ContextConfigurationView__init_b_1 this p_contextConfigurationInterface l_contextConfigurationInterface;
+    l_contextConfigurationInterface = p_contextConfigurationInterface;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ContextConfigurationView__initFields(this);
+    ContextConfigurationView__uset_contextConfigurationInterface(this, l_contextConfigurationInterface);
+    return 0;
+    return 0;
+];
+! jfn ContextConfigurationView__new_b_1 1
+[ ContextConfigurationView__new_b_1 p_contextConfigurationInterface this;
+    ContextConfigurationView__clinit();
+    this = jnew(jcid_ContextConfigurationView, jsize_ContextConfigurationView);
+    ContextConfigurationView__init_b_1(this, p_contextConfigurationInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ContextConfigurationView__m_getContextConfigurationInterface_0 1
+[ ContextConfigurationView__m_getContextConfigurationInterface_0 this;
+    return ContextConfigurationView__uget_contextConfigurationInterface(this);
+    return 0;
+    return 0;
+];
+! jfn ContextConfigurationView__m_toXmlNode_1__pO 2
+[ ContextConfigurationView__m_toXmlNode_1__pO this p_document l_document l_node l_emailServerConfigurationView;
+    l_document = p_document;
+    l_node = jm_createElement_1__hS(l_document, jgetf_NAME(ContextConfigurationData__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_emailServerConfigurationView = EmailServerConfigurationView__new_1(jm_getEmailServerConfigurationInterface_0(jm_getContextConfigurationInterface_0(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_emailServerConfigurationView, l_document));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_node;
+    return 0;
+    return 0;
+];
+! jcall ContextConfigurationData__s_getInstance_0 0
+! jcall ContextConfigurationView__clinit 0
+! jcall ContextConfigurationView__initFields 1
+! jcall ContextConfigurationView__init_1 2
+! jcall ContextConfigurationView__init_b_1 2
+! jcall ContextConfigurationView__uget_contextConfigurationInterface 1
+! jcall ContextConfigurationView__uset_contextConfigurationInterface 2
+! jcall ContextConfiguration__new_0 0
+! jcall DomSearchHelper__s_getNode_2__hSO 2
+! jcall EmailServerConfigurationData__sget_NAME 0
+! jcall EmailServerConfigurationView__new_1 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jgetf_NAME 1
+! jcall jm_appendChild_1__hU 2
+! jcall jm_createElement_1__hS 2
+! jcall jm_getChildNodes_0 1
+! jcall jm_getContextConfigurationInterface_0 1
+! jcall jm_getEmailConfigurationInterface_0 1
+! jcall jm_getEmailServerConfigurationInterface_0 1
+! jcall jm_setEmailServerConfigurationInterface_1__hO 2
+! jcall jm_toXmlNode_1__hO 2
+! jcall jnew 2
+

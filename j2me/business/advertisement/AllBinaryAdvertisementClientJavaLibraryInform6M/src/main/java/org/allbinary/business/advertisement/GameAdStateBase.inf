@@ -1,0 +1,196 @@
+! jpackage org.allbinary.business.advertisement
+! jclass GameAdStateBase extends Object
+! jfield GameAdStateBase adConfigurationP advertisementsP okayToShowAdsP
+Global GameAdStateBase__sinit = 0;
+! jfn GameAdStateBase__clinit 0
+[ GameAdStateBase__clinit;
+    if ((GameAdStateBase__sinit ~= 0)) {
+        return 0;
+    }
+    GameAdStateBase__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn GameAdStateBase__initFields 1
+[ GameAdStateBase__initFields this;
+    GameAdStateBase__uset_advertisementsP(this, Advertisements__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GameAdStateBase__init_1 2
+[ GameAdStateBase__init_1 this p_adConfiguration l_adConfiguration;
+    l_adConfiguration = p_adConfiguration;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GameAdStateBase__initFields(this);
+    GameAdStateBase__uset_adConfigurationP(this, l_adConfiguration);
+    return 0;
+    return 0;
+];
+! jfn GameAdStateBase__new_1 1
+[ GameAdStateBase__new_1 p_adConfiguration this;
+    GameAdStateBase__clinit();
+    this = jnew(jcid_GameAdStateBase, jsize_GameAdStateBase);
+    GameAdStateBase__init_1(this, p_adConfiguration);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn GameAdStateBase__m_initViewArray_1__pA 2
+[ GameAdStateBase__m_initViewArray_1__pA this p_viewArray l_viewArray;
+    l_viewArray = p_viewArray;
+    return 0;
+    return 0;
+];
+! jfn GameAdStateBase__m_onStart_1__pO 2
+[ GameAdStateBase__m_onStart_1__pO this p_anyType l_anyType;
+    l_anyType = p_anyType;
+    jm_init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GameAdStateBase__m_init_0 1
+[ GameAdStateBase__m_init_0 this;
+    return 0;
+    return 0;
+];
+! jfn GameAdStateBase__m_isShowingAtLocation_1__pI 2
+[ GameAdStateBase__m_isShowingAtLocation_1__pI this p_location l_location;
+    l_location = p_location;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn GameAdStateBase__m_isShowingAt_0 1
+[ GameAdStateBase__m_isShowingAt_0 this;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn GameAdStateBase__m_show_0 1
+[ GameAdStateBase__m_show_0 this;
+    return 0;
+    return 0;
+];
+! jfn GameAdStateBase__m_hide_0 1
+[ GameAdStateBase__m_hide_0 this;
+    return 0;
+    return 0;
+];
+! jfn GameAdStateBase__m_onEvent_1__pO 2
+[ GameAdStateBase__m_onEvent_1__pO this p_eventObject l_eventObject;
+    l_eventObject = p_eventObject;
+    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GameAdStateBase__m_processAdState_2__pOO 3
+[ GameAdStateBase__m_processAdState_2__pOO this p_gameState p_gameType l_gameState l_gameType;
+    l_gameState = p_gameState;
+    l_gameType = p_gameType;
+    return 0;
+    return 0;
+];
+! jfn GameAdStateBase__m_processPageAdState_0 1
+[ GameAdStateBase__m_processPageAdState_0 this;
+    return 0;
+    return 0;
+];
+! jfn GameAdStateBase__m_playingAdState_0 1
+[ GameAdStateBase__m_playingAdState_0 this;
+    return 0;
+    return 0;
+];
+! jfn GameAdStateBase__m_playingAdStateWH_2__pII 3
+[ GameAdStateBase__m_playingAdStateWH_2__pII this p_width p_height l_width l_height;
+    l_width = p_width;
+    l_height = p_height;
+    return 0;
+    return 0;
+];
+! jfn GameAdStateBase__m_notPlayingAdState_0 1
+[ GameAdStateBase__m_notPlayingAdState_0 this;
+    return 0;
+    return 0;
+];
+! jfn GameAdStateBase__m_setGameIsReady_1__pZ 2
+[ GameAdStateBase__m_setGameIsReady_1__pZ this p_gameIsReady l_gameIsReady;
+    l_gameIsReady = p_gameIsReady;
+    return 0;
+    return 0;
+];
+! jfn GameAdStateBase__m_isGameIsReady_0 1
+[ GameAdStateBase__m_isGameIsReady_0 this;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn GameAdStateBase__m_getAdvertisements_0 1
+[ GameAdStateBase__m_getAdvertisements_0 this;
+    return GameAdStateBase__uget_advertisementsP(this);
+    return 0;
+    return 0;
+];
+! jfn GameAdStateBase__m_getAdConfiguration_0 1
+[ GameAdStateBase__m_getAdConfiguration_0 this;
+    return GameAdStateBase__uget_adConfigurationP(this);
+    return 0;
+    return 0;
+];
+! jfn GameAdStateBase__m_isOkayToShowPageAd_0 1
+[ GameAdStateBase__m_isOkayToShowPageAd_0 this;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn GameAdStateBase__m_setOkayToShowAds_1__pZ 2
+[ GameAdStateBase__m_setOkayToShowAds_1__pZ this p_okayToShowAds l_okayToShowAds;
+    l_okayToShowAds = p_okayToShowAds;
+    GameAdStateBase__uset_okayToShowAdsP(this, l_okayToShowAds);
+    return 0;
+    return 0;
+];
+! jfn GameAdStateBase__m_isOkayToShowAds_0 1
+[ GameAdStateBase__m_isOkayToShowAds_0 this;
+    return GameAdStateBase__uget_okayToShowAdsP(this);
+    return 0;
+    return 0;
+];
+! jfn GameAdStateBase__m_isEnabled_0 1
+[ GameAdStateBase__m_isEnabled_0 this;
+    return 0;
+    return 0;
+    return 0;
+];
+! jcall Advertisements__new_0 0
+! jcall EventStrings__s_getInstance_0 0
+! jcall ForcedLogUtil__s_log_2__hSO 2
+! jcall GameAdStateBase__clinit 0
+! jcall GameAdStateBase__initFields 1
+! jcall GameAdStateBase__init_1 2
+! jcall GameAdStateBase__uget_adConfigurationP 1
+! jcall GameAdStateBase__uget_advertisementsP 1
+! jcall GameAdStateBase__uget_okayToShowAdsP 1
+! jcall GameAdStateBase__uset_adConfigurationP 2
+! jcall GameAdStateBase__uset_advertisementsP 2
+! jcall GameAdStateBase__uset_okayToShowAdsP 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jgetf_PERFORMANCE_MESSAGE 1
+! jcall jm_init_0 1
+! jcall jnew 2
+

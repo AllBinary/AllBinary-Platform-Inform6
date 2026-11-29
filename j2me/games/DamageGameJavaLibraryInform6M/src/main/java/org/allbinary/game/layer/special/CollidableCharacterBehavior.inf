@@ -1,0 +1,96 @@
+! jpackage org.allbinary.game.layer.special
+! jclass CollidableCharacterBehavior extends CollidableDestroyableDamageableBehavior
+Global CollidableCharacterBehavior__sinit = 0;
+! jfn CollidableCharacterBehavior__clinit 0
+[ CollidableCharacterBehavior__clinit;
+    if ((CollidableCharacterBehavior__sinit ~= 0)) {
+        return 0;
+    }
+    CollidableCharacterBehavior__sinit = 1;
+    CollidableDestroyableDamageableBehavior__clinit();
+    return 0;
+    return 0;
+];
+! jfn CollidableCharacterBehavior__initFields 1
+[ CollidableCharacterBehavior__initFields this;
+    return 0;
+    return 0;
+];
+! jfn CollidableCharacterBehavior__init_1 2
+[ CollidableCharacterBehavior__init_1 this p_collidable l_collidable;
+    l_collidable = p_collidable;
+    CollidableDestroyableDamageableBehavior__init_1(this, l_collidable);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CollidableCharacterBehavior__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn CollidableCharacterBehavior__new_1 1
+[ CollidableCharacterBehavior__new_1 p_collidable this;
+    CollidableCharacterBehavior__clinit();
+    this = jnew(jcid_CollidableCharacterBehavior, jsize_CollidableCharacterBehavior);
+    CollidableCharacterBehavior__init_1(this, p_collidable);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn CollidableCharacterBehavior__m_collide_2__pOO 3
+[ CollidableCharacterBehavior__m_collide_2__pOO this p_ownerLayer p_collidableInterfaceCompositeInterface l_ownerLayer l_collidableInterfaceCompositeInterface l_collisionTypeFactory l_collisionType l_collidableDestroyableDamageableLayer;
+    l_ownerLayer = p_ownerLayer;
+    l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface;
+    l_collisionTypeFactory = CollisionTypeFactory__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_collisionType = jm_getCollisionTypeWith_1__hO(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((l_collisionType == jgetf_PICKUP(l_collisionTypeFactory))) {
+        l_collidableDestroyableDamageableLayer = l_ownerLayer;
+        jm_doPickupLayer_1__hO(jm_getPickupBehavior_0(l_collidableDestroyableDamageableLayer), l_collidableInterfaceCompositeInterface);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    else {
+        CollidableDestroyableDamageableBehavior__m_collide_2__hOO(this, l_ownerLayer, l_collidableInterfaceCompositeInterface);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn CollidableCharacterBehavior__m_collideInterface_2__pOO 3
+[ CollidableCharacterBehavior__m_collideInterface_2__pOO this p_ownerLayer p_collidableInterfaceCompositeInterface l_ownerLayer l_collidableInterfaceCompositeInterface;
+    l_ownerLayer = p_ownerLayer;
+    l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface;
+    ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(CollidableCharacterBehavior__uget_commonStrings(this)), this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall CollidableCharacterBehavior__clinit 0
+! jcall CollidableCharacterBehavior__initFields 1
+! jcall CollidableCharacterBehavior__init_1 2
+! jcall CollidableCharacterBehavior__uget_commonStrings 1
+! jcall CollidableDestroyableDamageableBehavior__clinit 0
+! jcall CollidableDestroyableDamageableBehavior__init_1 2
+! jcall CollidableDestroyableDamageableBehavior__m_collide_2__hOO 3
+! jcall CollisionTypeFactory__s_getInstance_0 0
+! jcall ForcedLogUtil__s_log_2__hSO 2
+! jcall jgetf_NOT_IMPLEMENTED 1
+! jcall jgetf_PICKUP 1
+! jcall jm_doPickupLayer_1__hO 2
+! jcall jm_getCollidableInferface_0 1
+! jcall jm_getCollisionTypeWith_1__hO 2
+! jcall jm_getPickupBehavior_0 1
+! jcall jnew 2
+

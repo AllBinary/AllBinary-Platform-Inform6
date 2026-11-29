@@ -1,0 +1,60 @@
+! jpackage org.allbinary.game.layer.special
+! jclass SpecialFireGameInputProcessor extends SpecialGameInputProcessor
+Global SpecialFireGameInputProcessor__sinit = 0;
+! jfn SpecialFireGameInputProcessor__clinit 0
+[ SpecialFireGameInputProcessor__clinit;
+    if ((SpecialFireGameInputProcessor__sinit ~= 0)) {
+        return 0;
+    }
+    SpecialFireGameInputProcessor__sinit = 1;
+    SpecialGameInputProcessor__clinit();
+    return 0;
+    return 0;
+];
+! jfn SpecialFireGameInputProcessor__initFields 1
+[ SpecialFireGameInputProcessor__initFields this;
+    return 0;
+    return 0;
+];
+! jfn SpecialFireGameInputProcessor__init_1 2
+[ SpecialFireGameInputProcessor__init_1 this p_collidableDestroyableDamageableLayer l_collidableDestroyableDamageableLayer;
+    l_collidableDestroyableDamageableLayer = p_collidableDestroyableDamageableLayer;
+    SpecialGameInputProcessor__init_1(this, l_collidableDestroyableDamageableLayer);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    SpecialFireGameInputProcessor__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn SpecialFireGameInputProcessor__new_1 1
+[ SpecialFireGameInputProcessor__new_1 p_collidableDestroyableDamageableLayer this;
+    SpecialFireGameInputProcessor__clinit();
+    this = jnew(jcid_SpecialFireGameInputProcessor, jsize_SpecialFireGameInputProcessor);
+    SpecialFireGameInputProcessor__init_1(this, p_collidableDestroyableDamageableLayer);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn SpecialFireGameInputProcessor__m_processEvent_2__pOO 3
+[ SpecialFireGameInputProcessor__m_processEvent_2__pOO this p_allbinaryLayerManager p_gameKeyEvent l_allbinaryLayerManager l_gameKeyEvent;
+    l_allbinaryLayerManager = p_allbinaryLayerManager;
+    l_gameKeyEvent = p_gameKeyEvent;
+    jm_fire_2__hOO(SpecialFireGameInputProcessor__uget_collidableDestroyableDamageableLayer(this), l_allbinaryLayerManager, l_gameKeyEvent);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall SpecialFireGameInputProcessor__clinit 0
+! jcall SpecialFireGameInputProcessor__initFields 1
+! jcall SpecialFireGameInputProcessor__init_1 2
+! jcall SpecialFireGameInputProcessor__uget_collidableDestroyableDamageableLayer 1
+! jcall SpecialGameInputProcessor__clinit 0
+! jcall SpecialGameInputProcessor__init_1 2
+! jcall jm_fire_2__hOO 3
+! jcall jnew 2
+

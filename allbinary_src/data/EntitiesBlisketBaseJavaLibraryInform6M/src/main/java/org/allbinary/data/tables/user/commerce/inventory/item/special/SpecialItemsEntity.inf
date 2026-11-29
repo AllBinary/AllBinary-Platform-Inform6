@@ -1,0 +1,218 @@
+! jpackage org.allbinary.data.tables.user.commerce.inventory.item.special
+! jclass SpecialItemsEntity extends AbSqlBean implements SpecialItemsEntityInterface
+! jfield SpecialItemsEntity logUtil basicItemData tableName
+Global SpecialItemsEntity__sinit = 0;
+! jfn SpecialItemsEntity__clinit 0
+[ SpecialItemsEntity__clinit;
+    if ((SpecialItemsEntity__sinit ~= 0)) {
+        return 0;
+    }
+    SpecialItemsEntity__sinit = 1;
+    AbSqlBean__clinit();
+    return 0;
+    return 0;
+];
+! jfn SpecialItemsEntity__initFields 1
+[ SpecialItemsEntity__initFields this;
+    SpecialItemsEntity__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    SpecialItemsEntity__uset_basicItemData(this, BasicItemData__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    SpecialItemsEntity__uset_tableName(this, jr_str(jr_lit(jls_9dbdd6657cc5275d)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn SpecialItemsEntity__init_0 1
+[ SpecialItemsEntity__init_0 this;
+    AbSqlBean__init_1(this, InventoryDbInitInfo__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    SpecialItemsEntity__initFields(this);
+    jm_setTableName_1__hS(this, SpecialItemsEntity__uget_tableName(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn SpecialItemsEntity__new_0 0
+[ SpecialItemsEntity__new_0 this;
+    SpecialItemsEntity__clinit();
+    this = jnew(jcid_SpecialItemsEntity, jsize_SpecialItemsEntity);
+    SpecialItemsEntity__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn SpecialItemsEntity__m_insert_1__pO 2
+[ SpecialItemsEntity__m_insert_1__pO this p_values l_values l_e;
+    l_values = p_values;
+    while (1) {
+        AbSqlBean__m_insert_1__hO(this, l_values);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOU(SpecialItemsEntity__uget_logUtil(this), jgetf_SUCCESS(SpecialItemsEntity__uget_commonStrings(this)), this, SpecialItemsEntity__uget_INSERT(this));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOUU(SpecialItemsEntity__uget_logUtil(this), jgetf_FAILURE(SpecialItemsEntity__uget_commonStrings(this)), this, SpecialItemsEntity__uget_INSERT(this), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn SpecialItemsEntity__m_delete_1__pS 2
+[ SpecialItemsEntity__m_delete_1__pS this p_value l_value l_e;
+    l_value = p_value;
+    while (1) {
+        AbSqlBean__m_deleteWhere_2__hSS(this, jgetf_ID(SpecialItemsEntity__uget_basicItemData(this)), l_value);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(SpecialItemsEntity__uget_logUtil(this), jgetf_SUCCESS(SpecialItemsEntity__uget_commonStrings(this)), this, jgetf_delete(SpecialItemsEntity__uget_commonStrings(this)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(SpecialItemsEntity__uget_logUtil(this), jgetf_FAILURE(SpecialItemsEntity__uget_commonStrings(this)), this, jgetf_delete(SpecialItemsEntity__uget_commonStrings(this)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn SpecialItemsEntity__m_createTableStatement_0 1
+[ SpecialItemsEntity__m_createTableStatement_0 this l_stringBuffer;
+    l_stringBuffer = StringMaker__new_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringBuffer, jgetf_CREATE_TABLE(SpecialItemsEntity__uget_sqlStrings(this))), SpecialItemsEntity__uget_tableName(this)), jgetf_START(SpecialItemsEntity__uget_sqlStrings(this))), jgetf_ID(SpecialItemsEntity__uget_basicItemData(this))), jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL(SpecialItemsEntity__uget_sqlTypeStrings(this))), jgetf_NUMBER(SpecialItemsEntity__uget_basicItemData(this))), jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL(SpecialItemsEntity__uget_sqlTypeStrings(this))), jgetf_ENABLE(EntryData__s_getInstance_0())), jgetf_MAX_CHAR_COLUMN_NOT_NULL(SpecialItemsEntity__uget_sqlTypeStrings(this))), SpecialItemData__sget_START_TIME()), jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL(SpecialItemsEntity__uget_sqlTypeStrings(this))), SpecialItemData__sget_END_TIME()), jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL(SpecialItemsEntity__uget_sqlTypeStrings(this))), jgetf_PRICE(SpecialItemsEntity__uget_basicItemData(this))), jr_str(jr_lit(jls_09428069a230b7fe))), jgetf_TIMECREATED(EntryData__s_getInstance_0())), jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL(SpecialItemsEntity__uget_sqlTypeStrings(this))), jgetf_LASTMODIFIED(EntryData__s_getInstance_0())), jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL(SpecialItemsEntity__uget_sqlTypeStrings(this))), jgetf_PRIMARY_KEY(SpecialItemsEntity__uget_sqlStrings(this))), jgetf_ID(SpecialItemsEntity__uget_basicItemData(this))), jgetf_END(SpecialItemsEntity__uget_sqlStrings(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0;
+    return 0;
+];
+! jfn SpecialItemsEntity__m_createTable_0 1
+[ SpecialItemsEntity__m_createTable_0 this;
+    return AbSqlBean__m_createTable_1__hO(this, jm_createTableStatement_0(this));
+    return 0;
+    return 0;
+];
+! jfn SpecialItemsEntity__m_update_1__pO 2
+[ SpecialItemsEntity__m_update_1__pO this p_updatedValues l_updatedValues;
+    l_updatedValues = p_updatedValues;
+    AbSqlBean__m_updateWhere_3__hSOO(this, jgetf_ID(SpecialItemsEntity__uget_basicItemData(this)), jm_get_1__hS(l_updatedValues, jgetf_ID(SpecialItemsEntity__uget_basicItemData(this))), l_updatedValues);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn SpecialItemsEntity__m_dropTable_0 1
+[ SpecialItemsEntity__m_dropTable_0 this;
+    return AbSqlBean__m_dropTable_0(this);
+    return 0;
+    return 0;
+];
+! jstr jls_09428069a230b7fe 32 68 69 67 73 77 65 76 32 40 49 49 44 50 41 32 78 79 84 32 78 85 76 76 44
+! jstr jls_9dbdd6657cc5275d 115 112 101 99 105 97 108 105 116 101 109 115
+! jcall AbSqlBean__clinit 0
+! jcall AbSqlBean__init_1 2
+! jcall AbSqlBean__m_createTable_1__hO 2
+! jcall AbSqlBean__m_deleteWhere_2__hSS 3
+! jcall AbSqlBean__m_dropTable_0 1
+! jcall AbSqlBean__m_insert_1__hO 2
+! jcall AbSqlBean__m_updateWhere_3__hSOO 4
+! jcall BasicItemData__s_getInstance_0 0
+! jcall EntryData__s_getInstance_0 0
+! jcall InventoryDbInitInfo__new_0 0
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall SpecialItemData__sget_END_TIME 0
+! jcall SpecialItemData__sget_START_TIME 0
+! jcall SpecialItemsEntity__clinit 0
+! jcall SpecialItemsEntity__initFields 1
+! jcall SpecialItemsEntity__init_0 1
+! jcall SpecialItemsEntity__uget_INSERT 1
+! jcall SpecialItemsEntity__uget_basicItemData 1
+! jcall SpecialItemsEntity__uget_commonStrings 1
+! jcall SpecialItemsEntity__uget_logUtil 1
+! jcall SpecialItemsEntity__uget_sqlStrings 1
+! jcall SpecialItemsEntity__uget_sqlTypeStrings 1
+! jcall SpecialItemsEntity__uget_tableName 1
+! jcall SpecialItemsEntity__uset_basicItemData 2
+! jcall SpecialItemsEntity__uset_logUtil 2
+! jcall SpecialItemsEntity__uset_tableName 2
+! jcall StringMaker__new_0 0
+! jcall jgetf_CREATE_TABLE 1
+! jcall jgetf_ENABLE 1
+! jcall jgetf_END 1
+! jcall jgetf_FAILURE 1
+! jcall jgetf_ID 1
+! jcall jgetf_LASTMODIFIED 1
+! jcall jgetf_MAX_BIG_INT_UNSIGNED_NOT_NULL 1
+! jcall jgetf_MAX_CHAR_COLUMN_NOT_NULL 1
+! jcall jgetf_NUMBER 1
+! jcall jgetf_PRICE 1
+! jcall jgetf_PRIMARY_KEY 1
+! jcall jgetf_SQLLOGGING 1
+! jcall jgetf_START 1
+! jcall jgetf_SUCCESS 1
+! jcall jgetf_TIMECREATED 1
+! jcall jgetf_delete 1
+! jcall jm_append_1__hS 2
+! jcall jm_contains_1__hU 2
+! jcall jm_createTableStatement_0 1
+! jcall jm_get_1__hS 2
+! jcall jm_putF_3__hSOS 4
+! jcall jm_putF_3__hSOU 4
+! jcall jm_put_4__hSOSU 5
+! jcall jm_put_4__hSOUU 5
+! jcall jm_setTableName_1__hS 2
+! jcall jm_toString_0 1
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_lit 1
+! jcall jr_str 1
+

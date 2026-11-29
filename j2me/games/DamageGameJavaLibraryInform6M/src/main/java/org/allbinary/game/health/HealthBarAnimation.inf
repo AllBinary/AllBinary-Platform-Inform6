@@ -1,0 +1,160 @@
+! jpackage org.allbinary.game.health
+! jclass HealthBarAnimation extends Animation
+! jfield HealthBarAnimation basicColorFactory x2 thickness location allbinaryLayer
+Global HealthBarAnimation__sinit = 0;
+! jfn HealthBarAnimation__clinit 0
+[ HealthBarAnimation__clinit;
+    if ((HealthBarAnimation__sinit ~= 0)) {
+        return 0;
+    }
+    HealthBarAnimation__sinit = 1;
+    Animation__clinit();
+    return 0;
+    return 0;
+];
+! jfn HealthBarAnimation__initFields 1
+[ HealthBarAnimation__initFields this;
+    HealthBarAnimation__uset_basicColorFactory(this, BasicColorFactory__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn HealthBarAnimation__init_2 3
+[ HealthBarAnimation__init_2 this p_layerInterface p_location l_layerInterface l_location l_basicHudFactory;
+    l_layerInterface = p_layerInterface;
+    l_location = p_location;
+    Animation__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    HealthBarAnimation__initFields(this);
+    HealthBarAnimation__uset_allbinaryLayer(this, l_layerInterface);
+    HealthBarAnimation__uset_location(this, l_location);
+    l_basicHudFactory = BasicHudFactory__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if (((HealthBarAnimation__uget_location(this) ~= jgetf_TOPLEFT(l_basicHudFactory)) && (HealthBarAnimation__uget_location(this) ~= jgetf_BOTTOMLEFT(l_basicHudFactory)))) {
+        jthrow(Exception__new_1(jr_str(jr_lit(jls_f09c983cfa59a588))));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jm_getWidth_0(l_layerInterface) > 40)) {
+        HealthBarAnimation__uset_thickness(this, 3);
+    }
+    else if ((jm_getWidth_0(l_layerInterface) > 20)) {
+        HealthBarAnimation__uset_thickness(this, 2);
+    }
+    else {
+        HealthBarAnimation__uset_thickness(this, 1);
+    }
+    return 0;
+    return 0;
+];
+! jfn HealthBarAnimation__new_2 2
+[ HealthBarAnimation__new_2 p_layerInterface p_location this;
+    HealthBarAnimation__clinit();
+    this = jnew(jcid_HealthBarAnimation, jsize_HealthBarAnimation);
+    HealthBarAnimation__init_2(this, p_layerInterface, p_location);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn HealthBarAnimation__m_onHealthChange_1__pI 2
+[ HealthBarAnimation__m_onHealthChange_1__pI this p_newX2 l_newX2 l_quarter;
+    l_newX2 = p_newX2;
+    HealthBarAnimation__uset_x2(this, l_newX2);
+    l_quarter = (jishr(jm_getWidth_0(HealthBarAnimation__uget_allbinaryLayer(this)), 2));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((HealthBarAnimation__uget_x2(this) > (l_quarter * 3))) {
+        HealthBarAnimation__uset_basicColor(this, jgetf_GREEN(HealthBarAnimation__uget_basicColorFactory(this)));
+        HealthBarAnimation__uset_colorP(this, jm_intValue_0(HealthBarAnimation__uget_basicColor(this)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    else if ((HealthBarAnimation__uget_x2(this) > (l_quarter * 2))) {
+        HealthBarAnimation__uset_basicColor(this, jgetf_YELLOW(HealthBarAnimation__uget_basicColorFactory(this)));
+        HealthBarAnimation__uset_colorP(this, jm_intValue_0(HealthBarAnimation__uget_basicColor(this)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    else if ((HealthBarAnimation__uget_x2(this) > l_quarter)) {
+        HealthBarAnimation__uset_basicColor(this, jgetf_ORANGE(HealthBarAnimation__uget_basicColorFactory(this)));
+        HealthBarAnimation__uset_colorP(this, jm_intValue_0(HealthBarAnimation__uget_basicColor(this)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    else {
+        HealthBarAnimation__uset_basicColor(this, jgetf_RED(HealthBarAnimation__uget_basicColorFactory(this)));
+        HealthBarAnimation__uset_colorP(this, jm_intValue_0(HealthBarAnimation__uget_basicColor(this)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn HealthBarAnimation__m_getY_0 1
+[ HealthBarAnimation__m_getY_0 this l_basicHudFactory;
+    l_basicHudFactory = BasicHudFactory__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((HealthBarAnimation__uget_location(this) == jgetf_TOPLEFT(l_basicHudFactory))) {
+        return (jm_getY_0(jm_getViewPosition_0(HealthBarAnimation__uget_allbinaryLayer(this))) - 4);
+    }
+    else if ((HealthBarAnimation__uget_location(this) == jgetf_BOTTOMLEFT(l_basicHudFactory))) {
+        return (jm_getY2_0(jm_getViewPosition_0(HealthBarAnimation__uget_allbinaryLayer(this))) + 4);
+    }
+    return ($FFFFFFFF);
+    return 0;
+    return 0;
+];
+! jstr jls_f09c983cfa59a588 76 111 99 97 116 105 111 110 32 78 111 116 32 86 97 108 105 100
+! jcall Animation__clinit 0
+! jcall Animation__init_0 1
+! jcall BasicColorFactory__s_getInstance_0 0
+! jcall BasicHudFactory__s_getInstance_0 0
+! jcall Exception__new_1 1
+! jcall HealthBarAnimation__clinit 0
+! jcall HealthBarAnimation__initFields 1
+! jcall HealthBarAnimation__init_2 3
+! jcall HealthBarAnimation__uget_allbinaryLayer 1
+! jcall HealthBarAnimation__uget_basicColor 1
+! jcall HealthBarAnimation__uget_basicColorFactory 1
+! jcall HealthBarAnimation__uget_location 1
+! jcall HealthBarAnimation__uget_x2 1
+! jcall HealthBarAnimation__uset_allbinaryLayer 2
+! jcall HealthBarAnimation__uset_basicColor 2
+! jcall HealthBarAnimation__uset_basicColorFactory 2
+! jcall HealthBarAnimation__uset_colorP 2
+! jcall HealthBarAnimation__uset_location 2
+! jcall HealthBarAnimation__uset_thickness 2
+! jcall HealthBarAnimation__uset_x2 2
+! jcall jgetf_BOTTOMLEFT 1
+! jcall jgetf_GREEN 1
+! jcall jgetf_ORANGE 1
+! jcall jgetf_RED 1
+! jcall jgetf_TOPLEFT 1
+! jcall jgetf_YELLOW 1
+! jcall jishr 2
+! jcall jm_getViewPosition_0 1
+! jcall jm_getWidth_0 1
+! jcall jm_getY2_0 1
+! jcall jm_getY_0 1
+! jcall jm_intValue_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jthrow 1
+

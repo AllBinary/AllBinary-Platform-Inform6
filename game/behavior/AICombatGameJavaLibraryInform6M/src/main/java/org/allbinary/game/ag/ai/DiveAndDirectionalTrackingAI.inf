@@ -1,0 +1,697 @@
+! jpackage org.allbinary.game.ag.ai
+! jclass DiveAndDirectionalTrackingAI extends BasicAI implements TrackingEventListenerInterface DestroyedEventListenerInterface
+! jfield DiveAndDirectionalTrackingAI mathUtil directionFactory gameTickTimeDelayHelper timeDelayHelper list directionalInterface velocityInterface directionToKeyMap initialDropped diveP directionOfTarget MIN_DISTANCE lastTrackingLayerInterface artificialIntelligenceInterface aiVistor lastDirection
+Global DiveAndDirectionalTrackingAI__sinit = 0;
+! jfn DiveAndDirectionalTrackingAI__clinit 0
+[ DiveAndDirectionalTrackingAI__clinit;
+    if ((DiveAndDirectionalTrackingAI__sinit ~= 0)) {
+        return 0;
+    }
+    DiveAndDirectionalTrackingAI__sinit = 1;
+    BasicAI__clinit();
+    return 0;
+    return 0;
+];
+! jfn DiveAndDirectionalTrackingAI__initFields 1
+[ DiveAndDirectionalTrackingAI__initFields this;
+    DiveAndDirectionalTrackingAI__uset_mathUtil(this, MathUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    DiveAndDirectionalTrackingAI__uset_directionFactory(this, DirectionFactory__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    DiveAndDirectionalTrackingAI__uset_gameTickTimeDelayHelper(this, GameTickTimeDelayHelperFactory__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    DiveAndDirectionalTrackingAI__uset_timeDelayHelper(this, TimeDelayHelper__new_1(500));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    DiveAndDirectionalTrackingAI__uset_list(this, BasicArrayListD__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    DiveAndDirectionalTrackingAI__uset_directionToKeyMap(this, jr_ai4(jr_newArray(4), 0, Canvas__sget_LEFT(), Canvas__sget_DOWN(), Canvas__sget_UP(), Canvas__sget_RIGHT()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    DiveAndDirectionalTrackingAI__uset_directionOfTarget(this, Direction__s_getInstance_1__hI(0));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    DiveAndDirectionalTrackingAI__uset_MIN_DISTANCE(this, 40);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    DiveAndDirectionalTrackingAI__uset_lastTrackingLayerInterface(this, AllBinaryLayer__sget_NULL_ALLBINARY_LAYER());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    DiveAndDirectionalTrackingAI__uset_lastDirection(this, jgetf_NO_DIRECTION(DirectionFactory__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn DiveAndDirectionalTrackingAI__init_4 5
+[ DiveAndDirectionalTrackingAI__init_4 this p_ownerLayerInterface p_artificialIntelligenceInterface p_gameInput p_visitor l_ownerLayerInterface l_artificialIntelligenceInterface l_gameInput l_visitor l_directionalCompositeInterface l_velocityInterfaceCompositeInterface;
+    l_ownerLayerInterface = p_ownerLayerInterface;
+    l_artificialIntelligenceInterface = p_artificialIntelligenceInterface;
+    l_gameInput = p_gameInput;
+    l_visitor = p_visitor;
+    BasicAI__init_2(this, l_ownerLayerInterface, l_gameInput);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    DiveAndDirectionalTrackingAI__initFields(this);
+    DiveAndDirectionalTrackingAI__uset_aiVistor(this, l_visitor);
+    DiveAndDirectionalTrackingAI__uset_artificialIntelligenceInterface(this, l_artificialIntelligenceInterface);
+    l_directionalCompositeInterface = jm_getOwnerLayerInterface_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    DiveAndDirectionalTrackingAI__uset_directionalInterface(this, jm_getDirectionalInterface_0(l_directionalCompositeInterface));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_velocityInterfaceCompositeInterface = jm_getOwnerLayerInterface_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    DiveAndDirectionalTrackingAI__uset_velocityInterface(this, jm_getVelocityProperties_0(l_velocityInterfaceCompositeInterface));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_addListenerInterface_1__hO(DestroyedEventHandler__s_getInstance_0(), this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn DiveAndDirectionalTrackingAI__new_4 4
+[ DiveAndDirectionalTrackingAI__new_4 p_ownerLayerInterface p_artificialIntelligenceInterface p_gameInput p_visitor this;
+    DiveAndDirectionalTrackingAI__clinit();
+    this = jnew(jcid_DiveAndDirectionalTrackingAI, jsize_DiveAndDirectionalTrackingAI);
+    DiveAndDirectionalTrackingAI__init_4(this, p_ownerLayerInterface, p_artificialIntelligenceInterface, p_gameInput, p_visitor);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn DiveAndDirectionalTrackingAI__m_processAI_1__pO 2
+[ DiveAndDirectionalTrackingAI__m_processAI_1__pO this p_allBinaryLayerManager l_allBinaryLayerManager;
+    l_allBinaryLayerManager = p_allBinaryLayerManager;
+    if (jm_isBeyondTarget_0(this)) {
+        jm_init_0(this);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_zero_0(DiveAndDirectionalTrackingAI__uget_velocityInterface(this));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((~~ DiveAndDirectionalTrackingAI__uget_diveP(this))) {
+        jm_target_1__hO(this, l_allBinaryLayerManager);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    else {
+        jm_dive_0(this);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_attack_0(this);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    jm_clear_0(DiveAndDirectionalTrackingAI__uget_list(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn DiveAndDirectionalTrackingAI__m_init_0 1
+[ DiveAndDirectionalTrackingAI__m_init_0 this;
+    DiveAndDirectionalTrackingAI__uset_diveP(this, 0);
+    DiveAndDirectionalTrackingAI__uset_directionOfTarget(this, jgetf_NOT_BORDERED_WITH(DirectionFactory__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_addListenerInterface_1__hO(TrackingEventHandler__s_getInstance_0(), this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn DiveAndDirectionalTrackingAI__m_target_1__pO 2
+[ DiveAndDirectionalTrackingAI__m_target_1__pO this p_allBinaryLayerManager l_allBinaryLayerManager l_lastTrackingEvent l_layerInterface l_ownerLayerInterface l_groupArray l_ownerGroupArray l_x l_y l_yDistance l_xDistance l_directionFactory;
+    l_allBinaryLayerManager = p_allBinaryLayerManager;
+    if ((jm_size_0(DiveAndDirectionalTrackingAI__uget_list(this)) == 0)) {
+        return 0;
+    }
+    l_lastTrackingEvent = jm_removeAt_1__hI(DiveAndDirectionalTrackingAI__uget_list(this), 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    DiveAndDirectionalTrackingAI__uset_lastTrackingLayerInterface(this, jm_getLayerInterface_0(l_lastTrackingEvent));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_layerInterface = DiveAndDirectionalTrackingAI__uget_lastTrackingLayerInterface(this);
+    l_ownerLayerInterface = jm_getOwnerLayerInterface_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_groupArray = jm_getGroupInterface_0(l_layerInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_ownerGroupArray = jm_getGroupInterface_0(l_ownerLayerInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((l_groupArray == l_ownerGroupArray)) {
+        return 0;
+    }
+    l_x = jm_getXP_0(DiveAndDirectionalTrackingAI__uget_lastTrackingLayerInterface(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_y = jm_getYP_0(DiveAndDirectionalTrackingAI__uget_lastTrackingLayerInterface(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_yDistance = ((jm_getYP_0(l_ownerLayerInterface) - l_y) - jm_getHeight_0(l_ownerLayerInterface));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_xDistance = ((jm_getXP_0(l_ownerLayerInterface) - l_x) - jm_getWidth_0(l_ownerLayerInterface));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_directionFactory = DirectionFactory__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((jm_abs_1__hI(DiveAndDirectionalTrackingAI__uget_mathUtil(this), l_yDistance) > jm_abs_1__hI(DiveAndDirectionalTrackingAI__uget_mathUtil(this), l_xDistance))) {
+        if ((l_yDistance > DiveAndDirectionalTrackingAI__uget_MIN_DISTANCE(this))) {
+            DiveAndDirectionalTrackingAI__uset_directionOfTarget(this, jgetf_UP(l_directionFactory));
+        }
+        else if ((l_yDistance < (0 - DiveAndDirectionalTrackingAI__uget_MIN_DISTANCE(this)))) {
+            DiveAndDirectionalTrackingAI__uset_directionOfTarget(this, jgetf_DOWN(l_directionFactory));
+        }
+    }
+    else {
+        if ((l_xDistance > DiveAndDirectionalTrackingAI__uget_MIN_DISTANCE(this))) {
+            DiveAndDirectionalTrackingAI__uset_directionOfTarget(this, jgetf_LEFT(l_directionFactory));
+        }
+        else if ((l_xDistance < (0 - DiveAndDirectionalTrackingAI__uget_MIN_DISTANCE(this)))) {
+            DiveAndDirectionalTrackingAI__uset_directionOfTarget(this, jgetf_RIGHT(l_directionFactory));
+        }
+    }
+    if (((~~ DiveAndDirectionalTrackingAI__uget_initialDropped(this)) && (DiveAndDirectionalTrackingAI__uget_directionOfTarget(this) ~= jgetf_NOT_BORDERED_WITH(l_directionFactory)))) {
+        jm_drop_0(this);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if (DiveAndDirectionalTrackingAI__uget_initialDropped(this)) {
+        if (((DiveAndDirectionalTrackingAI__uget_directionOfTarget(this) == jgetf_UP(l_directionFactory)) || (DiveAndDirectionalTrackingAI__uget_directionOfTarget(this) == jgetf_DOWN(l_directionFactory)))) {
+            jm_verticalTargeting_1__hI(this, l_x);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        else if (((DiveAndDirectionalTrackingAI__uget_directionOfTarget(this) == jgetf_LEFT(l_directionFactory)) || (DiveAndDirectionalTrackingAI__uget_directionOfTarget(this) == jgetf_RIGHT(l_directionFactory)))) {
+            jm_horizontalTargeting_1__hI(this, l_y);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        else {
+            jm_processAI_1__hO(DiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface(this), l_allBinaryLayerManager);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn DiveAndDirectionalTrackingAI__m_verticalTargeting_1__pI 2
+[ DiveAndDirectionalTrackingAI__m_verticalTargeting_1__pI this p_x l_x l_ownerLayerInterface;
+    l_x = p_x;
+    l_ownerLayerInterface = jm_getOwnerLayerInterface_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((jm_getXP_0(l_ownerLayerInterface) < l_x)) {
+        jm_moveRight_0(this);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jm_getXP_0(l_ownerLayerInterface) > l_x)) {
+        jm_moveLeft_0(this);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if (((jm_getXP_0(l_ownerLayerInterface) > (l_x - 3)) && (jm_getXP_0(l_ownerLayerInterface) < (l_x + 3)))) {
+        jm_setDive_0(this);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn DiveAndDirectionalTrackingAI__m_horizontalTargeting_1__pI 2
+[ DiveAndDirectionalTrackingAI__m_horizontalTargeting_1__pI this p_y l_y l_ownerLayerInterface;
+    l_y = p_y;
+    l_ownerLayerInterface = jm_getOwnerLayerInterface_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((jm_getYP_0(l_ownerLayerInterface) < l_y)) {
+        jm_moveDown_0(this);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jm_getYP_0(l_ownerLayerInterface) > l_y)) {
+        jm_moveUp_0(this);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if (((jm_getYP_0(l_ownerLayerInterface) > (l_y - 3)) && (jm_getYP_0(l_ownerLayerInterface) < (l_y + 3)))) {
+        jm_setDive_0(this);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn DiveAndDirectionalTrackingAI__m_setDive_0 1
+[ DiveAndDirectionalTrackingAI__m_setDive_0 this;
+    DiveAndDirectionalTrackingAI__uset_diveP(this, 1);
+    jm_zero_0(DiveAndDirectionalTrackingAI__uget_velocityInterface(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_removeListener_1__hO(TrackingEventHandler__s_getInstance_0(), this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn DiveAndDirectionalTrackingAI__m_moveRight_0 1
+[ DiveAndDirectionalTrackingAI__m_moveRight_0 this;
+    jm_setLastDirection_1__hU(this, jgetf_RIGHT(DiveAndDirectionalTrackingAI__uget_directionFactory(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setFrameByDirection_1__hO(DiveAndDirectionalTrackingAI__uget_directionalInterface(this), DiveAndDirectionalTrackingAI__uget_lastDirection(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_visit_1__hO(DiveAndDirectionalTrackingAI__uget_aiVistor(this), this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn DiveAndDirectionalTrackingAI__m_moveLeft_0 1
+[ DiveAndDirectionalTrackingAI__m_moveLeft_0 this;
+    jm_setLastDirection_1__hU(this, jgetf_LEFT(DiveAndDirectionalTrackingAI__uget_directionFactory(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setFrameByDirection_1__hO(DiveAndDirectionalTrackingAI__uget_directionalInterface(this), DiveAndDirectionalTrackingAI__uget_lastDirection(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_visit_1__hO(DiveAndDirectionalTrackingAI__uget_aiVistor(this), this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn DiveAndDirectionalTrackingAI__m_moveDown_0 1
+[ DiveAndDirectionalTrackingAI__m_moveDown_0 this;
+    jm_setLastDirection_1__hU(this, jgetf_DOWN(DiveAndDirectionalTrackingAI__uget_directionFactory(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setFrameByDirection_1__hO(DiveAndDirectionalTrackingAI__uget_directionalInterface(this), DiveAndDirectionalTrackingAI__uget_lastDirection(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_visit_1__hO(DiveAndDirectionalTrackingAI__uget_aiVistor(this), this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn DiveAndDirectionalTrackingAI__m_moveUp_0 1
+[ DiveAndDirectionalTrackingAI__m_moveUp_0 this;
+    jm_setLastDirection_1__hU(this, jgetf_UP(DiveAndDirectionalTrackingAI__uget_directionFactory(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setFrameByDirection_1__hO(DiveAndDirectionalTrackingAI__uget_directionalInterface(this), DiveAndDirectionalTrackingAI__uget_lastDirection(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_visit_1__hO(DiveAndDirectionalTrackingAI__uget_aiVistor(this), this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn DiveAndDirectionalTrackingAI__m_dive_0 1
+[ DiveAndDirectionalTrackingAI__m_dive_0 this;
+    jm_setFrameByDirection_1__hO(DiveAndDirectionalTrackingAI__uget_directionalInterface(this), DiveAndDirectionalTrackingAI__uget_directionOfTarget(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_visit_1__hO(DiveAndDirectionalTrackingAI__uget_aiVistor(this), this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn DiveAndDirectionalTrackingAI__m_attack_0 1
+[ DiveAndDirectionalTrackingAI__m_attack_0 this;
+    BasicAI__m_processKeyAI_1__hI(this, Canvas__sget_KEY_NUM1());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn DiveAndDirectionalTrackingAI__m_drop_0 1
+[ DiveAndDirectionalTrackingAI__m_drop_0 this;
+    if (jm_isTime_1__hL(DiveAndDirectionalTrackingAI__uget_timeDelayHelper(this), jgetf_startTime(DiveAndDirectionalTrackingAI__uget_gameTickTimeDelayHelper(this)))) {
+        DiveAndDirectionalTrackingAI__uset_initialDropped(this, 1);
+        jm_visit_1__hO(DiveAndDirectionalTrackingAI__uget_aiVistor(this), this);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn DiveAndDirectionalTrackingAI__m_isBeyondTarget_0 1
+[ DiveAndDirectionalTrackingAI__m_isBeyondTarget_0 this;
+    if ((DiveAndDirectionalTrackingAI__uget_directionOfTarget(this) == jgetf_DOWN(DiveAndDirectionalTrackingAI__uget_directionFactory(this)))) {
+        if ((jm_getYP_0(jm_getOwnerLayerInterface_0(this)) > (jm_getYP_0(DiveAndDirectionalTrackingAI__uget_lastTrackingLayerInterface(this)) + DiveAndDirectionalTrackingAI__uget_MIN_DISTANCE(this)))) {
+            return 1;
+        }
+        else {
+            return 0;
+        }
+    }
+    else if ((DiveAndDirectionalTrackingAI__uget_directionOfTarget(this) == jgetf_UP(DiveAndDirectionalTrackingAI__uget_directionFactory(this)))) {
+        if ((jm_getYP_0(jm_getOwnerLayerInterface_0(this)) < (jm_getYP_0(DiveAndDirectionalTrackingAI__uget_lastTrackingLayerInterface(this)) + DiveAndDirectionalTrackingAI__uget_MIN_DISTANCE(this)))) {
+            return 1;
+        }
+        else {
+            return 0;
+        }
+    }
+    else if ((DiveAndDirectionalTrackingAI__uget_directionOfTarget(this) == jgetf_RIGHT(DiveAndDirectionalTrackingAI__uget_directionFactory(this)))) {
+        if ((jm_getXP_0(jm_getOwnerLayerInterface_0(this)) > (jm_getXP_0(DiveAndDirectionalTrackingAI__uget_lastTrackingLayerInterface(this)) + DiveAndDirectionalTrackingAI__uget_MIN_DISTANCE(this)))) {
+            return 1;
+        }
+        else {
+            return 0;
+        }
+    }
+    else if ((DiveAndDirectionalTrackingAI__uget_directionOfTarget(this) == jgetf_LEFT(DiveAndDirectionalTrackingAI__uget_directionFactory(this)))) {
+        if ((jm_getXP_0(jm_getOwnerLayerInterface_0(this)) < (jm_getXP_0(DiveAndDirectionalTrackingAI__uget_lastTrackingLayerInterface(this)) + DiveAndDirectionalTrackingAI__uget_MIN_DISTANCE(this)))) {
+            return 1;
+        }
+        else {
+            return 0;
+        }
+    }
+    else {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn DiveAndDirectionalTrackingAI__m_onEvent_1__pO 2
+[ DiveAndDirectionalTrackingAI__m_onEvent_1__pO this p_eventObject l_eventObject;
+    l_eventObject = p_eventObject;
+    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn DiveAndDirectionalTrackingAI__m_onMovement_1__pO 2
+[ DiveAndDirectionalTrackingAI__m_onMovement_1__pO this p_trackingEvent l_trackingEvent;
+    l_trackingEvent = p_trackingEvent;
+    jm_add_1__hO(DiveAndDirectionalTrackingAI__uget_list(this), l_trackingEvent);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO 2
+[ DiveAndDirectionalTrackingAI__m_onDestroyed_1__pO this p_destroyedEvent l_destroyedEvent;
+    l_destroyedEvent = p_destroyedEvent;
+    if ((jm_getOwnerLayerInterface_0(this) == jm_getLayerInterface_0(l_destroyedEvent))) {
+        jm_removeListener_1__hO(TrackingEventHandler__s_getInstance_0(), this);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_removeListener_1__hO(DestroyedEventHandler__s_getInstance_0(), this);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO 2
+[ DiveAndDirectionalTrackingAI__m_setLastDirection_1__pO this p_lastDirection l_lastDirection l_value;
+    l_lastDirection = p_lastDirection;
+    DiveAndDirectionalTrackingAI__uset_lastDirection(this, l_lastDirection);
+    l_value = jm_getValue_0(jm_getLastDirection_0(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((l_value < 4)) {
+        BasicAI__m_setLastKey_1__hI(this, jr_aget(DiveAndDirectionalTrackingAI__uget_directionToKeyMap(this), l_value));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn DiveAndDirectionalTrackingAI__m_setLastKey_1__pI 2
+[ DiveAndDirectionalTrackingAI__m_setLastKey_1__pI this p_lastKey l_lastKey;
+    l_lastKey = p_lastKey;
+    BasicAI__m_setLastKey_1__hI(this, l_lastKey);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((jm_getLastKey_0(this) == Canvas__sget_LEFT())) {
+        DiveAndDirectionalTrackingAI__uset_lastDirection(this, jgetf_LEFT(DirectionFactory__s_getInstance_0()));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    else if ((jm_getLastKey_0(this) == Canvas__sget_DOWN())) {
+        DiveAndDirectionalTrackingAI__uset_lastDirection(this, jgetf_DOWN(DirectionFactory__s_getInstance_0()));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    else if ((jm_getLastKey_0(this) == Canvas__sget_UP())) {
+        DiveAndDirectionalTrackingAI__uset_lastDirection(this, jgetf_UP(DirectionFactory__s_getInstance_0()));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    else if ((jm_getLastKey_0(this) == Canvas__sget_RIGHT())) {
+        DiveAndDirectionalTrackingAI__uset_lastDirection(this, jgetf_RIGHT(DirectionFactory__s_getInstance_0()));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn DiveAndDirectionalTrackingAI__m_getLastDirection_0 1
+[ DiveAndDirectionalTrackingAI__m_getLastDirection_0 this;
+    return DiveAndDirectionalTrackingAI__uget_lastDirection(this);
+    return 0;
+    return 0;
+];
+! jfn DiveAndDirectionalTrackingAI__m_toString_0 1
+[ DiveAndDirectionalTrackingAI__m_toString_0 this l_stringBuffer;
+    l_stringBuffer = StringMaker__new_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, BasicAI__m_toString_0(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_47ef717360b3e0bd)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), jm_getLastDirection_0(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0;
+    return 0;
+];
+! jstr jls_47ef717360b3e0bd 32 76 97 115 116 68 105 114 101 99 116 105 111 110 58 32
+! jcall AllBinaryLayer__sget_NULL_ALLBINARY_LAYER 0
+! jcall BasicAI__clinit 0
+! jcall BasicAI__init_2 3
+! jcall BasicAI__m_processKeyAI_1__hI 2
+! jcall BasicAI__m_setLastKey_1__hI 2
+! jcall BasicAI__m_toString_0 1
+! jcall BasicArrayListD__new_0 0
+! jcall Canvas__sget_DOWN 0
+! jcall Canvas__sget_KEY_NUM1 0
+! jcall Canvas__sget_LEFT 0
+! jcall Canvas__sget_RIGHT 0
+! jcall Canvas__sget_UP 0
+! jcall DestroyedEventHandler__s_getInstance_0 0
+! jcall DirectionFactory__s_getInstance_0 0
+! jcall Direction__s_getInstance_1__hI 1
+! jcall DiveAndDirectionalTrackingAI__clinit 0
+! jcall DiveAndDirectionalTrackingAI__initFields 1
+! jcall DiveAndDirectionalTrackingAI__init_4 5
+! jcall DiveAndDirectionalTrackingAI__uget_MIN_DISTANCE 1
+! jcall DiveAndDirectionalTrackingAI__uget_aiVistor 1
+! jcall DiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface 1
+! jcall DiveAndDirectionalTrackingAI__uget_directionFactory 1
+! jcall DiveAndDirectionalTrackingAI__uget_directionOfTarget 1
+! jcall DiveAndDirectionalTrackingAI__uget_directionToKeyMap 1
+! jcall DiveAndDirectionalTrackingAI__uget_directionalInterface 1
+! jcall DiveAndDirectionalTrackingAI__uget_diveP 1
+! jcall DiveAndDirectionalTrackingAI__uget_gameTickTimeDelayHelper 1
+! jcall DiveAndDirectionalTrackingAI__uget_initialDropped 1
+! jcall DiveAndDirectionalTrackingAI__uget_lastDirection 1
+! jcall DiveAndDirectionalTrackingAI__uget_lastTrackingLayerInterface 1
+! jcall DiveAndDirectionalTrackingAI__uget_list 1
+! jcall DiveAndDirectionalTrackingAI__uget_mathUtil 1
+! jcall DiveAndDirectionalTrackingAI__uget_timeDelayHelper 1
+! jcall DiveAndDirectionalTrackingAI__uget_velocityInterface 1
+! jcall DiveAndDirectionalTrackingAI__uset_MIN_DISTANCE 2
+! jcall DiveAndDirectionalTrackingAI__uset_aiVistor 2
+! jcall DiveAndDirectionalTrackingAI__uset_artificialIntelligenceInterface 2
+! jcall DiveAndDirectionalTrackingAI__uset_directionFactory 2
+! jcall DiveAndDirectionalTrackingAI__uset_directionOfTarget 2
+! jcall DiveAndDirectionalTrackingAI__uset_directionToKeyMap 2
+! jcall DiveAndDirectionalTrackingAI__uset_directionalInterface 2
+! jcall DiveAndDirectionalTrackingAI__uset_diveP 2
+! jcall DiveAndDirectionalTrackingAI__uset_gameTickTimeDelayHelper 2
+! jcall DiveAndDirectionalTrackingAI__uset_initialDropped 2
+! jcall DiveAndDirectionalTrackingAI__uset_lastDirection 2
+! jcall DiveAndDirectionalTrackingAI__uset_lastTrackingLayerInterface 2
+! jcall DiveAndDirectionalTrackingAI__uset_list 2
+! jcall DiveAndDirectionalTrackingAI__uset_mathUtil 2
+! jcall DiveAndDirectionalTrackingAI__uset_timeDelayHelper 2
+! jcall DiveAndDirectionalTrackingAI__uset_velocityInterface 2
+! jcall EventStrings__s_getInstance_0 0
+! jcall ForcedLogUtil__s_log_2__hSO 2
+! jcall GameTickTimeDelayHelperFactory__s_getInstance_0 0
+! jcall MathUtil__s_getInstance_0 0
+! jcall StringMaker__new_0 0
+! jcall StringUtil__s_getInstance_0 0
+! jcall TimeDelayHelper__new_1 1
+! jcall TrackingEventHandler__s_getInstance_0 0
+! jcall jgetf_DOWN 1
+! jcall jgetf_LEFT 1
+! jcall jgetf_NOT_BORDERED_WITH 1
+! jcall jgetf_NO_DIRECTION 1
+! jcall jgetf_PERFORMANCE_MESSAGE 1
+! jcall jgetf_RIGHT 1
+! jcall jgetf_UP 1
+! jcall jgetf_startTime 1
+! jcall jm_abs_1__hI 2
+! jcall jm_addListenerInterface_1__hO 2
+! jcall jm_add_1__hO 2
+! jcall jm_append_1__hS 2
+! jcall jm_attack_0 1
+! jcall jm_clear_0 1
+! jcall jm_dive_0 1
+! jcall jm_drop_0 1
+! jcall jm_getDirectionalInterface_0 1
+! jcall jm_getGroupInterface_0 1
+! jcall jm_getHeight_0 1
+! jcall jm_getLastDirection_0 1
+! jcall jm_getLastKey_0 1
+! jcall jm_getLayerInterface_0 1
+! jcall jm_getOwnerLayerInterface_0 1
+! jcall jm_getValue_0 1
+! jcall jm_getVelocityProperties_0 1
+! jcall jm_getWidth_0 1
+! jcall jm_getXP_0 1
+! jcall jm_getYP_0 1
+! jcall jm_horizontalTargeting_1__hI 2
+! jcall jm_init_0 1
+! jcall jm_isBeyondTarget_0 1
+! jcall jm_isTime_1__hL 2
+! jcall jm_moveDown_0 1
+! jcall jm_moveLeft_0 1
+! jcall jm_moveRight_0 1
+! jcall jm_moveUp_0 1
+! jcall jm_processAI_1__hO 2
+! jcall jm_removeAt_1__hI 2
+! jcall jm_removeListener_1__hO 2
+! jcall jm_setDive_0 1
+! jcall jm_setFrameByDirection_1__hO 2
+! jcall jm_setLastDirection_1__hU 2
+! jcall jm_size_0 1
+! jcall jm_target_1__hO 2
+! jcall jm_toString_0 1
+! jcall jm_toString_1__hO 2
+! jcall jm_verticalTargeting_1__hI 2
+! jcall jm_visit_1__hO 2
+! jcall jm_zero_0 1
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_ai4 6
+! jcall jr_lit 1
+! jcall jr_newArray 1
+! jcall jr_str 1
+

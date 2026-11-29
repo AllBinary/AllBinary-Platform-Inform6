@@ -1,0 +1,203 @@
+! jpackage org.allbinary.graphics.opengles
+! jclass OpenGLFeatureFactory extends Object
+! jfield OpenGLFeatureFactory OPENGL_OPTIONS OPENGL OPENGL_SURFACE_VIEW OPENGL_2D OPENGL_3D OPENGL_2D_AND_3D OPENGL_AUTO_SELECT OPENGL_MINIMUM OPENGL_AS_GAME_THREAD OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS IMAGE_COLOR_DEPTH_4444 IMAGE_COLOR_DEPTH_8888 IMAGE_COLOR_DEPTH_565 OPENGL_COLOR_DEPTH_4444 OPENGL_COLOR_DEPTH_8888 OPENGL_COLOR_DEPTH_565 OPENGL_DRAW_TEXTURE OPENGL_VERTEX_BUFFER_OBJECT OPENGL_SIMPLE_OBJECT3D_PROCESSOR OPENGL_COMPLEX_OBJECT3D_PROCESSOR OPENGL_SIMPLE_TEXTURE_PROCESSOR OPENGL_COMPLEX_TEXTURE_PROCESSOR
+Global OpenGLFeatureFactory__sinit = 0;
+Global OpenGLFeatureFactory__sv_instance = 0;
+! jfn OpenGLFeatureFactory__sget_instance 0
+[ OpenGLFeatureFactory__sget_instance;
+    OpenGLFeatureFactory__clinit();
+    return OpenGLFeatureFactory__sv_instance;
+    return 0;
+];
+! jfn OpenGLFeatureFactory__sset_instance 1
+[ OpenGLFeatureFactory__sset_instance v;
+    OpenGLFeatureFactory__clinit();
+    OpenGLFeatureFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn OpenGLFeatureFactory__clinit 0
+[ OpenGLFeatureFactory__clinit;
+    if ((OpenGLFeatureFactory__sinit ~= 0)) {
+        return 0;
+    }
+    OpenGLFeatureFactory__sinit = 1;
+    Object__clinit();
+    OpenGLFeatureFactory__sv_instance = OpenGLFeatureFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn OpenGLFeatureFactory__initFields 1
+[ OpenGLFeatureFactory__initFields this;
+    OpenGLFeatureFactory__uset_OPENGL_OPTIONS(this, OpenGLFeature__new_1(jr_str(jr_lit(jls_2c972e8c15a02808))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    OpenGLFeatureFactory__uset_OPENGL(this, OpenGLFeature__new_1(jr_str(jr_lit(jls_760716b590ee7c0a))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    OpenGLFeatureFactory__uset_OPENGL_SURFACE_VIEW(this, OpenGLFeature__new_1(jr_str(jr_lit(jls_aebc6c5d786983dd))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    OpenGLFeatureFactory__uset_OPENGL_2D(this, OpenGLFeature__new_1(jr_str(jr_lit(jls_6e9e23b174d3fcb5))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    OpenGLFeatureFactory__uset_OPENGL_3D(this, OpenGLFeature__new_1(jr_str(jr_lit(jls_29ca54718f7e74de))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    OpenGLFeatureFactory__uset_OPENGL_2D_AND_3D(this, OpenGLFeature__new_1(jr_str(jr_lit(jls_03e5992f0768168c))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    OpenGLFeatureFactory__uset_OPENGL_AUTO_SELECT(this, OpenGLFeature__new_1(jr_str(jr_lit(jls_28f5b0836a51e00b))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    OpenGLFeatureFactory__uset_OPENGL_MINIMUM(this, OpenGLFeature__new_1(jr_str(jr_lit(jls_a1d0ec6d56f8833a))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    OpenGLFeatureFactory__uset_OPENGL_AS_GAME_THREAD(this, OpenGLFeature__new_1(jr_str(jr_lit(jls_88268ee9264e7f73))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    OpenGLFeatureFactory__uset_OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS(this, OpenGLFeature__new_1(jr_str(jr_lit(jls_3c291dcef7df2c9b))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    OpenGLFeatureFactory__uset_IMAGE_COLOR_DEPTH_4444(this, OpenGLFeature__new_1(jr_str(jr_lit(jls_dbc4d84bfcfe2284))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    OpenGLFeatureFactory__uset_IMAGE_COLOR_DEPTH_8888(this, OpenGLFeature__new_1(jr_str(jr_lit(jls_cf79ae6addba60ad))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    OpenGLFeatureFactory__uset_IMAGE_COLOR_DEPTH_565(this, OpenGLFeature__new_1(jr_str(jr_lit(jls_cbcb58ac2e496207))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    OpenGLFeatureFactory__uset_OPENGL_COLOR_DEPTH_4444(this, OpenGLFeature__new_1(jr_str(jr_lit(jls_dbc4d84bfcfe2284))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    OpenGLFeatureFactory__uset_OPENGL_COLOR_DEPTH_8888(this, OpenGLFeature__new_1(jr_str(jr_lit(jls_cf79ae6addba60ad))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    OpenGLFeatureFactory__uset_OPENGL_COLOR_DEPTH_565(this, OpenGLFeature__new_1(jr_str(jr_lit(jls_cbcb58ac2e496207))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    OpenGLFeatureFactory__uset_OPENGL_DRAW_TEXTURE(this, OpenGLFeature__new_1(jr_str(jr_lit(jls_4648d5f1f7ab337c))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    OpenGLFeatureFactory__uset_OPENGL_VERTEX_BUFFER_OBJECT(this, OpenGLFeature__new_1(jr_str(jr_lit(jls_cc1b2cab2694ab30))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    OpenGLFeatureFactory__uset_OPENGL_SIMPLE_OBJECT3D_PROCESSOR(this, OpenGLFeature__new_1(jr_str(jr_lit(jls_5e1fc7f651e114fb))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    OpenGLFeatureFactory__uset_OPENGL_COMPLEX_OBJECT3D_PROCESSOR(this, OpenGLFeature__new_1(jr_str(jr_lit(jls_084d2d9f929e6cbb))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    OpenGLFeatureFactory__uset_OPENGL_SIMPLE_TEXTURE_PROCESSOR(this, OpenGLFeature__new_1(jr_str(jr_lit(jls_6b27a5027856ff1f))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    OpenGLFeatureFactory__uset_OPENGL_COMPLEX_TEXTURE_PROCESSOR(this, OpenGLFeature__new_1(jr_str(jr_lit(jls_e39db891c3314376))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn OpenGLFeatureFactory__s_getInstance_0 0
+[ OpenGLFeatureFactory__s_getInstance_0;
+    OpenGLFeatureFactory__clinit();
+    return OpenGLFeatureFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn OpenGLFeatureFactory__init_0 1
+[ OpenGLFeatureFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    OpenGLFeatureFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn OpenGLFeatureFactory__new_0 0
+[ OpenGLFeatureFactory__new_0 this;
+    OpenGLFeatureFactory__clinit();
+    this = jnew(jcid_OpenGLFeatureFactory, jsize_OpenGLFeatureFactory);
+    OpenGLFeatureFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jstr jls_03e5992f0768168c 79 112 101 110 71 76 32 50 68 47 51 68
+! jstr jls_084d2d9f929e6cbb 67 111 109 112 108 101 120 32 79 98 106 101 99 116 51 100 32 80 114 111 99 101 115 115 111 114
+! jstr jls_28f5b0836a51e00b 65 117 116 111 32 83 101 108 101 99 116
+! jstr jls_29ca54718f7e74de 79 112 101 110 71 76 32 51 68
+! jstr jls_2c972e8c15a02808 79 112 101 110 71 76 32 79 112 116 105 111 110 115
+! jstr jls_3c291dcef7df2c9b 65 115 32 100 105 102 102 101 114 101 110 116 32 116 104 114 101 97 100 115
+! jstr jls_4648d5f1f7ab337c 71 76 95 79 69 83 95 100 114 97 119 95 116 101 120 116 117 114 101
+! jstr jls_5e1fc7f651e114fb 83 105 109 112 108 101 32 79 98 106 101 99 116 51 100 32 80 114 111 99 101 115 115 111 114
+! jstr jls_6b27a5027856ff1f 83 105 109 112 108 101 32 84 101 120 116 117 114 101 32 80 114 111 99 101 115 115 111 114
+! jstr jls_6e9e23b174d3fcb5 79 112 101 110 71 76 32 50 68
+! jstr jls_760716b590ee7c0a 79 112 101 110 71 76
+! jstr jls_88268ee9264e7f73 65 115 32 103 97 109 101 32 116 104 114 101 97 100
+! jstr jls_a1d0ec6d56f8833a 77 105 110 105 109 117 109
+! jstr jls_aebc6c5d786983dd 71 76 83 117 114 102 97 99 101 86 105 101 119
+! jstr jls_cbcb58ac2e496207 53 54 53
+! jstr jls_cc1b2cab2694ab30 118 101 114 116 101 120 95 98 117 102 102 101 114 95 111 98 106 101 99 116
+! jstr jls_cf79ae6addba60ad 56 56 56 56
+! jstr jls_dbc4d84bfcfe2284 52 52 52 52
+! jstr jls_e39db891c3314376 67 111 109 112 108 101 120 32 84 101 120 116 117 114 101 32 80 114 111 99 101 115 115 111 114
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall OpenGLFeatureFactory__clinit 0
+! jcall OpenGLFeatureFactory__initFields 1
+! jcall OpenGLFeatureFactory__init_0 1
+! jcall OpenGLFeatureFactory__new_0 0
+! jcall OpenGLFeatureFactory__sget_instance 0
+! jcall OpenGLFeatureFactory__uset_IMAGE_COLOR_DEPTH_4444 2
+! jcall OpenGLFeatureFactory__uset_IMAGE_COLOR_DEPTH_565 2
+! jcall OpenGLFeatureFactory__uset_IMAGE_COLOR_DEPTH_8888 2
+! jcall OpenGLFeatureFactory__uset_OPENGL 2
+! jcall OpenGLFeatureFactory__uset_OPENGL_2D 2
+! jcall OpenGLFeatureFactory__uset_OPENGL_2D_AND_3D 2
+! jcall OpenGLFeatureFactory__uset_OPENGL_3D 2
+! jcall OpenGLFeatureFactory__uset_OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS 2
+! jcall OpenGLFeatureFactory__uset_OPENGL_AS_GAME_THREAD 2
+! jcall OpenGLFeatureFactory__uset_OPENGL_AUTO_SELECT 2
+! jcall OpenGLFeatureFactory__uset_OPENGL_COLOR_DEPTH_4444 2
+! jcall OpenGLFeatureFactory__uset_OPENGL_COLOR_DEPTH_565 2
+! jcall OpenGLFeatureFactory__uset_OPENGL_COLOR_DEPTH_8888 2
+! jcall OpenGLFeatureFactory__uset_OPENGL_COMPLEX_OBJECT3D_PROCESSOR 2
+! jcall OpenGLFeatureFactory__uset_OPENGL_COMPLEX_TEXTURE_PROCESSOR 2
+! jcall OpenGLFeatureFactory__uset_OPENGL_DRAW_TEXTURE 2
+! jcall OpenGLFeatureFactory__uset_OPENGL_MINIMUM 2
+! jcall OpenGLFeatureFactory__uset_OPENGL_OPTIONS 2
+! jcall OpenGLFeatureFactory__uset_OPENGL_SIMPLE_OBJECT3D_PROCESSOR 2
+! jcall OpenGLFeatureFactory__uset_OPENGL_SIMPLE_TEXTURE_PROCESSOR 2
+! jcall OpenGLFeatureFactory__uset_OPENGL_SURFACE_VIEW 2
+! jcall OpenGLFeatureFactory__uset_OPENGL_VERTEX_BUFFER_OBJECT 2
+! jcall OpenGLFeature__new_1 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

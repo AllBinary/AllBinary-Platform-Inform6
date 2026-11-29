@@ -1,0 +1,126 @@
+! jpackage org.allbinary.input.automation.module.osgi
+! jclass InputAutomationModuleOSGIServiceVisitor extends Object implements OSGIServiceVisitorInterface
+! jfield InputAutomationModuleOSGIServiceVisitor logUtil commonStrings
+Global InputAutomationModuleOSGIServiceVisitor__sinit = 0;
+! jfn InputAutomationModuleOSGIServiceVisitor__clinit 0
+[ InputAutomationModuleOSGIServiceVisitor__clinit;
+    if ((InputAutomationModuleOSGIServiceVisitor__sinit ~= 0)) {
+        return 0;
+    }
+    InputAutomationModuleOSGIServiceVisitor__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn InputAutomationModuleOSGIServiceVisitor__initFields 1
+[ InputAutomationModuleOSGIServiceVisitor__initFields this;
+    InputAutomationModuleOSGIServiceVisitor__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InputAutomationModuleOSGIServiceVisitor__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn InputAutomationModuleOSGIServiceVisitor__init_0 1
+[ InputAutomationModuleOSGIServiceVisitor__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InputAutomationModuleOSGIServiceVisitor__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn InputAutomationModuleOSGIServiceVisitor__new_0 0
+[ InputAutomationModuleOSGIServiceVisitor__new_0 this;
+    InputAutomationModuleOSGIServiceVisitor__clinit();
+    this = jnew(jcid_InputAutomationModuleOSGIServiceVisitor, jsize_InputAutomationModuleOSGIServiceVisitor);
+    InputAutomationModuleOSGIServiceVisitor__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO 2
+[ InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO this p_anyType l_anyType;
+    l_anyType = p_anyType;
+    return jm_visit_1__hO(this, l_anyType);
+    return 0;
+    return 0;
+];
+! jfn InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO 2
+[ InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO this p_osgiServiceInterface l_osgiServiceInterface l_inputAutomationModuleService l_inputAutomationModuleInterfaceArray l_index jfirst_N68828 l_e;
+    l_osgiServiceInterface = p_osgiServiceInterface;
+    while (1) {
+        l_inputAutomationModuleService = l_osgiServiceInterface;
+        l_inputAutomationModuleInterfaceArray = jm_getInputAutomationModuleInterfaceArray_0(l_inputAutomationModuleService);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_index = 0;
+        jfirst_N68828 = 1;
+        while (1) {
+            if ((~~ jfirst_N68828)) {
+                l_index = (l_index + 1);
+            }
+            jfirst_N68828 = 0;
+            if ((~~ (l_index < jr_alen(l_inputAutomationModuleInterfaceArray)))) {
+                break;
+            }
+            jm_onAdd_1__hU(InputAutomationJFrame__s_getInstance_0(), InputAutomationConfigurationUtil__s_getChangeEvent_1__hO(jr_aget(l_inputAutomationModuleInterfaceArray, l_index)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        if ((jexc ~= 0)) {
+            break;
+        }
+        return 1;
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(InputAutomationModuleOSGIServiceVisitor__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationModuleOSGIServiceVisitor__uget_commonStrings(this)), this, jr_str(jr_lit(jls_9de70f6546b2452f)), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        return 0;
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_9de70f6546b2452f 118 105 115 105 116
+! jcall CommonStrings__s_getInstance_0 0
+! jcall InputAutomationConfigurationUtil__s_getChangeEvent_1__hO 1
+! jcall InputAutomationJFrame__s_getInstance_0 0
+! jcall InputAutomationModuleOSGIServiceVisitor__clinit 0
+! jcall InputAutomationModuleOSGIServiceVisitor__initFields 1
+! jcall InputAutomationModuleOSGIServiceVisitor__init_0 1
+! jcall InputAutomationModuleOSGIServiceVisitor__uget_commonStrings 1
+! jcall InputAutomationModuleOSGIServiceVisitor__uget_logUtil 1
+! jcall InputAutomationModuleOSGIServiceVisitor__uset_commonStrings 2
+! jcall InputAutomationModuleOSGIServiceVisitor__uset_logUtil 2
+! jcall LogUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jgetf_EXCEPTION 1
+! jcall jm_getInputAutomationModuleInterfaceArray_0 1
+! jcall jm_onAdd_1__hU 2
+! jcall jm_put_4__hSOSU 5
+! jcall jm_visit_1__hO 2
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_alen 1
+! jcall jr_catch 1
+! jcall jr_lit 1
+! jcall jr_str 1
+

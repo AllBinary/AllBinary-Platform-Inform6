@@ -1,0 +1,91 @@
+! jpackage org.allbinary.game.layer.special
+! jclass CollidableCharacterNoDamageBehavior extends CollidableDestroyableDamageableBehavior
+Global CollidableCharacterNoDamageBehavior__sinit = 0;
+! jfn CollidableCharacterNoDamageBehavior__clinit 0
+[ CollidableCharacterNoDamageBehavior__clinit;
+    if ((CollidableCharacterNoDamageBehavior__sinit ~= 0)) {
+        return 0;
+    }
+    CollidableCharacterNoDamageBehavior__sinit = 1;
+    CollidableDestroyableDamageableBehavior__clinit();
+    return 0;
+    return 0;
+];
+! jfn CollidableCharacterNoDamageBehavior__initFields 1
+[ CollidableCharacterNoDamageBehavior__initFields this;
+    return 0;
+    return 0;
+];
+! jfn CollidableCharacterNoDamageBehavior__init_1 2
+[ CollidableCharacterNoDamageBehavior__init_1 this p_collidable l_collidable;
+    l_collidable = p_collidable;
+    CollidableDestroyableDamageableBehavior__init_1(this, l_collidable);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CollidableCharacterNoDamageBehavior__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn CollidableCharacterNoDamageBehavior__new_1 1
+[ CollidableCharacterNoDamageBehavior__new_1 p_collidable this;
+    CollidableCharacterNoDamageBehavior__clinit();
+    this = jnew(jcid_CollidableCharacterNoDamageBehavior, jsize_CollidableCharacterNoDamageBehavior);
+    CollidableCharacterNoDamageBehavior__init_1(this, p_collidable);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn CollidableCharacterNoDamageBehavior__m_collide_2__pOO 3
+[ CollidableCharacterNoDamageBehavior__m_collide_2__pOO this p_ownerLayer p_collidableInterfaceCompositeInterface l_ownerLayer l_collidableInterfaceCompositeInterface l_collisionTypeFactory l_collisionType l_collidableDestroyableDamageableLayer;
+    l_ownerLayer = p_ownerLayer;
+    l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface;
+    l_collisionTypeFactory = CollisionTypeFactory__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_collisionType = jm_getCollisionTypeWith_1__hO(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((l_collisionType == jgetf_PICKUP(l_collisionTypeFactory))) {
+        l_collidableDestroyableDamageableLayer = l_ownerLayer;
+        jm_doPickupLayer_1__hO(jm_getPickupBehavior_0(l_collidableDestroyableDamageableLayer), l_collidableInterfaceCompositeInterface);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    else {
+    }
+    return 0;
+    return 0;
+];
+! jfn CollidableCharacterNoDamageBehavior__m_collideInterface_2__pOO 3
+[ CollidableCharacterNoDamageBehavior__m_collideInterface_2__pOO this p_ownerLayer p_collidableInterfaceCompositeInterface l_ownerLayer l_collidableInterfaceCompositeInterface;
+    l_ownerLayer = p_ownerLayer;
+    l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface;
+    ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(CollidableCharacterNoDamageBehavior__uget_commonStrings(this)), this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall CollidableCharacterNoDamageBehavior__clinit 0
+! jcall CollidableCharacterNoDamageBehavior__initFields 1
+! jcall CollidableCharacterNoDamageBehavior__init_1 2
+! jcall CollidableCharacterNoDamageBehavior__uget_commonStrings 1
+! jcall CollidableDestroyableDamageableBehavior__clinit 0
+! jcall CollidableDestroyableDamageableBehavior__init_1 2
+! jcall CollisionTypeFactory__s_getInstance_0 0
+! jcall ForcedLogUtil__s_log_2__hSO 2
+! jcall jgetf_NOT_IMPLEMENTED 1
+! jcall jgetf_PICKUP 1
+! jcall jm_doPickupLayer_1__hO 2
+! jcall jm_getCollidableInferface_0 1
+! jcall jm_getCollisionTypeWith_1__hO 2
+! jcall jm_getPickupBehavior_0 1
+! jcall jnew 2
+

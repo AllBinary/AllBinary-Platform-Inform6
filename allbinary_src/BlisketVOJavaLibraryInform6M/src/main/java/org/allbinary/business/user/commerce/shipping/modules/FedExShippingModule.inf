@@ -1,0 +1,83 @@
+! jpackage org.allbinary.business.user.commerce.shipping.modules
+! jclass FedExShippingModule extends Object implements ShippingInterface
+! jfield FedExShippingModule name description
+Global FedExShippingModule__sinit = 0;
+! jfn FedExShippingModule__clinit 0
+[ FedExShippingModule__clinit;
+    if ((FedExShippingModule__sinit ~= 0)) {
+        return 0;
+    }
+    FedExShippingModule__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn FedExShippingModule__initFields 1
+[ FedExShippingModule__initFields this;
+    FedExShippingModule__uset_name(this, jr_str(jr_lit(jls_f2d4a36f60a5f4df)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    FedExShippingModule__uset_description(this, jr_str(jr_lit(jls_154263a6c449bcf0)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn FedExShippingModule__init_0 1
+[ FedExShippingModule__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    FedExShippingModule__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn FedExShippingModule__new_0 0
+[ FedExShippingModule__new_0 this;
+    FedExShippingModule__clinit();
+    this = jnew(jcid_FedExShippingModule, jsize_FedExShippingModule);
+    FedExShippingModule__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn FedExShippingModule__m_getCost_1__pO 2
+[ FedExShippingModule__m_getCost_1__pO this p_order l_order;
+    l_order = p_order;
+    return Money__new_0();
+    return 0;
+    return 0;
+];
+! jfn FedExShippingModule__m_getDescription_0 1
+[ FedExShippingModule__m_getDescription_0 this;
+    return FedExShippingModule__uget_description(this);
+    return 0;
+    return 0;
+];
+! jfn FedExShippingModule__m_getName_0 1
+[ FedExShippingModule__m_getName_0 this;
+    return FedExShippingModule__uget_name(this);
+    return 0;
+    return 0;
+];
+! jstr jls_154263a6c449bcf0 70 97 115 116 32 77 97 105 108
+! jstr jls_f2d4a36f60a5f4df 70 101 100 69 120
+! jcall FedExShippingModule__clinit 0
+! jcall FedExShippingModule__initFields 1
+! jcall FedExShippingModule__init_0 1
+! jcall FedExShippingModule__uget_description 1
+! jcall FedExShippingModule__uget_name 1
+! jcall FedExShippingModule__uset_description 2
+! jcall FedExShippingModule__uset_name 2
+! jcall Money__new_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

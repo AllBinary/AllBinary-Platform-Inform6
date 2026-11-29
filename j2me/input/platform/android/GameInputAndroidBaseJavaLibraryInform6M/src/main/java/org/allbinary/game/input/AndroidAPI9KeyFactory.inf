@@ -1,0 +1,187 @@
+! jpackage org.allbinary.game.input
+! jclass AndroidAPI9KeyFactory extends AndroidKeyFactory
+Global AndroidAPI9KeyFactory__sinit = 0;
+Global AndroidAPI9KeyFactory__sv_instance = 0;
+! jfn AndroidAPI9KeyFactory__sget_instance 0
+[ AndroidAPI9KeyFactory__sget_instance;
+    AndroidAPI9KeyFactory__clinit();
+    return AndroidAPI9KeyFactory__sv_instance;
+    return 0;
+];
+! jfn AndroidAPI9KeyFactory__sset_instance 1
+[ AndroidAPI9KeyFactory__sset_instance v;
+    AndroidAPI9KeyFactory__clinit();
+    AndroidAPI9KeyFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn AndroidAPI9KeyFactory__clinit 0
+[ AndroidAPI9KeyFactory__clinit;
+    if ((AndroidAPI9KeyFactory__sinit ~= 0)) {
+        return 0;
+    }
+    AndroidAPI9KeyFactory__sinit = 1;
+    AndroidKeyFactory__clinit();
+    AndroidAPI9KeyFactory__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    return 0;
+    return 0;
+];
+! jfn AndroidAPI9KeyFactory__initFields 1
+[ AndroidAPI9KeyFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn AndroidAPI9KeyFactory__s_getInstance_0 0
+[ AndroidAPI9KeyFactory__s_getInstance_0;
+    AndroidAPI9KeyFactory__clinit();
+    if ((AndroidAPI9KeyFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))) {
+        AndroidAPI9KeyFactory__sset_instance(AndroidAPI9KeyFactory__new_0());
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return AndroidAPI9KeyFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn AndroidAPI9KeyFactory__init_0 1
+[ AndroidAPI9KeyFactory__init_0 this;
+    AndroidKeyFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AndroidAPI9KeyFactory__initFields(this);
+    AndroidAPI9KeyFactory__uset_KEYCODE_BUTTON_L1(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_BUTTON_L1(), jr_str(jr_lit(jls_6b7168dd498f8fb7))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AndroidAPI9KeyFactory__uset_KEYCODE_BUTTON_R1(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_BUTTON_R1(), jr_str(jr_lit(jls_b8e80c3e97799c6a))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AndroidAPI9KeyFactory__uset_KEYCODE_BUTTON_THUMBR(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_BUTTON_THUMBR(), jr_str(jr_lit(jls_d9090d6b4d98e7ab))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AndroidAPI9KeyFactory__uset_KEYCODE_BUTTON_THUMBL(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_BUTTON_THUMBL(), jr_str(jr_lit(jls_d98f67305f926571))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AndroidAPI9KeyFactory__uset_KEYCODE_BUTTON_START(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_BUTTON_START(), jr_str(jr_lit(jls_e221bf40cdbecc7d))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AndroidAPI9KeyFactory__uset_KEYCODE_BUTTON_MODE(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_BUTTON_MODE(), jr_str(jr_lit(jls_7160ef4e3fe41866))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AndroidAPI9KeyFactory__uset_KEYCODE_BUTTON_B(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_BUTTON_B(), jr_str(jr_lit(jls_5b1696e99f92697d))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AndroidAPI9KeyFactory__uset_KEYCODE_BUTTON_A(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_BUTTON_A(), jr_str(jr_lit(jls_6bdc1ae1babcd3c3))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AndroidAPI9KeyFactory__uset_KEYCODE_BUTTON_X(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_BUTTON_X(), jr_str(jr_lit(jls_5881e73092c33efb))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AndroidAPI9KeyFactory__uset_KEYCODE_BUTTON_Y(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_BUTTON_Y(), jr_str(jr_lit(jls_0d0b680475df1447))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AndroidAPI9KeyFactory__uset_KEYCODE_BUTTON_L2(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_BUTTON_L2(), jr_str(jr_lit(jls_b039f63acb059d17))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AndroidAPI9KeyFactory__uset_KEYCODE_BUTTON_R2(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_BUTTON_R2(), jr_str(jr_lit(jls_0260415c6e4aa5e0))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AndroidAPI9KeyFactory__uset_KEYCODE_BUTTON_SELECT(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_BUTTON_SELECT(), jr_str(jr_lit(jls_71c0810c220faccb))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AndroidAPI9KeyFactory__uset_KEYCODE_BUTTON_C(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_BUTTON_C(), jr_str(jr_lit(jls_e4049146c46bb2c8))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AndroidAPI9KeyFactory__uset_KEYCODE_BUTTON_Z(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_BUTTON_Z(), jr_str(jr_lit(jls_7795bb952dbcf8c4))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AndroidAPI9KeyFactory__new_0 0
+[ AndroidAPI9KeyFactory__new_0 this;
+    AndroidAPI9KeyFactory__clinit();
+    this = jnew(jcid_AndroidAPI9KeyFactory, jsize_AndroidAPI9KeyFactory);
+    AndroidAPI9KeyFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jstr jls_0260415c6e4aa5e0 66 85 84 84 79 78 32 82 50
+! jstr jls_0d0b680475df1447 66 85 84 84 79 78 32 89
+! jstr jls_5881e73092c33efb 66 85 84 84 79 78 32 88
+! jstr jls_5b1696e99f92697d 66 85 84 84 79 78 32 66
+! jstr jls_6b7168dd498f8fb7 66 85 84 84 79 78 32 76 49
+! jstr jls_6bdc1ae1babcd3c3 66 85 84 84 79 78 32 65
+! jstr jls_7160ef4e3fe41866 66 85 84 84 79 78 32 77 79 68 69
+! jstr jls_71c0810c220faccb 66 85 84 84 79 78 32 83 69 76 69 67 84
+! jstr jls_7795bb952dbcf8c4 66 85 84 84 79 78 32 90
+! jstr jls_b039f63acb059d17 66 85 84 84 79 78 32 76 50
+! jstr jls_b8e80c3e97799c6a 66 85 84 84 79 78 32 82 49
+! jstr jls_d9090d6b4d98e7ab 66 85 84 84 79 78 32 84 72 85 77 66 82
+! jstr jls_d98f67305f926571 66 85 84 84 79 78 32 84 72 85 77 66 76
+! jstr jls_e221bf40cdbecc7d 66 85 84 84 79 78 32 83 84 65 82 84
+! jstr jls_e4049146c46bb2c8 66 85 84 84 79 78 32 67
+! jcall AndroidAPI9KeyFactory__clinit 0
+! jcall AndroidAPI9KeyFactory__initFields 1
+! jcall AndroidAPI9KeyFactory__init_0 1
+! jcall AndroidAPI9KeyFactory__new_0 0
+! jcall AndroidAPI9KeyFactory__sget_instance 0
+! jcall AndroidAPI9KeyFactory__sset_instance 1
+! jcall AndroidAPI9KeyFactory__uset_KEYCODE_BUTTON_A 2
+! jcall AndroidAPI9KeyFactory__uset_KEYCODE_BUTTON_B 2
+! jcall AndroidAPI9KeyFactory__uset_KEYCODE_BUTTON_C 2
+! jcall AndroidAPI9KeyFactory__uset_KEYCODE_BUTTON_L1 2
+! jcall AndroidAPI9KeyFactory__uset_KEYCODE_BUTTON_L2 2
+! jcall AndroidAPI9KeyFactory__uset_KEYCODE_BUTTON_MODE 2
+! jcall AndroidAPI9KeyFactory__uset_KEYCODE_BUTTON_R1 2
+! jcall AndroidAPI9KeyFactory__uset_KEYCODE_BUTTON_R2 2
+! jcall AndroidAPI9KeyFactory__uset_KEYCODE_BUTTON_SELECT 2
+! jcall AndroidAPI9KeyFactory__uset_KEYCODE_BUTTON_START 2
+! jcall AndroidAPI9KeyFactory__uset_KEYCODE_BUTTON_THUMBL 2
+! jcall AndroidAPI9KeyFactory__uset_KEYCODE_BUTTON_THUMBR 2
+! jcall AndroidAPI9KeyFactory__uset_KEYCODE_BUTTON_X 2
+! jcall AndroidAPI9KeyFactory__uset_KEYCODE_BUTTON_Y 2
+! jcall AndroidAPI9KeyFactory__uset_KEYCODE_BUTTON_Z 2
+! jcall AndroidGameKey__new_2 2
+! jcall AndroidKeyFactory__clinit 0
+! jcall AndroidKeyFactory__init_0 1
+! jcall KeyEvent__sget_KEYCODE_BUTTON_A 0
+! jcall KeyEvent__sget_KEYCODE_BUTTON_B 0
+! jcall KeyEvent__sget_KEYCODE_BUTTON_C 0
+! jcall KeyEvent__sget_KEYCODE_BUTTON_L1 0
+! jcall KeyEvent__sget_KEYCODE_BUTTON_L2 0
+! jcall KeyEvent__sget_KEYCODE_BUTTON_MODE 0
+! jcall KeyEvent__sget_KEYCODE_BUTTON_R1 0
+! jcall KeyEvent__sget_KEYCODE_BUTTON_R2 0
+! jcall KeyEvent__sget_KEYCODE_BUTTON_SELECT 0
+! jcall KeyEvent__sget_KEYCODE_BUTTON_START 0
+! jcall KeyEvent__sget_KEYCODE_BUTTON_THUMBL 0
+! jcall KeyEvent__sget_KEYCODE_BUTTON_THUMBR 0
+! jcall KeyEvent__sget_KEYCODE_BUTTON_X 0
+! jcall KeyEvent__sget_KEYCODE_BUTTON_Y 0
+! jcall KeyEvent__sget_KEYCODE_BUTTON_Z 0
+! jcall NullUtil__s_getInstance_0 0
+! jcall jgetf_NULL_OBJECT 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

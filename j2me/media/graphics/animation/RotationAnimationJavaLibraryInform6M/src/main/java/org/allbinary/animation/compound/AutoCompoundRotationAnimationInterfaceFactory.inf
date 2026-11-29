@@ -1,0 +1,66 @@
+! jpackage org.allbinary.animation.compound
+! jclass AutoCompoundRotationAnimationInterfaceFactory extends CompoundAnimationInterfaceFactory
+Global AutoCompoundRotationAnimationInterfaceFactory__sinit = 0;
+! jfn AutoCompoundRotationAnimationInterfaceFactory__clinit 0
+[ AutoCompoundRotationAnimationInterfaceFactory__clinit;
+    if ((AutoCompoundRotationAnimationInterfaceFactory__sinit ~= 0)) {
+        return 0;
+    }
+    AutoCompoundRotationAnimationInterfaceFactory__sinit = 1;
+    CompoundAnimationInterfaceFactory__clinit();
+    return 0;
+    return 0;
+];
+! jfn AutoCompoundRotationAnimationInterfaceFactory__initFields 1
+[ AutoCompoundRotationAnimationInterfaceFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn AutoCompoundRotationAnimationInterfaceFactory__init_2 3
+[ AutoCompoundRotationAnimationInterfaceFactory__init_2 this p_basicAnimationInterfaceFactoryInterfaceArray p_animationBehaviorFactory l_basicAnimationInterfaceFactoryInterfaceArray l_animationBehaviorFactory;
+    l_basicAnimationInterfaceFactoryInterfaceArray = p_basicAnimationInterfaceFactoryInterfaceArray;
+    l_animationBehaviorFactory = p_animationBehaviorFactory;
+    CompoundAnimationInterfaceFactory__init_2(this, l_basicAnimationInterfaceFactoryInterfaceArray, l_animationBehaviorFactory);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AutoCompoundRotationAnimationInterfaceFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn AutoCompoundRotationAnimationInterfaceFactory__new_2 2
+[ AutoCompoundRotationAnimationInterfaceFactory__new_2 p_basicAnimationInterfaceFactoryInterfaceArray p_animationBehaviorFactory this;
+    AutoCompoundRotationAnimationInterfaceFactory__clinit();
+    this = jnew(jcid_AutoCompoundRotationAnimationInterfaceFactory, jsize_AutoCompoundRotationAnimationInterfaceFactory);
+    AutoCompoundRotationAnimationInterfaceFactory__init_2(this, p_basicAnimationInterfaceFactoryInterfaceArray, p_animationBehaviorFactory);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AutoCompoundRotationAnimationInterfaceFactory__m_createArray_1__pI 2
+[ AutoCompoundRotationAnimationInterfaceFactory__m_createArray_1__pI this p_size l_size;
+    l_size = p_size;
+    return jr_newArray(l_size);
+    return 0;
+    return 0;
+];
+! jfn AutoCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA 2
+[ AutoCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA this p_animationInterfaceArray l_animationInterfaceArray;
+    l_animationInterfaceArray = p_animationInterfaceArray;
+    return AutoCompoundRotationAnimation__new_2(l_animationInterfaceArray, jm_getOrCreateInstance_0(AutoCompoundRotationAnimationInterfaceFactory__uget_animationBehaviorFactory(this)));
+    return 0;
+    return 0;
+];
+! jcall AutoCompoundRotationAnimationInterfaceFactory__clinit 0
+! jcall AutoCompoundRotationAnimationInterfaceFactory__initFields 1
+! jcall AutoCompoundRotationAnimationInterfaceFactory__init_2 3
+! jcall AutoCompoundRotationAnimationInterfaceFactory__uget_animationBehaviorFactory 1
+! jcall AutoCompoundRotationAnimation__new_2 2
+! jcall CompoundAnimationInterfaceFactory__clinit 0
+! jcall CompoundAnimationInterfaceFactory__init_2 3
+! jcall jm_getOrCreateInstance_0 1
+! jcall jnew 2
+! jcall jr_newArray 1
+

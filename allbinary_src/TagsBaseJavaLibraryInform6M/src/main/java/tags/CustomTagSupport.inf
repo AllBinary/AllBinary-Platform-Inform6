@@ -1,0 +1,58 @@
+! jpackage tags
+! jclass CustomTagSupport extends TagSupport
+! jfield CustomTagSupport commonStrings tagStrings
+Global CustomTagSupport__sinit = 0;
+! jfn CustomTagSupport__clinit 0
+[ CustomTagSupport__clinit;
+    if ((CustomTagSupport__sinit ~= 0)) {
+        return 0;
+    }
+    CustomTagSupport__sinit = 1;
+    TagSupport__clinit();
+    return 0;
+    return 0;
+];
+! jfn CustomTagSupport__initFields 1
+[ CustomTagSupport__initFields this;
+    CustomTagSupport__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CustomTagSupport__uset_tagStrings(this, TagStrings__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn CustomTagSupport__init_0 1
+[ CustomTagSupport__init_0 this;
+    TagSupport__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return CustomTagSupport__initFields(this);
+    return 0;
+];
+! jfn CustomTagSupport__new_0 0
+[ CustomTagSupport__new_0 this;
+    CustomTagSupport__clinit();
+    this = jnew(jcid_CustomTagSupport, jsize_CustomTagSupport);
+    CustomTagSupport__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall CommonStrings__s_getInstance_0 0
+! jcall CustomTagSupport__clinit 0
+! jcall CustomTagSupport__initFields 1
+! jcall CustomTagSupport__init_0 1
+! jcall CustomTagSupport__uset_commonStrings 2
+! jcall CustomTagSupport__uset_tagStrings 2
+! jcall TagStrings__s_getInstance_0 0
+! jcall TagSupport__clinit 0
+! jcall TagSupport__init_0 1
+! jcall jnew 2
+

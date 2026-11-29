@@ -1,0 +1,63 @@
+! jpackage org.allbinary.game.ag.ai.scroller
+! jclass PacePatrolAIFactory extends Object implements ArtificialIntelligenceInterfaceFactoryInterface
+Global PacePatrolAIFactory__sinit = 0;
+! jfn PacePatrolAIFactory__clinit 0
+[ PacePatrolAIFactory__clinit;
+    if ((PacePatrolAIFactory__sinit ~= 0)) {
+        return 0;
+    }
+    PacePatrolAIFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn PacePatrolAIFactory__initFields 1
+[ PacePatrolAIFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn PacePatrolAIFactory__init_0 1
+[ PacePatrolAIFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return PacePatrolAIFactory__initFields(this);
+    return 0;
+];
+! jfn PacePatrolAIFactory__new_0 0
+[ PacePatrolAIFactory__new_0 this;
+    PacePatrolAIFactory__clinit();
+    this = jnew(jcid_PacePatrolAIFactory, jsize_PacePatrolAIFactory);
+    PacePatrolAIFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn PacePatrolAIFactory__m_getInstance_3__pOOO 4
+[ PacePatrolAIFactory__m_getInstance_3__pOOO this p_hashtable p_ownerLayerInterface p_gameInput l_hashtable l_ownerLayerInterface l_gameInput;
+    l_hashtable = p_hashtable;
+    l_ownerLayerInterface = p_ownerLayerInterface;
+    l_gameInput = p_gameInput;
+    jm_put_2__hUU(l_hashtable, BasePatrolAI__sget_MAX_DISTANCE(), jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 220));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return PacePatrolAI__new_3(l_hashtable, l_ownerLayerInterface, l_gameInput);
+    return 0;
+    return 0;
+];
+! jcall BasePatrolAI__sget_MAX_DISTANCE 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall PacePatrolAIFactory__clinit 0
+! jcall PacePatrolAIFactory__initFields 1
+! jcall PacePatrolAIFactory__init_0 1
+! jcall PacePatrolAI__new_3 3
+! jcall SmallIntegerSingletonFactory__s_getInstance_0 0
+! jcall jm_getAt_1__hI 2
+! jcall jm_put_2__hUU 3
+! jcall jnew 2
+

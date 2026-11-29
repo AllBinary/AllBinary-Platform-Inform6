@@ -1,0 +1,16 @@
+! jpackage org.allbinary.data.tables.user.commerce.inventory.item.customs
+! jinterface CustomItemsEntityInterface extends BasicDataTableInterface
+! jabstract CustomItemsEntityInterface delete_1
+! jabstract CustomItemsEntityInterface insert_1
+! jabstract CustomItemsEntityInterface update_1
+Global CustomItemsEntityInterface__sinit = 0;
+! jfn CustomItemsEntityInterface__clinit 0
+[ CustomItemsEntityInterface__clinit;
+    if ((CustomItemsEntityInterface__sinit ~= 0)) {
+        return 0;
+    }
+    CustomItemsEntityInterface__sinit = 1;
+    return 0;
+    return 0;
+];
+

@@ -1,0 +1,271 @@
+! jpackage org.allbinary.game.score.displayable
+! jclass HighScoreTextBox extends CustomTextBox
+! jfield HighScoreTextBox virtualKeyboardEventHandler highScoreUtil pleaseWait paintable submitted
+Global HighScoreTextBox__sinit = 0;
+! jfn HighScoreTextBox__clinit 0
+[ HighScoreTextBox__clinit;
+    if ((HighScoreTextBox__sinit ~= 0)) {
+        return 0;
+    }
+    HighScoreTextBox__sinit = 1;
+    CustomTextBox__clinit();
+    return 0;
+    return 0;
+];
+! jfn HighScoreTextBox__initFields 1
+[ HighScoreTextBox__initFields this;
+    HighScoreTextBox__uset_virtualKeyboardEventHandler(this, VirtualKeyboardEventHandler__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    HighScoreTextBox__uset_pleaseWait(this, SimpleTextPaintable__new_2(jgetf_PLEASE_WAIT(HighScoreTextBox__uget_commonStrings(this)), jgetf_WHITE(BasicColorFactory__s_getInstance_0())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    HighScoreTextBox__uset_paintable(this, NullPaintable__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    HighScoreTextBox__uset_submitted(this, 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn HighScoreTextBox__init_9 10
+[ HighScoreTextBox__init_9 this p_highScoresFactoryInterface p_highScoresHelper p_abeClientInformation p_gameInfo p_cmdListener p_name p_highScore p_backgrounBasicColor p_foregroundBasicColor l_highScoresFactoryInterface l_highScoresHelper l_abeClientInformation l_gameInfo l_cmdListener l_name l_highScore l_backgrounBasicColor l_foregroundBasicColor l_operatingSystemInterface l_username;
+    l_highScoresFactoryInterface = p_highScoresFactoryInterface;
+    l_highScoresHelper = p_highScoresHelper;
+    l_abeClientInformation = p_abeClientInformation;
+    l_gameInfo = p_gameInfo;
+    l_cmdListener = p_cmdListener;
+    l_name = p_name;
+    l_highScore = p_highScore;
+    l_backgrounBasicColor = p_backgrounBasicColor;
+    l_foregroundBasicColor = p_foregroundBasicColor;
+    CustomTextBox__init_8(this, l_cmdListener, jr_str(jr_lit(jls_7673143d45af3d99)), l_name, 12, TextField__sget_ANY(), Font__s_getDefaultFont_0(), l_backgrounBasicColor, l_foregroundBasicColor);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    HighScoreTextBox__initFields(this);
+    HighScoreTextBox__uset_highScoreUtil(this, HighScoreUtil__new_7(l_highScoresFactoryInterface, l_highScoresHelper, l_abeClientInformation, l_gameInfo, l_cmdListener, l_name, l_highScore));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_operatingSystemInterface = jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if (jm_isOverScan_0(l_operatingSystemInterface)) {
+        l_username = jm_getUserName_0(InApplicationPurchaseFactory__s_getInstance_0());
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_setString_1__hS(jm_getTextFieldItem_0(this), l_username);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn HighScoreTextBox__new_9 9
+[ HighScoreTextBox__new_9 p_highScoresFactoryInterface p_highScoresHelper p_abeClientInformation p_gameInfo p_cmdListener p_name p_highScore p_backgrounBasicColor p_foregroundBasicColor this;
+    HighScoreTextBox__clinit();
+    this = jnew(jcid_HighScoreTextBox, jsize_HighScoreTextBox);
+    HighScoreTextBox__init_9(this, p_highScoresFactoryInterface, p_highScoresHelper, p_abeClientInformation, p_gameInfo, p_cmdListener, p_name, p_highScore, p_backgrounBasicColor, p_foregroundBasicColor);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn HighScoreTextBox__m_initCommands_1__pO 2
+[ HighScoreTextBox__m_initCommands_1__pO this p_cmdListener l_cmdListener;
+    l_cmdListener = p_cmdListener;
+    jm_removeAllCommands_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_addCommands_1__hO(PostGameCommandFactory__s_getInstance_0(), this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_addCommand_1__hU(this, HighScoreUtil__sget_SUBMIT_TEXTBOX_COMMAND());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setCommandListener_1__hO(this, l_cmdListener);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn HighScoreTextBox__m_open_0 1
+[ HighScoreTextBox__m_open_0 this;
+    jm_open_0(HighScoreTextBox__uget_virtualKeyboardEventHandler(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    HighScoreTextBox__uset_paintable(this, NullPaintable__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CustomTextBox__m_open_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn HighScoreTextBox__m_close_0 1
+[ HighScoreTextBox__m_close_0 this;
+    jm_close_0(HighScoreTextBox__uget_virtualKeyboardEventHandler(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    HighScoreTextBox__uset_paintable(this, HighScoreTextBox__uget_pleaseWait(this));
+    jm_onChangeRepaint_1__hO(HighScoreTextBox__uget_repaintBehavior(this), this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CustomTextBox__m_close_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_removeCommand_1__hU(this, HighScoreUtil__sget_SUBMIT_TEXTBOX_COMMAND());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_update_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if (HighScoreTextBox__uget_submitted(this)) {
+        jm_saveHighScore_0(HighScoreTextBox__uget_highScoreUtil(this));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    else {
+    }
+    HighScoreTextBox__uset_paintable(this, NullPaintable__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_onChangeRepaint_1__hO(HighScoreTextBox__uget_repaintBehavior(this), this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn HighScoreTextBox__m_update_0 1
+[ HighScoreTextBox__m_update_0 this l_name;
+    l_name = jm_getString_0(jm_getTextFieldItem_0(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_update_1__hS(HighScoreTextBox__uget_highScoreUtil(this), l_name);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CustomTextBox__m_update_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn HighScoreTextBox__m_paint_1__pO 2
+[ HighScoreTextBox__m_paint_1__pO this p_graphics l_graphics;
+    l_graphics = p_graphics;
+    CustomTextBox__m_paint_1__hO(this, l_graphics);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_paint_1__hO(HighScoreTextBox__uget_paintable(this), l_graphics);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn HighScoreTextBox__m_saveHighScore_0 1
+[ HighScoreTextBox__m_saveHighScore_0 this;
+    jm_saveHighScore_0(HighScoreTextBox__uget_highScoreUtil(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn HighScoreTextBox__m_submit_0 1
+[ HighScoreTextBox__m_submit_0 this;
+    jm_submit_1__hO(HighScoreTextBox__uget_highScoreUtil(this), this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_7673143d45af3d99 78 101 119 32 72 105 103 104 32 83 99 111 114 101 32 69 110 116 101 114 32 78 97 109 101 58
+! jcall BasicColorFactory__s_getInstance_0 0
+! jcall CustomTextBox__clinit 0
+! jcall CustomTextBox__init_8 9
+! jcall CustomTextBox__m_close_0 1
+! jcall CustomTextBox__m_open_0 1
+! jcall CustomTextBox__m_paint_1__hO 2
+! jcall CustomTextBox__m_update_0 1
+! jcall Font__s_getDefaultFont_0 0
+! jcall HighScoreTextBox__clinit 0
+! jcall HighScoreTextBox__initFields 1
+! jcall HighScoreTextBox__init_9 10
+! jcall HighScoreTextBox__uget_commonStrings 1
+! jcall HighScoreTextBox__uget_highScoreUtil 1
+! jcall HighScoreTextBox__uget_paintable 1
+! jcall HighScoreTextBox__uget_pleaseWait 1
+! jcall HighScoreTextBox__uget_repaintBehavior 1
+! jcall HighScoreTextBox__uget_submitted 1
+! jcall HighScoreTextBox__uget_virtualKeyboardEventHandler 1
+! jcall HighScoreTextBox__uset_highScoreUtil 2
+! jcall HighScoreTextBox__uset_paintable 2
+! jcall HighScoreTextBox__uset_pleaseWait 2
+! jcall HighScoreTextBox__uset_submitted 2
+! jcall HighScoreTextBox__uset_virtualKeyboardEventHandler 2
+! jcall HighScoreUtil__new_7 7
+! jcall HighScoreUtil__sget_SUBMIT_TEXTBOX_COMMAND 0
+! jcall InApplicationPurchaseFactory__s_getInstance_0 0
+! jcall NullPaintable__s_getInstance_0 0
+! jcall OperatingSystemFactory__s_getInstance_0 0
+! jcall PostGameCommandFactory__s_getInstance_0 0
+! jcall SimpleTextPaintable__new_2 2
+! jcall TextField__sget_ANY 0
+! jcall VirtualKeyboardEventHandler__s_getInstance_0 0
+! jcall jgetf_PLEASE_WAIT 1
+! jcall jgetf_WHITE 1
+! jcall jm_addCommand_1__hU 2
+! jcall jm_addCommands_1__hO 2
+! jcall jm_close_0 1
+! jcall jm_getOperatingSystemInstance_0 1
+! jcall jm_getString_0 1
+! jcall jm_getTextFieldItem_0 1
+! jcall jm_getUserName_0 1
+! jcall jm_isOverScan_0 1
+! jcall jm_onChangeRepaint_1__hO 2
+! jcall jm_open_0 1
+! jcall jm_paint_1__hO 2
+! jcall jm_removeAllCommands_0 1
+! jcall jm_removeCommand_1__hU 2
+! jcall jm_saveHighScore_0 1
+! jcall jm_setCommandListener_1__hO 2
+! jcall jm_setString_1__hS 2
+! jcall jm_submit_1__hO 2
+! jcall jm_update_0 1
+! jcall jm_update_1__hS 2
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

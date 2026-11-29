@@ -1,0 +1,111 @@
+! jpackage org.allbinary.game.input
+! jclass J2MEGameInputMapping extends PersistentInputMapping
+Global J2MEGameInputMapping__sinit = 0;
+! jfn J2MEGameInputMapping__clinit 0
+[ J2MEGameInputMapping__clinit;
+    if ((J2MEGameInputMapping__sinit ~= 0)) {
+        return 0;
+    }
+    J2MEGameInputMapping__sinit = 1;
+    PersistentInputMapping__clinit();
+    return 0;
+    return 0;
+];
+! jfn J2MEGameInputMapping__initFields 1
+[ J2MEGameInputMapping__initFields this;
+    return 0;
+    return 0;
+];
+! jfn J2MEGameInputMapping__init_0 1
+[ J2MEGameInputMapping__init_0 this;
+    PersistentInputMapping__init_1(this, jgetf_SAVED_INPUT_CONFIGURATION_RECORD_ID(GamePersistanceStrings__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    J2MEGameInputMapping__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn J2MEGameInputMapping__new_0 0
+[ J2MEGameInputMapping__new_0 this;
+    J2MEGameInputMapping__clinit();
+    this = jnew(jcid_J2MEGameInputMapping, jsize_J2MEGameInputMapping);
+    J2MEGameInputMapping__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn J2MEGameInputMapping__m_init_1__pO 2
+[ J2MEGameInputMapping__m_init_1__pO this p_abeClientInformation l_abeClientInformation;
+    l_abeClientInformation = p_abeClientInformation;
+    jm_putF_3__hSOS(J2MEGameInputMapping__uget_logUtil(this), jgetf_START(J2MEGameInputMapping__uget_commonStrings(this)), this, jgetf_INIT(J2MEGameInputMapping__uget_commonStrings(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_init_0(J2MEKeyFactory__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PersistentInputMapping__m_init_1__hO(this, l_abeClientInformation);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if (((jm_getTotalMapped_0(this) == 0) || jm_isDefaultNew_0(this))) {
+        jm_addMapping_1__hU(jm_getInputMapping_0(this), jm_getDefault_0(this));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_save_1__hO(this, l_abeClientInformation);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn J2MEGameInputMapping__m_isDelete_1__pO 2
+[ J2MEGameInputMapping__m_isDelete_1__pO this p_input l_input;
+    l_input = p_input;
+    if ((l_input == jgetf_GAME_D(GameKeyFactory__s_getInstance_0()))) {
+        return 1;
+    }
+    else {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn J2MEGameInputMapping__m_isSystemInput_1__pO 2
+[ J2MEGameInputMapping__m_isSystemInput_1__pO this p_input l_input;
+    l_input = p_input;
+    return 0;
+    return 0;
+    return 0;
+];
+! jcall GameKeyFactory__s_getInstance_0 0
+! jcall GamePersistanceStrings__s_getInstance_0 0
+! jcall J2MEGameInputMapping__clinit 0
+! jcall J2MEGameInputMapping__initFields 1
+! jcall J2MEGameInputMapping__init_0 1
+! jcall J2MEGameInputMapping__uget_commonStrings 1
+! jcall J2MEGameInputMapping__uget_logUtil 1
+! jcall J2MEKeyFactory__s_getInstance_0 0
+! jcall PersistentInputMapping__clinit 0
+! jcall PersistentInputMapping__init_1 2
+! jcall PersistentInputMapping__m_init_1__hO 2
+! jcall jgetf_GAME_D 1
+! jcall jgetf_INIT 1
+! jcall jgetf_SAVED_INPUT_CONFIGURATION_RECORD_ID 1
+! jcall jgetf_START 1
+! jcall jm_addMapping_1__hU 2
+! jcall jm_getDefault_0 1
+! jcall jm_getInputMapping_0 1
+! jcall jm_getTotalMapped_0 1
+! jcall jm_init_0 1
+! jcall jm_isDefaultNew_0 1
+! jcall jm_putF_3__hSOS 4
+! jcall jm_save_1__hO 2
+! jcall jnew 2
+

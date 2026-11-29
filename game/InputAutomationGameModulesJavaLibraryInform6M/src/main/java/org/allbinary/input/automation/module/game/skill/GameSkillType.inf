@@ -1,0 +1,166 @@
+! jpackage org.allbinary.input.automation.module.game.skill
+! jclass GameSkillType extends Object
+! jfield GameSkillType SPELL_GAME_SKILL_TYPE name
+Global GameSkillType__sinit = 0;
+Global GameSkillType__sv_MANA = 0;
+! jfn GameSkillType__sget_MANA 0
+[ GameSkillType__sget_MANA;
+    GameSkillType__clinit();
+    return GameSkillType__sv_MANA;
+    return 0;
+];
+! jfn GameSkillType__sset_MANA 1
+[ GameSkillType__sset_MANA v;
+    GameSkillType__clinit();
+    GameSkillType__sv_MANA = v;
+    return v;
+    return 0;
+];
+Global GameSkillType__sv_REPLENISH = 0;
+! jfn GameSkillType__sget_REPLENISH 0
+[ GameSkillType__sget_REPLENISH;
+    GameSkillType__clinit();
+    return GameSkillType__sv_REPLENISH;
+    return 0;
+];
+! jfn GameSkillType__sset_REPLENISH 1
+[ GameSkillType__sset_REPLENISH v;
+    GameSkillType__clinit();
+    GameSkillType__sv_REPLENISH = v;
+    return v;
+    return 0;
+];
+Global GameSkillType__sv_TIMED = 0;
+! jfn GameSkillType__sget_TIMED 0
+[ GameSkillType__sget_TIMED;
+    GameSkillType__clinit();
+    return GameSkillType__sv_TIMED;
+    return 0;
+];
+! jfn GameSkillType__sset_TIMED 1
+[ GameSkillType__sset_TIMED v;
+    GameSkillType__clinit();
+    GameSkillType__sv_TIMED = v;
+    return v;
+    return 0;
+];
+Global GameSkillType__sv_ATTACK = 0;
+! jfn GameSkillType__sget_ATTACK 0
+[ GameSkillType__sget_ATTACK;
+    GameSkillType__clinit();
+    return GameSkillType__sv_ATTACK;
+    return 0;
+];
+! jfn GameSkillType__sset_ATTACK 1
+[ GameSkillType__sset_ATTACK v;
+    GameSkillType__clinit();
+    GameSkillType__sv_ATTACK = v;
+    return v;
+    return 0;
+];
+Global GameSkillType__sv_TRANSPORT = 0;
+! jfn GameSkillType__sget_TRANSPORT 0
+[ GameSkillType__sget_TRANSPORT;
+    GameSkillType__clinit();
+    return GameSkillType__sv_TRANSPORT;
+    return 0;
+];
+! jfn GameSkillType__sset_TRANSPORT 1
+[ GameSkillType__sset_TRANSPORT v;
+    GameSkillType__clinit();
+    GameSkillType__sv_TRANSPORT = v;
+    return v;
+    return 0;
+];
+! jfn GameSkillType__clinit 0
+[ GameSkillType__clinit;
+    if ((GameSkillType__sinit ~= 0)) {
+        return 0;
+    }
+    GameSkillType__sinit = 1;
+    Object__clinit();
+    GameSkillType__sv_MANA = GameSkillType__new_1(jr_str(jr_lit(jls_02fcc64668dd1b6a)));
+    GameSkillType__sv_REPLENISH = GameSkillType__new_1(jr_str(jr_lit(jls_ebb32cc5707d7ce5)));
+    GameSkillType__sv_TIMED = GameSkillType__new_1(jr_str(jr_lit(jls_984c52a196b00be4)));
+    GameSkillType__sv_ATTACK = GameSkillType__new_1(jr_str(jr_lit(jls_dcfafcb4323b102c)));
+    GameSkillType__sv_TRANSPORT = GameSkillType__new_1(jr_str(jr_lit(jls_f5f0c488ed56cf78)));
+    return 0;
+    return 0;
+];
+! jfn GameSkillType__initFields 1
+[ GameSkillType__initFields this;
+    GameSkillType__uset_SPELL_GAME_SKILL_TYPE(this, jr_str(jr_lit(jls_cf825795ef944635)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GameSkillType__init_1 2
+[ GameSkillType__init_1 this p_name l_name;
+    l_name = p_name;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GameSkillType__initFields(this);
+    jm_setName_1__hS(this, l_name);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GameSkillType__new_1 1
+[ GameSkillType__new_1 p_name this;
+    GameSkillType__clinit();
+    this = jnew(jcid_GameSkillType, jsize_GameSkillType);
+    GameSkillType__init_1(this, p_name);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn GameSkillType__m_getName_0 1
+[ GameSkillType__m_getName_0 this;
+    return GameSkillType__uget_name(this);
+    return 0;
+    return 0;
+];
+! jfn GameSkillType__m_setName_1__pS 2
+[ GameSkillType__m_setName_1__pS this p_name l_name;
+    l_name = p_name;
+    GameSkillType__uset_name(this, l_name);
+    return 0;
+    return 0;
+];
+! jfn GameSkillType__m_toString_0 1
+[ GameSkillType__m_toString_0 this;
+    return jr_concat(GameSkillType__uget_SPELL_GAME_SKILL_TYPE(this), jm_getName_0(this));
+    return 0;
+    return 0;
+];
+! jstr jls_02fcc64668dd1b6a 77 97 110 97
+! jstr jls_984c52a196b00be4 84 105 109 101 100
+! jstr jls_cf825795ef944635 83 112 101 108 108 71 97 109 101 83 107 105 108 108 84 121 112 101 58 32
+! jstr jls_dcfafcb4323b102c 65 116 116 97 99 107
+! jstr jls_ebb32cc5707d7ce5 82 101 112 108 101 110 105 115 104
+! jstr jls_f5f0c488ed56cf78 84 114 97 110 115 112 111 114 116
+! jcall GameSkillType__clinit 0
+! jcall GameSkillType__initFields 1
+! jcall GameSkillType__init_1 2
+! jcall GameSkillType__new_1 1
+! jcall GameSkillType__uget_SPELL_GAME_SKILL_TYPE 1
+! jcall GameSkillType__uget_name 1
+! jcall GameSkillType__uset_SPELL_GAME_SKILL_TYPE 2
+! jcall GameSkillType__uset_name 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jm_getName_0 1
+! jcall jm_setName_1__hS 2
+! jcall jnew 2
+! jcall jr_concat 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

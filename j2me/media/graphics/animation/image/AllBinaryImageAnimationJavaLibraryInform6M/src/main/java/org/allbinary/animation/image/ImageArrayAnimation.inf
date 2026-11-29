@@ -1,0 +1,182 @@
+! jpackage org.allbinary.animation.image
+! jclass ImageArrayAnimation extends IndexedAnimation
+! jfield ImageArrayAnimation imageArray totalFrames circularIndexUtil anchor
+Global ImageArrayAnimation__sinit = 0;
+! jfn ImageArrayAnimation__clinit 0
+[ ImageArrayAnimation__clinit;
+    if ((ImageArrayAnimation__sinit ~= 0)) {
+        return 0;
+    }
+    ImageArrayAnimation__sinit = 1;
+    IndexedAnimation__clinit();
+    return 0;
+    return 0;
+];
+! jfn ImageArrayAnimation__initFields 1
+[ ImageArrayAnimation__initFields this;
+    ImageArrayAnimation__uset_imageArray(this, NullImage__sget_NULL_IMAGE_ARRAY());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ImageArrayAnimation__uset_circularIndexUtil(this, CircularIndexUtil__sget_NULL_CIRCULAR_INDEX_UTIL());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ImageArrayAnimation__uset_anchor(this, Anchor__sget_TOP_LEFT());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ImageArrayAnimation__init_2 3
+[ ImageArrayAnimation__init_2 this p_imageArray p_animationBehavior l_imageArray l_animationBehavior;
+    l_imageArray = p_imageArray;
+    l_animationBehavior = p_animationBehavior;
+    IndexedAnimation__init_1(this, l_animationBehavior);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ImageArrayAnimation__initFields(this);
+    jm_setImageArray_1__hA(this, l_imageArray);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ImageArrayAnimation__new_2 2
+[ ImageArrayAnimation__new_2 p_imageArray p_animationBehavior this;
+    ImageArrayAnimation__clinit();
+    this = jnew(jcid_ImageArrayAnimation, jsize_ImageArrayAnimation);
+    ImageArrayAnimation__init_2(this, p_imageArray, p_animationBehavior);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ImageArrayAnimation__m_getAnimationSize_0 1
+[ ImageArrayAnimation__m_getAnimationSize_0 this;
+    return jm_getSize_0(this);
+    return 0;
+    return 0;
+];
+! jfn ImageArrayAnimation__m_nextFrame_0 1
+[ ImageArrayAnimation__m_nextFrame_0 this;
+    jm_next_0(ImageArrayAnimation__uget_circularIndexUtil(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ImageArrayAnimation__m_previousFrame_0 1
+[ ImageArrayAnimation__m_previousFrame_0 this;
+    jm_previous_0(ImageArrayAnimation__uget_circularIndexUtil(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ImageArrayAnimation__m_setFrame_1__pI 2
+[ ImageArrayAnimation__m_setFrame_1__pI this p_index l_index;
+    l_index = p_index;
+    jm_setIndex_1__hI(ImageArrayAnimation__uget_circularIndexUtil(this), l_index);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ImageArrayAnimation__m_getFrame_0 1
+[ ImageArrayAnimation__m_getFrame_0 this;
+    return jm_getIndex_0(ImageArrayAnimation__uget_circularIndexUtil(this));
+    return 0;
+    return 0;
+];
+! jfn ImageArrayAnimation__m_getSize_0 1
+[ ImageArrayAnimation__m_getSize_0 this;
+    return ImageArrayAnimation__uget_totalFrames(this);
+    return 0;
+    return 0;
+];
+! jfn ImageArrayAnimation__m_setSequence_1__pA 2
+[ ImageArrayAnimation__m_setSequence_1__pA this p_sequence l_sequence;
+    l_sequence = p_sequence;
+    return 0;
+    return 0;
+];
+! jfn ImageArrayAnimation__m_getSequence_0 1
+[ ImageArrayAnimation__m_getSequence_0 this;
+    return PrimitiveIntUtil__s_getArrayInstance_0();
+    return 0;
+    return 0;
+];
+! jfn ImageArrayAnimation__m_getImage_1__pI 2
+[ ImageArrayAnimation__m_getImage_1__pI this p_index l_index;
+    l_index = p_index;
+    return jr_aget(ImageArrayAnimation__uget_imageArray(this), l_index);
+    return 0;
+    return 0;
+];
+! jfn ImageArrayAnimation__m_getImageArray_0 1
+[ ImageArrayAnimation__m_getImageArray_0 this;
+    return ImageArrayAnimation__uget_imageArray(this);
+    return 0;
+    return 0;
+];
+! jfn ImageArrayAnimation__m_setImageArray_1__pA 2
+[ ImageArrayAnimation__m_setImageArray_1__pA this p_imageArray l_imageArray;
+    l_imageArray = p_imageArray;
+    ImageArrayAnimation__uset_imageArray(this, l_imageArray);
+    ImageArrayAnimation__uset_totalFrames(this, jr_alen(l_imageArray));
+    ImageArrayAnimation__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(ImageArrayAnimation__uget_totalFrames(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ImageArrayAnimation__m_paintXY_3__pOII 4
+[ ImageArrayAnimation__m_paintXY_3__pOII this p_graphics p_x p_y l_graphics l_x l_y;
+    l_graphics = p_graphics;
+    l_x = p_x;
+    l_y = p_y;
+    jm_drawImage_4__hOIII(l_graphics, jr_aget(ImageArrayAnimation__uget_imageArray(this), jm_getIndex_0(ImageArrayAnimation__uget_circularIndexUtil(this))), l_x, l_y, ImageArrayAnimation__uget_anchor(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall Anchor__sget_TOP_LEFT 0
+! jcall CircularIndexUtil__s_createInstance_1__hI 1
+! jcall CircularIndexUtil__sget_NULL_CIRCULAR_INDEX_UTIL 0
+! jcall ImageArrayAnimation__clinit 0
+! jcall ImageArrayAnimation__initFields 1
+! jcall ImageArrayAnimation__init_2 3
+! jcall ImageArrayAnimation__uget_anchor 1
+! jcall ImageArrayAnimation__uget_circularIndexUtil 1
+! jcall ImageArrayAnimation__uget_imageArray 1
+! jcall ImageArrayAnimation__uget_totalFrames 1
+! jcall ImageArrayAnimation__uset_anchor 2
+! jcall ImageArrayAnimation__uset_circularIndexUtil 2
+! jcall ImageArrayAnimation__uset_imageArray 2
+! jcall ImageArrayAnimation__uset_totalFrames 2
+! jcall IndexedAnimation__clinit 0
+! jcall IndexedAnimation__init_1 2
+! jcall NullImage__sget_NULL_IMAGE_ARRAY 0
+! jcall PrimitiveIntUtil__s_getArrayInstance_0 0
+! jcall jm_drawImage_4__hOIII 5
+! jcall jm_getIndex_0 1
+! jcall jm_getSize_0 1
+! jcall jm_next_0 1
+! jcall jm_previous_0 1
+! jcall jm_setImageArray_1__hA 2
+! jcall jm_setIndex_1__hI 2
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_alen 1
+

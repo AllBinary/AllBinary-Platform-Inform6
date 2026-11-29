@@ -1,0 +1,72 @@
+! jpackage org.allbinary.logic.math.vector
+! jclass XAxisMathVector extends MathVector
+Global XAxisMathVector__sinit = 0;
+! jfn XAxisMathVector__clinit 0
+[ XAxisMathVector__clinit;
+    if ((XAxisMathVector__sinit ~= 0)) {
+        return 0;
+    }
+    XAxisMathVector__sinit = 1;
+    MathVector__clinit();
+    return 0;
+    return 0;
+];
+! jfn XAxisMathVector__initFields 1
+[ XAxisMathVector__initFields this;
+    return 0;
+    return 0;
+];
+! jfn XAxisMathVector__init_2 3
+[ XAxisMathVector__init_2 this p_magnitudeBasicDecimal p_direction l_magnitudeBasicDecimal l_direction;
+    l_magnitudeBasicDecimal = p_magnitudeBasicDecimal;
+    l_direction = p_direction;
+    MathVector__init_2(this, l_magnitudeBasicDecimal, l_direction);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    XAxisMathVector__initFields(this);
+    jm_calculate_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn XAxisMathVector__new_2 2
+[ XAxisMathVector__new_2 p_magnitudeBasicDecimal p_direction this;
+    XAxisMathVector__clinit();
+    this = jnew(jcid_XAxisMathVector, jsize_XAxisMathVector);
+    XAxisMathVector__init_2(this, p_magnitudeBasicDecimal, p_direction);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn XAxisMathVector__m_calculate_0 1
+[ XAxisMathVector__m_calculate_0 this l_result;
+    l_result = YAxisMathVectorUtil__s_calculate_2__hLI(jm_getUnscaled_0(jm_getMagnitude_0(this)), jm_getDirection_0(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    XAxisMathVector__uset_resultBasicDecimal(this, BasicDecimal__new_1(l_result));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall BasicDecimal__new_1 1
+! jcall MathVector__clinit 0
+! jcall MathVector__init_2 3
+! jcall XAxisMathVector__clinit 0
+! jcall XAxisMathVector__initFields 1
+! jcall XAxisMathVector__init_2 3
+! jcall XAxisMathVector__uset_resultBasicDecimal 2
+! jcall YAxisMathVectorUtil__s_calculate_2__hLI 2
+! jcall jm_calculate_0 1
+! jcall jm_getDirection_0 1
+! jcall jm_getMagnitude_0 1
+! jcall jm_getUnscaled_0 1
+! jcall jnew 2
+

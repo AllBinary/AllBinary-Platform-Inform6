@@ -1,0 +1,193 @@
+! jpackage org.allbinary.globals
+! jclass PATH_GLOBALS extends Object
+! jfield PATH_GLOBALS DATA_PATH INIT_PATH VIEWS_PATH LOG_PATH BACKUP_PATH
+Global PATH_GLOBALS__sinit = 0;
+Global PATH_GLOBALS__sv_instance = 0;
+! jfn PATH_GLOBALS__sget_instance 0
+[ PATH_GLOBALS__sget_instance;
+    PATH_GLOBALS__clinit();
+    return PATH_GLOBALS__sv_instance;
+    return 0;
+];
+! jfn PATH_GLOBALS__sset_instance 1
+[ PATH_GLOBALS__sset_instance v;
+    PATH_GLOBALS__clinit();
+    PATH_GLOBALS__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn PATH_GLOBALS__clinit 0
+[ PATH_GLOBALS__clinit;
+    if ((PATH_GLOBALS__sinit ~= 0)) {
+        return 0;
+    }
+    PATH_GLOBALS__sinit = 1;
+    Object__clinit();
+    PATH_GLOBALS__sv_instance = PATH_GLOBALS__new_0();
+    return 0;
+    return 0;
+];
+! jfn PATH_GLOBALS__initFields 1
+[ PATH_GLOBALS__initFields this;
+    return 0;
+    return 0;
+];
+! jfn PATH_GLOBALS__s_getInstance_0 0
+[ PATH_GLOBALS__s_getInstance_0;
+    PATH_GLOBALS__clinit();
+    return PATH_GLOBALS__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn PATH_GLOBALS__init_0 1
+[ PATH_GLOBALS__init_0 this l_stringBuffer l_abPathData;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PATH_GLOBALS__initFields(this);
+    l_stringBuffer = StringMaker__new_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_abPathData = AbPathData__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_8d777f385d3dfec8)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SEPARATOR(l_abPathData));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PATH_GLOBALS__uset_DATA_PATH(this, jm_toString_0(l_stringBuffer));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, PATH_GLOBALS__uget_DATA_PATH(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_INIT(CommonStrings__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SEPARATOR(l_abPathData));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PATH_GLOBALS__uset_INIT_PATH(this, jm_toString_0(l_stringBuffer));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, PATH_GLOBALS__uget_DATA_PATH(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_dc1d71bbb5c4d2a5)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SEPARATOR(l_abPathData));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PATH_GLOBALS__uset_LOG_PATH(this, jm_toString_0(l_stringBuffer));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, PATH_GLOBALS__uget_DATA_PATH(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_402051f4be0cc3aa)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SEPARATOR(l_abPathData));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PATH_GLOBALS__uset_BACKUP_PATH(this, jm_toString_0(l_stringBuffer));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_delete_2__hII(l_stringBuffer, 0, jm_length_0(l_stringBuffer));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, PATH_GLOBALS__uget_INIT_PATH(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_59a14a5786fe7a10)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SEPARATOR(l_abPathData));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PATH_GLOBALS__uset_VIEWS_PATH(this, jm_toString_0(l_stringBuffer));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn PATH_GLOBALS__new_0 0
+[ PATH_GLOBALS__new_0 this;
+    PATH_GLOBALS__clinit();
+    this = jnew(jcid_PATH_GLOBALS, jsize_PATH_GLOBALS);
+    PATH_GLOBALS__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jstr jls_402051f4be0cc3aa 98 97 99 107 117 112
+! jstr jls_59a14a5786fe7a10 118 105 101 119 115
+! jstr jls_8d777f385d3dfec8 100 97 116 97
+! jstr jls_dc1d71bbb5c4d2a5 108 111 103
+! jcall AbPathData__s_getInstance_0 0
+! jcall CommonStrings__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall PATH_GLOBALS__clinit 0
+! jcall PATH_GLOBALS__initFields 1
+! jcall PATH_GLOBALS__init_0 1
+! jcall PATH_GLOBALS__new_0 0
+! jcall PATH_GLOBALS__sget_instance 0
+! jcall PATH_GLOBALS__uget_DATA_PATH 1
+! jcall PATH_GLOBALS__uget_INIT_PATH 1
+! jcall PATH_GLOBALS__uset_BACKUP_PATH 2
+! jcall PATH_GLOBALS__uset_DATA_PATH 2
+! jcall PATH_GLOBALS__uset_INIT_PATH 2
+! jcall PATH_GLOBALS__uset_LOG_PATH 2
+! jcall PATH_GLOBALS__uset_VIEWS_PATH 2
+! jcall StringMaker__new_0 0
+! jcall jgetf_INIT 1
+! jcall jgetf_SEPARATOR 1
+! jcall jm_append_1__hS 2
+! jcall jm_delete_2__hII 3
+! jcall jm_length_0 1
+! jcall jm_toString_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

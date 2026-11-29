@@ -1,0 +1,53 @@
+! jpackage org.allbinary.media.graphics.geography.map.racetrack
+! jclass CustomMapGeneratorFactory extends CustomMapGeneratorBaseFactory
+Global CustomMapGeneratorFactory__sinit = 0;
+! jfn CustomMapGeneratorFactory__clinit 0
+[ CustomMapGeneratorFactory__clinit;
+    if ((CustomMapGeneratorFactory__sinit ~= 0)) {
+        return 0;
+    }
+    CustomMapGeneratorFactory__sinit = 1;
+    CustomMapGeneratorBaseFactory__clinit();
+    return 0;
+    return 0;
+];
+! jfn CustomMapGeneratorFactory__initFields 1
+[ CustomMapGeneratorFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn CustomMapGeneratorFactory__init_0 1
+[ CustomMapGeneratorFactory__init_0 this;
+    CustomMapGeneratorBaseFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return CustomMapGeneratorFactory__initFields(this);
+    return 0;
+];
+! jfn CustomMapGeneratorFactory__new_0 0
+[ CustomMapGeneratorFactory__new_0 this;
+    CustomMapGeneratorFactory__clinit();
+    this = jnew(jcid_CustomMapGeneratorFactory, jsize_CustomMapGeneratorFactory);
+    CustomMapGeneratorFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn CustomMapGeneratorFactory__m_create_1__pO 2
+[ CustomMapGeneratorFactory__m_create_1__pO this p_raceTrackGeographicMap l_raceTrackGeographicMap;
+    l_raceTrackGeographicMap = p_raceTrackGeographicMap;
+    return CustomMapGenerator__new_1(l_raceTrackGeographicMap);
+    return 0;
+    return 0;
+];
+! jcall CustomMapGeneratorBaseFactory__clinit 0
+! jcall CustomMapGeneratorBaseFactory__init_0 1
+! jcall CustomMapGeneratorFactory__clinit 0
+! jcall CustomMapGeneratorFactory__initFields 1
+! jcall CustomMapGeneratorFactory__init_0 1
+! jcall CustomMapGenerator__new_1 1
+! jcall jnew 2
+

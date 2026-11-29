@@ -1,0 +1,217 @@
+! jpackage org.allbinary.logic.visual.transform.template.util
+! jclass TransformTemplateCustomizerUtil extends Object
+! jfield TransformTemplateCustomizerUtil logUtil CUSTOMIZER_NAME BODY_VIEWNAMEKEY TITLE_VIEWNAMEKEY GLOBALS_NEW GLOBALS_INSERT GLOBALS_DELETE GLOBALS_EDIT GLOBALS_UPDATE
+Global TransformTemplateCustomizerUtil__sinit = 0;
+Global TransformTemplateCustomizerUtil__sv_instance = 0;
+! jfn TransformTemplateCustomizerUtil__sget_instance 0
+[ TransformTemplateCustomizerUtil__sget_instance;
+    TransformTemplateCustomizerUtil__clinit();
+    return TransformTemplateCustomizerUtil__sv_instance;
+    return 0;
+];
+! jfn TransformTemplateCustomizerUtil__sset_instance 1
+[ TransformTemplateCustomizerUtil__sset_instance v;
+    TransformTemplateCustomizerUtil__clinit();
+    TransformTemplateCustomizerUtil__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn TransformTemplateCustomizerUtil__clinit 0
+[ TransformTemplateCustomizerUtil__clinit;
+    if ((TransformTemplateCustomizerUtil__sinit ~= 0)) {
+        return 0;
+    }
+    TransformTemplateCustomizerUtil__sinit = 1;
+    Object__clinit();
+    TransformTemplateCustomizerUtil__sv_instance = TransformTemplateCustomizerUtil__new_0();
+    return 0;
+    return 0;
+];
+! jfn TransformTemplateCustomizerUtil__initFields 1
+[ TransformTemplateCustomizerUtil__initFields this;
+    TransformTemplateCustomizerUtil__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TransformTemplateCustomizerUtil__s_getInstance_0 0
+[ TransformTemplateCustomizerUtil__s_getInstance_0;
+    TransformTemplateCustomizerUtil__clinit();
+    return TransformTemplateCustomizerUtil__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn TransformTemplateCustomizerUtil__init_0 1
+[ TransformTemplateCustomizerUtil__init_0 this l_commonStrings l_SPACE;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TransformTemplateCustomizerUtil__initFields(this);
+    l_commonStrings = CommonStrings__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_SPACE = jgetf_SPACE(CommonSeps__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TransformTemplateCustomizerUtil__uset_CUSTOMIZER_NAME(this, jr_concat(l_SPACE, CustomizerTransformInfoData__sget_NAME()));
+    TransformTemplateCustomizerUtil__uset_BODY_VIEWNAMEKEY(this, jr_concat(l_SPACE, jgetf_VIEWNAMEKEY(BodyData__s_getInstance_0())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TransformTemplateCustomizerUtil__uset_TITLE_VIEWNAMEKEY(this, jr_concat(l_SPACE, jgetf_VIEWNAMEKEY(TitleData__s_getInstance_0())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TransformTemplateCustomizerUtil__uset_GLOBALS_NEW(this, jr_concat(GLOBALS2__sget_NEW(), l_SPACE));
+    TransformTemplateCustomizerUtil__uset_GLOBALS_INSERT(this, jr_concat(jgetf_INSERT(l_commonStrings), l_SPACE));
+    TransformTemplateCustomizerUtil__uset_GLOBALS_DELETE(this, jr_concat(jgetf_DELETE(l_commonStrings), l_SPACE));
+    TransformTemplateCustomizerUtil__uset_GLOBALS_EDIT(this, jr_concat(GLOBALS2__sget_EDIT(), l_SPACE));
+    TransformTemplateCustomizerUtil__uset_GLOBALS_UPDATE(this, jr_concat(jgetf_UPDATE(l_commonStrings), l_SPACE));
+    return 0;
+    return 0;
+];
+! jfn TransformTemplateCustomizerUtil__new_0 0
+[ TransformTemplateCustomizerUtil__new_0 this;
+    TransformTemplateCustomizerUtil__clinit();
+    this = jnew(jcid_TransformTemplateCustomizerUtil, jsize_TransformTemplateCustomizerUtil);
+    TransformTemplateCustomizerUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn TransformTemplateCustomizerUtil__m_getPageNameHack_2__pSS 3
+[ TransformTemplateCustomizerUtil__m_getPageNameHack_2__pSS this p_viewName p_storeName l_viewName l_storeName l_SPACE l_ONE_EMPTY_STRING_ARRAY l_hashMap l_replace l_rootViewName;
+    l_viewName = p_viewName;
+    l_storeName = p_storeName;
+    l_SPACE = jgetf_SPACE(CommonSeps__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_ONE_EMPTY_STRING_ARRAY = jgetf_ONE_EMPTY_STRING_ARRAY(StringUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_hashMap = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hAA(l_hashMap, jr_ai1(jr_newArray(1), 0, jr_concat(l_viewName, l_SPACE)), l_ONE_EMPTY_STRING_ARRAY);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hAA(l_hashMap, jr_ai1(jr_newArray(1), 0, jr_concat(l_storeName, l_SPACE)), l_ONE_EMPTY_STRING_ARRAY);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hAA(l_hashMap, jr_ai1(jr_newArray(1), 0, TransformTemplateCustomizerUtil__uget_CUSTOMIZER_NAME(this)), l_ONE_EMPTY_STRING_ARRAY);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hAA(l_hashMap, jr_ai1(jr_newArray(1), 0, TransformTemplateCustomizerUtil__uget_BODY_VIEWNAMEKEY(this)), l_ONE_EMPTY_STRING_ARRAY);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hAA(l_hashMap, jr_ai1(jr_newArray(1), 0, TransformTemplateCustomizerUtil__uget_TITLE_VIEWNAMEKEY(this)), l_ONE_EMPTY_STRING_ARRAY);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hAA(l_hashMap, jr_ai1(jr_newArray(1), 0, TransformTemplateCustomizerUtil__uget_GLOBALS_NEW(this)), l_ONE_EMPTY_STRING_ARRAY);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hAA(l_hashMap, jr_ai1(jr_newArray(1), 0, TransformTemplateCustomizerUtil__uget_GLOBALS_INSERT(this)), l_ONE_EMPTY_STRING_ARRAY);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hAA(l_hashMap, jr_ai1(jr_newArray(1), 0, TransformTemplateCustomizerUtil__uget_GLOBALS_DELETE(this)), l_ONE_EMPTY_STRING_ARRAY);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hAA(l_hashMap, jr_ai1(jr_newArray(1), 0, TransformTemplateCustomizerUtil__uget_GLOBALS_EDIT(this)), l_ONE_EMPTY_STRING_ARRAY);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hAA(l_hashMap, jr_ai1(jr_newArray(1), 0, TransformTemplateCustomizerUtil__uget_GLOBALS_UPDATE(this)), l_ONE_EMPTY_STRING_ARRAY);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_replace = 0;
+    l_rootViewName = jm_all_1__hS(l_replace, l_viewName);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(TransformTemplateCustomizerUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_3e3113bfa9bc8db5)), l_rootViewName), this, jr_str(jr_lit(jls_1efb253404441e6a)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return l_rootViewName;
+    return 0;
+    return 0;
+];
+! jstr jls_1efb253404441e6a 103 101 116 80 97 103 101 78 97 109 101 72 97 99 107
+! jstr jls_3e3113bfa9bc8db5 82 111 111 116 86 105 101 119 78 97 109 101 32 102 111 114 32 79 98 106 101 99 116 67 111 110 102 105 103 58 32
+! jcall BodyData__s_getInstance_0 0
+! jcall CommonSeps__s_getInstance_0 0
+! jcall CommonStrings__s_getInstance_0 0
+! jcall CustomizerTransformInfoData__sget_NAME 0
+! jcall GLOBALS2__sget_EDIT 0
+! jcall GLOBALS2__sget_NEW 0
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StdUtil__s_getInstance_0 0
+! jcall StringUtil__s_getInstance_0 0
+! jcall TitleData__s_getInstance_0 0
+! jcall TransformTemplateCustomizerUtil__clinit 0
+! jcall TransformTemplateCustomizerUtil__initFields 1
+! jcall TransformTemplateCustomizerUtil__init_0 1
+! jcall TransformTemplateCustomizerUtil__new_0 0
+! jcall TransformTemplateCustomizerUtil__sget_instance 0
+! jcall TransformTemplateCustomizerUtil__uget_BODY_VIEWNAMEKEY 1
+! jcall TransformTemplateCustomizerUtil__uget_CUSTOMIZER_NAME 1
+! jcall TransformTemplateCustomizerUtil__uget_GLOBALS_DELETE 1
+! jcall TransformTemplateCustomizerUtil__uget_GLOBALS_EDIT 1
+! jcall TransformTemplateCustomizerUtil__uget_GLOBALS_INSERT 1
+! jcall TransformTemplateCustomizerUtil__uget_GLOBALS_NEW 1
+! jcall TransformTemplateCustomizerUtil__uget_GLOBALS_UPDATE 1
+! jcall TransformTemplateCustomizerUtil__uget_TITLE_VIEWNAMEKEY 1
+! jcall TransformTemplateCustomizerUtil__uget_logUtil 1
+! jcall TransformTemplateCustomizerUtil__uset_BODY_VIEWNAMEKEY 2
+! jcall TransformTemplateCustomizerUtil__uset_CUSTOMIZER_NAME 2
+! jcall TransformTemplateCustomizerUtil__uset_GLOBALS_DELETE 2
+! jcall TransformTemplateCustomizerUtil__uset_GLOBALS_EDIT 2
+! jcall TransformTemplateCustomizerUtil__uset_GLOBALS_INSERT 2
+! jcall TransformTemplateCustomizerUtil__uset_GLOBALS_NEW 2
+! jcall TransformTemplateCustomizerUtil__uset_GLOBALS_UPDATE 2
+! jcall TransformTemplateCustomizerUtil__uset_TITLE_VIEWNAMEKEY 2
+! jcall TransformTemplateCustomizerUtil__uset_logUtil 2
+! jcall jgetf_DELETE 1
+! jcall jgetf_INSERT 1
+! jcall jgetf_ONE_EMPTY_STRING_ARRAY 1
+! jcall jgetf_SPACE 1
+! jcall jgetf_UPDATE 1
+! jcall jgetf_VIEW 1
+! jcall jgetf_VIEWNAMEKEY 1
+! jcall jm_all_1__hS 2
+! jcall jm_contains_1__hU 2
+! jcall jm_createHashMap_0 1
+! jcall jm_putF_3__hSOS 4
+! jcall jm_put_2__hAA 3
+! jcall jnew 2
+! jcall jr_ai1 3
+! jcall jr_concat 2
+! jcall jr_lit 1
+! jcall jr_newArray 1
+! jcall jr_str 1
+

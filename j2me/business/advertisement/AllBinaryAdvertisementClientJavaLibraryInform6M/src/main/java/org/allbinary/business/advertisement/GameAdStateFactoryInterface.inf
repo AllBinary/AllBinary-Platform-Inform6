@@ -1,0 +1,14 @@
+! jpackage org.allbinary.business.advertisement
+! jinterface GameAdStateFactoryInterface
+! jabstract GameAdStateFactoryInterface getInstanceForApp_1
+Global GameAdStateFactoryInterface__sinit = 0;
+! jfn GameAdStateFactoryInterface__clinit 0
+[ GameAdStateFactoryInterface__clinit;
+    if ((GameAdStateFactoryInterface__sinit ~= 0)) {
+        return 0;
+    }
+    GameAdStateFactoryInterface__sinit = 1;
+    return 0;
+    return 0;
+];
+

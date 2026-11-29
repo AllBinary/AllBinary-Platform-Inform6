@@ -1,0 +1,51 @@
+! jpackage org.allbinary.game.midlet
+! jclass DemoSetup extends Object
+Global DemoSetup__sinit = 0;
+! jfn DemoSetup__clinit 0
+[ DemoSetup__clinit;
+    if ((DemoSetup__sinit ~= 0)) {
+        return 0;
+    }
+    DemoSetup__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn DemoSetup__initFields 1
+[ DemoSetup__initFields this;
+    return 0;
+    return 0;
+];
+! jfn DemoSetup__init_0 1
+[ DemoSetup__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return DemoSetup__initFields(this);
+    return 0;
+];
+! jfn DemoSetup__new_0 0
+[ DemoSetup__new_0 this;
+    DemoSetup__clinit();
+    this = jnew(jcid_DemoSetup, jsize_DemoSetup);
+    DemoSetup__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn DemoSetup__m_init_1__pO 2
+[ DemoSetup__m_init_1__pO this p_gameMidlet l_gameMidlet;
+    l_gameMidlet = p_gameMidlet;
+    return 0;
+    return 0;
+];
+! jcall DemoSetup__clinit 0
+! jcall DemoSetup__initFields 1
+! jcall DemoSetup__init_0 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

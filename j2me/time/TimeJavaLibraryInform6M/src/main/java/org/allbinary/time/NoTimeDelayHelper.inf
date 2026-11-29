@@ -1,0 +1,90 @@
+! jpackage org.allbinary.time
+! jclass NoTimeDelayHelper extends TimeDelayHelper
+Global NoTimeDelayHelper__sinit = 0;
+Global NoTimeDelayHelper__sv_SINGLETON = 0;
+! jfn NoTimeDelayHelper__sget_SINGLETON 0
+[ NoTimeDelayHelper__sget_SINGLETON;
+    NoTimeDelayHelper__clinit();
+    return NoTimeDelayHelper__sv_SINGLETON;
+    return 0;
+];
+! jfn NoTimeDelayHelper__sset_SINGLETON 1
+[ NoTimeDelayHelper__sset_SINGLETON v;
+    NoTimeDelayHelper__clinit();
+    NoTimeDelayHelper__sv_SINGLETON = v;
+    return v;
+    return 0;
+];
+! jfn NoTimeDelayHelper__clinit 0
+[ NoTimeDelayHelper__clinit;
+    if ((NoTimeDelayHelper__sinit ~= 0)) {
+        return 0;
+    }
+    NoTimeDelayHelper__sinit = 1;
+    TimeDelayHelper__clinit();
+    NoTimeDelayHelper__sv_SINGLETON = NoTimeDelayHelper__new_0();
+    return 0;
+    return 0;
+];
+! jfn NoTimeDelayHelper__initFields 1
+[ NoTimeDelayHelper__initFields this;
+    return 0;
+    return 0;
+];
+! jfn NoTimeDelayHelper__init_0 1
+[ NoTimeDelayHelper__init_0 this;
+    TimeDelayHelper__init_1(this, 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    NoTimeDelayHelper__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn NoTimeDelayHelper__new_0 0
+[ NoTimeDelayHelper__new_0 this;
+    NoTimeDelayHelper__clinit();
+    this = jnew(jcid_NoTimeDelayHelper, jsize_NoTimeDelayHelper);
+    NoTimeDelayHelper__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn NoTimeDelayHelper__m_isTimeTNT_0 1
+[ NoTimeDelayHelper__m_isTimeTNT_0 this;
+    return 1;
+    return 0;
+    return 0;
+];
+! jfn NoTimeDelayHelper__m_isTimeSinceTNT_1__pI 2
+[ NoTimeDelayHelper__m_isTimeSinceTNT_1__pI this p_delay l_delay;
+    l_delay = p_delay;
+    return 1;
+    return 0;
+    return 0;
+];
+! jfn NoTimeDelayHelper__m_isTime_1__pL 2
+[ NoTimeDelayHelper__m_isTime_1__pL this p_currentTime l_currentTime;
+    l_currentTime = p_currentTime;
+    return 1;
+    return 0;
+    return 0;
+];
+! jfn NoTimeDelayHelper__m_isTimeSince_2__pIL 3
+[ NoTimeDelayHelper__m_isTimeSince_2__pIL this p_delay p_currentTime l_delay l_currentTime;
+    l_delay = p_delay;
+    l_currentTime = p_currentTime;
+    return 1;
+    return 0;
+    return 0;
+];
+! jcall NoTimeDelayHelper__clinit 0
+! jcall NoTimeDelayHelper__initFields 1
+! jcall NoTimeDelayHelper__init_0 1
+! jcall NoTimeDelayHelper__new_0 0
+! jcall TimeDelayHelper__clinit 0
+! jcall TimeDelayHelper__init_1 2
+! jcall jnew 2
+

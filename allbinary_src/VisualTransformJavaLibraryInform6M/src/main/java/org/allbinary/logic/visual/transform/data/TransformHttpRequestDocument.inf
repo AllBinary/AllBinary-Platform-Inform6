@@ -1,0 +1,311 @@
+! jpackage org.allbinary.logic.visual.transform.data
+! jclass TransformHttpRequestDocument extends Object implements TransformDocumentInterface
+! jfield TransformHttpRequestDocument logUtil commonStrings baseNode document
+Global TransformHttpRequestDocument__sinit = 0;
+Global TransformHttpRequestDocument__sv_language = 0;
+! jfn TransformHttpRequestDocument__sget_language 0
+[ TransformHttpRequestDocument__sget_language;
+    TransformHttpRequestDocument__clinit();
+    return TransformHttpRequestDocument__sv_language;
+    return 0;
+];
+! jfn TransformHttpRequestDocument__sset_language 1
+[ TransformHttpRequestDocument__sset_language v;
+    TransformHttpRequestDocument__clinit();
+    TransformHttpRequestDocument__sv_language = v;
+    return v;
+    return 0;
+];
+Global TransformHttpRequestDocument__sv_local = 0;
+! jfn TransformHttpRequestDocument__sget_local 0
+[ TransformHttpRequestDocument__sget_local;
+    TransformHttpRequestDocument__clinit();
+    return TransformHttpRequestDocument__sv_local;
+    return 0;
+];
+! jfn TransformHttpRequestDocument__sset_local 1
+[ TransformHttpRequestDocument__sset_local v;
+    TransformHttpRequestDocument__clinit();
+    TransformHttpRequestDocument__sv_local = v;
+    return v;
+    return 0;
+];
+! jfn TransformHttpRequestDocument__clinit 0
+[ TransformHttpRequestDocument__clinit;
+    if ((TransformHttpRequestDocument__sinit ~= 0)) {
+        return 0;
+    }
+    TransformHttpRequestDocument__sinit = 1;
+    Object__clinit();
+    TransformHttpRequestDocument__sv_language = jr_str(jr_lit(jls_9cfefed8fb9497ba));
+    TransformHttpRequestDocument__sv_local = jr_str(jr_lit(jls_7516fd43adaa5e0b));
+    return 0;
+    return 0;
+];
+! jfn TransformHttpRequestDocument__initFields 1
+[ TransformHttpRequestDocument__initFields this;
+    TransformHttpRequestDocument__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TransformHttpRequestDocument__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TransformHttpRequestDocument__init_2 3
+[ TransformHttpRequestDocument__init_2 this p_pageContext p_weblisketSession l_pageContext l_weblisketSession l_contentType l_contentTypeNode l_languageTypeNode l_localTypeNode l_e;
+    l_pageContext = p_pageContext;
+    l_weblisketSession = p_weblisketSession;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TransformHttpRequestDocument__initFields(this);
+    while (1) {
+        l_contentType = jm_get_1__hO(AcceptableResponseGenerator__s_getInstance_0(), jm_getRequest_0(l_pageContext));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        TransformHttpRequestDocument__uset_document(this, DomDocumentHelper__s_create_0());
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_contentTypeNode = jm_createElement_1__hS(TransformHttpRequestDocument__uget_document(this), l_contentType);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_languageTypeNode = jm_createElement_1__hS(TransformHttpRequestDocument__uget_document(this), TransformHttpRequestDocument__uget_language(this));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_localTypeNode = jm_createElement_1__hS(TransformHttpRequestDocument__uget_document(this), TransformHttpRequestDocument__uget_local(this));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        TransformHttpRequestDocument__uset_baseNode(this, l_localTypeNode);
+        jm_appendChild_1__hO(l_languageTypeNode, l_localTypeNode);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_appendChild_1__hO(l_contentTypeNode, l_languageTypeNode);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_appendChild_1__hO(TransformHttpRequestDocument__uget_document(this), l_contentTypeNode);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hOOS(TransformHttpRequestDocument__uget_logUtil(this), jm_log_0(this), this, jgetf_CONSTRUCTOR(TransformHttpRequestDocument__uget_commonStrings(this)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(TransformHttpRequestDocument__uget_logUtil(this), jgetf_EXCEPTION(TransformHttpRequestDocument__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(TransformHttpRequestDocument__uget_commonStrings(this)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        jthrow(l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TransformHttpRequestDocument__new_2 2
+[ TransformHttpRequestDocument__new_2 p_pageContext p_weblisketSession this;
+    TransformHttpRequestDocument__clinit();
+    this = jnew(jcid_TransformHttpRequestDocument, jsize_TransformHttpRequestDocument);
+    TransformHttpRequestDocument__init_2(this, p_pageContext, p_weblisketSession);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn TransformHttpRequestDocument__init_1 2
+[ TransformHttpRequestDocument__init_1 this p_searchRequest l_searchRequest l_contentType l_contentTypeNode l_languageTypeNode l_localTypeNode l_e;
+    l_searchRequest = p_searchRequest;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TransformHttpRequestDocument__initFields(this);
+    while (1) {
+        l_contentType = jm_getContentType_0(l_searchRequest);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        TransformHttpRequestDocument__uset_document(this, DomDocumentHelper__s_create_0());
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_contentTypeNode = jm_createElement_1__hS(TransformHttpRequestDocument__uget_document(this), l_contentType);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_languageTypeNode = jm_createElement_1__hS(TransformHttpRequestDocument__uget_document(this), TransformHttpRequestDocument__uget_language(this));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_localTypeNode = jm_createElement_1__hS(TransformHttpRequestDocument__uget_document(this), TransformHttpRequestDocument__uget_local(this));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        TransformHttpRequestDocument__uset_baseNode(this, l_localTypeNode);
+        jm_appendChild_1__hO(l_languageTypeNode, l_localTypeNode);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_appendChild_1__hO(l_contentTypeNode, l_languageTypeNode);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_appendChild_1__hO(TransformHttpRequestDocument__uget_document(this), l_contentTypeNode);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(TransformHttpRequestDocument__uget_logUtil(this), jgetf_EXCEPTION(TransformHttpRequestDocument__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(TransformHttpRequestDocument__uget_commonStrings(this)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        jthrow(l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TransformHttpRequestDocument__new_1 1
+[ TransformHttpRequestDocument__new_1 p_searchRequest this;
+    TransformHttpRequestDocument__clinit();
+    this = jnew(jcid_TransformHttpRequestDocument, jsize_TransformHttpRequestDocument);
+    TransformHttpRequestDocument__init_1(this, p_searchRequest);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn TransformHttpRequestDocument__m_getBaseNode_0 1
+[ TransformHttpRequestDocument__m_getBaseNode_0 this;
+    return TransformHttpRequestDocument__uget_baseNode(this);
+    return 0;
+    return 0;
+];
+! jfn TransformHttpRequestDocument__m_getDoc_0 1
+[ TransformHttpRequestDocument__m_getDoc_0 this;
+    return TransformHttpRequestDocument__uget_document(this);
+    return 0;
+    return 0;
+];
+! jfn TransformHttpRequestDocument__m_log_0 1
+[ TransformHttpRequestDocument__m_log_0 this l_stringBuffer;
+    l_stringBuffer = StringMaker__new_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((TransformHttpRequestDocument__uget_baseNode(this) ~= 0)) {
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_c55984b56771c227)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_append_1__hU(l_stringBuffer, jm_getNodeName_0(TransformHttpRequestDocument__uget_baseNode(this)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    else {
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_2dc02f977551005c)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_20c16fba6e2f5ac7)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, XmlDocumentHelper__s_toString_1__hO(TransformHttpRequestDocument__uget_document(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0;
+    return 0;
+];
+! jstr jls_20c16fba6e2f5ac7 10 68 111 99 117 109 101 110 116 58 32
+! jstr jls_2dc02f977551005c 76 111 103 45 69 114 114 111 114 58 32 66 97 115 101 78 111 100 101 32 105 115 32 78 117 108 108
+! jstr jls_7516fd43adaa5e0b 85 83
+! jstr jls_9cfefed8fb9497ba 101 110
+! jstr jls_c55984b56771c227 66 97 115 101 78 111 100 101 58 32
+! jcall AcceptableResponseGenerator__s_getInstance_0 0
+! jcall CommonStrings__s_getInstance_0 0
+! jcall DomDocumentHelper__s_create_0 0
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StringMaker__new_0 0
+! jcall TransformHttpRequestDocument__clinit 0
+! jcall TransformHttpRequestDocument__initFields 1
+! jcall TransformHttpRequestDocument__init_1 2
+! jcall TransformHttpRequestDocument__init_2 3
+! jcall TransformHttpRequestDocument__uget_baseNode 1
+! jcall TransformHttpRequestDocument__uget_commonStrings 1
+! jcall TransformHttpRequestDocument__uget_document 1
+! jcall TransformHttpRequestDocument__uget_language 1
+! jcall TransformHttpRequestDocument__uget_local 1
+! jcall TransformHttpRequestDocument__uget_logUtil 1
+! jcall TransformHttpRequestDocument__uset_baseNode 2
+! jcall TransformHttpRequestDocument__uset_commonStrings 2
+! jcall TransformHttpRequestDocument__uset_document 2
+! jcall TransformHttpRequestDocument__uset_logUtil 2
+! jcall XmlDocumentHelper__s_toString_1__hO 1
+! jcall jgetf_CONSTRUCTOR 1
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_SQLTAGSERROR 1
+! jcall jm_appendChild_1__hO 2
+! jcall jm_append_1__hS 2
+! jcall jm_append_1__hU 2
+! jcall jm_contains_1__hU 2
+! jcall jm_createElement_1__hS 2
+! jcall jm_getContentType_0 1
+! jcall jm_getNodeName_0 1
+! jcall jm_getRequest_0 1
+! jcall jm_get_1__hO 2
+! jcall jm_log_0 1
+! jcall jm_putF_3__hOOS 4
+! jcall jm_put_4__hSOSU 5
+! jcall jm_toString_0 1
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jthrow 1
+

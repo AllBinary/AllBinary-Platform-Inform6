@@ -1,0 +1,62 @@
+! jpackage org.allbinary.data.tables.user.address.shipping
+! jclass ShippingAddressesEntity extends StreetAddressesEntity
+! jfield ShippingAddressesEntity TABLENAME
+Global ShippingAddressesEntity__sinit = 0;
+! jfn ShippingAddressesEntity__clinit 0
+[ ShippingAddressesEntity__clinit;
+    if ((ShippingAddressesEntity__sinit ~= 0)) {
+        return 0;
+    }
+    ShippingAddressesEntity__sinit = 1;
+    StreetAddressesEntity__clinit();
+    return 0;
+    return 0;
+];
+! jfn ShippingAddressesEntity__initFields 1
+[ ShippingAddressesEntity__initFields this;
+    ShippingAddressesEntity__uset_TABLENAME(this, jr_str(jr_lit(jls_31211b6813083b13)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ShippingAddressesEntity__init_1 2
+[ ShippingAddressesEntity__init_1 this p_userName l_userName;
+    l_userName = p_userName;
+    StreetAddressesEntity__init_1(this, l_userName);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ShippingAddressesEntity__initFields(this);
+    ShippingAddressesEntity__u_setTableName_1__hS(this, ShippingAddressesEntity__uget_TABLENAME(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ShippingAddressesEntity__new_1 1
+[ ShippingAddressesEntity__new_1 p_userName this;
+    ShippingAddressesEntity__clinit();
+    this = jnew(jcid_ShippingAddressesEntity, jsize_ShippingAddressesEntity);
+    ShippingAddressesEntity__init_1(this, p_userName);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jstr jls_31211b6813083b13 115 104 105 112 112 105 110 103
+! jcall ShippingAddressesEntity__clinit 0
+! jcall ShippingAddressesEntity__initFields 1
+! jcall ShippingAddressesEntity__init_1 2
+! jcall ShippingAddressesEntity__u_setTableName_1__hS 2
+! jcall ShippingAddressesEntity__uget_TABLENAME 1
+! jcall ShippingAddressesEntity__uset_TABLENAME 2
+! jcall StreetAddressesEntity__clinit 0
+! jcall StreetAddressesEntity__init_1 2
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

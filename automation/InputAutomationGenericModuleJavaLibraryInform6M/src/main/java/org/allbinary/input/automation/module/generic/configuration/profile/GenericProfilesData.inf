@@ -1,0 +1,64 @@
+! jpackage org.allbinary.input.automation.module.generic.configuration.profile
+! jclass GenericProfilesData extends Object
+Global GenericProfilesData__sinit = 0;
+Global GenericProfilesData__sv_NAME = 0;
+! jfn GenericProfilesData__sget_NAME 0
+[ GenericProfilesData__sget_NAME;
+    GenericProfilesData__clinit();
+    return GenericProfilesData__sv_NAME;
+    return 0;
+];
+! jfn GenericProfilesData__sset_NAME 1
+[ GenericProfilesData__sset_NAME v;
+    GenericProfilesData__clinit();
+    GenericProfilesData__sv_NAME = v;
+    return v;
+    return 0;
+];
+! jfn GenericProfilesData__clinit 0
+[ GenericProfilesData__clinit;
+    if ((GenericProfilesData__sinit ~= 0)) {
+        return 0;
+    }
+    GenericProfilesData__sinit = 1;
+    Object__clinit();
+    GenericProfilesData__sv_NAME = jr_str(jr_lit(jls_3f71b8d684b183f6));
+    return 0;
+    return 0;
+];
+! jfn GenericProfilesData__initFields 1
+[ GenericProfilesData__initFields this;
+    return 0;
+    return 0;
+];
+! jfn GenericProfilesData__init_0 1
+[ GenericProfilesData__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GenericProfilesData__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn GenericProfilesData__new_0 0
+[ GenericProfilesData__new_0 this;
+    GenericProfilesData__clinit();
+    this = jnew(jcid_GenericProfilesData, jsize_GenericProfilesData);
+    GenericProfilesData__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jstr jls_3f71b8d684b183f6 71 69 78 69 82 73 67 95 80 82 79 70 73 76 69 83 95 78 65 77 69
+! jcall GenericProfilesData__clinit 0
+! jcall GenericProfilesData__initFields 1
+! jcall GenericProfilesData__init_0 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

@@ -1,0 +1,100 @@
+! jpackage org.allbinary.graphics
+! jclass PointFactory extends Object
+! jfield PointFactory ZERO_ZERO
+Global PointFactory__sinit = 0;
+Global PointFactory__sv_instance = 0;
+! jfn PointFactory__sget_instance 0
+[ PointFactory__sget_instance;
+    PointFactory__clinit();
+    return PointFactory__sv_instance;
+    return 0;
+];
+! jfn PointFactory__sset_instance 1
+[ PointFactory__sset_instance v;
+    PointFactory__clinit();
+    PointFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn PointFactory__clinit 0
+[ PointFactory__clinit;
+    if ((PointFactory__sinit ~= 0)) {
+        return 0;
+    }
+    PointFactory__sinit = 1;
+    Object__clinit();
+    PointFactory__sv_instance = PointFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn PointFactory__initFields 1
+[ PointFactory__initFields this;
+    PointFactory__uset_ZERO_ZERO(this, jm_createXYZ_3__hIII(this, 0, 0, 0));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn PointFactory__s_getInstance_0 0
+[ PointFactory__s_getInstance_0;
+    PointFactory__clinit();
+    return PointFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn PointFactory__m_init_0 1
+[ PointFactory__m_init_0 this;
+    return 0;
+    return 0;
+];
+! jfn PointFactory__init_0 1
+[ PointFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PointFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn PointFactory__new_0 0
+[ PointFactory__new_0 this;
+    PointFactory__clinit();
+    this = jnew(jcid_PointFactory, jsize_PointFactory);
+    PointFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn PointFactory__m_createXY_2__pII 3
+[ PointFactory__m_createXY_2__pII this p_x p_y l_x l_y;
+    l_x = p_x;
+    l_y = p_y;
+    return GPoint__new_3(l_x, l_y, 0);
+    return 0;
+    return 0;
+];
+! jfn PointFactory__m_createXYZ_3__pIII 4
+[ PointFactory__m_createXYZ_3__pIII this p_x p_y p_z l_x l_y l_z;
+    l_x = p_x;
+    l_y = p_y;
+    l_z = p_z;
+    return GPoint__new_3(l_x, l_y, l_z);
+    return 0;
+    return 0;
+];
+! jcall GPoint__new_3 3
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall PointFactory__clinit 0
+! jcall PointFactory__initFields 1
+! jcall PointFactory__init_0 1
+! jcall PointFactory__new_0 0
+! jcall PointFactory__sget_instance 0
+! jcall PointFactory__uset_ZERO_ZERO 2
+! jcall jm_createXYZ_3__hIII 4
+! jcall jnew 2
+

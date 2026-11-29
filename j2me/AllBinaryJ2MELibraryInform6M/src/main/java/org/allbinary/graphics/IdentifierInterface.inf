@@ -1,0 +1,14 @@
+! jpackage org.allbinary.graphics
+! jinterface IdentifierInterface
+! jabstract IdentifierInterface getId_0
+Global IdentifierInterface__sinit = 0;
+! jfn IdentifierInterface__clinit 0
+[ IdentifierInterface__clinit;
+    if ((IdentifierInterface__sinit ~= 0)) {
+        return 0;
+    }
+    IdentifierInterface__sinit = 1;
+    return 0;
+    return 0;
+];
+

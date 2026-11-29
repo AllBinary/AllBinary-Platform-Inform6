@@ -1,0 +1,45 @@
+! jpackage org.allbinary.thread
+! jclass SynchObject extends Object
+Global SynchObject__sinit = 0;
+! jfn SynchObject__clinit 0
+[ SynchObject__clinit;
+    if ((SynchObject__sinit ~= 0)) {
+        return 0;
+    }
+    SynchObject__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn SynchObject__initFields 1
+[ SynchObject__initFields this;
+    return 0;
+    return 0;
+];
+! jfn SynchObject__init_0 1
+[ SynchObject__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return SynchObject__initFields(this);
+    return 0;
+];
+! jfn SynchObject__new_0 0
+[ SynchObject__new_0 this;
+    SynchObject__clinit();
+    this = jnew(jcid_SynchObject, jsize_SynchObject);
+    SynchObject__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall SynchObject__clinit 0
+! jcall SynchObject__initFields 1
+! jcall SynchObject__init_0 1
+! jcall jnew 2
+

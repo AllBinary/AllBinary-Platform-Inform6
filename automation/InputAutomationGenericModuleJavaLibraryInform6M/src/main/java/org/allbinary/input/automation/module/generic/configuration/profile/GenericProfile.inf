@@ -1,0 +1,261 @@
+! jpackage org.allbinary.input.automation.module.generic.configuration.profile
+! jclass GenericProfile extends Object
+! jfield GenericProfile logUtil name vector genericProfileActions
+Global GenericProfile__sinit = 0;
+! jfn GenericProfile__clinit 0
+[ GenericProfile__clinit;
+    if ((GenericProfile__sinit ~= 0)) {
+        return 0;
+    }
+    GenericProfile__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn GenericProfile__initFields 1
+[ GenericProfile__initFields this;
+    GenericProfile__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GenericProfile__init_1 2
+[ GenericProfile__init_1 this p_node l_node l_nodeList l_index jfirst_N71119 l_profileNode l_genericProfileDataWorkerType;
+    l_node = p_node;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GenericProfile__initFields(this);
+    jm_setName_1__hS(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_node));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GenericProfile__uset_vector(this, BasicArrayListD__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_nodeList = jm_getChildNodes_0(l_node);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_putF_3__hSOS(GenericProfile__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_str(jr_lit(jls_ade219425cdcce27)), jm_getName_0(this)), jr_str(jr_lit(jls_358d7a5b9f30060b))), jr_strOf(jm_getLength_0(l_nodeList))), this, jr_str(jr_lit(jls_7ce8f415cbdbd467)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_index = 0;
+    jfirst_N71119 = 1;
+    while (1) {
+        if ((~~ jfirst_N71119)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N71119 = 0;
+        if ((~~ (l_index < jm_getLength_0(l_nodeList)))) {
+            break;
+        }
+        l_profileNode = jm_item_1__hI(l_nodeList, l_index);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if ((jm_compareTo_1__hS(jm_getNodeName_0(l_profileNode), GenericProfileDataWorkerData__sget_NAME()) == 0)) {
+            l_genericProfileDataWorkerType = GenericProfileDataWorkerType__s_getInstance_1__hO(l_profileNode);
+            if ((jexc ~= 0)) {
+                break;
+            }
+            jm_putF_3__hSOS(GenericProfile__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_4497afea7326c573)), jm_toString_0(l_genericProfileDataWorkerType)), this, jr_str(jr_lit(jls_7ce8f415cbdbd467)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+            jm_add_1__hO(GenericProfile__uget_vector(this), l_genericProfileDataWorkerType);
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GenericProfile__new_1 1
+[ GenericProfile__new_1 p_node this;
+    GenericProfile__clinit();
+    this = jnew(jcid_GenericProfile, jsize_GenericProfile);
+    GenericProfile__init_1(this, p_node);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn GenericProfile__init_b_1 2
+[ GenericProfile__init_b_1 this p_name l_name;
+    l_name = p_name;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GenericProfile__initFields(this);
+    jm_setName_1__hS(this, l_name);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GenericProfile__uset_vector(this, BasicArrayListD__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GenericProfile__new_b_1 1
+[ GenericProfile__new_b_1 p_name this;
+    GenericProfile__clinit();
+    this = jnew(jcid_GenericProfile, jsize_GenericProfile);
+    GenericProfile__init_b_1(this, p_name);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn GenericProfile__m_getGenericProfileDataWorkerTypeVector_0 1
+[ GenericProfile__m_getGenericProfileDataWorkerTypeVector_0 this;
+    return GenericProfile__uget_vector(this);
+    return 0;
+    return 0;
+];
+! jfn GenericProfile__m_add_1__pO 2
+[ GenericProfile__m_add_1__pO this p_genericProfileDataWorkerType l_genericProfileDataWorkerType;
+    l_genericProfileDataWorkerType = p_genericProfileDataWorkerType;
+    if ((~~ jm_contains_1__hO(GenericProfile__uget_vector(this), l_genericProfileDataWorkerType))) {
+        jm_add_1__hO(GenericProfile__uget_vector(this), l_genericProfileDataWorkerType);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn GenericProfile__m_remove_1__pO 2
+[ GenericProfile__m_remove_1__pO this p_genericProfileDataWorkerType l_genericProfileDataWorkerType;
+    l_genericProfileDataWorkerType = p_genericProfileDataWorkerType;
+    jm_remove_1__hO(GenericProfile__uget_vector(this), l_genericProfileDataWorkerType);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GenericProfile__m_toXmlNode_1__pO 2
+[ GenericProfile__m_toXmlNode_1__pO this p_document l_document l_node l_size l_index jfirst_N71978 l_genericProfileDataWorkerType;
+    l_document = p_document;
+    l_node = ModDomHelper__s_createTextNode_3__hOSS(l_document, GenericProfileData__sget_NAME(), GenericProfile__uget_name(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_size = jm_size_0(GenericProfile__uget_vector(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_index = 0;
+    jfirst_N71978 = 1;
+    while (1) {
+        if ((~~ jfirst_N71978)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N71978 = 0;
+        if ((~~ (l_index < l_size))) {
+            break;
+        }
+        l_genericProfileDataWorkerType = jm_get_1__hI(GenericProfile__uget_vector(this), l_index);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_genericProfileDataWorkerType, l_document));
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_node;
+    return 0;
+    return 0;
+];
+! jfn GenericProfile__m_getName_0 1
+[ GenericProfile__m_getName_0 this;
+    return GenericProfile__uget_name(this);
+    return 0;
+    return 0;
+];
+! jfn GenericProfile__m_setName_1__pS 2
+[ GenericProfile__m_setName_1__pS this p_name l_name;
+    l_name = p_name;
+    GenericProfile__uset_name(this, l_name);
+    return 0;
+    return 0;
+];
+! jfn GenericProfile__m_getGenericProfileActions_0 1
+[ GenericProfile__m_getGenericProfileActions_0 this;
+    return GenericProfile__uget_genericProfileActions(this);
+    return 0;
+    return 0;
+];
+! jfn GenericProfile__m_setGenericProfileActions_1__pO 2
+[ GenericProfile__m_setGenericProfileActions_1__pO this p_genericProfileActions l_genericProfileActions;
+    l_genericProfileActions = p_genericProfileActions;
+    GenericProfile__uset_genericProfileActions(this, l_genericProfileActions);
+    return 0;
+    return 0;
+];
+! jstr jls_358d7a5b9f30060b 32 67 104 105 108 100 32 78 111 100 101 115 58 32
+! jstr jls_4497afea7326c573 65 100 100 105 110 103 32 71 101 110 101 114 105 99 80 114 111 102 105 108 101 68 97 116 97 87 111 114 107 101 114 84 121 112 101 58 32
+! jstr jls_7ce8f415cbdbd467 67 111 110 116 114 117 99 116 111 114
+! jstr jls_ade219425cdcce27 78 97 109 101 58 32
+! jcall BasicArrayListD__new_0 0
+! jcall DomNodeHelper__s_getTextNodeValue_1__hO 1
+! jcall GenericProfileDataWorkerData__sget_NAME 0
+! jcall GenericProfileDataWorkerType__s_getInstance_1__hO 1
+! jcall GenericProfileData__sget_NAME 0
+! jcall GenericProfile__clinit 0
+! jcall GenericProfile__initFields 1
+! jcall GenericProfile__init_1 2
+! jcall GenericProfile__init_b_1 2
+! jcall GenericProfile__uget_genericProfileActions 1
+! jcall GenericProfile__uget_logUtil 1
+! jcall GenericProfile__uget_name 1
+! jcall GenericProfile__uget_vector 1
+! jcall GenericProfile__uset_genericProfileActions 2
+! jcall GenericProfile__uset_logUtil 2
+! jcall GenericProfile__uset_name 2
+! jcall GenericProfile__uset_vector 2
+! jcall LogUtil__s_getInstance_0 0
+! jcall ModDomHelper__s_createTextNode_3__hOSS 3
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jm_add_1__hO 2
+! jcall jm_appendChild_1__hU 2
+! jcall jm_compareTo_1__hS 2
+! jcall jm_contains_1__hO 2
+! jcall jm_getChildNodes_0 1
+! jcall jm_getLength_0 1
+! jcall jm_getName_0 1
+! jcall jm_getNodeName_0 1
+! jcall jm_get_1__hI 2
+! jcall jm_item_1__hI 2
+! jcall jm_putF_3__hSOS 4
+! jcall jm_remove_1__hO 2
+! jcall jm_setName_1__hS 2
+! jcall jm_size_0 1
+! jcall jm_toString_0 1
+! jcall jm_toXmlNode_1__hO 2
+! jcall jnew 2
+! jcall jr_concat 2
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jr_strOf 1
+

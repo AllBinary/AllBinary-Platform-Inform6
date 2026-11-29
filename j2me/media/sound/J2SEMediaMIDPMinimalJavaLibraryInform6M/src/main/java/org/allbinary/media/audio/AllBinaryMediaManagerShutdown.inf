@@ -1,0 +1,93 @@
+! jpackage org.allbinary.media.audio
+! jclass AllBinaryMediaManagerShutdown extends Object
+Global AllBinaryMediaManagerShutdown__sinit = 0;
+Global AllBinaryMediaManagerShutdown__sv_instance = 0;
+! jfn AllBinaryMediaManagerShutdown__sget_instance 0
+[ AllBinaryMediaManagerShutdown__sget_instance;
+    AllBinaryMediaManagerShutdown__clinit();
+    return AllBinaryMediaManagerShutdown__sv_instance;
+    return 0;
+];
+! jfn AllBinaryMediaManagerShutdown__sset_instance 1
+[ AllBinaryMediaManagerShutdown__sset_instance v;
+    AllBinaryMediaManagerShutdown__clinit();
+    AllBinaryMediaManagerShutdown__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn AllBinaryMediaManagerShutdown__clinit 0
+[ AllBinaryMediaManagerShutdown__clinit;
+    if ((AllBinaryMediaManagerShutdown__sinit ~= 0)) {
+        return 0;
+    }
+    AllBinaryMediaManagerShutdown__sinit = 1;
+    Object__clinit();
+    AllBinaryMediaManagerShutdown__sv_instance = AllBinaryMediaManagerShutdown__new_0();
+    return 0;
+    return 0;
+];
+! jfn AllBinaryMediaManagerShutdown__initFields 1
+[ AllBinaryMediaManagerShutdown__initFields this;
+    return 0;
+    return 0;
+];
+! jfn AllBinaryMediaManagerShutdown__init_0 1
+[ AllBinaryMediaManagerShutdown__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return AllBinaryMediaManagerShutdown__initFields(this);
+    return 0;
+];
+! jfn AllBinaryMediaManagerShutdown__new_0 0
+[ AllBinaryMediaManagerShutdown__new_0 this;
+    AllBinaryMediaManagerShutdown__clinit();
+    this = jnew(jcid_AllBinaryMediaManagerShutdown, jsize_AllBinaryMediaManagerShutdown);
+    AllBinaryMediaManagerShutdown__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AllBinaryMediaManagerShutdown__s_shutdown_1__pO 1
+[ AllBinaryMediaManagerShutdown__s_shutdown_1__pO p_soundsFactoryInterface l_soundsFactoryInterface l_logUtil l_commonStrings;
+    AllBinaryMediaManagerShutdown__clinit();
+    l_soundsFactoryInterface = p_soundsFactoryInterface;
+    l_logUtil = LogUtil__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_commonStrings = CommonStrings__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_putF_3__hSOS(l_logUtil, jgetf_START(l_commonStrings), AllBinaryMediaManagerShutdown__uget_instance(0), jr_str(jr_lit(jls_5924f03a95ee6f72)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AllBinaryMediaManager__s_shutdown_1__hO(l_soundsFactoryInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_5924f03a95ee6f72 115 104 117 116 100 111 119 110
+! jcall AllBinaryMediaManagerShutdown__clinit 0
+! jcall AllBinaryMediaManagerShutdown__initFields 1
+! jcall AllBinaryMediaManagerShutdown__init_0 1
+! jcall AllBinaryMediaManagerShutdown__new_0 0
+! jcall AllBinaryMediaManagerShutdown__uget_instance 1
+! jcall AllBinaryMediaManager__s_shutdown_1__hO 1
+! jcall CommonStrings__s_getInstance_0 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jgetf_START 1
+! jcall jm_putF_3__hSOS 4
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

@@ -1,0 +1,71 @@
+! jpackage org.allbinary.android.view
+! jclass BaseViewWrapper extends Object
+Global BaseViewWrapper__sinit = 0;
+Global BaseViewWrapper__sv_NULL_VIEW_WRAPPER = 0;
+! jfn BaseViewWrapper__sget_NULL_VIEW_WRAPPER 0
+[ BaseViewWrapper__sget_NULL_VIEW_WRAPPER;
+    BaseViewWrapper__clinit();
+    return BaseViewWrapper__sv_NULL_VIEW_WRAPPER;
+    return 0;
+];
+! jfn BaseViewWrapper__sset_NULL_VIEW_WRAPPER 1
+[ BaseViewWrapper__sset_NULL_VIEW_WRAPPER v;
+    BaseViewWrapper__clinit();
+    BaseViewWrapper__sv_NULL_VIEW_WRAPPER = v;
+    return v;
+    return 0;
+];
+! jfn BaseViewWrapper__clinit 0
+[ BaseViewWrapper__clinit;
+    if ((BaseViewWrapper__sinit ~= 0)) {
+        return 0;
+    }
+    BaseViewWrapper__sinit = 1;
+    Object__clinit();
+    BaseViewWrapper__sv_NULL_VIEW_WRAPPER = BaseViewWrapper__new_0();
+    return 0;
+    return 0;
+];
+! jfn BaseViewWrapper__initFields 1
+[ BaseViewWrapper__initFields this;
+    return 0;
+    return 0;
+];
+! jfn BaseViewWrapper__init_0 1
+[ BaseViewWrapper__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return BaseViewWrapper__initFields(this);
+    return 0;
+];
+! jfn BaseViewWrapper__new_0 0
+[ BaseViewWrapper__new_0 this;
+    BaseViewWrapper__clinit();
+    this = jnew(jcid_BaseViewWrapper, jsize_BaseViewWrapper);
+    BaseViewWrapper__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn BaseViewWrapper__m_invalidate_0 1
+[ BaseViewWrapper__m_invalidate_0 this;
+    return 0;
+    return 0;
+];
+! jfn BaseViewWrapper__m_postInvalidate_0 1
+[ BaseViewWrapper__m_postInvalidate_0 this;
+    return 0;
+    return 0;
+];
+! jcall BaseViewWrapper__clinit 0
+! jcall BaseViewWrapper__initFields 1
+! jcall BaseViewWrapper__init_0 1
+! jcall BaseViewWrapper__new_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

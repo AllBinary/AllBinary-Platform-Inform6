@@ -1,0 +1,90 @@
+! jpackage org.allbinary.animation.image
+! jclass AllBinaryScreenRelationalImageAnimationInterfaceFactory extends BaseImageAnimationFactory
+! jfield AllBinaryScreenRelationalImageAnimationInterfaceFactory lastImage
+Global AllBinaryScreenRelationalImageAnimationInterfaceFactory__sinit = 0;
+! jfn AllBinaryScreenRelationalImageAnimationInterfaceFactory__clinit 0
+[ AllBinaryScreenRelationalImageAnimationInterfaceFactory__clinit;
+    if ((AllBinaryScreenRelationalImageAnimationInterfaceFactory__sinit ~= 0)) {
+        return 0;
+    }
+    AllBinaryScreenRelationalImageAnimationInterfaceFactory__sinit = 1;
+    BaseImageAnimationFactory__clinit();
+    return 0;
+    return 0;
+];
+! jfn AllBinaryScreenRelationalImageAnimationInterfaceFactory__initFields 1
+[ AllBinaryScreenRelationalImageAnimationInterfaceFactory__initFields this;
+    AllBinaryScreenRelationalImageAnimationInterfaceFactory__uset_lastImage(this, NullImage__sget_NULL_IMAGE());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AllBinaryScreenRelationalImageAnimationInterfaceFactory__init_2 3
+[ AllBinaryScreenRelationalImageAnimationInterfaceFactory__init_2 this p_image p_animationBehaviorFactory l_image l_animationBehaviorFactory l_androidImageInterface l_scale;
+    l_image = p_image;
+    l_animationBehaviorFactory = p_animationBehaviorFactory;
+    BaseImageAnimationFactory__init_7(this, l_image, PrimitiveIntUtil__s_getArrayInstance_0(), 0, 0, 0, 0, l_animationBehaviorFactory);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AllBinaryScreenRelationalImageAnimationInterfaceFactory__initFields(this);
+    if ((AllBinaryScreenRelationalImageAnimationInterfaceFactory__uget_lastImage(this) ~= NullImage__sget_NULL_IMAGE())) {
+        l_androidImageInterface = AllBinaryScreenRelationalImageAnimationInterfaceFactory__uget_lastImage(this);
+        jm_recycle_0(jm_getBitmap_0(l_androidImageInterface));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    l_scale = jm_getScaleImage_1__hO(ScreenRelationalUtil__s_getInstance_0(), l_image);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AllBinaryScreenRelationalImageAnimationInterfaceFactory__uset_lastImage(this, jm_createImage_5__hUUDDZ(ImageScaleUtil__s_getInstance_0(), GameFeatureImageCacheFactory__s_getInstance_0(), jm_getImage_0(this), l_scale, l_scale, 0));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AllBinaryScreenRelationalImageAnimationInterfaceFactory__new_2 2
+[ AllBinaryScreenRelationalImageAnimationInterfaceFactory__new_2 p_image p_animationBehaviorFactory this;
+    AllBinaryScreenRelationalImageAnimationInterfaceFactory__clinit();
+    this = jnew(jcid_AllBinaryScreenRelationalImageAnimationInterfaceFactory, jsize_AllBinaryScreenRelationalImageAnimationInterfaceFactory);
+    AllBinaryScreenRelationalImageAnimationInterfaceFactory__init_2(this, p_image, p_animationBehaviorFactory);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AllBinaryScreenRelationalImageAnimationInterfaceFactory__m_getInstance_1__pI 2
+[ AllBinaryScreenRelationalImageAnimationInterfaceFactory__m_getInstance_1__pI this p_instanceId l_instanceId;
+    l_instanceId = p_instanceId;
+    return ImageAnimation__new_2(AllBinaryScreenRelationalImageAnimationInterfaceFactory__uget_lastImage(this), jm_getOrCreateInstance_0(AllBinaryScreenRelationalImageAnimationInterfaceFactory__uget_animationBehaviorFactory(this)));
+    return 0;
+    return 0;
+];
+! jcall AllBinaryScreenRelationalImageAnimationInterfaceFactory__clinit 0
+! jcall AllBinaryScreenRelationalImageAnimationInterfaceFactory__initFields 1
+! jcall AllBinaryScreenRelationalImageAnimationInterfaceFactory__init_2 3
+! jcall AllBinaryScreenRelationalImageAnimationInterfaceFactory__uget_animationBehaviorFactory 1
+! jcall AllBinaryScreenRelationalImageAnimationInterfaceFactory__uget_lastImage 1
+! jcall AllBinaryScreenRelationalImageAnimationInterfaceFactory__uset_lastImage 2
+! jcall BaseImageAnimationFactory__clinit 0
+! jcall BaseImageAnimationFactory__init_7 8
+! jcall GameFeatureImageCacheFactory__s_getInstance_0 0
+! jcall ImageAnimation__new_2 2
+! jcall ImageScaleUtil__s_getInstance_0 0
+! jcall NullImage__sget_NULL_IMAGE 0
+! jcall PrimitiveIntUtil__s_getArrayInstance_0 0
+! jcall ScreenRelationalUtil__s_getInstance_0 0
+! jcall jm_createImage_5__hUUDDZ 6
+! jcall jm_getBitmap_0 1
+! jcall jm_getImage_0 1
+! jcall jm_getOrCreateInstance_0 1
+! jcall jm_getScaleImage_1__hO 2
+! jcall jm_recycle_0 1
+! jcall jnew 2
+

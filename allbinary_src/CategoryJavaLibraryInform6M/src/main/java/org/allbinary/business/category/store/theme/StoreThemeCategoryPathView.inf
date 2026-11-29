@@ -1,0 +1,102 @@
+! jpackage org.allbinary.business.category.store.theme
+! jclass StoreThemeCategoryPathView extends CategoryView implements DomNodeInterface
+Global StoreThemeCategoryPathView__sinit = 0;
+! jfn StoreThemeCategoryPathView__clinit 0
+[ StoreThemeCategoryPathView__clinit;
+    if ((StoreThemeCategoryPathView__sinit ~= 0)) {
+        return 0;
+    }
+    StoreThemeCategoryPathView__sinit = 1;
+    CategoryView__clinit();
+    return 0;
+    return 0;
+];
+! jfn StoreThemeCategoryPathView__initFields 1
+[ StoreThemeCategoryPathView__initFields this;
+    return 0;
+    return 0;
+];
+! jfn StoreThemeCategoryPathView__init_1 2
+[ StoreThemeCategoryPathView__init_1 this p_categoryInterface l_categoryInterface;
+    l_categoryInterface = p_categoryInterface;
+    CategoryView__init_1(this, l_categoryInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    StoreThemeCategoryPathView__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn StoreThemeCategoryPathView__new_1 1
+[ StoreThemeCategoryPathView__new_1 p_categoryInterface this;
+    StoreThemeCategoryPathView__clinit();
+    this = jnew(jcid_StoreThemeCategoryPathView, jsize_StoreThemeCategoryPathView);
+    StoreThemeCategoryPathView__init_1(this, p_categoryInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn StoreThemeCategoryPathView__m_toXmlNode_1__pO 2
+[ StoreThemeCategoryPathView__m_toXmlNode_1__pO this p_document l_document l_node l_storeThemeCategoryInterface l_themeArray l_size l_i jfirst_N68781 l_themeValidation l_domNodeInterface;
+    l_document = p_document;
+    l_node = CategoryView__m_toXmlNode_1__hO(this, l_document);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_storeThemeCategoryInterface = jm_getCategoryInterface_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_themeArray = jm_toArray_0(jm_getThemes_0(l_storeThemeCategoryInterface));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_size = jr_alen(l_themeArray);
+    l_i = 0;
+    jfirst_N68781 = 1;
+    while (1) {
+        if ((~~ jfirst_N68781)) {
+            l_i = (l_i + 1);
+        }
+        jfirst_N68781 = 0;
+        if ((~~ (l_i < l_size))) {
+            break;
+        }
+        l_themeValidation = jr_aget(l_themeArray, l_i);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_domNodeInterface = ThemePropertiesView__new_1(l_themeValidation);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_domNodeInterface, l_document));
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_node;
+    return 0;
+    return 0;
+];
+! jcall CategoryView__clinit 0
+! jcall CategoryView__init_1 2
+! jcall CategoryView__m_toXmlNode_1__hO 2
+! jcall StoreThemeCategoryPathView__clinit 0
+! jcall StoreThemeCategoryPathView__initFields 1
+! jcall StoreThemeCategoryPathView__init_1 2
+! jcall ThemePropertiesView__new_1 1
+! jcall jm_appendChild_1__hU 2
+! jcall jm_getCategoryInterface_0 1
+! jcall jm_getThemes_0 1
+! jcall jm_toArray_0 1
+! jcall jm_toXmlNode_1__hO 2
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_alen 1
+

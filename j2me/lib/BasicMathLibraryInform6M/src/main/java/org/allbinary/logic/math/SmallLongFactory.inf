@@ -1,0 +1,239 @@
+! jpackage org.allbinary.logic.math
+! jclass SmallLongFactory extends Object
+! jfield SmallLongFactory NEGATIVE_MAX POSITIVE_MAX INTEGER_ARRAY STRING_ARRAY MIN lastMin lastNegativeMin
+Global SmallLongFactory__sinit = 0;
+Global SmallLongFactory__sv_instance = 0;
+! jfn SmallLongFactory__sget_instance 0
+[ SmallLongFactory__sget_instance;
+    SmallLongFactory__clinit();
+    return SmallLongFactory__sv_instance;
+    return 0;
+];
+! jfn SmallLongFactory__sset_instance 1
+[ SmallLongFactory__sset_instance v;
+    SmallLongFactory__clinit();
+    SmallLongFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn SmallLongFactory__clinit 0
+[ SmallLongFactory__clinit;
+    if ((SmallLongFactory__sinit ~= 0)) {
+        return 0;
+    }
+    SmallLongFactory__sinit = 1;
+    Object__clinit();
+    SmallLongFactory__sv_instance = SmallLongFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn SmallLongFactory__initFields 1
+[ SmallLongFactory__initFields this;
+    SmallLongFactory__uset_NEGATIVE_MAX(this, 500);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    SmallLongFactory__uset_POSITIVE_MAX(this, 721);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    SmallLongFactory__uset_INTEGER_ARRAY(this, jr_newArray((SmallLongFactory__uget_NEGATIVE_MAX(this) + SmallLongFactory__uget_POSITIVE_MAX(this))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    SmallLongFactory__uset_STRING_ARRAY(this, jr_newArray((SmallLongFactory__uget_NEGATIVE_MAX(this) + SmallLongFactory__uget_POSITIVE_MAX(this))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    SmallLongFactory__uset_MIN(this, 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    SmallLongFactory__uset_lastMin(this, 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    SmallLongFactory__uset_lastNegativeMin(this, 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn SmallLongFactory__s_getInstance_0 0
+[ SmallLongFactory__s_getInstance_0;
+    SmallLongFactory__clinit();
+    return SmallLongFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn SmallLongFactory__m_initWithRange_2__pII 3
+[ SmallLongFactory__m_initWithRange_2__pII this p_value p_negativeValue l_value l_negativeValue l_index jfirst_N66454 jfirst_N66615;
+    l_value = p_value;
+    l_negativeValue = p_negativeValue;
+    l_index = (l_value - 1);
+    jfirst_N66454 = 1;
+    while (1) {
+        if ((~~ jfirst_N66454)) {
+            l_index = (l_index - 1);
+        }
+        jfirst_N66454 = 0;
+        if ((~~ (l_index >= SmallLongFactory__uget_lastMin(this)))) {
+            break;
+        }
+        jr_aset(SmallLongFactory__uget_INTEGER_ARRAY(this), (l_index + SmallLongFactory__uget_NEGATIVE_MAX(this)), Long__new_1(l_index));
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_index = (l_negativeValue - 1);
+    jfirst_N66615 = 1;
+    while (1) {
+        if ((~~ jfirst_N66615)) {
+            l_index = (l_index - 1);
+        }
+        jfirst_N66615 = 0;
+        if ((~~ (l_index >= SmallLongFactory__uget_lastNegativeMin(this)))) {
+            break;
+        }
+        jr_aset(SmallLongFactory__uget_INTEGER_ARRAY(this), l_index, Long__new_1((0 - l_index)));
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((SmallLongFactory__uget_lastMin(this) < l_value)) {
+        SmallLongFactory__uset_lastMin(this, l_value);
+        SmallLongFactory__uset_MIN(this, l_value);
+    }
+    if ((SmallLongFactory__uget_lastNegativeMin(this) < l_negativeValue)) {
+        SmallLongFactory__uset_lastNegativeMin(this, l_negativeValue);
+    }
+    return 0;
+    return 0;
+];
+! jfn SmallLongFactory__m_init_0 1
+[ SmallLongFactory__m_init_0 this l_index jfirst_N67075 jfirst_N67239;
+    if ((jr_aget(SmallLongFactory__uget_INTEGER_ARRAY(this), 0) == 0)) {
+        if (((SmallLongFactory__uget_lastMin(this) < SmallLongFactory__uget_POSITIVE_MAX(this)) || (SmallLongFactory__uget_lastNegativeMin(this) < SmallLongFactory__uget_NEGATIVE_MAX(this)))) {
+            l_index = (SmallLongFactory__uget_POSITIVE_MAX(this) - 1);
+            jfirst_N67075 = 1;
+            while (1) {
+                if ((~~ jfirst_N67075)) {
+                    l_index = (l_index - 1);
+                }
+                jfirst_N67075 = 0;
+                if ((~~ (l_index >= SmallLongFactory__uget_lastMin(this)))) {
+                    break;
+                }
+                jr_aset(SmallLongFactory__uget_INTEGER_ARRAY(this), (l_index + SmallLongFactory__uget_NEGATIVE_MAX(this)), Long__new_1(l_index));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+            }
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+            l_index = (SmallLongFactory__uget_NEGATIVE_MAX(this) - 1);
+            jfirst_N67239 = 1;
+            while (1) {
+                if ((~~ jfirst_N67239)) {
+                    l_index = (l_index - 1);
+                }
+                jfirst_N67239 = 0;
+                if ((~~ (l_index >= SmallLongFactory__uget_lastNegativeMin(this)))) {
+                    break;
+                }
+                jr_aset(SmallLongFactory__uget_INTEGER_ARRAY(this), l_index, Long__new_1((0 - l_index)));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+            }
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+            SmallLongFactory__uset_lastMin(this, SmallLongFactory__uget_POSITIVE_MAX(this));
+            SmallLongFactory__uset_lastNegativeMin(this, SmallLongFactory__uget_NEGATIVE_MAX(this));
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn SmallLongFactory__init_0 1
+[ SmallLongFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    SmallLongFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn SmallLongFactory__new_0 0
+[ SmallLongFactory__new_0 this;
+    SmallLongFactory__clinit();
+    this = jnew(jcid_SmallLongFactory, jsize_SmallLongFactory);
+    SmallLongFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn SmallLongFactory__m_getInstanceNoThrow_1__pL 2
+[ SmallLongFactory__m_getInstanceNoThrow_1__pL this p_index l_index;
+    l_index = p_index;
+    if (((l_index + SmallLongFactory__uget_NEGATIVE_MAX(this)) > (jr_alen(SmallLongFactory__uget_INTEGER_ARRAY(this)) - 1))) {
+        return jr_aget(SmallLongFactory__uget_INTEGER_ARRAY(this), (($FFFFFFFF) + SmallLongFactory__uget_NEGATIVE_MAX(this)));
+    }
+    return jr_aget(SmallLongFactory__uget_INTEGER_ARRAY(this), ((l_index) + SmallLongFactory__uget_NEGATIVE_MAX(this)));
+    return 0;
+    return 0;
+];
+! jfn SmallLongFactory__m_getString_1__pI 2
+[ SmallLongFactory__m_getString_1__pI this p_index l_index l_i;
+    l_index = p_index;
+    l_i = (l_index + SmallLongFactory__uget_NEGATIVE_MAX(this));
+    if ((jr_aget(SmallLongFactory__uget_STRING_ARRAY(this), l_i) == 0)) {
+        jr_aset(SmallLongFactory__uget_STRING_ARRAY(this), l_i, jm_toString_0(jr_aget(SmallLongFactory__uget_INTEGER_ARRAY(this), l_i)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return jr_aget(SmallLongFactory__uget_STRING_ARRAY(this), l_i);
+    return 0;
+    return 0;
+];
+! jcall Long__new_1 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall SmallLongFactory__clinit 0
+! jcall SmallLongFactory__initFields 1
+! jcall SmallLongFactory__init_0 1
+! jcall SmallLongFactory__new_0 0
+! jcall SmallLongFactory__sget_instance 0
+! jcall SmallLongFactory__uget_INTEGER_ARRAY 1
+! jcall SmallLongFactory__uget_NEGATIVE_MAX 1
+! jcall SmallLongFactory__uget_POSITIVE_MAX 1
+! jcall SmallLongFactory__uget_STRING_ARRAY 1
+! jcall SmallLongFactory__uget_lastMin 1
+! jcall SmallLongFactory__uget_lastNegativeMin 1
+! jcall SmallLongFactory__uset_INTEGER_ARRAY 2
+! jcall SmallLongFactory__uset_MIN 2
+! jcall SmallLongFactory__uset_NEGATIVE_MAX 2
+! jcall SmallLongFactory__uset_POSITIVE_MAX 2
+! jcall SmallLongFactory__uset_STRING_ARRAY 2
+! jcall SmallLongFactory__uset_lastMin 2
+! jcall SmallLongFactory__uset_lastNegativeMin 2
+! jcall jm_toString_0 1
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_alen 1
+! jcall jr_aset 3
+! jcall jr_newArray 1
+

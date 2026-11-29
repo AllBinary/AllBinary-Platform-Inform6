@@ -1,0 +1,103 @@
+! jpackage org.allbinary.logic.communication.smtp.info
+! jclass StoreEmailInfo extends BasicEmailInfo
+! jfield StoreEmailInfo logUtil storeFrontInterface
+Global StoreEmailInfo__sinit = 0;
+! jfn StoreEmailInfo__clinit 0
+[ StoreEmailInfo__clinit;
+    if ((StoreEmailInfo__sinit ~= 0)) {
+        return 0;
+    }
+    StoreEmailInfo__sinit = 1;
+    BasicEmailInfo__clinit();
+    return 0;
+    return 0;
+];
+! jfn StoreEmailInfo__initFields 1
+[ StoreEmailInfo__initFields this;
+    StoreEmailInfo__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn StoreEmailInfo__init_3 4
+[ StoreEmailInfo__init_3 this p_storeFrontInterface p_subject p_textBody l_storeFrontInterface l_subject l_textBody l_commonStrings;
+    l_storeFrontInterface = p_storeFrontInterface;
+    l_subject = p_subject;
+    l_textBody = p_textBody;
+    BasicEmailInfo__init_2(this, l_subject, l_textBody);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    StoreEmailInfo__initFields(this);
+    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+        l_commonStrings = CommonStrings__s_getInstance_0();
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_putF_3__hSOS(StoreEmailInfo__uget_logUtil(this), jgetf_START(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    StoreEmailInfo__uset_storeFrontInterface(this, l_storeFrontInterface);
+    jm_init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn StoreEmailInfo__new_3 3
+[ StoreEmailInfo__new_3 p_storeFrontInterface p_subject p_textBody this;
+    StoreEmailInfo__clinit();
+    this = jnew(jcid_StoreEmailInfo, jsize_StoreEmailInfo);
+    StoreEmailInfo__init_3(this, p_storeFrontInterface, p_subject, p_textBody);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn StoreEmailInfo__m_init_0 1
+[ StoreEmailInfo__m_init_0 this l_contextConfigurationInterface l_emailServerConfigurationInterface;
+    l_contextConfigurationInterface = jm_getContextConfigurationInterface_0(StoreEmailInfo__uget_storeFrontInterface(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_emailServerConfigurationInterface = jm_getEmailServerConfigurationInterface_0(l_contextConfigurationInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setEmailServerConfigurationInterface_1__hO(this, l_emailServerConfigurationInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall BasicEmailInfo__clinit 0
+! jcall BasicEmailInfo__init_2 3
+! jcall CommonStrings__s_getInstance_0 0
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall StoreEmailInfo__clinit 0
+! jcall StoreEmailInfo__initFields 1
+! jcall StoreEmailInfo__init_3 4
+! jcall StoreEmailInfo__uget_logUtil 1
+! jcall StoreEmailInfo__uget_storeFrontInterface 1
+! jcall StoreEmailInfo__uset_logUtil 2
+! jcall StoreEmailInfo__uset_storeFrontInterface 2
+! jcall jgetf_CONSTRUCTOR 1
+! jcall jgetf_EMAILLOGGING 1
+! jcall jgetf_START 1
+! jcall jm_contains_1__hU 2
+! jcall jm_getContextConfigurationInterface_0 1
+! jcall jm_getEmailServerConfigurationInterface_0 1
+! jcall jm_init_0 1
+! jcall jm_putF_3__hSOS 4
+! jcall jm_setEmailServerConfigurationInterface_1__hO 2
+! jcall jnew 2
+

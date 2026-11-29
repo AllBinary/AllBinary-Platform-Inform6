@@ -1,0 +1,63 @@
+! jpackage org.allbinary.layer.event
+! jclass LayerManagerEventListener extends Object implements LayerManagerEventListenerInterface
+Global LayerManagerEventListener__sinit = 0;
+! jfn LayerManagerEventListener__clinit 0
+[ LayerManagerEventListener__clinit;
+    if ((LayerManagerEventListener__sinit ~= 0)) {
+        return 0;
+    }
+    LayerManagerEventListener__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn LayerManagerEventListener__initFields 1
+[ LayerManagerEventListener__initFields this;
+    return 0;
+    return 0;
+];
+! jfn LayerManagerEventListener__init_0 1
+[ LayerManagerEventListener__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return LayerManagerEventListener__initFields(this);
+    return 0;
+];
+! jfn LayerManagerEventListener__new_0 0
+[ LayerManagerEventListener__new_0 this;
+    LayerManagerEventListener__clinit();
+    this = jnew(jcid_LayerManagerEventListener, jsize_LayerManagerEventListener);
+    LayerManagerEventListener__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn LayerManagerEventListener__m_onEvent_1__pO 2
+[ LayerManagerEventListener__m_onEvent_1__pO this p_eventObject l_eventObject;
+    l_eventObject = p_eventObject;
+    return 0;
+    return 0;
+];
+! jfn LayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO 2
+[ LayerManagerEventListener__m_onCreateLayerManagerEvent_1__pO this p_layerManagerEvent l_layerManagerEvent;
+    l_layerManagerEvent = p_layerManagerEvent;
+    return 0;
+    return 0;
+];
+! jfn LayerManagerEventListener__m_onDeleteLayerManagerEvent_1__pO 2
+[ LayerManagerEventListener__m_onDeleteLayerManagerEvent_1__pO this p_layerManagerEvent l_layerManagerEvent;
+    l_layerManagerEvent = p_layerManagerEvent;
+    return 0;
+    return 0;
+];
+! jcall LayerManagerEventListener__clinit 0
+! jcall LayerManagerEventListener__initFields 1
+! jcall LayerManagerEventListener__init_0 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

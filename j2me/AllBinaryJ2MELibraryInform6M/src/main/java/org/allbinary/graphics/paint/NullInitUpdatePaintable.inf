@@ -1,0 +1,70 @@
+! jpackage org.allbinary.graphics.paint
+! jclass NullInitUpdatePaintable extends InitUpdatePaintable
+Global NullInitUpdatePaintable__sinit = 0;
+Global NullInitUpdatePaintable__sv_SINGLETON = 0;
+! jfn NullInitUpdatePaintable__sget_SINGLETON 0
+[ NullInitUpdatePaintable__sget_SINGLETON;
+    NullInitUpdatePaintable__clinit();
+    return NullInitUpdatePaintable__sv_SINGLETON;
+    return 0;
+];
+! jfn NullInitUpdatePaintable__sset_SINGLETON 1
+[ NullInitUpdatePaintable__sset_SINGLETON v;
+    NullInitUpdatePaintable__clinit();
+    NullInitUpdatePaintable__sv_SINGLETON = v;
+    return v;
+    return 0;
+];
+! jfn NullInitUpdatePaintable__clinit 0
+[ NullInitUpdatePaintable__clinit;
+    if ((NullInitUpdatePaintable__sinit ~= 0)) {
+        return 0;
+    }
+    NullInitUpdatePaintable__sinit = 1;
+    InitUpdatePaintable__clinit();
+    NullInitUpdatePaintable__sv_SINGLETON = NullInitUpdatePaintable__new_0();
+    return 0;
+    return 0;
+];
+! jfn NullInitUpdatePaintable__initFields 1
+[ NullInitUpdatePaintable__initFields this;
+    return 0;
+    return 0;
+];
+! jfn NullInitUpdatePaintable__init_0 1
+[ NullInitUpdatePaintable__init_0 this;
+    InitUpdatePaintable__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    NullInitUpdatePaintable__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn NullInitUpdatePaintable__new_0 0
+[ NullInitUpdatePaintable__new_0 this;
+    NullInitUpdatePaintable__clinit();
+    this = jnew(jcid_NullInitUpdatePaintable, jsize_NullInitUpdatePaintable);
+    NullInitUpdatePaintable__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn NullInitUpdatePaintable__s_getInstance_0 0
+[ NullInitUpdatePaintable__s_getInstance_0;
+    NullInitUpdatePaintable__clinit();
+    return NullInitUpdatePaintable__sget_SINGLETON();
+    return 0;
+    return 0;
+];
+! jcall InitUpdatePaintable__clinit 0
+! jcall InitUpdatePaintable__init_0 1
+! jcall NullInitUpdatePaintable__clinit 0
+! jcall NullInitUpdatePaintable__initFields 1
+! jcall NullInitUpdatePaintable__init_0 1
+! jcall NullInitUpdatePaintable__new_0 0
+! jcall NullInitUpdatePaintable__sget_SINGLETON 0
+! jcall jnew 2
+

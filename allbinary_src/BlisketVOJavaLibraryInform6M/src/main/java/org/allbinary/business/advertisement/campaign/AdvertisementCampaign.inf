@@ -1,0 +1,95 @@
+! jpackage org.allbinary.business.advertisement.campaign
+! jclass AdvertisementCampaign extends Object implements AdvertisementCampaignInterface
+! jfield AdvertisementCampaign hashMap
+Global AdvertisementCampaign__sinit = 0;
+! jfn AdvertisementCampaign__clinit 0
+[ AdvertisementCampaign__clinit;
+    if ((AdvertisementCampaign__sinit ~= 0)) {
+        return 0;
+    }
+    AdvertisementCampaign__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn AdvertisementCampaign__initFields 1
+[ AdvertisementCampaign__initFields this;
+    return 0;
+    return 0;
+];
+! jfn AdvertisementCampaign__init_1 2
+[ AdvertisementCampaign__init_1 this p_hashMap l_hashMap;
+    l_hashMap = p_hashMap;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AdvertisementCampaign__initFields(this);
+    AdvertisementCampaign__uset_hashMap(this, l_hashMap);
+    return 0;
+    return 0;
+];
+! jfn AdvertisementCampaign__new_1 1
+[ AdvertisementCampaign__new_1 p_hashMap this;
+    AdvertisementCampaign__clinit();
+    this = jnew(jcid_AdvertisementCampaign, jsize_AdvertisementCampaign);
+    AdvertisementCampaign__init_1(this, p_hashMap);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AdvertisementCampaign__m_getComponent_0 1
+[ AdvertisementCampaign__m_getComponent_0 this;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn AdvertisementCampaign__m_getName_0 1
+[ AdvertisementCampaign__m_getName_0 this;
+    return jm_get_1__hS(AdvertisementCampaign__uget_hashMap(this), jgetf_NAME(AdvertisementCampaignData__s_getInstance_0()));
+    return 0;
+    return 0;
+];
+! jfn AdvertisementCampaign__m_setComponentName_1__pS 2
+[ AdvertisementCampaign__m_setComponentName_1__pS this p_name l_name;
+    l_name = p_name;
+    jm_put_2__hSS(AdvertisementCampaign__uget_hashMap(this), DynamicObjectData__sget_NAME(), l_name);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AdvertisementCampaign__m_setName_1__pS 2
+[ AdvertisementCampaign__m_setName_1__pS this p_name l_name;
+    l_name = p_name;
+    jm_put_2__hSS(AdvertisementCampaign__uget_hashMap(this), jgetf_NAME(AdvertisementCampaignData__s_getInstance_0()), l_name);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AdvertisementCampaign__m_search_1__pO 2
+[ AdvertisementCampaign__m_search_1__pO this p_advertisementSearchInterface l_advertisementSearchInterface;
+    l_advertisementSearchInterface = p_advertisementSearchInterface;
+    return 0;
+    return 0;
+    return 0;
+];
+! jcall AdvertisementCampaignData__s_getInstance_0 0
+! jcall AdvertisementCampaign__clinit 0
+! jcall AdvertisementCampaign__initFields 1
+! jcall AdvertisementCampaign__init_1 2
+! jcall AdvertisementCampaign__uget_hashMap 1
+! jcall AdvertisementCampaign__uset_hashMap 2
+! jcall DynamicObjectData__sget_NAME 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jgetf_NAME 1
+! jcall jm_get_1__hS 2
+! jcall jm_put_2__hSS 3
+! jcall jnew 2
+

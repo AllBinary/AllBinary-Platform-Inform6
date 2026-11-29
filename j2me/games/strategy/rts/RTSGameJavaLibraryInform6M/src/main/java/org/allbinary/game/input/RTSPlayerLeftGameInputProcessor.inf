@@ -1,0 +1,60 @@
+! jpackage org.allbinary.game.input
+! jclass RTSPlayerLeftGameInputProcessor extends RTSPlayerGameInputProcessor
+Global RTSPlayerLeftGameInputProcessor__sinit = 0;
+! jfn RTSPlayerLeftGameInputProcessor__clinit 0
+[ RTSPlayerLeftGameInputProcessor__clinit;
+    if ((RTSPlayerLeftGameInputProcessor__sinit ~= 0)) {
+        return 0;
+    }
+    RTSPlayerLeftGameInputProcessor__sinit = 1;
+    RTSPlayerGameInputProcessor__clinit();
+    return 0;
+    return 0;
+];
+! jfn RTSPlayerLeftGameInputProcessor__initFields 1
+[ RTSPlayerLeftGameInputProcessor__initFields this;
+    return 0;
+    return 0;
+];
+! jfn RTSPlayerLeftGameInputProcessor__init_1 2
+[ RTSPlayerLeftGameInputProcessor__init_1 this p_rtsPlayerGameInput l_rtsPlayerGameInput;
+    l_rtsPlayerGameInput = p_rtsPlayerGameInput;
+    RTSPlayerGameInputProcessor__init_1(this, l_rtsPlayerGameInput);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    RTSPlayerLeftGameInputProcessor__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn RTSPlayerLeftGameInputProcessor__new_1 1
+[ RTSPlayerLeftGameInputProcessor__new_1 p_rtsPlayerGameInput this;
+    RTSPlayerLeftGameInputProcessor__clinit();
+    this = jnew(jcid_RTSPlayerLeftGameInputProcessor, jsize_RTSPlayerLeftGameInputProcessor);
+    RTSPlayerLeftGameInputProcessor__init_1(this, p_rtsPlayerGameInput);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn RTSPlayerLeftGameInputProcessor__m_processEvent_2__pOO 3
+[ RTSPlayerLeftGameInputProcessor__m_processEvent_2__pOO this p_allbinaryLayerManager p_gameKeyEvent l_allbinaryLayerManager l_gameKeyEvent;
+    l_allbinaryLayerManager = p_allbinaryLayerManager;
+    l_gameKeyEvent = p_gameKeyEvent;
+    jm_left_0(RTSPlayerLeftGameInputProcessor__uget_rtsPlayerGameInput(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall RTSPlayerGameInputProcessor__clinit 0
+! jcall RTSPlayerGameInputProcessor__init_1 2
+! jcall RTSPlayerLeftGameInputProcessor__clinit 0
+! jcall RTSPlayerLeftGameInputProcessor__initFields 1
+! jcall RTSPlayerLeftGameInputProcessor__init_1 2
+! jcall RTSPlayerLeftGameInputProcessor__uget_rtsPlayerGameInput 1
+! jcall jm_left_0 1
+! jcall jnew 2
+

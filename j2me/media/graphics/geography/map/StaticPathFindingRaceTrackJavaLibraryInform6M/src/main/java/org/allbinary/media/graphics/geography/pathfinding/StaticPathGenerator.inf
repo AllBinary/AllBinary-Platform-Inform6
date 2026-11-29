@@ -1,0 +1,257 @@
+! jpackage org.allbinary.media.graphics.geography.pathfinding
+! jclass StaticPathGenerator extends Object implements PathGeneratorInterface
+! jfield StaticPathGenerator logUtil basicArrayListUtil
+Global StaticPathGenerator__sinit = 0;
+! jfn StaticPathGenerator__clinit 0
+[ StaticPathGenerator__clinit;
+    if ((StaticPathGenerator__sinit ~= 0)) {
+        return 0;
+    }
+    StaticPathGenerator__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn StaticPathGenerator__initFields 1
+[ StaticPathGenerator__initFields this;
+    StaticPathGenerator__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    StaticPathGenerator__uset_basicArrayListUtil(this, BasicArrayListUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn StaticPathGenerator__init_0 1
+[ StaticPathGenerator__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    StaticPathGenerator__initFields(this);
+    PreLogUtil__s_put_3__hSOS(jr_str(jr_lit(jls_fe1584a2a17def9a)), this, jgetf_CONSTRUCTOR(CommonStrings__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn StaticPathGenerator__new_0 0
+[ StaticPathGenerator__new_0 this;
+    StaticPathGenerator__clinit();
+    this = jnew(jcid_StaticPathGenerator, jsize_StaticPathGenerator);
+    StaticPathGenerator__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn StaticPathGenerator__m_init_2__pOI 3
+[ StaticPathGenerator__m_init_2__pOI this p_geographicMapInterface p_totalPaths l_geographicMapInterface l_totalPaths;
+    l_geographicMapInterface = p_geographicMapInterface;
+    l_totalPaths = p_totalPaths;
+    return 0;
+    return 0;
+];
+! jfn StaticPathGenerator__m_getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList_2__pOO 3
+[ StaticPathGenerator__m_getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList_2__pOO this p_geographicMapCellPositionFactory p_pathList l_geographicMapCellPositionFactory l_pathList l_list l_size l_basicGeographicMapCellPosition l_geographicMapCellPosition l_index jfirst_N71604;
+    l_geographicMapCellPositionFactory = p_geographicMapCellPositionFactory;
+    l_pathList = p_pathList;
+    l_list = BasicArrayListD__new_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_size = jm_size_0(l_pathList);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_basicGeographicMapCellPosition = 0;
+    l_geographicMapCellPosition = 0;
+    l_index = 0;
+    jfirst_N71604 = 1;
+    while (1) {
+        if ((~~ jfirst_N71604)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N71604 = 0;
+        if ((~~ (l_index < l_size))) {
+            break;
+        }
+        l_basicGeographicMapCellPosition = jm_get_1__hI(l_pathList, l_index);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_geographicMapCellPosition = jm_getAt_2__hII(l_geographicMapCellPositionFactory, jm_getColumn_0(l_basicGeographicMapCellPosition), jm_getRow_0(l_basicGeographicMapCellPosition));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_add_1__hO(l_list, l_geographicMapCellPosition);
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_list;
+    return 0;
+    return 0;
+];
+! jfn StaticPathGenerator__m_createList_4__pOOOI 5
+[ StaticPathGenerator__m_createList_4__pOOOI this p_geographicMapInterface p_geographicMapCellHistory p_pathFindingInfo p_totalPaths l_geographicMapInterface l_geographicMapCellHistory l_pathFindingInfo l_totalPaths l_commonStrings l_pathCacheFactory l_mapIdInteger l_list l_smallIntegerSingletonFactory l_geographicMapCellPositionFactory l_id l_basicList l_size l_pathList l_index jfirst_N72558 l_e;
+    l_geographicMapInterface = p_geographicMapInterface;
+    l_geographicMapCellHistory = p_geographicMapCellHistory;
+    l_pathFindingInfo = p_pathFindingInfo;
+    l_totalPaths = p_totalPaths;
+    l_commonStrings = CommonStrings__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    while (1) {
+        l_pathCacheFactory = PathCacheFactory__s_getInstance_0();
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_mapIdInteger = jm_getDataId_0(jm_getAllBinaryTiledLayer_0(l_geographicMapInterface));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_list = jm_getOrCreate_1__hO(l_pathCacheFactory, l_mapIdInteger);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if ((l_list == jm_getImmutableInstance_0(StaticPathGenerator__uget_basicArrayListUtil(this)))) {
+            l_list = BasicArrayListD__new_0();
+            if ((jexc ~= 0)) {
+                break;
+            }
+            l_smallIntegerSingletonFactory = SmallIntegerSingletonFactory__s_getInstance_0();
+            if ((jexc ~= 0)) {
+                break;
+            }
+            l_geographicMapCellPositionFactory = jm_getGeographicMapCellPositionFactory_0(l_geographicMapInterface);
+            if ((jexc ~= 0)) {
+                break;
+            }
+            l_id = (jgetf_OFFSET(PathData__s_getInstance_0()) + jm_intValue_0(l_mapIdInteger));
+            if ((jexc ~= 0)) {
+                break;
+            }
+            l_basicList = jm_getOrCreate_1__hU(l_pathCacheFactory, jm_getAt_1__hI(l_smallIntegerSingletonFactory, l_id));
+            if ((jexc ~= 0)) {
+                break;
+            }
+            l_size = jm_size_0(l_basicList);
+            if ((jexc ~= 0)) {
+                break;
+            }
+            l_pathList = 0;
+            l_index = 0;
+            jfirst_N72558 = 1;
+            while (1) {
+                if ((~~ jfirst_N72558)) {
+                    l_index = (l_index + 1);
+                }
+                jfirst_N72558 = 0;
+                if ((~~ (l_index < l_size))) {
+                    break;
+                }
+                l_pathList = jm_getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList_2__hOO(this, l_geographicMapCellPositionFactory, jm_get_1__hI(l_basicList, l_index));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                jm_add_1__hO(l_list, l_pathList);
+                if ((jexc ~= 0)) {
+                    break;
+                }
+            }
+            if ((jexc ~= 0)) {
+                break;
+            }
+            jm_add_2__hOO(l_pathCacheFactory, l_mapIdInteger, l_list);
+            if ((jexc ~= 0)) {
+                break;
+            }
+            jm_remove_1__hU(l_pathCacheFactory, jm_getAt_1__hI(l_smallIntegerSingletonFactory, l_id));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        jm_putF_3__hSOS(StaticPathGenerator__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_5c3aa09642e36d66))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_list))), this, jgetf_GET_INSTANCE(l_commonStrings));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        return l_list;
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(StaticPathGenerator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        return BasicArrayListD__new_0();
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_5c3aa09642e36d66 85 115 105 110 103 32 67 97 99 104 101 100 32 80 97 116 104 40 115 41 58 32
+! jstr jls_fe1584a2a17def9a 85 115 105 110 103 32 83 116 97 116 105 99 32 80 97 116 104 32 70 105 110 100 105 110 103
+! jcall BasicArrayListD__new_0 0
+! jcall BasicArrayListUtil__s_getInstance_0 0
+! jcall CommonStrings__s_getInstance_0 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall PathCacheFactory__s_getInstance_0 0
+! jcall PathData__s_getInstance_0 0
+! jcall PreLogUtil__s_put_3__hSOS 3
+! jcall SmallIntegerSingletonFactory__s_getInstance_0 0
+! jcall StaticPathGenerator__clinit 0
+! jcall StaticPathGenerator__initFields 1
+! jcall StaticPathGenerator__init_0 1
+! jcall StaticPathGenerator__uget_basicArrayListUtil 1
+! jcall StaticPathGenerator__uget_logUtil 1
+! jcall StaticPathGenerator__uset_basicArrayListUtil 2
+! jcall StaticPathGenerator__uset_logUtil 2
+! jcall StringMaker__new_0 0
+! jcall StringUtil__s_getInstance_0 0
+! jcall jgetf_CONSTRUCTOR 1
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_GET_INSTANCE 1
+! jcall jgetf_OFFSET 1
+! jcall jm_add_1__hO 2
+! jcall jm_add_2__hOO 3
+! jcall jm_append_1__hS 2
+! jcall jm_getAllBinaryTiledLayer_0 1
+! jcall jm_getAt_1__hI 2
+! jcall jm_getAt_2__hII 3
+! jcall jm_getColumn_0 1
+! jcall jm_getDataId_0 1
+! jcall jm_getGeographicMapCellPositionFactory_0 1
+! jcall jm_getGeographicMapCellPositionListFromBasicGeographicMapCellPositionList_2__hOO 3
+! jcall jm_getImmutableInstance_0 1
+! jcall jm_getOrCreate_1__hO 2
+! jcall jm_getOrCreate_1__hU 2
+! jcall jm_getRow_0 1
+! jcall jm_get_1__hI 2
+! jcall jm_intValue_0 1
+! jcall jm_putF_3__hSOS 4
+! jcall jm_put_4__hSOSU 5
+! jcall jm_remove_1__hU 2
+! jcall jm_size_0 1
+! jcall jm_toString_0 1
+! jcall jm_toString_1__hO 2
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_lit 1
+! jcall jr_str 1
+

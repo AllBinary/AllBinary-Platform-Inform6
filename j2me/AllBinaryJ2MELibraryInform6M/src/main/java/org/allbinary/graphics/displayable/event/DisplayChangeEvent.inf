@@ -1,0 +1,47 @@
+! jpackage org.allbinary.graphics.displayable.event
+! jclass DisplayChangeEvent extends AllBinaryEventObject
+Global DisplayChangeEvent__sinit = 0;
+! jfn DisplayChangeEvent__clinit 0
+[ DisplayChangeEvent__clinit;
+    if ((DisplayChangeEvent__sinit ~= 0)) {
+        return 0;
+    }
+    DisplayChangeEvent__sinit = 1;
+    AllBinaryEventObject__clinit();
+    return 0;
+    return 0;
+];
+! jfn DisplayChangeEvent__initFields 1
+[ DisplayChangeEvent__initFields this;
+    return 0;
+    return 0;
+];
+! jfn DisplayChangeEvent__init_1 2
+[ DisplayChangeEvent__init_1 this p_anyType l_anyType;
+    l_anyType = p_anyType;
+    AllBinaryEventObject__init_1(this, l_anyType);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    DisplayChangeEvent__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn DisplayChangeEvent__new_1 1
+[ DisplayChangeEvent__new_1 p_anyType this;
+    DisplayChangeEvent__clinit();
+    this = jnew(jcid_DisplayChangeEvent, jsize_DisplayChangeEvent);
+    DisplayChangeEvent__init_1(this, p_anyType);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall AllBinaryEventObject__clinit 0
+! jcall AllBinaryEventObject__init_1 2
+! jcall DisplayChangeEvent__clinit 0
+! jcall DisplayChangeEvent__initFields 1
+! jcall DisplayChangeEvent__init_1 2
+! jcall jnew 2
+

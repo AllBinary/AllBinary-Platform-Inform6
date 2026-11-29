@@ -1,0 +1,61 @@
+! jpackage org.allbinary.animation.transition.shake
+! jclass NoShakeAnimationListener extends ShakeAnimationListener
+Global NoShakeAnimationListener__sinit = 0;
+Global NoShakeAnimationListener__sv_NO_SHAKE_ANIMATION_LISTENER = 0;
+! jfn NoShakeAnimationListener__sget_NO_SHAKE_ANIMATION_LISTENER 0
+[ NoShakeAnimationListener__sget_NO_SHAKE_ANIMATION_LISTENER;
+    NoShakeAnimationListener__clinit();
+    return NoShakeAnimationListener__sv_NO_SHAKE_ANIMATION_LISTENER;
+    return 0;
+];
+! jfn NoShakeAnimationListener__sset_NO_SHAKE_ANIMATION_LISTENER 1
+[ NoShakeAnimationListener__sset_NO_SHAKE_ANIMATION_LISTENER v;
+    NoShakeAnimationListener__clinit();
+    NoShakeAnimationListener__sv_NO_SHAKE_ANIMATION_LISTENER = v;
+    return v;
+    return 0;
+];
+! jfn NoShakeAnimationListener__clinit 0
+[ NoShakeAnimationListener__clinit;
+    if ((NoShakeAnimationListener__sinit ~= 0)) {
+        return 0;
+    }
+    NoShakeAnimationListener__sinit = 1;
+    ShakeAnimationListener__clinit();
+    NoShakeAnimationListener__sv_NO_SHAKE_ANIMATION_LISTENER = NoShakeAnimationListener__new_0();
+    return 0;
+    return 0;
+];
+! jfn NoShakeAnimationListener__initFields 1
+[ NoShakeAnimationListener__initFields this;
+    return 0;
+    return 0;
+];
+! jfn NoShakeAnimationListener__init_0 1
+[ NoShakeAnimationListener__init_0 this;
+    ShakeAnimationListener__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return NoShakeAnimationListener__initFields(this);
+    return 0;
+];
+! jfn NoShakeAnimationListener__new_0 0
+[ NoShakeAnimationListener__new_0 this;
+    NoShakeAnimationListener__clinit();
+    this = jnew(jcid_NoShakeAnimationListener, jsize_NoShakeAnimationListener);
+    NoShakeAnimationListener__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall NoShakeAnimationListener__clinit 0
+! jcall NoShakeAnimationListener__initFields 1
+! jcall NoShakeAnimationListener__init_0 1
+! jcall NoShakeAnimationListener__new_0 0
+! jcall ShakeAnimationListener__clinit 0
+! jcall ShakeAnimationListener__init_0 1
+! jcall jnew 2
+

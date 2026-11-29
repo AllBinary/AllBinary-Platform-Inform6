@@ -1,0 +1,69 @@
+! jpackage org.allbinary.media.audio
+! jclass PrimaryPlayerQueueFactory extends Object
+Global PrimaryPlayerQueueFactory__sinit = 0;
+Global PrimaryPlayerQueueFactory__sv_SINGLETON = 0;
+! jfn PrimaryPlayerQueueFactory__sget_SINGLETON 0
+[ PrimaryPlayerQueueFactory__sget_SINGLETON;
+    PrimaryPlayerQueueFactory__clinit();
+    return PrimaryPlayerQueueFactory__sv_SINGLETON;
+    return 0;
+];
+! jfn PrimaryPlayerQueueFactory__sset_SINGLETON 1
+[ PrimaryPlayerQueueFactory__sset_SINGLETON v;
+    PrimaryPlayerQueueFactory__clinit();
+    PrimaryPlayerQueueFactory__sv_SINGLETON = v;
+    return v;
+    return 0;
+];
+! jfn PrimaryPlayerQueueFactory__clinit 0
+[ PrimaryPlayerQueueFactory__clinit;
+    if ((PrimaryPlayerQueueFactory__sinit ~= 0)) {
+        return 0;
+    }
+    PrimaryPlayerQueueFactory__sinit = 1;
+    Object__clinit();
+    PrimaryPlayerQueueFactory__sv_SINGLETON = PlayerQueue__new_1(4);
+    return 0;
+    return 0;
+];
+! jfn PrimaryPlayerQueueFactory__initFields 1
+[ PrimaryPlayerQueueFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn PrimaryPlayerQueueFactory__init_0 1
+[ PrimaryPlayerQueueFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return PrimaryPlayerQueueFactory__initFields(this);
+    return 0;
+];
+! jfn PrimaryPlayerQueueFactory__new_0 0
+[ PrimaryPlayerQueueFactory__new_0 this;
+    PrimaryPlayerQueueFactory__clinit();
+    this = jnew(jcid_PrimaryPlayerQueueFactory, jsize_PrimaryPlayerQueueFactory);
+    PrimaryPlayerQueueFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn PrimaryPlayerQueueFactory__s_getInstance_0 0
+[ PrimaryPlayerQueueFactory__s_getInstance_0;
+    PrimaryPlayerQueueFactory__clinit();
+    return PrimaryPlayerQueueFactory__sget_SINGLETON();
+    return 0;
+    return 0;
+];
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall PlayerQueue__new_1 1
+! jcall PrimaryPlayerQueueFactory__clinit 0
+! jcall PrimaryPlayerQueueFactory__initFields 1
+! jcall PrimaryPlayerQueueFactory__init_0 1
+! jcall PrimaryPlayerQueueFactory__sget_SINGLETON 0
+! jcall jnew 2
+

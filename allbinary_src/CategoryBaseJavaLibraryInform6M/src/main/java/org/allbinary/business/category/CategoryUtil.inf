@@ -1,0 +1,100 @@
+! jpackage org.allbinary.business.category
+! jclass CategoryUtil extends Object
+Global CategoryUtil__sinit = 0;
+! jfn CategoryUtil__clinit 0
+[ CategoryUtil__clinit;
+    if ((CategoryUtil__sinit ~= 0)) {
+        return 0;
+    }
+    CategoryUtil__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn CategoryUtil__initFields 1
+[ CategoryUtil__initFields this;
+    return 0;
+    return 0;
+];
+! jfn CategoryUtil__init_0 1
+[ CategoryUtil__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CategoryUtil__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn CategoryUtil__new_0 0
+[ CategoryUtil__new_0 this;
+    CategoryUtil__clinit();
+    this = jnew(jcid_CategoryUtil, jsize_CategoryUtil);
+    CategoryUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn CategoryUtil__s_getPathLevel_1__pO 1
+[ CategoryUtil__s_getPathLevel_1__pO p_categoryPath l_categoryPath l_count;
+    CategoryUtil__clinit();
+    l_categoryPath = p_categoryPath;
+    l_count = StringUtils__s_countMatches_2__hSS(jm_toString_0(l_categoryPath), jgetf_SEPARATOR(AbPathData__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_count;
+    return 0;
+    return 0;
+];
+! jfn CategoryUtil__s_getNameFromNode_1__pO 1
+[ CategoryUtil__s_getNameFromNode_1__pO p_node l_node l_attributes l_attrNode l_labelNode;
+    CategoryUtil__clinit();
+    l_node = p_node;
+    l_attributes = jm_getAttributes_0(l_node);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_attrNode = jm_getNamedItem_1__hS(l_attributes, jgetf_LABEL(CategoryData__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((l_attrNode ~= 0)) {
+        return jm_getValue_0(l_attrNode);
+    }
+    else {
+        l_labelNode = DomSearchHelper__s_getNodeNoThrow_2__hSU(jgetf_LABEL(CategoryData__s_getInstance_0()), jm_getChildNodes_0(l_node));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        if ((l_labelNode ~= 0)) {
+            return DomNodeHelper__s_getTextNodeValue_1__hO(l_labelNode);
+        }
+    }
+    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+    return 0;
+    return 0;
+];
+! jcall AbPathData__s_getInstance_0 0
+! jcall CategoryData__s_getInstance_0 0
+! jcall CategoryUtil__clinit 0
+! jcall CategoryUtil__initFields 1
+! jcall CategoryUtil__init_0 1
+! jcall DomNodeHelper__s_getTextNodeValue_1__hO 1
+! jcall DomSearchHelper__s_getNodeNoThrow_2__hSU 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StringUtil__s_getInstance_0 0
+! jcall StringUtils__s_countMatches_2__hSS 2
+! jcall jgetf_EMPTY_STRING 1
+! jcall jgetf_LABEL 1
+! jcall jgetf_SEPARATOR 1
+! jcall jm_getAttributes_0 1
+! jcall jm_getChildNodes_0 1
+! jcall jm_getNamedItem_1__hS 2
+! jcall jm_getValue_0 1
+! jcall jm_toString_0 1
+! jcall jnew 2
+

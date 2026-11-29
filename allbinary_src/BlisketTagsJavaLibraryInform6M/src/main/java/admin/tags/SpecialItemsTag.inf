@@ -1,0 +1,58 @@
+! jpackage admin.tags
+! jclass SpecialItemsTag extends TableTag
+Global SpecialItemsTag__sinit = 0;
+! jfn SpecialItemsTag__clinit 0
+[ SpecialItemsTag__clinit;
+    if ((SpecialItemsTag__sinit ~= 0)) {
+        return 0;
+    }
+    SpecialItemsTag__sinit = 1;
+    TableTag__clinit();
+    return 0;
+    return 0;
+];
+! jfn SpecialItemsTag__initFields 1
+[ SpecialItemsTag__initFields this;
+    return 0;
+    return 0;
+];
+! jfn SpecialItemsTag__init_0 1
+[ SpecialItemsTag__init_0 this;
+    TableTag__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    SpecialItemsTag__initFields(this);
+    jm_setTagHelperFactory_1__hO(this, SpecialItemsHelperFactory__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setTagRequestHelperFactory_1__hO(this, SpecialItemsRequestHelperFactory__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn SpecialItemsTag__new_0 0
+[ SpecialItemsTag__new_0 this;
+    SpecialItemsTag__clinit();
+    this = jnew(jcid_SpecialItemsTag, jsize_SpecialItemsTag);
+    SpecialItemsTag__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall SpecialItemsHelperFactory__new_0 0
+! jcall SpecialItemsRequestHelperFactory__new_0 0
+! jcall SpecialItemsTag__clinit 0
+! jcall SpecialItemsTag__initFields 1
+! jcall SpecialItemsTag__init_0 1
+! jcall TableTag__clinit 0
+! jcall TableTag__init_0 1
+! jcall jm_setTagHelperFactory_1__hO 2
+! jcall jm_setTagRequestHelperFactory_1__hO 2
+! jcall jnew 2
+

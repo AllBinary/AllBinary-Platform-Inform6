@@ -1,0 +1,79 @@
+! jpackage org.allbinary.game.health
+! jclass HealthBarTwodAnimation extends HealthBarAnimation
+Global HealthBarTwodAnimation__sinit = 0;
+! jfn HealthBarTwodAnimation__clinit 0
+[ HealthBarTwodAnimation__clinit;
+    if ((HealthBarTwodAnimation__sinit ~= 0)) {
+        return 0;
+    }
+    HealthBarTwodAnimation__sinit = 1;
+    HealthBarAnimation__clinit();
+    return 0;
+    return 0;
+];
+! jfn HealthBarTwodAnimation__initFields 1
+[ HealthBarTwodAnimation__initFields this;
+    return 0;
+    return 0;
+];
+! jfn HealthBarTwodAnimation__init_2 3
+[ HealthBarTwodAnimation__init_2 this p_layerInterface p_location l_layerInterface l_location;
+    l_layerInterface = p_layerInterface;
+    l_location = p_location;
+    HealthBarAnimation__init_2(this, l_layerInterface, l_location);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    HealthBarTwodAnimation__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn HealthBarTwodAnimation__new_2 2
+[ HealthBarTwodAnimation__new_2 p_layerInterface p_location this;
+    HealthBarTwodAnimation__clinit();
+    this = jnew(jcid_HealthBarTwodAnimation, jsize_HealthBarTwodAnimation);
+    HealthBarTwodAnimation__init_2(this, p_layerInterface, p_location);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn HealthBarTwodAnimation__m_paintXY_3__pOII 4
+[ HealthBarTwodAnimation__m_paintXY_3__pOII this p_graphics p_x p_y l_graphics l_x l_y l_ax;
+    l_graphics = p_graphics;
+    l_x = p_x;
+    l_y = p_y;
+    l_ax = jm_getX_0(jm_getViewPosition_0(HealthBarTwodAnimation__uget_allbinaryLayer(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setBasicColorP3_3__hOUU(HealthBarTwodAnimation__uget_basicSetColorUtil(this), l_graphics, HealthBarTwodAnimation__uget_basicColor(this), HealthBarTwodAnimation__uget_colorP(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_fillRect_4__hIIUU(l_graphics, l_ax, (jm_getY_0(this) - 1), HealthBarTwodAnimation__uget_x2(this), HealthBarTwodAnimation__uget_thickness(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall HealthBarAnimation__clinit 0
+! jcall HealthBarAnimation__init_2 3
+! jcall HealthBarTwodAnimation__clinit 0
+! jcall HealthBarTwodAnimation__initFields 1
+! jcall HealthBarTwodAnimation__init_2 3
+! jcall HealthBarTwodAnimation__uget_allbinaryLayer 1
+! jcall HealthBarTwodAnimation__uget_basicColor 1
+! jcall HealthBarTwodAnimation__uget_basicSetColorUtil 1
+! jcall HealthBarTwodAnimation__uget_colorP 1
+! jcall HealthBarTwodAnimation__uget_thickness 1
+! jcall HealthBarTwodAnimation__uget_x2 1
+! jcall jm_fillRect_4__hIIUU 5
+! jcall jm_getViewPosition_0 1
+! jcall jm_getX_0 1
+! jcall jm_getY_0 1
+! jcall jm_setBasicColorP3_3__hOUU 4
+! jcall jnew 2
+

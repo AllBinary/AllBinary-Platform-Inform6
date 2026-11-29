@@ -1,0 +1,108 @@
+! jpackage org.allbinary.game.media.graphics.geography.map.racetrack
+! jclass PathFindingInfoFactory extends BasePathFindingInfoFactory
+Global PathFindingInfoFactory__sinit = 0;
+Global PathFindingInfoFactory__sv_instance = 0;
+! jfn PathFindingInfoFactory__sget_instance 0
+[ PathFindingInfoFactory__sget_instance;
+    PathFindingInfoFactory__clinit();
+    return PathFindingInfoFactory__sv_instance;
+    return 0;
+];
+! jfn PathFindingInfoFactory__sset_instance 1
+[ PathFindingInfoFactory__sset_instance v;
+    PathFindingInfoFactory__clinit();
+    PathFindingInfoFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn PathFindingInfoFactory__clinit 0
+[ PathFindingInfoFactory__clinit;
+    if ((PathFindingInfoFactory__sinit ~= 0)) {
+        return 0;
+    }
+    PathFindingInfoFactory__sinit = 1;
+    BasePathFindingInfoFactory__clinit();
+    PathFindingInfoFactory__sv_instance = PathFindingInfoFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn PathFindingInfoFactory__initFields 1
+[ PathFindingInfoFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn PathFindingInfoFactory__s_getInstance_0 0
+[ PathFindingInfoFactory__s_getInstance_0;
+    PathFindingInfoFactory__clinit();
+    return PathFindingInfoFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn PathFindingInfoFactory__init_0 1
+[ PathFindingInfoFactory__init_0 this;
+    BasePathFindingInfoFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PathFindingInfoFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn PathFindingInfoFactory__new_0 0
+[ PathFindingInfoFactory__new_0 this;
+    PathFindingInfoFactory__clinit();
+    this = jnew(jcid_PathFindingInfoFactory, jsize_PathFindingInfoFactory);
+    PathFindingInfoFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA 3
+[ PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA this p_geographicMapInterface p_graphArray l_geographicMapInterface l_graphArray l_commonStrings l_pathFindingInfo;
+    l_geographicMapInterface = p_geographicMapInterface;
+    l_graphArray = p_graphArray;
+    l_commonStrings = CommonStrings__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PreLogUtil__s_put_3__hSOS(jgetf_START(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_pathFindingInfo = PathFindingInfo__new_3(PathFindingNodeCostInfoFactoryBase__new_0(), BasicArrayListS__new_1(1), BasicArrayListS__new_1(1));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_init_0(RaceTrackRoadsGeographicMapCellHistoryFactory__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_init_3__hOOA(this, l_geographicMapInterface, l_pathFindingInfo, l_graphArray);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_pathFindingInfo;
+    return 0;
+    return 0;
+];
+! jcall BasePathFindingInfoFactory__clinit 0
+! jcall BasePathFindingInfoFactory__init_0 1
+! jcall BasicArrayListS__new_1 1
+! jcall CommonStrings__s_getInstance_0 0
+! jcall PathFindingInfoFactory__clinit 0
+! jcall PathFindingInfoFactory__initFields 1
+! jcall PathFindingInfoFactory__init_0 1
+! jcall PathFindingInfoFactory__new_0 0
+! jcall PathFindingInfoFactory__sget_instance 0
+! jcall PathFindingInfo__new_3 3
+! jcall PathFindingNodeCostInfoFactoryBase__new_0 0
+! jcall PreLogUtil__s_put_3__hSOS 3
+! jcall RaceTrackRoadsGeographicMapCellHistoryFactory__s_getInstance_0 0
+! jcall jgetf_GET_INSTANCE 1
+! jcall jgetf_START 1
+! jcall jm_init_0 1
+! jcall jm_init_3__hOOA 4
+! jcall jnew 2
+

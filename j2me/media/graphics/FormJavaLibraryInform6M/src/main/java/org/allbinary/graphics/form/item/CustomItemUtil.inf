@@ -1,0 +1,76 @@
+! jpackage org.allbinary.graphics.form.item
+! jclass CustomItemUtil extends Object
+! jfield CustomItemUtil CUSTOM_ITEM_ARRAY
+Global CustomItemUtil__sinit = 0;
+Global CustomItemUtil__sv_instance = 0;
+! jfn CustomItemUtil__sget_instance 0
+[ CustomItemUtil__sget_instance;
+    CustomItemUtil__clinit();
+    return CustomItemUtil__sv_instance;
+    return 0;
+];
+! jfn CustomItemUtil__sset_instance 1
+[ CustomItemUtil__sset_instance v;
+    CustomItemUtil__clinit();
+    CustomItemUtil__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn CustomItemUtil__clinit 0
+[ CustomItemUtil__clinit;
+    if ((CustomItemUtil__sinit ~= 0)) {
+        return 0;
+    }
+    CustomItemUtil__sinit = 1;
+    Object__clinit();
+    CustomItemUtil__sv_instance = CustomItemUtil__new_0();
+    return 0;
+    return 0;
+];
+! jfn CustomItemUtil__initFields 1
+[ CustomItemUtil__initFields this;
+    CustomItemUtil__uset_CUSTOM_ITEM_ARRAY(this, jr_newArray(0));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn CustomItemUtil__init_0 1
+[ CustomItemUtil__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return CustomItemUtil__initFields(this);
+    return 0;
+];
+! jfn CustomItemUtil__new_0 0
+[ CustomItemUtil__new_0 this;
+    CustomItemUtil__clinit();
+    this = jnew(jcid_CustomItemUtil, jsize_CustomItemUtil);
+    CustomItemUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn CustomItemUtil__s_getInstance_0 0
+[ CustomItemUtil__s_getInstance_0;
+    CustomItemUtil__clinit();
+    return CustomItemUtil__sget_instance();
+    return 0;
+    return 0;
+];
+! jcall CustomItemUtil__clinit 0
+! jcall CustomItemUtil__initFields 1
+! jcall CustomItemUtil__init_0 1
+! jcall CustomItemUtil__new_0 0
+! jcall CustomItemUtil__sget_instance 0
+! jcall CustomItemUtil__uset_CUSTOM_ITEM_ARRAY 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+! jcall jr_newArray 1
+

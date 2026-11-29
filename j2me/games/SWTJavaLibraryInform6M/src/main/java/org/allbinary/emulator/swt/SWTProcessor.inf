@@ -1,0 +1,88 @@
+! jpackage org.allbinary.emulator.swt
+! jclass SWTProcessor extends Object
+! jfield SWTProcessor runnable
+Global SWTProcessor__sinit = 0;
+Global SWTProcessor__sv_instance = 0;
+! jfn SWTProcessor__sget_instance 0
+[ SWTProcessor__sget_instance;
+    SWTProcessor__clinit();
+    return SWTProcessor__sv_instance;
+    return 0;
+];
+! jfn SWTProcessor__sset_instance 1
+[ SWTProcessor__sset_instance v;
+    SWTProcessor__clinit();
+    SWTProcessor__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn SWTProcessor__clinit 0
+[ SWTProcessor__clinit;
+    if ((SWTProcessor__sinit ~= 0)) {
+        return 0;
+    }
+    SWTProcessor__sinit = 1;
+    Object__clinit();
+    SWTProcessor__sv_instance = SWTProcessor__new_0();
+    return 0;
+    return 0;
+];
+! jfn SWTProcessor__initFields 1
+[ SWTProcessor__initFields this;
+    SWTProcessor__uset_runnable(this, NullRunnable__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn SWTProcessor__s_getInstance_0 0
+[ SWTProcessor__s_getInstance_0;
+    SWTProcessor__clinit();
+    return SWTProcessor__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn SWTProcessor__init_0 1
+[ SWTProcessor__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    SWTProcessor__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn SWTProcessor__new_0 0
+[ SWTProcessor__new_0 this;
+    SWTProcessor__clinit();
+    this = jnew(jcid_SWTProcessor, jsize_SWTProcessor);
+    SWTProcessor__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn SWTProcessor__m_process_1__pO 2
+[ SWTProcessor__m_process_1__pO this p_display l_display;
+    l_display = p_display;
+    jm_sleep_0(l_display);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall NullRunnable__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall SWTProcessor__clinit 0
+! jcall SWTProcessor__initFields 1
+! jcall SWTProcessor__init_0 1
+! jcall SWTProcessor__new_0 0
+! jcall SWTProcessor__sget_instance 0
+! jcall SWTProcessor__uset_runnable 2
+! jcall jm_sleep_0 1
+! jcall jnew 2
+

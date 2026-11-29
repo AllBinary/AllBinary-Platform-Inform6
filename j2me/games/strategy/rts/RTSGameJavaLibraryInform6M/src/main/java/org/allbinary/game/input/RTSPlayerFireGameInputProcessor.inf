@@ -1,0 +1,60 @@
+! jpackage org.allbinary.game.input
+! jclass RTSPlayerFireGameInputProcessor extends RTSPlayerGameInputProcessor
+Global RTSPlayerFireGameInputProcessor__sinit = 0;
+! jfn RTSPlayerFireGameInputProcessor__clinit 0
+[ RTSPlayerFireGameInputProcessor__clinit;
+    if ((RTSPlayerFireGameInputProcessor__sinit ~= 0)) {
+        return 0;
+    }
+    RTSPlayerFireGameInputProcessor__sinit = 1;
+    RTSPlayerGameInputProcessor__clinit();
+    return 0;
+    return 0;
+];
+! jfn RTSPlayerFireGameInputProcessor__initFields 1
+[ RTSPlayerFireGameInputProcessor__initFields this;
+    return 0;
+    return 0;
+];
+! jfn RTSPlayerFireGameInputProcessor__init_1 2
+[ RTSPlayerFireGameInputProcessor__init_1 this p_rtsPlayerGameInput l_rtsPlayerGameInput;
+    l_rtsPlayerGameInput = p_rtsPlayerGameInput;
+    RTSPlayerGameInputProcessor__init_1(this, l_rtsPlayerGameInput);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    RTSPlayerFireGameInputProcessor__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn RTSPlayerFireGameInputProcessor__new_1 1
+[ RTSPlayerFireGameInputProcessor__new_1 p_rtsPlayerGameInput this;
+    RTSPlayerFireGameInputProcessor__clinit();
+    this = jnew(jcid_RTSPlayerFireGameInputProcessor, jsize_RTSPlayerFireGameInputProcessor);
+    RTSPlayerFireGameInputProcessor__init_1(this, p_rtsPlayerGameInput);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn RTSPlayerFireGameInputProcessor__m_processEvent_2__pOO 3
+[ RTSPlayerFireGameInputProcessor__m_processEvent_2__pOO this p_allbinaryLayerManager p_gameKeyEvent l_allbinaryLayerManager l_gameKeyEvent;
+    l_allbinaryLayerManager = p_allbinaryLayerManager;
+    l_gameKeyEvent = p_gameKeyEvent;
+    jm_addForRemoval_1__hO(RTSPlayerFireGameInputProcessor__uget_rtsPlayerGameInput(this), l_gameKeyEvent);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall RTSPlayerFireGameInputProcessor__clinit 0
+! jcall RTSPlayerFireGameInputProcessor__initFields 1
+! jcall RTSPlayerFireGameInputProcessor__init_1 2
+! jcall RTSPlayerFireGameInputProcessor__uget_rtsPlayerGameInput 1
+! jcall RTSPlayerGameInputProcessor__clinit 0
+! jcall RTSPlayerGameInputProcessor__init_1 2
+! jcall jm_addForRemoval_1__hO 2
+! jcall jnew 2
+

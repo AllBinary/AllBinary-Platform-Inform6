@@ -1,0 +1,14 @@
+! jpackage org.allbinary.init
+! jinterface UpdateInterface
+! jabstract UpdateInterface update_0
+Global UpdateInterface__sinit = 0;
+! jfn UpdateInterface__clinit 0
+[ UpdateInterface__clinit;
+    if ((UpdateInterface__sinit ~= 0)) {
+        return 0;
+    }
+    UpdateInterface__sinit = 1;
+    return 0;
+    return 0;
+];
+

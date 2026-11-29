@@ -1,0 +1,168 @@
+! jpackage org.allbinary.game.layer
+! jclass RTSGameStrings extends Object
+! jfield RTSGameStrings DRAG_TO_SPOT NOT_YOURS NEW_UNIT NEW_WAYPOINT BUILDING UPGRADE DOWNGRADE NO_MONEY SPOT_TAKEN BUILDING_COLLISION STRUCTURE_TO_CLOSE MAP_EDGE ROAD_COLLISION SELECT_BUILD_SPOT BUILD_ON_PATH DRAGGABLE
+Global RTSGameStrings__sinit = 0;
+Global RTSGameStrings__sv_instance = 0;
+! jfn RTSGameStrings__sget_instance 0
+[ RTSGameStrings__sget_instance;
+    RTSGameStrings__clinit();
+    return RTSGameStrings__sv_instance;
+    return 0;
+];
+! jfn RTSGameStrings__sset_instance 1
+[ RTSGameStrings__sset_instance v;
+    RTSGameStrings__clinit();
+    RTSGameStrings__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn RTSGameStrings__clinit 0
+[ RTSGameStrings__clinit;
+    if ((RTSGameStrings__sinit ~= 0)) {
+        return 0;
+    }
+    RTSGameStrings__sinit = 1;
+    Object__clinit();
+    RTSGameStrings__sv_instance = RTSGameStrings__new_0();
+    return 0;
+    return 0;
+];
+! jfn RTSGameStrings__initFields 1
+[ RTSGameStrings__initFields this;
+    RTSGameStrings__uset_DRAG_TO_SPOT(this, jr_str(jr_lit(jls_5b4c4b6b220a5699)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    RTSGameStrings__uset_NOT_YOURS(this, jr_str(jr_lit(jls_dc52d46e8e7712c0)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    RTSGameStrings__uset_NEW_UNIT(this, jr_str(jr_lit(jls_12c9d8502e28f0aa)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    RTSGameStrings__uset_NEW_WAYPOINT(this, jr_str(jr_lit(jls_6c2f7630cf8ae26e)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    RTSGameStrings__uset_BUILDING(this, jr_str(jr_lit(jls_c39b56d4489fb250)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    RTSGameStrings__uset_UPGRADE(this, jr_str(jr_lit(jls_edcc6d64ff09289f)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    RTSGameStrings__uset_DOWNGRADE(this, jr_str(jr_lit(jls_be2356db983a3987)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    RTSGameStrings__uset_NO_MONEY(this, jr_str(jr_lit(jls_e01822afb5a65e29)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    RTSGameStrings__uset_SPOT_TAKEN(this, jr_str(jr_lit(jls_6d7d71f752c4efe7)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    RTSGameStrings__uset_BUILDING_COLLISION(this, jr_str(jr_lit(jls_93e78cf4da3f7d13)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    RTSGameStrings__uset_STRUCTURE_TO_CLOSE(this, jr_str(jr_lit(jls_ac1774cfaac134f7)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    RTSGameStrings__uset_MAP_EDGE(this, jr_str(jr_lit(jls_d59d9ef87db1d884)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    RTSGameStrings__uset_ROAD_COLLISION(this, jr_str(jr_lit(jls_ee5430911307d9ff)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    RTSGameStrings__uset_SELECT_BUILD_SPOT(this, jr_str(jr_lit(jls_9f14e608f3cf5bcf)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    RTSGameStrings__uset_BUILD_ON_PATH(this, jr_str(jr_lit(jls_c2e05932c1b4214e)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    RTSGameStrings__uset_DRAGGABLE(this, jr_str(jr_lit(jls_235a2f24c89c28b3)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn RTSGameStrings__init_0 1
+[ RTSGameStrings__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return RTSGameStrings__initFields(this);
+    return 0;
+];
+! jfn RTSGameStrings__new_0 0
+[ RTSGameStrings__new_0 this;
+    RTSGameStrings__clinit();
+    this = jnew(jcid_RTSGameStrings, jsize_RTSGameStrings);
+    RTSGameStrings__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn RTSGameStrings__s_getInstance_0 0
+[ RTSGameStrings__s_getInstance_0;
+    RTSGameStrings__clinit();
+    return RTSGameStrings__sget_instance();
+    return 0;
+    return 0;
+];
+! jstr jls_12c9d8502e28f0aa 78 101 119 32 85 110 105 116
+! jstr jls_235a2f24c89c28b3 68 114 97 103 103 97 98 108 101
+! jstr jls_5b4c4b6b220a5699 80 108 101 97 115 101 32 68 114 97 103
+! jstr jls_6c2f7630cf8ae26e 78 101 119 32 87 97 121 112 111 105 110 116
+! jstr jls_6d7d71f752c4efe7 83 112 111 116 32 84 97 107 101 110
+! jstr jls_93e78cf4da3f7d13 66 117 105 108 100 105 110 103 32 67 111 108 108 105 115 105 111 110
+! jstr jls_9f14e608f3cf5bcf 83 101 108 101 99 116 32 66 117 105 108 100 32 83 112 111 116
+! jstr jls_ac1774cfaac134f7 66 117 105 108 100 105 110 103 32 84 111 32 67 108 111 115 101
+! jstr jls_be2356db983a3987 68 111 119 110 103 114 97 100 105 110 103
+! jstr jls_c2e05932c1b4214e 78 111 116 32 79 110 32 80 97 116 104
+! jstr jls_c39b56d4489fb250 66 117 105 108 100 105 110 103
+! jstr jls_d59d9ef87db1d884 77 97 112 32 69 100 103 101
+! jstr jls_dc52d46e8e7712c0 78 111 116 32 89 111 117 114 115
+! jstr jls_e01822afb5a65e29 78 111 116 32 69 110 111 117 103 104 32 77 111 110 101 121
+! jstr jls_edcc6d64ff09289f 85 112 103 114 97 100 105 110 103
+! jstr jls_ee5430911307d9ff 82 111 97 100 32 67 111 108 108 105 115 105 111 110
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall RTSGameStrings__clinit 0
+! jcall RTSGameStrings__initFields 1
+! jcall RTSGameStrings__init_0 1
+! jcall RTSGameStrings__new_0 0
+! jcall RTSGameStrings__sget_instance 0
+! jcall RTSGameStrings__uset_BUILDING 2
+! jcall RTSGameStrings__uset_BUILDING_COLLISION 2
+! jcall RTSGameStrings__uset_BUILD_ON_PATH 2
+! jcall RTSGameStrings__uset_DOWNGRADE 2
+! jcall RTSGameStrings__uset_DRAGGABLE 2
+! jcall RTSGameStrings__uset_DRAG_TO_SPOT 2
+! jcall RTSGameStrings__uset_MAP_EDGE 2
+! jcall RTSGameStrings__uset_NEW_UNIT 2
+! jcall RTSGameStrings__uset_NEW_WAYPOINT 2
+! jcall RTSGameStrings__uset_NOT_YOURS 2
+! jcall RTSGameStrings__uset_NO_MONEY 2
+! jcall RTSGameStrings__uset_ROAD_COLLISION 2
+! jcall RTSGameStrings__uset_SELECT_BUILD_SPOT 2
+! jcall RTSGameStrings__uset_SPOT_TAKEN 2
+! jcall RTSGameStrings__uset_STRUCTURE_TO_CLOSE 2
+! jcall RTSGameStrings__uset_UPGRADE 2
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

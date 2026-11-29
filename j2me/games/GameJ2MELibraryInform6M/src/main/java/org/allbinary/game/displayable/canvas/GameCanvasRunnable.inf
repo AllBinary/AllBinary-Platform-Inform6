@@ -1,0 +1,127 @@
+! jpackage org.allbinary.game.displayable.canvas
+! jclass GameCanvasRunnable extends GameRunnable
+! jfield GameCanvasRunnable logUtil gameTickDisplayInfoSingleton allBinaryGameCanvas gameTickTimeDelayHelper
+Global GameCanvasRunnable__sinit = 0;
+! jfn GameCanvasRunnable__clinit 0
+[ GameCanvasRunnable__clinit;
+    if ((GameCanvasRunnable__sinit ~= 0)) {
+        return 0;
+    }
+    GameCanvasRunnable__sinit = 1;
+    GameRunnable__clinit();
+    return 0;
+    return 0;
+];
+! jfn GameCanvasRunnable__initFields 1
+[ GameCanvasRunnable__initFields this;
+    GameCanvasRunnable__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GameCanvasRunnable__uset_gameTickDisplayInfoSingleton(this, GameTickDisplayInfoSingleton__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GameCanvasRunnable__uset_gameTickTimeDelayHelper(this, GameTickTimeDelayHelperFactory__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GameCanvasRunnable__init_1 2
+[ GameCanvasRunnable__init_1 this p_allBinaryGameCanvas l_allBinaryGameCanvas;
+    l_allBinaryGameCanvas = p_allBinaryGameCanvas;
+    GameRunnable__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GameCanvasRunnable__initFields(this);
+    GameCanvasRunnable__uset_allBinaryGameCanvas(this, l_allBinaryGameCanvas);
+    return 0;
+    return 0;
+];
+! jfn GameCanvasRunnable__new_1 1
+[ GameCanvasRunnable__new_1 p_allBinaryGameCanvas this;
+    GameCanvasRunnable__clinit();
+    this = jnew(jcid_GameCanvasRunnable, jsize_GameCanvasRunnable);
+    GameCanvasRunnable__init_1(this, p_allBinaryGameCanvas);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn GameCanvasRunnable__m_run_0 1
+[ GameCanvasRunnable__m_run_0 this l_e l_commonStrings;
+    while (1) {
+        jm_setStartTime_1__hL(jm_getLoopTimeHelperP_0(GameCanvasRunnable__uget_allBinaryGameCanvas(this)), jm_setStartTime_0(GameCanvasRunnable__uget_gameTickTimeDelayHelper(this)));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_update_0(GameCanvasRunnable__uget_gameTickDisplayInfoSingleton(this));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_processGame_0(GameCanvasRunnable__uget_allBinaryGameCanvas(this));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        l_commonStrings = CommonStrings__s_getInstance_0();
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_put_4__hSOSU(GameCanvasRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GameCanvasRunnable__m_processLoopSleep_0 1
+[ GameCanvasRunnable__m_processLoopSleep_0 this;
+    jm_processLoopSleep_0(GameCanvasRunnable__uget_allBinaryGameCanvas(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall CommonStrings__s_getInstance_0 0
+! jcall GameCanvasRunnable__clinit 0
+! jcall GameCanvasRunnable__initFields 1
+! jcall GameCanvasRunnable__init_1 2
+! jcall GameCanvasRunnable__uget_allBinaryGameCanvas 1
+! jcall GameCanvasRunnable__uget_gameTickDisplayInfoSingleton 1
+! jcall GameCanvasRunnable__uget_gameTickTimeDelayHelper 1
+! jcall GameCanvasRunnable__uget_logUtil 1
+! jcall GameCanvasRunnable__uset_allBinaryGameCanvas 2
+! jcall GameCanvasRunnable__uset_gameTickDisplayInfoSingleton 2
+! jcall GameCanvasRunnable__uset_gameTickTimeDelayHelper 2
+! jcall GameCanvasRunnable__uset_logUtil 2
+! jcall GameRunnable__clinit 0
+! jcall GameRunnable__init_0 1
+! jcall GameTickDisplayInfoSingleton__s_getInstance_0 0
+! jcall GameTickTimeDelayHelperFactory__s_getInstance_0 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_RUN 1
+! jcall jm_getLoopTimeHelperP_0 1
+! jcall jm_processGame_0 1
+! jcall jm_processLoopSleep_0 1
+! jcall jm_put_4__hSOSU 5
+! jcall jm_setStartTime_0 1
+! jcall jm_setStartTime_1__hL 2
+! jcall jm_update_0 1
+! jcall jnew 2
+! jcall jr_catch 1
+

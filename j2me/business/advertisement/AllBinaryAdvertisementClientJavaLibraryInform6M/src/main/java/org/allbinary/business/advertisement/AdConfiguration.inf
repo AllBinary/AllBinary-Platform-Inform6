@@ -1,0 +1,100 @@
+! jpackage org.allbinary.business.advertisement
+! jclass AdConfiguration extends Object
+! jfield AdConfiguration INNERACTIVE LEADBOLT ADMOB
+Global AdConfiguration__sinit = 0;
+! jfn AdConfiguration__clinit 0
+[ AdConfiguration__clinit;
+    if ((AdConfiguration__sinit ~= 0)) {
+        return 0;
+    }
+    AdConfiguration__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn AdConfiguration__initFields 1
+[ AdConfiguration__initFields this;
+    return 0;
+    return 0;
+];
+! jfn AdConfiguration__init_1 2
+[ AdConfiguration__init_1 this p_advertIdArray l_advertIdArray;
+    l_advertIdArray = p_advertIdArray;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AdConfiguration__initFields(this);
+    AdConfiguration__uset_INNERACTIVE(this, jr_aget(l_advertIdArray, 0));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AdConfiguration__uset_ADMOB(this, jr_aget(l_advertIdArray, 1));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AdConfiguration__uset_LEADBOLT(this, jr_aget(l_advertIdArray, 2));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AdConfiguration__new_1 1
+[ AdConfiguration__new_1 p_advertIdArray this;
+    AdConfiguration__clinit();
+    this = jnew(jcid_AdConfiguration, jsize_AdConfiguration);
+    AdConfiguration__init_1(this, p_advertIdArray);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AdConfiguration__m_getValidAdSpots_0 1
+[ AdConfiguration__m_getValidAdSpots_0 this;
+    return jr_newArray(0);
+    return 0;
+    return 0;
+];
+! jfn AdConfiguration__m_process_1__pO 2
+[ AdConfiguration__m_process_1__pO this p_gameState l_gameState;
+    l_gameState = p_gameState;
+    return 0;
+    return 0;
+];
+! jfn AdConfiguration__m_processDemo_1__pI 2
+[ AdConfiguration__m_processDemo_1__pI this p_state l_state;
+    l_state = p_state;
+    return 0;
+    return 0;
+];
+! jfn AdConfiguration__m_setShowAds_0 1
+[ AdConfiguration__m_setShowAds_0 this;
+    return 0;
+    return 0;
+];
+! jfn AdConfiguration__m_setToggleAds_1__pZ 2
+[ AdConfiguration__m_setToggleAds_1__pZ this p_showAds l_showAds;
+    l_showAds = p_showAds;
+    return 0;
+    return 0;
+];
+! jfn AdConfiguration__m_isShowAds_0 1
+[ AdConfiguration__m_isShowAds_0 this;
+    return 1;
+    return 0;
+    return 0;
+];
+! jcall AdConfiguration__clinit 0
+! jcall AdConfiguration__initFields 1
+! jcall AdConfiguration__init_1 2
+! jcall AdConfiguration__uset_ADMOB 2
+! jcall AdConfiguration__uset_INNERACTIVE 2
+! jcall AdConfiguration__uset_LEADBOLT 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_newArray 1
+

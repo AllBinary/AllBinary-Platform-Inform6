@@ -1,0 +1,86 @@
+! jpackage org.allbinary.game.ag.ai
+! jclass DiveAndDirectionalTrackingAIFactory extends Object implements ArtificialIntelligenceInterfaceFactoryInterface
+Global DiveAndDirectionalTrackingAIFactory__sinit = 0;
+! jfn DiveAndDirectionalTrackingAIFactory__clinit 0
+[ DiveAndDirectionalTrackingAIFactory__clinit;
+    if ((DiveAndDirectionalTrackingAIFactory__sinit ~= 0)) {
+        return 0;
+    }
+    DiveAndDirectionalTrackingAIFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn DiveAndDirectionalTrackingAIFactory__initFields 1
+[ DiveAndDirectionalTrackingAIFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn DiveAndDirectionalTrackingAIFactory__init_0 1
+[ DiveAndDirectionalTrackingAIFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return DiveAndDirectionalTrackingAIFactory__initFields(this);
+    return 0;
+];
+! jfn DiveAndDirectionalTrackingAIFactory__new_0 0
+[ DiveAndDirectionalTrackingAIFactory__new_0 this;
+    DiveAndDirectionalTrackingAIFactory__clinit();
+    this = jnew(jcid_DiveAndDirectionalTrackingAIFactory, jsize_DiveAndDirectionalTrackingAIFactory);
+    DiveAndDirectionalTrackingAIFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn DiveAndDirectionalTrackingAIFactory__m_getInstance_3__pOOO 4
+[ DiveAndDirectionalTrackingAIFactory__m_getInstance_3__pOOO this p_hashtable p_ownerLayerInterface p_gameInput l_hashtable l_ownerLayerInterface l_gameInput l_visitorCanBeNull l_hashtable2 l_artificialIntelligenceInterface;
+    l_hashtable = p_hashtable;
+    l_ownerLayerInterface = p_ownerLayerInterface;
+    l_gameInput = p_gameInput;
+    l_visitorCanBeNull = jm_get_1__hO(l_hashtable, BasicAI__sget_AI_VISITOR());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((l_visitorCanBeNull == 0)) {
+        l_visitorCanBeNull = ThrustAIVisitorFactory__s_getInstance_0();
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    l_hashtable2 = jm_getInstance_0(BasicProbabilityAIDataFactory__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hUU(l_hashtable2, BasicAI__sget_AI_VISITOR(), LastKeyAIVisitorFactory__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_artificialIntelligenceInterface = jm_getInstance_3__hOOO(BasicRandomAIFactory__new_0(), l_hashtable2, l_ownerLayerInterface, l_gameInput);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return DiveAndDirectionalTrackingAI__new_4(l_ownerLayerInterface, l_artificialIntelligenceInterface, l_gameInput, l_visitorCanBeNull);
+    return 0;
+    return 0;
+];
+! jcall BasicAI__sget_AI_VISITOR 0
+! jcall BasicProbabilityAIDataFactory__new_0 0
+! jcall BasicRandomAIFactory__new_0 0
+! jcall DiveAndDirectionalTrackingAIFactory__clinit 0
+! jcall DiveAndDirectionalTrackingAIFactory__initFields 1
+! jcall DiveAndDirectionalTrackingAIFactory__init_0 1
+! jcall DiveAndDirectionalTrackingAI__new_4 4
+! jcall LastKeyAIVisitorFactory__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall ThrustAIVisitorFactory__s_getInstance_0 0
+! jcall jm_getInstance_0 1
+! jcall jm_getInstance_3__hOOO 4
+! jcall jm_get_1__hO 2
+! jcall jm_put_2__hUU 3
+! jcall jnew 2
+

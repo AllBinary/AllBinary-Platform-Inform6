@@ -1,0 +1,62 @@
+! jpackage org.allbinary.graphics.form
+! jclass FormPlayerGameInputProcessor extends Processor
+! jfield FormPlayerGameInputProcessor playerGameInputCompositeInterface
+Global FormPlayerGameInputProcessor__sinit = 0;
+! jfn FormPlayerGameInputProcessor__clinit 0
+[ FormPlayerGameInputProcessor__clinit;
+    if ((FormPlayerGameInputProcessor__sinit ~= 0)) {
+        return 0;
+    }
+    FormPlayerGameInputProcessor__sinit = 1;
+    Processor__clinit();
+    return 0;
+    return 0;
+];
+! jfn FormPlayerGameInputProcessor__initFields 1
+[ FormPlayerGameInputProcessor__initFields this;
+    return 0;
+    return 0;
+];
+! jfn FormPlayerGameInputProcessor__init_1 2
+[ FormPlayerGameInputProcessor__init_1 this p_playerGameInputCompositeInterface l_playerGameInputCompositeInterface;
+    l_playerGameInputCompositeInterface = p_playerGameInputCompositeInterface;
+    Processor__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    FormPlayerGameInputProcessor__initFields(this);
+    FormPlayerGameInputProcessor__uset_playerGameInputCompositeInterface(this, l_playerGameInputCompositeInterface);
+    return 0;
+    return 0;
+];
+! jfn FormPlayerGameInputProcessor__new_1 1
+[ FormPlayerGameInputProcessor__new_1 p_playerGameInputCompositeInterface this;
+    FormPlayerGameInputProcessor__clinit();
+    this = jnew(jcid_FormPlayerGameInputProcessor, jsize_FormPlayerGameInputProcessor);
+    FormPlayerGameInputProcessor__init_1(this, p_playerGameInputCompositeInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn FormPlayerGameInputProcessor__m_process_0 1
+[ FormPlayerGameInputProcessor__m_process_0 this;
+    jm_update_0(jm_getPlayerGameInput_0(FormPlayerGameInputProcessor__uget_playerGameInputCompositeInterface(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall FormPlayerGameInputProcessor__clinit 0
+! jcall FormPlayerGameInputProcessor__initFields 1
+! jcall FormPlayerGameInputProcessor__init_1 2
+! jcall FormPlayerGameInputProcessor__uget_playerGameInputCompositeInterface 1
+! jcall FormPlayerGameInputProcessor__uset_playerGameInputCompositeInterface 2
+! jcall Processor__clinit 0
+! jcall Processor__init_0 1
+! jcall jm_getPlayerGameInput_0 1
+! jcall jm_update_0 1
+! jcall jnew 2
+

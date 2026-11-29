@@ -1,0 +1,91 @@
+! jpackage org.allbinary.business.advertisement.area
+! jclass AdvertisementAreaData extends Object
+! jfield AdvertisementAreaData NAME DESCRIPTION CONSTRAINTS
+Global AdvertisementAreaData__sinit = 0;
+Global AdvertisementAreaData__sv_instance = 0;
+! jfn AdvertisementAreaData__sget_instance 0
+[ AdvertisementAreaData__sget_instance;
+    AdvertisementAreaData__clinit();
+    return AdvertisementAreaData__sv_instance;
+    return 0;
+];
+! jfn AdvertisementAreaData__sset_instance 1
+[ AdvertisementAreaData__sset_instance v;
+    AdvertisementAreaData__clinit();
+    AdvertisementAreaData__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn AdvertisementAreaData__clinit 0
+[ AdvertisementAreaData__clinit;
+    if ((AdvertisementAreaData__sinit ~= 0)) {
+        return 0;
+    }
+    AdvertisementAreaData__sinit = 1;
+    Object__clinit();
+    AdvertisementAreaData__sv_instance = AdvertisementAreaData__new_0();
+    return 0;
+    return 0;
+];
+! jfn AdvertisementAreaData__initFields 1
+[ AdvertisementAreaData__initFields this;
+    AdvertisementAreaData__uset_NAME(this, jr_str(jr_lit(jls_9bd609ede07ebb94)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AdvertisementAreaData__uset_DESCRIPTION(this, jr_str(jr_lit(jls_5ffb6e8d48a9dbc6)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AdvertisementAreaData__uset_CONSTRAINTS(this, jr_str(jr_lit(jls_ad7c1ae17b93dda6)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AdvertisementAreaData__s_getInstance_0 0
+[ AdvertisementAreaData__s_getInstance_0;
+    AdvertisementAreaData__clinit();
+    return AdvertisementAreaData__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn AdvertisementAreaData__init_0 1
+[ AdvertisementAreaData__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AdvertisementAreaData__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn AdvertisementAreaData__new_0 0
+[ AdvertisementAreaData__new_0 this;
+    AdvertisementAreaData__clinit();
+    this = jnew(jcid_AdvertisementAreaData, jsize_AdvertisementAreaData);
+    AdvertisementAreaData__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jstr jls_5ffb6e8d48a9dbc6 65 68 86 69 82 84 73 83 69 77 69 78 84 95 68 69 83 67 82 73 80 84 73 79 78
+! jstr jls_9bd609ede07ebb94 65 68 86 69 82 84 73 83 69 77 69 78 84 95 78 65 77 69
+! jstr jls_ad7c1ae17b93dda6 65 68 86 69 82 84 73 83 69 77 69 78 84 95 67 79 78 83 84 82 65 73 78 84 83
+! jcall AdvertisementAreaData__clinit 0
+! jcall AdvertisementAreaData__initFields 1
+! jcall AdvertisementAreaData__init_0 1
+! jcall AdvertisementAreaData__new_0 0
+! jcall AdvertisementAreaData__sget_instance 0
+! jcall AdvertisementAreaData__uset_CONSTRAINTS 2
+! jcall AdvertisementAreaData__uset_DESCRIPTION 2
+! jcall AdvertisementAreaData__uset_NAME 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

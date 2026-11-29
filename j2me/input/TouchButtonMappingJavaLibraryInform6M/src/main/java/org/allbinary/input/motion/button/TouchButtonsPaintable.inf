@@ -1,0 +1,132 @@
+! jpackage org.allbinary.input.motion.button
+! jclass TouchButtonsPaintable extends Paintable
+! jfield TouchButtonsPaintable foregroundBasicColor foregroundColor basicSetColorUtil touchButtonFactory
+Global TouchButtonsPaintable__sinit = 0;
+! jfn TouchButtonsPaintable__clinit 0
+[ TouchButtonsPaintable__clinit;
+    if ((TouchButtonsPaintable__sinit ~= 0)) {
+        return 0;
+    }
+    TouchButtonsPaintable__sinit = 1;
+    Paintable__clinit();
+    return 0;
+    return 0;
+];
+! jfn TouchButtonsPaintable__initFields 1
+[ TouchButtonsPaintable__initFields this;
+    TouchButtonsPaintable__uset_basicSetColorUtil(this, BasicColorSetUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TouchButtonsPaintable__uset_touchButtonFactory(this, TouchButtonFactory__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TouchButtonsPaintable__init_1 2
+[ TouchButtonsPaintable__init_1 this p_basicColor l_basicColor;
+    l_basicColor = p_basicColor;
+    Paintable__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TouchButtonsPaintable__initFields(this);
+    TouchButtonsPaintable__uset_foregroundBasicColor(this, l_basicColor);
+    TouchButtonsPaintable__uset_foregroundColor(this, jm_intValue_0(l_basicColor));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TouchButtonsPaintable__new_1 1
+[ TouchButtonsPaintable__new_1 p_basicColor this;
+    TouchButtonsPaintable__clinit();
+    this = jnew(jcid_TouchButtonsPaintable, jsize_TouchButtonsPaintable);
+    TouchButtonsPaintable__init_1(this, p_basicColor);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn TouchButtonsPaintable__m_paint_1__pO 2
+[ TouchButtonsPaintable__m_paint_1__pO this p_graphics l_graphics l_list l_touchButton l_index jfirst_N68955 jfirst_N69114;
+    l_graphics = p_graphics;
+    l_list = jm_getList_0(TouchButtonsPaintable__uget_touchButtonFactory(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setBasicColorP3_3__hOOI(TouchButtonsPaintable__uget_basicSetColorUtil(this), l_graphics, TouchButtonsPaintable__uget_foregroundBasicColor(this), TouchButtonsPaintable__uget_foregroundColor(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_touchButton = 0;
+    l_index = jm_size_0(l_list);
+    jfirst_N68955 = 1;
+    while (1) {
+        jfirst_N68955 = 0;
+        if ((~~ ((--l_index) >= 0))) {
+            break;
+        }
+        l_touchButton = jr_aget(jgetf_objectArray(l_list), l_index);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_paint_1__hO(l_touchButton, l_graphics);
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_index = jm_size_0(l_list);
+    jfirst_N69114 = 1;
+    while (1) {
+        jfirst_N69114 = 0;
+        if ((~~ ((--l_index) >= 0))) {
+            break;
+        }
+        l_touchButton = jr_aget(jgetf_objectArray(l_list), l_index);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_paintHint_1__hO(l_touchButton, l_graphics);
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall BasicColorSetUtil__s_getInstance_0 0
+! jcall Paintable__clinit 0
+! jcall Paintable__init_0 1
+! jcall TouchButtonFactory__s_getInstance_0 0
+! jcall TouchButtonsPaintable__clinit 0
+! jcall TouchButtonsPaintable__initFields 1
+! jcall TouchButtonsPaintable__init_1 2
+! jcall TouchButtonsPaintable__uget_basicSetColorUtil 1
+! jcall TouchButtonsPaintable__uget_foregroundBasicColor 1
+! jcall TouchButtonsPaintable__uget_foregroundColor 1
+! jcall TouchButtonsPaintable__uget_touchButtonFactory 1
+! jcall TouchButtonsPaintable__uset_basicSetColorUtil 2
+! jcall TouchButtonsPaintable__uset_foregroundBasicColor 2
+! jcall TouchButtonsPaintable__uset_foregroundColor 2
+! jcall TouchButtonsPaintable__uset_touchButtonFactory 2
+! jcall jgetf_objectArray 1
+! jcall jm_getList_0 1
+! jcall jm_intValue_0 1
+! jcall jm_paintHint_1__hO 2
+! jcall jm_paint_1__hO 2
+! jcall jm_setBasicColorP3_3__hOOI 4
+! jcall jm_size_0 1
+! jcall jnew 2
+! jcall jr_aget 2
+

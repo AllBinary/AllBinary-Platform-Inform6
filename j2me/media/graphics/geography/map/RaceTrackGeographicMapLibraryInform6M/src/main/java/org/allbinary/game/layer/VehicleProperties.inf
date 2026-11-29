@@ -1,0 +1,74 @@
+! jpackage org.allbinary.game.layer
+! jclass VehicleProperties extends Object
+! jfield VehicleProperties velocityProperties vehicleFrictionProperties
+Global VehicleProperties__sinit = 0;
+! jfn VehicleProperties__clinit 0
+[ VehicleProperties__clinit;
+    if ((VehicleProperties__sinit ~= 0)) {
+        return 0;
+    }
+    VehicleProperties__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn VehicleProperties__initFields 1
+[ VehicleProperties__initFields this;
+    return 0;
+    return 0;
+];
+! jfn VehicleProperties__init_2 3
+[ VehicleProperties__init_2 this p_velocityProperties p_vehicleFrictionProperties l_velocityProperties l_vehicleFrictionProperties;
+    l_velocityProperties = p_velocityProperties;
+    l_vehicleFrictionProperties = p_vehicleFrictionProperties;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    VehicleProperties__initFields(this);
+    VehicleProperties__uset_velocityProperties(this, l_velocityProperties);
+    VehicleProperties__uset_vehicleFrictionProperties(this, l_vehicleFrictionProperties);
+    return 0;
+    return 0;
+];
+! jfn VehicleProperties__new_2 2
+[ VehicleProperties__new_2 p_velocityProperties p_vehicleFrictionProperties this;
+    VehicleProperties__clinit();
+    this = jnew(jcid_VehicleProperties, jsize_VehicleProperties);
+    VehicleProperties__init_2(this, p_velocityProperties, p_vehicleFrictionProperties);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn VehicleProperties__m_getVehicleFrictionProperties_0 1
+[ VehicleProperties__m_getVehicleFrictionProperties_0 this;
+    return VehicleProperties__uget_vehicleFrictionProperties(this);
+    return 0;
+    return 0;
+];
+! jfn VehicleProperties__m_setVehicleFrictionProperties_1__pO 2
+[ VehicleProperties__m_setVehicleFrictionProperties_1__pO this p_vehicleFrictionProperties l_vehicleFrictionProperties;
+    l_vehicleFrictionProperties = p_vehicleFrictionProperties;
+    VehicleProperties__uset_vehicleFrictionProperties(this, l_vehicleFrictionProperties);
+    return 0;
+    return 0;
+];
+! jfn VehicleProperties__m_getVelocityProperties_0 1
+[ VehicleProperties__m_getVelocityProperties_0 this;
+    return VehicleProperties__uget_velocityProperties(this);
+    return 0;
+    return 0;
+];
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall VehicleProperties__clinit 0
+! jcall VehicleProperties__initFields 1
+! jcall VehicleProperties__init_2 3
+! jcall VehicleProperties__uget_vehicleFrictionProperties 1
+! jcall VehicleProperties__uget_velocityProperties 1
+! jcall VehicleProperties__uset_vehicleFrictionProperties 2
+! jcall VehicleProperties__uset_velocityProperties 2
+! jcall jnew 2
+

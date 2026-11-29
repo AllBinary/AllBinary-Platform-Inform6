@@ -1,0 +1,78 @@
+! jpackage org.allbinary.graphics.displayable.screen
+! jclass AboutPaintableFactory extends Object
+! jfield AboutPaintableFactory paintableArray
+Global AboutPaintableFactory__sinit = 0;
+Global AboutPaintableFactory__sv_instance = 0;
+! jfn AboutPaintableFactory__sget_instance 0
+[ AboutPaintableFactory__sget_instance;
+    AboutPaintableFactory__clinit();
+    return AboutPaintableFactory__sv_instance;
+    return 0;
+];
+! jfn AboutPaintableFactory__sset_instance 1
+[ AboutPaintableFactory__sset_instance v;
+    AboutPaintableFactory__clinit();
+    AboutPaintableFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn AboutPaintableFactory__clinit 0
+[ AboutPaintableFactory__clinit;
+    if ((AboutPaintableFactory__sinit ~= 0)) {
+        return 0;
+    }
+    AboutPaintableFactory__sinit = 1;
+    Object__clinit();
+    AboutPaintableFactory__sv_instance = AboutPaintableFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn AboutPaintableFactory__initFields 1
+[ AboutPaintableFactory__initFields this;
+    AboutPaintableFactory__uset_paintableArray(this, jr_ai1(jr_newArray(1), 0, NullPaintable__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AboutPaintableFactory__init_0 1
+[ AboutPaintableFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return AboutPaintableFactory__initFields(this);
+    return 0;
+];
+! jfn AboutPaintableFactory__new_0 0
+[ AboutPaintableFactory__new_0 this;
+    AboutPaintableFactory__clinit();
+    this = jnew(jcid_AboutPaintableFactory, jsize_AboutPaintableFactory);
+    AboutPaintableFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AboutPaintableFactory__s_getInstance_0 0
+[ AboutPaintableFactory__s_getInstance_0;
+    AboutPaintableFactory__clinit();
+    return AboutPaintableFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jcall AboutPaintableFactory__clinit 0
+! jcall AboutPaintableFactory__initFields 1
+! jcall AboutPaintableFactory__init_0 1
+! jcall AboutPaintableFactory__new_0 0
+! jcall AboutPaintableFactory__sget_instance 0
+! jcall AboutPaintableFactory__uset_paintableArray 2
+! jcall NullPaintable__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+! jcall jr_ai1 3
+! jcall jr_newArray 1
+

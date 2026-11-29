@@ -1,0 +1,89 @@
+! jpackage org.allbinary.input.automation.actions.script.condition.processors.input
+! jclass KeyNameDefaultComboBoxModelFactory extends Object
+Global KeyNameDefaultComboBoxModelFactory__sinit = 0;
+! jfn KeyNameDefaultComboBoxModelFactory__clinit 0
+[ KeyNameDefaultComboBoxModelFactory__clinit;
+    if ((KeyNameDefaultComboBoxModelFactory__sinit ~= 0)) {
+        return 0;
+    }
+    KeyNameDefaultComboBoxModelFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn KeyNameDefaultComboBoxModelFactory__initFields 1
+[ KeyNameDefaultComboBoxModelFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn KeyNameDefaultComboBoxModelFactory__init_0 1
+[ KeyNameDefaultComboBoxModelFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    KeyNameDefaultComboBoxModelFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn KeyNameDefaultComboBoxModelFactory__new_0 0
+[ KeyNameDefaultComboBoxModelFactory__new_0 this;
+    KeyNameDefaultComboBoxModelFactory__clinit();
+    this = jnew(jcid_KeyNameDefaultComboBoxModelFactory, jsize_KeyNameDefaultComboBoxModelFactory);
+    KeyNameDefaultComboBoxModelFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn KeyNameDefaultComboBoxModelFactory__s_getInstance_0 0
+[ KeyNameDefaultComboBoxModelFactory__s_getInstance_0 l_defaultComboBoxModel l_keyArray l_index jfirst_N66702 l_keyAsString;
+    KeyNameDefaultComboBoxModelFactory__clinit();
+    l_defaultComboBoxModel = DefaultComboBoxModel__new_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_keyArray = KeySingletonFactory__s_getArray_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_index = 0;
+    jfirst_N66702 = 1;
+    while (1) {
+        if ((~~ jfirst_N66702)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N66702 = 0;
+        if ((~~ (l_index < jr_alen(l_keyArray)))) {
+            break;
+        }
+        l_keyAsString = AwtKeyEvent__s_getKeyText_1__hO(jr_aget(l_keyArray, l_index));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_addElement_1__hS(l_defaultComboBoxModel, l_keyAsString);
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_defaultComboBoxModel;
+    return 0;
+    return 0;
+];
+! jcall AwtKeyEvent__s_getKeyText_1__hO 1
+! jcall DefaultComboBoxModel__new_0 0
+! jcall KeyNameDefaultComboBoxModelFactory__clinit 0
+! jcall KeyNameDefaultComboBoxModelFactory__initFields 1
+! jcall KeyNameDefaultComboBoxModelFactory__init_0 1
+! jcall KeySingletonFactory__s_getArray_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jm_addElement_1__hS 2
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_alen 1
+

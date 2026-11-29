@@ -1,0 +1,202 @@
+! jpackage org.allbinary.game.paint
+! jclass PressStartMenuPaintable extends Paintable implements UpdateMyFontInterface
+! jfield PressStartMenuPaintable displayInfo PRESS_START KEY_START MENU_START myFontProcessor startString timeDelayHelper flash anchor beginWidth line
+Global PressStartMenuPaintable__sinit = 0;
+! jfn PressStartMenuPaintable__clinit 0
+[ PressStartMenuPaintable__clinit;
+    if ((PressStartMenuPaintable__sinit ~= 0)) {
+        return 0;
+    }
+    PressStartMenuPaintable__sinit = 1;
+    Paintable__clinit();
+    return 0;
+    return 0;
+];
+! jfn PressStartMenuPaintable__initFields 1
+[ PressStartMenuPaintable__initFields this;
+    PressStartMenuPaintable__uset_displayInfo(this, DisplayInfoSingleton__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PressStartMenuPaintable__uset_PRESS_START(this, jr_str(jr_lit(jls_e79612b80612e6d8)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PressStartMenuPaintable__uset_KEY_START(this, jr_str(jr_lit(jls_eaf396d0434d0e51)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PressStartMenuPaintable__uset_MENU_START(this, jr_str(jr_lit(jls_ea96b6781c8b8e86)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PressStartMenuPaintable__uset_myFontProcessor(this, UpdateMyFontProcessor__new_1(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PressStartMenuPaintable__uset_startString(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PressStartMenuPaintable__uset_timeDelayHelper(this, TimeDelayHelper__new_1(1100));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PressStartMenuPaintable__uset_anchor(this, Anchor__sget_TOP_LEFT());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn PressStartMenuPaintable__init_0 1
+[ PressStartMenuPaintable__init_0 this;
+    Paintable__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PressStartMenuPaintable__initFields(this);
+    if (jm_isTouch_0(TouchScreenFactory__s_getInstance_0())) {
+        PressStartMenuPaintable__uset_startString(this, PressStartMenuPaintable__uget_PRESS_START(this));
+    }
+    else if (AppletUtil__s_isAppletLoader_1__hO(this)) {
+        PressStartMenuPaintable__uset_startString(this, PressStartMenuPaintable__uget_KEY_START(this));
+    }
+    else {
+        PressStartMenuPaintable__uset_startString(this, PressStartMenuPaintable__uget_MENU_START(this));
+    }
+    return 0;
+    return 0;
+];
+! jfn PressStartMenuPaintable__new_0 0
+[ PressStartMenuPaintable__new_0 this;
+    PressStartMenuPaintable__clinit();
+    this = jnew(jcid_PressStartMenuPaintable, jsize_PressStartMenuPaintable);
+    PressStartMenuPaintable__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn PressStartMenuPaintable__m_updateMeasurement_1__pO 2
+[ PressStartMenuPaintable__m_updateMeasurement_1__pO this p_graphics l_graphics l_font;
+    l_graphics = p_graphics;
+    l_font = jm_getFont_0(l_graphics);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PressStartMenuPaintable__uset_beginWidth(this, (jishr(jm_stringWidth_1__hS(jm_getFont_0(l_graphics), PressStartMenuPaintable__uget_startString(this)), 1)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PressStartMenuPaintable__uset_line(this, (((4 * MyFontProcessor__s_defaultCharWidth_1__hO(l_font))) + (jishr(jm_getHeight_0(l_font), 1))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PressStartMenuPaintable__uset_myFontProcessor(this, MyFontProcessor__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn PressStartMenuPaintable__m_paint_1__pO 2
+[ PressStartMenuPaintable__m_paint_1__pO this p_graphics l_graphics;
+    l_graphics = p_graphics;
+    if (jm_isTimeTNT_0(PressStartMenuPaintable__uget_timeDelayHelper(this))) {
+        if (jm_isFlash_0(this)) {
+            jm_setFlash_1__hZ(this, 0);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        else {
+            jm_setFlash_1__hZ(this, 1);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+    }
+    if (jm_isFlash_0(this)) {
+        jm_process_1__hO(PressStartMenuPaintable__uget_myFontProcessor(this), l_graphics);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_drawString_4__hSIII(l_graphics, PressStartMenuPaintable__uget_startString(this), (jm_getLastHalfWidth_0(PressStartMenuPaintable__uget_displayInfo(this)) - PressStartMenuPaintable__uget_beginWidth(this)), (jm_getLastHeight_0(PressStartMenuPaintable__uget_displayInfo(this)) - PressStartMenuPaintable__uget_line(this)), PressStartMenuPaintable__uget_anchor(this));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn PressStartMenuPaintable__m_setFlash_1__pZ 2
+[ PressStartMenuPaintable__m_setFlash_1__pZ this p_flash l_flash;
+    l_flash = p_flash;
+    PressStartMenuPaintable__uset_flash(this, l_flash);
+    return 0;
+    return 0;
+];
+! jfn PressStartMenuPaintable__m_isFlash_0 1
+[ PressStartMenuPaintable__m_isFlash_0 this;
+    return PressStartMenuPaintable__uget_flash(this);
+    return 0;
+    return 0;
+];
+! jstr jls_e79612b80612e6d8 80 114 101 115 115 32 83 99 114 101 101 110 32 84 111 32 83 116 97 114 116
+! jstr jls_ea96b6781c8b8e86 80 114 101 115 115 32 83 116 97 114 116 32 70 114 111 109 32 84 104 101 32 77 101 110 117 32 84 111 32 66 101 103 105 110
+! jstr jls_eaf396d0434d0e51 80 114 101 115 115 32 111 114 32 67 108 105 99 107 32 70 50 32 84 111 32 66 101 103 105 110
+! jcall Anchor__sget_TOP_LEFT 0
+! jcall AppletUtil__s_isAppletLoader_1__hO 1
+! jcall DisplayInfoSingleton__s_getInstance_0 0
+! jcall MyFontProcessor__s_defaultCharWidth_1__hO 1
+! jcall MyFontProcessor__s_getInstance_0 0
+! jcall Paintable__clinit 0
+! jcall Paintable__init_0 1
+! jcall PressStartMenuPaintable__clinit 0
+! jcall PressStartMenuPaintable__initFields 1
+! jcall PressStartMenuPaintable__init_0 1
+! jcall PressStartMenuPaintable__uget_KEY_START 1
+! jcall PressStartMenuPaintable__uget_MENU_START 1
+! jcall PressStartMenuPaintable__uget_PRESS_START 1
+! jcall PressStartMenuPaintable__uget_anchor 1
+! jcall PressStartMenuPaintable__uget_beginWidth 1
+! jcall PressStartMenuPaintable__uget_displayInfo 1
+! jcall PressStartMenuPaintable__uget_flash 1
+! jcall PressStartMenuPaintable__uget_line 1
+! jcall PressStartMenuPaintable__uget_myFontProcessor 1
+! jcall PressStartMenuPaintable__uget_startString 1
+! jcall PressStartMenuPaintable__uget_timeDelayHelper 1
+! jcall PressStartMenuPaintable__uset_KEY_START 2
+! jcall PressStartMenuPaintable__uset_MENU_START 2
+! jcall PressStartMenuPaintable__uset_PRESS_START 2
+! jcall PressStartMenuPaintable__uset_anchor 2
+! jcall PressStartMenuPaintable__uset_beginWidth 2
+! jcall PressStartMenuPaintable__uset_displayInfo 2
+! jcall PressStartMenuPaintable__uset_flash 2
+! jcall PressStartMenuPaintable__uset_line 2
+! jcall PressStartMenuPaintable__uset_myFontProcessor 2
+! jcall PressStartMenuPaintable__uset_startString 2
+! jcall PressStartMenuPaintable__uset_timeDelayHelper 2
+! jcall StringUtil__s_getInstance_0 0
+! jcall TimeDelayHelper__new_1 1
+! jcall TouchScreenFactory__s_getInstance_0 0
+! jcall UpdateMyFontProcessor__new_1 1
+! jcall jgetf_EMPTY_STRING 1
+! jcall jishr 2
+! jcall jm_drawString_4__hSIII 5
+! jcall jm_getFont_0 1
+! jcall jm_getHeight_0 1
+! jcall jm_getLastHalfWidth_0 1
+! jcall jm_getLastHeight_0 1
+! jcall jm_isFlash_0 1
+! jcall jm_isTimeTNT_0 1
+! jcall jm_isTouch_0 1
+! jcall jm_process_1__hO 2
+! jcall jm_setFlash_1__hZ 2
+! jcall jm_stringWidth_1__hS 2
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

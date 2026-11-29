@@ -1,0 +1,119 @@
+! jpackage org.allbinary.game.input.analog
+! jclass AnalogLocationInputFactory extends Object
+! jfield AnalogLocationInputFactory list
+Global AnalogLocationInputFactory__sinit = 0;
+Global AnalogLocationInputFactory__sv_instance = 0;
+! jfn AnalogLocationInputFactory__sget_instance 0
+[ AnalogLocationInputFactory__sget_instance;
+    AnalogLocationInputFactory__clinit();
+    return AnalogLocationInputFactory__sv_instance;
+    return 0;
+];
+! jfn AnalogLocationInputFactory__sset_instance 1
+[ AnalogLocationInputFactory__sset_instance v;
+    AnalogLocationInputFactory__clinit();
+    AnalogLocationInputFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn AnalogLocationInputFactory__clinit 0
+[ AnalogLocationInputFactory__clinit;
+    if ((AnalogLocationInputFactory__sinit ~= 0)) {
+        return 0;
+    }
+    AnalogLocationInputFactory__sinit = 1;
+    Object__clinit();
+    AnalogLocationInputFactory__sv_instance = AnalogLocationInputFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn AnalogLocationInputFactory__initFields 1
+[ AnalogLocationInputFactory__initFields this;
+    AnalogLocationInputFactory__uset_list(this, BasicArrayListD__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AnalogLocationInputFactory__s_getInstance_0 0
+[ AnalogLocationInputFactory__s_getInstance_0;
+    AnalogLocationInputFactory__clinit();
+    return AnalogLocationInputFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn AnalogLocationInputFactory__init_0 1
+[ AnalogLocationInputFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AnalogLocationInputFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn AnalogLocationInputFactory__new_0 0
+[ AnalogLocationInputFactory__new_0 this;
+    AnalogLocationInputFactory__clinit();
+    this = jnew(jcid_AnalogLocationInputFactory, jsize_AnalogLocationInputFactory);
+    AnalogLocationInputFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AnalogLocationInputFactory__m_addPlayer_1__pI 2
+[ AnalogLocationInputFactory__m_addPlayer_1__pI this p_playerInputId l_playerInputId l_analogLocationInput;
+    l_playerInputId = p_playerInputId;
+    l_analogLocationInput = AnalogLocationInput__sget_NULL_ANALOG_LOCATION_INPUT();
+    if ((l_playerInputId < jm_size_0(AnalogLocationInputFactory__uget_list(this)))) {
+        l_analogLocationInput = jm_get_1__hI(AnalogLocationInputFactory__uget_list(this), l_playerInputId);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((l_analogLocationInput == AnalogLocationInput__sget_NULL_ANALOG_LOCATION_INPUT())) {
+        l_analogLocationInput = AnalogLocationInput__new_1(l_playerInputId);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_add_1__hO(AnalogLocationInputFactory__uget_list(this), l_analogLocationInput);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn AnalogLocationInputFactory__m_getInstanceForPlayer_1__pI 2
+[ AnalogLocationInputFactory__m_getInstanceForPlayer_1__pI this p_playerInputId l_playerInputId;
+    l_playerInputId = p_playerInputId;
+    return jm_get_1__hI(AnalogLocationInputFactory__uget_list(this), l_playerInputId);
+    return 0;
+    return 0;
+];
+! jfn AnalogLocationInputFactory__m_getList_0 1
+[ AnalogLocationInputFactory__m_getList_0 this;
+    return AnalogLocationInputFactory__uget_list(this);
+    return 0;
+    return 0;
+];
+! jcall AnalogLocationInputFactory__clinit 0
+! jcall AnalogLocationInputFactory__initFields 1
+! jcall AnalogLocationInputFactory__init_0 1
+! jcall AnalogLocationInputFactory__new_0 0
+! jcall AnalogLocationInputFactory__sget_instance 0
+! jcall AnalogLocationInputFactory__uget_list 1
+! jcall AnalogLocationInputFactory__uset_list 2
+! jcall AnalogLocationInput__new_1 1
+! jcall AnalogLocationInput__sget_NULL_ANALOG_LOCATION_INPUT 0
+! jcall BasicArrayListD__new_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jm_add_1__hO 2
+! jcall jm_get_1__hI 2
+! jcall jm_size_0 1
+! jcall jnew 2
+

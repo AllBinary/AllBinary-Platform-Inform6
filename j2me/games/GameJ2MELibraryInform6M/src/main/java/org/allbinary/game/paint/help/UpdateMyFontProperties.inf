@@ -1,0 +1,82 @@
+! jpackage org.allbinary.game.paint.help
+! jclass UpdateMyFontProperties extends Object
+! jfield UpdateMyFontProperties actionStringArray keymappingBeginWidthArray actionStringDeltaXArray inputDeltaXArray sepArray sepWidthArray charHeight
+Global UpdateMyFontProperties__sinit = 0;
+! jfn UpdateMyFontProperties__clinit 0
+[ UpdateMyFontProperties__clinit;
+    if ((UpdateMyFontProperties__sinit ~= 0)) {
+        return 0;
+    }
+    UpdateMyFontProperties__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn UpdateMyFontProperties__initFields 1
+[ UpdateMyFontProperties__initFields this;
+    UpdateMyFontProperties__uset_actionStringArray(this, jm_getArrayInstance_0(StringUtil__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UpdateMyFontProperties__uset_keymappingBeginWidthArray(this, jgetf_NULL_INT_ARRAY(NullUtil__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UpdateMyFontProperties__uset_actionStringDeltaXArray(this, jgetf_NULL_INT_ARRAY(NullUtil__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UpdateMyFontProperties__uset_inputDeltaXArray(this, jgetf_NULL_INT_ARRAY_ARRAY(NullUtil__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UpdateMyFontProperties__uset_sepArray(this, jgetf_ONE_EMPTY_STRING_ARRAY_OF_ARRAYS(StringUtil__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UpdateMyFontProperties__uset_sepWidthArray(this, jgetf_NULL_INT_ARRAY_ARRAY(NullUtil__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn UpdateMyFontProperties__init_0 1
+[ UpdateMyFontProperties__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return UpdateMyFontProperties__initFields(this);
+    return 0;
+];
+! jfn UpdateMyFontProperties__new_0 0
+[ UpdateMyFontProperties__new_0 this;
+    UpdateMyFontProperties__clinit();
+    this = jnew(jcid_UpdateMyFontProperties, jsize_UpdateMyFontProperties);
+    UpdateMyFontProperties__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall NullUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StringUtil__s_getInstance_0 0
+! jcall UpdateMyFontProperties__clinit 0
+! jcall UpdateMyFontProperties__initFields 1
+! jcall UpdateMyFontProperties__init_0 1
+! jcall UpdateMyFontProperties__uset_actionStringArray 2
+! jcall UpdateMyFontProperties__uset_actionStringDeltaXArray 2
+! jcall UpdateMyFontProperties__uset_inputDeltaXArray 2
+! jcall UpdateMyFontProperties__uset_keymappingBeginWidthArray 2
+! jcall UpdateMyFontProperties__uset_sepArray 2
+! jcall UpdateMyFontProperties__uset_sepWidthArray 2
+! jcall jgetf_NULL_INT_ARRAY 1
+! jcall jgetf_NULL_INT_ARRAY_ARRAY 1
+! jcall jgetf_ONE_EMPTY_STRING_ARRAY_OF_ARRAYS 1
+! jcall jm_getArrayInstance_0 1
+! jcall jnew 2
+

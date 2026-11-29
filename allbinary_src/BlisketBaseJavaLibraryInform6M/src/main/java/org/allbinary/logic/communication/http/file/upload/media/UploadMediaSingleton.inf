@@ -1,0 +1,324 @@
+! jpackage org.allbinary.logic.communication.http.file.upload.media
+! jclass UploadMediaSingleton extends Object
+! jfield UploadMediaSingleton logUtil commonStrings readerFileTypesHashMap writerFileTypesHashMap
+Global UploadMediaSingleton__sinit = 0;
+Global UploadMediaSingleton__sv_uploadMedia = 0;
+! jfn UploadMediaSingleton__sget_uploadMedia 0
+[ UploadMediaSingleton__sget_uploadMedia;
+    UploadMediaSingleton__clinit();
+    return UploadMediaSingleton__sv_uploadMedia;
+    return 0;
+];
+! jfn UploadMediaSingleton__sset_uploadMedia 1
+[ UploadMediaSingleton__sset_uploadMedia v;
+    UploadMediaSingleton__clinit();
+    UploadMediaSingleton__sv_uploadMedia = v;
+    return v;
+    return 0;
+];
+! jfn UploadMediaSingleton__clinit 0
+[ UploadMediaSingleton__clinit;
+    if ((UploadMediaSingleton__sinit ~= 0)) {
+        return 0;
+    }
+    UploadMediaSingleton__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn UploadMediaSingleton__initFields 1
+[ UploadMediaSingleton__initFields this;
+    UploadMediaSingleton__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UploadMediaSingleton__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn UploadMediaSingleton__init_0 1
+[ UploadMediaSingleton__init_0 this l_hashMap l_set l_mediaDataNameArray l_size l_index jfirst_N70017 l_mediaDataName l_mediaData l_mediaIOUtil l_RESIZABLE_MEDIA l_readerFileTypes jfirst_N70423 l_writerFileTypes jfirst_N70611 l_stringBuffer;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UploadMediaSingleton__initFields(this);
+    UploadMediaSingleton__uset_readerFileTypesHashMap(this, jm_createHashMap_0(StdUtil__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UploadMediaSingleton__uset_writerFileTypesHashMap(this, jm_createHashMap_0(StdUtil__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_hashMap = MediaData__s_toHashMap_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_set = jm_keySet_0(l_hashMap);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_mediaDataNameArray = jm_toArray_0(l_set);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_size = jr_alen(l_mediaDataNameArray);
+    l_index = 0;
+    jfirst_N70017 = 1;
+    while (1) {
+        if ((~~ jfirst_N70017)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N70017 = 0;
+        if ((~~ (l_index < l_size))) {
+            break;
+        }
+        l_mediaDataName = jr_aget(l_mediaDataNameArray, l_index);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_mediaData = jm_get_1__hS(l_hashMap, l_mediaDataName);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_put_2__hSS(UploadMediaSingleton__uget_readerFileTypesHashMap(this), jm_getName_0(l_mediaData), jm_getType_0(l_mediaData));
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_mediaIOUtil = MediaIOUtil__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_RESIZABLE_MEDIA = jgetf_RESIZABLE_MEDIA(MediaTypeData__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_readerFileTypes = jm_getReaderFormatNames_0(l_mediaIOUtil);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_index = 0;
+    jfirst_N70423 = 1;
+    while (1) {
+        if ((~~ jfirst_N70423)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N70423 = 0;
+        if ((~~ (l_index < jr_alen(l_readerFileTypes)))) {
+            break;
+        }
+        jm_put_2__hSS(UploadMediaSingleton__uget_readerFileTypesHashMap(this), jr_aget(l_readerFileTypes, l_index), l_RESIZABLE_MEDIA);
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_writerFileTypes = jm_getWriterFormatNames_0(l_mediaIOUtil);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_index = 0;
+    jfirst_N70611 = 1;
+    while (1) {
+        if ((~~ jfirst_N70611)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N70611 = 0;
+        if ((~~ (l_index < jr_alen(l_writerFileTypes)))) {
+            break;
+        }
+        jm_put_2__hSS(UploadMediaSingleton__uget_writerFileTypesHashMap(this), jr_aget(l_writerFileTypes, l_index), l_RESIZABLE_MEDIA);
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()))) {
+        l_stringBuffer = StringMaker__new_0();
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_08eb6bafdf7eecc7)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jm_toString_0(UploadMediaSingleton__uget_readerFileTypesHashMap(this)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_a040122eff9547ce)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_append_1__hS(l_stringBuffer, jm_toString_0(UploadMediaSingleton__uget_writerFileTypesHashMap(this)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_putF_3__hSOS(UploadMediaSingleton__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_CONSTRUCTOR(UploadMediaSingleton__uget_commonStrings(this)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn UploadMediaSingleton__new_0 0
+[ UploadMediaSingleton__new_0 this;
+    UploadMediaSingleton__clinit();
+    this = jnew(jcid_UploadMediaSingleton, jsize_UploadMediaSingleton);
+    UploadMediaSingleton__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn UploadMediaSingleton__s_getInstance_0 0
+[ UploadMediaSingleton__s_getInstance_0;
+    UploadMediaSingleton__clinit();
+    if ((UploadMediaSingleton__sget_uploadMedia() == 0)) {
+        UploadMediaSingleton__sset_uploadMedia(UploadMediaSingleton__new_0());
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return UploadMediaSingleton__sget_uploadMedia();
+    return 0;
+    return 0;
+];
+! jfn UploadMediaSingleton__m_isReaderSupported_1__pS 2
+[ UploadMediaSingleton__m_isReaderSupported_1__pS this p_mediaFileType l_mediaFileType;
+    l_mediaFileType = p_mediaFileType;
+    return jm_containsKey_1__hS(UploadMediaSingleton__uget_readerFileTypesHashMap(this), l_mediaFileType);
+    return 0;
+    return 0;
+];
+! jfn UploadMediaSingleton__m_isWriterSupported_1__pS 2
+[ UploadMediaSingleton__m_isWriterSupported_1__pS this p_mediaFileType l_mediaFileType;
+    l_mediaFileType = p_mediaFileType;
+    return jm_containsKey_1__hS(UploadMediaSingleton__uget_readerFileTypesHashMap(this), l_mediaFileType);
+    return 0;
+    return 0;
+];
+! jfn UploadMediaSingleton__m_isSupported_1__pS 2
+[ UploadMediaSingleton__m_isSupported_1__pS this p_mediaFileType l_mediaFileType;
+    l_mediaFileType = p_mediaFileType;
+    return (jm_isReaderSupported_1__hS(this, l_mediaFileType) && jm_isWriterSupported_1__hS(this, l_mediaFileType));
+    return 0;
+    return 0;
+];
+! jfn UploadMediaSingleton__m_isMedia_2__pSS 3
+[ UploadMediaSingleton__m_isMedia_2__pSS this p_mediaFileType p_aMediaType l_mediaFileType l_aMediaType;
+    l_mediaFileType = p_mediaFileType;
+    l_aMediaType = p_aMediaType;
+    return (jm_isReaderMedia_2__hSS(this, l_mediaFileType, l_aMediaType) && jm_isWriterMedia_2__hSS(this, l_mediaFileType, l_aMediaType));
+    return 0;
+    return 0;
+];
+! jfn UploadMediaSingleton__m_isReaderMedia_2__pSS 3
+[ UploadMediaSingleton__m_isReaderMedia_2__pSS this p_mediaFileType p_aMediaType l_mediaFileType l_aMediaType;
+    l_mediaFileType = p_mediaFileType;
+    l_aMediaType = p_aMediaType;
+    return jm_isMedia_3__hSSO(this, l_mediaFileType, l_aMediaType, UploadMediaSingleton__uget_readerFileTypesHashMap(this));
+    return 0;
+    return 0;
+];
+! jfn UploadMediaSingleton__m_isWriterMedia_2__pSS 3
+[ UploadMediaSingleton__m_isWriterMedia_2__pSS this p_mediaFileType p_aMediaType l_mediaFileType l_aMediaType;
+    l_mediaFileType = p_mediaFileType;
+    l_aMediaType = p_aMediaType;
+    return jm_isMedia_3__hSSO(this, l_mediaFileType, l_aMediaType, UploadMediaSingleton__uget_writerFileTypesHashMap(this));
+    return 0;
+    return 0;
+];
+! jfn UploadMediaSingleton__m_isMedia_3__pSSO 4
+[ UploadMediaSingleton__m_isMedia_3__pSSO this p_mediaFileType p_aMediaType p_hashMap l_mediaFileType l_aMediaType l_hashMap l_mediaType;
+    l_mediaFileType = p_mediaFileType;
+    l_aMediaType = p_aMediaType;
+    l_hashMap = p_hashMap;
+    if (jm_containsKey_1__hS(l_hashMap, l_mediaFileType)) {
+        l_mediaType = jm_get_1__hS(l_hashMap, l_mediaFileType);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        if ((jm_compareTo_1__hS(l_mediaType, l_aMediaType) == 0)) {
+            return 1;
+        }
+        else {
+            return 0;
+        }
+    }
+    else {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_08eb6bafdf7eecc7 83 117 112 112 111 114 116 101 100 32 77 101 100 105 97 32 82 101 97 100 101 114 115 58 32
+! jstr jls_a040122eff9547ce 32 87 114 105 116 101 114 115 58 32
+! jcall CommonStrings__s_getInstance_0 0
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall MediaData__s_toHashMap_0 0
+! jcall MediaIOUtil__s_getInstance_0 0
+! jcall MediaTypeData__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StdUtil__s_getInstance_0 0
+! jcall StringMaker__new_0 0
+! jcall UploadMediaSingleton__clinit 0
+! jcall UploadMediaSingleton__initFields 1
+! jcall UploadMediaSingleton__init_0 1
+! jcall UploadMediaSingleton__new_0 0
+! jcall UploadMediaSingleton__sget_uploadMedia 0
+! jcall UploadMediaSingleton__sset_uploadMedia 1
+! jcall UploadMediaSingleton__uget_commonStrings 1
+! jcall UploadMediaSingleton__uget_logUtil 1
+! jcall UploadMediaSingleton__uget_readerFileTypesHashMap 1
+! jcall UploadMediaSingleton__uget_writerFileTypesHashMap 1
+! jcall UploadMediaSingleton__uset_commonStrings 2
+! jcall UploadMediaSingleton__uset_logUtil 2
+! jcall UploadMediaSingleton__uset_readerFileTypesHashMap 2
+! jcall UploadMediaSingleton__uset_writerFileTypesHashMap 2
+! jcall jgetf_CONSTRUCTOR 1
+! jcall jgetf_HTTPREQUEST 1
+! jcall jgetf_RESIZABLE_MEDIA 1
+! jcall jm_append_1__hS 2
+! jcall jm_compareTo_1__hS 2
+! jcall jm_containsKey_1__hS 2
+! jcall jm_contains_1__hU 2
+! jcall jm_createHashMap_0 1
+! jcall jm_getName_0 1
+! jcall jm_getReaderFormatNames_0 1
+! jcall jm_getType_0 1
+! jcall jm_getWriterFormatNames_0 1
+! jcall jm_get_1__hS 2
+! jcall jm_isMedia_3__hSSO 4
+! jcall jm_isReaderMedia_2__hSS 3
+! jcall jm_isReaderSupported_1__hS 2
+! jcall jm_isWriterMedia_2__hSS 3
+! jcall jm_isWriterSupported_1__hS 2
+! jcall jm_keySet_0 1
+! jcall jm_putF_3__hSOS 4
+! jcall jm_put_2__hSS 3
+! jcall jm_toArray_0 1
+! jcall jm_toString_0 1
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_alen 1
+! jcall jr_lit 1
+! jcall jr_str 1
+

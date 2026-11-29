@@ -1,0 +1,62 @@
+! jpackage org.allbinary.game.displayable.canvas
+! jclass GameEventHandlerUtil extends Object
+Global GameEventHandlerUtil__sinit = 0;
+! jfn GameEventHandlerUtil__clinit 0
+[ GameEventHandlerUtil__clinit;
+    if ((GameEventHandlerUtil__sinit ~= 0)) {
+        return 0;
+    }
+    GameEventHandlerUtil__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn GameEventHandlerUtil__initFields 1
+[ GameEventHandlerUtil__initFields this;
+    return 0;
+    return 0;
+];
+! jfn GameEventHandlerUtil__init_0 1
+[ GameEventHandlerUtil__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return GameEventHandlerUtil__initFields(this);
+    return 0;
+];
+! jfn GameEventHandlerUtil__new_0 0
+[ GameEventHandlerUtil__new_0 this;
+    GameEventHandlerUtil__clinit();
+    this = jnew(jcid_GameEventHandlerUtil, jsize_GameEventHandlerUtil);
+    GameEventHandlerUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn GameEventHandlerUtil__s_removeAllListeners_0 0
+[ GameEventHandlerUtil__s_removeAllListeners_0;
+    GameEventHandlerUtil__clinit();
+    jm_removeAllListeners_0(UpGameKeyEventHandler__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_removeAllListeners_0(DownGameKeyEventHandler__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall DownGameKeyEventHandler__s_getInstance_0 0
+! jcall GameEventHandlerUtil__clinit 0
+! jcall GameEventHandlerUtil__initFields 1
+! jcall GameEventHandlerUtil__init_0 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall UpGameKeyEventHandler__s_getInstance_0 0
+! jcall jm_removeAllListeners_0 1
+! jcall jnew 2
+

@@ -1,0 +1,173 @@
+! jpackage org.allbinary.input.motion.gesture
+! jclass TouchMotionGestureFactory extends Object
+! jfield TouchMotionGestureFactory LEFT RIGHT UP DOWN PRESSED RELEASED DIAGONAL_DOWN_RIGHT DIAGONAL_DOWN_LEFT DIAGONAL_UP_RIGHT DIAGONAL_UP_LEFT SCROLL_UP SCROLL_DOWN NO_MOTION LAST_MOTION
+Global TouchMotionGestureFactory__sinit = 0;
+Global TouchMotionGestureFactory__sv_instance = 0;
+! jfn TouchMotionGestureFactory__sget_instance 0
+[ TouchMotionGestureFactory__sget_instance;
+    TouchMotionGestureFactory__clinit();
+    return TouchMotionGestureFactory__sv_instance;
+    return 0;
+];
+! jfn TouchMotionGestureFactory__sset_instance 1
+[ TouchMotionGestureFactory__sset_instance v;
+    TouchMotionGestureFactory__clinit();
+    TouchMotionGestureFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn TouchMotionGestureFactory__clinit 0
+[ TouchMotionGestureFactory__clinit;
+    if ((TouchMotionGestureFactory__sinit ~= 0)) {
+        return 0;
+    }
+    TouchMotionGestureFactory__sinit = 1;
+    Object__clinit();
+    TouchMotionGestureFactory__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    return 0;
+    return 0;
+];
+! jfn TouchMotionGestureFactory__initFields 1
+[ TouchMotionGestureFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn TouchMotionGestureFactory__s_getInstance_0 0
+[ TouchMotionGestureFactory__s_getInstance_0;
+    TouchMotionGestureFactory__clinit();
+    if ((TouchMotionGestureFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))) {
+        TouchMotionGestureFactory__sset_instance(TouchMotionGestureFactory__new_0());
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return TouchMotionGestureFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn TouchMotionGestureFactory__init_0 1
+[ TouchMotionGestureFactory__init_0 this l_MAX;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TouchMotionGestureFactory__initFields(this);
+    l_MAX = jgetf_MAX(InputFactory__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TouchMotionGestureFactory__uset_LEFT(this, MotionGestureInput__new_2((l_MAX - 3), jr_str(jr_lit(jls_6803a8563f576299))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TouchMotionGestureFactory__uset_RIGHT(this, MotionGestureInput__new_2((l_MAX - 4), jr_str(jr_lit(jls_bf882931b806f61e))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TouchMotionGestureFactory__uset_UP(this, MotionGestureInput__new_2((l_MAX - 5), jr_str(jr_lit(jls_488b833b7f337828))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TouchMotionGestureFactory__uset_DOWN(this, MotionGestureInput__new_2((l_MAX - 6), jr_str(jr_lit(jls_9128f9de881e6f18))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TouchMotionGestureFactory__uset_PRESSED(this, MotionGestureInput__new_2((l_MAX - 7), jr_str(jr_lit(jls_5e4cf24ce0905831))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TouchMotionGestureFactory__uset_RELEASED(this, MotionGestureInput__new_2((l_MAX - 8), jr_str(jr_lit(jls_ea1e34304a5d8ffa))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TouchMotionGestureFactory__uset_DIAGONAL_DOWN_RIGHT(this, MotionGestureInput__new_2((l_MAX - 9), jr_str(jr_lit(jls_019a41673df027c8))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TouchMotionGestureFactory__uset_DIAGONAL_DOWN_LEFT(this, MotionGestureInput__new_2((l_MAX - 10), jr_str(jr_lit(jls_e5d76013c06dc9bd))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TouchMotionGestureFactory__uset_DIAGONAL_UP_RIGHT(this, MotionGestureInput__new_2((l_MAX - 11), jr_str(jr_lit(jls_e10baffcc991ae3f))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TouchMotionGestureFactory__uset_DIAGONAL_UP_LEFT(this, MotionGestureInput__new_2((l_MAX - 12), jr_str(jr_lit(jls_50e39814ddf4d430))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TouchMotionGestureFactory__uset_SCROLL_UP(this, MotionGestureInput__new_2((l_MAX - 13), jr_str(jr_lit(jls_739fe21361b62c49))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TouchMotionGestureFactory__uset_SCROLL_DOWN(this, MotionGestureInput__new_2((l_MAX - 14), jr_str(jr_lit(jls_8b519611c1c14e94))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TouchMotionGestureFactory__uset_NO_MOTION(this, MotionGestureInput__new_2((l_MAX - 2), jr_str(jr_lit(jls_3e1ce203e0d5aefc))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TouchMotionGestureFactory__uset_LAST_MOTION(this, MotionGestureInput__new_2((l_MAX - 19), jr_str(jr_lit(jls_b54c0e4483883d04))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TouchMotionGestureFactory__new_0 0
+[ TouchMotionGestureFactory__new_0 this;
+    TouchMotionGestureFactory__clinit();
+    this = jnew(jcid_TouchMotionGestureFactory, jsize_TouchMotionGestureFactory);
+    TouchMotionGestureFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jstr jls_019a41673df027c8 68 105 97 103 111 110 97 108 32 68 110 32 82
+! jstr jls_3e1ce203e0d5aefc 78 111 32 77 111 116 105 111 110
+! jstr jls_488b833b7f337828 85 112 32 84 111 117 99 104
+! jstr jls_50e39814ddf4d430 68 105 97 103 111 110 97 108 32 85 112 32 76
+! jstr jls_5e4cf24ce0905831 83 99 114 101 101 110 32 80 114 101 115 115
+! jstr jls_6803a8563f576299 76 101 102 116 32 84 111 117 99 104
+! jstr jls_739fe21361b62c49 83 99 114 111 108 108 32 85 112
+! jstr jls_8b519611c1c14e94 83 99 114 111 108 108 32 68 111 119 110
+! jstr jls_9128f9de881e6f18 68 111 119 110 32 84 111 117 99 104
+! jstr jls_b54c0e4483883d04 76 97 115 116 32 77 111 116 105 111 110
+! jstr jls_bf882931b806f61e 82 105 103 104 116 32 84 111 117 99 104
+! jstr jls_e10baffcc991ae3f 68 105 97 103 111 110 97 108 32 85 112 32 82
+! jstr jls_e5d76013c06dc9bd 68 105 97 103 111 110 97 108 32 68 110 32 76
+! jstr jls_ea1e34304a5d8ffa 82 101 108 101 97 115 101 100
+! jcall InputFactory__s_getInstance_0 0
+! jcall MotionGestureInput__new_2 2
+! jcall NullUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall TouchMotionGestureFactory__clinit 0
+! jcall TouchMotionGestureFactory__initFields 1
+! jcall TouchMotionGestureFactory__init_0 1
+! jcall TouchMotionGestureFactory__new_0 0
+! jcall TouchMotionGestureFactory__sget_instance 0
+! jcall TouchMotionGestureFactory__sset_instance 1
+! jcall TouchMotionGestureFactory__uset_DIAGONAL_DOWN_LEFT 2
+! jcall TouchMotionGestureFactory__uset_DIAGONAL_DOWN_RIGHT 2
+! jcall TouchMotionGestureFactory__uset_DIAGONAL_UP_LEFT 2
+! jcall TouchMotionGestureFactory__uset_DIAGONAL_UP_RIGHT 2
+! jcall TouchMotionGestureFactory__uset_DOWN 2
+! jcall TouchMotionGestureFactory__uset_LAST_MOTION 2
+! jcall TouchMotionGestureFactory__uset_LEFT 2
+! jcall TouchMotionGestureFactory__uset_NO_MOTION 2
+! jcall TouchMotionGestureFactory__uset_PRESSED 2
+! jcall TouchMotionGestureFactory__uset_RELEASED 2
+! jcall TouchMotionGestureFactory__uset_RIGHT 2
+! jcall TouchMotionGestureFactory__uset_SCROLL_DOWN 2
+! jcall TouchMotionGestureFactory__uset_SCROLL_UP 2
+! jcall TouchMotionGestureFactory__uset_UP 2
+! jcall jgetf_MAX 1
+! jcall jgetf_NULL_OBJECT 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

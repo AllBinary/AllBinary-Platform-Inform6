@@ -1,0 +1,118 @@
+! jpackage org.allbinary.graphics.j2me.workarea.canvas.event
+! jclass MyCanvasEventSource extends Object
+! jfield MyCanvasEventSource command treeNode angle
+Global MyCanvasEventSource__sinit = 0;
+! jfn MyCanvasEventSource__clinit 0
+[ MyCanvasEventSource__clinit;
+    if ((MyCanvasEventSource__sinit ~= 0)) {
+        return 0;
+    }
+    MyCanvasEventSource__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn MyCanvasEventSource__initFields 1
+[ MyCanvasEventSource__initFields this;
+    MyCanvasEventSource__uset_angle(this, $00000000);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn MyCanvasEventSource__init_2 3
+[ MyCanvasEventSource__init_2 this p_command p_treeNode l_command l_treeNode;
+    l_command = p_command;
+    l_treeNode = p_treeNode;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MyCanvasEventSource__initFields(this);
+    MyCanvasEventSource__uset_command(this, l_command);
+    MyCanvasEventSource__uset_treeNode(this, l_treeNode);
+    return 0;
+    return 0;
+];
+! jfn MyCanvasEventSource__new_2 2
+[ MyCanvasEventSource__new_2 p_command p_treeNode this;
+    MyCanvasEventSource__clinit();
+    this = jnew(jcid_MyCanvasEventSource, jsize_MyCanvasEventSource);
+    MyCanvasEventSource__init_2(this, p_command, p_treeNode);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn MyCanvasEventSource__init_3 4
+[ MyCanvasEventSource__init_3 this p_command p_angle p_treeNode l_command l_angle l_treeNode;
+    l_command = p_command;
+    l_angle = p_angle;
+    l_treeNode = p_treeNode;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MyCanvasEventSource__initFields(this);
+    MyCanvasEventSource__uset_command(this, l_command);
+    MyCanvasEventSource__uset_treeNode(this, l_treeNode);
+    jm_setAngle_1__hD(this, l_angle);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn MyCanvasEventSource__new_3 3
+[ MyCanvasEventSource__new_3 p_command p_angle p_treeNode this;
+    MyCanvasEventSource__clinit();
+    this = jnew(jcid_MyCanvasEventSource, jsize_MyCanvasEventSource);
+    MyCanvasEventSource__init_3(this, p_command, p_angle, p_treeNode);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn MyCanvasEventSource__m_getCommand_0 1
+[ MyCanvasEventSource__m_getCommand_0 this;
+    return MyCanvasEventSource__uget_command(this);
+    return 0;
+    return 0;
+];
+! jfn MyCanvasEventSource__m_getTreeNode_0 1
+[ MyCanvasEventSource__m_getTreeNode_0 this;
+    return MyCanvasEventSource__uget_treeNode(this);
+    return 0;
+    return 0;
+];
+! jfn MyCanvasEventSource__m_getAngle_0 1
+[ MyCanvasEventSource__m_getAngle_0 this;
+    return MyCanvasEventSource__uget_angle(this);
+    return 0;
+    return 0;
+];
+! jfn MyCanvasEventSource__m_setAngle_1__pD 2
+[ MyCanvasEventSource__m_setAngle_1__pD this p_angle l_angle;
+    l_angle = p_angle;
+    MyCanvasEventSource__uset_angle(this, l_angle);
+    return 0;
+    return 0;
+];
+! jcall MyCanvasEventSource__clinit 0
+! jcall MyCanvasEventSource__initFields 1
+! jcall MyCanvasEventSource__init_2 3
+! jcall MyCanvasEventSource__init_3 4
+! jcall MyCanvasEventSource__uget_angle 1
+! jcall MyCanvasEventSource__uget_command 1
+! jcall MyCanvasEventSource__uget_treeNode 1
+! jcall MyCanvasEventSource__uset_angle 2
+! jcall MyCanvasEventSource__uset_command 2
+! jcall MyCanvasEventSource__uset_treeNode 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jm_setAngle_1__hD 2
+! jcall jnew 2
+

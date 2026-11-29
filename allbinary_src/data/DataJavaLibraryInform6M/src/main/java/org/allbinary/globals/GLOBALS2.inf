@@ -1,0 +1,1087 @@
+! jpackage org.allbinary.globals
+! jclass GLOBALS2 extends Object
+Global GLOBALS2__sinit = 0;
+Global GLOBALS2__sv_GETCURRENTLOCATION = 0;
+! jfn GLOBALS2__sget_GETCURRENTLOCATION 0
+[ GLOBALS2__sget_GETCURRENTLOCATION;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_GETCURRENTLOCATION;
+    return 0;
+];
+! jfn GLOBALS2__sset_GETCURRENTLOCATION 1
+[ GLOBALS2__sset_GETCURRENTLOCATION v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_GETCURRENTLOCATION = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_GETCURRENTHOMELOCATION = 0;
+! jfn GLOBALS2__sget_GETCURRENTHOMELOCATION 0
+[ GLOBALS2__sget_GETCURRENTHOMELOCATION;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_GETCURRENTHOMELOCATION;
+    return 0;
+];
+! jfn GLOBALS2__sset_GETCURRENTHOMELOCATION 1
+[ GLOBALS2__sset_GETCURRENTHOMELOCATION v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_GETCURRENTHOMELOCATION = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_GENERATEALLSTORES = 0;
+! jfn GLOBALS2__sget_GENERATEALLSTORES 0
+[ GLOBALS2__sget_GENERATEALLSTORES;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_GENERATEALLSTORES;
+    return 0;
+];
+! jfn GLOBALS2__sset_GENERATEALLSTORES 1
+[ GLOBALS2__sset_GENERATEALLSTORES v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_GENERATEALLSTORES = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_LICENSEAGREEMENT = 0;
+! jfn GLOBALS2__sget_LICENSEAGREEMENT 0
+[ GLOBALS2__sget_LICENSEAGREEMENT;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_LICENSEAGREEMENT;
+    return 0;
+];
+! jfn GLOBALS2__sset_LICENSEAGREEMENT 1
+[ GLOBALS2__sset_LICENSEAGREEMENT v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_LICENSEAGREEMENT = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_CREATEDATABASES = 0;
+! jfn GLOBALS2__sget_CREATEDATABASES 0
+[ GLOBALS2__sget_CREATEDATABASES;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_CREATEDATABASES;
+    return 0;
+];
+! jfn GLOBALS2__sset_CREATEDATABASES 1
+[ GLOBALS2__sset_CREATEDATABASES v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_CREATEDATABASES = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_VIEWNAME = 0;
+! jfn GLOBALS2__sget_VIEWNAME 0
+[ GLOBALS2__sget_VIEWNAME;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_VIEWNAME;
+    return 0;
+];
+! jfn GLOBALS2__sset_VIEWNAME 1
+[ GLOBALS2__sset_VIEWNAME v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_VIEWNAME = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_SETSHIPPINGTYPE = 0;
+! jfn GLOBALS2__sget_SETSHIPPINGTYPE 0
+[ GLOBALS2__sget_SETSHIPPINGTYPE;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_SETSHIPPINGTYPE;
+    return 0;
+];
+! jfn GLOBALS2__sset_SETSHIPPINGTYPE 1
+[ GLOBALS2__sset_SETSHIPPINGTYPE v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_SETSHIPPINGTYPE = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_VIEWSUMMARY = 0;
+! jfn GLOBALS2__sget_VIEWSUMMARY 0
+[ GLOBALS2__sget_VIEWSUMMARY;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_VIEWSUMMARY;
+    return 0;
+];
+! jfn GLOBALS2__sset_VIEWSUMMARY 1
+[ GLOBALS2__sset_VIEWSUMMARY v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_VIEWSUMMARY = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_SET = 0;
+! jfn GLOBALS2__sget_SET 0
+[ GLOBALS2__sget_SET;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_SET;
+    return 0;
+];
+! jfn GLOBALS2__sset_SET 1
+[ GLOBALS2__sset_SET v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_SET = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_SELECT = 0;
+! jfn GLOBALS2__sget_SELECT 0
+[ GLOBALS2__sget_SELECT;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_SELECT;
+    return 0;
+];
+! jfn GLOBALS2__sset_SELECT 1
+[ GLOBALS2__sset_SELECT v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_SELECT = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_SELECTNEW = 0;
+! jfn GLOBALS2__sget_SELECTNEW 0
+[ GLOBALS2__sget_SELECTNEW;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_SELECTNEW;
+    return 0;
+];
+! jfn GLOBALS2__sset_SELECTNEW 1
+[ GLOBALS2__sset_SELECTNEW v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_SELECTNEW = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_SELECTEXISTING = 0;
+! jfn GLOBALS2__sget_SELECTEXISTING 0
+[ GLOBALS2__sget_SELECTEXISTING;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_SELECTEXISTING;
+    return 0;
+];
+! jfn GLOBALS2__sset_SELECTEXISTING 1
+[ GLOBALS2__sset_SELECTEXISTING v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_SELECTEXISTING = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_PROCESS = 0;
+! jfn GLOBALS2__sget_PROCESS 0
+[ GLOBALS2__sget_PROCESS;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_PROCESS;
+    return 0;
+];
+! jfn GLOBALS2__sset_PROCESS 1
+[ GLOBALS2__sset_PROCESS v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_PROCESS = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_LOGINSUCCESS = 0;
+! jfn GLOBALS2__sget_LOGINSUCCESS 0
+[ GLOBALS2__sget_LOGINSUCCESS;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_LOGINSUCCESS;
+    return 0;
+];
+! jfn GLOBALS2__sset_LOGINSUCCESS 1
+[ GLOBALS2__sset_LOGINSUCCESS v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_LOGINSUCCESS = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_LOGINFAILED = 0;
+! jfn GLOBALS2__sget_LOGINFAILED 0
+[ GLOBALS2__sget_LOGINFAILED;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_LOGINFAILED;
+    return 0;
+];
+! jfn GLOBALS2__sset_LOGINFAILED 1
+[ GLOBALS2__sset_LOGINFAILED v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_LOGINFAILED = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_NONE = 0;
+! jfn GLOBALS2__sget_NONE 0
+[ GLOBALS2__sget_NONE;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_NONE;
+    return 0;
+];
+! jfn GLOBALS2__sset_NONE 1
+[ GLOBALS2__sset_NONE v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_NONE = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_TOP = 0;
+! jfn GLOBALS2__sget_TOP 0
+[ GLOBALS2__sget_TOP;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_TOP;
+    return 0;
+];
+! jfn GLOBALS2__sset_TOP 1
+[ GLOBALS2__sset_TOP v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_TOP = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_LEFT = 0;
+! jfn GLOBALS2__sget_LEFT 0
+[ GLOBALS2__sget_LEFT;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_LEFT;
+    return 0;
+];
+! jfn GLOBALS2__sset_LEFT 1
+[ GLOBALS2__sset_LEFT v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_LEFT = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_RIGHT = 0;
+! jfn GLOBALS2__sget_RIGHT 0
+[ GLOBALS2__sget_RIGHT;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_RIGHT;
+    return 0;
+];
+! jfn GLOBALS2__sset_RIGHT 1
+[ GLOBALS2__sset_RIGHT v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_RIGHT = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_BACK = 0;
+! jfn GLOBALS2__sget_BACK 0
+[ GLOBALS2__sget_BACK;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_BACK;
+    return 0;
+];
+! jfn GLOBALS2__sset_BACK 1
+[ GLOBALS2__sset_BACK v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_BACK = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_BOTTOM = 0;
+! jfn GLOBALS2__sget_BOTTOM 0
+[ GLOBALS2__sget_BOTTOM;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_BOTTOM;
+    return 0;
+];
+! jfn GLOBALS2__sset_BOTTOM 1
+[ GLOBALS2__sset_BOTTOM v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_BOTTOM = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_FRONT = 0;
+! jfn GLOBALS2__sget_FRONT 0
+[ GLOBALS2__sget_FRONT;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_FRONT;
+    return 0;
+];
+! jfn GLOBALS2__sset_FRONT 1
+[ GLOBALS2__sset_FRONT v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_FRONT = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_AUTHORIZE = 0;
+! jfn GLOBALS2__sget_AUTHORIZE 0
+[ GLOBALS2__sget_AUTHORIZE;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_AUTHORIZE;
+    return 0;
+];
+! jfn GLOBALS2__sset_AUTHORIZE 1
+[ GLOBALS2__sset_AUTHORIZE v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_AUTHORIZE = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_AUTHORIZEANDEVALBODY = 0;
+! jfn GLOBALS2__sget_AUTHORIZEANDEVALBODY 0
+[ GLOBALS2__sget_AUTHORIZEANDEVALBODY;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_AUTHORIZEANDEVALBODY;
+    return 0;
+];
+! jfn GLOBALS2__sset_AUTHORIZEANDEVALBODY 1
+[ GLOBALS2__sset_AUTHORIZEANDEVALBODY v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_AUTHORIZEANDEVALBODY = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_AUTHORIZEANDEVALBODYONERROR = 0;
+! jfn GLOBALS2__sget_AUTHORIZEANDEVALBODYONERROR 0
+[ GLOBALS2__sget_AUTHORIZEANDEVALBODYONERROR;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_AUTHORIZEANDEVALBODYONERROR;
+    return 0;
+];
+! jfn GLOBALS2__sset_AUTHORIZEANDEVALBODYONERROR 1
+[ GLOBALS2__sset_AUTHORIZEANDEVALBODYONERROR v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_AUTHORIZEANDEVALBODYONERROR = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_AUTHORIZEORDEREVALBODYONERROR = 0;
+! jfn GLOBALS2__sget_AUTHORIZEORDEREVALBODYONERROR 0
+[ GLOBALS2__sget_AUTHORIZEORDEREVALBODYONERROR;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_AUTHORIZEORDEREVALBODYONERROR;
+    return 0;
+];
+! jfn GLOBALS2__sset_AUTHORIZEORDEREVALBODYONERROR 1
+[ GLOBALS2__sset_AUTHORIZEORDEREVALBODYONERROR v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_AUTHORIZEORDEREVALBODYONERROR = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_AUTHORIZEFORMEVALBODYONERROR = 0;
+! jfn GLOBALS2__sget_AUTHORIZEFORMEVALBODYONERROR 0
+[ GLOBALS2__sget_AUTHORIZEFORMEVALBODYONERROR;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_AUTHORIZEFORMEVALBODYONERROR;
+    return 0;
+];
+! jfn GLOBALS2__sset_AUTHORIZEFORMEVALBODYONERROR 1
+[ GLOBALS2__sset_AUTHORIZEFORMEVALBODYONERROR v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_AUTHORIZEFORMEVALBODYONERROR = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_AUTHORIZEORDERANDSKIPBODY = 0;
+! jfn GLOBALS2__sget_AUTHORIZEORDERANDSKIPBODY 0
+[ GLOBALS2__sget_AUTHORIZEORDERANDSKIPBODY;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_AUTHORIZEORDERANDSKIPBODY;
+    return 0;
+];
+! jfn GLOBALS2__sset_AUTHORIZEORDERANDSKIPBODY 1
+[ GLOBALS2__sset_AUTHORIZEORDERANDSKIPBODY v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_AUTHORIZEORDERANDSKIPBODY = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_AUTHORIZEORDERANDEVALBODY = 0;
+! jfn GLOBALS2__sget_AUTHORIZEORDERANDEVALBODY 0
+[ GLOBALS2__sget_AUTHORIZEORDERANDEVALBODY;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_AUTHORIZEORDERANDEVALBODY;
+    return 0;
+];
+! jfn GLOBALS2__sset_AUTHORIZEORDERANDEVALBODY 1
+[ GLOBALS2__sset_AUTHORIZEORDERANDEVALBODY v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_AUTHORIZEORDERANDEVALBODY = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_EDITPRICING = 0;
+! jfn GLOBALS2__sget_EDITPRICING 0
+[ GLOBALS2__sget_EDITPRICING;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_EDITPRICING;
+    return 0;
+];
+! jfn GLOBALS2__sset_EDITPRICING 1
+[ GLOBALS2__sset_EDITPRICING v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_EDITPRICING = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_UPDATEPRICING = 0;
+! jfn GLOBALS2__sget_UPDATEPRICING 0
+[ GLOBALS2__sget_UPDATEPRICING;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_UPDATEPRICING;
+    return 0;
+];
+! jfn GLOBALS2__sset_UPDATEPRICING 1
+[ GLOBALS2__sset_UPDATEPRICING v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_UPDATEPRICING = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_SETPAYMENTMETHOD = 0;
+! jfn GLOBALS2__sget_SETPAYMENTMETHOD 0
+[ GLOBALS2__sget_SETPAYMENTMETHOD;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_SETPAYMENTMETHOD;
+    return 0;
+];
+! jfn GLOBALS2__sset_SETPAYMENTMETHOD 1
+[ GLOBALS2__sset_SETPAYMENTMETHOD v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_SETPAYMENTMETHOD = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_BACKUP = 0;
+! jfn GLOBALS2__sget_BACKUP 0
+[ GLOBALS2__sget_BACKUP;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_BACKUP;
+    return 0;
+];
+! jfn GLOBALS2__sset_BACKUP 1
+[ GLOBALS2__sset_BACKUP v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_BACKUP = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_RESTORE = 0;
+! jfn GLOBALS2__sget_RESTORE 0
+[ GLOBALS2__sget_RESTORE;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_RESTORE;
+    return 0;
+];
+! jfn GLOBALS2__sset_RESTORE 1
+[ GLOBALS2__sset_RESTORE v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_RESTORE = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_SUMMARY = 0;
+! jfn GLOBALS2__sget_SUMMARY 0
+[ GLOBALS2__sget_SUMMARY;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_SUMMARY;
+    return 0;
+];
+! jfn GLOBALS2__sset_SUMMARY 1
+[ GLOBALS2__sset_SUMMARY v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_SUMMARY = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_DESCRIPTION = 0;
+! jfn GLOBALS2__sget_DESCRIPTION 0
+[ GLOBALS2__sget_DESCRIPTION;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_DESCRIPTION;
+    return 0;
+];
+! jfn GLOBALS2__sset_DESCRIPTION 1
+[ GLOBALS2__sset_DESCRIPTION v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_DESCRIPTION = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_IMG = 0;
+! jfn GLOBALS2__sget_IMG 0
+[ GLOBALS2__sget_IMG;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_IMG;
+    return 0;
+];
+! jfn GLOBALS2__sset_IMG 1
+[ GLOBALS2__sset_IMG v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_IMG = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_HREF = 0;
+! jfn GLOBALS2__sget_HREF 0
+[ GLOBALS2__sget_HREF;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_HREF;
+    return 0;
+];
+! jfn GLOBALS2__sset_HREF 1
+[ GLOBALS2__sset_HREF v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_HREF = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_KEYWORD = 0;
+! jfn GLOBALS2__sget_KEYWORD 0
+[ GLOBALS2__sget_KEYWORD;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_KEYWORD;
+    return 0;
+];
+! jfn GLOBALS2__sset_KEYWORD 1
+[ GLOBALS2__sset_KEYWORD v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_KEYWORD = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_TYPE = 0;
+! jfn GLOBALS2__sget_TYPE 0
+[ GLOBALS2__sget_TYPE;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_TYPE;
+    return 0;
+];
+! jfn GLOBALS2__sset_TYPE 1
+[ GLOBALS2__sset_TYPE v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_TYPE = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_DATA = 0;
+! jfn GLOBALS2__sget_DATA 0
+[ GLOBALS2__sget_DATA;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_DATA;
+    return 0;
+];
+! jfn GLOBALS2__sset_DATA 1
+[ GLOBALS2__sset_DATA v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_DATA = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_NUM = 0;
+! jfn GLOBALS2__sget_NUM 0
+[ GLOBALS2__sget_NUM;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_NUM;
+    return 0;
+];
+! jfn GLOBALS2__sset_NUM 1
+[ GLOBALS2__sset_NUM v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_NUM = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_PRICE = 0;
+! jfn GLOBALS2__sget_PRICE 0
+[ GLOBALS2__sget_PRICE;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_PRICE;
+    return 0;
+];
+! jfn GLOBALS2__sset_PRICE 1
+[ GLOBALS2__sset_PRICE v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_PRICE = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_REGISTER = 0;
+! jfn GLOBALS2__sget_REGISTER 0
+[ GLOBALS2__sget_REGISTER;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_REGISTER;
+    return 0;
+];
+! jfn GLOBALS2__sset_REGISTER 1
+[ GLOBALS2__sset_REGISTER v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_REGISTER = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_CHECKOUT = 0;
+! jfn GLOBALS2__sget_CHECKOUT 0
+[ GLOBALS2__sget_CHECKOUT;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_CHECKOUT;
+    return 0;
+];
+! jfn GLOBALS2__sset_CHECKOUT 1
+[ GLOBALS2__sset_CHECKOUT v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_CHECKOUT = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_ADMINCOMMAND = 0;
+! jfn GLOBALS2__sget_ADMINCOMMAND 0
+[ GLOBALS2__sget_ADMINCOMMAND;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_ADMINCOMMAND;
+    return 0;
+];
+! jfn GLOBALS2__sset_ADMINCOMMAND 1
+[ GLOBALS2__sset_ADMINCOMMAND v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_ADMINCOMMAND = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_PROCESSBODYIFNOTAUTHENTICATED = 0;
+! jfn GLOBALS2__sget_PROCESSBODYIFNOTAUTHENTICATED 0
+[ GLOBALS2__sget_PROCESSBODYIFNOTAUTHENTICATED;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_PROCESSBODYIFNOTAUTHENTICATED;
+    return 0;
+];
+! jfn GLOBALS2__sset_PROCESSBODYIFNOTAUTHENTICATED 1
+[ GLOBALS2__sset_PROCESSBODYIFNOTAUTHENTICATED v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_PROCESSBODYIFNOTAUTHENTICATED = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_PROCESSBODYIFAUTHENTICATED = 0;
+! jfn GLOBALS2__sget_PROCESSBODYIFAUTHENTICATED 0
+[ GLOBALS2__sget_PROCESSBODYIFAUTHENTICATED;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_PROCESSBODYIFAUTHENTICATED;
+    return 0;
+];
+! jfn GLOBALS2__sset_PROCESSBODYIFAUTHENTICATED 1
+[ GLOBALS2__sset_PROCESSBODYIFAUTHENTICATED v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_PROCESSBODYIFAUTHENTICATED = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_PROCESSTRANSACTION = 0;
+! jfn GLOBALS2__sget_PROCESSTRANSACTION 0
+[ GLOBALS2__sget_PROCESSTRANSACTION;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_PROCESSTRANSACTION;
+    return 0;
+];
+! jfn GLOBALS2__sset_PROCESSTRANSACTION 1
+[ GLOBALS2__sset_PROCESSTRANSACTION v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_PROCESSTRANSACTION = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_NEWPASSWORD = 0;
+! jfn GLOBALS2__sget_NEWPASSWORD 0
+[ GLOBALS2__sget_NEWPASSWORD;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_NEWPASSWORD;
+    return 0;
+];
+! jfn GLOBALS2__sset_NEWPASSWORD 1
+[ GLOBALS2__sset_NEWPASSWORD v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_NEWPASSWORD = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_CHANGEPASSWORD = 0;
+! jfn GLOBALS2__sget_CHANGEPASSWORD 0
+[ GLOBALS2__sget_CHANGEPASSWORD;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_CHANGEPASSWORD;
+    return 0;
+];
+! jfn GLOBALS2__sset_CHANGEPASSWORD 1
+[ GLOBALS2__sset_CHANGEPASSWORD v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_CHANGEPASSWORD = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_JDBCDRIVER = 0;
+! jfn GLOBALS2__sget_JDBCDRIVER 0
+[ GLOBALS2__sget_JDBCDRIVER;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_JDBCDRIVER;
+    return 0;
+];
+! jfn GLOBALS2__sset_JDBCDRIVER 1
+[ GLOBALS2__sset_JDBCDRIVER v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_JDBCDRIVER = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_WEBAPPPATH = 0;
+! jfn GLOBALS2__sget_WEBAPPPATH 0
+[ GLOBALS2__sget_WEBAPPPATH;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_WEBAPPPATH;
+    return 0;
+];
+! jfn GLOBALS2__sset_WEBAPPPATH 1
+[ GLOBALS2__sset_WEBAPPPATH v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_WEBAPPPATH = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_AMOUNTVALUE = 0;
+! jfn GLOBALS2__sget_AMOUNTVALUE 0
+[ GLOBALS2__sget_AMOUNTVALUE;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_AMOUNTVALUE;
+    return 0;
+];
+! jfn GLOBALS2__sset_AMOUNTVALUE 1
+[ GLOBALS2__sset_AMOUNTVALUE v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_AMOUNTVALUE = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_GETORDERIDFROMSESSION = 0;
+! jfn GLOBALS2__sget_GETORDERIDFROMSESSION 0
+[ GLOBALS2__sget_GETORDERIDFROMSESSION;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_GETORDERIDFROMSESSION;
+    return 0;
+];
+! jfn GLOBALS2__sset_GETORDERIDFROMSESSION 1
+[ GLOBALS2__sset_GETORDERIDFROMSESSION v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_GETORDERIDFROMSESSION = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_SETUPPAYMENTMETHODS = 0;
+! jfn GLOBALS2__sget_SETUPPAYMENTMETHODS 0
+[ GLOBALS2__sget_SETUPPAYMENTMETHODS;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_SETUPPAYMENTMETHODS;
+    return 0;
+];
+! jfn GLOBALS2__sset_SETUPPAYMENTMETHODS 1
+[ GLOBALS2__sset_SETUPPAYMENTMETHODS v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_SETUPPAYMENTMETHODS = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_CANCELSTOREFRONT = 0;
+! jfn GLOBALS2__sget_CANCELSTOREFRONT 0
+[ GLOBALS2__sget_CANCELSTOREFRONT;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_CANCELSTOREFRONT;
+    return 0;
+];
+! jfn GLOBALS2__sset_CANCELSTOREFRONT 1
+[ GLOBALS2__sset_CANCELSTOREFRONT v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_CANCELSTOREFRONT = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_ADJUST = 0;
+! jfn GLOBALS2__sget_ADJUST 0
+[ GLOBALS2__sget_ADJUST;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_ADJUST;
+    return 0;
+];
+! jfn GLOBALS2__sset_ADJUST 1
+[ GLOBALS2__sset_ADJUST v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_ADJUST = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_ISASUBSET = 0;
+! jfn GLOBALS2__sget_ISASUBSET 0
+[ GLOBALS2__sget_ISASUBSET;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_ISASUBSET;
+    return 0;
+];
+! jfn GLOBALS2__sset_ISASUBSET 1
+[ GLOBALS2__sset_ISASUBSET v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_ISASUBSET = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_NOTASUBSET = 0;
+! jfn GLOBALS2__sget_NOTASUBSET 0
+[ GLOBALS2__sget_NOTASUBSET;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_NOTASUBSET;
+    return 0;
+];
+! jfn GLOBALS2__sset_NOTASUBSET 1
+[ GLOBALS2__sset_NOTASUBSET v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_NOTASUBSET = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_GENERATE = 0;
+! jfn GLOBALS2__sget_GENERATE 0
+[ GLOBALS2__sget_GENERATE;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_GENERATE;
+    return 0;
+];
+! jfn GLOBALS2__sset_GENERATE 1
+[ GLOBALS2__sset_GENERATE v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_GENERATE = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_VIEW = 0;
+! jfn GLOBALS2__sget_VIEW 0
+[ GLOBALS2__sget_VIEW;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_VIEW;
+    return 0;
+];
+! jfn GLOBALS2__sset_VIEW 1
+[ GLOBALS2__sset_VIEW v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_VIEW = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_EDIT = 0;
+! jfn GLOBALS2__sget_EDIT 0
+[ GLOBALS2__sget_EDIT;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_EDIT;
+    return 0;
+];
+! jfn GLOBALS2__sset_EDIT 1
+[ GLOBALS2__sset_EDIT v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_EDIT = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_NEW = 0;
+! jfn GLOBALS2__sget_NEW 0
+[ GLOBALS2__sget_NEW;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_NEW;
+    return 0;
+];
+! jfn GLOBALS2__sset_NEW 1
+[ GLOBALS2__sset_NEW v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_NEW = v;
+    return v;
+    return 0;
+];
+Global GLOBALS2__sv_SEARCH = 0;
+! jfn GLOBALS2__sget_SEARCH 0
+[ GLOBALS2__sget_SEARCH;
+    GLOBALS2__clinit();
+    return GLOBALS2__sv_SEARCH;
+    return 0;
+];
+! jfn GLOBALS2__sset_SEARCH 1
+[ GLOBALS2__sset_SEARCH v;
+    GLOBALS2__clinit();
+    GLOBALS2__sv_SEARCH = v;
+    return v;
+    return 0;
+];
+! jfn GLOBALS2__clinit 0
+[ GLOBALS2__clinit;
+    if ((GLOBALS2__sinit ~= 0)) {
+        return 0;
+    }
+    GLOBALS2__sinit = 1;
+    Object__clinit();
+    GLOBALS2__sv_GETCURRENTLOCATION = jr_str(jr_lit(jls_68d26b776ae1cee7));
+    GLOBALS2__sv_GETCURRENTHOMELOCATION = jr_str(jr_lit(jls_ed0aac3b36ed1bd3));
+    GLOBALS2__sv_GENERATEALLSTORES = jr_str(jr_lit(jls_15aa6a1636416fc3));
+    GLOBALS2__sv_LICENSEAGREEMENT = jr_str(jr_lit(jls_66f98423dc62ba37));
+    GLOBALS2__sv_CREATEDATABASES = jr_str(jr_lit(jls_1e3345c675703137));
+    GLOBALS2__sv_VIEWNAME = jr_str(jr_lit(jls_2f593c8b94c3a550));
+    GLOBALS2__sv_SETSHIPPINGTYPE = jr_str(jr_lit(jls_2a0b75040593f6c3));
+    GLOBALS2__sv_VIEWSUMMARY = jr_str(jr_lit(jls_27cfc1c9e1f7d51a));
+    GLOBALS2__sv_SET = jr_str(jr_lit(jls_5d5b78699e57104f));
+    GLOBALS2__sv_SELECT = jr_str(jr_lit(jls_e0626222614bdee3));
+    GLOBALS2__sv_SELECTNEW = jr_str(jr_lit(jls_e8c9595efb1d9ac7));
+    GLOBALS2__sv_SELECTEXISTING = jr_str(jr_lit(jls_f7ddc23a4ca54d27));
+    GLOBALS2__sv_PROCESS = jr_str(jr_lit(jls_b6ec7abeb6ae29cc));
+    GLOBALS2__sv_LOGINSUCCESS = jr_str(jr_lit(jls_d520143a7c98ecaa));
+    GLOBALS2__sv_LOGINFAILED = jr_str(jr_lit(jls_c785ff68f4a9e28c));
+    GLOBALS2__sv_NONE = jr_str(jr_lit(jls_6adf97f83acf6453));
+    GLOBALS2__sv_TOP = jr_str(jr_lit(jls_a4ffdcf0dc1f31b9));
+    GLOBALS2__sv_LEFT = jr_str(jr_lit(jls_945d5e233cf7d624));
+    GLOBALS2__sv_RIGHT = jr_str(jr_lit(jls_92b09c7c48c520c3));
+    GLOBALS2__sv_BACK = jr_str(jr_lit(jls_0557fa923dcee4d0));
+    GLOBALS2__sv_BOTTOM = jr_str(jr_lit(jls_2ad9d63b69c4a10a));
+    GLOBALS2__sv_FRONT = jr_str(jr_lit(jls_5835bab1ade00609));
+    GLOBALS2__sv_AUTHORIZE = jr_str(jr_lit(jls_7f83df9cd29577d5));
+    GLOBALS2__sv_AUTHORIZEANDEVALBODY = jr_str(jr_lit(jls_b837a65144f4a827));
+    GLOBALS2__sv_AUTHORIZEANDEVALBODYONERROR = jr_str(jr_lit(jls_4b40e1120279819c));
+    GLOBALS2__sv_AUTHORIZEORDEREVALBODYONERROR = jr_str(jr_lit(jls_5a996b774f813814));
+    GLOBALS2__sv_AUTHORIZEFORMEVALBODYONERROR = jr_str(jr_lit(jls_b566a75e595152da));
+    GLOBALS2__sv_AUTHORIZEORDERANDSKIPBODY = jr_str(jr_lit(jls_24072a4d57d16c45));
+    GLOBALS2__sv_AUTHORIZEORDERANDEVALBODY = jr_str(jr_lit(jls_9cb9edd1f5f0fdeb));
+    GLOBALS2__sv_EDITPRICING = jr_str(jr_lit(jls_d02ab2500a47fe04));
+    GLOBALS2__sv_UPDATEPRICING = jr_str(jr_lit(jls_0148e0f475f63a79));
+    GLOBALS2__sv_SETPAYMENTMETHOD = jr_str(jr_lit(jls_44502f14d1d9fd8e));
+    GLOBALS2__sv_BACKUP = jr_str(jr_lit(jls_3500ba09d0538297));
+    GLOBALS2__sv_RESTORE = jr_str(jr_lit(jls_2bd339d85ee3b33e));
+    GLOBALS2__sv_SUMMARY = jr_str(jr_lit(jls_290612199861c31d));
+    GLOBALS2__sv_DESCRIPTION = jr_str(jr_lit(jls_b5a7adde1af5c87d));
+    GLOBALS2__sv_IMG = jr_str(jr_lit(jls_b798abe6e1b1318e));
+    GLOBALS2__sv_HREF = jr_str(jr_lit(jls_e8fab833730f3a93));
+    GLOBALS2__sv_KEYWORD = jr_str(jr_lit(jls_d7df5b64df1181ef));
+    GLOBALS2__sv_TYPE = jr_str(jr_lit(jls_948495146facadfe));
+    GLOBALS2__sv_DATA = jr_str(jr_lit(jls_e44f9e348e41cb27));
+    GLOBALS2__sv_NUM = jr_str(jr_lit(jls_44119bf3bae5d40a));
+    GLOBALS2__sv_PRICE = jr_str(jr_lit(jls_6da7ab78b59d24c5));
+    GLOBALS2__sv_REGISTER = jr_str(jr_lit(jls_0ba7583639a274c4));
+    GLOBALS2__sv_CHECKOUT = jr_str(jr_lit(jls_6ff063fbc860a797));
+    GLOBALS2__sv_ADMINCOMMAND = jr_str(jr_lit(jls_c21aa062ad855aa8));
+    GLOBALS2__sv_PROCESSBODYIFNOTAUTHENTICATED = jr_str(jr_lit(jls_a9d7d4355006f80a));
+    GLOBALS2__sv_PROCESSBODYIFAUTHENTICATED = jr_str(jr_lit(jls_a927b3e1f83aa1b3));
+    GLOBALS2__sv_PROCESSTRANSACTION = jr_str(jr_lit(jls_9e9b93d51ddf2aa1));
+    GLOBALS2__sv_NEWPASSWORD = jr_str(jr_lit(jls_ae3bb2a1ac617501));
+    GLOBALS2__sv_CHANGEPASSWORD = jr_str(jr_lit(jls_8f1e77e0d2be21da));
+    GLOBALS2__sv_JDBCDRIVER = jr_str(jr_lit(jls_ab82ee3550887c17));
+    GLOBALS2__sv_WEBAPPPATH = jr_str(jr_lit(jls_029f6bd5aa63d9df));
+    GLOBALS2__sv_AMOUNTVALUE = jr_str(jr_lit(jls_f1b12c89474191da));
+    GLOBALS2__sv_GETORDERIDFROMSESSION = jr_str(jr_lit(jls_fcf488c6ac2d12c6));
+    GLOBALS2__sv_SETUPPAYMENTMETHODS = jr_str(jr_lit(jls_6944d481ae14714d));
+    GLOBALS2__sv_CANCELSTOREFRONT = jr_str(jr_lit(jls_5ebc8ab65cccc43a));
+    GLOBALS2__sv_ADJUST = jr_str(jr_lit(jls_51d7a685e12188ee));
+    GLOBALS2__sv_ISASUBSET = jr_str(jr_lit(jls_da3367d5ba18c2f1));
+    GLOBALS2__sv_NOTASUBSET = jr_str(jr_lit(jls_fdb2f1c5af704522));
+    GLOBALS2__sv_GENERATE = jr_str(jr_lit(jls_32b919d18cfaca89));
+    GLOBALS2__sv_VIEW = jr_str(jr_lit(jls_4351cfebe4b61d8a));
+    GLOBALS2__sv_EDIT = jr_str(jr_lit(jls_7dce122004969d56));
+    GLOBALS2__sv_NEW = jr_str(jr_lit(jls_03c2e7e41ffc181a));
+    GLOBALS2__sv_SEARCH = jr_str(jr_lit(jls_13348442cc6a2703));
+    return 0;
+    return 0;
+];
+! jfn GLOBALS2__initFields 1
+[ GLOBALS2__initFields this;
+    return 0;
+    return 0;
+];
+! jfn GLOBALS2__init_0 1
+[ GLOBALS2__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return GLOBALS2__initFields(this);
+    return 0;
+];
+! jfn GLOBALS2__new_0 0
+[ GLOBALS2__new_0 this;
+    GLOBALS2__clinit();
+    this = jnew(jcid_GLOBALS2, jsize_GLOBALS2);
+    GLOBALS2__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jstr jls_0148e0f475f63a79 85 112 100 97 116 101 32 80 114 105 99 105 110 103
+! jstr jls_029f6bd5aa63d9df 87 101 98 97 112 112 32 80 97 116 104
+! jstr jls_03c2e7e41ffc181a 78 101 119
+! jstr jls_0557fa923dcee4d0 66 97 99 107
+! jstr jls_0ba7583639a274c4 82 101 103 105 115 116 101 114
+! jstr jls_13348442cc6a2703 83 101 97 114 99 104
+! jstr jls_15aa6a1636416fc3 71 101 110 101 114 97 116 101 32 65 108 108 32 83 116 111 114 101 115
+! jstr jls_1e3345c675703137 67 114 101 97 116 101 32 68 97 116 97 98 97 115 101 115
+! jstr jls_24072a4d57d16c45 65 117 116 104 111 114 105 122 101 32 79 114 100 101 114 32 83 107 105 112
+! jstr jls_27cfc1c9e1f7d51a 86 105 101 119 32 83 117 109 109 97 114 121
+! jstr jls_290612199861c31d 83 117 109 109 97 114 121
+! jstr jls_2a0b75040593f6c3 83 101 116 32 83 104 105 112 112 105 110 103 32 84 121 112 101
+! jstr jls_2ad9d63b69c4a10a 66 111 116 116 111 109
+! jstr jls_2bd339d85ee3b33e 82 101 115 116 111 114 101
+! jstr jls_2f593c8b94c3a550 86 73 69 87 95 78 65 77 69
+! jstr jls_32b919d18cfaca89 71 101 110 101 114 97 116 101
+! jstr jls_3500ba09d0538297 66 97 99 107 117 112
+! jstr jls_4351cfebe4b61d8a 86 105 101 119
+! jstr jls_44119bf3bae5d40a 78 85 77
+! jstr jls_44502f14d1d9fd8e 83 101 116 32 80 97 121 109 101 110 116 32 77 101 116 104 111 100
+! jstr jls_4b40e1120279819c 65 117 116 104 111 114 105 122 101 32 65 78 68 32 69 86 65 76 32 66 79 68 89 32 79 110 32 69 114 114 111 114
+! jstr jls_51d7a685e12188ee 65 100 106 117 115 116
+! jstr jls_5835bab1ade00609 70 114 111 110 116
+! jstr jls_5a996b774f813814 65 117 116 104 111 114 105 122 101 32 79 114 100 101 114 32 69 118 97 108 32 79 110 32 69 114 114 111 114
+! jstr jls_5d5b78699e57104f 83 101 116
+! jstr jls_5ebc8ab65cccc43a 67 97 110 99 101 108 32 83 116 111 114 101 32 70 114 111 110 116
+! jstr jls_66f98423dc62ba37 76 105 99 101 110 115 101 32 65 103 114 101 101 109 101 110 116
+! jstr jls_68d26b776ae1cee7 71 101 116 32 67 117 114 114 101 110 116 32 76 111 99 97 116 105 111 110
+! jstr jls_6944d481ae14714d 83 101 116 117 112 32 80 97 121 109 101 110 116 32 77 101 116 104 111 100 115
+! jstr jls_6adf97f83acf6453 78 111 110 101
+! jstr jls_6da7ab78b59d24c5 80 82 73 67 69
+! jstr jls_6ff063fbc860a797 67 104 101 99 107 111 117 116
+! jstr jls_7dce122004969d56 69 100 105 116
+! jstr jls_7f83df9cd29577d5 65 117 116 104 111 114 105 122 101
+! jstr jls_8f1e77e0d2be21da 67 104 97 110 103 101 32 80 97 115 115 119 111 114 100
+! jstr jls_92b09c7c48c520c3 82 105 103 104 116
+! jstr jls_945d5e233cf7d624 76 101 102 116
+! jstr jls_948495146facadfe 84 89 80 69
+! jstr jls_9cb9edd1f5f0fdeb 65 117 116 104 111 114 105 122 101 32 79 114 100 101 114 32 69 118 97 108
+! jstr jls_9e9b93d51ddf2aa1 80 114 111 99 101 115 115 32 84 114 97 110 115 97 99 116 105 111 110
+! jstr jls_a4ffdcf0dc1f31b9 84 111 112
+! jstr jls_a927b3e1f83aa1b3 65 117 116 104 101 110 116 105 99 97 116 101 100
+! jstr jls_a9d7d4355006f80a 78 111 116 32 65 117 116 104 101 110 116 105 99 97 116 101 100
+! jstr jls_ab82ee3550887c17 74 100 98 99 32 68 114 105 118 101 114
+! jstr jls_ae3bb2a1ac617501 78 101 119 32 80 97 115 115 119 111 114 100
+! jstr jls_b566a75e595152da 65 117 116 104 111 114 105 122 101 32 70 111 114 109 32 69 118 97 108 32 79 110 32 69 114 114 111 114
+! jstr jls_b5a7adde1af5c87d 68 101 115 99 114 105 112 116 105 111 110
+! jstr jls_b6ec7abeb6ae29cc 80 114 111 99 101 115 115
+! jstr jls_b798abe6e1b1318e 105 109 103
+! jstr jls_b837a65144f4a827 65 117 116 104 111 114 105 122 101 32 65 78 68 32 69 86 65 76 32 66 79 68 89
+! jstr jls_c21aa062ad855aa8 65 100 109 105 110 67 111 109 109 97 110 100
+! jstr jls_c785ff68f4a9e28c 76 111 103 105 110 32 70 97 105 108 101 100
+! jstr jls_d02ab2500a47fe04 69 100 105 116 32 80 114 105 99 105 110 103
+! jstr jls_d520143a7c98ecaa 76 111 103 105 110 32 83 117 99 99 101 115 115 102 117 108
+! jstr jls_d7df5b64df1181ef 107 101 121 119 111 114 100
+! jstr jls_da3367d5ba18c2f1 73 115 32 97 32 83 117 98 115 101 116
+! jstr jls_e0626222614bdee3 83 101 108 101 99 116
+! jstr jls_e44f9e348e41cb27 68 65 84 65
+! jstr jls_e8c9595efb1d9ac7 83 101 108 101 99 116 32 78 101 119
+! jstr jls_e8fab833730f3a93 104 114 101 102
+! jstr jls_ed0aac3b36ed1bd3 71 101 116 32 67 117 114 114 101 110 116 32 72 111 109 101 32 76 111 99 97 116 105 111 110
+! jstr jls_f1b12c89474191da 65 109 111 117 110 116 32 86 97 108 117 101
+! jstr jls_f7ddc23a4ca54d27 83 101 108 101 99 116 32 69 120 105 115 116 105 110 103
+! jstr jls_fcf488c6ac2d12c6 71 101 116 32 79 114 100 101 114 32 73 100 32 70 114 111 109 32 83 101 115 115 105 111 110
+! jstr jls_fdb2f1c5af704522 78 111 116 32 97 32 83 117 98 115 101 116
+! jcall GLOBALS2__clinit 0
+! jcall GLOBALS2__initFields 1
+! jcall GLOBALS2__init_0 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

@@ -1,0 +1,82 @@
+! jpackage org.allbinary.business.installer
+! jclass DynamicInitDb extends InitDb
+Global DynamicInitDb__sinit = 0;
+! jfn DynamicInitDb__clinit 0
+[ DynamicInitDb__clinit;
+    if ((DynamicInitDb__sinit ~= 0)) {
+        return 0;
+    }
+    DynamicInitDb__sinit = 1;
+    InitDb__clinit();
+    return 0;
+    return 0;
+];
+! jfn DynamicInitDb__initFields 1
+[ DynamicInitDb__initFields this;
+    return 0;
+    return 0;
+];
+! jfn DynamicInitDb__init_1 2
+[ DynamicInitDb__init_1 this p_abeClientInformation l_abeClientInformation;
+    l_abeClientInformation = p_abeClientInformation;
+    InitDb__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    DynamicInitDb__initFields(this);
+    jm_setHelper_1__hU(this, InitDbHelperFactory__s_getInstance_1__hO(l_abeClientInformation));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn DynamicInitDb__new_1 1
+[ DynamicInitDb__new_1 p_abeClientInformation this;
+    DynamicInitDb__clinit();
+    this = jnew(jcid_DynamicInitDb, jsize_DynamicInitDb);
+    DynamicInitDb__init_1(this, p_abeClientInformation);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn DynamicInitDb__init_2 3
+[ DynamicInitDb__init_2 this p_abeClientInformation p_databaseConnectionInfoInterface l_abeClientInformation l_databaseConnectionInfoInterface;
+    l_abeClientInformation = p_abeClientInformation;
+    l_databaseConnectionInfoInterface = p_databaseConnectionInfoInterface;
+    InitDb__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    DynamicInitDb__initFields(this);
+    jm_setHelper_1__hU(this, InitDbHelperFactory__s_getInstance_2__hOO(l_abeClientInformation, l_databaseConnectionInfoInterface));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn DynamicInitDb__new_2 2
+[ DynamicInitDb__new_2 p_abeClientInformation p_databaseConnectionInfoInterface this;
+    DynamicInitDb__clinit();
+    this = jnew(jcid_DynamicInitDb, jsize_DynamicInitDb);
+    DynamicInitDb__init_2(this, p_abeClientInformation, p_databaseConnectionInfoInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall DynamicInitDb__clinit 0
+! jcall DynamicInitDb__initFields 1
+! jcall DynamicInitDb__init_1 2
+! jcall DynamicInitDb__init_2 3
+! jcall InitDbHelperFactory__s_getInstance_1__hO 1
+! jcall InitDbHelperFactory__s_getInstance_2__hOO 2
+! jcall InitDb__clinit 0
+! jcall InitDb__init_0 1
+! jcall jm_setHelper_1__hU 2
+! jcall jnew 2
+

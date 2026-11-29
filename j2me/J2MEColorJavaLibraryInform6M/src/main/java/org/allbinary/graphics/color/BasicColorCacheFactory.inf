@@ -1,0 +1,116 @@
+! jpackage org.allbinary.graphics.color
+! jclass BasicColorCacheFactory extends Object
+! jfield BasicColorCacheFactory hashtable
+Global BasicColorCacheFactory__sinit = 0;
+Global BasicColorCacheFactory__sv_instance = 0;
+! jfn BasicColorCacheFactory__sget_instance 0
+[ BasicColorCacheFactory__sget_instance;
+    BasicColorCacheFactory__clinit();
+    return BasicColorCacheFactory__sv_instance;
+    return 0;
+];
+! jfn BasicColorCacheFactory__sset_instance 1
+[ BasicColorCacheFactory__sset_instance v;
+    BasicColorCacheFactory__clinit();
+    BasicColorCacheFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn BasicColorCacheFactory__clinit 0
+[ BasicColorCacheFactory__clinit;
+    if ((BasicColorCacheFactory__sinit ~= 0)) {
+        return 0;
+    }
+    BasicColorCacheFactory__sinit = 1;
+    Object__clinit();
+    BasicColorCacheFactory__sv_instance = BasicColorCacheFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn BasicColorCacheFactory__initFields 1
+[ BasicColorCacheFactory__initFields this;
+    BasicColorCacheFactory__uset_hashtable(this, jm_createHashtable_0(StdUtil__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BasicColorCacheFactory__s_getInstance_0 0
+[ BasicColorCacheFactory__s_getInstance_0;
+    BasicColorCacheFactory__clinit();
+    return BasicColorCacheFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn BasicColorCacheFactory__init_0 1
+[ BasicColorCacheFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicColorCacheFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn BasicColorCacheFactory__new_0 0
+[ BasicColorCacheFactory__new_0 this;
+    BasicColorCacheFactory__clinit();
+    this = jnew(jcid_BasicColorCacheFactory, jsize_BasicColorCacheFactory);
+    BasicColorCacheFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn BasicColorCacheFactory__m_add_1__pO 2
+[ BasicColorCacheFactory__m_add_1__pO this p_basicDefaultColor l_basicDefaultColor;
+    l_basicDefaultColor = p_basicDefaultColor;
+    jm_put_2__hOO(BasicColorCacheFactory__uget_hashtable(this), Integer__new_1(jm_intValue_0(l_basicDefaultColor)), l_basicDefaultColor);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BasicColorCacheFactory__m_getAndOrCreate_1__pO 2
+[ BasicColorCacheFactory__m_getAndOrCreate_1__pO this p_integer l_integer l_basicColor;
+    l_integer = p_integer;
+    l_basicColor = jm_get_1__hO(BasicColorCacheFactory__uget_hashtable(this), l_integer);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((l_basicColor == 0)) {
+        l_basicColor = jm_createInstance_1__hI(BasicColorFactory__s_getInstance_0(), jm_intValue_0(l_integer));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_put_2__hOO(BasicColorCacheFactory__uget_hashtable(this), l_integer, l_basicColor);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return l_basicColor;
+    return 0;
+    return 0;
+];
+! jcall BasicColorCacheFactory__clinit 0
+! jcall BasicColorCacheFactory__initFields 1
+! jcall BasicColorCacheFactory__init_0 1
+! jcall BasicColorCacheFactory__new_0 0
+! jcall BasicColorCacheFactory__sget_instance 0
+! jcall BasicColorCacheFactory__uget_hashtable 1
+! jcall BasicColorCacheFactory__uset_hashtable 2
+! jcall BasicColorFactory__s_getInstance_0 0
+! jcall Integer__new_1 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StdUtil__s_getInstance_0 0
+! jcall jm_createHashtable_0 1
+! jcall jm_createInstance_1__hI 2
+! jcall jm_get_1__hO 2
+! jcall jm_intValue_0 1
+! jcall jm_put_2__hOO 3
+! jcall jnew 2
+

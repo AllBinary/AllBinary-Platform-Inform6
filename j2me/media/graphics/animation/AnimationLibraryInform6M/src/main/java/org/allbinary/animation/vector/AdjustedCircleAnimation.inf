@@ -1,0 +1,147 @@
+! jpackage org.allbinary.animation.vector
+! jclass AdjustedCircleAnimation extends CircleAnimation
+! jfield AdjustedCircleAnimation xAdjustment yAdjustment
+Global AdjustedCircleAnimation__sinit = 0;
+! jfn AdjustedCircleAnimation__clinit 0
+[ AdjustedCircleAnimation__clinit;
+    if ((AdjustedCircleAnimation__sinit ~= 0)) {
+        return 0;
+    }
+    AdjustedCircleAnimation__sinit = 1;
+    CircleAnimation__clinit();
+    return 0;
+    return 0;
+];
+! jfn AdjustedCircleAnimation__initFields 1
+[ AdjustedCircleAnimation__initFields this;
+    return 0;
+    return 0;
+];
+! jfn AdjustedCircleAnimation__s_createAnimation_5__pIIIIO 5
+[ AdjustedCircleAnimation__s_createAnimation_5__pIIIIO p_width p_height p_xAdjustment p_yAdjustment p_basicColor l_width l_height l_xAdjustment l_yAdjustment l_basicColor l_adjustedCircleAnimation;
+    AdjustedCircleAnimation__clinit();
+    l_width = p_width;
+    l_height = p_height;
+    l_xAdjustment = p_xAdjustment;
+    l_yAdjustment = p_yAdjustment;
+    l_basicColor = p_basicColor;
+    l_adjustedCircleAnimation = AdjustedCircleAnimation__new_3(l_width, l_height, l_basicColor);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_initXY_2__hII(l_adjustedCircleAnimation, l_xAdjustment, l_yAdjustment);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_adjustedCircleAnimation;
+    return 0;
+    return 0;
+];
+! jfn AdjustedCircleAnimation__s_createW_4__pIIIO 4
+[ AdjustedCircleAnimation__s_createW_4__pIIIO p_width p_height p_innerWidth p_basicColor l_width l_height l_innerWidth l_basicColor l_adjustedCircleAnimation;
+    AdjustedCircleAnimation__clinit();
+    l_width = p_width;
+    l_height = p_height;
+    l_innerWidth = p_innerWidth;
+    l_basicColor = p_basicColor;
+    l_adjustedCircleAnimation = AdjustedCircleAnimation__new_3(l_width, l_height, l_basicColor);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_init_1__hI(l_adjustedCircleAnimation, l_innerWidth);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_adjustedCircleAnimation;
+    return 0;
+    return 0;
+];
+! jfn AdjustedCircleAnimation__init_3 4
+[ AdjustedCircleAnimation__init_3 this p_width p_height p_basicColor l_width l_height l_basicColor;
+    l_width = p_width;
+    l_height = p_height;
+    l_basicColor = p_basicColor;
+    CircleAnimation__init_3(this, l_width, l_height, l_basicColor);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AdjustedCircleAnimation__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn AdjustedCircleAnimation__new_3 3
+[ AdjustedCircleAnimation__new_3 p_width p_height p_basicColor this;
+    AdjustedCircleAnimation__clinit();
+    this = jnew(jcid_AdjustedCircleAnimation, jsize_AdjustedCircleAnimation);
+    AdjustedCircleAnimation__init_3(this, p_width, p_height, p_basicColor);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AdjustedCircleAnimation__m_initXY_2__pII 3
+[ AdjustedCircleAnimation__m_initXY_2__pII this p_xAdjustment p_yAdjustment l_xAdjustment l_yAdjustment;
+    l_xAdjustment = p_xAdjustment;
+    l_yAdjustment = p_yAdjustment;
+    AdjustedCircleAnimation__uset_xAdjustment(this, l_xAdjustment);
+    AdjustedCircleAnimation__uset_yAdjustment(this, l_yAdjustment);
+    return 0;
+    return 0;
+];
+! jfn AdjustedCircleAnimation__m_init_1__pI 2
+[ AdjustedCircleAnimation__m_init_1__pI this p_innerWidth l_innerWidth l_widthPortion;
+    l_innerWidth = p_innerWidth;
+    if (AndroidUtil__s_isAndroid_0()) {
+        l_widthPortion = (jidiv((((jidiv(l_innerWidth, 3)) * 10)), 7));
+        AdjustedCircleAnimation__uset_xAdjustment(this, (0 - (((jishr(AdjustedCircleAnimation__uget_width(this), 1)) - l_widthPortion))));
+        AdjustedCircleAnimation__uset_yAdjustment(this, AdjustedCircleAnimation__uget_xAdjustment(this));
+    }
+    else {
+        AdjustedCircleAnimation__uset_xAdjustment(this, (0 - (((jishr(AdjustedCircleAnimation__uget_width(this), 1)) - l_innerWidth))));
+        AdjustedCircleAnimation__uset_yAdjustment(this, AdjustedCircleAnimation__uget_xAdjustment(this));
+    }
+    return 0;
+    return 0;
+];
+! jfn AdjustedCircleAnimation__m_paintXY_3__pOII 4
+[ AdjustedCircleAnimation__m_paintXY_3__pOII this p_graphics p_x p_y l_graphics l_x l_y;
+    l_graphics = p_graphics;
+    l_x = p_x;
+    l_y = p_y;
+    jm_setBasicColorP3_3__hOUI(AdjustedCircleAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_drawArc_6__hIIUUIU(l_graphics, (l_x + AdjustedCircleAnimation__uget_xAdjustment(this)), (l_y + AdjustedCircleAnimation__uget_yAdjustment(this)), AdjustedCircleAnimation__uget_width(this), AdjustedCircleAnimation__uget_height(this), 0, AdjustedCircleAnimation__uget_TOTAL_ANGLE(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall AdjustedCircleAnimation__clinit 0
+! jcall AdjustedCircleAnimation__initFields 1
+! jcall AdjustedCircleAnimation__init_3 4
+! jcall AdjustedCircleAnimation__new_3 3
+! jcall AdjustedCircleAnimation__uget_TOTAL_ANGLE 1
+! jcall AdjustedCircleAnimation__uget_basicSetColorUtil 1
+! jcall AdjustedCircleAnimation__uget_height 1
+! jcall AdjustedCircleAnimation__uget_width 1
+! jcall AdjustedCircleAnimation__uget_xAdjustment 1
+! jcall AdjustedCircleAnimation__uget_yAdjustment 1
+! jcall AdjustedCircleAnimation__uset_xAdjustment 2
+! jcall AdjustedCircleAnimation__uset_yAdjustment 2
+! jcall AndroidUtil__s_isAndroid_0 0
+! jcall CircleAnimation__clinit 0
+! jcall CircleAnimation__init_3 4
+! jcall jidiv 2
+! jcall jishr 2
+! jcall jm_drawArc_6__hIIUUIU 7
+! jcall jm_getBasicColorP_0 1
+! jcall jm_getColor_0 1
+! jcall jm_initXY_2__hII 3
+! jcall jm_init_1__hI 2
+! jcall jm_setBasicColorP3_3__hOUI 4
+! jcall jnew 2
+

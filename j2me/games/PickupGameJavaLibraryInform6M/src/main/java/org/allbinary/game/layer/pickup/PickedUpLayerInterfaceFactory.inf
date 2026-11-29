@@ -1,0 +1,77 @@
+! jpackage org.allbinary.game.layer.pickup
+! jclass PickedUpLayerInterfaceFactory extends PickedUpLayerInterfaceFactoryBase
+! jfield PickedUpLayerInterfaceFactory pickedUpLayerType iconLayer animationInterface
+Global PickedUpLayerInterfaceFactory__sinit = 0;
+! jfn PickedUpLayerInterfaceFactory__clinit 0
+[ PickedUpLayerInterfaceFactory__clinit;
+    if ((PickedUpLayerInterfaceFactory__sinit ~= 0)) {
+        return 0;
+    }
+    PickedUpLayerInterfaceFactory__sinit = 1;
+    PickedUpLayerInterfaceFactoryBase__clinit();
+    return 0;
+    return 0;
+];
+! jfn PickedUpLayerInterfaceFactory__initFields 1
+[ PickedUpLayerInterfaceFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn PickedUpLayerInterfaceFactory__init_3 4
+[ PickedUpLayerInterfaceFactory__init_3 this p_pickeUpLayerType p_iconLayer p_animationInterface l_pickeUpLayerType l_iconLayer l_animationInterface;
+    l_pickeUpLayerType = p_pickeUpLayerType;
+    l_iconLayer = p_iconLayer;
+    l_animationInterface = p_animationInterface;
+    PickedUpLayerInterfaceFactoryBase__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PickedUpLayerInterfaceFactory__initFields(this);
+    PickedUpLayerInterfaceFactory__uset_pickedUpLayerType(this, l_pickeUpLayerType);
+    PickedUpLayerInterfaceFactory__uset_animationInterface(this, l_animationInterface);
+    PickedUpLayerInterfaceFactory__uset_iconLayer(this, l_iconLayer);
+    return 0;
+    return 0;
+];
+! jfn PickedUpLayerInterfaceFactory__new_3 3
+[ PickedUpLayerInterfaceFactory__new_3 p_pickeUpLayerType p_iconLayer p_animationInterface this;
+    PickedUpLayerInterfaceFactory__clinit();
+    this = jnew(jcid_PickedUpLayerInterfaceFactory, jsize_PickedUpLayerInterfaceFactory);
+    PickedUpLayerInterfaceFactory__init_3(this, p_pickeUpLayerType, p_iconLayer, p_animationInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn PickedUpLayerInterfaceFactory__m_getIconLayer_0 1
+[ PickedUpLayerInterfaceFactory__m_getIconLayer_0 this;
+    return PickedUpLayerInterfaceFactory__uget_iconLayer(this);
+    return 0;
+    return 0;
+];
+! jfn PickedUpLayerInterfaceFactory__m_getAnimationInterface_0 1
+[ PickedUpLayerInterfaceFactory__m_getAnimationInterface_0 this;
+    return PickedUpLayerInterfaceFactory__uget_animationInterface(this);
+    return 0;
+    return 0;
+];
+! jfn PickedUpLayerInterfaceFactory__m_getPickedUpLayerType_0 1
+[ PickedUpLayerInterfaceFactory__m_getPickedUpLayerType_0 this;
+    return PickedUpLayerInterfaceFactory__uget_pickedUpLayerType(this);
+    return 0;
+    return 0;
+];
+! jcall PickedUpLayerInterfaceFactoryBase__clinit 0
+! jcall PickedUpLayerInterfaceFactoryBase__init_0 1
+! jcall PickedUpLayerInterfaceFactory__clinit 0
+! jcall PickedUpLayerInterfaceFactory__initFields 1
+! jcall PickedUpLayerInterfaceFactory__init_3 4
+! jcall PickedUpLayerInterfaceFactory__uget_animationInterface 1
+! jcall PickedUpLayerInterfaceFactory__uget_iconLayer 1
+! jcall PickedUpLayerInterfaceFactory__uget_pickedUpLayerType 1
+! jcall PickedUpLayerInterfaceFactory__uset_animationInterface 2
+! jcall PickedUpLayerInterfaceFactory__uset_iconLayer 2
+! jcall PickedUpLayerInterfaceFactory__uset_pickedUpLayerType 2
+! jcall jnew 2
+

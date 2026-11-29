@@ -1,0 +1,72 @@
+! jpackage org.allbinary.graphics.threed
+! jclass GLHolder extends Object
+! jfield GLHolder isCreated
+Global GLHolder__sinit = 0;
+! jfn GLHolder__clinit 0
+[ GLHolder__clinit;
+    if ((GLHolder__sinit ~= 0)) {
+        return 0;
+    }
+    GLHolder__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn GLHolder__initFields 1
+[ GLHolder__initFields this;
+    GLHolder__uset_isCreated(this, 1);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GLHolder__init_0 1
+[ GLHolder__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GLHolder__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn GLHolder__new_0 0
+[ GLHolder__new_0 this;
+    GLHolder__clinit();
+    this = jnew(jcid_GLHolder, jsize_GLHolder);
+    GLHolder__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn GLHolder__m_runOnSurfaceCreated_1__pO 2
+[ GLHolder__m_runOnSurfaceCreated_1__pO this p_renderer l_renderer;
+    l_renderer = p_renderer;
+    return 0;
+    return 0;
+];
+! jfn GLHolder__m_runOnSurfaceChanged_3__pOII 4
+[ GLHolder__m_runOnSurfaceChanged_3__pOII this p_renderer p_width p_height l_renderer l_width l_height;
+    l_renderer = p_renderer;
+    l_width = p_width;
+    l_height = p_height;
+    return 0;
+    return 0;
+];
+! jfn GLHolder__m_run_1__pO 2
+[ GLHolder__m_run_1__pO this p_renderer l_renderer;
+    l_renderer = p_renderer;
+    return 0;
+    return 0;
+];
+! jcall GLHolder__clinit 0
+! jcall GLHolder__initFields 1
+! jcall GLHolder__init_0 1
+! jcall GLHolder__uset_isCreated 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

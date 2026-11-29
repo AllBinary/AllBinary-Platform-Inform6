@@ -1,0 +1,118 @@
+! jpackage org.allbinary.game.displayable.canvas
+! jclass CommandRunnable extends Object implements Runnable
+! jfield CommandRunnable logUtil commonStrings commandFormInputProcessor command
+Global CommandRunnable__sinit = 0;
+! jfn CommandRunnable__clinit 0
+[ CommandRunnable__clinit;
+    if ((CommandRunnable__sinit ~= 0)) {
+        return 0;
+    }
+    CommandRunnable__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn CommandRunnable__initFields 1
+[ CommandRunnable__initFields this;
+    CommandRunnable__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommandRunnable__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn CommandRunnable__init_2 3
+[ CommandRunnable__init_2 this p_commandFormInputProcessor p_command l_commandFormInputProcessor l_command;
+    l_commandFormInputProcessor = p_commandFormInputProcessor;
+    l_command = p_command;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CommandRunnable__initFields(this);
+    CommandRunnable__uset_commandFormInputProcessor(this, l_commandFormInputProcessor);
+    CommandRunnable__uset_command(this, l_command);
+    return 0;
+    return 0;
+];
+! jfn CommandRunnable__new_2 2
+[ CommandRunnable__new_2 p_commandFormInputProcessor p_command this;
+    CommandRunnable__clinit();
+    this = jnew(jcid_CommandRunnable, jsize_CommandRunnable);
+    CommandRunnable__init_2(this, p_commandFormInputProcessor, p_command);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn CommandRunnable__m_run_0 1
+[ CommandRunnable__m_run_0 this l_canvas l_commandListener l_e;
+    while (1) {
+        jm_putF_3__hSOS(CommandRunnable__uget_logUtil(this), jgetf_START_RUNNABLE(CommandRunnable__uget_commonStrings(this)), this, jgetf_RUN(CommandRunnable__uget_commonStrings(this)));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_canvas = jm_getCanvas_0(CommandRunnable__uget_commandFormInputProcessor(this));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_commandListener = jm_getCustomCommandListener_0(l_canvas);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_commandAction_2__hOO(l_commandListener, CommandRunnable__uget_command(this), l_canvas);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_putF_3__hSOS(CommandRunnable__uget_logUtil(this), jgetf_END_RUNNABLE(CommandRunnable__uget_commonStrings(this)), this, jgetf_RUN(CommandRunnable__uget_commonStrings(this)));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(CommandRunnable__uget_logUtil(this), jgetf_EXCEPTION(CommandRunnable__uget_commonStrings(this)), this, jgetf_RUN(CommandRunnable__uget_commonStrings(this)), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall CommandRunnable__clinit 0
+! jcall CommandRunnable__initFields 1
+! jcall CommandRunnable__init_2 3
+! jcall CommandRunnable__uget_command 1
+! jcall CommandRunnable__uget_commandFormInputProcessor 1
+! jcall CommandRunnable__uget_commonStrings 1
+! jcall CommandRunnable__uget_logUtil 1
+! jcall CommandRunnable__uset_command 2
+! jcall CommandRunnable__uset_commandFormInputProcessor 2
+! jcall CommandRunnable__uset_commonStrings 2
+! jcall CommandRunnable__uset_logUtil 2
+! jcall CommonStrings__s_getInstance_0 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jgetf_END_RUNNABLE 1
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_RUN 1
+! jcall jgetf_START_RUNNABLE 1
+! jcall jm_commandAction_2__hOO 3
+! jcall jm_getCanvas_0 1
+! jcall jm_getCustomCommandListener_0 1
+! jcall jm_putF_3__hSOS 4
+! jcall jm_put_4__hSOSU 5
+! jcall jnew 2
+! jcall jr_catch 1
+

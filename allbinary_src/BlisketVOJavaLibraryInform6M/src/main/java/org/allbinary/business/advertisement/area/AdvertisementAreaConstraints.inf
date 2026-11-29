@@ -1,0 +1,96 @@
+! jpackage org.allbinary.business.advertisement.area
+! jclass AdvertisementAreaConstraints extends Object implements AdvertisementAreaConstraintsInterface
+! jfield AdvertisementAreaConstraints displayInBrowserContraintsInterface twoDimensionConstraintsInterface
+Global AdvertisementAreaConstraints__sinit = 0;
+! jfn AdvertisementAreaConstraints__clinit 0
+[ AdvertisementAreaConstraints__clinit;
+    if ((AdvertisementAreaConstraints__sinit ~= 0)) {
+        return 0;
+    }
+    AdvertisementAreaConstraints__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn AdvertisementAreaConstraints__initFields 1
+[ AdvertisementAreaConstraints__initFields this;
+    return 0;
+    return 0;
+];
+! jfn AdvertisementAreaConstraints__init_1 2
+[ AdvertisementAreaConstraints__init_1 this p_document l_document l_node;
+    l_document = p_document;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AdvertisementAreaConstraints__initFields(this);
+    l_node = DomSearchHelper__s_getNode_2__hSU(jgetf_NAME(AdvertisementAreaData__s_getInstance_0()), jm_getChildNodes_0(l_document));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AdvertisementAreaConstraints__uset_displayInBrowserContraintsInterface(this, DisplayInBrowserContraints__new_1(l_node));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AdvertisementAreaConstraints__uset_twoDimensionConstraintsInterface(this, TwoDimensionalConstraint__new_1(l_node));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AdvertisementAreaConstraints__new_1 1
+[ AdvertisementAreaConstraints__new_1 p_document this;
+    AdvertisementAreaConstraints__clinit();
+    this = jnew(jcid_AdvertisementAreaConstraints, jsize_AdvertisementAreaConstraints);
+    AdvertisementAreaConstraints__init_1(this, p_document);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AdvertisementAreaConstraints__m_setDisplayInBrowserContraints_1__pO 2
+[ AdvertisementAreaConstraints__m_setDisplayInBrowserContraints_1__pO this p_displayInBrowserContraintsInterface l_displayInBrowserContraintsInterface;
+    l_displayInBrowserContraintsInterface = p_displayInBrowserContraintsInterface;
+    AdvertisementAreaConstraints__uset_displayInBrowserContraintsInterface(this, l_displayInBrowserContraintsInterface);
+    return 0;
+    return 0;
+];
+! jfn AdvertisementAreaConstraints__m_getTwoDimensionContraints_1__pO 2
+[ AdvertisementAreaConstraints__m_getTwoDimensionContraints_1__pO this p_twoDimensionConstraintsInterface l_twoDimensionConstraintsInterface;
+    l_twoDimensionConstraintsInterface = p_twoDimensionConstraintsInterface;
+    AdvertisementAreaConstraints__uset_twoDimensionConstraintsInterface(this, l_twoDimensionConstraintsInterface);
+    return 0;
+    return 0;
+];
+! jfn AdvertisementAreaConstraints__m_getDisplayInBrowserContraints_0 1
+[ AdvertisementAreaConstraints__m_getDisplayInBrowserContraints_0 this;
+    return AdvertisementAreaConstraints__uget_displayInBrowserContraintsInterface(this);
+    return 0;
+    return 0;
+];
+! jfn AdvertisementAreaConstraints__m_getTwoDimensionContraints_0 1
+[ AdvertisementAreaConstraints__m_getTwoDimensionContraints_0 this;
+    return AdvertisementAreaConstraints__uget_twoDimensionConstraintsInterface(this);
+    return 0;
+    return 0;
+];
+! jcall AdvertisementAreaConstraints__clinit 0
+! jcall AdvertisementAreaConstraints__initFields 1
+! jcall AdvertisementAreaConstraints__init_1 2
+! jcall AdvertisementAreaConstraints__uget_displayInBrowserContraintsInterface 1
+! jcall AdvertisementAreaConstraints__uget_twoDimensionConstraintsInterface 1
+! jcall AdvertisementAreaConstraints__uset_displayInBrowserContraintsInterface 2
+! jcall AdvertisementAreaConstraints__uset_twoDimensionConstraintsInterface 2
+! jcall AdvertisementAreaData__s_getInstance_0 0
+! jcall DisplayInBrowserContraints__new_1 1
+! jcall DomSearchHelper__s_getNode_2__hSU 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall TwoDimensionalConstraint__new_1 1
+! jcall jgetf_NAME 1
+! jcall jm_getChildNodes_0 1
+! jcall jnew 2
+

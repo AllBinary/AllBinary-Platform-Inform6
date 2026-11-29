@@ -1,0 +1,53 @@
+! jpackage org.allbinary.game.input
+! jclass DesktopGameInputMapping extends PCGameInputMapping
+Global DesktopGameInputMapping__sinit = 0;
+! jfn DesktopGameInputMapping__clinit 0
+[ DesktopGameInputMapping__clinit;
+    if ((DesktopGameInputMapping__sinit ~= 0)) {
+        return 0;
+    }
+    DesktopGameInputMapping__sinit = 1;
+    PCGameInputMapping__clinit();
+    return 0;
+    return 0;
+];
+! jfn DesktopGameInputMapping__initFields 1
+[ DesktopGameInputMapping__initFields this;
+    return 0;
+    return 0;
+];
+! jfn DesktopGameInputMapping__init_0 1
+[ DesktopGameInputMapping__init_0 this;
+    PCGameInputMapping__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return DesktopGameInputMapping__initFields(this);
+    return 0;
+];
+! jfn DesktopGameInputMapping__new_0 0
+[ DesktopGameInputMapping__new_0 this;
+    DesktopGameInputMapping__clinit();
+    this = jnew(jcid_DesktopGameInputMapping, jsize_DesktopGameInputMapping);
+    DesktopGameInputMapping__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn DesktopGameInputMapping__m_getDefault_0 1
+[ DesktopGameInputMapping__m_getDefault_0 this;
+    return jm_getInputMapping_0(DesktopDefaultGameInputMapping__new_0());
+    return 0;
+    return 0;
+];
+! jcall DesktopDefaultGameInputMapping__new_0 0
+! jcall DesktopGameInputMapping__clinit 0
+! jcall DesktopGameInputMapping__initFields 1
+! jcall DesktopGameInputMapping__init_0 1
+! jcall PCGameInputMapping__clinit 0
+! jcall PCGameInputMapping__init_0 1
+! jcall jm_getInputMapping_0 1
+! jcall jnew 2
+

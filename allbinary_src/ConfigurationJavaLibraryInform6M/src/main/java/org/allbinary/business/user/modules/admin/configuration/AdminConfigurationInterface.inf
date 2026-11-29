@@ -1,0 +1,16 @@
+! jpackage org.allbinary.business.user.modules.admin.configuration
+! jinterface AdminConfigurationInterface
+! jabstract AdminConfigurationInterface write_0
+! jabstract AdminConfigurationInterface getContextConfigurationInterface_0
+! jabstract AdminConfigurationInterface setContextConfigurationInterface_1
+Global AdminConfigurationInterface__sinit = 0;
+! jfn AdminConfigurationInterface__clinit 0
+[ AdminConfigurationInterface__clinit;
+    if ((AdminConfigurationInterface__sinit ~= 0)) {
+        return 0;
+    }
+    AdminConfigurationInterface__sinit = 1;
+    return 0;
+    return 0;
+];
+

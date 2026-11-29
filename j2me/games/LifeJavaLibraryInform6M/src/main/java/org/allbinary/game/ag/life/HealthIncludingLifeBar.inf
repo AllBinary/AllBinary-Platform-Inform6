@@ -1,0 +1,126 @@
+! jpackage org.allbinary.game.ag.life
+! jclass HealthIncludingLifeBar extends Paintable implements HealthListenerInterface
+! jfield HealthIncludingLifeBar animationInterface life healthInterface allbinaryLayer
+Global HealthIncludingLifeBar__sinit = 0;
+! jfn HealthIncludingLifeBar__clinit 0
+[ HealthIncludingLifeBar__clinit;
+    if ((HealthIncludingLifeBar__sinit ~= 0)) {
+        return 0;
+    }
+    HealthIncludingLifeBar__sinit = 1;
+    Paintable__clinit();
+    return 0;
+    return 0;
+];
+! jfn HealthIncludingLifeBar__initFields 1
+[ HealthIncludingLifeBar__initFields this;
+    return 0;
+    return 0;
+];
+! jfn HealthIncludingLifeBar__s_createHealthIncludingLifeBar_5__pOOOII 5
+[ HealthIncludingLifeBar__s_createHealthIncludingLifeBar_5__pOOOII p_layerInterface p_life p_healthInterface p_location p_direction l_layerInterface l_life l_healthInterface l_location l_direction;
+    HealthIncludingLifeBar__clinit();
+    l_layerInterface = p_layerInterface;
+    l_life = p_life;
+    l_healthInterface = p_healthInterface;
+    l_location = p_location;
+    l_direction = p_direction;
+    return HealthIncludingLifeBar__new_5(l_layerInterface, l_life, l_healthInterface, HealthBarTwodAnimation__new_2(l_layerInterface, l_location), l_direction);
+    return 0;
+    return 0;
+];
+! jfn HealthIncludingLifeBar__init_5 6
+[ HealthIncludingLifeBar__init_5 this p_layerInterface p_life p_healthInterface p_animationInterface p_direction l_layerInterface l_life l_healthInterface l_animationInterface l_direction;
+    l_layerInterface = p_layerInterface;
+    l_life = p_life;
+    l_healthInterface = p_healthInterface;
+    l_animationInterface = p_animationInterface;
+    l_direction = p_direction;
+    Paintable__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    HealthIncludingLifeBar__initFields(this);
+    HealthIncludingLifeBar__uset_allbinaryLayer(this, l_layerInterface);
+    HealthIncludingLifeBar__uset_animationInterface(this, l_animationInterface);
+    HealthIncludingLifeBar__uset_life(this, l_life);
+    HealthIncludingLifeBar__uset_healthInterface(this, l_healthInterface);
+    jm_addListener_1__hO(HealthIncludingLifeBar__uget_healthInterface(this), this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_onHealthChange_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn HealthIncludingLifeBar__new_5 5
+[ HealthIncludingLifeBar__new_5 p_layerInterface p_life p_healthInterface p_animationInterface p_direction this;
+    HealthIncludingLifeBar__clinit();
+    this = jnew(jcid_HealthIncludingLifeBar, jsize_HealthIncludingLifeBar);
+    HealthIncludingLifeBar__init_5(this, p_layerInterface, p_life, p_healthInterface, p_animationInterface, p_direction);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn HealthIncludingLifeBar__m_onHealthChange_0 1
+[ HealthIncludingLifeBar__m_onHealthChange_0 this;
+    jm_onHealthChange_1__hI(HealthIncludingLifeBar__uget_animationInterface(this), jidiv(((((jm_getHealth_0(HealthIncludingLifeBar__uget_healthInterface(this)) + ((jm_getMaxHealth_0(HealthIncludingLifeBar__uget_healthInterface(this)) * jm_get_0(HealthIncludingLifeBar__uget_life(this)))))) * jm_getWidth_0(HealthIncludingLifeBar__uget_allbinaryLayer(this)))), ((jm_getMaxHealth_0(HealthIncludingLifeBar__uget_healthInterface(this)) + ((jm_getMaxHealth_0(HealthIncludingLifeBar__uget_healthInterface(this)) * jm_getStartLives_0(HealthIncludingLifeBar__uget_life(this))))))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn HealthIncludingLifeBar__m_paint_1__pO 2
+[ HealthIncludingLifeBar__m_paint_1__pO this p_graphics l_graphics;
+    l_graphics = p_graphics;
+    jm_paintXY_3__hOII(HealthIncludingLifeBar__uget_animationInterface(this), l_graphics, 0, 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn HealthIncludingLifeBar__m_paintThreed_1__pO 2
+[ HealthIncludingLifeBar__m_paintThreed_1__pO this p_graphics l_graphics;
+    l_graphics = p_graphics;
+    jm_paintThreedXYZ_4__hOIII(HealthIncludingLifeBar__uget_animationInterface(this), l_graphics, 0, 0, 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall HealthBarTwodAnimation__new_2 2
+! jcall HealthIncludingLifeBar__clinit 0
+! jcall HealthIncludingLifeBar__initFields 1
+! jcall HealthIncludingLifeBar__init_5 6
+! jcall HealthIncludingLifeBar__new_5 5
+! jcall HealthIncludingLifeBar__uget_allbinaryLayer 1
+! jcall HealthIncludingLifeBar__uget_animationInterface 1
+! jcall HealthIncludingLifeBar__uget_healthInterface 1
+! jcall HealthIncludingLifeBar__uget_life 1
+! jcall HealthIncludingLifeBar__uset_allbinaryLayer 2
+! jcall HealthIncludingLifeBar__uset_animationInterface 2
+! jcall HealthIncludingLifeBar__uset_healthInterface 2
+! jcall HealthIncludingLifeBar__uset_life 2
+! jcall Paintable__clinit 0
+! jcall Paintable__init_0 1
+! jcall jidiv 2
+! jcall jm_addListener_1__hO 2
+! jcall jm_getHealth_0 1
+! jcall jm_getMaxHealth_0 1
+! jcall jm_getStartLives_0 1
+! jcall jm_getWidth_0 1
+! jcall jm_get_0 1
+! jcall jm_onHealthChange_0 1
+! jcall jm_onHealthChange_1__hI 2
+! jcall jm_paintThreedXYZ_4__hOIII 5
+! jcall jm_paintXY_3__hOII 4
+! jcall jnew 2
+

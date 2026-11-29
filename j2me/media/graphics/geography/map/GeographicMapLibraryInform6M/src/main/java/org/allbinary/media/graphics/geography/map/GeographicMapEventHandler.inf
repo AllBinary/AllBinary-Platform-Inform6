@@ -1,0 +1,171 @@
+! jpackage org.allbinary.media.graphics.geography.map
+! jclass GeographicMapEventHandler extends BasicEventHandler
+! jfield GeographicMapEventHandler list
+Global GeographicMapEventHandler__sinit = 0;
+Global GeographicMapEventHandler__sv_instance = 0;
+! jfn GeographicMapEventHandler__sget_instance 0
+[ GeographicMapEventHandler__sget_instance;
+    GeographicMapEventHandler__clinit();
+    return GeographicMapEventHandler__sv_instance;
+    return 0;
+];
+! jfn GeographicMapEventHandler__sset_instance 1
+[ GeographicMapEventHandler__sset_instance v;
+    GeographicMapEventHandler__clinit();
+    GeographicMapEventHandler__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn GeographicMapEventHandler__clinit 0
+[ GeographicMapEventHandler__clinit;
+    if ((GeographicMapEventHandler__sinit ~= 0)) {
+        return 0;
+    }
+    GeographicMapEventHandler__sinit = 1;
+    BasicEventHandler__clinit();
+    GeographicMapEventHandler__sv_instance = GeographicMapEventHandler__new_0();
+    return 0;
+    return 0;
+];
+! jfn GeographicMapEventHandler__initFields 1
+[ GeographicMapEventHandler__initFields this;
+    GeographicMapEventHandler__uset_list(this, BasicArrayListD__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GeographicMapEventHandler__s_getInstance_0 0
+[ GeographicMapEventHandler__s_getInstance_0;
+    GeographicMapEventHandler__clinit();
+    return GeographicMapEventHandler__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn GeographicMapEventHandler__init_0 1
+[ GeographicMapEventHandler__init_0 this;
+    BasicEventHandler__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GeographicMapEventHandler__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn GeographicMapEventHandler__new_0 0
+[ GeographicMapEventHandler__new_0 this;
+    GeographicMapEventHandler__clinit();
+    this = jnew(jcid_GeographicMapEventHandler, jsize_GeographicMapEventHandler);
+    GeographicMapEventHandler__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn GeographicMapEventHandler__m_addListener_1__pO 2
+[ GeographicMapEventHandler__m_addListener_1__pO this p_gameLayer l_gameLayer;
+    l_gameLayer = p_gameLayer;
+    if ((~~ jm_contains_1__hO(GeographicMapEventHandler__uget_list(this), l_gameLayer))) {
+        jm_add_1__hO(GeographicMapEventHandler__uget_list(this), l_gameLayer);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn GeographicMapEventHandler__m_removeAllListeners_0 1
+[ GeographicMapEventHandler__m_removeAllListeners_0 this;
+    jm_clear_0(GeographicMapEventHandler__uget_list(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicEventHandler__m_removeAllListeners_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GeographicMapEventHandler__m_removeListener_1__pO 2
+[ GeographicMapEventHandler__m_removeListener_1__pO this p_eventListenerInterface l_eventListenerInterface;
+    l_eventListenerInterface = p_eventListenerInterface;
+    jm_remove_1__hO(GeographicMapEventHandler__uget_list(this), l_eventListenerInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GeographicMapEventHandler__m_fireEvent_0 1
+[ GeographicMapEventHandler__m_fireEvent_0 this l_index jfirst_N69961 l_gameLayer l_e;
+    l_index = jm_size_0(GeographicMapEventHandler__uget_list(this));
+    jfirst_N69961 = 1;
+    while (1) {
+        jfirst_N69961 = 0;
+        if ((~~ ((--l_index) >= 0))) {
+            break;
+        }
+        while (1) {
+            l_gameLayer = jm_get_1__hI(GeographicMapEventHandler__uget_list(this), l_index);
+            if ((jexc ~= 0)) {
+                break;
+            }
+            jm_move_0(l_gameLayer);
+            if ((jexc ~= 0)) {
+                break;
+            }
+            break;
+        }
+        if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+            l_e = jexc;
+            jexc = 0;
+            jm_put_4__hSOSU(GeographicMapEventHandler__uget_logUtil(this), jgetf_EXCEPTION(GeographicMapEventHandler__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e);
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall BasicArrayListD__new_0 0
+! jcall BasicEventHandler__clinit 0
+! jcall BasicEventHandler__init_0 1
+! jcall BasicEventHandler__m_removeAllListeners_0 1
+! jcall BasicEventHandler__m_removeListener_1__hO 2
+! jcall EventStrings__s_getInstance_0 0
+! jcall GeographicMapEventHandler__clinit 0
+! jcall GeographicMapEventHandler__initFields 1
+! jcall GeographicMapEventHandler__init_0 1
+! jcall GeographicMapEventHandler__new_0 0
+! jcall GeographicMapEventHandler__sget_instance 0
+! jcall GeographicMapEventHandler__uget_commonStrings 1
+! jcall GeographicMapEventHandler__uget_list 1
+! jcall GeographicMapEventHandler__uget_logUtil 1
+! jcall GeographicMapEventHandler__uset_list 2
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_FIRE_EVENT 1
+! jcall jm_add_1__hO 2
+! jcall jm_clear_0 1
+! jcall jm_contains_1__hO 2
+! jcall jm_get_1__hI 2
+! jcall jm_move_0 1
+! jcall jm_put_4__hSOSU 5
+! jcall jm_remove_1__hO 2
+! jcall jm_size_0 1
+! jcall jnew 2
+! jcall jr_catch 1
+

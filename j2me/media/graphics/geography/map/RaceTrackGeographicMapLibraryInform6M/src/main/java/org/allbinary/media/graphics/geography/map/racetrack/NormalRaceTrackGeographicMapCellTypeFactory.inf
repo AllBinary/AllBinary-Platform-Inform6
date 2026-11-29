@@ -1,0 +1,83 @@
+! jpackage org.allbinary.media.graphics.geography.map.racetrack
+! jclass NormalRaceTrackGeographicMapCellTypeFactory extends RaceTrackGeographicMapCellTypeFactory
+Global NormalRaceTrackGeographicMapCellTypeFactory__sinit = 0;
+Global NormalRaceTrackGeographicMapCellTypeFactory__sv_instanceC = 0;
+! jfn NormalRaceTrackGeographicMapCellTypeFactory__sget_instanceC 0
+[ NormalRaceTrackGeographicMapCellTypeFactory__sget_instanceC;
+    NormalRaceTrackGeographicMapCellTypeFactory__clinit();
+    return NormalRaceTrackGeographicMapCellTypeFactory__sv_instanceC;
+    return 0;
+];
+! jfn NormalRaceTrackGeographicMapCellTypeFactory__sset_instanceC 1
+[ NormalRaceTrackGeographicMapCellTypeFactory__sset_instanceC v;
+    NormalRaceTrackGeographicMapCellTypeFactory__clinit();
+    NormalRaceTrackGeographicMapCellTypeFactory__sv_instanceC = v;
+    return v;
+    return 0;
+];
+! jfn NormalRaceTrackGeographicMapCellTypeFactory__clinit 0
+[ NormalRaceTrackGeographicMapCellTypeFactory__clinit;
+    if ((NormalRaceTrackGeographicMapCellTypeFactory__sinit ~= 0)) {
+        return 0;
+    }
+    NormalRaceTrackGeographicMapCellTypeFactory__sinit = 1;
+    RaceTrackGeographicMapCellTypeFactory__clinit();
+    NormalRaceTrackGeographicMapCellTypeFactory__sv_instanceC = NormalRaceTrackGeographicMapCellTypeFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn NormalRaceTrackGeographicMapCellTypeFactory__initFields 1
+[ NormalRaceTrackGeographicMapCellTypeFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn NormalRaceTrackGeographicMapCellTypeFactory__s_getInstance_0 0
+[ NormalRaceTrackGeographicMapCellTypeFactory__s_getInstance_0;
+    NormalRaceTrackGeographicMapCellTypeFactory__clinit();
+    return NormalRaceTrackGeographicMapCellTypeFactory__sget_instanceC();
+    return 0;
+    return 0;
+];
+! jfn NormalRaceTrackGeographicMapCellTypeFactory__init_0 1
+[ NormalRaceTrackGeographicMapCellTypeFactory__init_0 this;
+    RaceTrackGeographicMapCellTypeFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    NormalRaceTrackGeographicMapCellTypeFactory__initFields(this);
+    NormalRaceTrackGeographicMapCellTypeFactory__uset_EMPTY_CELL_TYPE(this, jgetf_EMPTY_CELL_TYPE(EmptyRaceRaceTrackGeographicMapCellTypeFactory__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    NormalRaceTrackGeographicMapCellTypeFactory__uset_EASY_CELL_TYPE(this, NormalRaceTrackGeographicMapCellTypeFactory__uget_EMPTY_CELL_TYPE(this));
+    NormalRaceTrackGeographicMapCellTypeFactory__uset_FINISH_LINE_ROAD_CELL_TYPE(this, NormalRaceTrackGeographicMapCellTypeFactory__uget_DEFAULT_FINISH_LINE_ROAD_CELL_TYPE(this));
+    return 0;
+    return 0;
+];
+! jfn NormalRaceTrackGeographicMapCellTypeFactory__new_0 0
+[ NormalRaceTrackGeographicMapCellTypeFactory__new_0 this;
+    NormalRaceTrackGeographicMapCellTypeFactory__clinit();
+    this = jnew(jcid_NormalRaceTrackGeographicMapCellTypeFactory, jsize_NormalRaceTrackGeographicMapCellTypeFactory);
+    NormalRaceTrackGeographicMapCellTypeFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall EmptyRaceRaceTrackGeographicMapCellTypeFactory__s_getInstance_0 0
+! jcall NormalRaceTrackGeographicMapCellTypeFactory__clinit 0
+! jcall NormalRaceTrackGeographicMapCellTypeFactory__initFields 1
+! jcall NormalRaceTrackGeographicMapCellTypeFactory__init_0 1
+! jcall NormalRaceTrackGeographicMapCellTypeFactory__new_0 0
+! jcall NormalRaceTrackGeographicMapCellTypeFactory__sget_instanceC 0
+! jcall NormalRaceTrackGeographicMapCellTypeFactory__uget_DEFAULT_FINISH_LINE_ROAD_CELL_TYPE 1
+! jcall NormalRaceTrackGeographicMapCellTypeFactory__uget_EMPTY_CELL_TYPE 1
+! jcall NormalRaceTrackGeographicMapCellTypeFactory__uset_EASY_CELL_TYPE 2
+! jcall NormalRaceTrackGeographicMapCellTypeFactory__uset_EMPTY_CELL_TYPE 2
+! jcall NormalRaceTrackGeographicMapCellTypeFactory__uset_FINISH_LINE_ROAD_CELL_TYPE 2
+! jcall RaceTrackGeographicMapCellTypeFactory__clinit 0
+! jcall RaceTrackGeographicMapCellTypeFactory__init_0 1
+! jcall jgetf_EMPTY_CELL_TYPE 1
+! jcall jnew 2
+

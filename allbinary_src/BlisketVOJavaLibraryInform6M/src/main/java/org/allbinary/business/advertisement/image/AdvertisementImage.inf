@@ -1,0 +1,68 @@
+! jpackage org.allbinary.business.advertisement.image
+! jclass AdvertisementImage extends Object implements AdvertisementImageInterface
+! jfield AdvertisementImage imageFileName imageUrl constraint
+Global AdvertisementImage__sinit = 0;
+! jfn AdvertisementImage__clinit 0
+[ AdvertisementImage__clinit;
+    if ((AdvertisementImage__sinit ~= 0)) {
+        return 0;
+    }
+    AdvertisementImage__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn AdvertisementImage__initFields 1
+[ AdvertisementImage__initFields this;
+    return 0;
+    return 0;
+];
+! jfn AdvertisementImage__init_0 1
+[ AdvertisementImage__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AdvertisementImage__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn AdvertisementImage__new_0 0
+[ AdvertisementImage__new_0 this;
+    AdvertisementImage__clinit();
+    this = jnew(jcid_AdvertisementImage, jsize_AdvertisementImage);
+    AdvertisementImage__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AdvertisementImage__m_getFileName_0 1
+[ AdvertisementImage__m_getFileName_0 this;
+    return AdvertisementImage__uget_imageFileName(this);
+    return 0;
+    return 0;
+];
+! jfn AdvertisementImage__m_getUrl_0 1
+[ AdvertisementImage__m_getUrl_0 this;
+    return AdvertisementImage__uget_imageUrl(this);
+    return 0;
+    return 0;
+];
+! jfn AdvertisementImage__m_getTwoDimensionalConstraint_0 1
+[ AdvertisementImage__m_getTwoDimensionalConstraint_0 this;
+    return AdvertisementImage__uget_constraint(this);
+    return 0;
+    return 0;
+];
+! jcall AdvertisementImage__clinit 0
+! jcall AdvertisementImage__initFields 1
+! jcall AdvertisementImage__init_0 1
+! jcall AdvertisementImage__uget_constraint 1
+! jcall AdvertisementImage__uget_imageFileName 1
+! jcall AdvertisementImage__uget_imageUrl 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

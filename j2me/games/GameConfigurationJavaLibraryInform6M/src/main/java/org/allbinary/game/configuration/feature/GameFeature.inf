@@ -1,0 +1,47 @@
+! jpackage org.allbinary.game.configuration.feature
+! jclass GameFeature extends Feature
+Global GameFeature__sinit = 0;
+! jfn GameFeature__clinit 0
+[ GameFeature__clinit;
+    if ((GameFeature__sinit ~= 0)) {
+        return 0;
+    }
+    GameFeature__sinit = 1;
+    Feature__clinit();
+    return 0;
+    return 0;
+];
+! jfn GameFeature__initFields 1
+[ GameFeature__initFields this;
+    return 0;
+    return 0;
+];
+! jfn GameFeature__init_1 2
+[ GameFeature__init_1 this p_name l_name;
+    l_name = p_name;
+    Feature__init_1(this, l_name);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GameFeature__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn GameFeature__new_1 1
+[ GameFeature__new_1 p_name this;
+    GameFeature__clinit();
+    this = jnew(jcid_GameFeature, jsize_GameFeature);
+    GameFeature__init_1(this, p_name);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall Feature__clinit 0
+! jcall Feature__init_1 2
+! jcall GameFeature__clinit 0
+! jcall GameFeature__initFields 1
+! jcall GameFeature__init_1 2
+! jcall jnew 2
+

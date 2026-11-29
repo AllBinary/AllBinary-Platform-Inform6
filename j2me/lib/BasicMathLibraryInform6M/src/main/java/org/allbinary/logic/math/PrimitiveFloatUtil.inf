@@ -1,0 +1,54 @@
+! jpackage org.allbinary.logic.math
+! jclass PrimitiveFloatUtil extends Object
+Global PrimitiveFloatUtil__sinit = 0;
+! jfn PrimitiveFloatUtil__clinit 0
+[ PrimitiveFloatUtil__clinit;
+    if ((PrimitiveFloatUtil__sinit ~= 0)) {
+        return 0;
+    }
+    PrimitiveFloatUtil__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn PrimitiveFloatUtil__initFields 1
+[ PrimitiveFloatUtil__initFields this;
+    return 0;
+    return 0;
+];
+! jfn PrimitiveFloatUtil__init_0 1
+[ PrimitiveFloatUtil__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PrimitiveFloatUtil__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn PrimitiveFloatUtil__new_0 0
+[ PrimitiveFloatUtil__new_0 this;
+    PrimitiveFloatUtil__clinit();
+    this = jnew(jcid_PrimitiveFloatUtil, jsize_PrimitiveFloatUtil);
+    PrimitiveFloatUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn PrimitiveFloatUtil__s_getArrayInstance_0 0
+[ PrimitiveFloatUtil__s_getArrayInstance_0;
+    PrimitiveFloatUtil__clinit();
+    return jr_newArray(0);
+    return 0;
+    return 0;
+];
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall PrimitiveFloatUtil__clinit 0
+! jcall PrimitiveFloatUtil__initFields 1
+! jcall PrimitiveFloatUtil__init_0 1
+! jcall jnew 2
+! jcall jr_newArray 1
+

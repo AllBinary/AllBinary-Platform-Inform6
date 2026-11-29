@@ -1,0 +1,266 @@
+! jpackage org.allbinary.game.part
+! jclass CountedLayerInterfaceFactoryPart extends Object implements PartInterface UpdateMyFontInterface
+! jfield CountedLayerInterfaceFactoryPart updateMyFontProcessor myFontProcessor animationInterface total totalString xOffset countedPickedUpLayerInterfaceFactory primitiveLongUtil
+Global CountedLayerInterfaceFactoryPart__sinit = 0;
+Global CountedLayerInterfaceFactoryPart__sv_NULL_COUNTED_LAYER_INTERFACE_FACTORY = 0;
+! jfn CountedLayerInterfaceFactoryPart__sget_NULL_COUNTED_LAYER_INTERFACE_FACTORY 0
+[ CountedLayerInterfaceFactoryPart__sget_NULL_COUNTED_LAYER_INTERFACE_FACTORY;
+    CountedLayerInterfaceFactoryPart__clinit();
+    return CountedLayerInterfaceFactoryPart__sv_NULL_COUNTED_LAYER_INTERFACE_FACTORY;
+    return 0;
+];
+! jfn CountedLayerInterfaceFactoryPart__sset_NULL_COUNTED_LAYER_INTERFACE_FACTORY 1
+[ CountedLayerInterfaceFactoryPart__sset_NULL_COUNTED_LAYER_INTERFACE_FACTORY v;
+    CountedLayerInterfaceFactoryPart__clinit();
+    CountedLayerInterfaceFactoryPart__sv_NULL_COUNTED_LAYER_INTERFACE_FACTORY = v;
+    return v;
+    return 0;
+];
+! jfn CountedLayerInterfaceFactoryPart__clinit 0
+[ CountedLayerInterfaceFactoryPart__clinit;
+    if ((CountedLayerInterfaceFactoryPart__sinit ~= 0)) {
+        return 0;
+    }
+    CountedLayerInterfaceFactoryPart__sinit = 1;
+    Object__clinit();
+    CountedLayerInterfaceFactoryPart__sv_NULL_COUNTED_LAYER_INTERFACE_FACTORY = CountedLayerInterfaceFactoryPart__new_2(0, CountedPickedUpLayerInterfaceFactory__sget_NULL_COUNTED_PICKUP_LAYER_FACTORY());
+    return 0;
+    return 0;
+];
+! jfn CountedLayerInterfaceFactoryPart__initFields 1
+[ CountedLayerInterfaceFactoryPart__initFields this;
+    CountedLayerInterfaceFactoryPart__uset_updateMyFontProcessor(this, UpdateMyFontProcessor__new_1(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CountedLayerInterfaceFactoryPart__uset_myFontProcessor(this, CountedLayerInterfaceFactoryPart__uget_updateMyFontProcessor(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CountedLayerInterfaceFactoryPart__uset_animationInterface(this, jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CountedLayerInterfaceFactoryPart__uset_totalString(this, jgetf_NULL_CHAR_ARRAY(NullUtil__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CountedLayerInterfaceFactoryPart__uset_countedPickedUpLayerInterfaceFactory(this, CountedPickedUpLayerInterfaceFactory__sget_NULL_COUNTED_PICKUP_LAYER_FACTORY());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn CountedLayerInterfaceFactoryPart__init_2 3
+[ CountedLayerInterfaceFactoryPart__init_2 this p_total p_countedPickedUpLayerInterfaceFactory l_total l_countedPickedUpLayerInterfaceFactory;
+    l_total = p_total;
+    l_countedPickedUpLayerInterfaceFactory = p_countedPickedUpLayerInterfaceFactory;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CountedLayerInterfaceFactoryPart__initFields(this);
+    CountedLayerInterfaceFactoryPart__uset_primitiveLongUtil(this, PrimitiveLongUtil__s_createPowerOfTen_1__hI(1000));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_init_2__hIO(this, l_total, l_countedPickedUpLayerInterfaceFactory);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn CountedLayerInterfaceFactoryPart__new_2 2
+[ CountedLayerInterfaceFactoryPart__new_2 p_total p_countedPickedUpLayerInterfaceFactory this;
+    CountedLayerInterfaceFactoryPart__clinit();
+    this = jnew(jcid_CountedLayerInterfaceFactoryPart, jsize_CountedLayerInterfaceFactoryPart);
+    CountedLayerInterfaceFactoryPart__init_2(this, p_total, p_countedPickedUpLayerInterfaceFactory);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO 2
+[ CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO this p_graphics l_graphics l_font;
+    l_graphics = p_graphics;
+    l_font = jm_getFont_0(l_graphics);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setXOffset_1__hI(this, (jm_charsWidth_3__hAII(l_font, CountedLayerInterfaceFactoryPart__uget_totalString(this), 0, jm_getCurrentTotalDigits_0(CountedLayerInterfaceFactoryPart__uget_primitiveLongUtil(this))) + (jishr(jm_getSize_0(l_font), 1))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CountedLayerInterfaceFactoryPart__uset_myFontProcessor(this, MyFontProcessor__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn CountedLayerInterfaceFactoryPart__m_init_2__pIO 3
+[ CountedLayerInterfaceFactoryPart__m_init_2__pIO this p_total p_countedPickedUpLayerInterfaceFactory l_total l_countedPickedUpLayerInterfaceFactory;
+    l_total = p_total;
+    l_countedPickedUpLayerInterfaceFactory = p_countedPickedUpLayerInterfaceFactory;
+    jm_setCountedPickedUpLayerInterfaceFactory_1__hO(this, l_countedPickedUpLayerInterfaceFactory);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CountedLayerInterfaceFactoryPart__uset_total(this, l_total);
+    return 0;
+    return 0;
+];
+! jfn CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII 5
+[ CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII this p_hashtable p_x p_y p_z l_hashtable l_x l_y l_z;
+    l_hashtable = p_hashtable;
+    l_x = p_x;
+    l_y = p_y;
+    l_z = p_z;
+    if ((CountedLayerInterfaceFactoryPart__uget_total(this) > 0)) {
+        jm_setTotal_1__hI(this, (CountedLayerInterfaceFactoryPart__uget_total(this) - 1));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        return jm_getNextInstance_4__hOIII(jm_getCountedPickedUpLayerInterfaceFactory_0(this), l_hashtable, l_x, l_y, l_z);
+    }
+    else {
+        jthrow(Exception__new_1(jr_str(jr_lit(jls_fd01e41b821a1360))));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn CountedLayerInterfaceFactoryPart__m_getTotal_0 1
+[ CountedLayerInterfaceFactoryPart__m_getTotal_0 this;
+    return CountedLayerInterfaceFactoryPart__uget_total(this);
+    return 0;
+    return 0;
+];
+! jfn CountedLayerInterfaceFactoryPart__m_setTotal_1__pI 2
+[ CountedLayerInterfaceFactoryPart__m_setTotal_1__pI this p_total l_total;
+    l_total = p_total;
+    CountedLayerInterfaceFactoryPart__uset_total(this, l_total);
+    CountedLayerInterfaceFactoryPart__uset_totalString(this, jm_getCharArray_1__hI(CountedLayerInterfaceFactoryPart__uget_primitiveLongUtil(this), l_total));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CountedLayerInterfaceFactoryPart__uset_myFontProcessor(this, CountedLayerInterfaceFactoryPart__uget_updateMyFontProcessor(this));
+    return 0;
+    return 0;
+];
+! jfn CountedLayerInterfaceFactoryPart__m_paint_1__pO 2
+[ CountedLayerInterfaceFactoryPart__m_paint_1__pO this p_graphics l_graphics;
+    l_graphics = p_graphics;
+    jm_process_1__hO(CountedLayerInterfaceFactoryPart__uget_myFontProcessor(this), l_graphics);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn CountedLayerInterfaceFactoryPart__m_paintThreed_1__pO 2
+[ CountedLayerInterfaceFactoryPart__m_paintThreed_1__pO this p_graphics l_graphics;
+    l_graphics = p_graphics;
+    return 0;
+    return 0;
+];
+! jfn CountedLayerInterfaceFactoryPart__m_getAnimationInterface_0 1
+[ CountedLayerInterfaceFactoryPart__m_getAnimationInterface_0 this;
+    return CountedLayerInterfaceFactoryPart__uget_animationInterface(this);
+    return 0;
+    return 0;
+];
+! jfn CountedLayerInterfaceFactoryPart__m_setAnimationInterface_1__pO 2
+[ CountedLayerInterfaceFactoryPart__m_setAnimationInterface_1__pO this p_animationInterface l_animationInterface;
+    l_animationInterface = p_animationInterface;
+    CountedLayerInterfaceFactoryPart__uset_animationInterface(this, l_animationInterface);
+    return 0;
+    return 0;
+];
+! jfn CountedLayerInterfaceFactoryPart__m_getXOffset_0 1
+[ CountedLayerInterfaceFactoryPart__m_getXOffset_0 this;
+    return CountedLayerInterfaceFactoryPart__uget_xOffset(this);
+    return 0;
+    return 0;
+];
+! jfn CountedLayerInterfaceFactoryPart__m_setXOffset_1__pI 2
+[ CountedLayerInterfaceFactoryPart__m_setXOffset_1__pI this p_totalStringWidth l_totalStringWidth;
+    l_totalStringWidth = p_totalStringWidth;
+    CountedLayerInterfaceFactoryPart__uset_xOffset(this, l_totalStringWidth);
+    return 0;
+    return 0;
+];
+! jfn CountedLayerInterfaceFactoryPart__m_getTotalString_0 1
+[ CountedLayerInterfaceFactoryPart__m_getTotalString_0 this;
+    return CountedLayerInterfaceFactoryPart__uget_totalString(this);
+    return 0;
+    return 0;
+];
+! jfn CountedLayerInterfaceFactoryPart__m_getCountedPickedUpLayerInterfaceFactory_0 1
+[ CountedLayerInterfaceFactoryPart__m_getCountedPickedUpLayerInterfaceFactory_0 this;
+    return CountedLayerInterfaceFactoryPart__uget_countedPickedUpLayerInterfaceFactory(this);
+    return 0;
+    return 0;
+];
+! jfn CountedLayerInterfaceFactoryPart__m_setCountedPickedUpLayerInterfaceFactory_1__pO 2
+[ CountedLayerInterfaceFactoryPart__m_setCountedPickedUpLayerInterfaceFactory_1__pO this p_countedPickedUpLayerInterfaceFactory l_countedPickedUpLayerInterfaceFactory;
+    l_countedPickedUpLayerInterfaceFactory = p_countedPickedUpLayerInterfaceFactory;
+    CountedLayerInterfaceFactoryPart__uset_countedPickedUpLayerInterfaceFactory(this, l_countedPickedUpLayerInterfaceFactory);
+    return 0;
+    return 0;
+];
+! jstr jls_fd01e41b821a1360 78 111 32 109 111 114 101 32 108 101 102 116 46 32 67 111 117 108 100 32 117 115 101 32 97 32 108 105 115 116 101 110 101 114 32 116 111 32 97 117 116 111 109 97 116 105 99 97 108 108 121 32 114 101 109 111 118 101
+! jcall CountedLayerInterfaceFactoryPart__clinit 0
+! jcall CountedLayerInterfaceFactoryPart__initFields 1
+! jcall CountedLayerInterfaceFactoryPart__init_2 3
+! jcall CountedLayerInterfaceFactoryPart__new_2 2
+! jcall CountedLayerInterfaceFactoryPart__uget_animationInterface 1
+! jcall CountedLayerInterfaceFactoryPart__uget_countedPickedUpLayerInterfaceFactory 1
+! jcall CountedLayerInterfaceFactoryPart__uget_myFontProcessor 1
+! jcall CountedLayerInterfaceFactoryPart__uget_primitiveLongUtil 1
+! jcall CountedLayerInterfaceFactoryPart__uget_total 1
+! jcall CountedLayerInterfaceFactoryPart__uget_totalString 1
+! jcall CountedLayerInterfaceFactoryPart__uget_updateMyFontProcessor 1
+! jcall CountedLayerInterfaceFactoryPart__uget_xOffset 1
+! jcall CountedLayerInterfaceFactoryPart__uset_animationInterface 2
+! jcall CountedLayerInterfaceFactoryPart__uset_countedPickedUpLayerInterfaceFactory 2
+! jcall CountedLayerInterfaceFactoryPart__uset_myFontProcessor 2
+! jcall CountedLayerInterfaceFactoryPart__uset_primitiveLongUtil 2
+! jcall CountedLayerInterfaceFactoryPart__uset_total 2
+! jcall CountedLayerInterfaceFactoryPart__uset_totalString 2
+! jcall CountedLayerInterfaceFactoryPart__uset_updateMyFontProcessor 2
+! jcall CountedLayerInterfaceFactoryPart__uset_xOffset 2
+! jcall CountedPickedUpLayerInterfaceFactory__sget_NULL_COUNTED_PICKUP_LAYER_FACTORY 0
+! jcall Exception__new_1 1
+! jcall MyFontProcessor__s_getInstance_0 0
+! jcall NullAnimationFactory__s_getFactoryInstance_0 0
+! jcall NullUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall PrimitiveLongUtil__s_createPowerOfTen_1__hI 1
+! jcall UpdateMyFontProcessor__new_1 1
+! jcall jgetf_NULL_CHAR_ARRAY 1
+! jcall jishr 2
+! jcall jm_charsWidth_3__hAII 4
+! jcall jm_getCharArray_1__hI 2
+! jcall jm_getCountedPickedUpLayerInterfaceFactory_0 1
+! jcall jm_getCurrentTotalDigits_0 1
+! jcall jm_getFont_0 1
+! jcall jm_getInstance_1__hI 2
+! jcall jm_getNextInstance_4__hOIII 5
+! jcall jm_getSize_0 1
+! jcall jm_init_2__hIO 3
+! jcall jm_process_1__hO 2
+! jcall jm_setCountedPickedUpLayerInterfaceFactory_1__hO 2
+! jcall jm_setTotal_1__hI 2
+! jcall jm_setXOffset_1__hI 2
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jthrow 1
+

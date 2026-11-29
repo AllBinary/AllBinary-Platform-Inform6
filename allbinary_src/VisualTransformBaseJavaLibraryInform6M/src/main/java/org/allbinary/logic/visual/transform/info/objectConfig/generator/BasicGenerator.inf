@@ -1,0 +1,77 @@
+! jpackage org.allbinary.logic.visual.transform.info.objectConfig.generator
+! jclass BasicGenerator extends TransformInfoObjectConfigGenerator
+! jfield BasicGenerator logUtil
+Global BasicGenerator__sinit = 0;
+! jfn BasicGenerator__clinit 0
+[ BasicGenerator__clinit;
+    if ((BasicGenerator__sinit ~= 0)) {
+        return 0;
+    }
+    BasicGenerator__sinit = 1;
+    TransformInfoObjectConfigGenerator__clinit();
+    return 0;
+    return 0;
+];
+! jfn BasicGenerator__initFields 1
+[ BasicGenerator__initFields this;
+    BasicGenerator__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BasicGenerator__init_0 1
+[ BasicGenerator__init_0 this;
+    TransformInfoObjectConfigGenerator__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicGenerator__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn BasicGenerator__new_0 0
+[ BasicGenerator__new_0 this;
+    BasicGenerator__clinit();
+    this = jnew(jcid_BasicGenerator, jsize_BasicGenerator);
+    BasicGenerator__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn BasicGenerator__m_process_1__pS 2
+[ BasicGenerator__m_process_1__pS this p_input l_input;
+    l_input = p_input;
+    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(BasicGenerator__uget_logUtil(this), jr_str(jr_lit(jls_643562a9ae7099c8)), this, jgetf_PROCESS(BasicGenerator__uget_commonStrings(this)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return l_input;
+    return 0;
+    return 0;
+];
+! jstr jls_643562a9ae7099c8 80 114 111 99 101 115 115 105 110 103
+! jcall BasicGenerator__clinit 0
+! jcall BasicGenerator__initFields 1
+! jcall BasicGenerator__init_0 1
+! jcall BasicGenerator__uget_commonStrings 1
+! jcall BasicGenerator__uget_logUtil 1
+! jcall BasicGenerator__uset_logUtil 2
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall TransformInfoObjectConfigGenerator__clinit 0
+! jcall TransformInfoObjectConfigGenerator__init_0 1
+! jcall jgetf_PROCESS 1
+! jcall jgetf_VIEW 1
+! jcall jm_contains_1__hU 2
+! jcall jm_putF_3__hSOS 4
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

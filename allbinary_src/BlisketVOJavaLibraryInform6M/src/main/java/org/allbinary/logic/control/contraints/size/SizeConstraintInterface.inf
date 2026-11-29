@@ -1,0 +1,13 @@
+! jpackage org.allbinary.logic.control.contraints.size
+! jinterface SizeConstraintInterface extends MinMaxIntConstraintInterface
+Global SizeConstraintInterface__sinit = 0;
+! jfn SizeConstraintInterface__clinit 0
+[ SizeConstraintInterface__clinit;
+    if ((SizeConstraintInterface__sinit ~= 0)) {
+        return 0;
+    }
+    SizeConstraintInterface__sinit = 1;
+    return 0;
+    return 0;
+];
+

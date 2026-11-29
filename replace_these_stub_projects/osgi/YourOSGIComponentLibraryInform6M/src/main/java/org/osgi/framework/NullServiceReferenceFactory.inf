@@ -1,0 +1,76 @@
+! jpackage org.osgi.framework
+! jclass NullServiceReferenceFactory extends Object
+! jfield NullServiceReferenceFactory NULL_SERVICE_REFERENCE
+Global NullServiceReferenceFactory__sinit = 0;
+Global NullServiceReferenceFactory__sv_instance = 0;
+! jfn NullServiceReferenceFactory__sget_instance 0
+[ NullServiceReferenceFactory__sget_instance;
+    NullServiceReferenceFactory__clinit();
+    return NullServiceReferenceFactory__sv_instance;
+    return 0;
+];
+! jfn NullServiceReferenceFactory__sset_instance 1
+[ NullServiceReferenceFactory__sset_instance v;
+    NullServiceReferenceFactory__clinit();
+    NullServiceReferenceFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn NullServiceReferenceFactory__clinit 0
+[ NullServiceReferenceFactory__clinit;
+    if ((NullServiceReferenceFactory__sinit ~= 0)) {
+        return 0;
+    }
+    NullServiceReferenceFactory__sinit = 1;
+    Object__clinit();
+    NullServiceReferenceFactory__sv_instance = NullServiceReferenceFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn NullServiceReferenceFactory__initFields 1
+[ NullServiceReferenceFactory__initFields this;
+    NullServiceReferenceFactory__uset_NULL_SERVICE_REFERENCE(this, NullServiceReference__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn NullServiceReferenceFactory__init_0 1
+[ NullServiceReferenceFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return NullServiceReferenceFactory__initFields(this);
+    return 0;
+];
+! jfn NullServiceReferenceFactory__new_0 0
+[ NullServiceReferenceFactory__new_0 this;
+    NullServiceReferenceFactory__clinit();
+    this = jnew(jcid_NullServiceReferenceFactory, jsize_NullServiceReferenceFactory);
+    NullServiceReferenceFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn NullServiceReferenceFactory__s_getInstance_0 0
+[ NullServiceReferenceFactory__s_getInstance_0;
+    NullServiceReferenceFactory__clinit();
+    return NullServiceReferenceFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jcall NullServiceReferenceFactory__clinit 0
+! jcall NullServiceReferenceFactory__initFields 1
+! jcall NullServiceReferenceFactory__init_0 1
+! jcall NullServiceReferenceFactory__new_0 0
+! jcall NullServiceReferenceFactory__sget_instance 0
+! jcall NullServiceReferenceFactory__uset_NULL_SERVICE_REFERENCE 2
+! jcall NullServiceReference__new_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

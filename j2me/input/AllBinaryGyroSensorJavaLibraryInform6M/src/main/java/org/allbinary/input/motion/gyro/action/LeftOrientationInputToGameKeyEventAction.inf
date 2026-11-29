@@ -1,0 +1,87 @@
+! jpackage org.allbinary.input.motion.gyro.action
+! jclass LeftOrientationInputToGameKeyEventAction extends GameKeyCompleteMotionGestureInputEvent
+Global LeftOrientationInputToGameKeyEventAction__sinit = 0;
+Global LeftOrientationInputToGameKeyEventAction__sv_instance = 0;
+! jfn LeftOrientationInputToGameKeyEventAction__sget_instance 0
+[ LeftOrientationInputToGameKeyEventAction__sget_instance;
+    LeftOrientationInputToGameKeyEventAction__clinit();
+    return LeftOrientationInputToGameKeyEventAction__sv_instance;
+    return 0;
+];
+! jfn LeftOrientationInputToGameKeyEventAction__sset_instance 1
+[ LeftOrientationInputToGameKeyEventAction__sset_instance v;
+    LeftOrientationInputToGameKeyEventAction__clinit();
+    LeftOrientationInputToGameKeyEventAction__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn LeftOrientationInputToGameKeyEventAction__clinit 0
+[ LeftOrientationInputToGameKeyEventAction__clinit;
+    if ((LeftOrientationInputToGameKeyEventAction__sinit ~= 0)) {
+        return 0;
+    }
+    LeftOrientationInputToGameKeyEventAction__sinit = 1;
+    GameKeyCompleteMotionGestureInputEvent__clinit();
+    LeftOrientationInputToGameKeyEventAction__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    return 0;
+    return 0;
+];
+! jfn LeftOrientationInputToGameKeyEventAction__initFields 1
+[ LeftOrientationInputToGameKeyEventAction__initFields this;
+    return 0;
+    return 0;
+];
+! jfn LeftOrientationInputToGameKeyEventAction__s_getInstance_0 0
+[ LeftOrientationInputToGameKeyEventAction__s_getInstance_0;
+    LeftOrientationInputToGameKeyEventAction__clinit();
+    if ((LeftOrientationInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))) {
+        LeftOrientationInputToGameKeyEventAction__sset_instance(LeftOrientationInputToGameKeyEventAction__new_0());
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return LeftOrientationInputToGameKeyEventAction__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn LeftOrientationInputToGameKeyEventAction__init_0 1
+[ LeftOrientationInputToGameKeyEventAction__init_0 this;
+    GameKeyCompleteMotionGestureInputEvent__init_3(this, jr_str(jr_lit(jls_c8663ed11174d69f)), jgetf_LEFT(OrientationMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    LeftOrientationInputToGameKeyEventAction__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn LeftOrientationInputToGameKeyEventAction__new_0 0
+[ LeftOrientationInputToGameKeyEventAction__new_0 this;
+    LeftOrientationInputToGameKeyEventAction__clinit();
+    this = jnew(jcid_LeftOrientationInputToGameKeyEventAction, jsize_LeftOrientationInputToGameKeyEventAction);
+    LeftOrientationInputToGameKeyEventAction__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jstr jls_c8663ed11174d69f 76 101 102 116 32 65 99 116 105 111 110
+! jcall GameKeyCompleteMotionGestureInputEvent__clinit 0
+! jcall GameKeyCompleteMotionGestureInputEvent__init_3 4
+! jcall LeftOrientationInputToGameKeyEventAction__clinit 0
+! jcall LeftOrientationInputToGameKeyEventAction__initFields 1
+! jcall LeftOrientationInputToGameKeyEventAction__init_0 1
+! jcall LeftOrientationInputToGameKeyEventAction__new_0 0
+! jcall LeftOrientationInputToGameKeyEventAction__sget_instance 0
+! jcall LeftOrientationInputToGameKeyEventAction__sset_instance 1
+! jcall NullUtil__s_getInstance_0 0
+! jcall OrientationMotionGestureFactory__s_getInstance_0 0
+! jcall PlatformInputMappingFactory__s_getInstance_0 0
+! jcall jgetf_LEFT 1
+! jcall jgetf_NULL_OBJECT 1
+! jcall jm_getInputMapping_0 1
+! jcall jm_getPersistentInputMappingInstance_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

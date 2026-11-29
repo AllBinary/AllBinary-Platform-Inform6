@@ -1,0 +1,128 @@
+! jpackage org.allbinary.input.automation.module.actions.script.condition.processors.output
+! jclass ImageActionScriptOutputData extends Object
+Global ImageActionScriptOutputData__sinit = 0;
+Global ImageActionScriptOutputData__sv_NAME = 0;
+! jfn ImageActionScriptOutputData__sget_NAME 0
+[ ImageActionScriptOutputData__sget_NAME;
+    ImageActionScriptOutputData__clinit();
+    return ImageActionScriptOutputData__sv_NAME;
+    return 0;
+];
+! jfn ImageActionScriptOutputData__sset_NAME 1
+[ ImageActionScriptOutputData__sset_NAME v;
+    ImageActionScriptOutputData__clinit();
+    ImageActionScriptOutputData__sv_NAME = v;
+    return v;
+    return 0;
+];
+Global ImageActionScriptOutputData__sv_SAVE = 0;
+! jfn ImageActionScriptOutputData__sget_SAVE 0
+[ ImageActionScriptOutputData__sget_SAVE;
+    ImageActionScriptOutputData__clinit();
+    return ImageActionScriptOutputData__sv_SAVE;
+    return 0;
+];
+! jfn ImageActionScriptOutputData__sset_SAVE 1
+[ ImageActionScriptOutputData__sset_SAVE v;
+    ImageActionScriptOutputData__clinit();
+    ImageActionScriptOutputData__sv_SAVE = v;
+    return v;
+    return 0;
+];
+Global ImageActionScriptOutputData__sv_DISPLAY = 0;
+! jfn ImageActionScriptOutputData__sget_DISPLAY 0
+[ ImageActionScriptOutputData__sget_DISPLAY;
+    ImageActionScriptOutputData__clinit();
+    return ImageActionScriptOutputData__sv_DISPLAY;
+    return 0;
+];
+! jfn ImageActionScriptOutputData__sset_DISPLAY 1
+[ ImageActionScriptOutputData__sset_DISPLAY v;
+    ImageActionScriptOutputData__clinit();
+    ImageActionScriptOutputData__sv_DISPLAY = v;
+    return v;
+    return 0;
+];
+Global ImageActionScriptOutputData__sv_TYPE = 0;
+! jfn ImageActionScriptOutputData__sget_TYPE 0
+[ ImageActionScriptOutputData__sget_TYPE;
+    ImageActionScriptOutputData__clinit();
+    return ImageActionScriptOutputData__sv_TYPE;
+    return 0;
+];
+! jfn ImageActionScriptOutputData__sset_TYPE 1
+[ ImageActionScriptOutputData__sset_TYPE v;
+    ImageActionScriptOutputData__clinit();
+    ImageActionScriptOutputData__sv_TYPE = v;
+    return v;
+    return 0;
+];
+Global ImageActionScriptOutputData__sv_TYPES = 0;
+! jfn ImageActionScriptOutputData__sget_TYPES 0
+[ ImageActionScriptOutputData__sget_TYPES;
+    ImageActionScriptOutputData__clinit();
+    return ImageActionScriptOutputData__sv_TYPES;
+    return 0;
+];
+! jfn ImageActionScriptOutputData__sset_TYPES 1
+[ ImageActionScriptOutputData__sset_TYPES v;
+    ImageActionScriptOutputData__clinit();
+    ImageActionScriptOutputData__sv_TYPES = v;
+    return v;
+    return 0;
+];
+! jfn ImageActionScriptOutputData__clinit 0
+[ ImageActionScriptOutputData__clinit;
+    if ((ImageActionScriptOutputData__sinit ~= 0)) {
+        return 0;
+    }
+    ImageActionScriptOutputData__sinit = 1;
+    Object__clinit();
+    ImageActionScriptOutputData__sv_NAME = jr_str(jr_lit(jls_d4f3be1b25b28aef));
+    ImageActionScriptOutputData__sv_SAVE = jr_str(jr_lit(jls_28b9bf3ede3865cb));
+    ImageActionScriptOutputData__sv_DISPLAY = jr_str(jr_lit(jls_05e62cb5f97eb02f));
+    ImageActionScriptOutputData__sv_TYPE = jr_str(jr_lit(jls_cf36e62afe277a16));
+    ImageActionScriptOutputData__sv_TYPES = jr_str(jr_lit(jls_c406f082702c7e30));
+    return 0;
+    return 0;
+];
+! jfn ImageActionScriptOutputData__initFields 1
+[ ImageActionScriptOutputData__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ImageActionScriptOutputData__init_0 1
+[ ImageActionScriptOutputData__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ImageActionScriptOutputData__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn ImageActionScriptOutputData__new_0 0
+[ ImageActionScriptOutputData__new_0 this;
+    ImageActionScriptOutputData__clinit();
+    this = jnew(jcid_ImageActionScriptOutputData, jsize_ImageActionScriptOutputData);
+    ImageActionScriptOutputData__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jstr jls_05e62cb5f97eb02f 68 73 83 80 76 65 89 95 73 77 65 71 69 95 65 67 84 73 79 78 95 79 85 84 80 85 84 95 78 65 77 69
+! jstr jls_28b9bf3ede3865cb 83 65 86 69 95 73 77 65 71 69 95 65 67 84 73 79 78 95 79 85 84 80 85 84 95 78 65 77 69
+! jstr jls_c406f082702c7e30 84 89 80 69 83 95 73 77 65 71 69 95 65 67 84 73 79 78 95 79 85 84 80 85 84 95 78 65 77 69
+! jstr jls_cf36e62afe277a16 84 89 80 69 95 73 77 65 71 69 95 65 67 84 73 79 78 95 79 85 84 80 85 84 95 78 65 77 69
+! jstr jls_d4f3be1b25b28aef 73 77 65 71 69 95 65 67 84 73 79 78 95 79 85 84 80 85 84 95 78 65 77 69
+! jcall ImageActionScriptOutputData__clinit 0
+! jcall ImageActionScriptOutputData__initFields 1
+! jcall ImageActionScriptOutputData__init_0 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

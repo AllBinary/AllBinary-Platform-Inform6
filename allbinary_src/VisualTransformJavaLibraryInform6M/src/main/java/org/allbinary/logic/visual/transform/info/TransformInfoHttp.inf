@@ -1,0 +1,397 @@
+! jpackage org.allbinary.logic.visual.transform.info
+! jclass TransformInfoHttp extends TransformInfo implements TransformInfoHttpInterface
+! jfield TransformInfoHttp logUtil abContext
+Global TransformInfoHttp__sinit = 0;
+! jfn TransformInfoHttp__clinit 0
+[ TransformInfoHttp__clinit;
+    if ((TransformInfoHttp__sinit ~= 0)) {
+        return 0;
+    }
+    TransformInfoHttp__sinit = 1;
+    TransformInfo__clinit();
+    return 0;
+    return 0;
+];
+! jfn TransformInfoHttp__initFields 1
+[ TransformInfoHttp__initFields this;
+    TransformInfoHttp__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TransformInfoHttp__init_3 4
+[ TransformInfoHttp__init_3 this p_propertiesHashMap p_pageContext p_crud l_propertiesHashMap l_pageContext l_crud;
+    l_propertiesHashMap = p_propertiesHashMap;
+    l_pageContext = p_pageContext;
+    l_crud = p_crud;
+    TransformInfo__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TransformInfoHttp__initFields(this);
+    TransformInfoHttp__uset_abContext(this, AbContext__new_2(l_propertiesHashMap, l_pageContext));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(TransformInfoHttp__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_f858193c9373afac)), jm_toString_0(l_propertiesHashMap)), this, jr_str(jr_lit(jls_e3e238086acb3ae3)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    jm_override_1__hO(this, l_propertiesHashMap);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TransformInfoHttp__new_3 3
+[ TransformInfoHttp__new_3 p_propertiesHashMap p_pageContext p_crud this;
+    TransformInfoHttp__clinit();
+    this = jnew(jcid_TransformInfoHttp, jsize_TransformInfoHttp);
+    TransformInfoHttp__init_3(this, p_propertiesHashMap, p_pageContext, p_crud);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn TransformInfoHttp__init_b_3 4
+[ TransformInfoHttp__init_b_3 this p_request p_propertiesHashMap p_pageContext l_request l_propertiesHashMap l_pageContext;
+    l_request = p_request;
+    l_propertiesHashMap = p_propertiesHashMap;
+    l_pageContext = p_pageContext;
+    TransformInfo__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TransformInfoHttp__initFields(this);
+    TransformInfoHttp__uset_abContext(this, AbContext__new_2(l_propertiesHashMap, l_pageContext));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(TransformInfoHttp__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_f858193c9373afac)), jm_toString_0(l_propertiesHashMap)), this, jr_str(jr_lit(jls_d7c584c3c62f207d)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    jm_set_1__hU(this, jm_toHashMap_0(RequestParams__new_1(l_request)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_override_1__hO(this, l_propertiesHashMap);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TransformInfoHttp__new_b_3 3
+[ TransformInfoHttp__new_b_3 p_request p_propertiesHashMap p_pageContext this;
+    TransformInfoHttp__clinit();
+    this = jnew(jcid_TransformInfoHttp, jsize_TransformInfoHttp);
+    TransformInfoHttp__init_b_3(this, p_request, p_propertiesHashMap, p_pageContext);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn TransformInfoHttp__init_c_3 4
+[ TransformInfoHttp__init_c_3 this p_databaseHashMap p_propertiesHashMap p_pageContext l_databaseHashMap l_propertiesHashMap l_pageContext;
+    l_databaseHashMap = p_databaseHashMap;
+    l_propertiesHashMap = p_propertiesHashMap;
+    l_pageContext = p_pageContext;
+    TransformInfo__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TransformInfoHttp__initFields(this);
+    TransformInfoHttp__uset_abContext(this, AbContext__new_2(l_propertiesHashMap, l_pageContext));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(TransformInfoHttp__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_f858193c9373afac)), jm_toString_0(l_propertiesHashMap)), this, jr_str(jr_lit(jls_5b5488d28c2515f2)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    jm_set_1__hO(this, l_databaseHashMap);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TransformInfoHttp__new_c_3 3
+[ TransformInfoHttp__new_c_3 p_databaseHashMap p_propertiesHashMap p_pageContext this;
+    TransformInfoHttp__clinit();
+    this = jnew(jcid_TransformInfoHttp, jsize_TransformInfoHttp);
+    TransformInfoHttp__init_c_3(this, p_databaseHashMap, p_propertiesHashMap, p_pageContext);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn TransformInfoHttp__init_2 3
+[ TransformInfoHttp__init_2 this p_propertiesHashMap p_pageContext l_propertiesHashMap l_pageContext;
+    l_propertiesHashMap = p_propertiesHashMap;
+    l_pageContext = p_pageContext;
+    TransformInfo__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TransformInfoHttp__initFields(this);
+    TransformInfoHttp__uset_abContext(this, AbContext__new_2(l_propertiesHashMap, l_pageContext));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(TransformInfoHttp__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_f858193c9373afac)), jm_toString_0(l_propertiesHashMap)), this, jr_str(jr_lit(jls_8d295fbe43eb4c4d)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    jm_set_1__hO(this, l_propertiesHashMap);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TransformInfoHttp__new_2 2
+[ TransformInfoHttp__new_2 p_propertiesHashMap p_pageContext this;
+    TransformInfoHttp__clinit();
+    this = jnew(jcid_TransformInfoHttp, jsize_TransformInfoHttp);
+    TransformInfoHttp__init_2(this, p_propertiesHashMap, p_pageContext);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn TransformInfoHttp__init_1 2
+[ TransformInfoHttp__init_1 this p_parentViewOfThisTransformInfoInterface l_parentViewOfThisTransformInfoInterface;
+    l_parentViewOfThisTransformInfoInterface = p_parentViewOfThisTransformInfoInterface;
+    TransformInfo__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TransformInfoHttp__initFields(this);
+    TransformInfoHttp__uset_abContext(this, AbContext__new_2(jm_getPropertiesHashMap_0(l_parentViewOfThisTransformInfoInterface), jm_getPageContext_0(l_parentViewOfThisTransformInfoInterface)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TransformInfoHttp__new_1 1
+[ TransformInfoHttp__new_1 p_parentViewOfThisTransformInfoInterface this;
+    TransformInfoHttp__clinit();
+    this = jnew(jcid_TransformInfoHttp, jsize_TransformInfoHttp);
+    TransformInfoHttp__init_1(this, p_parentViewOfThisTransformInfoInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn TransformInfoHttp__m_set_1__pO 2
+[ TransformInfoHttp__m_set_1__pO this p_hashMap l_hashMap l_transformInfoData l_stringValidationUtil l_objectConfigString;
+    l_hashMap = p_hashMap;
+    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(TransformInfoHttp__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_f858193c9373afac)), jm_toString_0(l_hashMap)), this, jr_str(jr_lit(jls_4d3be1c35a72b936)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    l_transformInfoData = TransformInfoData__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setName_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_NAME(l_transformInfoData)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setStoreName_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_NAME(StoreFrontData__s_getInstance_0())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setObjectFile_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_OBJECTFILENAME(l_transformInfoData)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setObject_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_OBJECT(l_transformInfoData)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_stringValidationUtil = StringValidationUtil__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_objectConfigString = jm_get_1__hS(l_hashMap, jgetf_OBJECTCONFIG(l_transformInfoData));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if (jm_isValidRequired_3__hSII(l_stringValidationUtil, l_objectConfigString, 10, AbSqlData__sget_MAXBLOB())) {
+        jm_setObjectConfig_1__hS(this, l_objectConfigString);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    else {
+        jm_setObjectConfig_1__hS(this, jm_toString_0(TransformInfoObjectConfig__new_1(this)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((~~ jm_isEmpty_1__hO(l_stringValidationUtil, jm_get_1__hS(l_hashMap, jgetf_OBJECTCONFIGFILENAME(l_transformInfoData))))) {
+        jm_setObjectConfigFile_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_OBJECTCONFIGFILENAME(l_transformInfoData)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    jm_setTemplateFile_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_TEMPLATEFILENAME(l_transformInfoData)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setTemplate_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_TEMPLATE(l_transformInfoData)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setDataFile_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_DATAFILENAME(l_transformInfoData)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setData_1__hO(this, jm_get_1__hS(l_hashMap, jgetf_DATA(l_transformInfoData)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hUOS(TransformInfoHttp__uget_logUtil(this), jm_log_0(this), this, jr_str(jr_lit(jls_4d3be1c35a72b936)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn TransformInfoHttp__m_getWeblisketSession_0 1
+[ TransformInfoHttp__m_getWeblisketSession_0 this;
+    return jm_getWeblisketSession_0(TransformInfoHttp__uget_abContext(this));
+    return 0;
+    return 0;
+];
+! jfn TransformInfoHttp__m_getPageContext_0 1
+[ TransformInfoHttp__m_getPageContext_0 this;
+    return jm_getPageContext_0(TransformInfoHttp__uget_abContext(this));
+    return 0;
+    return 0;
+];
+! jfn TransformInfoHttp__m_getPropertiesHashMap_0 1
+[ TransformInfoHttp__m_getPropertiesHashMap_0 this;
+    return jm_getPropertiesHashMap_0(TransformInfoHttp__uget_abContext(this));
+    return 0;
+    return 0;
+];
+! jfn TransformInfoHttp__m_getTemplateFilePath_0 1
+[ TransformInfoHttp__m_getTemplateFilePath_0 this;
+    return AbPath__new_2(jr_concat(URLGLOBALS__s_getMainPath_0(), jgetf_XSLPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0())), jm_getTemplateFile_0(this));
+    return 0;
+    return 0;
+];
+! jfn TransformInfoHttp__m_getObjectConfigFilePath_0 1
+[ TransformInfoHttp__m_getObjectConfigFilePath_0 this;
+    return AbPath__new_2(jr_concat(URLGLOBALS__s_getMainPath_0(), jgetf_XSLPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0())), jm_getObjectConfigFile_0(this));
+    return 0;
+    return 0;
+];
+! jfn TransformInfoHttp__m_getDataFilePath_0 1
+[ TransformInfoHttp__m_getDataFilePath_0 this;
+    return AbPath__new_2(jr_concat(URLGLOBALS__s_getMainPath_0(), jgetf_XSLPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0())), jm_getDataFile_0(this));
+    return 0;
+    return 0;
+];
+! jstr jls_4d3be1c35a72b936 115 101 116 40 41
+! jstr jls_5b5488d28c2515f2 67 111 110 115 116 114 117 99 116 111 114 40 72 97 115 104 77 97 112 44 32 72 97 115 104 77 97 112 44 32 80 97 103 101 67 111 110 116 101 120 116 41
+! jstr jls_8d295fbe43eb4c4d 67 111 110 115 116 114 117 99 116 111 114 40 72 97 115 104 77 97 112 44 32 80 97 103 101 67 111 110 116 101 120 116 41
+! jstr jls_d7c584c3c62f207d 67 111 110 115 116 114 117 99 116 111 114 40 72 116 116 112 83 101 114 118 108 101 116 82 101 113 117 101 115 116 44 32 72 97 115 104 77 97 112 44 32 80 97 103 101 67 111 110 116 101 120 116 41
+! jstr jls_e3e238086acb3ae3 67 111 110 115 116 114 117 99 116 111 114 40 72 97 115 104 77 97 112 44 32 80 97 103 101 67 111 110 116 101 120 116 44 32 98 111 111 108 101 97 110 41
+! jstr jls_f858193c9373afac 80 114 111 112 101 114 116 105 101 115 32 72 97 115 104 77 97 112 58 32
+! jcall AbContext__new_2 2
+! jcall AbPath__new_2 2
+! jcall AbSqlData__sget_MAXBLOB 0
+! jcall FREEBLISKET_PATH_GLOBALS__s_getInstance_0 0
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall RequestParams__new_1 1
+! jcall StoreFrontData__s_getInstance_0 0
+! jcall StringValidationUtil__s_getInstance_0 0
+! jcall TransformInfoData__s_getInstance_0 0
+! jcall TransformInfoHttp__clinit 0
+! jcall TransformInfoHttp__initFields 1
+! jcall TransformInfoHttp__init_1 2
+! jcall TransformInfoHttp__init_2 3
+! jcall TransformInfoHttp__init_3 4
+! jcall TransformInfoHttp__init_b_3 4
+! jcall TransformInfoHttp__init_c_3 4
+! jcall TransformInfoHttp__uget_abContext 1
+! jcall TransformInfoHttp__uget_logUtil 1
+! jcall TransformInfoHttp__uset_abContext 2
+! jcall TransformInfoHttp__uset_logUtil 2
+! jcall TransformInfoObjectConfig__new_1 1
+! jcall TransformInfo__clinit 0
+! jcall TransformInfo__init_0 1
+! jcall URLGLOBALS__s_getMainPath_0 0
+! jcall jgetf_DATA 1
+! jcall jgetf_DATAFILENAME 1
+! jcall jgetf_NAME 1
+! jcall jgetf_OBJECT 1
+! jcall jgetf_OBJECTCONFIG 1
+! jcall jgetf_OBJECTCONFIGFILENAME 1
+! jcall jgetf_OBJECTFILENAME 1
+! jcall jgetf_TAGHELPERFACTORY 1
+! jcall jgetf_TEMPLATE 1
+! jcall jgetf_TEMPLATEFILENAME 1
+! jcall jgetf_VIEW 1
+! jcall jgetf_XSLPATH 1
+! jcall jm_contains_1__hU 2
+! jcall jm_getDataFile_0 1
+! jcall jm_getObjectConfigFile_0 1
+! jcall jm_getPageContext_0 1
+! jcall jm_getPropertiesHashMap_0 1
+! jcall jm_getTemplateFile_0 1
+! jcall jm_getWeblisketSession_0 1
+! jcall jm_get_1__hS 2
+! jcall jm_isEmpty_1__hO 2
+! jcall jm_isValidRequired_3__hSII 4
+! jcall jm_log_0 1
+! jcall jm_override_1__hO 2
+! jcall jm_putF_3__hSOS 4
+! jcall jm_putF_3__hUOS 4
+! jcall jm_setDataFile_1__hO 2
+! jcall jm_setData_1__hO 2
+! jcall jm_setName_1__hO 2
+! jcall jm_setObjectConfigFile_1__hO 2
+! jcall jm_setObjectConfig_1__hS 2
+! jcall jm_setObjectFile_1__hO 2
+! jcall jm_setObject_1__hO 2
+! jcall jm_setStoreName_1__hO 2
+! jcall jm_setTemplateFile_1__hO 2
+! jcall jm_setTemplate_1__hO 2
+! jcall jm_set_1__hO 2
+! jcall jm_set_1__hU 2
+! jcall jm_toHashMap_0 1
+! jcall jm_toString_0 1
+! jcall jnew 2
+! jcall jr_concat 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

@@ -1,0 +1,93 @@
+! jpackage org.allbinary.game.configuration.event
+! jclass GameInitializedEvent extends AllBinaryEventObject
+! jfield GameInitializedEvent resourceLoadingLevel level
+Global GameInitializedEvent__sinit = 0;
+! jfn GameInitializedEvent__clinit 0
+[ GameInitializedEvent__clinit;
+    if ((GameInitializedEvent__sinit ~= 0)) {
+        return 0;
+    }
+    GameInitializedEvent__sinit = 1;
+    AllBinaryEventObject__clinit();
+    return 0;
+    return 0;
+];
+! jfn GameInitializedEvent__initFields 1
+[ GameInitializedEvent__initFields this;
+    GameInitializedEvent__uset_resourceLoadingLevel(this, jgetf_LEVEL(ResourceLoadingLevelFactory__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GameInitializedEvent__init_1 2
+[ GameInitializedEvent__init_1 this p_anyType l_anyType;
+    l_anyType = p_anyType;
+    AllBinaryEventObject__init_1(this, l_anyType);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GameInitializedEvent__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn GameInitializedEvent__new_1 1
+[ GameInitializedEvent__new_1 p_anyType this;
+    GameInitializedEvent__clinit();
+    this = jnew(jcid_GameInitializedEvent, jsize_GameInitializedEvent);
+    GameInitializedEvent__init_1(this, p_anyType);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn GameInitializedEvent__m_setLevel_1__pI 2
+[ GameInitializedEvent__m_setLevel_1__pI this p_level l_level;
+    l_level = p_level;
+    GameInitializedEvent__uset_level(this, l_level);
+    GameInitializedEvent__uset_resourceLoadingLevel(this, jgetf_LEVEL(ResourceLoadingLevelFactory__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GameInitializedEvent__m_getLevel_0 1
+[ GameInitializedEvent__m_getLevel_0 this;
+    return GameInitializedEvent__uget_level(this);
+    return 0;
+    return 0;
+];
+! jfn GameInitializedEvent__m_setResourceLoadingLevel_1__pO 2
+[ GameInitializedEvent__m_setResourceLoadingLevel_1__pO this p_resourceLoadingLevel l_resourceLoadingLevel;
+    l_resourceLoadingLevel = p_resourceLoadingLevel;
+    GameInitializedEvent__uset_resourceLoadingLevel(this, l_resourceLoadingLevel);
+    GameInitializedEvent__uset_level(this, jm_getLevel_0(GameInitializedEvent__uget_resourceLoadingLevel(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GameInitializedEvent__m_getResourceLoadingLevel_0 1
+[ GameInitializedEvent__m_getResourceLoadingLevel_0 this;
+    return GameInitializedEvent__uget_resourceLoadingLevel(this);
+    return 0;
+    return 0;
+];
+! jcall AllBinaryEventObject__clinit 0
+! jcall AllBinaryEventObject__init_1 2
+! jcall GameInitializedEvent__clinit 0
+! jcall GameInitializedEvent__initFields 1
+! jcall GameInitializedEvent__init_1 2
+! jcall GameInitializedEvent__uget_level 1
+! jcall GameInitializedEvent__uget_resourceLoadingLevel 1
+! jcall GameInitializedEvent__uset_level 2
+! jcall GameInitializedEvent__uset_resourceLoadingLevel 2
+! jcall ResourceLoadingLevelFactory__s_getInstance_0 0
+! jcall jgetf_LEVEL 1
+! jcall jm_getLevel_0 1
+! jcall jnew 2
+

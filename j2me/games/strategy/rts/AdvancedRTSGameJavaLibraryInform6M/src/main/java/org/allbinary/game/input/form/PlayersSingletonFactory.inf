@@ -1,0 +1,59 @@
+! jpackage org.allbinary.game.input.form
+! jclass PlayersSingletonFactory extends Object
+Global PlayersSingletonFactory__sinit = 0;
+Global PlayersSingletonFactory__sv_total = 0;
+! jfn PlayersSingletonFactory__sget_total 0
+[ PlayersSingletonFactory__sget_total;
+    PlayersSingletonFactory__clinit();
+    return PlayersSingletonFactory__sv_total;
+    return 0;
+];
+! jfn PlayersSingletonFactory__sset_total 1
+[ PlayersSingletonFactory__sset_total v;
+    PlayersSingletonFactory__clinit();
+    PlayersSingletonFactory__sv_total = v;
+    return v;
+    return 0;
+];
+! jfn PlayersSingletonFactory__clinit 0
+[ PlayersSingletonFactory__clinit;
+    if ((PlayersSingletonFactory__sinit ~= 0)) {
+        return 0;
+    }
+    PlayersSingletonFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn PlayersSingletonFactory__initFields 1
+[ PlayersSingletonFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn PlayersSingletonFactory__init_0 1
+[ PlayersSingletonFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return PlayersSingletonFactory__initFields(this);
+    return 0;
+];
+! jfn PlayersSingletonFactory__new_0 0
+[ PlayersSingletonFactory__new_0 this;
+    PlayersSingletonFactory__clinit();
+    this = jnew(jcid_PlayersSingletonFactory, jsize_PlayersSingletonFactory);
+    PlayersSingletonFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall PlayersSingletonFactory__clinit 0
+! jcall PlayersSingletonFactory__initFields 1
+! jcall PlayersSingletonFactory__init_0 1
+! jcall jnew 2
+

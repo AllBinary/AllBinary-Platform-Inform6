@@ -1,0 +1,94 @@
+! jpackage org.allbinary.logic.system.security.licensing
+! jclass LicenseUtil extends Object
+Global LicenseUtil__sinit = 0;
+Global LicenseUtil__sv_instance = 0;
+! jfn LicenseUtil__sget_instance 0
+[ LicenseUtil__sget_instance;
+    LicenseUtil__clinit();
+    return LicenseUtil__sv_instance;
+    return 0;
+];
+! jfn LicenseUtil__sset_instance 1
+[ LicenseUtil__sset_instance v;
+    LicenseUtil__clinit();
+    LicenseUtil__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn LicenseUtil__clinit 0
+[ LicenseUtil__clinit;
+    if ((LicenseUtil__sinit ~= 0)) {
+        return 0;
+    }
+    LicenseUtil__sinit = 1;
+    Object__clinit();
+    LicenseUtil__sv_instance = LicenseUtil__new_0();
+    return 0;
+    return 0;
+];
+! jfn LicenseUtil__initFields 1
+[ LicenseUtil__initFields this;
+    return 0;
+    return 0;
+];
+! jfn LicenseUtil__init_0 1
+[ LicenseUtil__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return LicenseUtil__initFields(this);
+    return 0;
+];
+! jfn LicenseUtil__new_0 0
+[ LicenseUtil__new_0 this;
+    LicenseUtil__clinit();
+    this = jnew(jcid_LicenseUtil, jsize_LicenseUtil);
+    LicenseUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn LicenseUtil__s_getInstance_0 0
+[ LicenseUtil__s_getInstance_0;
+    LicenseUtil__clinit();
+    return LicenseUtil__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn LicenseUtil__m_init_0 1
+[ LicenseUtil__m_init_0 this;
+    return 0;
+    return 0;
+];
+! jfn LicenseUtil__m_isRunning_0 1
+[ LicenseUtil__m_isRunning_0 this;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn LicenseUtil__m_setRunning_1__pZ 2
+[ LicenseUtil__m_setRunning_1__pZ this p_running l_running;
+    l_running = p_running;
+    return 0;
+    return 0;
+];
+! jfn LicenseUtil__m_shouldWait_1__pO 2
+[ LicenseUtil__m_shouldWait_1__pO this p_commandListener l_commandListener;
+    l_commandListener = p_commandListener;
+    return jm_isRunning_0(this);
+    return 0;
+    return 0;
+];
+! jcall LicenseUtil__clinit 0
+! jcall LicenseUtil__initFields 1
+! jcall LicenseUtil__init_0 1
+! jcall LicenseUtil__new_0 0
+! jcall LicenseUtil__sget_instance 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jm_isRunning_0 1
+! jcall jnew 2
+

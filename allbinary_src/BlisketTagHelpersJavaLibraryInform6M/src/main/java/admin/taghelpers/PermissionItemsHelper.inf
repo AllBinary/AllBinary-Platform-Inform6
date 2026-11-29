@@ -1,0 +1,230 @@
+! jpackage admin.taghelpers
+! jclass PermissionItemsHelper extends BasicTable
+! jfield PermissionItemsHelper logUtil portion
+Global PermissionItemsHelper__sinit = 0;
+! jfn PermissionItemsHelper__clinit 0
+[ PermissionItemsHelper__clinit;
+    if ((PermissionItemsHelper__sinit ~= 0)) {
+        return 0;
+    }
+    PermissionItemsHelper__sinit = 1;
+    BasicTable__clinit();
+    return 0;
+    return 0;
+];
+! jfn PermissionItemsHelper__initFields 1
+[ PermissionItemsHelper__initFields this;
+    PermissionItemsHelper__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn PermissionItemsHelper__init_2 3
+[ PermissionItemsHelper__init_2 this p_hashMap p_pageContext l_hashMap l_pageContext;
+    l_hashMap = p_hashMap;
+    l_pageContext = p_pageContext;
+    BasicTable__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PermissionItemsHelper__initFields(this);
+    PermissionItemsHelper__uset_portion(this, Portion__new_1(l_hashMap));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn PermissionItemsHelper__new_2 2
+[ PermissionItemsHelper__new_2 p_hashMap p_pageContext this;
+    PermissionItemsHelper__clinit();
+    this = jnew(jcid_PermissionItemsHelper, jsize_PermissionItemsHelper);
+    PermissionItemsHelper__init_2(this, p_hashMap, p_pageContext);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn PermissionItemsHelper__m_create_0 1
+[ PermissionItemsHelper__m_create_0 this l_success l_e l_error;
+    while (1) {
+        l_success = jm_createTable_0(jm_getPermissionItemsEntityInstance_0(PermissionItemsEntityFactory__s_getInstance_0()));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(PermissionItemsHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit(jls_21140cdbfc5adac0)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        return l_success;
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        l_error = jr_str(jr_lit(jls_67179e34e360dd53));
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(PermissionItemsHelper__uget_logUtil(this), jgetf_EXCEPTION(PermissionItemsHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_21140cdbfc5adac0)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return l_error;
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn PermissionItemsHelper__m_drop_0 1
+[ PermissionItemsHelper__m_drop_0 this l_success l_e l_error;
+    while (1) {
+        l_success = jm_dropTable_0(jm_getPermissionItemsEntityInstance_0(PermissionItemsEntityFactory__s_getInstance_0()));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(PermissionItemsHelper__uget_logUtil(this), l_success, this, jgetf_DROP(PermissionItemsHelper__uget_commonStrings(this)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        return l_success;
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        l_error = jr_str(jr_lit(jls_e0e84563c333a318));
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(PermissionItemsHelper__uget_logUtil(this), jgetf_EXCEPTION(PermissionItemsHelper__uget_commonStrings(this)), this, jgetf_DROP(PermissionItemsHelper__uget_commonStrings(this)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return l_error;
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn PermissionItemsHelper__m_restore_0 1
+[ PermissionItemsHelper__m_restore_0 this l_success l_result l_e l_error;
+    while (1) {
+        l_success = jr_str(jr_lit(jls_6f3446d8579a0665));
+        l_result = jm_restoreTable_2__hUO(AbSqlTableUtil__s_getInstance_0(), jm_getPermissionItemsEntityInstance_0(PermissionItemsEntityFactory__s_getInstance_0()), PermissionItemsHelper__uget_portion(this));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(PermissionItemsHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit(jls_e5c460137a981b96)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        return l_result;
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        l_error = jr_str(jr_lit(jls_cebbb7bd2c2a91d0));
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(PermissionItemsHelper__uget_logUtil(this), jgetf_EXCEPTION(PermissionItemsHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_e5c460137a981b96)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return l_error;
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn PermissionItemsHelper__m_backup_0 1
+[ PermissionItemsHelper__m_backup_0 this l_success l_result l_e l_error;
+    while (1) {
+        l_success = jr_str(jr_lit(jls_af662664efcc2c53));
+        l_result = jm_backupTable_1__hU(AbSqlTableUtil__s_getInstance_0(), jm_getPermissionItemsEntityInstance_0(PermissionItemsEntityFactory__s_getInstance_0()));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(PermissionItemsHelper__uget_logUtil(this), l_success, this, jr_str(jr_lit(jls_a1996b8bdb39c650)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        return l_result;
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        l_error = jr_str(jr_lit(jls_ab33fe29ae5af91d));
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(PermissionItemsHelper__uget_logUtil(this), jgetf_EXCEPTION(PermissionItemsHelper__uget_commonStrings(this)), this, jr_str(jr_lit(jls_a1996b8bdb39c650)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return l_error;
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_21140cdbfc5adac0 99 114 101 97 116 101 40 41
+! jstr jls_67179e34e360dd53 70 97 105 108 101 100 32 116 111 32 99 114 101 97 116 101 32 116 97 98 108 101
+! jstr jls_6f3446d8579a0665 82 101 115 116 111 114 101 32 83 117 99 99 101 115 115 102 117 108
+! jstr jls_a1996b8bdb39c650 98 97 99 107 117 112 40 41
+! jstr jls_ab33fe29ae5af91d 70 97 105 108 101 100 32 116 111 32 109 97 107 101 32 98 97 99 107 117 112
+! jstr jls_af662664efcc2c53 66 97 99 107 117 112 32 83 117 99 99 101 115 115 102 117 108
+! jstr jls_cebbb7bd2c2a91d0 70 97 105 108 101 100 32 116 111 32 114 101 115 116 111 114 101 32 98 97 99 107 117 112
+! jstr jls_e0e84563c333a318 70 97 105 108 101 100 32 116 111 32 100 114 111 112 32 112 114 105 99 105 110 103 32 116 97 98 108 101 115
+! jstr jls_e5c460137a981b96 114 101 115 116 111 114 101 40 41
+! jcall AbSqlTableUtil__s_getInstance_0 0
+! jcall BasicTable__clinit 0
+! jcall BasicTable__init_0 1
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall PermissionItemsEntityFactory__s_getInstance_0 0
+! jcall PermissionItemsHelper__clinit 0
+! jcall PermissionItemsHelper__initFields 1
+! jcall PermissionItemsHelper__init_2 3
+! jcall PermissionItemsHelper__uget_commonStrings 1
+! jcall PermissionItemsHelper__uget_logUtil 1
+! jcall PermissionItemsHelper__uget_portion 1
+! jcall PermissionItemsHelper__uset_logUtil 2
+! jcall PermissionItemsHelper__uset_portion 2
+! jcall Portion__new_1 1
+! jcall jgetf_DROP 1
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_SQLTAGS 1
+! jcall jgetf_SQLTAGSERROR 1
+! jcall jm_backupTable_1__hU 2
+! jcall jm_contains_1__hU 2
+! jcall jm_createTable_0 1
+! jcall jm_dropTable_0 1
+! jcall jm_getPermissionItemsEntityInstance_0 1
+! jcall jm_putF_3__hSOS 4
+! jcall jm_put_4__hSOSU 5
+! jcall jm_restoreTable_2__hUO 3
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_lit 1
+! jcall jr_str 1
+

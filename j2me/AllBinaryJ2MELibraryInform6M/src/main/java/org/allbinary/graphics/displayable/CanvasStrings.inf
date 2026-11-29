@@ -1,0 +1,181 @@
+! jpackage org.allbinary.graphics.displayable
+! jclass CanvasStrings extends Object
+! jfield CanvasStrings CONSTRUCTOR PAUSE UN_PAUSE SET_FULL_SCREEN_MODE SIZE_CHANGED SCALED_IMAGES PAINT ON_DISPLAY_CHANGE_EVENT UPDATE_MEASUREMENT FD_WIDTH FD_HEIGHT EMPTY_CHILD_NAME_LIST ABOUT OPTIONS FONT_ATLAS OBJ_MODEL MD2_MODEL _PNG
+Global CanvasStrings__sinit = 0;
+Global CanvasStrings__sv_instance = 0;
+! jfn CanvasStrings__sget_instance 0
+[ CanvasStrings__sget_instance;
+    CanvasStrings__clinit();
+    return CanvasStrings__sv_instance;
+    return 0;
+];
+! jfn CanvasStrings__sset_instance 1
+[ CanvasStrings__sset_instance v;
+    CanvasStrings__clinit();
+    CanvasStrings__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn CanvasStrings__clinit 0
+[ CanvasStrings__clinit;
+    if ((CanvasStrings__sinit ~= 0)) {
+        return 0;
+    }
+    CanvasStrings__sinit = 1;
+    Object__clinit();
+    CanvasStrings__sv_instance = CanvasStrings__new_0();
+    return 0;
+    return 0;
+];
+! jfn CanvasStrings__initFields 1
+[ CanvasStrings__initFields this;
+    CanvasStrings__uset_CONSTRUCTOR(this, jr_str(jr_lit(jls_add33b41019e2962)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CanvasStrings__uset_PAUSE(this, jr_str(jr_lit(jls_7a9bd00709297331)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CanvasStrings__uset_UN_PAUSE(this, jr_str(jr_lit(jls_729c2c3948d01153)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CanvasStrings__uset_SET_FULL_SCREEN_MODE(this, jr_str(jr_lit(jls_97b2e370be2c77b4)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CanvasStrings__uset_SIZE_CHANGED(this, jr_str(jr_lit(jls_426375be8225c1f7)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CanvasStrings__uset_SCALED_IMAGES(this, jr_str(jr_lit(jls_fb5673bbdd6d37e6)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CanvasStrings__uset_PAINT(this, jr_str(jr_lit(jls_c1940aeeb9693a02)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CanvasStrings__uset_ON_DISPLAY_CHANGE_EVENT(this, jr_str(jr_lit(jls_4252a580c3e308b5)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CanvasStrings__uset_UPDATE_MEASUREMENT(this, jr_str(jr_lit(jls_69555581ba39984d)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CanvasStrings__uset_FD_WIDTH(this, jr_str(jr_lit(jls_64c4f612233fe0cf)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CanvasStrings__uset_FD_HEIGHT(this, jr_str(jr_lit(jls_5f5b315da4bfc3e2)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CanvasStrings__uset_EMPTY_CHILD_NAME_LIST(this, jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CanvasStrings__uset_ABOUT(this, jr_str(jr_lit(jls_8f7f4c1ce7a4f933)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CanvasStrings__uset_OPTIONS(this, jr_str(jr_lit(jls_dae8ace18bdcbcc6)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CanvasStrings__uset_FONT_ATLAS(this, jr_str(jr_lit(jls_703112f3ae440631)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CanvasStrings__uset_OBJ_MODEL(this, jr_str(jr_lit(jls_be08bd4db6e3f923)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CanvasStrings__uset_MD2_MODEL(this, jr_str(jr_lit(jls_347d6526eea22b28)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CanvasStrings__uset__PNG(this, jr_str(jr_lit(jls_6446d860dbbfe540)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn CanvasStrings__init_0 1
+[ CanvasStrings__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return CanvasStrings__initFields(this);
+    return 0;
+];
+! jfn CanvasStrings__new_0 0
+[ CanvasStrings__new_0 this;
+    CanvasStrings__clinit();
+    this = jnew(jcid_CanvasStrings, jsize_CanvasStrings);
+    CanvasStrings__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn CanvasStrings__s_getInstance_0 0
+[ CanvasStrings__s_getInstance_0;
+    CanvasStrings__clinit();
+    return CanvasStrings__sget_instance();
+    return 0;
+    return 0;
+];
+! jstr jls_347d6526eea22b28 95 109 100 50
+! jstr jls_4252a580c3e308b5 111 110 68 105 115 112 108 97 121 67 104 97 110 103 101 69 118 101 110 116
+! jstr jls_426375be8225c1f7 115 105 122 101 67 104 97 110 103 101 100
+! jstr jls_5f5b315da4bfc3e2 32 102 111 110 116 47 100 105 115 112 108 97 121 32 104 101 105 103 104 116 58 32
+! jstr jls_6446d860dbbfe540 46 112 110 103
+! jstr jls_64c4f612233fe0cf 32 102 111 110 116 47 100 105 115 112 108 97 121 32 119 105 100 116 104 58 32
+! jstr jls_69555581ba39984d 117 112 100 97 116 101 77 101 97 115 117 114 101 109 101 110 116
+! jstr jls_703112f3ae440631 47 102 111 110 116 46 112 110 103
+! jstr jls_729c2c3948d01153 77 121 67 97 110 118 97 115 58 58 117 110 80 97 117 115 101
+! jstr jls_7a9bd00709297331 77 121 67 97 110 118 97 115 58 58 112 97 117 115 101
+! jstr jls_8f7f4c1ce7a4f933 65 98 111 117 116
+! jstr jls_97b2e370be2c77b4 115 101 116 70 117 108 108 83 99 114 101 101 110 77 111 100 101
+! jstr jls_add33b41019e2962 77 121 67 97 110 118 97 115 58 58 77 121 67 97 110 118 97 115
+! jstr jls_be08bd4db6e3f923 95 111 98 106
+! jstr jls_c1940aeeb9693a02 112 97 105 110 116
+! jstr jls_dae8ace18bdcbcc6 79 112 116 105 111 110 115
+! jstr jls_fb5673bbdd6d37e6 115 99 97 108 101 100 73 109 97 103 101 115
+! jcall BasicArrayListUtil__s_getInstance_0 0
+! jcall CanvasStrings__clinit 0
+! jcall CanvasStrings__initFields 1
+! jcall CanvasStrings__init_0 1
+! jcall CanvasStrings__new_0 0
+! jcall CanvasStrings__sget_instance 0
+! jcall CanvasStrings__uset_ABOUT 2
+! jcall CanvasStrings__uset_CONSTRUCTOR 2
+! jcall CanvasStrings__uset_EMPTY_CHILD_NAME_LIST 2
+! jcall CanvasStrings__uset_FD_HEIGHT 2
+! jcall CanvasStrings__uset_FD_WIDTH 2
+! jcall CanvasStrings__uset_FONT_ATLAS 2
+! jcall CanvasStrings__uset_MD2_MODEL 2
+! jcall CanvasStrings__uset_OBJ_MODEL 2
+! jcall CanvasStrings__uset_ON_DISPLAY_CHANGE_EVENT 2
+! jcall CanvasStrings__uset_OPTIONS 2
+! jcall CanvasStrings__uset_PAINT 2
+! jcall CanvasStrings__uset_PAUSE 2
+! jcall CanvasStrings__uset_SCALED_IMAGES 2
+! jcall CanvasStrings__uset_SET_FULL_SCREEN_MODE 2
+! jcall CanvasStrings__uset_SIZE_CHANGED 2
+! jcall CanvasStrings__uset_UN_PAUSE 2
+! jcall CanvasStrings__uset_UPDATE_MEASUREMENT 2
+! jcall CanvasStrings__uset__PNG 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jm_getImmutableInstance_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

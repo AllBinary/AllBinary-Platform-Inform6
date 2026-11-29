@@ -1,0 +1,56 @@
+! jpackage org.eclipse.swt.graphics
+! jclass Resource extends Object
+Global Resource__sinit = 0;
+! jfn Resource__clinit 0
+[ Resource__clinit;
+    if ((Resource__sinit ~= 0)) {
+        return 0;
+    }
+    Resource__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn Resource__initFields 1
+[ Resource__initFields this;
+    return 0;
+    return 0;
+];
+! jfn Resource__init_0 1
+[ Resource__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return Resource__initFields(this);
+    return 0;
+];
+! jfn Resource__new_0 0
+[ Resource__new_0 this;
+    Resource__clinit();
+    this = jnew(jcid_Resource, jsize_Resource);
+    Resource__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn Resource__m_dispose_0 1
+[ Resource__m_dispose_0 this;
+    return 0;
+    return 0;
+];
+! jfn Resource__m_isDisposed_0 1
+[ Resource__m_isDisposed_0 this;
+    return 0;
+    return 0;
+    return 0;
+];
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall Resource__clinit 0
+! jcall Resource__initFields 1
+! jcall Resource__init_0 1
+! jcall jnew 2
+

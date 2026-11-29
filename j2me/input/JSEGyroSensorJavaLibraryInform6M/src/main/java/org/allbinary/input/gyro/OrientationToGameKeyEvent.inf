@@ -1,0 +1,103 @@
+! jpackage org.allbinary.input.gyro
+! jclass OrientationToGameKeyEvent extends Object
+! jfield OrientationToGameKeyEvent allBinaryGyroSensor MIN
+Global OrientationToGameKeyEvent__sinit = 0;
+! jfn OrientationToGameKeyEvent__clinit 0
+[ OrientationToGameKeyEvent__clinit;
+    if ((OrientationToGameKeyEvent__sinit ~= 0)) {
+        return 0;
+    }
+    OrientationToGameKeyEvent__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn OrientationToGameKeyEvent__initFields 1
+[ OrientationToGameKeyEvent__initFields this;
+    OrientationToGameKeyEvent__uset_MIN(this, 15);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn OrientationToGameKeyEvent__init_0 1
+[ OrientationToGameKeyEvent__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    OrientationToGameKeyEvent__initFields(this);
+    if (jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_NO_ORIENTATION(SensorFeatureFactory__s_getInstance_0()))) {
+        OrientationToGameKeyEvent__uset_allBinaryGyroSensor(this, NoGyroSensor__new_0());
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    else {
+        jthrow(Exception__new_1(jr_str(jr_lit(jls_3275868b37b42910))));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn OrientationToGameKeyEvent__new_0 0
+[ OrientationToGameKeyEvent__new_0 this;
+    OrientationToGameKeyEvent__clinit();
+    this = jnew(jcid_OrientationToGameKeyEvent, jsize_OrientationToGameKeyEvent);
+    OrientationToGameKeyEvent__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO 2
+[ OrientationToGameKeyEvent__m_setAllBinaryGyroSensor_1__pO this p_allBinaryGyroSensor l_allBinaryGyroSensor;
+    l_allBinaryGyroSensor = p_allBinaryGyroSensor;
+    OrientationToGameKeyEvent__uset_allBinaryGyroSensor(this, l_allBinaryGyroSensor);
+    return 0;
+    return 0;
+];
+! jfn OrientationToGameKeyEvent__m_getAllBinaryGyroSensor_0 1
+[ OrientationToGameKeyEvent__m_getAllBinaryGyroSensor_0 this;
+    return OrientationToGameKeyEvent__uget_allBinaryGyroSensor(this);
+    return 0;
+    return 0;
+];
+! jfn OrientationToGameKeyEvent__m_process_0 1
+[ OrientationToGameKeyEvent__m_process_0 this;
+    return 0;
+    return 0;
+];
+! jfn OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII 5
+[ OrientationToGameKeyEvent__m_updateGameKeyEvents_4__pOIII this p_orientation p_yaw p_pitch p_roll l_orientation l_yaw l_pitch l_roll;
+    l_orientation = p_orientation;
+    l_yaw = p_yaw;
+    l_pitch = p_pitch;
+    l_roll = p_roll;
+    return 0;
+    return 0;
+];
+! jstr jls_3275868b37b42910 78 111 116 32 83 117 99 104 32 70 101 97 116 117 114 101
+! jcall Exception__new_1 1
+! jcall Features__s_getInstance_0 0
+! jcall NoGyroSensor__new_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall OrientationToGameKeyEvent__clinit 0
+! jcall OrientationToGameKeyEvent__initFields 1
+! jcall OrientationToGameKeyEvent__init_0 1
+! jcall OrientationToGameKeyEvent__uget_allBinaryGyroSensor 1
+! jcall OrientationToGameKeyEvent__uset_MIN 2
+! jcall OrientationToGameKeyEvent__uset_allBinaryGyroSensor 2
+! jcall SensorFeatureFactory__s_getInstance_0 0
+! jcall jgetf_NO_ORIENTATION 1
+! jcall jm_isFeature_1__hU 2
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jthrow 1
+

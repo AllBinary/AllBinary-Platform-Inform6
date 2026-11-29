@@ -1,0 +1,187 @@
+! jpackage org.allbinary.logic.io.file.directory
+! jclass DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor extends IncludeFileExtensionsBooleanFileVisitor
+! jfield DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor trackedStrings gitProcessHelper includesString
+Global DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__sinit = 0;
+! jfn DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__clinit 0
+[ DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__clinit;
+    if ((DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__sinit ~= 0)) {
+        return 0;
+    }
+    DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__sinit = 1;
+    IncludeFileExtensionsBooleanFileVisitor__clinit();
+    return 0;
+    return 0;
+];
+! jfn DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__initFields 1
+[ DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__initFields this;
+    DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uset_trackedStrings(this, TrackedStrings__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uset_gitProcessHelper(this, GitProcessHelper__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__init_1 2
+[ DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__init_1 this p_filterStringBasicArrayList l_filterStringBasicArrayList;
+    l_filterStringBasicArrayList = p_filterStringBasicArrayList;
+    IncludeFileExtensionsBooleanFileVisitor__init_1(this, l_filterStringBasicArrayList);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__initFields(this);
+    DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uset_includesString(this, 0);
+    return 0;
+    return 0;
+];
+! jfn DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__new_1 1
+[ DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__new_1 p_filterStringBasicArrayList this;
+    DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__clinit();
+    this = jnew(jcid_DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor, jsize_DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor);
+    DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__init_1(this, p_filterStringBasicArrayList);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__init_2 3
+[ DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__init_2 this p_filterStringBasicArrayList p_includesString l_filterStringBasicArrayList l_includesString;
+    l_filterStringBasicArrayList = p_filterStringBasicArrayList;
+    l_includesString = p_includesString;
+    IncludeFileExtensionsBooleanFileVisitor__init_1(this, l_filterStringBasicArrayList);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__initFields(this);
+    DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uset_includesString(this, l_includesString);
+    return 0;
+    return 0;
+];
+! jfn DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__new_2 2
+[ DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__new_2 p_filterStringBasicArrayList p_includesString this;
+    DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__clinit();
+    this = jnew(jcid_DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor, jsize_DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor);
+    DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__init_2(this, p_filterStringBasicArrayList, p_includesString);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_1__pO 2
+[ DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_1__pO this p_file l_file;
+    l_file = p_file;
+    if (jm_isDirectory_0(l_file)) {
+        return 1;
+    }
+    if (((DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_includesString(this) == 0) || (jm_indexOf_1__hS(jm_getAbsolutePath_0(l_file), DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_includesString(this)) >= 0))) {
+        return IncludeFileExtensionsBooleanFileVisitor__m_visit_1__hO(this, l_file);
+    }
+    else {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_2__pOS 3
+[ DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_2__pOS this p_file p_fileNameString l_file l_fileNameString l_filePath;
+    l_file = p_file;
+    l_fileNameString = p_fileNameString;
+    l_filePath = jm_getPath_0(l_file);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if (IncludeFileExtensionsBooleanFileVisitor__m_visit_2__hOS(this, l_file, l_fileNameString)) {
+        if ((~~ (((jm_contains_1__hS(l_filePath, jgetf_APPLICATION(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings(this))) || jm_contains_1__hS(l_filePath, jgetf_APP(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings(this)))) || jm_contains_1__hS(l_filePath, jgetf_HTML_TEMP(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings(this))))))) {
+            if ((~~ ((jm_contains_1__hS(l_filePath, jgetf_TARGET_PATH_WINDOWS(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings(this))) || jm_contains_1__hS(l_filePath, jgetf_TARGET_PATH_UNIX(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings(this))))))) {
+                if (jm_isTracked_1__hO(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_gitProcessHelper(this), l_file)) {
+                    return 1;
+                }
+                else {
+                }
+            }
+            else {
+            }
+        }
+        else {
+        }
+    }
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__s_main_1__pA 1
+[ DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__s_main_1__pA p_args l_args l_commonFileStrings l_list l_filePath l_result;
+    DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__clinit();
+    l_args = p_args;
+    l_commonFileStrings = CommonDataFileStrings__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_list = BasicArrayListD__new_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_1__hS(l_list, jgetf_JAVA(l_commonFileStrings));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_filePath = jr_str(jr_lit(jls_51b4d8b8cd80226f));
+    l_result = jm_visit_1__hU(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__new_1(l_list), AbFile__s_createAbFileFromRawPath_1__hS(l_filePath));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jr_println(jr_concat(jr_concat(l_filePath, jr_str(jr_lit(jls_8bb566c78653237c))), jr_strOfBool(l_result)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_51b4d8b8cd80226f 71 58 92 109 110 116 92 98 99 92 109 121 100 101 118 92 103 97 109 101 115 92 90 101 112 116 111 82 97 99 101 114 92 112 108 97 116 102 111 114 109 92 106 50 115 101 92 90 101 112 116 111 82 97 99 101 114 83 116 97 116 105 99 80 97 116 104 115 74 50 83 69 77 92 116 97 114 103 101 116 92 100 101 112 101 110 100 101 110 99 121 92 111 114 103 92 97 108 108 98 105 110 97 114 121 92 108 111 103 105 99 92 115 121 115 116 101 109 92 115 101 99 117 114 105 116 121 92 108 105 99 101 110 115 105 110 103 92 90 101 112 116 111 82 97 99 101 114 80 67 67 108 105 101 110 116 73 110 102 111 114 109 97 116 105 111 110 46 106 97 118 97
+! jstr jls_8bb566c78653237c 32 105 115 32 84 114 97 99 107 101 100 58 32
+! jcall AbFile__s_createAbFileFromRawPath_1__hS 1
+! jcall BasicArrayListD__new_0 0
+! jcall CommonDataFileStrings__s_getInstance_0 0
+! jcall DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__clinit 0
+! jcall DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__initFields 1
+! jcall DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__init_1 2
+! jcall DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__init_2 3
+! jcall DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__new_1 1
+! jcall DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_gitProcessHelper 1
+! jcall DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_includesString 1
+! jcall DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings 1
+! jcall DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uset_gitProcessHelper 2
+! jcall DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uset_includesString 2
+! jcall DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uset_trackedStrings 2
+! jcall GitProcessHelper__s_getInstance_0 0
+! jcall IncludeFileExtensionsBooleanFileVisitor__clinit 0
+! jcall IncludeFileExtensionsBooleanFileVisitor__init_1 2
+! jcall IncludeFileExtensionsBooleanFileVisitor__m_visit_1__hO 2
+! jcall IncludeFileExtensionsBooleanFileVisitor__m_visit_2__hOS 3
+! jcall TrackedStrings__s_getInstance_0 0
+! jcall jgetf_APP 1
+! jcall jgetf_APPLICATION 1
+! jcall jgetf_HTML_TEMP 1
+! jcall jgetf_JAVA 1
+! jcall jgetf_TARGET_PATH_UNIX 1
+! jcall jgetf_TARGET_PATH_WINDOWS 1
+! jcall jm_add_1__hS 2
+! jcall jm_contains_1__hS 2
+! jcall jm_getAbsolutePath_0 1
+! jcall jm_getPath_0 1
+! jcall jm_indexOf_1__hS 2
+! jcall jm_isDirectory_0 1
+! jcall jm_isTracked_1__hO 2
+! jcall jm_visit_1__hU 2
+! jcall jnew 2
+! jcall jr_concat 2
+! jcall jr_lit 1
+! jcall jr_println 1
+! jcall jr_str 1
+! jcall jr_strOfBool 1
+

@@ -1,0 +1,90 @@
+! jpackage org.allbinary.android.input
+! jclass VirtualKeyboard extends Object
+Global VirtualKeyboard__sinit = 0;
+Global VirtualKeyboard__sv_NULL_VIRTUAL_KEYBOARD = 0;
+! jfn VirtualKeyboard__sget_NULL_VIRTUAL_KEYBOARD 0
+[ VirtualKeyboard__sget_NULL_VIRTUAL_KEYBOARD;
+    VirtualKeyboard__clinit();
+    return VirtualKeyboard__sv_NULL_VIRTUAL_KEYBOARD;
+    return 0;
+];
+! jfn VirtualKeyboard__sset_NULL_VIRTUAL_KEYBOARD 1
+[ VirtualKeyboard__sset_NULL_VIRTUAL_KEYBOARD v;
+    VirtualKeyboard__clinit();
+    VirtualKeyboard__sv_NULL_VIRTUAL_KEYBOARD = v;
+    return v;
+    return 0;
+];
+! jfn VirtualKeyboard__clinit 0
+[ VirtualKeyboard__clinit;
+    if ((VirtualKeyboard__sinit ~= 0)) {
+        return 0;
+    }
+    VirtualKeyboard__sinit = 1;
+    Object__clinit();
+    VirtualKeyboard__sv_NULL_VIRTUAL_KEYBOARD = VirtualKeyboard__new_0();
+    return 0;
+    return 0;
+];
+! jfn VirtualKeyboard__initFields 1
+[ VirtualKeyboard__initFields this;
+    return 0;
+    return 0;
+];
+! jfn VirtualKeyboard__init_0 1
+[ VirtualKeyboard__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return VirtualKeyboard__initFields(this);
+    return 0;
+];
+! jfn VirtualKeyboard__new_0 0
+[ VirtualKeyboard__new_0 this;
+    VirtualKeyboard__clinit();
+    this = jnew(jcid_VirtualKeyboard, jsize_VirtualKeyboard);
+    VirtualKeyboard__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn VirtualKeyboard__m_onEvent_1__pO 2
+[ VirtualKeyboard__m_onEvent_1__pO this p_eventObject l_eventObject;
+    l_eventObject = p_eventObject;
+    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn VirtualKeyboard__m_onVirtualKeyboardEvent_1__pO 2
+[ VirtualKeyboard__m_onVirtualKeyboardEvent_1__pO this p_virtualKeyboardEvent l_virtualKeyboardEvent;
+    l_virtualKeyboardEvent = p_virtualKeyboardEvent;
+    return 0;
+    return 0;
+];
+! jfn VirtualKeyboard__m_forceHide_0 1
+[ VirtualKeyboard__m_forceHide_0 this;
+    return 0;
+    return 0;
+];
+! jfn VirtualKeyboard__m_hide_0 1
+[ VirtualKeyboard__m_hide_0 this;
+    return 0;
+    return 0;
+];
+! jcall EventStrings__s_getInstance_0 0
+! jcall ForcedLogUtil__s_log_2__hSO 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall VirtualKeyboard__clinit 0
+! jcall VirtualKeyboard__initFields 1
+! jcall VirtualKeyboard__init_0 1
+! jcall VirtualKeyboard__new_0 0
+! jcall jgetf_PERFORMANCE_MESSAGE 1
+! jcall jnew 2
+

@@ -1,0 +1,64 @@
+! jpackage org.allbinary.logic.visual.transform.template.customizer
+! jclass TransformTemplateCustomizersData extends Object
+Global TransformTemplateCustomizersData__sinit = 0;
+Global TransformTemplateCustomizersData__sv_NAME = 0;
+! jfn TransformTemplateCustomizersData__sget_NAME 0
+[ TransformTemplateCustomizersData__sget_NAME;
+    TransformTemplateCustomizersData__clinit();
+    return TransformTemplateCustomizersData__sv_NAME;
+    return 0;
+];
+! jfn TransformTemplateCustomizersData__sset_NAME 1
+[ TransformTemplateCustomizersData__sset_NAME v;
+    TransformTemplateCustomizersData__clinit();
+    TransformTemplateCustomizersData__sv_NAME = v;
+    return v;
+    return 0;
+];
+! jfn TransformTemplateCustomizersData__clinit 0
+[ TransformTemplateCustomizersData__clinit;
+    if ((TransformTemplateCustomizersData__sinit ~= 0)) {
+        return 0;
+    }
+    TransformTemplateCustomizersData__sinit = 1;
+    Object__clinit();
+    TransformTemplateCustomizersData__sv_NAME = jr_str(jr_lit(jls_b31938397c319f53));
+    return 0;
+    return 0;
+];
+! jfn TransformTemplateCustomizersData__initFields 1
+[ TransformTemplateCustomizersData__initFields this;
+    return 0;
+    return 0;
+];
+! jfn TransformTemplateCustomizersData__init_0 1
+[ TransformTemplateCustomizersData__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TransformTemplateCustomizersData__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn TransformTemplateCustomizersData__new_0 0
+[ TransformTemplateCustomizersData__new_0 this;
+    TransformTemplateCustomizersData__clinit();
+    this = jnew(jcid_TransformTemplateCustomizersData, jsize_TransformTemplateCustomizersData);
+    TransformTemplateCustomizersData__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jstr jls_b31938397c319f53 84 69 77 80 76 65 84 69 95 67 85 83 84 79 77 73 90 69 82 83 95 78 65 77 69
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall TransformTemplateCustomizersData__clinit 0
+! jcall TransformTemplateCustomizersData__initFields 1
+! jcall TransformTemplateCustomizersData__init_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

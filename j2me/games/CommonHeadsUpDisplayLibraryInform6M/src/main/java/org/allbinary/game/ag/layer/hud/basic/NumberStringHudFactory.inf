@@ -1,0 +1,131 @@
+! jpackage org.allbinary.game.ag.layer.hud.basic
+! jclass NumberStringHudFactory extends Object
+! jfield NumberStringHudFactory NULL_NUMBER_STRING_HUD
+Global NumberStringHudFactory__sinit = 0;
+Global NumberStringHudFactory__sv_instance = 0;
+! jfn NumberStringHudFactory__sget_instance 0
+[ NumberStringHudFactory__sget_instance;
+    NumberStringHudFactory__clinit();
+    return NumberStringHudFactory__sv_instance;
+    return 0;
+];
+! jfn NumberStringHudFactory__sset_instance 1
+[ NumberStringHudFactory__sset_instance v;
+    NumberStringHudFactory__clinit();
+    NumberStringHudFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn NumberStringHudFactory__clinit 0
+[ NumberStringHudFactory__clinit;
+    if ((NumberStringHudFactory__sinit ~= 0)) {
+        return 0;
+    }
+    NumberStringHudFactory__sinit = 1;
+    Object__clinit();
+    NumberStringHudFactory__sv_instance = NullUtil__s_getInstance_0();
+    return 0;
+    return 0;
+];
+! jfn NumberStringHudFactory__initFields 1
+[ NumberStringHudFactory__initFields this;
+    NumberStringHudFactory__uset_NULL_NUMBER_STRING_HUD(this, jm_createHud_0(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn NumberStringHudFactory__init_0 1
+[ NumberStringHudFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return NumberStringHudFactory__initFields(this);
+    return 0;
+];
+! jfn NumberStringHudFactory__new_0 0
+[ NumberStringHudFactory__new_0 this;
+    NumberStringHudFactory__clinit();
+    this = jnew(jcid_NumberStringHudFactory, jsize_NumberStringHudFactory);
+    NumberStringHudFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn NumberStringHudFactory__s_getInstance_0 0
+[ NumberStringHudFactory__s_getInstance_0;
+    NumberStringHudFactory__clinit();
+    if ((NumberStringHudFactory__sget_instance() == NullUtil__s_getInstance_0())) {
+        NumberStringHudFactory__sset_instance(NumberStringHudFactory__new_0());
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return NumberStringHudFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn NumberStringHudFactory__m_createHud_0 1
+[ NumberStringHudFactory__m_createHud_0 this l_e l_logUtil l_commonStrings;
+    while (1) {
+        return NumberStringHud__new_6(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), 9, jgetf_ABSOLUTE(BasicHudFactory__s_getInstance_0()), 1, 0, jgetf_NULL_COLOR(BasicColorFactory__s_getInstance_0()));
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        l_logUtil = LogUtil__s_getInstance_0();
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        l_commonStrings = CommonStrings__s_getInstance_0();
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jthrow(RuntimeException__new_0());
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall BasicColorFactory__s_getInstance_0 0
+! jcall BasicHudFactory__s_getInstance_0 0
+! jcall CommonStrings__s_getInstance_0 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall NullUtil__s_getInstance_0 0
+! jcall NumberStringHudFactory__clinit 0
+! jcall NumberStringHudFactory__initFields 1
+! jcall NumberStringHudFactory__init_0 1
+! jcall NumberStringHudFactory__new_0 0
+! jcall NumberStringHudFactory__sget_instance 0
+! jcall NumberStringHudFactory__sset_instance 1
+! jcall NumberStringHudFactory__uset_NULL_NUMBER_STRING_HUD 2
+! jcall NumberStringHud__new_6 6
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall RuntimeException__new_0 0
+! jcall StringUtil__s_getInstance_0 0
+! jcall jgetf_ABSOLUTE 1
+! jcall jgetf_CONSTRUCTOR 1
+! jcall jgetf_EMPTY_STRING 1
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_NULL_COLOR 1
+! jcall jm_createHud_0 1
+! jcall jm_put_4__hSOSU 5
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jthrow 1
+

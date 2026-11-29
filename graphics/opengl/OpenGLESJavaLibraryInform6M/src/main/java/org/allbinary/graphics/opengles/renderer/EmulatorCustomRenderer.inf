@@ -1,0 +1,125 @@
+! jpackage org.allbinary.graphics.opengles.renderer
+! jclass EmulatorCustomRenderer extends Object
+! jfield EmulatorCustomRenderer logUtil commonStrings renderStrings
+Global EmulatorCustomRenderer__sinit = 0;
+! jfn EmulatorCustomRenderer__clinit 0
+[ EmulatorCustomRenderer__clinit;
+    if ((EmulatorCustomRenderer__sinit ~= 0)) {
+        return 0;
+    }
+    EmulatorCustomRenderer__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn EmulatorCustomRenderer__initFields 1
+[ EmulatorCustomRenderer__initFields this;
+    EmulatorCustomRenderer__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    EmulatorCustomRenderer__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    EmulatorCustomRenderer__uset_renderStrings(this, RendererStrings__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn EmulatorCustomRenderer__init_0 1
+[ EmulatorCustomRenderer__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return EmulatorCustomRenderer__initFields(this);
+    return 0;
+];
+! jfn EmulatorCustomRenderer__new_0 0
+[ EmulatorCustomRenderer__new_0 this;
+    EmulatorCustomRenderer__clinit();
+    this = jnew(jcid_EmulatorCustomRenderer, jsize_EmulatorCustomRenderer);
+    EmulatorCustomRenderer__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO 3
+[ EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO this p_gl p_eglConfig l_gl l_eglConfig l_initEmulatorFactory l_WAIT_FOR_EMULATOR l_e;
+    l_gl = p_gl;
+    l_eglConfig = p_eglConfig;
+    jm_putF_3__hSOS(EmulatorCustomRenderer__uget_logUtil(this), jgetf_START(EmulatorCustomRenderer__uget_commonStrings(this)), this, jgetf_ON_SURFACE_CREATED(EmulatorCustomRenderer__uget_renderStrings(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_initEmulatorFactory = InitEmulatorFactory__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((~~ jm_isInitEmulator_0(l_initEmulatorFactory))) {
+        while (1) {
+            l_WAIT_FOR_EMULATOR = jr_str(jr_lit(jls_0275fef74d1660f4));
+            while ((~~ jm_isInitEmulator_0(l_initEmulatorFactory))) {
+                PreLogUtil__s_put_3__hSOS(l_WAIT_FOR_EMULATOR, this, jgetf_ON_SURFACE_CREATED(EmulatorCustomRenderer__uget_renderStrings(this)));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                Thread__s_sleep_1__hI(180);
+                if ((jexc ~= 0)) {
+                    break;
+                }
+            }
+            if ((jexc ~= 0)) {
+                break;
+            }
+            break;
+        }
+        if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+            l_e = jexc;
+            jexc = 0;
+            jm_put_4__hSOSU(EmulatorCustomRenderer__uget_logUtil(this), jgetf_EXCEPTION(EmulatorCustomRenderer__uget_commonStrings(this)), this, jgetf_ON_SURFACE_CREATED(EmulatorCustomRenderer__uget_renderStrings(this)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_0275fef74d1660f4 87 97 105 116 105 110 103 32 111 110 32 69 109 117 108 97 116 111 114 32 73 110 105 116 105 97 108 105 122 97 116 105 111 110
+! jcall CommonStrings__s_getInstance_0 0
+! jcall EmulatorCustomRenderer__clinit 0
+! jcall EmulatorCustomRenderer__initFields 1
+! jcall EmulatorCustomRenderer__init_0 1
+! jcall EmulatorCustomRenderer__uget_commonStrings 1
+! jcall EmulatorCustomRenderer__uget_logUtil 1
+! jcall EmulatorCustomRenderer__uget_renderStrings 1
+! jcall EmulatorCustomRenderer__uset_commonStrings 2
+! jcall EmulatorCustomRenderer__uset_logUtil 2
+! jcall EmulatorCustomRenderer__uset_renderStrings 2
+! jcall InitEmulatorFactory__s_getInstance_0 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall PreLogUtil__s_put_3__hSOS 3
+! jcall RendererStrings__s_getInstance_0 0
+! jcall Thread__s_sleep_1__hI 1
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_ON_SURFACE_CREATED 1
+! jcall jgetf_START 1
+! jcall jm_isInitEmulator_0 1
+! jcall jm_putF_3__hSOS 4
+! jcall jm_put_4__hSOSU 5
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_lit 1
+! jcall jr_str 1
+

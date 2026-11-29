@@ -1,0 +1,609 @@
+! jpackage org.allbinary.graphics.canvas.transition.progress
+! jclass AndroidTitleProgressBar extends ProgressCanvas
+! jfield AndroidTitleProgressBar showTitleProgressBarRunnable dismissTitleProgressBarRunnable progressDialogPortionSetProgressRunnable progressDialogSetProgressRunnable progressActivity portion
+Global AndroidTitleProgressBar__sinit = 0;
+! jfn AndroidTitleProgressBar__clinit 0
+[ AndroidTitleProgressBar__clinit;
+    if ((AndroidTitleProgressBar__sinit ~= 0)) {
+        return 0;
+    }
+    AndroidTitleProgressBar__sinit = 1;
+    ProgressCanvas__clinit();
+    return 0;
+    return 0;
+];
+! jfn AndroidTitleProgressBar__initFields 1
+[ AndroidTitleProgressBar__initFields this;
+    AndroidTitleProgressBar__uset_showTitleProgressBarRunnable(this, ShowTitleProgressBarRunnable__new_2(this, this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AndroidTitleProgressBar__uset_dismissTitleProgressBarRunnable(this, DismissTitleProgressBarRunnable__new_2(this, this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AndroidTitleProgressBar__uset_progressDialogPortionSetProgressRunnable(this, TitleProgressBarPortionSetProgressRunnable__new_2(this, this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AndroidTitleProgressBar__uset_progressDialogSetProgressRunnable(this, TitleProgressBarSetProgressRunnable__new_2(this, this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AndroidTitleProgressBar__uset_progressActivity(this, NullProgressActivity__sget_NULL_PROGRESS_ACTIVITY());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AndroidTitleProgressBar__uset_portion(this, 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AndroidTitleProgressBar__init_3 4
+[ AndroidTitleProgressBar__init_3 this p_title p_backgroundBasicColor p_foregroundBasicColor l_title l_backgroundBasicColor l_foregroundBasicColor;
+    l_title = p_title;
+    l_backgroundBasicColor = p_backgroundBasicColor;
+    l_foregroundBasicColor = p_foregroundBasicColor;
+    ProgressCanvas__init_3(this, l_title, l_backgroundBasicColor, l_foregroundBasicColor);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AndroidTitleProgressBar__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn AndroidTitleProgressBar__new_3 3
+[ AndroidTitleProgressBar__new_3 p_title p_backgroundBasicColor p_foregroundBasicColor this;
+    AndroidTitleProgressBar__clinit();
+    this = jnew(jcid_AndroidTitleProgressBar, jsize_AndroidTitleProgressBar);
+    AndroidTitleProgressBar__init_3(this, p_title, p_backgroundBasicColor, p_foregroundBasicColor);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AndroidTitleProgressBar__m_init_1__pO 2
+[ AndroidTitleProgressBar__m_init_1__pO this p_activity l_activity;
+    l_activity = p_activity;
+    AndroidTitleProgressBar__uset_progressActivity(this, l_activity);
+    return 0;
+    return 0;
+];
+! jfn AndroidTitleProgressBar__m_isInitialized_0 1
+[ AndroidTitleProgressBar__m_isInitialized_0 this;
+    if ((AndroidTitleProgressBar__uget_progressActivity(this) ~= NullProgressActivity__sget_NULL_PROGRESS_ACTIVITY())) {
+        return 1;
+    }
+    else {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AndroidTitleProgressBar__m_start_0 1
+[ AndroidTitleProgressBar__m_start_0 this l_e;
+    while (1) {
+        jm_putF_3__hSOS(AndroidTitleProgressBar__uget_logUtil(this), jgetf_START(AndroidTitleProgressBar__uget_commonStrings(this)), this, jgetf_START_METHOD_NAME(AndroidTitleProgressBar__uget_commonStrings(this)));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        ProgressCanvas__m_start_0(this);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_runOnUiThread_1__hO(AndroidTitleProgressBar__uget_progressActivity(this), AndroidTitleProgressBar__uget_showTitleProgressBarRunnable(this));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(AndroidTitleProgressBar__uget_logUtil(this), jgetf_EXCEPTION(AndroidTitleProgressBar__uget_commonStrings(this)), this, jgetf_START_METHOD_NAME(AndroidTitleProgressBar__uget_commonStrings(this)), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AndroidTitleProgressBar__m_end_0 1
+[ AndroidTitleProgressBar__m_end_0 this l_e;
+    while (1) {
+        jm_putF_3__hSOS(AndroidTitleProgressBar__uget_logUtil(this), jgetf_START(AndroidTitleProgressBar__uget_commonStrings(this)), this, jgetf_END_METHOD_NAME(AndroidTitleProgressBar__uget_commonStrings(this)));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_runOnUiThread_1__hO(AndroidTitleProgressBar__uget_progressActivity(this), AndroidTitleProgressBar__uget_dismissTitleProgressBarRunnable(this));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        ProgressCanvas__m_end_0(this);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(AndroidTitleProgressBar__uget_logUtil(this), jgetf_EXCEPTION(AndroidTitleProgressBar__uget_commonStrings(this)), this, jgetf_END_METHOD_NAME(AndroidTitleProgressBar__uget_commonStrings(this)), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AndroidTitleProgressBar__m_addPortion_3__pISI 4
+[ AndroidTitleProgressBar__m_addPortion_3__pISI this p_value p_text p_index l_value l_text l_index l_e;
+    l_value = p_value;
+    l_text = p_text;
+    l_index = p_index;
+    while (1) {
+        ProgressCanvas__m_addPortion_3__hISI(this, l_value, l_text, l_index);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        AndroidTitleProgressBar__uset_portion(this, l_value);
+        jm_runOnUiThread_1__hO(AndroidTitleProgressBar__uget_progressActivity(this), AndroidTitleProgressBar__uget_progressDialogPortionSetProgressRunnable(this));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        jm_put_4__hSOUU(AndroidTitleProgressBar__uget_logUtil(this), jgetf_EXCEPTION(AndroidTitleProgressBar__uget_commonStrings(this)), this, AndroidTitleProgressBar__uget_ADD_PORTION(this), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AndroidTitleProgressBar__m_addNormalPortion_2__pIS 3
+[ AndroidTitleProgressBar__m_addNormalPortion_2__pIS this p_value p_text l_value l_text l_e;
+    l_value = p_value;
+    l_text = p_text;
+    while (1) {
+        ProgressCanvas__m_addNormalPortion_2__hIS(this, l_value, l_text);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        AndroidTitleProgressBar__uset_portion(this, l_value);
+        jm_runOnUiThread_1__hO(AndroidTitleProgressBar__uget_progressActivity(this), AndroidTitleProgressBar__uget_progressDialogPortionSetProgressRunnable(this));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        jm_put_4__hSOUU(AndroidTitleProgressBar__uget_logUtil(this), jgetf_EXCEPTION(AndroidTitleProgressBar__uget_commonStrings(this)), this, AndroidTitleProgressBar__uget_ADD_PORTION(this), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AndroidTitleProgressBar__m_setValue_1__pI 2
+[ AndroidTitleProgressBar__m_setValue_1__pI this p_value l_value l_e;
+    l_value = p_value;
+    while (1) {
+        ProgressCanvas__m_setValue_1__hI(this, l_value);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_runOnUiThread_1__hO(AndroidTitleProgressBar__uget_progressActivity(this), AndroidTitleProgressBar__uget_progressDialogSetProgressRunnable(this));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(AndroidTitleProgressBar__uget_logUtil(this), jgetf_EXCEPTION(AndroidTitleProgressBar__uget_commonStrings(this)), this, jr_str(jr_lit(jls_d8d86578aa4d5aff)), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AndroidTitleProgressBar__m_waitUntilDisplayed_0 1
+[ AndroidTitleProgressBar__m_waitUntilDisplayed_0 this;
+    return 0;
+    return 0;
+];
+! jfn AndroidTitleProgressBar__m_paint_1__pO 2
+[ AndroidTitleProgressBar__m_paint_1__pO this p_graphics l_graphics;
+    l_graphics = p_graphics;
+    return 0;
+    return 0;
+];
+! jclass TitleProgressBarSetProgressRunnable extends ProgressCanvas implements Runnable
+! jfield TitleProgressBarSetProgressRunnable jouter androidTitleProgressBar
+! jouter TitleProgressBarSetProgressRunnable AndroidTitleProgressBar
+Global TitleProgressBarSetProgressRunnable__sinit = 0;
+! jfn TitleProgressBarSetProgressRunnable__clinit 0
+[ TitleProgressBarSetProgressRunnable__clinit;
+    if ((TitleProgressBarSetProgressRunnable__sinit ~= 0)) {
+        return 0;
+    }
+    TitleProgressBarSetProgressRunnable__sinit = 1;
+    ProgressCanvas__clinit();
+    return 0;
+    return 0;
+];
+! jfn TitleProgressBarSetProgressRunnable__initFields 1
+[ TitleProgressBarSetProgressRunnable__initFields this;
+    return 0;
+    return 0;
+];
+! jfn AndroidTitleProgressBar__init_1 2
+[ AndroidTitleProgressBar__init_1 this p_androidTitleProgressBar l_androidTitleProgressBar;
+    l_androidTitleProgressBar = p_androidTitleProgressBar;
+    ProgressCanvas__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AndroidTitleProgressBar__initFields(this);
+    AndroidTitleProgressBar__uset_androidTitleProgressBar(this, l_androidTitleProgressBar);
+    return 0;
+    return 0;
+];
+! jfn AndroidTitleProgressBar__new_1 1
+[ AndroidTitleProgressBar__new_1 p_androidTitleProgressBar this;
+    AndroidTitleProgressBar__clinit();
+    this = jnew(jcid_AndroidTitleProgressBar, jsize_AndroidTitleProgressBar);
+    AndroidTitleProgressBar__init_1(this, p_androidTitleProgressBar);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AndroidTitleProgressBar__m_run_0 1
+[ AndroidTitleProgressBar__m_run_0 this l_logUtil l_commonStrings l_value l_e;
+    l_logUtil = LogUtil__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_commonStrings = CommonStrings__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    while (1) {
+        l_value = jr_d2i(jm_getValue_0(AndroidTitleProgressBar__uget_androidTitleProgressBar(this)));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_onTitleProgressBarSetProgress_1__hI(jgetf_progressActivity(AndroidTitleProgressBar__uget_androidTitleProgressBar(this)), l_value);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jclass TitleProgressBarPortionSetProgressRunnable extends ProgressCanvas implements Runnable
+! jfield TitleProgressBarPortionSetProgressRunnable jouter androidTitleProgressBar
+! jouter TitleProgressBarPortionSetProgressRunnable AndroidTitleProgressBar
+Global TitleProgressBarPortionSetProgressRunnable__sinit = 0;
+! jfn TitleProgressBarPortionSetProgressRunnable__clinit 0
+[ TitleProgressBarPortionSetProgressRunnable__clinit;
+    if ((TitleProgressBarPortionSetProgressRunnable__sinit ~= 0)) {
+        return 0;
+    }
+    TitleProgressBarPortionSetProgressRunnable__sinit = 1;
+    ProgressCanvas__clinit();
+    return 0;
+    return 0;
+];
+! jfn TitleProgressBarPortionSetProgressRunnable__initFields 1
+[ TitleProgressBarPortionSetProgressRunnable__initFields this;
+    return 0;
+    return 0;
+];
+! jfn AndroidTitleProgressBar__init_1 2
+[ AndroidTitleProgressBar__init_1 this p_androidTitleProgressBar l_androidTitleProgressBar;
+    l_androidTitleProgressBar = p_androidTitleProgressBar;
+    ProgressCanvas__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AndroidTitleProgressBar__initFields(this);
+    AndroidTitleProgressBar__uset_androidTitleProgressBar(this, l_androidTitleProgressBar);
+    return 0;
+    return 0;
+];
+! jfn AndroidTitleProgressBar__new_1 1
+[ AndroidTitleProgressBar__new_1 p_androidTitleProgressBar this;
+    AndroidTitleProgressBar__clinit();
+    this = jnew(jcid_AndroidTitleProgressBar, jsize_AndroidTitleProgressBar);
+    AndroidTitleProgressBar__init_1(this, p_androidTitleProgressBar);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AndroidTitleProgressBar__m_run_0 1
+[ AndroidTitleProgressBar__m_run_0 this l_logUtil l_commonStrings l_value l_e;
+    l_logUtil = LogUtil__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_commonStrings = CommonStrings__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    while (1) {
+        l_value = (jr_fadd(jm_getValue_0(AndroidTitleProgressBar__uget_androidTitleProgressBar(this)), jr_fdiv(jm_getMaxValue_0(AndroidTitleProgressBar__uget_androidTitleProgressBar(this)), jgetf_portion(AndroidTitleProgressBar__uget_androidTitleProgressBar(this)))));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_onTitleProgressBarSetProgress_1__hI(jgetf_progressActivity(AndroidTitleProgressBar__uget_androidTitleProgressBar(this)), l_value);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jclass ShowTitleProgressBarRunnable extends ProgressCanvas implements Runnable
+! jfield ShowTitleProgressBarRunnable jouter androidTitleProgressBar
+! jouter ShowTitleProgressBarRunnable AndroidTitleProgressBar
+Global ShowTitleProgressBarRunnable__sinit = 0;
+! jfn ShowTitleProgressBarRunnable__clinit 0
+[ ShowTitleProgressBarRunnable__clinit;
+    if ((ShowTitleProgressBarRunnable__sinit ~= 0)) {
+        return 0;
+    }
+    ShowTitleProgressBarRunnable__sinit = 1;
+    ProgressCanvas__clinit();
+    return 0;
+    return 0;
+];
+! jfn ShowTitleProgressBarRunnable__initFields 1
+[ ShowTitleProgressBarRunnable__initFields this;
+    return 0;
+    return 0;
+];
+! jfn AndroidTitleProgressBar__init_1 2
+[ AndroidTitleProgressBar__init_1 this p_androidTitleProgressBar l_androidTitleProgressBar;
+    l_androidTitleProgressBar = p_androidTitleProgressBar;
+    ProgressCanvas__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AndroidTitleProgressBar__initFields(this);
+    AndroidTitleProgressBar__uset_androidTitleProgressBar(this, l_androidTitleProgressBar);
+    return 0;
+    return 0;
+];
+! jfn AndroidTitleProgressBar__new_1 1
+[ AndroidTitleProgressBar__new_1 p_androidTitleProgressBar this;
+    AndroidTitleProgressBar__clinit();
+    this = jnew(jcid_AndroidTitleProgressBar, jsize_AndroidTitleProgressBar);
+    AndroidTitleProgressBar__init_1(this, p_androidTitleProgressBar);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AndroidTitleProgressBar__m_run_0 1
+[ AndroidTitleProgressBar__m_run_0 this l_logUtil l_commonStrings l_maxValue l_e;
+    l_logUtil = LogUtil__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_commonStrings = CommonStrings__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    while (1) {
+        l_maxValue = jr_d2i(jm_getMaxValue_0(AndroidTitleProgressBar__uget_androidTitleProgressBar(this)));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_onShowTitleProgressBar_2__hIZ(jgetf_progressActivity(AndroidTitleProgressBar__uget_androidTitleProgressBar(this)), l_maxValue, 0);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jclass DismissTitleProgressBarRunnable extends ProgressCanvas implements Runnable
+! jfield DismissTitleProgressBarRunnable jouter androidTitleProgressBar
+! jouter DismissTitleProgressBarRunnable AndroidTitleProgressBar
+Global DismissTitleProgressBarRunnable__sinit = 0;
+! jfn DismissTitleProgressBarRunnable__clinit 0
+[ DismissTitleProgressBarRunnable__clinit;
+    if ((DismissTitleProgressBarRunnable__sinit ~= 0)) {
+        return 0;
+    }
+    DismissTitleProgressBarRunnable__sinit = 1;
+    ProgressCanvas__clinit();
+    return 0;
+    return 0;
+];
+! jfn DismissTitleProgressBarRunnable__initFields 1
+[ DismissTitleProgressBarRunnable__initFields this;
+    return 0;
+    return 0;
+];
+! jfn AndroidTitleProgressBar__init_1 2
+[ AndroidTitleProgressBar__init_1 this p_androidTitleProgressBar l_androidTitleProgressBar;
+    l_androidTitleProgressBar = p_androidTitleProgressBar;
+    ProgressCanvas__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AndroidTitleProgressBar__initFields(this);
+    AndroidTitleProgressBar__uset_androidTitleProgressBar(this, l_androidTitleProgressBar);
+    return 0;
+    return 0;
+];
+! jfn AndroidTitleProgressBar__new_1 1
+[ AndroidTitleProgressBar__new_1 p_androidTitleProgressBar this;
+    AndroidTitleProgressBar__clinit();
+    this = jnew(jcid_AndroidTitleProgressBar, jsize_AndroidTitleProgressBar);
+    AndroidTitleProgressBar__init_1(this, p_androidTitleProgressBar);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AndroidTitleProgressBar__m_run_0 1
+[ AndroidTitleProgressBar__m_run_0 this l_logUtil l_commonStrings l_e;
+    l_logUtil = LogUtil__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_commonStrings = CommonStrings__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    while (1) {
+        jm_onDismissTitleProgressBar_0(jgetf_progressActivity(AndroidTitleProgressBar__uget_androidTitleProgressBar(this)));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_d8d86578aa4d5aff 115 101 116 86 97 108 117 101
+! jcall AndroidTitleProgressBar__clinit 0
+! jcall AndroidTitleProgressBar__initFields 1
+! jcall AndroidTitleProgressBar__init_1 2
+! jcall AndroidTitleProgressBar__init_3 4
+! jcall AndroidTitleProgressBar__uget_ADD_PORTION 1
+! jcall AndroidTitleProgressBar__uget_androidTitleProgressBar 1
+! jcall AndroidTitleProgressBar__uget_commonStrings 1
+! jcall AndroidTitleProgressBar__uget_dismissTitleProgressBarRunnable 1
+! jcall AndroidTitleProgressBar__uget_logUtil 1
+! jcall AndroidTitleProgressBar__uget_progressActivity 1
+! jcall AndroidTitleProgressBar__uget_progressDialogPortionSetProgressRunnable 1
+! jcall AndroidTitleProgressBar__uget_progressDialogSetProgressRunnable 1
+! jcall AndroidTitleProgressBar__uget_showTitleProgressBarRunnable 1
+! jcall AndroidTitleProgressBar__uset_androidTitleProgressBar 2
+! jcall AndroidTitleProgressBar__uset_dismissTitleProgressBarRunnable 2
+! jcall AndroidTitleProgressBar__uset_portion 2
+! jcall AndroidTitleProgressBar__uset_progressActivity 2
+! jcall AndroidTitleProgressBar__uset_progressDialogPortionSetProgressRunnable 2
+! jcall AndroidTitleProgressBar__uset_progressDialogSetProgressRunnable 2
+! jcall AndroidTitleProgressBar__uset_showTitleProgressBarRunnable 2
+! jcall CommonStrings__s_getInstance_0 0
+! jcall DismissTitleProgressBarRunnable__new_2 2
+! jcall LogUtil__s_getInstance_0 0
+! jcall NullProgressActivity__sget_NULL_PROGRESS_ACTIVITY 0
+! jcall ProgressCanvas__clinit 0
+! jcall ProgressCanvas__init_0 1
+! jcall ProgressCanvas__init_3 4
+! jcall ProgressCanvas__m_addNormalPortion_2__hIS 3
+! jcall ProgressCanvas__m_addPortion_3__hISI 4
+! jcall ProgressCanvas__m_end_0 1
+! jcall ProgressCanvas__m_setValue_1__hI 2
+! jcall ProgressCanvas__m_start_0 1
+! jcall ShowTitleProgressBarRunnable__new_2 2
+! jcall TitleProgressBarPortionSetProgressRunnable__new_2 2
+! jcall TitleProgressBarSetProgressRunnable__new_2 2
+! jcall jgetf_END_METHOD_NAME 1
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_RUN 1
+! jcall jgetf_START 1
+! jcall jgetf_START_METHOD_NAME 1
+! jcall jgetf_portion 1
+! jcall jgetf_progressActivity 1
+! jcall jm_getMaxValue_0 1
+! jcall jm_getValue_0 1
+! jcall jm_onDismissTitleProgressBar_0 1
+! jcall jm_onShowTitleProgressBar_2__hIZ 3
+! jcall jm_onTitleProgressBarSetProgress_1__hI 2
+! jcall jm_putF_3__hSOS 4
+! jcall jm_put_4__hSOSU 5
+! jcall jm_put_4__hSOUU 5
+! jcall jm_runOnUiThread_1__hO 2
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_d2i 1
+! jcall jr_lit 1
+! jcall jr_str 1
+

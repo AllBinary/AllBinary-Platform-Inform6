@@ -1,0 +1,63 @@
+! jpackage org.allbinary.logic.system.loader
+! jclass SecuredNativeLibraryHelperWrapper extends NativeLibraryHelperWrapper
+! jfield SecuredNativeLibraryHelperWrapper securedNativeLibraryInterface
+Global SecuredNativeLibraryHelperWrapper__sinit = 0;
+! jfn SecuredNativeLibraryHelperWrapper__clinit 0
+[ SecuredNativeLibraryHelperWrapper__clinit;
+    if ((SecuredNativeLibraryHelperWrapper__sinit ~= 0)) {
+        return 0;
+    }
+    SecuredNativeLibraryHelperWrapper__sinit = 1;
+    NativeLibraryHelperWrapper__clinit();
+    return 0;
+    return 0;
+];
+! jfn SecuredNativeLibraryHelperWrapper__initFields 1
+[ SecuredNativeLibraryHelperWrapper__initFields this;
+    return 0;
+    return 0;
+];
+! jfn SecuredNativeLibraryHelperWrapper__init_1 2
+[ SecuredNativeLibraryHelperWrapper__init_1 this p_securedNativeLibraryInterface l_securedNativeLibraryInterface;
+    l_securedNativeLibraryInterface = p_securedNativeLibraryInterface;
+    NativeLibraryHelperWrapper__init_1(this, jm_getLibraryName_0(l_securedNativeLibraryInterface));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    SecuredNativeLibraryHelperWrapper__initFields(this);
+    SecuredNativeLibraryHelperWrapper__uset_securedNativeLibraryInterface(this, l_securedNativeLibraryInterface);
+    return 0;
+    return 0;
+];
+! jfn SecuredNativeLibraryHelperWrapper__new_1 1
+[ SecuredNativeLibraryHelperWrapper__new_1 p_securedNativeLibraryInterface this;
+    SecuredNativeLibraryHelperWrapper__clinit();
+    this = jnew(jcid_SecuredNativeLibraryHelperWrapper, jsize_SecuredNativeLibraryHelperWrapper);
+    SecuredNativeLibraryHelperWrapper__init_1(this, p_securedNativeLibraryInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn SecuredNativeLibraryHelperWrapper__m_unlock_1__pO 2
+[ SecuredNativeLibraryHelperWrapper__m_unlock_1__pO this p_abeClientInformation l_abeClientInformation;
+    l_abeClientInformation = p_abeClientInformation;
+    return jm_unlock_1__hS(SecuredNativeLibraryHelperWrapper__uget_securedNativeLibraryInterface(this), jm_getKey_2__hOS(AbKeys__s_getInstance_0(), l_abeClientInformation, jm_getName_0(SecuredNativeLibraryHelperWrapper__uget_securedNativeLibraryInterface(this))));
+    return 0;
+    return 0;
+];
+! jcall AbKeys__s_getInstance_0 0
+! jcall NativeLibraryHelperWrapper__clinit 0
+! jcall NativeLibraryHelperWrapper__init_1 2
+! jcall SecuredNativeLibraryHelperWrapper__clinit 0
+! jcall SecuredNativeLibraryHelperWrapper__initFields 1
+! jcall SecuredNativeLibraryHelperWrapper__init_1 2
+! jcall SecuredNativeLibraryHelperWrapper__uget_securedNativeLibraryInterface 1
+! jcall SecuredNativeLibraryHelperWrapper__uset_securedNativeLibraryInterface 2
+! jcall jm_getKey_2__hOS 3
+! jcall jm_getLibraryName_0 1
+! jcall jm_getName_0 1
+! jcall jm_unlock_1__hS 2
+! jcall jnew 2
+

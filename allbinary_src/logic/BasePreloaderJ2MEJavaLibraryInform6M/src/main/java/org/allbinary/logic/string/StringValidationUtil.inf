@@ -1,0 +1,219 @@
+! jpackage org.allbinary.logic.string
+! jclass StringValidationUtil extends Object
+! jfield StringValidationUtil stringUtil tsUtil
+Global StringValidationUtil__sinit = 0;
+Global StringValidationUtil__sv_instance = 0;
+! jfn StringValidationUtil__sget_instance 0
+[ StringValidationUtil__sget_instance;
+    StringValidationUtil__clinit();
+    return StringValidationUtil__sv_instance;
+    return 0;
+];
+! jfn StringValidationUtil__sset_instance 1
+[ StringValidationUtil__sset_instance v;
+    StringValidationUtil__clinit();
+    StringValidationUtil__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn StringValidationUtil__clinit 0
+[ StringValidationUtil__clinit;
+    if ((StringValidationUtil__sinit ~= 0)) {
+        return 0;
+    }
+    StringValidationUtil__sinit = 1;
+    Object__clinit();
+    StringValidationUtil__sv_instance = StringValidationUtil__new_0();
+    return 0;
+    return 0;
+];
+! jfn StringValidationUtil__initFields 1
+[ StringValidationUtil__initFields this;
+    StringValidationUtil__uset_stringUtil(this, StringUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    StringValidationUtil__uset_tsUtil(this, TsUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn StringValidationUtil__s_getInstance_0 0
+[ StringValidationUtil__s_getInstance_0;
+    StringValidationUtil__clinit();
+    return StringValidationUtil__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn StringValidationUtil__init_0 1
+[ StringValidationUtil__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    StringValidationUtil__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn StringValidationUtil__new_0 0
+[ StringValidationUtil__new_0 this;
+    StringValidationUtil__clinit();
+    this = jnew(jcid_StringValidationUtil, jsize_StringValidationUtil);
+    StringValidationUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn StringValidationUtil__m_containsSpaces_1__pS 2
+[ StringValidationUtil__m_containsSpaces_1__pS this p_value l_value;
+    l_value = p_value;
+    if ((String__m_indexOfChar_1(l_value, 32) >= 0)) {
+        return 1;
+    }
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn StringValidationUtil__m_isNumber_1__pS 2
+[ StringValidationUtil__m_isNumber_1__pS this p_value l_value l_numberOfDecimalPoints l_index jfirst_N66526 l_digit;
+    l_value = p_value;
+    l_numberOfDecimalPoints = 0;
+    l_index = 0;
+    jfirst_N66526 = 1;
+    while (1) {
+        if ((~~ jfirst_N66526)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N66526 = 0;
+        if ((~~ (l_index < jm_length_0(l_value)))) {
+            break;
+        }
+        l_digit = jm_charAt_1__hI(l_value, l_index);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if (((~~ jm_isNumberFromChar_1__hC(this, l_digit)) && (l_digit ~= 46))) {
+            return 0;
+        }
+        if ((l_digit == 46)) {
+            l_numberOfDecimalPoints = (l_numberOfDecimalPoints + 1);
+            if ((l_numberOfDecimalPoints > 1)) {
+                return 0;
+            }
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 1;
+    return 0;
+    return 0;
+];
+! jfn StringValidationUtil__m_isNumberFromChar_1__pC 2
+[ StringValidationUtil__m_isNumberFromChar_1__pC this p_digit l_digit;
+    l_digit = p_digit;
+    if (((((((((((l_digit ~= 48) && (l_digit ~= 49)) && (l_digit ~= 50)) && (l_digit ~= 51)) && (l_digit ~= 52)) && (l_digit ~= 53)) && (l_digit ~= 54)) && (l_digit ~= 55)) && (l_digit ~= 56)) && (l_digit ~= 57))) {
+        return 0;
+    }
+    return 1;
+    return 0;
+    return 0;
+];
+! jfn StringValidationUtil__m_isValidRequired_3__pSII 4
+[ StringValidationUtil__m_isValidRequired_3__pSII this p_value p_min p_max l_value l_min l_max;
+    l_value = p_value;
+    l_min = p_min;
+    l_max = p_max;
+    if (((jm_length_0(l_value) < l_min) || (jm_length_0(l_value) > l_max))) {
+        return 0;
+    }
+    return 1;
+    return 0;
+    return 0;
+];
+! jfn StringValidationUtil__m_isValidRequiredNumber_3__pSII 4
+[ StringValidationUtil__m_isValidRequiredNumber_3__pSII this p_value p_min p_max l_value l_min l_max;
+    l_value = p_value;
+    l_min = p_min;
+    l_max = p_max;
+    if (((jm_isEmpty_1__hS(this, l_value) || (jm_length_0(l_value) < l_min)) || (jm_length_0(l_value) > l_max))) {
+        return 0;
+    }
+    if ((~~ jm_isNumber_1__hS(this, l_value))) {
+        return 0;
+    }
+    return 1;
+    return 0;
+    return 0;
+];
+! jfn StringValidationUtil__m_isValidNotRequired_3__pSII 4
+[ StringValidationUtil__m_isValidNotRequired_3__pSII this p_value p_min p_max l_value l_min l_max;
+    l_value = p_value;
+    l_min = p_min;
+    l_max = p_max;
+    if ((jm_length_0(l_value) > 0)) {
+        if (((jm_length_0(l_value) < l_min) || (jm_length_0(l_value) > l_max))) {
+            return 0;
+        }
+    }
+    return 1;
+    return 0;
+    return 0;
+];
+! jfn StringValidationUtil__m_isValidNotRequiredNumber_3__pSII 4
+[ StringValidationUtil__m_isValidNotRequiredNumber_3__pSII this p_value p_min p_max l_value l_min l_max;
+    l_value = p_value;
+    l_min = p_min;
+    l_max = p_max;
+    if ((jm_length_0(l_value) > 0)) {
+        if ((((jm_compareTo_2__hSS(StringValidationUtil__uget_tsUtil(this), l_value, jgetf_NULL_STRING(StringValidationUtil__uget_stringUtil(this))) == 0) || (jm_length_0(l_value) < l_min)) || (jm_length_0(l_value) > l_max))) {
+            return 0;
+        }
+        if ((~~ jm_isNumber_1__hS(this, l_value))) {
+            return 0;
+        }
+    }
+    return 1;
+    return 0;
+    return 0;
+];
+! jfn StringValidationUtil__m_isEmpty_1__pS 2
+[ StringValidationUtil__m_isEmpty_1__pS this p_string l_string;
+    l_string = p_string;
+    if (((jm_compareTo_2__hSS(StringValidationUtil__uget_tsUtil(this), l_string, jgetf_NULL_STRING(StringValidationUtil__uget_stringUtil(this))) ~= 0) && (jm_compareTo_2__hSS(StringValidationUtil__uget_tsUtil(this), l_string, jgetf_EMPTY_STRING(StringValidationUtil__uget_stringUtil(this))) ~= 0))) {
+        return 0;
+    }
+    else {
+        return 1;
+    }
+    return 0;
+    return 0;
+];
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StringUtil__s_getInstance_0 0
+! jcall StringValidationUtil__clinit 0
+! jcall StringValidationUtil__initFields 1
+! jcall StringValidationUtil__init_0 1
+! jcall StringValidationUtil__new_0 0
+! jcall StringValidationUtil__sget_instance 0
+! jcall StringValidationUtil__uget_stringUtil 1
+! jcall StringValidationUtil__uget_tsUtil 1
+! jcall StringValidationUtil__uset_stringUtil 2
+! jcall StringValidationUtil__uset_tsUtil 2
+! jcall String__m_indexOfChar_1 2
+! jcall TsUtil__s_getInstance_0 0
+! jcall jgetf_EMPTY_STRING 1
+! jcall jgetf_NULL_STRING 1
+! jcall jm_charAt_1__hI 2
+! jcall jm_compareTo_2__hSS 3
+! jcall jm_isEmpty_1__hS 2
+! jcall jm_isNumberFromChar_1__hC 2
+! jcall jm_isNumber_1__hS 2
+! jcall jm_length_0 1
+! jcall jnew 2
+

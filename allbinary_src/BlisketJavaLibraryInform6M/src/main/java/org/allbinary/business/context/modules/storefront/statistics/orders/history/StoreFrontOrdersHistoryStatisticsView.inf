@@ -1,0 +1,70 @@
+! jpackage org.allbinary.business.context.modules.storefront.statistics.orders.history
+! jclass StoreFrontOrdersHistoryStatisticsView extends Object implements DomNodeInterface
+! jfield StoreFrontOrdersHistoryStatisticsView storeFrontOrdersHistoryStatisticsInterface
+Global StoreFrontOrdersHistoryStatisticsView__sinit = 0;
+! jfn StoreFrontOrdersHistoryStatisticsView__clinit 0
+[ StoreFrontOrdersHistoryStatisticsView__clinit;
+    if ((StoreFrontOrdersHistoryStatisticsView__sinit ~= 0)) {
+        return 0;
+    }
+    StoreFrontOrdersHistoryStatisticsView__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn StoreFrontOrdersHistoryStatisticsView__initFields 1
+[ StoreFrontOrdersHistoryStatisticsView__initFields this;
+    return 0;
+    return 0;
+];
+! jfn StoreFrontOrdersHistoryStatisticsView__init_1 2
+[ StoreFrontOrdersHistoryStatisticsView__init_1 this p_storeFrontOrdersHistoryStatisticsInterface l_storeFrontOrdersHistoryStatisticsInterface;
+    l_storeFrontOrdersHistoryStatisticsInterface = p_storeFrontOrdersHistoryStatisticsInterface;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    StoreFrontOrdersHistoryStatisticsView__initFields(this);
+    StoreFrontOrdersHistoryStatisticsView__uset_storeFrontOrdersHistoryStatisticsInterface(this, l_storeFrontOrdersHistoryStatisticsInterface);
+    return 0;
+    return 0;
+];
+! jfn StoreFrontOrdersHistoryStatisticsView__new_1 1
+[ StoreFrontOrdersHistoryStatisticsView__new_1 p_storeFrontOrdersHistoryStatisticsInterface this;
+    StoreFrontOrdersHistoryStatisticsView__clinit();
+    this = jnew(jcid_StoreFrontOrdersHistoryStatisticsView, jsize_StoreFrontOrdersHistoryStatisticsView);
+    StoreFrontOrdersHistoryStatisticsView__init_1(this, p_storeFrontOrdersHistoryStatisticsInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn StoreFrontOrdersHistoryStatisticsView__m_toXmlNode_1__pO 2
+[ StoreFrontOrdersHistoryStatisticsView__m_toXmlNode_1__pO this p_document l_document l_hashMap l_node;
+    l_document = p_document;
+    l_hashMap = jm_toHashMap_0(StoreFrontOrdersHistoryStatisticsView__uget_storeFrontOrdersHistoryStatisticsInterface(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_node = ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, jgetf_NAME(StoreFrontOrdersHistoryStatisticsData__s_getInstance_0()), l_hashMap);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_node;
+    return 0;
+    return 0;
+];
+! jcall ModDomHelper__s_createNameValueNodes_3__hOSO 3
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StoreFrontOrdersHistoryStatisticsData__s_getInstance_0 0
+! jcall StoreFrontOrdersHistoryStatisticsView__clinit 0
+! jcall StoreFrontOrdersHistoryStatisticsView__initFields 1
+! jcall StoreFrontOrdersHistoryStatisticsView__init_1 2
+! jcall StoreFrontOrdersHistoryStatisticsView__uget_storeFrontOrdersHistoryStatisticsInterface 1
+! jcall StoreFrontOrdersHistoryStatisticsView__uset_storeFrontOrdersHistoryStatisticsInterface 2
+! jcall jgetf_NAME 1
+! jcall jm_toHashMap_0 1
+! jcall jnew 2
+

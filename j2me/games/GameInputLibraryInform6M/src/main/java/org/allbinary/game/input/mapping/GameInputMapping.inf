@@ -1,0 +1,100 @@
+! jpackage org.allbinary.game.input.mapping
+! jclass GameInputMapping extends Object
+! jfield GameInputMapping name gameKey
+Global GameInputMapping__sinit = 0;
+! jfn GameInputMapping__clinit 0
+[ GameInputMapping__clinit;
+    if ((GameInputMapping__sinit ~= 0)) {
+        return 0;
+    }
+    GameInputMapping__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn GameInputMapping__initFields 1
+[ GameInputMapping__initFields this;
+    GameInputMapping__uset_name(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GameInputMapping__uset_gameKey(this, GameKey__sget_NULL_GAME_KEY());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GameInputMapping__init_2 3
+[ GameInputMapping__init_2 this p_name p_gameKey l_name l_gameKey;
+    l_name = p_name;
+    l_gameKey = p_gameKey;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GameInputMapping__initFields(this);
+    jm_setName_1__hS(this, l_name);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setGameKey_1__hO(this, l_gameKey);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GameInputMapping__new_2 2
+[ GameInputMapping__new_2 p_name p_gameKey this;
+    GameInputMapping__clinit();
+    this = jnew(jcid_GameInputMapping, jsize_GameInputMapping);
+    GameInputMapping__init_2(this, p_name, p_gameKey);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn GameInputMapping__m_setGameKey_1__pO 2
+[ GameInputMapping__m_setGameKey_1__pO this p_gameKey l_gameKey;
+    l_gameKey = p_gameKey;
+    GameInputMapping__uset_gameKey(this, l_gameKey);
+    return 0;
+    return 0;
+];
+! jfn GameInputMapping__m_getGameKey_0 1
+[ GameInputMapping__m_getGameKey_0 this;
+    return GameInputMapping__uget_gameKey(this);
+    return 0;
+    return 0;
+];
+! jfn GameInputMapping__m_setName_1__pS 2
+[ GameInputMapping__m_setName_1__pS this p_name l_name;
+    l_name = p_name;
+    GameInputMapping__uset_name(this, l_name);
+    return 0;
+    return 0;
+];
+! jfn GameInputMapping__m_getName_0 1
+[ GameInputMapping__m_getName_0 this;
+    return GameInputMapping__uget_name(this);
+    return 0;
+    return 0;
+];
+! jcall GameInputMapping__clinit 0
+! jcall GameInputMapping__initFields 1
+! jcall GameInputMapping__init_2 3
+! jcall GameInputMapping__uget_gameKey 1
+! jcall GameInputMapping__uget_name 1
+! jcall GameInputMapping__uset_gameKey 2
+! jcall GameInputMapping__uset_name 2
+! jcall GameKey__sget_NULL_GAME_KEY 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StringUtil__s_getInstance_0 0
+! jcall jgetf_EMPTY_STRING 1
+! jcall jm_setGameKey_1__hO 2
+! jcall jm_setName_1__hS 2
+! jcall jnew 2
+

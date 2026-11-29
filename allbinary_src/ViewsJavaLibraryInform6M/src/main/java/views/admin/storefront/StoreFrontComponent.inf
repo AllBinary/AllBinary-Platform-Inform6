@@ -1,0 +1,113 @@
+! jpackage views.admin.storefront
+! jclass StoreFrontComponent extends HttpStoreComponentView
+! jfield StoreFrontComponent logUtil newStoreFrontInterface
+Global StoreFrontComponent__sinit = 0;
+! jfn StoreFrontComponent__clinit 0
+[ StoreFrontComponent__clinit;
+    if ((StoreFrontComponent__sinit ~= 0)) {
+        return 0;
+    }
+    StoreFrontComponent__sinit = 1;
+    HttpStoreComponentView__clinit();
+    return 0;
+    return 0;
+];
+! jfn StoreFrontComponent__initFields 1
+[ StoreFrontComponent__initFields this;
+    StoreFrontComponent__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn StoreFrontComponent__init_1 2
+[ StoreFrontComponent__init_1 this p_transformInfoInterface l_transformInfoInterface;
+    l_transformInfoInterface = p_transformInfoInterface;
+    HttpStoreComponentView__init_1(this, l_transformInfoInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    StoreFrontComponent__initFields(this);
+    StoreFrontComponent__uset_newStoreFrontInterface(this, StoreFront__new_1(jm_getRequest_0(jm_getPageContext_0(this))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((jm_getName_0(StoreFrontComponent__uget_newStoreFrontInterface(this)) == 0)) {
+        jm_setName_1__hS(StoreFrontComponent__uget_newStoreFrontInterface(this), jm_getStoreName_0(jm_getWeblisketSession_0(this)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn StoreFrontComponent__new_1 1
+[ StoreFrontComponent__new_1 p_transformInfoInterface this;
+    StoreFrontComponent__clinit();
+    this = jnew(jcid_StoreFrontComponent, jsize_StoreFrontComponent);
+    StoreFrontComponent__init_1(this, p_transformInfoInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn StoreFrontComponent__m_view_0 1
+[ StoreFrontComponent__m_view_0 this l_e;
+    while (1) {
+        return HttpStoreComponentView__m_view_0(this);
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(StoreFrontComponent__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontComponent__uget_commonStrings(this)), this, jr_str(jr_lit(jls_1bda80f2be4d3658)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        jthrow(l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_1bda80f2be4d3658 118 105 101 119
+! jcall HttpStoreComponentView__clinit 0
+! jcall HttpStoreComponentView__init_1 2
+! jcall HttpStoreComponentView__m_view_0 1
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall StoreFrontComponent__clinit 0
+! jcall StoreFrontComponent__initFields 1
+! jcall StoreFrontComponent__init_1 2
+! jcall StoreFrontComponent__uget_commonStrings 1
+! jcall StoreFrontComponent__uget_logUtil 1
+! jcall StoreFrontComponent__uget_newStoreFrontInterface 1
+! jcall StoreFrontComponent__uset_logUtil 2
+! jcall StoreFrontComponent__uset_newStoreFrontInterface 2
+! jcall StoreFront__new_1 1
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_TAGHELPERERROR 1
+! jcall jm_contains_1__hU 2
+! jcall jm_getName_0 1
+! jcall jm_getPageContext_0 1
+! jcall jm_getRequest_0 1
+! jcall jm_getStoreName_0 1
+! jcall jm_getWeblisketSession_0 1
+! jcall jm_put_4__hSOSU 5
+! jcall jm_setName_1__hS 2
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jthrow 1
+

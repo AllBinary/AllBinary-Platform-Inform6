@@ -1,0 +1,16 @@
+! jpackage org.allbinary.input.automation.module.game
+! jinterface HitPointGameObjectInterface extends MeteredGameObjectInterface
+! jabstract HitPointGameObjectInterface isMoreThan_1
+! jabstract HitPointGameObjectInterface isCloseDeath_0
+! jabstract HitPointGameObjectInterface isDamaged_0
+Global HitPointGameObjectInterface__sinit = 0;
+! jfn HitPointGameObjectInterface__clinit 0
+[ HitPointGameObjectInterface__clinit;
+    if ((HitPointGameObjectInterface__sinit ~= 0)) {
+        return 0;
+    }
+    HitPointGameObjectInterface__sinit = 1;
+    return 0;
+    return 0;
+];
+

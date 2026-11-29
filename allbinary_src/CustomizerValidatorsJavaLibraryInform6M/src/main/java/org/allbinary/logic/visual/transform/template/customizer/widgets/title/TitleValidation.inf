@@ -1,0 +1,213 @@
+! jpackage org.allbinary.logic.visual.transform.template.customizer.widgets.title
+! jclass TitleValidation extends TitleView implements ValidationInterface
+! jfield TitleValidation logUtil
+Global TitleValidation__sinit = 0;
+! jfn TitleValidation__clinit 0
+[ TitleValidation__clinit;
+    if ((TitleValidation__sinit ~= 0)) {
+        return 0;
+    }
+    TitleValidation__sinit = 1;
+    TitleView__clinit();
+    return 0;
+    return 0;
+];
+! jfn TitleValidation__initFields 1
+[ TitleValidation__initFields this;
+    TitleValidation__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TitleValidation__init_0 1
+[ TitleValidation__init_0 this;
+    TitleView__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TitleValidation__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn TitleValidation__new_0 0
+[ TitleValidation__new_0 this;
+    TitleValidation__clinit();
+    this = jnew(jcid_TitleValidation, jsize_TitleValidation);
+    TitleValidation__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn TitleValidation__init_1 2
+[ TitleValidation__init_1 this p_node l_node;
+    l_node = p_node;
+    TitleView__init_1(this, l_node);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TitleValidation__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn TitleValidation__new_1 1
+[ TitleValidation__new_1 p_node this;
+    TitleValidation__clinit();
+    this = jnew(jcid_TitleValidation, jsize_TitleValidation);
+    TitleValidation__init_1(this, p_node);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn TitleValidation__init_b_1 2
+[ TitleValidation__init_b_1 this p_hashMap l_hashMap;
+    l_hashMap = p_hashMap;
+    TitleView__init_1(this, l_hashMap);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TitleValidation__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn TitleValidation__new_b_1 1
+[ TitleValidation__new_b_1 p_hashMap this;
+    TitleValidation__clinit();
+    this = jnew(jcid_TitleValidation, jsize_TitleValidation);
+    TitleValidation__init_b_1(this, p_hashMap);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn TitleValidation__m_isValid_0 1
+[ TitleValidation__m_isValid_0 this l_valid l_e;
+    while (1) {
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(TitleValidation__uget_logUtil(this), jr_str(jr_lit(jls_dad03f63972721c4)), this, jgetf_IS_VALID(TitleValidation__uget_commonStrings(this)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        l_valid = 1;
+        if ((~~ jm_isValidRequired_3__hUII(StringValidationUtil__s_getInstance_0(), jm_getTitle_0(this), 1, jgetf_MAXLEN(TitleData__s_getInstance_0())))) {
+            l_valid = 0;
+        }
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(TitleValidation__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_2c03793528f377b8)), jr_strOf(l_valid)), this, jgetf_IS_VALID(TitleValidation__uget_commonStrings(this)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        return l_valid;
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(TitleValidation__uget_logUtil(this), jr_str(jr_lit(jls_cf4fe4ac1f89af91)), this, jgetf_IS_VALID(TitleValidation__uget_commonStrings(this)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return 0;
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TitleValidation__m_validationInfo_0 1
+[ TitleValidation__m_validationInfo_0 this l_stringBuffer l_e;
+    while (1) {
+        l_stringBuffer = StringMaker__new_0();
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_c86a23fbafe8a8c6)));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        return jm_toString_0(l_stringBuffer);
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(TitleValidation__uget_logUtil(this), jr_str(jr_lit(jls_9ecf65e27f9ebd5e)), this, jr_str(jr_lit(jls_214e90bdefb51a26)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return jr_str(jr_lit(jls_ecb5124b1671ae89));
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TitleValidation__m_toValidationInfoDoc_0 1
+[ TitleValidation__m_toValidationInfoDoc_0 this;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn TitleValidation__m_toValidationInfoNode_1__pO 2
+[ TitleValidation__m_toValidationInfoNode_1__pO this p_document l_document;
+    l_document = p_document;
+    return 0;
+    return 0;
+    return 0;
+];
+! jstr jls_214e90bdefb51a26 118 97 108 105 100 97 116 105 111 110 73 110 102 111 40 41
+! jstr jls_2c03793528f377b8 84 105 116 108 101 86 97 108 105 100 97 116 105 111 110 58 32
+! jstr jls_9ecf65e27f9ebd5e 70 97 105 108 101 100 32 116 111 32 103 101 110 101 114 97 116 101 32 118 97 108 105 100 97 116 105 111 110 32 101 114 114 111 114 32 105 110 102 111
+! jstr jls_c86a23fbafe8a8c6 84 105 116 108 101 32 105 115 32 110 111 116 32 118 97 108 105 100 46
+! jstr jls_cf4fe4ac1f89af91 70 97 105 108 101 100 32 116 111 32 118 97 108 105 100 97 116 101 32 102 111 114 109
+! jstr jls_dad03f63972721c4 84 105 116 108 101 86 97 108 105 100 97 116 105 111 110
+! jstr jls_ecb5124b1671ae89 69 114 114 111 114 32 86 97 108 105 100 97 116 105 110 103 32 70 111 114 109
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall StringMaker__new_0 0
+! jcall StringValidationUtil__s_getInstance_0 0
+! jcall TitleData__s_getInstance_0 0
+! jcall TitleValidation__clinit 0
+! jcall TitleValidation__initFields 1
+! jcall TitleValidation__init_0 1
+! jcall TitleValidation__init_1 2
+! jcall TitleValidation__init_b_1 2
+! jcall TitleValidation__uget_commonStrings 1
+! jcall TitleValidation__uget_logUtil 1
+! jcall TitleValidation__uset_logUtil 2
+! jcall TitleView__clinit 0
+! jcall TitleView__init_0 1
+! jcall TitleView__init_1 2
+! jcall jgetf_IS_VALID 1
+! jcall jgetf_MAXLEN 1
+! jcall jgetf_VIEW 1
+! jcall jgetf_VIEWERROR 1
+! jcall jm_append_1__hS 2
+! jcall jm_contains_1__hU 2
+! jcall jm_getTitle_0 1
+! jcall jm_isValidRequired_3__hUII 4
+! jcall jm_putF_3__hSOS 4
+! jcall jm_put_4__hSOSU 5
+! jcall jm_toString_0 1
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_concat 2
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jr_strOf 1
+

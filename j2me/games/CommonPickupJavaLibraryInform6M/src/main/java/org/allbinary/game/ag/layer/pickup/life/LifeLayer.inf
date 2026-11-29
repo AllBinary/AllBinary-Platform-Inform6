@@ -1,0 +1,70 @@
+! jpackage org.allbinary.game.ag.layer.pickup.life
+! jclass LifeLayer extends AllBinaryLayer implements LifeVisitorInterface
+Global LifeLayer__sinit = 0;
+! jfn LifeLayer__clinit 0
+[ LifeLayer__clinit;
+    if ((LifeLayer__sinit ~= 0)) {
+        return 0;
+    }
+    LifeLayer__sinit = 1;
+    AllBinaryLayer__clinit();
+    return 0;
+    return 0;
+];
+! jfn LifeLayer__initFields 1
+[ LifeLayer__initFields this;
+    return 0;
+    return 0;
+];
+! jfn LifeLayer__init_0 1
+[ LifeLayer__init_0 this;
+    AllBinaryLayer__init_3(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), 0, 0), ViewPosition__s_getInstanceD_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    LifeLayer__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn LifeLayer__new_0 0
+[ LifeLayer__new_0 this;
+    LifeLayer__clinit();
+    this = jnew(jcid_LifeLayer, jsize_LifeLayer);
+    LifeLayer__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn LifeLayer__m_paint_1__pO 2
+[ LifeLayer__m_paint_1__pO this p_graphics l_graphics;
+    l_graphics = p_graphics;
+    return 0;
+    return 0;
+];
+! jfn LifeLayer__m_visit_1__pO 2
+[ LifeLayer__m_visit_1__pO this p_lifeInterface l_lifeInterface;
+    l_lifeInterface = p_lifeInterface;
+    jm_add_1__hI(l_lifeInterface, jr_i16(1));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall AllBinaryLayer__clinit 0
+! jcall AllBinaryLayer__init_3 4
+! jcall LifeLayer__clinit 0
+! jcall LifeLayer__initFields 1
+! jcall LifeLayer__init_0 1
+! jcall PointFactory__s_getInstance_0 0
+! jcall Rectangle__new_3 3
+! jcall StringUtil__s_getInstance_0 0
+! jcall ViewPosition__s_getInstanceD_0 0
+! jcall jgetf_EMPTY_STRING 1
+! jcall jgetf_ZERO_ZERO 1
+! jcall jm_add_1__hI 2
+! jcall jnew 2
+! jcall jr_i16 1
+

@@ -1,0 +1,62 @@
+! jpackage org.allbinary.data.tree.dom
+! jclass ToDomHelper extends Object
+Global ToDomHelper__sinit = 0;
+! jfn ToDomHelper__clinit 0
+[ ToDomHelper__clinit;
+    if ((ToDomHelper__sinit ~= 0)) {
+        return 0;
+    }
+    ToDomHelper__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn ToDomHelper__initFields 1
+[ ToDomHelper__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ToDomHelper__init_0 1
+[ ToDomHelper__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ToDomHelper__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn ToDomHelper__new_0 0
+[ ToDomHelper__new_0 this;
+    ToDomHelper__clinit();
+    this = jnew(jcid_ToDomHelper, jsize_ToDomHelper);
+    ToDomHelper__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ToDomHelper__s_convertNull_1__pS 1
+[ ToDomHelper__s_convertNull_1__pS p_value l_value;
+    ToDomHelper__clinit();
+    l_value = p_value;
+    if ((l_value == 0)) {
+        l_value = jgetf_NULL_STRING(StringUtil__s_getInstance_0());
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return l_value;
+    return 0;
+    return 0;
+];
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StringUtil__s_getInstance_0 0
+! jcall ToDomHelper__clinit 0
+! jcall ToDomHelper__initFields 1
+! jcall ToDomHelper__init_0 1
+! jcall jgetf_NULL_STRING 1
+! jcall jnew 2
+

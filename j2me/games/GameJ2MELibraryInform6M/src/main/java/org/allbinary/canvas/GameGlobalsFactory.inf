@@ -1,0 +1,88 @@
+! jpackage org.allbinary.canvas
+! jclass GameGlobalsFactory extends Object
+! jfield GameGlobalsFactory newCanvas newDisplaybleTime point
+Global GameGlobalsFactory__sinit = 0;
+Global GameGlobalsFactory__sv_instance = 0;
+! jfn GameGlobalsFactory__sget_instance 0
+[ GameGlobalsFactory__sget_instance;
+    GameGlobalsFactory__clinit();
+    return GameGlobalsFactory__sv_instance;
+    return 0;
+];
+! jfn GameGlobalsFactory__sset_instance 1
+[ GameGlobalsFactory__sset_instance v;
+    GameGlobalsFactory__clinit();
+    GameGlobalsFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn GameGlobalsFactory__clinit 0
+[ GameGlobalsFactory__clinit;
+    if ((GameGlobalsFactory__sinit ~= 0)) {
+        return 0;
+    }
+    GameGlobalsFactory__sinit = 1;
+    Object__clinit();
+    GameGlobalsFactory__sv_instance = GameGlobalsFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn GameGlobalsFactory__initFields 1
+[ GameGlobalsFactory__initFields this;
+    GameGlobalsFactory__uset_newCanvas(this, 1);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GameGlobalsFactory__uset_newDisplaybleTime(this, Integer__sget_MIN_VALUE());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GameGlobalsFactory__uset_point(this, jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GameGlobalsFactory__init_0 1
+[ GameGlobalsFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return GameGlobalsFactory__initFields(this);
+    return 0;
+];
+! jfn GameGlobalsFactory__new_0 0
+[ GameGlobalsFactory__new_0 this;
+    GameGlobalsFactory__clinit();
+    this = jnew(jcid_GameGlobalsFactory, jsize_GameGlobalsFactory);
+    GameGlobalsFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn GameGlobalsFactory__s_getInstance_0 0
+[ GameGlobalsFactory__s_getInstance_0;
+    GameGlobalsFactory__clinit();
+    return GameGlobalsFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jcall GameGlobalsFactory__clinit 0
+! jcall GameGlobalsFactory__initFields 1
+! jcall GameGlobalsFactory__init_0 1
+! jcall GameGlobalsFactory__new_0 0
+! jcall GameGlobalsFactory__sget_instance 0
+! jcall GameGlobalsFactory__uset_newCanvas 2
+! jcall GameGlobalsFactory__uset_newDisplaybleTime 2
+! jcall GameGlobalsFactory__uset_point 2
+! jcall Integer__sget_MIN_VALUE 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall PointFactory__s_getInstance_0 0
+! jcall jgetf_ZERO_ZERO 1
+! jcall jnew 2
+

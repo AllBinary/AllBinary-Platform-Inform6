@@ -1,0 +1,143 @@
+! jpackage org.allbinary.game.ag.layer.weapon.mine
+! jclass MineCountedPickedUpLayerInterfaceFactory extends CountedPickedUpLayerInterfaceFactory
+! jfield MineCountedPickedUpLayerInterfaceFactory weaponLayerCircularStaticPool weaponProperties smallIntegerSingletonFactory
+Global MineCountedPickedUpLayerInterfaceFactory__sinit = 0;
+Global MineCountedPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface = 0;
+! jfn MineCountedPickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface 0
+[ MineCountedPickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface;
+    MineCountedPickedUpLayerInterfaceFactory__clinit();
+    return MineCountedPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface;
+    return 0;
+];
+! jfn MineCountedPickedUpLayerInterfaceFactory__sset_pickedUpLayerInterfaceFactoryInterface 1
+[ MineCountedPickedUpLayerInterfaceFactory__sset_pickedUpLayerInterfaceFactoryInterface v;
+    MineCountedPickedUpLayerInterfaceFactory__clinit();
+    MineCountedPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface = v;
+    return v;
+    return 0;
+];
+! jfn MineCountedPickedUpLayerInterfaceFactory__clinit 0
+[ MineCountedPickedUpLayerInterfaceFactory__clinit;
+    if ((MineCountedPickedUpLayerInterfaceFactory__sinit ~= 0)) {
+        return 0;
+    }
+    MineCountedPickedUpLayerInterfaceFactory__sinit = 1;
+    CountedPickedUpLayerInterfaceFactory__clinit();
+    MineCountedPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryInterface = CountedPickedUpLayerInterfaceFactory__sget_NULL_COUNTED_PICKUP_LAYER_FACTORY();
+    return 0;
+    return 0;
+];
+! jfn MineCountedPickedUpLayerInterfaceFactory__initFields 1
+[ MineCountedPickedUpLayerInterfaceFactory__initFields this;
+    MineCountedPickedUpLayerInterfaceFactory__uset_weaponLayerCircularStaticPool(this, MineLayerCircularStaticPool__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MineCountedPickedUpLayerInterfaceFactory__uset_weaponProperties(this, WeaponProperties__new_5(($FFFFFFFF), ($FFFFFFFF), 0, 8000, jr_i16(10)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MineCountedPickedUpLayerInterfaceFactory__uset_smallIntegerSingletonFactory(this, SmallIntegerSingletonFactory__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn MineCountedPickedUpLayerInterfaceFactory__s_init_0 0
+[ MineCountedPickedUpLayerInterfaceFactory__s_init_0;
+    MineCountedPickedUpLayerInterfaceFactory__clinit();
+    MineCountedPickedUpLayerInterfaceFactory__sset_pickedUpLayerInterfaceFactoryInterface(MineCountedPickedUpLayerInterfaceFactory__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn MineCountedPickedUpLayerInterfaceFactory__init_0 1
+[ MineCountedPickedUpLayerInterfaceFactory__init_0 this;
+    CountedPickedUpLayerInterfaceFactory__init_3(this, jgetf_MINE(PickedUpLayerTypeFactory__s_getInstance_0()), IconLayerFactory__s_getInstance_3__hUII(jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_DROP_ICON_RESOURCE(MineWeaponResources__s_getInstance_0())), 0), 10, 10), jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_DROP_RESOURCE(MineWeaponResources__s_getInstance_0())), 0));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MineCountedPickedUpLayerInterfaceFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn MineCountedPickedUpLayerInterfaceFactory__new_0 0
+[ MineCountedPickedUpLayerInterfaceFactory__new_0 this;
+    MineCountedPickedUpLayerInterfaceFactory__clinit();
+    this = jnew(jcid_MineCountedPickedUpLayerInterfaceFactory, jsize_MineCountedPickedUpLayerInterfaceFactory);
+    MineCountedPickedUpLayerInterfaceFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn MineCountedPickedUpLayerInterfaceFactory__s_getInstance_0 0
+[ MineCountedPickedUpLayerInterfaceFactory__s_getInstance_0;
+    MineCountedPickedUpLayerInterfaceFactory__clinit();
+    return MineCountedPickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface();
+    return 0;
+    return 0;
+];
+! jfn MineCountedPickedUpLayerInterfaceFactory__m_getTotal_0 1
+[ MineCountedPickedUpLayerInterfaceFactory__m_getTotal_0 this;
+    return 3;
+    return 0;
+    return 0;
+];
+! jfn MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII 5
+[ MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII this p_hashtable p_x p_y p_z l_hashtable l_x l_y l_z l_sourceLayerInterface l_angle l_scoreableInterface;
+    l_hashtable = p_hashtable;
+    l_x = p_x;
+    l_y = p_y;
+    l_z = p_z;
+    l_sourceLayerInterface = jm_get_1__hO(l_hashtable, jm_getAt_1__hI(MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(this), 0));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_angle = jm_get_1__hO(l_hashtable, jm_getAt_1__hI(MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(this), 1));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_scoreableInterface = l_sourceLayerInterface;
+    return jm_getInstanceWeaponLayer_8__hOIIIIIOO(MineCountedPickedUpLayerInterfaceFactory__uget_weaponLayerCircularStaticPool(this), l_sourceLayerInterface, l_x, l_y, l_z, jm_intValue_0(l_angle), 0, MineCountedPickedUpLayerInterfaceFactory__uget_weaponProperties(this), l_scoreableInterface);
+    return 0;
+    return 0;
+];
+! jcall CountedPickedUpLayerInterfaceFactory__clinit 0
+! jcall CountedPickedUpLayerInterfaceFactory__init_3 4
+! jcall CountedPickedUpLayerInterfaceFactory__sget_NULL_COUNTED_PICKUP_LAYER_FACTORY 0
+! jcall FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0 0
+! jcall IconLayerFactory__s_getInstance_3__hUII 3
+! jcall MineCountedPickedUpLayerInterfaceFactory__clinit 0
+! jcall MineCountedPickedUpLayerInterfaceFactory__initFields 1
+! jcall MineCountedPickedUpLayerInterfaceFactory__init_0 1
+! jcall MineCountedPickedUpLayerInterfaceFactory__new_0 0
+! jcall MineCountedPickedUpLayerInterfaceFactory__sget_pickedUpLayerInterfaceFactoryInterface 0
+! jcall MineCountedPickedUpLayerInterfaceFactory__sset_pickedUpLayerInterfaceFactoryInterface 1
+! jcall MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory 1
+! jcall MineCountedPickedUpLayerInterfaceFactory__uget_weaponLayerCircularStaticPool 1
+! jcall MineCountedPickedUpLayerInterfaceFactory__uget_weaponProperties 1
+! jcall MineCountedPickedUpLayerInterfaceFactory__uset_smallIntegerSingletonFactory 2
+! jcall MineCountedPickedUpLayerInterfaceFactory__uset_weaponLayerCircularStaticPool 2
+! jcall MineCountedPickedUpLayerInterfaceFactory__uset_weaponProperties 2
+! jcall MineLayerCircularStaticPool__s_getInstance_0 0
+! jcall MineWeaponResources__s_getInstance_0 0
+! jcall PickedUpLayerTypeFactory__s_getInstance_0 0
+! jcall SmallIntegerSingletonFactory__s_getInstance_0 0
+! jcall WeaponProperties__new_5 5
+! jcall jgetf_DROP_ICON_RESOURCE 1
+! jcall jgetf_DROP_RESOURCE 1
+! jcall jgetf_MINE 1
+! jcall jm_getAt_1__hI 2
+! jcall jm_getInstanceWeaponLayer_8__hOIIIIIOO 9
+! jcall jm_getInstance_1__hI 2
+! jcall jm_get_1__hO 2
+! jcall jm_get_1__hS 2
+! jcall jm_intValue_0 1
+! jcall jnew 2
+! jcall jr_i16 1
+

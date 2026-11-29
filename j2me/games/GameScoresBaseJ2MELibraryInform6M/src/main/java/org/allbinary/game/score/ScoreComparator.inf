@@ -1,0 +1,202 @@
+! jpackage org.allbinary.game.score
+! jclass ScoreComparator extends Object implements RecordComparator
+! jfield ScoreComparator logUtil isHighestBest
+Global ScoreComparator__sinit = 0;
+! jfn ScoreComparator__clinit 0
+[ ScoreComparator__clinit;
+    if ((ScoreComparator__sinit ~= 0)) {
+        return 0;
+    }
+    ScoreComparator__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn ScoreComparator__initFields 1
+[ ScoreComparator__initFields this;
+    ScoreComparator__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ScoreComparator__init_1 2
+[ ScoreComparator__init_1 this p_isHighestBest l_isHighestBest;
+    l_isHighestBest = p_isHighestBest;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ScoreComparator__initFields(this);
+    ScoreComparator__uset_isHighestBest(this, l_isHighestBest);
+    return 0;
+    return 0;
+];
+! jfn ScoreComparator__new_1 1
+[ ScoreComparator__new_1 p_isHighestBest this;
+    ScoreComparator__clinit();
+    this = jnew(jcid_ScoreComparator, jsize_ScoreComparator);
+    ScoreComparator__init_1(this, p_isHighestBest);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ScoreComparator__m_getBestScore_0 1
+[ ScoreComparator__m_getBestScore_0 this jq__0;
+    return (((ScoreComparator__uget_isHighestBest(this)) && ((jq__0 = Long__sget_MAX_VALUE()) | 1)) || ((jq__0 = 0) | 1), jq__0);
+    return 0;
+    return 0;
+];
+! jfn ScoreComparator__m_compare_2__pAA 3
+[ ScoreComparator__m_compare_2__pAA this p_recordOne p_recordTwo l_recordOne l_recordTwo l_byteArrayInputStreamOne l_inputStreamOne l_byteArrayInputStreamTwo l_inputStreamTwo l_scoreOne l_scoreTwo l_e l_commonStrings;
+    l_recordOne = p_recordOne;
+    l_recordTwo = p_recordTwo;
+    l_byteArrayInputStreamOne = ByteArrayInputStream__new_1(l_recordOne);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_inputStreamOne = DataInputStream__new_1(l_byteArrayInputStreamOne);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_byteArrayInputStreamTwo = ByteArrayInputStream__new_1(l_recordTwo);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_inputStreamTwo = DataInputStream__new_1(l_byteArrayInputStreamTwo);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_scoreOne = 0;
+    l_scoreTwo = 0;
+    while (1) {
+        jm_readUTF_0(l_inputStreamOne);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_readUTF_0(l_inputStreamTwo);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_scoreOne = jm_readLong_0(l_inputStreamOne);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_scoreTwo = jm_readLong_0(l_inputStreamTwo);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_EOFException)))) {
+        l_e = jexc;
+        jexc = 0;
+        l_commonStrings = CommonStrings__s_getInstance_0();
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_put_4__hSOSU(ScoreComparator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_1f83af4e41052f8e)), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    else if (((jexc ~= 0) && (jr_catch(jcid_IOException)))) {
+        l_e = jexc;
+        jexc = 0;
+        l_commonStrings = CommonStrings__s_getInstance_0();
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_put_4__hSOSU(ScoreComparator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_1f83af4e41052f8e)), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    else if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        l_commonStrings = CommonStrings__s_getInstance_0();
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_put_4__hSOSU(ScoreComparator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_1f83af4e41052f8e)), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if (ScoreComparator__uget_isHighestBest(this)) {
+        return jm_getHighTooLow_2__hLL(this, l_scoreOne, l_scoreTwo);
+    }
+    else {
+        return jm_getLowTooHigh_2__hLL(this, l_scoreOne, l_scoreTwo);
+    }
+    return 0;
+    return 0;
+];
+! jfn ScoreComparator__m_getHighTooLow_2__pLL 3
+[ ScoreComparator__m_getHighTooLow_2__pLL this p_scoreOne p_scoreTwo l_scoreOne l_scoreTwo;
+    l_scoreOne = p_scoreOne;
+    l_scoreTwo = p_scoreTwo;
+    if ((l_scoreOne > l_scoreTwo)) {
+        return RecordComparator__sget_PRECEDES();
+    }
+    else if ((l_scoreOne < l_scoreTwo)) {
+        return RecordComparator__sget_FOLLOWS();
+    }
+    else {
+        return RecordComparator__sget_EQUIVALENT();
+    }
+    return 0;
+    return 0;
+];
+! jfn ScoreComparator__m_getLowTooHigh_2__pLL 3
+[ ScoreComparator__m_getLowTooHigh_2__pLL this p_scoreOne p_scoreTwo l_scoreOne l_scoreTwo;
+    l_scoreOne = p_scoreOne;
+    l_scoreTwo = p_scoreTwo;
+    if ((l_scoreOne < l_scoreTwo)) {
+        return RecordComparator__sget_PRECEDES();
+    }
+    else if ((l_scoreOne > l_scoreTwo)) {
+        return RecordComparator__sget_FOLLOWS();
+    }
+    else {
+        return RecordComparator__sget_EQUIVALENT();
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_1f83af4e41052f8e 99 111 109 112 97 114 101
+! jcall ByteArrayInputStream__new_1 1
+! jcall CommonStrings__s_getInstance_0 0
+! jcall DataInputStream__new_1 1
+! jcall LogUtil__s_getInstance_0 0
+! jcall Long__sget_MAX_VALUE 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall RecordComparator__sget_EQUIVALENT 0
+! jcall RecordComparator__sget_FOLLOWS 0
+! jcall RecordComparator__sget_PRECEDES 0
+! jcall ScoreComparator__clinit 0
+! jcall ScoreComparator__initFields 1
+! jcall ScoreComparator__init_1 2
+! jcall ScoreComparator__uget_isHighestBest 1
+! jcall ScoreComparator__uget_logUtil 1
+! jcall ScoreComparator__uset_isHighestBest 2
+! jcall ScoreComparator__uset_logUtil 2
+! jcall jgetf_EXCEPTION 1
+! jcall jm_getHighTooLow_2__hLL 3
+! jcall jm_getLowTooHigh_2__hLL 3
+! jcall jm_put_4__hSOSU 5
+! jcall jm_readLong_0 1
+! jcall jm_readUTF_0 1
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_lit 1
+! jcall jr_str 1
+

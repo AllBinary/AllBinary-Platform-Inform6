@@ -1,0 +1,193 @@
+! jpackage org.allbinary.logic.visual.media
+! jclass MediaDataFactory extends Object
+! jfield MediaDataFactory AVI BMP CEL FITS FLI GBR GIF GIH JPG PIX PNG PNM PSD PSP PS SGI SWF TGA TIFF WMF
+Global MediaDataFactory__sinit = 0;
+Global MediaDataFactory__sv_instance = 0;
+! jfn MediaDataFactory__sget_instance 0
+[ MediaDataFactory__sget_instance;
+    MediaDataFactory__clinit();
+    return MediaDataFactory__sv_instance;
+    return 0;
+];
+! jfn MediaDataFactory__sset_instance 1
+[ MediaDataFactory__sset_instance v;
+    MediaDataFactory__clinit();
+    MediaDataFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn MediaDataFactory__clinit 0
+[ MediaDataFactory__clinit;
+    if ((MediaDataFactory__sinit ~= 0)) {
+        return 0;
+    }
+    MediaDataFactory__sinit = 1;
+    Object__clinit();
+    MediaDataFactory__sv_instance = MediaDataFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn MediaDataFactory__initFields 1
+[ MediaDataFactory__initFields this;
+    MediaDataFactory__uset_AVI(this, MediaData__new_1(jr_str(jr_lit(jls_3fca379b3f0e322b))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MediaDataFactory__uset_BMP(this, MediaData__new_1(jr_str(jr_lit(jls_96a75bdbf222c58c))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MediaDataFactory__uset_CEL(this, MediaData__new_1(jr_str(jr_lit(jls_42bc352460e9ad5c))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MediaDataFactory__uset_FITS(this, MediaData__new_1(jr_str(jr_lit(jls_7f933095e504aee9))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MediaDataFactory__uset_FLI(this, MediaData__new_1(jr_str(jr_lit(jls_b6928a3facf4a7bd))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MediaDataFactory__uset_GBR(this, MediaData__new_1(jr_str(jr_lit(jls_ec8989f78fab481d))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MediaDataFactory__uset_GIF(this, MediaData__new_1(jr_str(jr_lit(jls_d38252762d3d4fd2))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MediaDataFactory__uset_GIH(this, MediaData__new_1(jr_str(jr_lit(jls_8e2f18a12d769b8b))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MediaDataFactory__uset_JPG(this, MediaData__new_1(jr_str(jr_lit(jls_c36bbd258b7ee694))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MediaDataFactory__uset_PIX(this, MediaData__new_1(jr_str(jr_lit(jls_744b41f0dccd32eb))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MediaDataFactory__uset_PNG(this, MediaData__new_1(jr_str(jr_lit(jls_bff139fa05ac583f))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MediaDataFactory__uset_PNM(this, MediaData__new_1(jr_str(jr_lit(jls_447a1052a85d850a))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MediaDataFactory__uset_PSD(this, MediaData__new_1(jr_str(jr_lit(jls_f6d7022d02ebecf3))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MediaDataFactory__uset_PSP(this, MediaData__new_1(jr_str(jr_lit(jls_95d52d58778762c7))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MediaDataFactory__uset_PS(this, MediaData__new_1(jr_str(jr_lit(jls_8812c36aa5ae336c))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MediaDataFactory__uset_SGI(this, MediaData__new_1(jr_str(jr_lit(jls_b5a54263546a2080))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MediaDataFactory__uset_SWF(this, MediaData__new_1(jr_str(jr_lit(jls_a0dc603e6e626df5))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MediaDataFactory__uset_TGA(this, MediaData__new_1(jr_str(jr_lit(jls_574b636175ba01ef))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MediaDataFactory__uset_TIFF(this, MediaData__new_1(jr_str(jr_lit(jls_ba75e603168423a9))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MediaDataFactory__uset_WMF(this, MediaData__new_1(jr_str(jr_lit(jls_e45e98a6e628ad01))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn MediaDataFactory__init_0 1
+[ MediaDataFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return MediaDataFactory__initFields(this);
+    return 0;
+];
+! jfn MediaDataFactory__new_0 0
+[ MediaDataFactory__new_0 this;
+    MediaDataFactory__clinit();
+    this = jnew(jcid_MediaDataFactory, jsize_MediaDataFactory);
+    MediaDataFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn MediaDataFactory__s_getInstance_0 0
+[ MediaDataFactory__s_getInstance_0;
+    MediaDataFactory__clinit();
+    return MediaDataFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jstr jls_3fca379b3f0e322b 97 118 105
+! jstr jls_42bc352460e9ad5c 99 101 108
+! jstr jls_447a1052a85d850a 112 110 109
+! jstr jls_574b636175ba01ef 116 103 97
+! jstr jls_744b41f0dccd32eb 112 105 120
+! jstr jls_7f933095e504aee9 102 105 116 115
+! jstr jls_8812c36aa5ae336c 112 115
+! jstr jls_8e2f18a12d769b8b 103 105 104
+! jstr jls_95d52d58778762c7 112 115 112
+! jstr jls_96a75bdbf222c58c 98 109 112
+! jstr jls_a0dc603e6e626df5 115 119 102
+! jstr jls_b5a54263546a2080 83 71 73
+! jstr jls_b6928a3facf4a7bd 102 108 105
+! jstr jls_ba75e603168423a9 116 105 102 102
+! jstr jls_bff139fa05ac583f 112 110 103
+! jstr jls_c36bbd258b7ee694 106 112 103
+! jstr jls_d38252762d3d4fd2 103 105 102
+! jstr jls_e45e98a6e628ad01 119 109 102
+! jstr jls_ec8989f78fab481d 103 98 114
+! jstr jls_f6d7022d02ebecf3 112 115 100
+! jcall MediaDataFactory__clinit 0
+! jcall MediaDataFactory__initFields 1
+! jcall MediaDataFactory__init_0 1
+! jcall MediaDataFactory__new_0 0
+! jcall MediaDataFactory__sget_instance 0
+! jcall MediaDataFactory__uset_AVI 2
+! jcall MediaDataFactory__uset_BMP 2
+! jcall MediaDataFactory__uset_CEL 2
+! jcall MediaDataFactory__uset_FITS 2
+! jcall MediaDataFactory__uset_FLI 2
+! jcall MediaDataFactory__uset_GBR 2
+! jcall MediaDataFactory__uset_GIF 2
+! jcall MediaDataFactory__uset_GIH 2
+! jcall MediaDataFactory__uset_JPG 2
+! jcall MediaDataFactory__uset_PIX 2
+! jcall MediaDataFactory__uset_PNG 2
+! jcall MediaDataFactory__uset_PNM 2
+! jcall MediaDataFactory__uset_PS 2
+! jcall MediaDataFactory__uset_PSD 2
+! jcall MediaDataFactory__uset_PSP 2
+! jcall MediaDataFactory__uset_SGI 2
+! jcall MediaDataFactory__uset_SWF 2
+! jcall MediaDataFactory__uset_TGA 2
+! jcall MediaDataFactory__uset_TIFF 2
+! jcall MediaDataFactory__uset_WMF 2
+! jcall MediaData__new_1 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

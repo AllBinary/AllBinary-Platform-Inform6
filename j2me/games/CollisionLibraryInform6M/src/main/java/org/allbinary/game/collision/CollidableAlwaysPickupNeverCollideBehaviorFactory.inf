@@ -1,0 +1,83 @@
+! jpackage org.allbinary.game.collision
+! jclass CollidableAlwaysPickupNeverCollideBehaviorFactory extends CollidableBaseBehaviorFactory
+! jfield CollidableAlwaysPickupNeverCollideBehaviorFactory instance
+Global CollidableAlwaysPickupNeverCollideBehaviorFactory__sinit = 0;
+Global CollidableAlwaysPickupNeverCollideBehaviorFactory__sv_instanceC = 0;
+! jfn CollidableAlwaysPickupNeverCollideBehaviorFactory__sget_instanceC 0
+[ CollidableAlwaysPickupNeverCollideBehaviorFactory__sget_instanceC;
+    CollidableAlwaysPickupNeverCollideBehaviorFactory__clinit();
+    return CollidableAlwaysPickupNeverCollideBehaviorFactory__sv_instanceC;
+    return 0;
+];
+! jfn CollidableAlwaysPickupNeverCollideBehaviorFactory__sset_instanceC 1
+[ CollidableAlwaysPickupNeverCollideBehaviorFactory__sset_instanceC v;
+    CollidableAlwaysPickupNeverCollideBehaviorFactory__clinit();
+    CollidableAlwaysPickupNeverCollideBehaviorFactory__sv_instanceC = v;
+    return v;
+    return 0;
+];
+! jfn CollidableAlwaysPickupNeverCollideBehaviorFactory__clinit 0
+[ CollidableAlwaysPickupNeverCollideBehaviorFactory__clinit;
+    if ((CollidableAlwaysPickupNeverCollideBehaviorFactory__sinit ~= 0)) {
+        return 0;
+    }
+    CollidableAlwaysPickupNeverCollideBehaviorFactory__sinit = 1;
+    CollidableBaseBehaviorFactory__clinit();
+    CollidableAlwaysPickupNeverCollideBehaviorFactory__sv_instanceC = CollidableAlwaysPickupNeverCollideBehaviorFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn CollidableAlwaysPickupNeverCollideBehaviorFactory__initFields 1
+[ CollidableAlwaysPickupNeverCollideBehaviorFactory__initFields this;
+    CollidableAlwaysPickupNeverCollideBehaviorFactory__uset_instance(this, CollidableAlwaysPickupNeverCollideBehavior__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn CollidableAlwaysPickupNeverCollideBehaviorFactory__init_0 1
+[ CollidableAlwaysPickupNeverCollideBehaviorFactory__init_0 this;
+    CollidableBaseBehaviorFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return CollidableAlwaysPickupNeverCollideBehaviorFactory__initFields(this);
+    return 0;
+];
+! jfn CollidableAlwaysPickupNeverCollideBehaviorFactory__new_0 0
+[ CollidableAlwaysPickupNeverCollideBehaviorFactory__new_0 this;
+    CollidableAlwaysPickupNeverCollideBehaviorFactory__clinit();
+    this = jnew(jcid_CollidableAlwaysPickupNeverCollideBehaviorFactory, jsize_CollidableAlwaysPickupNeverCollideBehaviorFactory);
+    CollidableAlwaysPickupNeverCollideBehaviorFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn CollidableAlwaysPickupNeverCollideBehaviorFactory__s_getInstance_0 0
+[ CollidableAlwaysPickupNeverCollideBehaviorFactory__s_getInstance_0;
+    CollidableAlwaysPickupNeverCollideBehaviorFactory__clinit();
+    return CollidableAlwaysPickupNeverCollideBehaviorFactory__sget_instanceC();
+    return 0;
+    return 0;
+];
+! jfn CollidableAlwaysPickupNeverCollideBehaviorFactory__m_createBehavior_0 1
+[ CollidableAlwaysPickupNeverCollideBehaviorFactory__m_createBehavior_0 this;
+    return CollidableAlwaysPickupNeverCollideBehaviorFactory__uget_instance(this);
+    return 0;
+    return 0;
+];
+! jcall CollidableAlwaysPickupNeverCollideBehaviorFactory__clinit 0
+! jcall CollidableAlwaysPickupNeverCollideBehaviorFactory__initFields 1
+! jcall CollidableAlwaysPickupNeverCollideBehaviorFactory__init_0 1
+! jcall CollidableAlwaysPickupNeverCollideBehaviorFactory__new_0 0
+! jcall CollidableAlwaysPickupNeverCollideBehaviorFactory__sget_instanceC 0
+! jcall CollidableAlwaysPickupNeverCollideBehaviorFactory__uget_instance 1
+! jcall CollidableAlwaysPickupNeverCollideBehaviorFactory__uset_instance 2
+! jcall CollidableAlwaysPickupNeverCollideBehavior__new_0 0
+! jcall CollidableBaseBehaviorFactory__clinit 0
+! jcall CollidableBaseBehaviorFactory__init_0 1
+! jcall jnew 2
+

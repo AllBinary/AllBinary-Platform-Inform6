@@ -1,0 +1,52 @@
+! jpackage org.allbinary.android.input.motion
+! jclass MotionEventProcessor extends Object
+Global MotionEventProcessor__sinit = 0;
+! jfn MotionEventProcessor__clinit 0
+[ MotionEventProcessor__clinit;
+    if ((MotionEventProcessor__sinit ~= 0)) {
+        return 0;
+    }
+    MotionEventProcessor__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn MotionEventProcessor__initFields 1
+[ MotionEventProcessor__initFields this;
+    return 0;
+    return 0;
+];
+! jfn MotionEventProcessor__init_0 1
+[ MotionEventProcessor__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MotionEventProcessor__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn MotionEventProcessor__new_0 0
+[ MotionEventProcessor__new_0 this;
+    MotionEventProcessor__clinit();
+    this = jnew(jcid_MotionEventProcessor, jsize_MotionEventProcessor);
+    MotionEventProcessor__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn MotionEventProcessor__m_process_1__pO 2
+[ MotionEventProcessor__m_process_1__pO this p_motionEvent l_motionEvent;
+    l_motionEvent = p_motionEvent;
+    return 0;
+    return 0;
+];
+! jcall MotionEventProcessor__clinit 0
+! jcall MotionEventProcessor__initFields 1
+! jcall MotionEventProcessor__init_0 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

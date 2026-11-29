@@ -1,0 +1,247 @@
+! jpackage org.allbinary.business.advertisement
+! jclass Advertisements extends Object
+! jfield Advertisements bannerList pageList myRandomFactory
+Global Advertisements__sinit = 0;
+! jfn Advertisements__clinit 0
+[ Advertisements__clinit;
+    if ((Advertisements__sinit ~= 0)) {
+        return 0;
+    }
+    Advertisements__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn Advertisements__initFields 1
+[ Advertisements__initFields this;
+    Advertisements__uset_bannerList(this, BasicArrayListD__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    Advertisements__uset_pageList(this, BasicArrayListD__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    Advertisements__uset_myRandomFactory(this, MyRandomFactory__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn Advertisements__init_0 1
+[ Advertisements__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return Advertisements__initFields(this);
+    return 0;
+];
+! jfn Advertisements__new_0 0
+[ Advertisements__new_0 this;
+    Advertisements__clinit();
+    this = jnew(jcid_Advertisements, jsize_Advertisements);
+    Advertisements__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn Advertisements__m_addPage_1__pO 2
+[ Advertisements__m_addPage_1__pO this p_advertisementProcessorInterface l_advertisementProcessorInterface;
+    l_advertisementProcessorInterface = p_advertisementProcessorInterface;
+    if ((~~ jm_contains_1__hO(Advertisements__uget_pageList(this), l_advertisementProcessorInterface))) {
+        jm_add_1__hO(Advertisements__uget_pageList(this), l_advertisementProcessorInterface);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn Advertisements__m_startRandomPage_0 1
+[ Advertisements__m_startRandomPage_0 this l_size l_random l_advertisementProcessorInterface;
+    l_size = jm_size_0(Advertisements__uget_pageList(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((l_size > 0)) {
+        l_random = jm_getAbsoluteNextInt_1__hI(Advertisements__uget_myRandomFactory(this), l_size);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        l_advertisementProcessorInterface = jr_aget(jgetf_objectArray(Advertisements__uget_pageList(this)), l_random);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_start_0(l_advertisementProcessorInterface);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn Advertisements__m_processRandomPage_0 1
+[ Advertisements__m_processRandomPage_0 this l_size l_random l_advertisementProcessorInterface;
+    if (jm_isLocked_0(LockedUtil__s_getInstance_0())) {
+        l_size = jm_size_0(Advertisements__uget_pageList(this));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        if ((l_size > 0)) {
+            l_random = jm_getAbsoluteNextInt_1__hI(Advertisements__uget_myRandomFactory(this), l_size);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+            l_advertisementProcessorInterface = jr_aget(jgetf_objectArray(Advertisements__uget_pageList(this)), l_random);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+            jm_process_0(l_advertisementProcessorInterface);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn Advertisements__m_stopAllPage_0 1
+[ Advertisements__m_stopAllPage_0 this l_index jfirst_N67521 l_advertisementProcessorInterface;
+    l_index = jm_size_0(Advertisements__uget_pageList(this));
+    jfirst_N67521 = 1;
+    while (1) {
+        jfirst_N67521 = 0;
+        if ((~~ ((--l_index) >= 0))) {
+            break;
+        }
+        l_advertisementProcessorInterface = jr_aget(jgetf_objectArray(Advertisements__uget_pageList(this)), l_index);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_stop_0(l_advertisementProcessorInterface);
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn Advertisements__m_addBanner_1__pO 2
+[ Advertisements__m_addBanner_1__pO this p_advertisementProcessorInterface l_advertisementProcessorInterface;
+    l_advertisementProcessorInterface = p_advertisementProcessorInterface;
+    if ((~~ jm_contains_1__hO(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface))) {
+        jm_add_1__hO(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn Advertisements__m_startAll_0 1
+[ Advertisements__m_startAll_0 this l_index jfirst_N67835 l_advertisementProcessorInterface;
+    l_index = jm_size_0(Advertisements__uget_bannerList(this));
+    jfirst_N67835 = 1;
+    while (1) {
+        jfirst_N67835 = 0;
+        if ((~~ ((--l_index) >= 0))) {
+            break;
+        }
+        l_advertisementProcessorInterface = jr_aget(jgetf_objectArray(Advertisements__uget_bannerList(this)), l_index);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_start_0(l_advertisementProcessorInterface);
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn Advertisements__m_stopAllBanner_0 1
+[ Advertisements__m_stopAllBanner_0 this l_index jfirst_N68024 l_advertisementProcessorInterface;
+    l_index = jm_size_0(Advertisements__uget_bannerList(this));
+    jfirst_N68024 = 1;
+    while (1) {
+        jfirst_N68024 = 0;
+        if ((~~ ((--l_index) >= 0))) {
+            break;
+        }
+        l_advertisementProcessorInterface = jr_aget(jgetf_objectArray(Advertisements__uget_bannerList(this)), l_index);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_stop_0(l_advertisementProcessorInterface);
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn Advertisements__m_getBanner_1__pI 2
+[ Advertisements__m_getBanner_1__pI this p_index l_index l_advertisementProcessorInterface;
+    l_index = p_index;
+    l_advertisementProcessorInterface = jr_aget(jgetf_objectArray(Advertisements__uget_bannerList(this)), l_index);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_advertisementProcessorInterface;
+    return 0;
+    return 0;
+];
+! jfn Advertisements__m_stopAll_0 1
+[ Advertisements__m_stopAll_0 this;
+    jm_stopAllBanner_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_stopAllPage_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall Advertisements__clinit 0
+! jcall Advertisements__initFields 1
+! jcall Advertisements__init_0 1
+! jcall Advertisements__uget_bannerList 1
+! jcall Advertisements__uget_myRandomFactory 1
+! jcall Advertisements__uget_pageList 1
+! jcall Advertisements__uset_bannerList 2
+! jcall Advertisements__uset_myRandomFactory 2
+! jcall Advertisements__uset_pageList 2
+! jcall BasicArrayListD__new_0 0
+! jcall LockedUtil__s_getInstance_0 0
+! jcall MyRandomFactory__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jgetf_objectArray 1
+! jcall jm_add_1__hO 2
+! jcall jm_contains_1__hO 2
+! jcall jm_getAbsoluteNextInt_1__hI 2
+! jcall jm_isLocked_0 1
+! jcall jm_process_0 1
+! jcall jm_size_0 1
+! jcall jm_start_0 1
+! jcall jm_stopAllBanner_0 1
+! jcall jm_stopAllPage_0 1
+! jcall jm_stop_0 1
+! jcall jnew 2
+! jcall jr_aget 2
+

@@ -1,0 +1,82 @@
+! jpackage org.allbinary.layer.relationship
+! jclass RelativeLayerRelationship extends RelativeRelationship
+! jfield RelativeLayerRelationship layer
+Global RelativeLayerRelationship__sinit = 0;
+! jfn RelativeLayerRelationship__clinit 0
+[ RelativeLayerRelationship__clinit;
+    if ((RelativeLayerRelationship__sinit ~= 0)) {
+        return 0;
+    }
+    RelativeLayerRelationship__sinit = 1;
+    RelativeRelationship__clinit();
+    return 0;
+    return 0;
+];
+! jfn RelativeLayerRelationship__initFields 1
+[ RelativeLayerRelationship__initFields this;
+    RelativeLayerRelationship__uset_layer(this, AllBinaryLayer__sget_NULL_ALLBINARY_LAYER());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn RelativeLayerRelationship__init_3 4
+[ RelativeLayerRelationship__init_3 this p_layer p_point p_typesAllowedList l_layer l_point l_typesAllowedList;
+    l_layer = p_layer;
+    l_point = p_point;
+    l_typesAllowedList = p_typesAllowedList;
+    RelativeRelationship__init_2(this, l_point, l_typesAllowedList);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    RelativeLayerRelationship__initFields(this);
+    RelativeLayerRelationship__uset_layer(this, l_layer);
+    return 0;
+    return 0;
+];
+! jfn RelativeLayerRelationship__new_3 3
+[ RelativeLayerRelationship__new_3 p_layer p_point p_typesAllowedList this;
+    RelativeLayerRelationship__clinit();
+    this = jnew(jcid_RelativeLayerRelationship, jsize_RelativeLayerRelationship);
+    RelativeLayerRelationship__init_3(this, p_layer, p_point, p_typesAllowedList);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn RelativeLayerRelationship__m_getX_0 1
+[ RelativeLayerRelationship__m_getX_0 this;
+    return (jm_getXP_0(RelativeLayerRelationship__uget_layer(this)) + RelativeRelationship__m_getX_0(this));
+    return 0;
+    return 0;
+];
+! jfn RelativeLayerRelationship__m_getY_0 1
+[ RelativeLayerRelationship__m_getY_0 this;
+    return (jm_getYP_0(RelativeLayerRelationship__uget_layer(this)) + RelativeRelationship__m_getY_0(this));
+    return 0;
+    return 0;
+];
+! jfn RelativeLayerRelationship__m_getZ_0 1
+[ RelativeLayerRelationship__m_getZ_0 this;
+    return (jm_getZP_0(RelativeLayerRelationship__uget_layer(this)) + RelativeRelationship__m_getZ_0(this));
+    return 0;
+    return 0;
+];
+! jcall AllBinaryLayer__sget_NULL_ALLBINARY_LAYER 0
+! jcall RelativeLayerRelationship__clinit 0
+! jcall RelativeLayerRelationship__initFields 1
+! jcall RelativeLayerRelationship__init_3 4
+! jcall RelativeLayerRelationship__uget_layer 1
+! jcall RelativeLayerRelationship__uset_layer 2
+! jcall RelativeRelationship__clinit 0
+! jcall RelativeRelationship__init_2 3
+! jcall RelativeRelationship__m_getX_0 1
+! jcall RelativeRelationship__m_getY_0 1
+! jcall RelativeRelationship__m_getZ_0 1
+! jcall jm_getXP_0 1
+! jcall jm_getYP_0 1
+! jcall jm_getZP_0 1
+! jcall jnew 2
+

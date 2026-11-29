@@ -1,0 +1,146 @@
+! jpackage org.allbinary.canvas
+! jclass FullScreenUtil extends Object
+Global FullScreenUtil__sinit = 0;
+Global FullScreenUtil__sv_instance = 0;
+! jfn FullScreenUtil__sget_instance 0
+[ FullScreenUtil__sget_instance;
+    FullScreenUtil__clinit();
+    return FullScreenUtil__sv_instance;
+    return 0;
+];
+! jfn FullScreenUtil__sset_instance 1
+[ FullScreenUtil__sset_instance v;
+    FullScreenUtil__clinit();
+    FullScreenUtil__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn FullScreenUtil__clinit 0
+[ FullScreenUtil__clinit;
+    if ((FullScreenUtil__sinit ~= 0)) {
+        return 0;
+    }
+    FullScreenUtil__sinit = 1;
+    Object__clinit();
+    FullScreenUtil__sv_instance = FullScreenUtil__new_0();
+    return 0;
+    return 0;
+];
+! jfn FullScreenUtil__initFields 1
+[ FullScreenUtil__initFields this;
+    return 0;
+    return 0;
+];
+! jfn FullScreenUtil__init_0 1
+[ FullScreenUtil__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return FullScreenUtil__initFields(this);
+    return 0;
+];
+! jfn FullScreenUtil__new_0 0
+[ FullScreenUtil__new_0 this;
+    FullScreenUtil__clinit();
+    this = jnew(jcid_FullScreenUtil, jsize_FullScreenUtil);
+    FullScreenUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn FullScreenUtil__s_getInstance_0 0
+[ FullScreenUtil__s_getInstance_0;
+    FullScreenUtil__clinit();
+    return FullScreenUtil__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn FullScreenUtil__m_initOnRun_2__pOO 3
+[ FullScreenUtil__m_initOnRun_2__pOO this p_fullScreenInterface p_commandListener l_fullScreenInterface l_commandListener;
+    l_fullScreenInterface = p_fullScreenInterface;
+    l_commandListener = p_commandListener;
+    jm_waitOnNotify_1__hI((l_fullScreenInterface), 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((l_commandListener ~= 0)) {
+        jm_init_1__hO(this, l_fullScreenInterface);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn FullScreenUtil__m_init_1__pO 2
+[ FullScreenUtil__m_init_1__pO this p_fullScreenInterface l_fullScreenInterface l_mainFeatureFactory l_features;
+    l_fullScreenInterface = p_fullScreenInterface;
+    l_mainFeatureFactory = MainFeatureFactory__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_features = Features__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if (jm_isFeature_1__hU(l_features, jgetf_FULL_SCREEN(l_mainFeatureFactory))) {
+        jm_setFullScreenMode_1__hZ(l_fullScreenInterface, 1);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    else {
+        jm_setFullScreenMode_1__hZ(l_fullScreenInterface, 0);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn FullScreenUtil__m_isScreenChange_1__pZ 2
+[ FullScreenUtil__m_isScreenChange_1__pZ this p_isFullScreen l_isFullScreen l_mainFeatureFactory l_features;
+    l_isFullScreen = p_isFullScreen;
+    l_mainFeatureFactory = MainFeatureFactory__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_features = Features__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((jm_isFeature_1__hU(l_features, jgetf_FULL_SCREEN(l_mainFeatureFactory)) ~= l_isFullScreen)) {
+        return 1;
+    }
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn FullScreenUtil__m_isScreenChangeCanvas_1__pO 2
+[ FullScreenUtil__m_isScreenChangeCanvas_1__pO this p_fullScreenInterface l_fullScreenInterface;
+    l_fullScreenInterface = p_fullScreenInterface;
+    return jm_isScreenChange_1__hZ(this, jm_isFullScreenMode_0(l_fullScreenInterface));
+    return 0;
+    return 0;
+];
+! jcall Features__s_getInstance_0 0
+! jcall FullScreenUtil__clinit 0
+! jcall FullScreenUtil__initFields 1
+! jcall FullScreenUtil__init_0 1
+! jcall FullScreenUtil__new_0 0
+! jcall FullScreenUtil__sget_instance 0
+! jcall MainFeatureFactory__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jgetf_FULL_SCREEN 1
+! jcall jm_init_1__hO 2
+! jcall jm_isFeature_1__hU 2
+! jcall jm_isFullScreenMode_0 1
+! jcall jm_isScreenChange_1__hZ 2
+! jcall jm_setFullScreenMode_1__hZ 2
+! jcall jm_waitOnNotify_1__hI 2
+! jcall jnew 2
+

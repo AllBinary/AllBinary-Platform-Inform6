@@ -1,0 +1,138 @@
+! jpackage org.allbinary.game.configuration.persistance
+! jclass PersistanceStrings extends Object
+! jfield PersistanceStrings SAVING NUMBER_OF_RECORDS LOADING_ID LOAD_ALL DELETING_WITH_ID CLOSING_RECORDSTORE NOT_SAVING ERROR_LOADING ERROR_LOADING_ID ID GAME_ACTION_INPUT
+Global PersistanceStrings__sinit = 0;
+Global PersistanceStrings__sv_instance = 0;
+! jfn PersistanceStrings__sget_instance 0
+[ PersistanceStrings__sget_instance;
+    PersistanceStrings__clinit();
+    return PersistanceStrings__sv_instance;
+    return 0;
+];
+! jfn PersistanceStrings__sset_instance 1
+[ PersistanceStrings__sset_instance v;
+    PersistanceStrings__clinit();
+    PersistanceStrings__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn PersistanceStrings__clinit 0
+[ PersistanceStrings__clinit;
+    if ((PersistanceStrings__sinit ~= 0)) {
+        return 0;
+    }
+    PersistanceStrings__sinit = 1;
+    Object__clinit();
+    PersistanceStrings__sv_instance = PersistanceStrings__new_0();
+    return 0;
+    return 0;
+];
+! jfn PersistanceStrings__initFields 1
+[ PersistanceStrings__initFields this;
+    PersistanceStrings__uset_SAVING(this, jr_str(jr_lit(jls_d352e8ff2d7b9764)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PersistanceStrings__uset_NUMBER_OF_RECORDS(this, jr_str(jr_lit(jls_63eaf56542d27c53)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PersistanceStrings__uset_LOADING_ID(this, jr_str(jr_lit(jls_25226cb971a0a4d2)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PersistanceStrings__uset_LOAD_ALL(this, jr_str(jr_lit(jls_bb847fafdb6a081b)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PersistanceStrings__uset_DELETING_WITH_ID(this, jr_str(jr_lit(jls_a7b04189ba4bf1f3)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PersistanceStrings__uset_CLOSING_RECORDSTORE(this, jr_str(jr_lit(jls_2f956cbbdb85d549)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PersistanceStrings__uset_NOT_SAVING(this, jr_str(jr_lit(jls_e54ca3ab19691730)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PersistanceStrings__uset_ERROR_LOADING(this, jr_str(jr_lit(jls_8c1acf34c8e7bba3)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PersistanceStrings__uset_ERROR_LOADING_ID(this, jr_str(jr_lit(jls_ebd5d6c70e59b4e6)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PersistanceStrings__uset_ID(this, jr_str(jr_lit(jls_2d8d059878005ea5)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PersistanceStrings__uset_GAME_ACTION_INPUT(this, jr_str(jr_lit(jls_4cd1f3b1c841f827)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn PersistanceStrings__init_0 1
+[ PersistanceStrings__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return PersistanceStrings__initFields(this);
+    return 0;
+];
+! jfn PersistanceStrings__new_0 0
+[ PersistanceStrings__new_0 this;
+    PersistanceStrings__clinit();
+    this = jnew(jcid_PersistanceStrings, jsize_PersistanceStrings);
+    PersistanceStrings__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn PersistanceStrings__s_getInstance_0 0
+[ PersistanceStrings__s_getInstance_0;
+    PersistanceStrings__clinit();
+    return PersistanceStrings__sget_instance();
+    return 0;
+    return 0;
+];
+! jstr jls_25226cb971a0a4d2 76 111 97 100 105 110 103 32 100 97 116 97 32 119 105 116 104 32 105 100 58 32
+! jstr jls_2d8d059878005ea5 32 105 100 58 32
+! jstr jls_2f956cbbdb85d549 67 108 111 115 105 110 103 32 82 101 99 111 114 100 83 116 111 114 101
+! jstr jls_4cd1f3b1c841f827 32 71 97 109 101 65 99 116 105 111 110 73 110 112 117 116 58 32
+! jstr jls_63eaf56542d27c53 78 117 109 98 101 114 32 111 102 32 114 101 99 111 114 100 115 58 32
+! jstr jls_8c1acf34c8e7bba3 69 114 114 111 114 32 76 111 97 100 105 110 103 32 103 97 109 101 65 99 116 105 111 110 73 110 112 117 116 58 32
+! jstr jls_a7b04189ba4bf1f3 68 101 108 101 116 105 110 103 32 100 97 116 97 32 119 105 116 104 32 105 100 58 32
+! jstr jls_bb847fafdb6a081b 108 111 97 100 65 108 108
+! jstr jls_d352e8ff2d7b9764 83 97 118 105 110 103 58 32
+! jstr jls_e54ca3ab19691730 78 111 116 32 83 97 118 105 110 103 58 32
+! jstr jls_ebd5d6c70e59b4e6 69 114 114 111 114 32 76 111 97 100 105 110 103 32 105 100 58 32
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall PersistanceStrings__clinit 0
+! jcall PersistanceStrings__initFields 1
+! jcall PersistanceStrings__init_0 1
+! jcall PersistanceStrings__new_0 0
+! jcall PersistanceStrings__sget_instance 0
+! jcall PersistanceStrings__uset_CLOSING_RECORDSTORE 2
+! jcall PersistanceStrings__uset_DELETING_WITH_ID 2
+! jcall PersistanceStrings__uset_ERROR_LOADING 2
+! jcall PersistanceStrings__uset_ERROR_LOADING_ID 2
+! jcall PersistanceStrings__uset_GAME_ACTION_INPUT 2
+! jcall PersistanceStrings__uset_ID 2
+! jcall PersistanceStrings__uset_LOADING_ID 2
+! jcall PersistanceStrings__uset_LOAD_ALL 2
+! jcall PersistanceStrings__uset_NOT_SAVING 2
+! jcall PersistanceStrings__uset_NUMBER_OF_RECORDS 2
+! jcall PersistanceStrings__uset_SAVING 2
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

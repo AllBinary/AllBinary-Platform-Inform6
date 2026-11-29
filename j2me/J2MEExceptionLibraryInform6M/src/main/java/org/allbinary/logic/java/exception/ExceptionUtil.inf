@@ -1,0 +1,109 @@
+! jpackage org.allbinary.logic.java.exception
+! jclass ExceptionUtil extends Object
+! jfield ExceptionUtil PRETEND_EXCEPTION NONE
+Global ExceptionUtil__sinit = 0;
+Global ExceptionUtil__sv_instance = 0;
+! jfn ExceptionUtil__sget_instance 0
+[ ExceptionUtil__sget_instance;
+    ExceptionUtil__clinit();
+    return ExceptionUtil__sv_instance;
+    return 0;
+];
+! jfn ExceptionUtil__sset_instance 1
+[ ExceptionUtil__sset_instance v;
+    ExceptionUtil__clinit();
+    ExceptionUtil__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn ExceptionUtil__clinit 0
+[ ExceptionUtil__clinit;
+    if ((ExceptionUtil__sinit ~= 0)) {
+        return 0;
+    }
+    ExceptionUtil__sinit = 1;
+    Object__clinit();
+    ExceptionUtil__sv_instance = ExceptionUtil__new_0();
+    return 0;
+    return 0;
+];
+! jfn ExceptionUtil__initFields 1
+[ ExceptionUtil__initFields this;
+    ExceptionUtil__uset_PRETEND_EXCEPTION(this, Exception__new_1(jr_str(jr_lit(jls_86bec1b70a5cf57e))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ExceptionUtil__uset_NONE(this, jr_str(jr_lit(jls_2e8233d420ab6d40)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ExceptionUtil__s_getInstance_0 0
+[ ExceptionUtil__s_getInstance_0;
+    ExceptionUtil__clinit();
+    return ExceptionUtil__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn ExceptionUtil__init_0 1
+[ ExceptionUtil__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ExceptionUtil__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn ExceptionUtil__new_0 0
+[ ExceptionUtil__new_0 this;
+    ExceptionUtil__clinit();
+    this = jnew(jcid_ExceptionUtil, jsize_ExceptionUtil);
+    ExceptionUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ExceptionUtil__m_getStackTrace_1__pO 2
+[ ExceptionUtil__m_getStackTrace_1__pO this p_e l_e l_bs l_output;
+    l_e = p_e;
+    l_bs = ByteArrayOutputStream__new_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_printStackTrace_0(l_e);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_output = jm_toString_0(l_bs);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return jr_newString1(l_output);
+    return 0;
+    return 0;
+];
+! jstr jls_2e8233d420ab6d40 78 111 32 83 116 97 99 107 32 84 114 97 99 101
+! jstr jls_86bec1b70a5cf57e 78 111 116 32 82 101 97 108 108 121 32 65 110 32 69 120 99 101 112 116 105 111 110
+! jcall ByteArrayOutputStream__new_0 0
+! jcall ExceptionUtil__clinit 0
+! jcall ExceptionUtil__initFields 1
+! jcall ExceptionUtil__init_0 1
+! jcall ExceptionUtil__new_0 0
+! jcall ExceptionUtil__sget_instance 0
+! jcall ExceptionUtil__uset_NONE 2
+! jcall ExceptionUtil__uset_PRETEND_EXCEPTION 2
+! jcall Exception__new_1 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jm_printStackTrace_0 1
+! jcall jm_toString_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_newString1 1
+! jcall jr_str 1
+

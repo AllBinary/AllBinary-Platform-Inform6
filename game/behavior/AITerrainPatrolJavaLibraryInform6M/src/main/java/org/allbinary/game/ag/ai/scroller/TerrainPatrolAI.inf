@@ -1,0 +1,166 @@
+! jpackage org.allbinary.game.ag.ai.scroller
+! jclass TerrainPatrolAI extends PacePatrolAI
+! jfield TerrainPatrolAI terrainEventListener DOWN CLIFF
+Global TerrainPatrolAI__sinit = 0;
+! jfn TerrainPatrolAI__clinit 0
+[ TerrainPatrolAI__clinit;
+    if ((TerrainPatrolAI__sinit ~= 0)) {
+        return 0;
+    }
+    TerrainPatrolAI__sinit = 1;
+    PacePatrolAI__clinit();
+    return 0;
+    return 0;
+];
+! jfn TerrainPatrolAI__initFields 1
+[ TerrainPatrolAI__initFields this;
+    TerrainPatrolAI__uset_terrainEventListener(this, TerrainEventListener__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TerrainPatrolAI__uset_DOWN(this, jgetf_DOWN(AngleFactory__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TerrainPatrolAI__uset_CLIFF(this, BasicTerrainInfo__new_1(TerrainPatrolAI__uget_DOWN(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TerrainPatrolAI__init_3 4
+[ TerrainPatrolAI__init_3 this p_hashtable p_ownerLayerInterface p_gameInput l_hashtable l_ownerLayerInterface l_gameInput;
+    l_hashtable = p_hashtable;
+    l_ownerLayerInterface = p_ownerLayerInterface;
+    l_gameInput = p_gameInput;
+    PacePatrolAI__init_3(this, l_hashtable, l_ownerLayerInterface, l_gameInput);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TerrainPatrolAI__initFields(this);
+    jm_addListener_1__hO(TerrainEventHandler__s_getInstance_1__hO(l_ownerLayerInterface), TerrainPatrolAI__uget_terrainEventListener(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_onTerrainEvent_1__hU(TerrainPatrolAI__uget_terrainEventListener(this), jm_getNext_1__hO(TerrainEventCircularStaticPool__s_getInstance_0(), TerrainPatrolAI__uget_CLIFF(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TerrainPatrolAI__new_3 3
+[ TerrainPatrolAI__new_3 p_hashtable p_ownerLayerInterface p_gameInput this;
+    TerrainPatrolAI__clinit();
+    this = jnew(jcid_TerrainPatrolAI, jsize_TerrainPatrolAI);
+    TerrainPatrolAI__init_3(this, p_hashtable, p_ownerLayerInterface, p_gameInput);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn TerrainPatrolAI__m_update_0 1
+[ TerrainPatrolAI__m_update_0 this;
+    PacePatrolAI__m_update_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_changeDirectionIfCliffReached_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TerrainPatrolAI__m_changeDirectionIfCliffReached_0 1
+[ TerrainPatrolAI__m_changeDirectionIfCliffReached_0 this l_list l_size l_index jfirst_N71593 l_terrainEvent l_basicTerrainInfo l_angle;
+    l_list = jm_getList_0(TerrainPatrolAI__uget_terrainEventListener(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_size = jm_size_0(l_list);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_index = 0;
+    jfirst_N71593 = 1;
+    while (1) {
+        if ((~~ jfirst_N71593)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N71593 = 0;
+        if ((~~ (l_index < l_size))) {
+            break;
+        }
+        l_terrainEvent = jm_removeAt_1__hI(l_list, l_index);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_basicTerrainInfo = jm_getBasicTerrainInfo_0(l_terrainEvent);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_angle = jm_getAngle_0(l_basicTerrainInfo);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if ((l_angle == TerrainPatrolAI__uget_DOWN(this))) {
+            jm_nextDirection_0(this);
+            if ((jexc ~= 0)) {
+                break;
+            }
+            if ((~~ TerrainPatrolAI__uget_isFollowLimitedByTerrain(this))) {
+                jm_putF_3__hSOS(TerrainPatrolAI__uget_logUtil(this), jr_str(jr_lit(jls_80a2f79e3412c62e)), this, jr_str(jr_lit(jls_742f2324db1df692)));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                TerrainPatrolAI__uset_isFollowLimitedByTerrain(this, 1);
+            }
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_742f2324db1df692 111 110 84 101 114 114 97 105 110 69 118 101 110 116
+! jstr jls_80a2f79e3412c62e 70 111 108 108 111 119 105 110 103 32 76 105 109 105 116 101 100
+! jcall AngleFactory__s_getInstance_0 0
+! jcall BasicTerrainInfo__new_1 1
+! jcall PacePatrolAI__clinit 0
+! jcall PacePatrolAI__init_3 4
+! jcall PacePatrolAI__m_update_0 1
+! jcall TerrainEventCircularStaticPool__s_getInstance_0 0
+! jcall TerrainEventHandler__s_getInstance_1__hO 1
+! jcall TerrainEventListener__new_0 0
+! jcall TerrainPatrolAI__clinit 0
+! jcall TerrainPatrolAI__initFields 1
+! jcall TerrainPatrolAI__init_3 4
+! jcall TerrainPatrolAI__uget_CLIFF 1
+! jcall TerrainPatrolAI__uget_DOWN 1
+! jcall TerrainPatrolAI__uget_isFollowLimitedByTerrain 1
+! jcall TerrainPatrolAI__uget_logUtil 1
+! jcall TerrainPatrolAI__uget_terrainEventListener 1
+! jcall TerrainPatrolAI__uset_CLIFF 2
+! jcall TerrainPatrolAI__uset_DOWN 2
+! jcall TerrainPatrolAI__uset_isFollowLimitedByTerrain 2
+! jcall TerrainPatrolAI__uset_terrainEventListener 2
+! jcall jgetf_DOWN 1
+! jcall jm_addListener_1__hO 2
+! jcall jm_changeDirectionIfCliffReached_0 1
+! jcall jm_getAngle_0 1
+! jcall jm_getBasicTerrainInfo_0 1
+! jcall jm_getList_0 1
+! jcall jm_getNext_1__hO 2
+! jcall jm_nextDirection_0 1
+! jcall jm_onTerrainEvent_1__hU 2
+! jcall jm_putF_3__hSOS 4
+! jcall jm_removeAt_1__hI 2
+! jcall jm_size_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

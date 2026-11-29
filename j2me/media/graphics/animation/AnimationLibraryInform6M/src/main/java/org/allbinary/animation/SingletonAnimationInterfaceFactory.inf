@@ -1,0 +1,71 @@
+! jpackage org.allbinary.animation
+! jclass SingletonAnimationInterfaceFactory extends Object implements AnimationInterfaceFactoryInterface ProceduralAnimationInterfaceFactoryInterface
+! jfield SingletonAnimationInterfaceFactory animationInterface
+Global SingletonAnimationInterfaceFactory__sinit = 0;
+! jfn SingletonAnimationInterfaceFactory__clinit 0
+[ SingletonAnimationInterfaceFactory__clinit;
+    if ((SingletonAnimationInterfaceFactory__sinit ~= 0)) {
+        return 0;
+    }
+    SingletonAnimationInterfaceFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn SingletonAnimationInterfaceFactory__initFields 1
+[ SingletonAnimationInterfaceFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn SingletonAnimationInterfaceFactory__init_1 2
+[ SingletonAnimationInterfaceFactory__init_1 this p_animationInterface l_animationInterface;
+    l_animationInterface = p_animationInterface;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    SingletonAnimationInterfaceFactory__initFields(this);
+    SingletonAnimationInterfaceFactory__uset_animationInterface(this, l_animationInterface);
+    return 0;
+    return 0;
+];
+! jfn SingletonAnimationInterfaceFactory__new_1 1
+[ SingletonAnimationInterfaceFactory__new_1 p_animationInterface this;
+    SingletonAnimationInterfaceFactory__clinit();
+    this = jnew(jcid_SingletonAnimationInterfaceFactory, jsize_SingletonAnimationInterfaceFactory);
+    SingletonAnimationInterfaceFactory__init_1(this, p_animationInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn SingletonAnimationInterfaceFactory__m_getInstance_1__pI 2
+[ SingletonAnimationInterfaceFactory__m_getInstance_1__pI this p_instanceId l_instanceId;
+    l_instanceId = p_instanceId;
+    return SingletonAnimationInterfaceFactory__uget_animationInterface(this);
+    return 0;
+    return 0;
+];
+! jfn SingletonAnimationInterfaceFactory__m_getInstanceAnimation_1__pO 2
+[ SingletonAnimationInterfaceFactory__m_getInstanceAnimation_1__pO this p_animationInterface l_animationInterface;
+    l_animationInterface = p_animationInterface;
+    return SingletonAnimationInterfaceFactory__uget_animationInterface(this);
+    return 0;
+    return 0;
+];
+! jfn SingletonAnimationInterfaceFactory__m_setInitialScale_1__pO 2
+[ SingletonAnimationInterfaceFactory__m_setInitialScale_1__pO this p_scaleProperties l_scaleProperties;
+    l_scaleProperties = p_scaleProperties;
+    return 0;
+    return 0;
+];
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall SingletonAnimationInterfaceFactory__clinit 0
+! jcall SingletonAnimationInterfaceFactory__initFields 1
+! jcall SingletonAnimationInterfaceFactory__init_1 2
+! jcall SingletonAnimationInterfaceFactory__uget_animationInterface 1
+! jcall SingletonAnimationInterfaceFactory__uset_animationInterface 2
+! jcall jnew 2
+

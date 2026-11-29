@@ -1,0 +1,117 @@
+! jpackage org.allbinary.data.tables.user.commerce.inventory.item
+! jclass InventoryEntityFactory extends Object
+! jfield InventoryEntityFactory logUtil
+Global InventoryEntityFactory__sinit = 0;
+Global InventoryEntityFactory__sv_instance = 0;
+! jfn InventoryEntityFactory__sget_instance 0
+[ InventoryEntityFactory__sget_instance;
+    InventoryEntityFactory__clinit();
+    return InventoryEntityFactory__sv_instance;
+    return 0;
+];
+! jfn InventoryEntityFactory__sset_instance 1
+[ InventoryEntityFactory__sset_instance v;
+    InventoryEntityFactory__clinit();
+    InventoryEntityFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn InventoryEntityFactory__clinit 0
+[ InventoryEntityFactory__clinit;
+    if ((InventoryEntityFactory__sinit ~= 0)) {
+        return 0;
+    }
+    InventoryEntityFactory__sinit = 1;
+    Object__clinit();
+    InventoryEntityFactory__sv_instance = InventoryEntityFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn InventoryEntityFactory__initFields 1
+[ InventoryEntityFactory__initFields this;
+    InventoryEntityFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn InventoryEntityFactory__s_getInstance_0 0
+[ InventoryEntityFactory__s_getInstance_0;
+    InventoryEntityFactory__clinit();
+    return InventoryEntityFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn InventoryEntityFactory__init_0 1
+[ InventoryEntityFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InventoryEntityFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn InventoryEntityFactory__new_0 0
+[ InventoryEntityFactory__new_0 this;
+    InventoryEntityFactory__clinit();
+    this = jnew(jcid_InventoryEntityFactory, jsize_InventoryEntityFactory);
+    InventoryEntityFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn InventoryEntityFactory__m_getInventoryEntityInstance_0 1
+[ InventoryEntityFactory__m_getInventoryEntityInstance_0 this l_e l_commonStrings;
+    while (1) {
+        return InventoryEntity__new_0();
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        l_commonStrings = CommonStrings__s_getInstance_0();
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(InventoryEntityFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_str(jr_lit(jls_d09348500ce1489d)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return 0;
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_d09348500ce1489d 103 101 116 73 110 118 101 110 116 111 114 121 69 110 116 105 116 121 73 110 115 116 97 110 99 101 40 41
+! jcall CommonStrings__s_getInstance_0 0
+! jcall InventoryEntityFactory__clinit 0
+! jcall InventoryEntityFactory__initFields 1
+! jcall InventoryEntityFactory__init_0 1
+! jcall InventoryEntityFactory__new_0 0
+! jcall InventoryEntityFactory__sget_instance 0
+! jcall InventoryEntityFactory__uget_logUtil 1
+! jcall InventoryEntityFactory__uset_logUtil 2
+! jcall InventoryEntity__new_0 0
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jgetf_ENTITYFACTORYERROR 1
+! jcall jgetf_EXCEPTION 1
+! jcall jm_contains_1__hU 2
+! jcall jm_put_4__hSOSU 5
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_lit 1
+! jcall jr_str 1
+

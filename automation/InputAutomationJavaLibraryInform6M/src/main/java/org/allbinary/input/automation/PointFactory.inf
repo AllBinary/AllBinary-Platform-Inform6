@@ -1,0 +1,86 @@
+! jpackage org.allbinary.input.automation
+! jclass PointFactory extends Object
+Global PointFactory__sinit = 0;
+Global PointFactory__sv_pointArray = 0;
+! jfn PointFactory__sget_pointArray 0
+[ PointFactory__sget_pointArray;
+    PointFactory__clinit();
+    return PointFactory__sv_pointArray;
+    return 0;
+];
+! jfn PointFactory__sset_pointArray 1
+[ PointFactory__sset_pointArray v;
+    PointFactory__clinit();
+    PointFactory__sv_pointArray = v;
+    return v;
+    return 0;
+];
+! jfn PointFactory__clinit 0
+[ PointFactory__clinit;
+    if ((PointFactory__sinit ~= 0)) {
+        return 0;
+    }
+    PointFactory__sinit = 1;
+    Object__clinit();
+    PointFactory__sv_pointArray = jr_newArray2(3000, 3000);
+    return 0;
+    return 0;
+];
+! jfn PointFactory__initFields 1
+[ PointFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn PointFactory__init_0 1
+[ PointFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PointFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn PointFactory__new_0 0
+[ PointFactory__new_0 this;
+    PointFactory__clinit();
+    this = jnew(jcid_PointFactory, jsize_PointFactory);
+    PointFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn PointFactory__s_getInstance_2__pII 2
+[ PointFactory__s_getInstance_2__pII p_x p_y l_x l_y l_point;
+    PointFactory__clinit();
+    l_x = p_x;
+    l_y = p_y;
+    l_point = jr_aget(jr_aget(PointFactory__sget_pointArray(), l_x), l_y);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((l_point == 0)) {
+        jr_aset(jr_aget(PointFactory__sget_pointArray(), l_x), l_y, Point__new_2(l_x, l_y));
+        l_point = jr_aget(jr_aget(PointFactory__sget_pointArray(), l_x), l_y);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return l_point;
+    return 0;
+    return 0;
+];
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall PointFactory__clinit 0
+! jcall PointFactory__initFields 1
+! jcall PointFactory__init_0 1
+! jcall PointFactory__sget_pointArray 0
+! jcall Point__new_2 2
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_aset 3
+! jcall jr_newArray2 2
+

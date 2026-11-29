@@ -1,0 +1,153 @@
+! jpackage org.allbinary.time
+! jclass TimeTypeUtil extends Object
+! jfield TimeTypeUtil NIGHT DAY
+Global TimeTypeUtil__sinit = 0;
+Global TimeTypeUtil__sv_instance = 0;
+! jfn TimeTypeUtil__sget_instance 0
+[ TimeTypeUtil__sget_instance;
+    TimeTypeUtil__clinit();
+    return TimeTypeUtil__sv_instance;
+    return 0;
+];
+! jfn TimeTypeUtil__sset_instance 1
+[ TimeTypeUtil__sset_instance v;
+    TimeTypeUtil__clinit();
+    TimeTypeUtil__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn TimeTypeUtil__clinit 0
+[ TimeTypeUtil__clinit;
+    if ((TimeTypeUtil__sinit ~= 0)) {
+        return 0;
+    }
+    TimeTypeUtil__sinit = 1;
+    Object__clinit();
+    TimeTypeUtil__sv_instance = TimeTypeUtil__new_0();
+    return 0;
+    return 0;
+];
+! jfn TimeTypeUtil__initFields 1
+[ TimeTypeUtil__initFields this;
+    TimeTypeUtil__uset_NIGHT(this, jr_str(jr_lit(jls_0edc9b073397681d)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TimeTypeUtil__uset_DAY(this, jr_str(jr_lit(jls_03727ac48595a24d)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TimeTypeUtil__init_0 1
+[ TimeTypeUtil__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return TimeTypeUtil__initFields(this);
+    return 0;
+];
+! jfn TimeTypeUtil__new_0 0
+[ TimeTypeUtil__new_0 this;
+    TimeTypeUtil__clinit();
+    this = jnew(jcid_TimeTypeUtil, jsize_TimeTypeUtil);
+    TimeTypeUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn TimeTypeUtil__s_getInstance_0 0
+[ TimeTypeUtil__s_getInstance_0;
+    TimeTypeUtil__clinit();
+    return TimeTypeUtil__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn TimeTypeUtil__m_isNight_0 1
+[ TimeTypeUtil__m_isNight_0 this l_hoursOfDay;
+    l_hoursOfDay = jm_getHourOfDay_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return ((l_hoursOfDay < 6) || (l_hoursOfDay > 18));
+    return 0;
+    return 0;
+];
+! jfn TimeTypeUtil__m_getHourOfDay_0 1
+[ TimeTypeUtil__m_getHourOfDay_0 this l_calendar;
+    l_calendar = Calendar__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return jm_get_1__hI(l_calendar, Calendar__sget_HOUR_OF_DAY());
+    return 0;
+    return 0;
+];
+! jfn TimeTypeUtil__m_getNightOrDay_0 1
+[ TimeTypeUtil__m_getNightOrDay_0 this jq__0;
+    return (((jm_isNight_0(this)) && ((jq__0 = TimeTypeUtil__uget_NIGHT(this)) | 1)) || ((jq__0 = TimeTypeUtil__uget_DAY(this)) | 1), jq__0);
+    return 0;
+    return 0;
+];
+! jfn TimeTypeUtil__m_getHourOfDay_1__pL 2
+[ TimeTypeUtil__m_getHourOfDay_1__pL this p_timeInMillis l_timeInMillis l_calendar;
+    l_timeInMillis = p_timeInMillis;
+    l_calendar = Calendar__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setTimeInMillis_1__hL(l_calendar, l_timeInMillis);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return jm_get_1__hI(l_calendar, Calendar__sget_HOUR_OF_DAY());
+    return 0;
+    return 0;
+];
+! jfn TimeTypeUtil__m_isNight_1__pL 2
+[ TimeTypeUtil__m_isNight_1__pL this p_timeInMillis l_timeInMillis l_hoursOfDay;
+    l_timeInMillis = p_timeInMillis;
+    l_hoursOfDay = jm_getHourOfDay_1__hL(this, l_timeInMillis);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return ((l_hoursOfDay < 6) || (l_hoursOfDay > 18));
+    return 0;
+    return 0;
+];
+! jfn TimeTypeUtil__m_getNightOrDay_1__pL 2
+[ TimeTypeUtil__m_getNightOrDay_1__pL this p_timeInMillis l_timeInMillis jq__0;
+    l_timeInMillis = p_timeInMillis;
+    return (((jm_isNight_1__hL(this, l_timeInMillis)) && ((jq__0 = TimeTypeUtil__uget_NIGHT(this)) | 1)) || ((jq__0 = TimeTypeUtil__uget_DAY(this)) | 1), jq__0);
+    return 0;
+    return 0;
+];
+! jstr jls_03727ac48595a24d 68 97 121
+! jstr jls_0edc9b073397681d 78 105 103 104 116
+! jcall Calendar__s_getInstance_0 0
+! jcall Calendar__sget_HOUR_OF_DAY 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall TimeTypeUtil__clinit 0
+! jcall TimeTypeUtil__initFields 1
+! jcall TimeTypeUtil__init_0 1
+! jcall TimeTypeUtil__new_0 0
+! jcall TimeTypeUtil__sget_instance 0
+! jcall TimeTypeUtil__uget_DAY 1
+! jcall TimeTypeUtil__uget_NIGHT 1
+! jcall TimeTypeUtil__uset_DAY 2
+! jcall TimeTypeUtil__uset_NIGHT 2
+! jcall jm_getHourOfDay_0 1
+! jcall jm_getHourOfDay_1__hL 2
+! jcall jm_get_1__hI 2
+! jcall jm_isNight_0 1
+! jcall jm_isNight_1__hL 2
+! jcall jm_setTimeInMillis_1__hL 2
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

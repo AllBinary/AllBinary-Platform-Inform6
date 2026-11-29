@@ -1,0 +1,314 @@
+! jpackage org.allbinary.logic.communication.log
+! jclass LogFormatUtil extends Object
+! jfield LogFormatUtil timeStampUtil commonSeps LOG_ERROR EMPTY STACK_TRACE TIME CLASS_NAME FUNCTION_CALL SPECIAL_MESSAGE stringUtil exceptionUtil nullUtil
+Global LogFormatUtil__sinit = 0;
+Global LogFormatUtil__sv_instance = 0;
+! jfn LogFormatUtil__sget_instance 0
+[ LogFormatUtil__sget_instance;
+    LogFormatUtil__clinit();
+    return LogFormatUtil__sv_instance;
+    return 0;
+];
+! jfn LogFormatUtil__sset_instance 1
+[ LogFormatUtil__sset_instance v;
+    LogFormatUtil__clinit();
+    LogFormatUtil__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn LogFormatUtil__clinit 0
+[ LogFormatUtil__clinit;
+    if ((LogFormatUtil__sinit ~= 0)) {
+        return 0;
+    }
+    LogFormatUtil__sinit = 1;
+    Object__clinit();
+    LogFormatUtil__sv_instance = LogFormatUtil__new_0();
+    return 0;
+    return 0;
+];
+! jfn LogFormatUtil__initFields 1
+[ LogFormatUtil__initFields this;
+    LogFormatUtil__uset_timeStampUtil(this, TimeStampUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    LogFormatUtil__uset_commonSeps(this, CommonSeps__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    LogFormatUtil__uset_LOG_ERROR(this, jr_str(jr_lit(jls_cef513e93fcccc14)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    LogFormatUtil__uset_EMPTY(this, jr_str(jr_lit(jls_ce2c8aed9c2fa0cf)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    LogFormatUtil__uset_STACK_TRACE(this, jr_str(jr_lit(jls_7c1e0ddd26691f78)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    LogFormatUtil__uset_TIME(this, jr_str(jr_lit(jls_5dd6a22054969a2e)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    LogFormatUtil__uset_CLASS_NAME(this, jgetf_SPACE(LogFormatUtil__uget_commonSeps(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    LogFormatUtil__uset_FUNCTION_CALL(this, jgetf_COLON_SEP(CommonLabels__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    LogFormatUtil__uset_SPECIAL_MESSAGE(this, jr_str(jr_lit(jls_1c1f0a417d5e9434)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    LogFormatUtil__uset_stringUtil(this, StringUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    LogFormatUtil__uset_exceptionUtil(this, ExceptionUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    LogFormatUtil__uset_nullUtil(this, NullUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn LogFormatUtil__s_getInstance_0 0
+[ LogFormatUtil__s_getInstance_0;
+    LogFormatUtil__clinit();
+    return LogFormatUtil__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn LogFormatUtil__init_0 1
+[ LogFormatUtil__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    LogFormatUtil__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn LogFormatUtil__new_0 0
+[ LogFormatUtil__new_0 this;
+    LogFormatUtil__clinit();
+    this = jnew(jcid_LogFormatUtil, jsize_LogFormatUtil);
+    LogFormatUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn LogFormatUtil__m_get_4__pSSSO 5
+[ LogFormatUtil__m_get_4__pSSSO this p_className p_functionName p_specialMessage p_exception l_className l_functionName l_specialMessage l_exception l_stringBuffer;
+    l_className = p_className;
+    l_functionName = p_functionName;
+    l_specialMessage = p_specialMessage;
+    l_exception = p_exception;
+    l_stringBuffer = jm_getF_2__hSS(this, l_className, l_functionName);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1(l_stringBuffer, jr_strOf(jm_getO_1__hO(this, l_exception)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_SPECIAL_MESSAGE(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, l_specialMessage);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(LogFormatUtil__uget_commonSeps(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0;
+    return 0;
+];
+! jfn LogFormatUtil__m_getS_3__pSSS 4
+[ LogFormatUtil__m_getS_3__pSSS this p_className p_functionName p_specialMessage l_className l_functionName l_specialMessage l_stringBuffer;
+    l_className = p_className;
+    l_functionName = p_functionName;
+    l_specialMessage = p_specialMessage;
+    l_stringBuffer = jm_getF_2__hSS(this, l_className, l_functionName);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_SPECIAL_MESSAGE(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, l_specialMessage);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(LogFormatUtil__uget_commonSeps(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0;
+    return 0;
+];
+! jfn LogFormatUtil__m_getF_2__pSS 3
+[ LogFormatUtil__m_getF_2__pSS this p_className p_functionName l_className l_functionName l_stringBuffer;
+    l_className = p_className;
+    l_functionName = p_functionName;
+    l_stringBuffer = StringMaker__new_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_TIME(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_getAsString_0(LogFormatUtil__uget_timeStampUtil(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_CLASS_NAME(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, l_className);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_FUNCTION_CALL(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_append_1__hS(l_stringBuffer, l_functionName);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_stringBuffer;
+    return 0;
+    return 0;
+];
+! jfn LogFormatUtil__m_getO_1__pO 2
+[ LogFormatUtil__m_getO_1__pO this p_exception l_exception l_stringBuffer l_exceptionAsString;
+    l_exception = p_exception;
+    if ((l_exception ~= jgetf_NULL_OBJECT(LogFormatUtil__uget_nullUtil(this)))) {
+        l_stringBuffer = StringMaker__new_0();
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_LOG_ERROR(this));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        l_exceptionAsString = jm_toString_0(l_exception);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        if ((l_exceptionAsString ~= 0)) {
+            jm_append_1__hS(l_stringBuffer, l_exceptionAsString);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        else {
+            jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_EMPTY(this));
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        jm_append_1__hS(l_stringBuffer, LogFormatUtil__uget_STACK_TRACE(this));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        if ((l_exception ~= jgetf_NULL_OBJECT(LogFormatUtil__uget_nullUtil(this)))) {
+            jm_append_1__hS(l_stringBuffer, jm_getStackTrace_1__hO(LogFormatUtil__uget_exceptionUtil(this), l_exception));
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        else {
+            jm_append_1__hS(l_stringBuffer, jgetf_NULL_STRING(LogFormatUtil__uget_stringUtil(this)));
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return jm_toString_0(l_stringBuffer);
+    }
+    else {
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_1c1f0a417d5e9434 62 32
+! jstr jls_5dd6a22054969a2e 84 105 109 101 58 32
+! jstr jls_7c1e0ddd26691f78 10 83 116 97 99 107 32 84 114 97 99 101 58 32
+! jstr jls_ce2c8aed9c2fa0cf 69 109 112 116 121
+! jstr jls_cef513e93fcccc14 10 76 111 103 45 69 114 114 111 114 58 32
+! jcall CommonLabels__s_getInstance_0 0
+! jcall CommonSeps__s_getInstance_0 0
+! jcall ExceptionUtil__s_getInstance_0 0
+! jcall LogFormatUtil__clinit 0
+! jcall LogFormatUtil__initFields 1
+! jcall LogFormatUtil__init_0 1
+! jcall LogFormatUtil__new_0 0
+! jcall LogFormatUtil__sget_instance 0
+! jcall LogFormatUtil__uget_CLASS_NAME 1
+! jcall LogFormatUtil__uget_EMPTY 1
+! jcall LogFormatUtil__uget_FUNCTION_CALL 1
+! jcall LogFormatUtil__uget_LOG_ERROR 1
+! jcall LogFormatUtil__uget_SPECIAL_MESSAGE 1
+! jcall LogFormatUtil__uget_STACK_TRACE 1
+! jcall LogFormatUtil__uget_TIME 1
+! jcall LogFormatUtil__uget_commonSeps 1
+! jcall LogFormatUtil__uget_exceptionUtil 1
+! jcall LogFormatUtil__uget_nullUtil 1
+! jcall LogFormatUtil__uget_stringUtil 1
+! jcall LogFormatUtil__uget_timeStampUtil 1
+! jcall LogFormatUtil__uset_CLASS_NAME 2
+! jcall LogFormatUtil__uset_EMPTY 2
+! jcall LogFormatUtil__uset_FUNCTION_CALL 2
+! jcall LogFormatUtil__uset_LOG_ERROR 2
+! jcall LogFormatUtil__uset_SPECIAL_MESSAGE 2
+! jcall LogFormatUtil__uset_STACK_TRACE 2
+! jcall LogFormatUtil__uset_TIME 2
+! jcall LogFormatUtil__uset_commonSeps 2
+! jcall LogFormatUtil__uset_exceptionUtil 2
+! jcall LogFormatUtil__uset_nullUtil 2
+! jcall LogFormatUtil__uset_stringUtil 2
+! jcall LogFormatUtil__uset_timeStampUtil 2
+! jcall NullUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StringMaker__new_0 0
+! jcall StringUtil__s_getInstance_0 0
+! jcall TimeStampUtil__s_getInstance_0 0
+! jcall jgetf_COLON_SEP 1
+! jcall jgetf_EMPTY_STRING 1
+! jcall jgetf_NEW_LINE 1
+! jcall jgetf_NULL_OBJECT 1
+! jcall jgetf_NULL_STRING 1
+! jcall jgetf_SPACE 1
+! jcall jm_append_1 2
+! jcall jm_append_1__hS 2
+! jcall jm_getAsString_0 1
+! jcall jm_getF_2__hSS 3
+! jcall jm_getO_1__hO 2
+! jcall jm_getStackTrace_1__hO 2
+! jcall jm_toString_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jr_strOf 1
+

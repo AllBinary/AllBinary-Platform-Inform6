@@ -1,0 +1,59 @@
+! jpackage org.allbinary.game.ag.layer.weapon.mine
+! jclass MineLayerFactory extends Object implements AllBinaryLayerFactoryInterface
+! jfield MineLayerFactory viewPositionFactoryInterface
+Global MineLayerFactory__sinit = 0;
+! jfn MineLayerFactory__clinit 0
+[ MineLayerFactory__clinit;
+    if ((MineLayerFactory__sinit ~= 0)) {
+        return 0;
+    }
+    MineLayerFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn MineLayerFactory__initFields 1
+[ MineLayerFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn MineLayerFactory__init_1 2
+[ MineLayerFactory__init_1 this p_viewPositionFactoryInterface l_viewPositionFactoryInterface;
+    l_viewPositionFactoryInterface = p_viewPositionFactoryInterface;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MineLayerFactory__initFields(this);
+    MineLayerFactory__uset_viewPositionFactoryInterface(this, l_viewPositionFactoryInterface);
+    return 0;
+    return 0;
+];
+! jfn MineLayerFactory__new_1 1
+[ MineLayerFactory__new_1 p_viewPositionFactoryInterface this;
+    MineLayerFactory__clinit();
+    this = jnew(jcid_MineLayerFactory, jsize_MineLayerFactory);
+    MineLayerFactory__init_1(this, p_viewPositionFactoryInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn MineLayerFactory__m_getInstance_0 1
+[ MineLayerFactory__m_getInstance_0 this;
+    return MineLayer__new_1(jm_getInstance_0(MineLayerFactory__uget_viewPositionFactoryInterface(this)));
+    return 0;
+    return 0;
+];
+! jcall MineLayerFactory__clinit 0
+! jcall MineLayerFactory__initFields 1
+! jcall MineLayerFactory__init_1 2
+! jcall MineLayerFactory__uget_viewPositionFactoryInterface 1
+! jcall MineLayerFactory__uset_viewPositionFactoryInterface 2
+! jcall MineLayer__new_1 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jm_getInstance_0 1
+! jcall jnew 2
+

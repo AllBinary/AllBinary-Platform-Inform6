@@ -1,0 +1,147 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary.business</groupId>
+    <artifactId>BlisketJavaLibraryPInform6</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>BlisketJavaLibraryPInform6</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+    
+    <modules>
+
+        <!--
+        <module>../../j2me/AllBinaryJ2MELibraryInform6P</module>
+        -->
+        <!--
+        <module>../data/DataJavaLibraryInform6M</module>
+        -->
+
+        <module>../licensing/TestServiceClientInfoJavaLibraryInform6M</module>        
+
+        <module>../data/DataTableInterfacesInform6M</module>
+        
+        <module>../QueueJavaLibraryInform6M</module>
+        
+        <!--
+        <module>../TokenizerJavaLibraryInform6M</module>
+        -->
+
+        <module>../logging/LogConfigTypeFreeblisketJavaLibraryInform6M</module>
+
+        <module>../JavaUtilLibraryInform6M</module>
+        <module>../NullInitInfoJavaLibraryInform6M</module>        
+        <module>../InitInfoJavaLibraryInform6M</module>
+        <module>../PreLoaderHttpJavaLibraryInform6M</module>
+        
+        <module>../TagsBaseJavaLibraryInform6M</module>
+        <module>../CustomLoaderJavaLibraryInform6M</module>
+        
+        <!--
+        <module>../logic/data/file/FileJ2SEJavaLibraryInform6M</module>
+        <module>../logic/data/file/FileJavaLibraryInform6M</module>
+        -->
+
+        <module>../data/SQLAllBinaryJavaLibraryInform6M</module>
+
+        <!--
+        <module>../licensing/FileLicenseInitInfoJavaLibraryInform6M</module>
+        -->
+
+        <module>../DocumentObjectModelJavaLibraryInform6M</module>
+
+        <module>../VisualStyleJavaLibraryInform6M</module>
+
+        <module>../ConfigurationJavaLibraryInform6M</module>
+
+        <module>../VisualTransformBaseJavaLibraryInform6M</module>
+
+        <module>../CategoryBaseJavaLibraryInform6M</module>
+        <module>../CategoryJavaLibraryInform6M</module>
+
+        <module>../UserJavaLibraryInform6M</module>
+
+        <module>../PaymentGatewayBaseJavaLibraryInform6M</module>
+
+        <module>../data/vo/EntitiesBlisketVOJavaLibraryInform6M</module>
+        <module>../PaymentGatewayJavaLibraryInform6M</module>
+        <module>../data/vo/EntitiesOrderHistoryVOJavaLibraryInform6M</module>
+        <module>../data/vo/EntityPaymentGatewayVOJavaLibraryInform6M</module>
+        <module>../data/vo/EntityStoreFrontVOJavaLibraryInform6M</module>
+
+        <module>../data/EntitiesBlisketBaseInterfacesJavaLibraryInform6M</module>
+        <module>../data/EntitiesBlisketBaseJavaLibraryInform6M</module>
+        
+        <module>../data/EntitiesAdvertisementBaseJavaLibraryInform6M</module>
+        <module>../data/EntityOrderHistoryJavaLibraryInform6M</module>
+        <module>../data/EntityPaymentGatewayJavaLibraryInform6M</module>
+        <module>../data/EntityVisualTransformJavaLibraryInform6M</module>
+        <module>../data/EntityUserJavaLibraryInform6M</module>
+        <module>../data/EntityWorkflowJavaLibraryInform6M</module>
+
+        <module>../SMTPConfigurationJavaLibraryInform6M</module>
+        <module>../SMTPBaseJavaLibraryInform6M</module>
+
+        <module>../VisualTransformJavaLibraryInform6M</module>
+
+        <module>../../replace_these_stub_projects/allbinary_src/YourRuntimeEnvironmentJavaLibraryInform6M</module>
+        <module>../GatewayJavaLibraryInform6M</module>
+        
+        <module>../WorkflowBaseJavaLibraryInform6M</module>
+        <module>../WorkflowJavaLibraryInform6M</module>
+
+        <module>../IdGeneratorUsingFilesJavaLibraryInform6M</module>
+        <module>../BlisketPreVOJavaLibraryInform6M</module>
+
+        <!-- 
+        EntitiesOrderHistoryVOJavaLibrary
+        UserJavaLibrary
+        -->
+        
+        <module>../BlisketVOJavaLibraryInform6M</module>
+
+        <module>../UserCommerceJavaLibraryInform6M</module>
+
+        <module>../CustomizerValidatorsJavaLibraryInform6M</module>
+
+        <!-- 
+        AllBinaryCacheForShiftOneJavaLibrary
+        AllBinaryJSECacheJavaLibrary
+        ColorJavaLibrary
+        ImageJavaLibrary
+        -->
+        
+        <module>../logic/data/file/FileMediaJ2SEJavaLibraryInform6M</module>
+        <module>../BlisketBaseJavaLibraryInform6M</module>
+
+        <module>../logging/LoggingGAEAllInform6M</module>
+        <module>../BlisketJavaLibraryInform6M</module>
+        
+    </modules>
+
+</project>
+

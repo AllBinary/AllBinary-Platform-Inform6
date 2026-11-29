@@ -1,0 +1,102 @@
+! jpackage org.allbinary.game.layer.geographic.map
+! jclass ImageMiniMapLayer extends MiniMapLayer
+! jfield ImageMiniMapLayer image anchor
+Global ImageMiniMapLayer__sinit = 0;
+! jfn ImageMiniMapLayer__clinit 0
+[ ImageMiniMapLayer__clinit;
+    if ((ImageMiniMapLayer__sinit ~= 0)) {
+        return 0;
+    }
+    ImageMiniMapLayer__sinit = 1;
+    MiniMapLayer__clinit();
+    return 0;
+    return 0;
+];
+! jfn ImageMiniMapLayer__initFields 1
+[ ImageMiniMapLayer__initFields this;
+    ImageMiniMapLayer__uset_image(this, NullImage__sget_NULL_IMAGE());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ImageMiniMapLayer__uset_anchor(this, Anchor__sget_TOP_LEFT());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ImageMiniMapLayer__init_2 3
+[ ImageMiniMapLayer__init_2 this p_geographicMapInterface p_viewPosition l_geographicMapInterface l_viewPosition;
+    l_geographicMapInterface = p_geographicMapInterface;
+    l_viewPosition = p_viewPosition;
+    MiniMapLayer__init_2(this, l_geographicMapInterface, l_viewPosition);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ImageMiniMapLayer__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn ImageMiniMapLayer__new_2 2
+[ ImageMiniMapLayer__new_2 p_geographicMapInterface p_viewPosition this;
+    ImageMiniMapLayer__clinit();
+    this = jnew(jcid_ImageMiniMapLayer, jsize_ImageMiniMapLayer);
+    ImageMiniMapLayer__init_2(this, p_geographicMapInterface, p_viewPosition);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ImageMiniMapLayer__m_init_0 1
+[ ImageMiniMapLayer__m_init_0 this l_aWidth l_aHeight;
+    l_aWidth = jm_getWidth_0(ImageMiniMapLayer__uget_allBinaryTiledLayer(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_aHeight = jm_getHeight_0(ImageMiniMapLayer__uget_allBinaryTiledLayer(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ImageMiniMapLayer__uset_image(this, PaintableToImageUtil__s_getImage_3__hUII(ImageMiniMapLayer__uget_allBinaryTiledLayer(this), l_aWidth, l_aHeight));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ImageMiniMapLayer__m_paint_1__pO 2
+[ ImageMiniMapLayer__m_paint_1__pO this p_graphics l_graphics;
+    l_graphics = p_graphics;
+    jm_drawImage_4__hOUUI(l_graphics, ImageMiniMapLayer__uget_image(this), ImageMiniMapLayer__uget_x(this), ImageMiniMapLayer__uget_y(this), ImageMiniMapLayer__uget_anchor(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_paintDots_1__hO(this, l_graphics);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall Anchor__sget_TOP_LEFT 0
+! jcall ImageMiniMapLayer__clinit 0
+! jcall ImageMiniMapLayer__initFields 1
+! jcall ImageMiniMapLayer__init_2 3
+! jcall ImageMiniMapLayer__uget_allBinaryTiledLayer 1
+! jcall ImageMiniMapLayer__uget_anchor 1
+! jcall ImageMiniMapLayer__uget_image 1
+! jcall ImageMiniMapLayer__uget_x 1
+! jcall ImageMiniMapLayer__uget_y 1
+! jcall ImageMiniMapLayer__uset_anchor 2
+! jcall ImageMiniMapLayer__uset_image 2
+! jcall MiniMapLayer__clinit 0
+! jcall MiniMapLayer__init_2 3
+! jcall NullImage__sget_NULL_IMAGE 0
+! jcall PaintableToImageUtil__s_getImage_3__hUII 3
+! jcall jm_drawImage_4__hOUUI 5
+! jcall jm_getHeight_0 1
+! jcall jm_getWidth_0 1
+! jcall jm_paintDots_1__hO 2
+! jcall jnew 2
+

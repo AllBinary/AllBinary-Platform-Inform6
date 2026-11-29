@@ -1,0 +1,128 @@
+! jpackage views.generic.address.shipping
+! jclass TaxValidationView extends ShippingAddressView implements ValidationComponentInterface
+Global TaxValidationView__sinit = 0;
+! jfn TaxValidationView__clinit 0
+[ TaxValidationView__clinit;
+    if ((TaxValidationView__sinit ~= 0)) {
+        return 0;
+    }
+    TaxValidationView__sinit = 1;
+    ShippingAddressView__clinit();
+    return 0;
+    return 0;
+];
+! jfn TaxValidationView__initFields 1
+[ TaxValidationView__initFields this;
+    return 0;
+    return 0;
+];
+! jfn TaxValidationView__init_1 2
+[ TaxValidationView__init_1 this p_transformInfoInterface l_transformInfoInterface;
+    l_transformInfoInterface = p_transformInfoInterface;
+    ShippingAddressView__init_1(this, l_transformInfoInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TaxValidationView__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn TaxValidationView__new_1 1
+[ TaxValidationView__new_1 p_transformInfoInterface this;
+    TaxValidationView__clinit();
+    this = jnew(jcid_TaxValidationView, jsize_TaxValidationView);
+    TaxValidationView__init_1(this, p_transformInfoInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn TaxValidationView__m_isValid_0 1
+[ TaxValidationView__m_isValid_0 this l_billingAddressesEntity l_streetAddressList l_size l_index jfirst_N72579 l_aStreetAddress;
+    l_billingAddressesEntity = ShippingAddressesEntity__new_1(jm_getUserName_0(jm_getWeblisketSession_0(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_streetAddressList = jm_get_0(l_billingAddressesEntity);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((l_streetAddressList == 0)) {
+        return 0;
+    }
+    l_size = jm_size_0(l_streetAddressList);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_index = 0;
+    jfirst_N72579 = 1;
+    while (1) {
+        if ((~~ jfirst_N72579)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N72579 = 0;
+        if ((~~ (l_index < l_size))) {
+            break;
+        }
+        l_aStreetAddress = jm_get_1__hI(l_streetAddressList, l_index);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if ((jm_compareTo_1__hS(jm_getName_0(l_aStreetAddress), ShippingAddressData__sget_TAX()) == 0)) {
+            TaxValidationView__uset_streetAddress(this, l_aStreetAddress);
+            return 1;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn TaxValidationView__m_validationInfo_0 1
+[ TaxValidationView__m_validationInfo_0 this;
+    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+    return 0;
+    return 0;
+];
+! jfn TaxValidationView__m_toValidationInfoDoc_0 1
+[ TaxValidationView__m_toValidationInfoDoc_0 this;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn TaxValidationView__m_toValidationInfoNode_1__pO 2
+[ TaxValidationView__m_toValidationInfoNode_1__pO this p_document l_document;
+    l_document = p_document;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn TaxValidationView__m_getTransformInfoInterface_0 1
+[ TaxValidationView__m_getTransformInfoInterface_0 this;
+    return ShippingAddressView__m_getTransformInfoInterface_0(this);
+    return 0;
+    return 0;
+];
+! jcall ShippingAddressData__sget_TAX 0
+! jcall ShippingAddressView__clinit 0
+! jcall ShippingAddressView__init_1 2
+! jcall ShippingAddressView__m_getTransformInfoInterface_0 1
+! jcall ShippingAddressesEntity__new_1 1
+! jcall StringUtil__s_getInstance_0 0
+! jcall TaxValidationView__clinit 0
+! jcall TaxValidationView__initFields 1
+! jcall TaxValidationView__init_1 2
+! jcall TaxValidationView__uset_streetAddress 2
+! jcall jgetf_EMPTY_STRING 1
+! jcall jm_compareTo_1__hS 2
+! jcall jm_getName_0 1
+! jcall jm_getUserName_0 1
+! jcall jm_getWeblisketSession_0 1
+! jcall jm_get_0 1
+! jcall jm_get_1__hI 2
+! jcall jm_size_0 1
+! jcall jnew 2
+

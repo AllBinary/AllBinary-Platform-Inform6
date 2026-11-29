@@ -1,0 +1,72 @@
+! jpackage org.allbinary.business.user.commerce.money.payment.types
+! jclass CreditCardType extends Object
+! jfield CreditCardType name
+Global CreditCardType__sinit = 0;
+Global CreditCardType__sv_MAXLEN = 0;
+! jfn CreditCardType__sget_MAXLEN 0
+[ CreditCardType__sget_MAXLEN;
+    CreditCardType__clinit();
+    return CreditCardType__sv_MAXLEN;
+    return 0;
+];
+! jfn CreditCardType__sset_MAXLEN 1
+[ CreditCardType__sset_MAXLEN v;
+    CreditCardType__clinit();
+    CreditCardType__sv_MAXLEN = v;
+    return v;
+    return 0;
+];
+! jfn CreditCardType__clinit 0
+[ CreditCardType__clinit;
+    if ((CreditCardType__sinit ~= 0)) {
+        return 0;
+    }
+    CreditCardType__sinit = 1;
+    Object__clinit();
+    CreditCardType__sv_MAXLEN = 19;
+    return 0;
+    return 0;
+];
+! jfn CreditCardType__initFields 1
+[ CreditCardType__initFields this;
+    return 0;
+    return 0;
+];
+! jfn CreditCardType__init_1 2
+[ CreditCardType__init_1 this p_cardType l_cardType;
+    l_cardType = p_cardType;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CreditCardType__initFields(this);
+    CreditCardType__uset_name(this, l_cardType);
+    return 0;
+    return 0;
+];
+! jfn CreditCardType__new_1 1
+[ CreditCardType__new_1 p_cardType this;
+    CreditCardType__clinit();
+    this = jnew(jcid_CreditCardType, jsize_CreditCardType);
+    CreditCardType__init_1(this, p_cardType);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn CreditCardType__m_toString_0 1
+[ CreditCardType__m_toString_0 this;
+    return CreditCardType__uget_name(this);
+    return 0;
+    return 0;
+];
+! jcall CreditCardType__clinit 0
+! jcall CreditCardType__initFields 1
+! jcall CreditCardType__init_1 2
+! jcall CreditCardType__uget_name 1
+! jcall CreditCardType__uset_name 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

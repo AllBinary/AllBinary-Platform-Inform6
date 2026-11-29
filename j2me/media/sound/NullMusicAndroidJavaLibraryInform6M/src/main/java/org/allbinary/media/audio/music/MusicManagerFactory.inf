@@ -1,0 +1,57 @@
+! jpackage org.allbinary.media.audio.music
+! jclass MusicManagerFactory extends Object
+Global MusicManagerFactory__sinit = 0;
+! jfn MusicManagerFactory__clinit 0
+[ MusicManagerFactory__clinit;
+    if ((MusicManagerFactory__sinit ~= 0)) {
+        return 0;
+    }
+    MusicManagerFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn MusicManagerFactory__initFields 1
+[ MusicManagerFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn MusicManagerFactory__init_0 1
+[ MusicManagerFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return MusicManagerFactory__initFields(this);
+    return 0;
+];
+! jfn MusicManagerFactory__new_0 0
+[ MusicManagerFactory__new_0 this;
+    MusicManagerFactory__clinit();
+    this = jnew(jcid_MusicManagerFactory, jsize_MusicManagerFactory);
+    MusicManagerFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn MusicManagerFactory__s_createMusicManager_1__pO 1
+[ MusicManagerFactory__s_createMusicManager_1__pO p_soundList l_soundList;
+    MusicManagerFactory__clinit();
+    l_soundList = p_soundList;
+    return MusicManager__new_2(jr_str(jr_lit(jls_e3a54fe8cb2bd1ad)), l_soundList);
+    return 0;
+    return 0;
+];
+! jstr jls_e3a54fe8cb2bd1ad 77 117 115 105 99 83 101 114 118 105 99 101
+! jcall MusicManagerFactory__clinit 0
+! jcall MusicManagerFactory__initFields 1
+! jcall MusicManagerFactory__init_0 1
+! jcall MusicManager__new_2 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

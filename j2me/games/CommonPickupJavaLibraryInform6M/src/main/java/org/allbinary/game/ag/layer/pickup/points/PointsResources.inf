@@ -1,0 +1,97 @@
+! jpackage org.allbinary.game.ag.layer.pickup.points
+! jclass PointsResources extends Object
+! jfield PointsResources RESOURCE RESOURCE_2 RESOURCE_3 RESOURCE_4
+Global PointsResources__sinit = 0;
+Global PointsResources__sv_SINGLETON = 0;
+! jfn PointsResources__sget_SINGLETON 0
+[ PointsResources__sget_SINGLETON;
+    PointsResources__clinit();
+    return PointsResources__sv_SINGLETON;
+    return 0;
+];
+! jfn PointsResources__sset_SINGLETON 1
+[ PointsResources__sset_SINGLETON v;
+    PointsResources__clinit();
+    PointsResources__sv_SINGLETON = v;
+    return v;
+    return 0;
+];
+! jfn PointsResources__clinit 0
+[ PointsResources__clinit;
+    if ((PointsResources__sinit ~= 0)) {
+        return 0;
+    }
+    PointsResources__sinit = 1;
+    Object__clinit();
+    PointsResources__sv_SINGLETON = PointsResources__new_0();
+    return 0;
+    return 0;
+];
+! jfn PointsResources__initFields 1
+[ PointsResources__initFields this;
+    PointsResources__uset_RESOURCE(this, jr_str(jr_lit(jls_3810cf6ecae832cb)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PointsResources__uset_RESOURCE_2(this, jr_str(jr_lit(jls_1f94efed5819548b)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PointsResources__uset_RESOURCE_3(this, jr_str(jr_lit(jls_cf3ce0e92f3aadf3)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PointsResources__uset_RESOURCE_4(this, jr_str(jr_lit(jls_a745e497c98d75ed)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn PointsResources__init_0 1
+[ PointsResources__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PointsResources__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn PointsResources__new_0 0
+[ PointsResources__new_0 this;
+    PointsResources__clinit();
+    this = jnew(jcid_PointsResources, jsize_PointsResources);
+    PointsResources__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn PointsResources__s_getInstance_0 0
+[ PointsResources__s_getInstance_0;
+    PointsResources__clinit();
+    return PointsResources__sget_SINGLETON();
+    return 0;
+    return 0;
+];
+! jstr jls_1f94efed5819548b 112 111 105 110 116 115 95 50 95 100 114 111 112 95 50 48 95 98 121 95 50 48 46 112 110 103
+! jstr jls_3810cf6ecae832cb 112 111 105 110 116 115 95 100 114 111 112 95 50 48 95 98 121 95 50 48 46 112 110 103
+! jstr jls_a745e497c98d75ed 112 111 105 110 116 115 95 52 95 100 114 111 112 95 50 48 95 98 121 95 50 48 46 112 110 103
+! jstr jls_cf3ce0e92f3aadf3 112 111 105 110 116 115 95 51 95 100 114 111 112 95 50 48 95 98 121 95 50 48 46 112 110 103
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall PointsResources__clinit 0
+! jcall PointsResources__initFields 1
+! jcall PointsResources__init_0 1
+! jcall PointsResources__new_0 0
+! jcall PointsResources__sget_SINGLETON 0
+! jcall PointsResources__uset_RESOURCE 2
+! jcall PointsResources__uset_RESOURCE_2 2
+! jcall PointsResources__uset_RESOURCE_3 2
+! jcall PointsResources__uset_RESOURCE_4 2
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

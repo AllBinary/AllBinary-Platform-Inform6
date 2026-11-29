@@ -1,0 +1,254 @@
+! jpackage org.allbinary.logic.communication.http.file.upload
+! jclass AbFileItem extends Object implements FileItem
+! jfield AbFileItem logUtil commonStrings name fieldName byteArray
+Global AbFileItem__sinit = 0;
+! jfn AbFileItem__clinit 0
+[ AbFileItem__clinit;
+    if ((AbFileItem__sinit ~= 0)) {
+        return 0;
+    }
+    AbFileItem__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn AbFileItem__initFields 1
+[ AbFileItem__initFields this;
+    AbFileItem__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AbFileItem__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AbFileItem__init_3 4
+[ AbFileItem__init_3 this p_name p_fieldName p_byteArray l_name l_fieldName l_byteArray;
+    l_name = p_name;
+    l_fieldName = p_fieldName;
+    l_byteArray = p_byteArray;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AbFileItem__initFields(this);
+    AbFileItem__uset_name(this, l_name);
+    AbFileItem__uset_fieldName(this, l_fieldName);
+    AbFileItem__uset_byteArray(this, l_byteArray);
+    return 0;
+    return 0;
+];
+! jfn AbFileItem__new_3 3
+[ AbFileItem__new_3 p_name p_fieldName p_byteArray this;
+    AbFileItem__clinit();
+    this = jnew(jcid_AbFileItem, jsize_AbFileItem);
+    AbFileItem__init_3(this, p_name, p_fieldName, p_byteArray);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AbFileItem__m_getInputStream_0 1
+[ AbFileItem__m_getInputStream_0 this;
+    jthrow(IOException__new_1(jgetf_NOT_IMPLEMENTED(AbFileItem__uget_commonStrings(this))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AbFileItem__m_getContentType_0 1
+[ AbFileItem__m_getContentType_0 this;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn AbFileItem__m_getName_0 1
+[ AbFileItem__m_getName_0 this;
+    return AbFileItem__uget_name(this);
+    return 0;
+    return 0;
+];
+! jfn AbFileItem__m_isInMemory_0 1
+[ AbFileItem__m_isInMemory_0 this;
+    return 1;
+    return 0;
+    return 0;
+];
+! jfn AbFileItem__m_getSize_0 1
+[ AbFileItem__m_getSize_0 this;
+    return jr_alen(AbFileItem__uget_byteArray(this));
+    return 0;
+    return 0;
+];
+! jfn AbFileItem__m_get_0 1
+[ AbFileItem__m_get_0 this;
+    return AbFileItem__uget_byteArray(this);
+    return 0;
+    return 0;
+];
+! jfn AbFileItem__m_getString_1__pS 2
+[ AbFileItem__m_getString_1__pS this p_encoding l_encoding;
+    l_encoding = p_encoding;
+    return jr_newString1(AbFileItem__uget_byteArray(this));
+    return 0;
+    return 0;
+];
+! jfn AbFileItem__m_getString_0 1
+[ AbFileItem__m_getString_0 this l_e;
+    while (1) {
+        return jm_getString_1__hA(FileItemUtil__s_getInstance_0(), AbFileItem__uget_byteArray(this));
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(AbFileItem__uget_logUtil(this), jgetf_EXCEPTION(AbFileItem__uget_commonStrings(this)), this, jr_str(jr_lit(jls_6dcf13197d7a5901)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AbFileItem__m_write_1__pO 2
+[ AbFileItem__m_write_1__pO this p_file l_file;
+    l_file = p_file;
+    jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(AbFileItem__uget_commonStrings(this))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AbFileItem__m_write_1__pO 2
+[ AbFileItem__m_write_1__pO this p_file l_file;
+    l_file = p_file;
+    jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(AbFileItem__uget_commonStrings(this))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AbFileItem__m_delete_0 1
+[ AbFileItem__m_delete_0 this;
+    ForcedLogUtil__s_log_2__hSS(jgetf_NOT_IMPLEMENTED(AbFileItem__uget_commonStrings(this)), jr_str(jr_lit(jls_8afcdafdfdcc2862)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AbFileItem__m_getFieldName_0 1
+[ AbFileItem__m_getFieldName_0 this;
+    return AbFileItem__uget_fieldName(this);
+    return 0;
+    return 0;
+];
+! jfn AbFileItem__m_setFieldName_1__pS 2
+[ AbFileItem__m_setFieldName_1__pS this p_name l_name;
+    l_name = p_name;
+    AbFileItem__uset_fieldName(this, l_name);
+    return 0;
+    return 0;
+];
+! jfn AbFileItem__m_isFormField_0 1
+[ AbFileItem__m_isFormField_0 this;
+    if (jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), AbFileItem__uget_fieldName(this))) {
+        return 0;
+    }
+    else {
+        return 1;
+    }
+    return 0;
+    return 0;
+];
+! jfn AbFileItem__m_setFormField_1__pZ 2
+[ AbFileItem__m_setFormField_1__pZ this p_state l_state;
+    l_state = p_state;
+    return 0;
+    return 0;
+];
+! jfn AbFileItem__m_getOutputStream_0 1
+[ AbFileItem__m_getOutputStream_0 this;
+    jthrow(IOException__new_1(jgetf_NOT_IMPLEMENTED(AbFileItem__uget_commonStrings(this))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AbFileItem__m_getHeaders_0 1
+[ AbFileItem__m_getHeaders_0 this;
+    jthrow(RuntimeException__new_1(jgetf_NOT_IMPLEMENTED(AbFileItem__uget_commonStrings(this))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AbFileItem__m_setHeaders_1__pO 2
+[ AbFileItem__m_setHeaders_1__pO this p_fih l_fih;
+    l_fih = p_fih;
+    jthrow(RuntimeException__new_1(jgetf_NOT_IMPLEMENTED(AbFileItem__uget_commonStrings(this))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_6dcf13197d7a5901 103 101 116 83 116 114 105 110 103
+! jstr jls_8afcdafdfdcc2862 100 101 108 101 116 101 40 41
+! jcall AbFileItem__clinit 0
+! jcall AbFileItem__initFields 1
+! jcall AbFileItem__init_3 4
+! jcall AbFileItem__uget_byteArray 1
+! jcall AbFileItem__uget_commonStrings 1
+! jcall AbFileItem__uget_fieldName 1
+! jcall AbFileItem__uget_logUtil 1
+! jcall AbFileItem__uget_name 1
+! jcall AbFileItem__uset_byteArray 2
+! jcall AbFileItem__uset_commonStrings 2
+! jcall AbFileItem__uset_fieldName 2
+! jcall AbFileItem__uset_logUtil 2
+! jcall AbFileItem__uset_name 2
+! jcall CommonStrings__s_getInstance_0 0
+! jcall Exception__new_1 1
+! jcall FileItemUtil__s_getInstance_0 0
+! jcall ForcedLogUtil__s_log_2__hSS 2
+! jcall IOException__new_1 1
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall RuntimeException__new_1 1
+! jcall StringUtil__s_getInstance_0 0
+! jcall StringValidationUtil__s_getInstance_0 0
+! jcall jgetf_EMPTY_STRING 1
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_HTTPERROR 1
+! jcall jgetf_NOT_IMPLEMENTED 1
+! jcall jm_contains_1__hU 2
+! jcall jm_getString_1__hA 2
+! jcall jm_isEmpty_1__hS 2
+! jcall jm_put_4__hSOSU 5
+! jcall jnew 2
+! jcall jr_alen 1
+! jcall jr_catch 1
+! jcall jr_lit 1
+! jcall jr_newString1 1
+! jcall jr_str 1
+! jcall jthrow 1
+

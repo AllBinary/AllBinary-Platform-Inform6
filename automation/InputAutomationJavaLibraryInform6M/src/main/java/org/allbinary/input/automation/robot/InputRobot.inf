@@ -1,0 +1,343 @@
+! jpackage org.allbinary.input.automation.robot
+! jclass InputRobot extends Object implements InputRobotInterface
+! jfield InputRobot logUtil robot
+Global InputRobot__sinit = 0;
+Global InputRobot__sv_NAME = 0;
+! jfn InputRobot__sget_NAME 0
+[ InputRobot__sget_NAME;
+    InputRobot__clinit();
+    return InputRobot__sv_NAME;
+    return 0;
+];
+! jfn InputRobot__sset_NAME 1
+[ InputRobot__sset_NAME v;
+    InputRobot__clinit();
+    InputRobot__sv_NAME = v;
+    return v;
+    return 0;
+];
+! jfn InputRobot__clinit 0
+[ InputRobot__clinit;
+    if ((InputRobot__sinit ~= 0)) {
+        return 0;
+    }
+    InputRobot__sinit = 1;
+    Object__clinit();
+    InputRobot__sv_NAME = jr_str(jr_lit(jls_769a931efa71dd0c));
+    return 0;
+    return 0;
+];
+! jfn InputRobot__initFields 1
+[ InputRobot__initFields this;
+    InputRobot__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn InputRobot__init_1 2
+[ InputRobot__init_1 this p_graphicsDevice l_graphicsDevice;
+    l_graphicsDevice = p_graphicsDevice;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InputRobot__initFields(this);
+    InputRobot__uset_robot(this, Robot__new_1(l_graphicsDevice));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn InputRobot__new_1 1
+[ InputRobot__new_1 p_graphicsDevice this;
+    InputRobot__clinit();
+    this = jnew(jcid_InputRobot, jsize_InputRobot);
+    InputRobot__init_1(this, p_graphicsDevice);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn InputRobot__m_getName_0 1
+[ InputRobot__m_getName_0 this;
+    return InputRobot__sget_NAME();
+    return 0;
+    return 0;
+];
+! jfn InputRobot__m_getHelpSet_0 1
+[ InputRobot__m_getHelpSet_0 this;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn InputRobot__m_getMousePoint_0 1
+[ InputRobot__m_getMousePoint_0 this l_point;
+    l_point = jm_getLocation_0(MouseInfo__s_getPointerInfo_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_point;
+    return 0;
+    return 0;
+];
+! jfn InputRobot__m_mouseMoveToTarget_3__pOOO 4
+[ InputRobot__m_mouseMoveToTarget_3__pOOO this p_rectangle p_x p_y l_rectangle l_x l_y l_point l_message;
+    l_rectangle = p_rectangle;
+    l_x = p_x;
+    l_y = p_y;
+    l_point = PointHelper__s_getCenterPoint_1__hO(l_rectangle);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_mouseMove_2__hUU(InputRobot__uget_robot(this), (jgetf_x(l_point) + l_x), (jgetf_y(l_point) + l_y));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_message = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_c541dc0c28290150))), jgetf_x(l_point)), jr_str(jr_lit(jls_124b91c92029e836))), jgetf_y(l_point)), jr_str(jr_lit(jls_93ba7cbdeaa9bb10))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_rectangle)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_putF_3__hSOS(InputRobot__uget_logUtil(this), l_message, this, jr_str(jr_lit(jls_50020616f62c20a9)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn InputRobot__m_mouseMove_1__pO 2
+[ InputRobot__m_mouseMove_1__pO this p_point l_point;
+    l_point = p_point;
+    jm_mouseMove_2__hII(this, jgetf_x(l_point), jgetf_y(l_point));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn InputRobot__m_mouseMove_2__pII 3
+[ InputRobot__m_mouseMove_2__pII this p_x p_y l_x l_y l_message;
+    l_x = p_x;
+    l_y = p_y;
+    jm_mouseMove_2__hII(InputRobot__uget_robot(this), l_x, l_y);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_message = jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_c541dc0c28290150))), l_x), jr_str(jr_lit(jls_124b91c92029e836))), l_y));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_putF_3__hSOS(InputRobot__uget_logUtil(this), l_message, this, jr_str(jr_lit(jls_98ca9f3370b92010)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn InputRobot__m_mouseMoveToTarget_1__pO 2
+[ InputRobot__m_mouseMoveToTarget_1__pO this p_rectangle l_rectangle;
+    l_rectangle = p_rectangle;
+    jm_mouseMoveToTarget_3__hOII(this, l_rectangle, 0, 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn InputRobot__m_createScreenCapture_1__pO 2
+[ InputRobot__m_createScreenCapture_1__pO this p_screenRect l_screenRect;
+    l_screenRect = p_screenRect;
+    return jm_createScreenCapture_1__hO(InputRobot__uget_robot(this), l_screenRect);
+    return 0;
+    return 0;
+];
+! jfn InputRobot__m_delay_1__pO 2
+[ InputRobot__m_delay_1__pO this p_ms l_ms;
+    l_ms = p_ms;
+    jm_delay_1__hO(InputRobot__uget_robot(this), l_ms);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn InputRobot__m_getAutoDelay_0 1
+[ InputRobot__m_getAutoDelay_0 this;
+    return jm_getAutoDelay_0(InputRobot__uget_robot(this));
+    return 0;
+    return 0;
+];
+! jfn InputRobot__m_getPixelColor_2__pOO 3
+[ InputRobot__m_getPixelColor_2__pOO this p_x p_y l_x l_y;
+    l_x = p_x;
+    l_y = p_y;
+    return jm_getPixelColor_2__hOO(InputRobot__uget_robot(this), l_x, l_y);
+    return 0;
+    return 0;
+];
+! jfn InputRobot__m_isAutoWaitForIdle_0 1
+[ InputRobot__m_isAutoWaitForIdle_0 this;
+    return jm_isAutoWaitForIdle_0(InputRobot__uget_robot(this));
+    return 0;
+    return 0;
+];
+! jfn InputRobot__m_keyPress_1__pO 2
+[ InputRobot__m_keyPress_1__pO this p_keycode l_keycode;
+    l_keycode = p_keycode;
+    jm_keyPress_1__hO(InputRobot__uget_robot(this), l_keycode);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn InputRobot__m_keyRelease_1__pO 2
+[ InputRobot__m_keyRelease_1__pO this p_keycode l_keycode;
+    l_keycode = p_keycode;
+    jm_keyRelease_1__hO(InputRobot__uget_robot(this), l_keycode);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn InputRobot__m_mouseMove_2__pOO 3
+[ InputRobot__m_mouseMove_2__pOO this p_x p_y l_x l_y;
+    l_x = p_x;
+    l_y = p_y;
+    jm_mouseMove_2__hOO(InputRobot__uget_robot(this), l_x, l_y);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn InputRobot__m_mousePress_1__pO 2
+[ InputRobot__m_mousePress_1__pO this p_buttons l_buttons;
+    l_buttons = p_buttons;
+    jm_mousePress_1__hO(InputRobot__uget_robot(this), l_buttons);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn InputRobot__m_mouseRelease_1__pO 2
+[ InputRobot__m_mouseRelease_1__pO this p_buttons l_buttons;
+    l_buttons = p_buttons;
+    jm_mouseRelease_1__hO(InputRobot__uget_robot(this), l_buttons);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn InputRobot__m_mouseWheel_1__pO 2
+[ InputRobot__m_mouseWheel_1__pO this p_wheelAmt l_wheelAmt;
+    l_wheelAmt = p_wheelAmt;
+    jm_mouseWheel_1__hO(InputRobot__uget_robot(this), l_wheelAmt);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn InputRobot__m_setAutoDelay_1__pO 2
+[ InputRobot__m_setAutoDelay_1__pO this p_ms l_ms;
+    l_ms = p_ms;
+    jm_setAutoDelay_1__hO(InputRobot__uget_robot(this), l_ms);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn InputRobot__m_setAutoWaitForIdle_1__pZ 2
+[ InputRobot__m_setAutoWaitForIdle_1__pZ this p_isOn l_isOn;
+    l_isOn = p_isOn;
+    jm_setAutoWaitForIdle_1__hZ(InputRobot__uget_robot(this), l_isOn);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn InputRobot__m_toString_0 1
+[ InputRobot__m_toString_0 this;
+    return jm_toString_0(InputRobot__uget_robot(this));
+    return 0;
+    return 0;
+];
+! jfn InputRobot__m_waitForIdle_0 1
+[ InputRobot__m_waitForIdle_0 this;
+    jm_waitForIdle_0(InputRobot__uget_robot(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn InputRobot__m_on_0 1
+[ InputRobot__m_on_0 this;
+    return 0;
+    return 0;
+];
+! jfn InputRobot__m_off_0 1
+[ InputRobot__m_off_0 this;
+    return 0;
+    return 0;
+];
+! jstr jls_124b91c92029e836 32 121 58 32
+! jstr jls_50020616f62c20a9 109 111 118 101 77 111 117 115 101 84 111 84 97 114 103 101 116
+! jstr jls_769a931efa71dd0c 74 97 118 97 32 82 111 98 111 116
+! jstr jls_93ba7cbdeaa9bb10 32 105 110 32 116 104 101 32 109 105 100 100 108 101 32 111 102 58 32
+! jstr jls_98ca9f3370b92010 109 111 118 101 77 111 117 115 101
+! jstr jls_c541dc0c28290150 77 111 118 101 100 32 77 111 117 115 101 32 84 111 58 32 120 58 32
+! jcall InputRobot__clinit 0
+! jcall InputRobot__initFields 1
+! jcall InputRobot__init_1 2
+! jcall InputRobot__sget_NAME 0
+! jcall InputRobot__uget_logUtil 1
+! jcall InputRobot__uget_robot 1
+! jcall InputRobot__uset_logUtil 2
+! jcall InputRobot__uset_robot 2
+! jcall LogUtil__s_getInstance_0 0
+! jcall MouseInfo__s_getPointerInfo_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall PointHelper__s_getCenterPoint_1__hO 1
+! jcall Robot__new_1 1
+! jcall StringMaker__new_0 0
+! jcall StringUtil__s_getInstance_0 0
+! jcall jgetf_x 1
+! jcall jgetf_y 1
+! jcall jm_append_1__hS 2
+! jcall jm_appendint_1__hI 2
+! jcall jm_createScreenCapture_1__hO 2
+! jcall jm_delay_1__hO 2
+! jcall jm_getAutoDelay_0 1
+! jcall jm_getLocation_0 1
+! jcall jm_getPixelColor_2__hOO 3
+! jcall jm_isAutoWaitForIdle_0 1
+! jcall jm_keyPress_1__hO 2
+! jcall jm_keyRelease_1__hO 2
+! jcall jm_mouseMoveToTarget_3__hOII 4
+! jcall jm_mouseMove_2__hII 3
+! jcall jm_mouseMove_2__hOO 3
+! jcall jm_mouseMove_2__hUU 3
+! jcall jm_mousePress_1__hO 2
+! jcall jm_mouseRelease_1__hO 2
+! jcall jm_mouseWheel_1__hO 2
+! jcall jm_putF_3__hSOS 4
+! jcall jm_setAutoDelay_1__hO 2
+! jcall jm_setAutoWaitForIdle_1__hZ 2
+! jcall jm_toString_0 1
+! jcall jm_toString_1__hO 2
+! jcall jm_waitForIdle_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

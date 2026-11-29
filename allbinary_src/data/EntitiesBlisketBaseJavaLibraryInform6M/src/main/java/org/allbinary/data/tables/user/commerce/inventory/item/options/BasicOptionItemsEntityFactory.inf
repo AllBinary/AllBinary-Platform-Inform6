@@ -1,0 +1,115 @@
+! jpackage org.allbinary.data.tables.user.commerce.inventory.item.options
+! jclass BasicOptionItemsEntityFactory extends Object
+! jfield BasicOptionItemsEntityFactory logUtil
+Global BasicOptionItemsEntityFactory__sinit = 0;
+Global BasicOptionItemsEntityFactory__sv_instance = 0;
+! jfn BasicOptionItemsEntityFactory__sget_instance 0
+[ BasicOptionItemsEntityFactory__sget_instance;
+    BasicOptionItemsEntityFactory__clinit();
+    return BasicOptionItemsEntityFactory__sv_instance;
+    return 0;
+];
+! jfn BasicOptionItemsEntityFactory__sset_instance 1
+[ BasicOptionItemsEntityFactory__sset_instance v;
+    BasicOptionItemsEntityFactory__clinit();
+    BasicOptionItemsEntityFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn BasicOptionItemsEntityFactory__clinit 0
+[ BasicOptionItemsEntityFactory__clinit;
+    if ((BasicOptionItemsEntityFactory__sinit ~= 0)) {
+        return 0;
+    }
+    BasicOptionItemsEntityFactory__sinit = 1;
+    Object__clinit();
+    BasicOptionItemsEntityFactory__sv_instance = BasicOptionItemsEntityFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn BasicOptionItemsEntityFactory__initFields 1
+[ BasicOptionItemsEntityFactory__initFields this;
+    BasicOptionItemsEntityFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BasicOptionItemsEntityFactory__s_getInstance_0 0
+[ BasicOptionItemsEntityFactory__s_getInstance_0;
+    BasicOptionItemsEntityFactory__clinit();
+    return BasicOptionItemsEntityFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn BasicOptionItemsEntityFactory__init_0 1
+[ BasicOptionItemsEntityFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicOptionItemsEntityFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn BasicOptionItemsEntityFactory__new_0 0
+[ BasicOptionItemsEntityFactory__new_0 this;
+    BasicOptionItemsEntityFactory__clinit();
+    this = jnew(jcid_BasicOptionItemsEntityFactory, jsize_BasicOptionItemsEntityFactory);
+    BasicOptionItemsEntityFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn BasicOptionItemsEntityFactory__m_getBasicOptionItemsEntityInstance_0 1
+[ BasicOptionItemsEntityFactory__m_getBasicOptionItemsEntityInstance_0 this l_e l_commonStrings;
+    while (1) {
+        return BasicOptionItemsEntity__new_0();
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        l_commonStrings = CommonStrings__s_getInstance_0();
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(BasicOptionItemsEntityFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return 0;
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall BasicOptionItemsEntityFactory__clinit 0
+! jcall BasicOptionItemsEntityFactory__initFields 1
+! jcall BasicOptionItemsEntityFactory__init_0 1
+! jcall BasicOptionItemsEntityFactory__new_0 0
+! jcall BasicOptionItemsEntityFactory__sget_instance 0
+! jcall BasicOptionItemsEntityFactory__uget_logUtil 1
+! jcall BasicOptionItemsEntityFactory__uset_logUtil 2
+! jcall BasicOptionItemsEntity__new_0 0
+! jcall CommonStrings__s_getInstance_0 0
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jgetf_ENTITYFACTORYERROR 1
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_GET_INSTANCE 1
+! jcall jm_contains_1__hU 2
+! jcall jm_put_4__hSOSU 5
+! jcall jnew 2
+! jcall jr_catch 1
+

@@ -1,0 +1,92 @@
+! jpackage org.allbinary.view
+! jclass ViewPositionBase extends GPoint
+Global ViewPositionBase__sinit = 0;
+Global ViewPositionBase__sv_NULL_VIEW_POSITION = 0;
+! jfn ViewPositionBase__sget_NULL_VIEW_POSITION 0
+[ ViewPositionBase__sget_NULL_VIEW_POSITION;
+    ViewPositionBase__clinit();
+    return ViewPositionBase__sv_NULL_VIEW_POSITION;
+    return 0;
+];
+! jfn ViewPositionBase__sset_NULL_VIEW_POSITION 1
+[ ViewPositionBase__sset_NULL_VIEW_POSITION v;
+    ViewPositionBase__clinit();
+    ViewPositionBase__sv_NULL_VIEW_POSITION = v;
+    return v;
+    return 0;
+];
+! jfn ViewPositionBase__clinit 0
+[ ViewPositionBase__clinit;
+    if ((ViewPositionBase__sinit ~= 0)) {
+        return 0;
+    }
+    ViewPositionBase__sinit = 1;
+    GPoint__clinit();
+    ViewPositionBase__sv_NULL_VIEW_POSITION = ViewPositionBase__new_3(0, 0, 0);
+    return 0;
+    return 0;
+];
+! jfn ViewPositionBase__initFields 1
+[ ViewPositionBase__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ViewPositionBase__init_3 4
+[ ViewPositionBase__init_3 this p_x p_y p_z l_x l_y l_z;
+    l_x = p_x;
+    l_y = p_y;
+    l_z = p_z;
+    GPoint__init_3(this, l_x, l_y, l_z);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ViewPositionBase__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn ViewPositionBase__new_3 3
+[ ViewPositionBase__new_3 p_x p_y p_z this;
+    ViewPositionBase__clinit();
+    this = jnew(jcid_ViewPositionBase, jsize_ViewPositionBase);
+    ViewPositionBase__init_3(this, p_x, p_y, p_z);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ViewPositionBase__m_getX2_0 1
+[ ViewPositionBase__m_getX2_0 this;
+    return jm_getX_0(this);
+    return 0;
+    return 0;
+];
+! jfn ViewPositionBase__m_getY2_0 1
+[ ViewPositionBase__m_getY2_0 this;
+    return jm_getY_0(this);
+    return 0;
+    return 0;
+];
+! jfn ViewPositionBase__m_getZ2_0 1
+[ ViewPositionBase__m_getZ2_0 this;
+    return jm_getZ_0(this);
+    return 0;
+    return 0;
+];
+! jfn ViewPositionBase__m_setAllbinaryLayer_1__pO 2
+[ ViewPositionBase__m_setAllbinaryLayer_1__pO this p_allbinaryLayer l_allbinaryLayer;
+    l_allbinaryLayer = p_allbinaryLayer;
+    return 0;
+    return 0;
+];
+! jcall GPoint__clinit 0
+! jcall GPoint__init_3 4
+! jcall ViewPositionBase__clinit 0
+! jcall ViewPositionBase__initFields 1
+! jcall ViewPositionBase__init_3 4
+! jcall ViewPositionBase__new_3 3
+! jcall jm_getX_0 1
+! jcall jm_getY_0 1
+! jcall jm_getZ_0 1
+! jcall jnew 2
+

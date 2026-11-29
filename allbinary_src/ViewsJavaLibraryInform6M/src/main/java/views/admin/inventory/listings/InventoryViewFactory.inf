@@ -1,0 +1,93 @@
+! jpackage views.admin.inventory.listings
+! jclass InventoryViewFactory extends Object
+Global InventoryViewFactory__sinit = 0;
+! jfn InventoryViewFactory__clinit 0
+[ InventoryViewFactory__clinit;
+    if ((InventoryViewFactory__sinit ~= 0)) {
+        return 0;
+    }
+    InventoryViewFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn InventoryViewFactory__initFields 1
+[ InventoryViewFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn InventoryViewFactory__init_0 1
+[ InventoryViewFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InventoryViewFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn InventoryViewFactory__new_0 0
+[ InventoryViewFactory__new_0 this;
+    InventoryViewFactory__clinit();
+    this = jnew(jcid_InventoryViewFactory, jsize_InventoryViewFactory);
+    InventoryViewFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn InventoryViewFactory__s_getInstance_1__pO 1
+[ InventoryViewFactory__s_getInstance_1__pO p_searchRequest l_searchRequest l_logUtil l_e l_commonStrings;
+    InventoryViewFactory__clinit();
+    l_searchRequest = p_searchRequest;
+    l_logUtil = LogUtil__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    while (1) {
+        return InventorySearch__new_1(l_searchRequest);
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            l_commonStrings = CommonStrings__s_getInstance_0();
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+            jm_put_4__hSSSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_str(jr_lit(jls_a01b22f76218525d)), jr_str(jr_lit(jls_eb2c403df42e66e4)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return 0;
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_a01b22f76218525d 73 110 118 101 110 116 111 114 121 86 105 101 119 70 97 99 116 111 114 121
+! jstr jls_eb2c403df42e66e4 103 101 116 73 110 115 116 97 110 99 101 40 83 101 97 114 99 104 82 101 113 117 101 115 116 41
+! jcall CommonStrings__s_getInstance_0 0
+! jcall InventorySearch__new_1 1
+! jcall InventoryViewFactory__clinit 0
+! jcall InventoryViewFactory__initFields 1
+! jcall InventoryViewFactory__init_0 1
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_TAGHELPERFACTORYERROR 1
+! jcall jm_contains_1__hU 2
+! jcall jm_put_4__hSSSU 5
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_lit 1
+! jcall jr_str 1
+

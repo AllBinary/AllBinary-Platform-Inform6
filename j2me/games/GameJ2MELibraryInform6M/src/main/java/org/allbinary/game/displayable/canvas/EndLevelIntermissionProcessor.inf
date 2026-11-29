@@ -1,0 +1,61 @@
+! jpackage org.allbinary.game.displayable.canvas
+! jclass EndLevelIntermissionProcessor extends Processor
+! jfield EndLevelIntermissionProcessor gameCanvas
+Global EndLevelIntermissionProcessor__sinit = 0;
+! jfn EndLevelIntermissionProcessor__clinit 0
+[ EndLevelIntermissionProcessor__clinit;
+    if ((EndLevelIntermissionProcessor__sinit ~= 0)) {
+        return 0;
+    }
+    EndLevelIntermissionProcessor__sinit = 1;
+    Processor__clinit();
+    return 0;
+    return 0;
+];
+! jfn EndLevelIntermissionProcessor__initFields 1
+[ EndLevelIntermissionProcessor__initFields this;
+    return 0;
+    return 0;
+];
+! jfn EndLevelIntermissionProcessor__init_1 2
+[ EndLevelIntermissionProcessor__init_1 this p_gameCanvas l_gameCanvas;
+    l_gameCanvas = p_gameCanvas;
+    Processor__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    EndLevelIntermissionProcessor__initFields(this);
+    EndLevelIntermissionProcessor__uset_gameCanvas(this, l_gameCanvas);
+    return 0;
+    return 0;
+];
+! jfn EndLevelIntermissionProcessor__new_1 1
+[ EndLevelIntermissionProcessor__new_1 p_gameCanvas this;
+    EndLevelIntermissionProcessor__clinit();
+    this = jnew(jcid_EndLevelIntermissionProcessor, jsize_EndLevelIntermissionProcessor);
+    EndLevelIntermissionProcessor__init_1(this, p_gameCanvas);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn EndLevelIntermissionProcessor__m_process_0 1
+[ EndLevelIntermissionProcessor__m_process_0 this;
+    jm_processEndLevelIntermissionGameState_0(EndLevelIntermissionProcessor__uget_gameCanvas(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall EndLevelIntermissionProcessor__clinit 0
+! jcall EndLevelIntermissionProcessor__initFields 1
+! jcall EndLevelIntermissionProcessor__init_1 2
+! jcall EndLevelIntermissionProcessor__uget_gameCanvas 1
+! jcall EndLevelIntermissionProcessor__uset_gameCanvas 2
+! jcall Processor__clinit 0
+! jcall Processor__init_0 1
+! jcall jm_processEndLevelIntermissionGameState_0 1
+! jcall jnew 2
+

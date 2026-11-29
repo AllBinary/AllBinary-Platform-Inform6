@@ -1,0 +1,178 @@
+! jpackage org.allbinary.animation.image.sprite
+! jclass ImageCaptionIndexedAnimationFactory extends Object implements AnimationInterfaceFactoryInterface
+! jfield ImageCaptionIndexedAnimationFactory animationFactoryImageScaleUtil animationFactorySpriteScaleUtil captionImage spriteMovieImage frameWidth frameHeight captionDx captionDy dx dy time soundInterface scaleProperties animationBehaviorFactory
+Global ImageCaptionIndexedAnimationFactory__sinit = 0;
+! jfn ImageCaptionIndexedAnimationFactory__clinit 0
+[ ImageCaptionIndexedAnimationFactory__clinit;
+    if ((ImageCaptionIndexedAnimationFactory__sinit ~= 0)) {
+        return 0;
+    }
+    ImageCaptionIndexedAnimationFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn ImageCaptionIndexedAnimationFactory__initFields 1
+[ ImageCaptionIndexedAnimationFactory__initFields this;
+    ImageCaptionIndexedAnimationFactory__uset_animationFactoryImageScaleUtil(this, AnimationFactoryImageScaleUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ImageCaptionIndexedAnimationFactory__uset_animationFactorySpriteScaleUtil(this, AnimationFactorySpriteScaleUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ImageCaptionIndexedAnimationFactory__uset_scaleProperties(this, ScaleProperties__sget_instance());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ImageCaptionIndexedAnimationFactory__init_11 12
+[ ImageCaptionIndexedAnimationFactory__init_11 this p_captionImage p_spriteMovieImage p_soundInterface p_frameWidth p_frameHeight p_captionDx p_captionDy p_dx p_dy p_time p_animationBehaviorFactory l_captionImage l_spriteMovieImage l_soundInterface l_frameWidth l_frameHeight l_captionDx l_captionDy l_dx l_dy l_time l_animationBehaviorFactory;
+    l_captionImage = p_captionImage;
+    l_spriteMovieImage = p_spriteMovieImage;
+    l_soundInterface = p_soundInterface;
+    l_frameWidth = p_frameWidth;
+    l_frameHeight = p_frameHeight;
+    l_captionDx = p_captionDx;
+    l_captionDy = p_captionDy;
+    l_dx = p_dx;
+    l_dy = p_dy;
+    l_time = p_time;
+    l_animationBehaviorFactory = p_animationBehaviorFactory;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ImageCaptionIndexedAnimationFactory__initFields(this);
+    if ((l_animationBehaviorFactory == AnimationBehaviorFactory__s_getInstance_0())) {
+        ForcedLogUtil__s_log_2__hSO(jr_str(jr_lit(jls_2ee170a416f13c69)), this);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    ImageCaptionIndexedAnimationFactory__uset_captionImage(this, l_captionImage);
+    ImageCaptionIndexedAnimationFactory__uset_spriteMovieImage(this, l_spriteMovieImage);
+    ImageCaptionIndexedAnimationFactory__uset_frameWidth(this, l_frameWidth);
+    ImageCaptionIndexedAnimationFactory__uset_frameHeight(this, l_frameHeight);
+    ImageCaptionIndexedAnimationFactory__uset_captionDx(this, l_captionDx);
+    ImageCaptionIndexedAnimationFactory__uset_captionDy(this, l_captionDy);
+    ImageCaptionIndexedAnimationFactory__uset_dx(this, l_dx);
+    ImageCaptionIndexedAnimationFactory__uset_dy(this, l_dy);
+    ImageCaptionIndexedAnimationFactory__uset_time(this, l_time);
+    ImageCaptionIndexedAnimationFactory__uset_soundInterface(this, l_soundInterface);
+    ImageCaptionIndexedAnimationFactory__uset_animationBehaviorFactory(this, l_animationBehaviorFactory);
+    return 0;
+    return 0;
+];
+! jfn ImageCaptionIndexedAnimationFactory__new_11 11
+[ ImageCaptionIndexedAnimationFactory__new_11 p_captionImage p_spriteMovieImage p_soundInterface p_frameWidth p_frameHeight p_captionDx p_captionDy p_dx p_dy p_time p_animationBehaviorFactory this;
+    ImageCaptionIndexedAnimationFactory__clinit();
+    this = jnew(jcid_ImageCaptionIndexedAnimationFactory, jsize_ImageCaptionIndexedAnimationFactory);
+    ImageCaptionIndexedAnimationFactory__init_11(this, p_captionImage, p_spriteMovieImage, p_soundInterface, p_frameWidth, p_frameHeight, p_captionDx, p_captionDy, p_dx, p_dy, p_time, p_animationBehaviorFactory);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ImageCaptionIndexedAnimationFactory__m_getInstance_1__pI 2
+[ ImageCaptionIndexedAnimationFactory__m_getInstance_1__pI this p_instanceId l_instanceId l_scaledImage l_animationInterface l_sprite l_movieIndexedAnimationInterface l_player;
+    l_instanceId = p_instanceId;
+    l_scaledImage = jm_createImage_5__hOIIII(ImageCaptionIndexedAnimationFactory__uget_animationFactoryImageScaleUtil(this), ImageCaptionIndexedAnimationFactory__uget_captionImage(this), jm_getWidth_0(ImageCaptionIndexedAnimationFactory__uget_captionImage(this)), jm_getHeight_0(ImageCaptionIndexedAnimationFactory__uget_captionImage(this)), jgetf_scaleWidth(ImageCaptionIndexedAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(ImageCaptionIndexedAnimationFactory__uget_scaleProperties(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_animationInterface = ImageAnimation__new_2(l_scaledImage, jm_getOrCreateInstance_0(ImageCaptionIndexedAnimationFactory__uget_animationBehaviorFactory(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_sprite = jm_createImage_5__hOIIII(ImageCaptionIndexedAnimationFactory__uget_animationFactorySpriteScaleUtil(this), ImageCaptionIndexedAnimationFactory__uget_spriteMovieImage(this), ImageCaptionIndexedAnimationFactory__uget_frameWidth(this), ImageCaptionIndexedAnimationFactory__uget_frameHeight(this), jgetf_scaleWidth(ImageCaptionIndexedAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(ImageCaptionIndexedAnimationFactory__uget_scaleProperties(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_movieIndexedAnimationInterface = SpriteIndexedAnimation__new_4(l_sprite, ImageCaptionIndexedAnimationFactory__uget_spriteMovieImage(this), jgetf_ZERO_ARRAY(BasicColorUtil__s_getInstance_0()), jm_getOrCreateInstance_0(ImageCaptionIndexedAnimationFactory__uget_animationBehaviorFactory(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_player = jm_getPlayerP_0(ImageCaptionIndexedAnimationFactory__uget_soundInterface(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((l_player == 0)) {
+        jthrow(Exception__new_1(jr_str(jr_lit(jls_6533e7c9a91f6daf))));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return CaptionIndexedAnimation__new_9(l_animationInterface, l_movieIndexedAnimationInterface, l_player, ImageCaptionIndexedAnimationFactory__uget_captionDx(this), ImageCaptionIndexedAnimationFactory__uget_captionDy(this), ImageCaptionIndexedAnimationFactory__uget_dx(this), ImageCaptionIndexedAnimationFactory__uget_dy(this), ImageCaptionIndexedAnimationFactory__uget_time(this), jm_getOrCreateInstance_0(ImageCaptionIndexedAnimationFactory__uget_animationBehaviorFactory(this)));
+    return 0;
+    return 0;
+];
+! jfn ImageCaptionIndexedAnimationFactory__m_setInitialScale_1__pO 2
+[ ImageCaptionIndexedAnimationFactory__m_setInitialScale_1__pO this p_scaleProperties l_scaleProperties;
+    l_scaleProperties = p_scaleProperties;
+    ImageCaptionIndexedAnimationFactory__uset_scaleProperties(this, l_scaleProperties);
+    return 0;
+    return 0;
+];
+! jstr jls_2ee170a416f13c69 85 115 105 110 103 32 100 101 102 97 117 108 116 32 65 110 105 109 97 116 105 111 110 66 101 104 97 118 105 111 114 70 97 99 116 111 114 121 32 119 105 116 104 32 73 110 100 101 120 101 100 65 110 105 109 97 116 105 111 110 70 97 99 116 111 114 121
+! jstr jls_6533e7c9a91f6daf 83 111 117 110 100 32 87 97 115 32 110 111 116 32 73 110 105 116 105 97 108 105 122 101 100
+! jcall AnimationBehaviorFactory__s_getInstance_0 0
+! jcall AnimationFactoryImageScaleUtil__s_getInstance_0 0
+! jcall AnimationFactorySpriteScaleUtil__s_getInstance_0 0
+! jcall BasicColorUtil__s_getInstance_0 0
+! jcall CaptionIndexedAnimation__new_9 9
+! jcall Exception__new_1 1
+! jcall ForcedLogUtil__s_log_2__hSO 2
+! jcall ImageAnimation__new_2 2
+! jcall ImageCaptionIndexedAnimationFactory__clinit 0
+! jcall ImageCaptionIndexedAnimationFactory__initFields 1
+! jcall ImageCaptionIndexedAnimationFactory__init_11 12
+! jcall ImageCaptionIndexedAnimationFactory__uget_animationBehaviorFactory 1
+! jcall ImageCaptionIndexedAnimationFactory__uget_animationFactoryImageScaleUtil 1
+! jcall ImageCaptionIndexedAnimationFactory__uget_animationFactorySpriteScaleUtil 1
+! jcall ImageCaptionIndexedAnimationFactory__uget_captionDx 1
+! jcall ImageCaptionIndexedAnimationFactory__uget_captionDy 1
+! jcall ImageCaptionIndexedAnimationFactory__uget_captionImage 1
+! jcall ImageCaptionIndexedAnimationFactory__uget_dx 1
+! jcall ImageCaptionIndexedAnimationFactory__uget_dy 1
+! jcall ImageCaptionIndexedAnimationFactory__uget_frameHeight 1
+! jcall ImageCaptionIndexedAnimationFactory__uget_frameWidth 1
+! jcall ImageCaptionIndexedAnimationFactory__uget_scaleProperties 1
+! jcall ImageCaptionIndexedAnimationFactory__uget_soundInterface 1
+! jcall ImageCaptionIndexedAnimationFactory__uget_spriteMovieImage 1
+! jcall ImageCaptionIndexedAnimationFactory__uget_time 1
+! jcall ImageCaptionIndexedAnimationFactory__uset_animationBehaviorFactory 2
+! jcall ImageCaptionIndexedAnimationFactory__uset_animationFactoryImageScaleUtil 2
+! jcall ImageCaptionIndexedAnimationFactory__uset_animationFactorySpriteScaleUtil 2
+! jcall ImageCaptionIndexedAnimationFactory__uset_captionDx 2
+! jcall ImageCaptionIndexedAnimationFactory__uset_captionDy 2
+! jcall ImageCaptionIndexedAnimationFactory__uset_captionImage 2
+! jcall ImageCaptionIndexedAnimationFactory__uset_dx 2
+! jcall ImageCaptionIndexedAnimationFactory__uset_dy 2
+! jcall ImageCaptionIndexedAnimationFactory__uset_frameHeight 2
+! jcall ImageCaptionIndexedAnimationFactory__uset_frameWidth 2
+! jcall ImageCaptionIndexedAnimationFactory__uset_scaleProperties 2
+! jcall ImageCaptionIndexedAnimationFactory__uset_soundInterface 2
+! jcall ImageCaptionIndexedAnimationFactory__uset_spriteMovieImage 2
+! jcall ImageCaptionIndexedAnimationFactory__uset_time 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall ScaleProperties__sget_instance 0
+! jcall SpriteIndexedAnimation__new_4 4
+! jcall jgetf_ZERO_ARRAY 1
+! jcall jgetf_scaleHeight 1
+! jcall jgetf_scaleWidth 1
+! jcall jm_createImage_5__hOIIII 6
+! jcall jm_getHeight_0 1
+! jcall jm_getOrCreateInstance_0 1
+! jcall jm_getPlayerP_0 1
+! jcall jm_getWidth_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jthrow 1
+

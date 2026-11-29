@@ -1,0 +1,55 @@
+! jpackage org.allbinary.input.motion.button
+! jclass TouchButtonsPaintableCompositeFactory extends Object
+Global TouchButtonsPaintableCompositeFactory__sinit = 0;
+! jfn TouchButtonsPaintableCompositeFactory__clinit 0
+[ TouchButtonsPaintableCompositeFactory__clinit;
+    if ((TouchButtonsPaintableCompositeFactory__sinit ~= 0)) {
+        return 0;
+    }
+    TouchButtonsPaintableCompositeFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn TouchButtonsPaintableCompositeFactory__initFields 1
+[ TouchButtonsPaintableCompositeFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn TouchButtonsPaintableCompositeFactory__init_0 1
+[ TouchButtonsPaintableCompositeFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return TouchButtonsPaintableCompositeFactory__initFields(this);
+    return 0;
+];
+! jfn TouchButtonsPaintableCompositeFactory__new_0 0
+[ TouchButtonsPaintableCompositeFactory__new_0 this;
+    TouchButtonsPaintableCompositeFactory__clinit();
+    this = jnew(jcid_TouchButtonsPaintableCompositeFactory, jsize_TouchButtonsPaintableCompositeFactory);
+    TouchButtonsPaintableCompositeFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn TouchButtonsPaintableCompositeFactory__s_getInstance_2__pOO 2
+[ TouchButtonsPaintableCompositeFactory__s_getInstance_2__pOO p_inputMappingInterface p_basicColor l_inputMappingInterface l_basicColor;
+    TouchButtonsPaintableCompositeFactory__clinit();
+    l_inputMappingInterface = p_inputMappingInterface;
+    l_basicColor = p_basicColor;
+    return TouchButtonsPaintableComposite__new_2(l_inputMappingInterface, l_basicColor);
+    return 0;
+    return 0;
+];
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall TouchButtonsPaintableCompositeFactory__clinit 0
+! jcall TouchButtonsPaintableCompositeFactory__initFields 1
+! jcall TouchButtonsPaintableCompositeFactory__init_0 1
+! jcall TouchButtonsPaintableComposite__new_2 2
+! jcall jnew 2
+

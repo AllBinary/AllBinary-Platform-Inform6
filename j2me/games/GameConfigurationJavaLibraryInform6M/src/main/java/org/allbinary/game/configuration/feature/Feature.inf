@@ -1,0 +1,115 @@
+! jpackage org.allbinary.game.configuration.feature
+! jclass Feature extends Object
+! jfield Feature name
+Global Feature__sinit = 0;
+Global Feature__sv_hashtable = 0;
+! jfn Feature__sget_hashtable 0
+[ Feature__sget_hashtable;
+    Feature__clinit();
+    return Feature__sv_hashtable;
+    return 0;
+];
+! jfn Feature__sset_hashtable 1
+[ Feature__sset_hashtable v;
+    Feature__clinit();
+    Feature__sv_hashtable = v;
+    return v;
+    return 0;
+];
+! jfn Feature__clinit 0
+[ Feature__clinit;
+    if ((Feature__sinit ~= 0)) {
+        return 0;
+    }
+    Feature__sinit = 1;
+    Object__clinit();
+    Feature__sv_hashtable = jm_createHashtable_0(StdUtil__s_getInstance_0());
+    return 0;
+    return 0;
+];
+! jfn Feature__initFields 1
+[ Feature__initFields this;
+    return 0;
+    return 0;
+];
+! jfn Feature__init_1 2
+[ Feature__init_1 this p_name l_name;
+    l_name = p_name;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    Feature__initFields(this);
+    Feature__uset_name(this, l_name);
+    Feature__s_add_2__hSO(l_name, this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_1__hO(ChangedGameFeatureListener__s_getInstance_0(), this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn Feature__new_1 1
+[ Feature__new_1 p_name this;
+    Feature__clinit();
+    this = jnew(jcid_Feature, jsize_Feature);
+    Feature__init_1(this, p_name);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn Feature__s_getInstance_1__pS 1
+[ Feature__s_getInstance_1__pS p_name l_name;
+    Feature__clinit();
+    l_name = p_name;
+    return jm_get_1__hS(Feature__sget_hashtable(), l_name);
+    return 0;
+    return 0;
+];
+! jfn Feature__s_add_2__pSO 2
+[ Feature__s_add_2__pSO p_name p_gameFeature l_name l_gameFeature;
+    Feature__clinit();
+    l_name = p_name;
+    l_gameFeature = p_gameFeature;
+    jm_put_2__hSO(Feature__sget_hashtable(), l_name, l_gameFeature);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn Feature__m_toString_0 1
+[ Feature__m_toString_0 this;
+    return jm_getName_0(this);
+    return 0;
+    return 0;
+];
+! jfn Feature__m_getName_0 1
+[ Feature__m_getName_0 this;
+    return Feature__uget_name(this);
+    return 0;
+    return 0;
+];
+! jcall ChangedGameFeatureListener__s_getInstance_0 0
+! jcall Feature__clinit 0
+! jcall Feature__initFields 1
+! jcall Feature__init_1 2
+! jcall Feature__s_add_2__hSO 2
+! jcall Feature__sget_hashtable 0
+! jcall Feature__uget_name 1
+! jcall Feature__uset_name 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StdUtil__s_getInstance_0 0
+! jcall jm_add_1__hO 2
+! jcall jm_createHashtable_0 1
+! jcall jm_getName_0 1
+! jcall jm_get_1__hS 2
+! jcall jm_put_2__hSO 3
+! jcall jnew 2
+

@@ -1,0 +1,69 @@
+! jpackage org.allbinary.graphics.opengles
+! jclass OpenGLVUtil extends OpenGLVUtilBase
+Global OpenGLVUtil__sinit = 0;
+Global OpenGLVUtil__sv_instance = 0;
+! jfn OpenGLVUtil__sget_instance 0
+[ OpenGLVUtil__sget_instance;
+    OpenGLVUtil__clinit();
+    return OpenGLVUtil__sv_instance;
+    return 0;
+];
+! jfn OpenGLVUtil__sset_instance 1
+[ OpenGLVUtil__sset_instance v;
+    OpenGLVUtil__clinit();
+    OpenGLVUtil__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn OpenGLVUtil__clinit 0
+[ OpenGLVUtil__clinit;
+    if ((OpenGLVUtil__sinit ~= 0)) {
+        return 0;
+    }
+    OpenGLVUtil__sinit = 1;
+    OpenGLVUtilBase__clinit();
+    OpenGLVUtil__sv_instance = OpenGLVUtil__new_0();
+    return 0;
+    return 0;
+];
+! jfn OpenGLVUtil__initFields 1
+[ OpenGLVUtil__initFields this;
+    return 0;
+    return 0;
+];
+! jfn OpenGLVUtil__init_0 1
+[ OpenGLVUtil__init_0 this;
+    OpenGLVUtilBase__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return OpenGLVUtil__initFields(this);
+    return 0;
+];
+! jfn OpenGLVUtil__new_0 0
+[ OpenGLVUtil__new_0 this;
+    OpenGLVUtil__clinit();
+    this = jnew(jcid_OpenGLVUtil, jsize_OpenGLVUtil);
+    OpenGLVUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn OpenGLVUtil__s_getInstance_0 0
+[ OpenGLVUtil__s_getInstance_0;
+    OpenGLVUtil__clinit();
+    return OpenGLVUtil__sget_instance();
+    return 0;
+    return 0;
+];
+! jcall OpenGLVUtilBase__clinit 0
+! jcall OpenGLVUtilBase__init_0 1
+! jcall OpenGLVUtil__clinit 0
+! jcall OpenGLVUtil__initFields 1
+! jcall OpenGLVUtil__init_0 1
+! jcall OpenGLVUtil__new_0 0
+! jcall OpenGLVUtil__sget_instance 0
+! jcall jnew 2
+

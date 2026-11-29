@@ -1,0 +1,45 @@
+! jpackage org.allbinary.game.resource
+! jclass ResourceInitialization extends Init
+Global ResourceInitialization__sinit = 0;
+! jfn ResourceInitialization__clinit 0
+[ ResourceInitialization__clinit;
+    if ((ResourceInitialization__sinit ~= 0)) {
+        return 0;
+    }
+    ResourceInitialization__sinit = 1;
+    Init__clinit();
+    return 0;
+    return 0;
+];
+! jfn ResourceInitialization__initFields 1
+[ ResourceInitialization__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ResourceInitialization__init_0 1
+[ ResourceInitialization__init_0 this;
+    Init__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return ResourceInitialization__initFields(this);
+    return 0;
+];
+! jfn ResourceInitialization__new_0 0
+[ ResourceInitialization__new_0 this;
+    ResourceInitialization__clinit();
+    this = jnew(jcid_ResourceInitialization, jsize_ResourceInitialization);
+    ResourceInitialization__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall Init__clinit 0
+! jcall Init__init_0 1
+! jcall ResourceInitialization__clinit 0
+! jcall ResourceInitialization__initFields 1
+! jcall ResourceInitialization__init_0 1
+! jcall jnew 2
+

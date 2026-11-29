@@ -1,0 +1,60 @@
+! jpackage org.allbinary.animation
+! jclass IndexedAnimationBehavior extends AnimationBehavior
+! jfield IndexedAnimationBehavior frameDelayTime loopTotal elapsedTime loopIndex
+Global IndexedAnimationBehavior__sinit = 0;
+! jfn IndexedAnimationBehavior__clinit 0
+[ IndexedAnimationBehavior__clinit;
+    if ((IndexedAnimationBehavior__sinit ~= 0)) {
+        return 0;
+    }
+    IndexedAnimationBehavior__sinit = 1;
+    AnimationBehavior__clinit();
+    return 0;
+    return 0;
+];
+! jfn IndexedAnimationBehavior__initFields 1
+[ IndexedAnimationBehavior__initFields this;
+    return 0;
+    return 0;
+];
+! jfn IndexedAnimationBehavior__init_2 3
+[ IndexedAnimationBehavior__init_2 this p_loopTotal p_frameDelayTime l_loopTotal l_frameDelayTime;
+    l_loopTotal = p_loopTotal;
+    l_frameDelayTime = p_frameDelayTime;
+    AnimationBehavior__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    IndexedAnimationBehavior__initFields(this);
+    IndexedAnimationBehavior__uset_loopTotal(this, l_loopTotal);
+    IndexedAnimationBehavior__uset_frameDelayTime(this, l_frameDelayTime);
+    return 0;
+    return 0;
+];
+! jfn IndexedAnimationBehavior__new_2 2
+[ IndexedAnimationBehavior__new_2 p_loopTotal p_frameDelayTime this;
+    IndexedAnimationBehavior__clinit();
+    this = jnew(jcid_IndexedAnimationBehavior, jsize_IndexedAnimationBehavior);
+    IndexedAnimationBehavior__init_2(this, p_loopTotal, p_frameDelayTime);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn IndexedAnimationBehavior__m_reset_0 1
+[ IndexedAnimationBehavior__m_reset_0 this;
+    IndexedAnimationBehavior__uset_loopIndex(this, 0);
+    return 0;
+    return 0;
+];
+! jcall AnimationBehavior__clinit 0
+! jcall AnimationBehavior__init_0 1
+! jcall IndexedAnimationBehavior__clinit 0
+! jcall IndexedAnimationBehavior__initFields 1
+! jcall IndexedAnimationBehavior__init_2 3
+! jcall IndexedAnimationBehavior__uset_frameDelayTime 2
+! jcall IndexedAnimationBehavior__uset_loopIndex 2
+! jcall IndexedAnimationBehavior__uset_loopTotal 2
+! jcall jnew 2
+

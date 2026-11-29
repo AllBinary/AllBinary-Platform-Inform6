@@ -1,0 +1,211 @@
+! jpackage org.allbinary.game.ag.layer.hud.basic.level
+! jclass LevelHudWidget extends BasicHud implements PaintableInterface
+! jfield LevelHudWidget level maxlevel levelString levelNumberCharArray levelNumberTotalDigits offset primitiveLongUtil
+Global LevelHudWidget__sinit = 0;
+! jfn LevelHudWidget__clinit 0
+[ LevelHudWidget__clinit;
+    if ((LevelHudWidget__sinit ~= 0)) {
+        return 0;
+    }
+    LevelHudWidget__sinit = 1;
+    BasicHud__clinit();
+    return 0;
+    return 0;
+];
+! jfn LevelHudWidget__initFields 1
+[ LevelHudWidget__initFields this;
+    LevelHudWidget__uset_levelNumberCharArray(this, jgetf_NULL_CHAR_ARRAY(NullUtil__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn LevelHudWidget__s_createHud_3__pIII 3
+[ LevelHudWidget__s_createHud_3__pIII p_maxlevel p_location p_direction l_maxlevel l_location l_direction;
+    LevelHudWidget__clinit();
+    l_maxlevel = p_maxlevel;
+    l_location = p_location;
+    l_direction = p_direction;
+    return LevelHudWidget__new_3(l_maxlevel, l_location, l_direction);
+    return 0;
+    return 0;
+];
+! jfn LevelHudWidget__init_3 4
+[ LevelHudWidget__init_3 this p_maxlevel p_location p_direction l_maxlevel l_location l_direction l_LEVEL;
+    l_maxlevel = p_maxlevel;
+    l_location = p_location;
+    l_direction = p_direction;
+    BasicHud__init_4(this, l_location, l_direction, 2, jgetf_GREY(BasicColorFactory__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    LevelHudWidget__initFields(this);
+    LevelHudWidget__uset_primitiveLongUtil(this, PrimitiveLongUtil__s_createPowerOfTen_1__hI(1000));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_LEVEL = jr_str(jr_lit(jls_b5481d1e8878b15c));
+    LevelHudWidget__uset_levelString(this, jm_toCharArray_0(l_LEVEL));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    LevelHudWidget__uset_maxlevel(this, l_maxlevel);
+    LevelHudWidget__uset_level(this, l_maxlevel);
+    jm_update_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    LevelHudWidget__uset_updateMaxHeight(this, 14);
+    return 0;
+    return 0;
+];
+! jfn LevelHudWidget__new_3 3
+[ LevelHudWidget__new_3 p_maxlevel p_location p_direction this;
+    LevelHudWidget__clinit();
+    this = jnew(jcid_LevelHudWidget, jsize_LevelHudWidget);
+    LevelHudWidget__init_3(this, p_maxlevel, p_location, p_direction);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn LevelHudWidget__m_updateMeasurement_1__pO 2
+[ LevelHudWidget__m_updateMeasurement_1__pO this p_graphics l_graphics l_font;
+    l_graphics = p_graphics;
+    l_font = jm_getFont_0(l_graphics);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    LevelHudWidget__uset_updateMaxWidth(this, (jm_getSize_0(l_font) * 4));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    LevelHudWidget__uset_offset(this, (jm_charsWidth_3__hAII(l_font, LevelHudWidget__uget_levelString(this), 0, jr_alen(LevelHudWidget__uget_levelString(this))) + jm_getSize_0(l_font)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicHud__m_updateMeasurement_1__hO(this, l_graphics);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn LevelHudWidget__m_update_0 1
+[ LevelHudWidget__m_update_0 this;
+    LevelHudWidget__uset_levelNumberCharArray(this, jm_getCharArray_1__hI(LevelHudWidget__uget_primitiveLongUtil(this), LevelHudWidget__uget_level(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    LevelHudWidget__uset_levelNumberTotalDigits(this, jm_getCurrentTotalDigits_0(LevelHudWidget__uget_primitiveLongUtil(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn LevelHudWidget__m_setLevel_1__pI 2
+[ LevelHudWidget__m_setLevel_1__pI this p_level l_level;
+    l_level = p_level;
+    LevelHudWidget__uset_level(this, l_level);
+    jm_update_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn LevelHudWidget__m_nextLevel_0 1
+[ LevelHudWidget__m_nextLevel_0 this;
+    LevelHudWidget__uset_level(this, (LevelHudWidget__uget_level(this) + 1));
+    jm_update_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn LevelHudWidget__m_previousLevel_0 1
+[ LevelHudWidget__m_previousLevel_0 this;
+    LevelHudWidget__uset_level(this, (LevelHudWidget__uget_level(this) - 1));
+    if ((LevelHudWidget__uget_level(this) < 0)) {
+        LevelHudWidget__uset_level(this, 0);
+    }
+    jm_update_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn LevelHudWidget__m_isComplete_0 1
+[ LevelHudWidget__m_isComplete_0 this;
+    if ((LevelHudWidget__uget_level(this) <= LevelHudWidget__uget_maxlevel(this))) {
+        return 0;
+    }
+    else {
+        return 1;
+    }
+    return 0;
+    return 0;
+];
+! jfn LevelHudWidget__m_paint_1__pO 2
+[ LevelHudWidget__m_paint_1__pO this p_graphics l_graphics;
+    l_graphics = p_graphics;
+    BasicHud__m_paintDX_8__hOAIIAIII(this, l_graphics, LevelHudWidget__uget_levelString(this), 0, jr_alen(LevelHudWidget__uget_levelString(this)), LevelHudWidget__uget_levelNumberCharArray(this), 0, LevelHudWidget__uget_levelNumberTotalDigits(this), LevelHudWidget__uget_offset(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn LevelHudWidget__m_paintThreed_1__pO 2
+[ LevelHudWidget__m_paintThreed_1__pO this p_graphics l_graphics;
+    l_graphics = p_graphics;
+    return 0;
+    return 0;
+];
+! jstr jls_b5481d1e8878b15c 76 118 32
+! jcall BasicColorFactory__s_getInstance_0 0
+! jcall BasicHud__clinit 0
+! jcall BasicHud__init_4 5
+! jcall BasicHud__m_paintDX_8__hOAIIAIII 9
+! jcall BasicHud__m_updateMeasurement_1__hO 2
+! jcall LevelHudWidget__clinit 0
+! jcall LevelHudWidget__initFields 1
+! jcall LevelHudWidget__init_3 4
+! jcall LevelHudWidget__new_3 3
+! jcall LevelHudWidget__uget_level 1
+! jcall LevelHudWidget__uget_levelNumberCharArray 1
+! jcall LevelHudWidget__uget_levelNumberTotalDigits 1
+! jcall LevelHudWidget__uget_levelString 1
+! jcall LevelHudWidget__uget_maxlevel 1
+! jcall LevelHudWidget__uget_offset 1
+! jcall LevelHudWidget__uget_primitiveLongUtil 1
+! jcall LevelHudWidget__uset_level 2
+! jcall LevelHudWidget__uset_levelNumberCharArray 2
+! jcall LevelHudWidget__uset_levelNumberTotalDigits 2
+! jcall LevelHudWidget__uset_levelString 2
+! jcall LevelHudWidget__uset_maxlevel 2
+! jcall LevelHudWidget__uset_offset 2
+! jcall LevelHudWidget__uset_primitiveLongUtil 2
+! jcall LevelHudWidget__uset_updateMaxHeight 2
+! jcall LevelHudWidget__uset_updateMaxWidth 2
+! jcall NullUtil__s_getInstance_0 0
+! jcall PrimitiveLongUtil__s_createPowerOfTen_1__hI 1
+! jcall jgetf_GREY 1
+! jcall jgetf_NULL_CHAR_ARRAY 1
+! jcall jm_charsWidth_3__hAII 4
+! jcall jm_getCharArray_1__hI 2
+! jcall jm_getCurrentTotalDigits_0 1
+! jcall jm_getFont_0 1
+! jcall jm_getSize_0 1
+! jcall jm_toCharArray_0 1
+! jcall jm_update_0 1
+! jcall jnew 2
+! jcall jr_alen 1
+! jcall jr_lit 1
+! jcall jr_str 1
+

@@ -1,0 +1,61 @@
+! jpackage org.allbinary.graphics.displayable.screen
+! jclass ScreenRepaintProcessor extends Processor
+! jfield ScreenRepaintProcessor displayable
+Global ScreenRepaintProcessor__sinit = 0;
+! jfn ScreenRepaintProcessor__clinit 0
+[ ScreenRepaintProcessor__clinit;
+    if ((ScreenRepaintProcessor__sinit ~= 0)) {
+        return 0;
+    }
+    ScreenRepaintProcessor__sinit = 1;
+    Processor__clinit();
+    return 0;
+    return 0;
+];
+! jfn ScreenRepaintProcessor__initFields 1
+[ ScreenRepaintProcessor__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ScreenRepaintProcessor__init_1 2
+[ ScreenRepaintProcessor__init_1 this p_displayable l_displayable;
+    l_displayable = p_displayable;
+    Processor__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ScreenRepaintProcessor__initFields(this);
+    ScreenRepaintProcessor__uset_displayable(this, l_displayable);
+    return 0;
+    return 0;
+];
+! jfn ScreenRepaintProcessor__new_1 1
+[ ScreenRepaintProcessor__new_1 p_displayable this;
+    ScreenRepaintProcessor__clinit();
+    this = jnew(jcid_ScreenRepaintProcessor, jsize_ScreenRepaintProcessor);
+    ScreenRepaintProcessor__init_1(this, p_displayable);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ScreenRepaintProcessor__m_process_0 1
+[ ScreenRepaintProcessor__m_process_0 this;
+    ScreenRepaintUtil__s_repaint_1__hO(ScreenRepaintProcessor__uget_displayable(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall Processor__clinit 0
+! jcall Processor__init_0 1
+! jcall ScreenRepaintProcessor__clinit 0
+! jcall ScreenRepaintProcessor__initFields 1
+! jcall ScreenRepaintProcessor__init_1 2
+! jcall ScreenRepaintProcessor__uget_displayable 1
+! jcall ScreenRepaintProcessor__uset_displayable 2
+! jcall ScreenRepaintUtil__s_repaint_1__hO 1
+! jcall jnew 2
+

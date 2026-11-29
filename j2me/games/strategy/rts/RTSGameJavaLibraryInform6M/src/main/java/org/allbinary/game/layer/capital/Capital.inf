@@ -1,0 +1,69 @@
+! jpackage org.allbinary.game.layer.capital
+! jclass Capital extends Object
+! jfield Capital value
+Global Capital__sinit = 0;
+! jfn Capital__clinit 0
+[ Capital__clinit;
+    if ((Capital__sinit ~= 0)) {
+        return 0;
+    }
+    Capital__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn Capital__initFields 1
+[ Capital__initFields this;
+    return 0;
+    return 0;
+];
+! jfn Capital__init_0 1
+[ Capital__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    Capital__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn Capital__new_0 0
+[ Capital__new_0 this;
+    Capital__clinit();
+    this = jnew(jcid_Capital, jsize_Capital);
+    Capital__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn Capital__m_getTotalMoney_0 1
+[ Capital__m_getTotalMoney_0 this;
+    return Capital__uget_value(this);
+    return 0;
+    return 0;
+];
+! jfn Capital__m_removeMoney_1__pI 2
+[ Capital__m_removeMoney_1__pI this p_points l_points;
+    l_points = p_points;
+    Capital__uset_value(this, (Capital__uget_value(this) - l_points));
+    return 0;
+    return 0;
+];
+! jfn Capital__m_addMoney_1__pI 2
+[ Capital__m_addMoney_1__pI this p_points l_points;
+    l_points = p_points;
+    Capital__uset_value(this, (Capital__uget_value(this) + l_points));
+    return 0;
+    return 0;
+];
+! jcall Capital__clinit 0
+! jcall Capital__initFields 1
+! jcall Capital__init_0 1
+! jcall Capital__uget_value 1
+! jcall Capital__uset_value 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

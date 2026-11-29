@@ -1,0 +1,13 @@
+! jpackage org.allbinary.logic.system.hardware.components.interfaces
+! jinterface HardDriveInterface
+Global HardDriveInterface__sinit = 0;
+! jfn HardDriveInterface__clinit 0
+[ HardDriveInterface__clinit;
+    if ((HardDriveInterface__sinit ~= 0)) {
+        return 0;
+    }
+    HardDriveInterface__sinit = 1;
+    return 0;
+    return 0;
+];
+

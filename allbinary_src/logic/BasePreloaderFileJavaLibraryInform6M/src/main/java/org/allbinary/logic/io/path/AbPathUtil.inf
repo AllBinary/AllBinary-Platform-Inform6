@@ -1,0 +1,76 @@
+! jpackage org.allbinary.logic.io.path
+! jclass AbPathUtil extends Object
+! jfield AbPathUtil NO_ABPATH
+Global AbPathUtil__sinit = 0;
+Global AbPathUtil__sv_instance = 0;
+! jfn AbPathUtil__sget_instance 0
+[ AbPathUtil__sget_instance;
+    AbPathUtil__clinit();
+    return AbPathUtil__sv_instance;
+    return 0;
+];
+! jfn AbPathUtil__sset_instance 1
+[ AbPathUtil__sset_instance v;
+    AbPathUtil__clinit();
+    AbPathUtil__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn AbPathUtil__clinit 0
+[ AbPathUtil__clinit;
+    if ((AbPathUtil__sinit ~= 0)) {
+        return 0;
+    }
+    AbPathUtil__sinit = 1;
+    Object__clinit();
+    AbPathUtil__sv_instance = AbPathUtil__new_0();
+    return 0;
+    return 0;
+];
+! jfn AbPathUtil__initFields 1
+[ AbPathUtil__initFields this;
+    AbPathUtil__uset_NO_ABPATH(this, AbPath__s_createAbPath_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AbPathUtil__init_0 1
+[ AbPathUtil__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return AbPathUtil__initFields(this);
+    return 0;
+];
+! jfn AbPathUtil__new_0 0
+[ AbPathUtil__new_0 this;
+    AbPathUtil__clinit();
+    this = jnew(jcid_AbPathUtil, jsize_AbPathUtil);
+    AbPathUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AbPathUtil__s_getInstance_0 0
+[ AbPathUtil__s_getInstance_0;
+    AbPathUtil__clinit();
+    return AbPathUtil__sget_instance();
+    return 0;
+    return 0;
+];
+! jcall AbPathUtil__clinit 0
+! jcall AbPathUtil__initFields 1
+! jcall AbPathUtil__init_0 1
+! jcall AbPathUtil__new_0 0
+! jcall AbPathUtil__sget_instance 0
+! jcall AbPathUtil__uset_NO_ABPATH 2
+! jcall AbPath__s_createAbPath_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

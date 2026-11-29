@@ -1,0 +1,91 @@
+! jpackage org.allbinary.logic.control.validate
+! jclass Validation extends Object implements ValidationInterface
+! jfield Validation commonStrings
+Global Validation__sinit = 0;
+! jfn Validation__clinit 0
+[ Validation__clinit;
+    if ((Validation__sinit ~= 0)) {
+        return 0;
+    }
+    Validation__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn Validation__initFields 1
+[ Validation__initFields this;
+    Validation__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn Validation__init_0 1
+[ Validation__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return Validation__initFields(this);
+    return 0;
+];
+! jfn Validation__new_0 0
+[ Validation__new_0 this;
+    Validation__clinit();
+    this = jnew(jcid_Validation, jsize_Validation);
+    Validation__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn Validation__m_isValid_0 1
+[ Validation__m_isValid_0 this;
+    jthrow(RuntimeException__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn Validation__m_toValidationInfoNode_1__pO 2
+[ Validation__m_toValidationInfoNode_1__pO this p_document l_document;
+    l_document = p_document;
+    jthrow(RuntimeException__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn Validation__m_toValidationInfoDoc_0 1
+[ Validation__m_toValidationInfoDoc_0 this;
+    jthrow(RuntimeException__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn Validation__m_validationInfo_0 1
+[ Validation__m_validationInfo_0 this;
+    jthrow(RuntimeException__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall CommonStrings__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall RuntimeException__new_0 0
+! jcall Validation__clinit 0
+! jcall Validation__initFields 1
+! jcall Validation__init_0 1
+! jcall Validation__uset_commonStrings 2
+! jcall jnew 2
+! jcall jthrow 1
+

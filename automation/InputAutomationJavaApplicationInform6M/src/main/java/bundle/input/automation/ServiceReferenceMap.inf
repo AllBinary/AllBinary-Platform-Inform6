@@ -1,0 +1,148 @@
+! jpackage bundle.input.automation
+! jclass ServiceReferenceMap extends Object implements Map
+! jfield ServiceReferenceMap serviceReference
+Global ServiceReferenceMap__sinit = 0;
+! jfn ServiceReferenceMap__clinit 0
+[ ServiceReferenceMap__clinit;
+    if ((ServiceReferenceMap__sinit ~= 0)) {
+        return 0;
+    }
+    ServiceReferenceMap__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn ServiceReferenceMap__initFields 1
+[ ServiceReferenceMap__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ServiceReferenceMap__init_1 2
+[ ServiceReferenceMap__init_1 this p_serviceReference l_serviceReference;
+    l_serviceReference = p_serviceReference;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ServiceReferenceMap__initFields(this);
+    ServiceReferenceMap__uset_serviceReference(this, l_serviceReference);
+    return 0;
+    return 0;
+];
+! jfn ServiceReferenceMap__new_1 1
+[ ServiceReferenceMap__new_1 p_serviceReference this;
+    ServiceReferenceMap__clinit();
+    this = jnew(jcid_ServiceReferenceMap, jsize_ServiceReferenceMap);
+    ServiceReferenceMap__init_1(this, p_serviceReference);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ServiceReferenceMap__m_size_0 1
+[ ServiceReferenceMap__m_size_0 this;
+    return ($FFFFFFFF);
+    return 0;
+    return 0;
+];
+! jfn ServiceReferenceMap__m_isEmpty_0 1
+[ ServiceReferenceMap__m_isEmpty_0 this;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn ServiceReferenceMap__m_containsKey_1__pO 2
+[ ServiceReferenceMap__m_containsKey_1__pO this p_key l_key;
+    l_key = p_key;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn ServiceReferenceMap__m_containsValue_1__pO 2
+[ ServiceReferenceMap__m_containsValue_1__pO this p_value l_value;
+    l_value = p_value;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn ServiceReferenceMap__m_get_1__pO 2
+[ ServiceReferenceMap__m_get_1__pO this p_key l_key;
+    l_key = p_key;
+    return jm_getProperty_1__hO(ServiceReferenceMap__uget_serviceReference(this), l_key);
+    return 0;
+    return 0;
+];
+! jfn ServiceReferenceMap__m_put_2__pOO 3
+[ ServiceReferenceMap__m_put_2__pOO this p_key p_value l_key l_value;
+    l_key = p_key;
+    l_value = p_value;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn ServiceReferenceMap__m_remove_1__pO 2
+[ ServiceReferenceMap__m_remove_1__pO this p_key l_key;
+    l_key = p_key;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn ServiceReferenceMap__m_putAll_1__pO 2
+[ ServiceReferenceMap__m_putAll_1__pO this p_m l_m;
+    l_m = p_m;
+    return 0;
+    return 0;
+];
+! jfn ServiceReferenceMap__m_clear_0 1
+[ ServiceReferenceMap__m_clear_0 this;
+    return 0;
+    return 0;
+];
+! jfn ServiceReferenceMap__m_keySet_0 1
+[ ServiceReferenceMap__m_keySet_0 this l_keyStringArray;
+    l_keyStringArray = jm_getPropertyKeys_0(ServiceReferenceMap__uget_serviceReference(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn ServiceReferenceMap__m_values_0 1
+[ ServiceReferenceMap__m_values_0 this;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn ServiceReferenceMap__m_entrySet_0 1
+[ ServiceReferenceMap__m_entrySet_0 this;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn ServiceReferenceMap__s_toString_1__pO 1
+[ ServiceReferenceMap__s_toString_1__pO p_map l_map l_stringBuffer;
+    ServiceReferenceMap__clinit();
+    l_map = p_map;
+    l_stringBuffer = StringMaker__new_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0;
+    return 0;
+];
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall ServiceReferenceMap__clinit 0
+! jcall ServiceReferenceMap__initFields 1
+! jcall ServiceReferenceMap__init_1 2
+! jcall ServiceReferenceMap__uget_serviceReference 1
+! jcall ServiceReferenceMap__uset_serviceReference 2
+! jcall StringMaker__new_0 0
+! jcall jm_getPropertyKeys_0 1
+! jcall jm_getProperty_1__hO 2
+! jcall jm_toString_0 1
+! jcall jnew 2
+

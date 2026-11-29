@@ -1,0 +1,60 @@
+! jpackage org.allbinary.game.input
+! jclass ScrollMapLeftGameInputProcessor extends ScrollMapGameInputProcessor
+Global ScrollMapLeftGameInputProcessor__sinit = 0;
+! jfn ScrollMapLeftGameInputProcessor__clinit 0
+[ ScrollMapLeftGameInputProcessor__clinit;
+    if ((ScrollMapLeftGameInputProcessor__sinit ~= 0)) {
+        return 0;
+    }
+    ScrollMapLeftGameInputProcessor__sinit = 1;
+    ScrollMapGameInputProcessor__clinit();
+    return 0;
+    return 0;
+];
+! jfn ScrollMapLeftGameInputProcessor__initFields 1
+[ ScrollMapLeftGameInputProcessor__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ScrollMapLeftGameInputProcessor__init_1 2
+[ ScrollMapLeftGameInputProcessor__init_1 this p_scrollMapPlayerGameInput l_scrollMapPlayerGameInput;
+    l_scrollMapPlayerGameInput = p_scrollMapPlayerGameInput;
+    ScrollMapGameInputProcessor__init_1(this, l_scrollMapPlayerGameInput);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ScrollMapLeftGameInputProcessor__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn ScrollMapLeftGameInputProcessor__new_1 1
+[ ScrollMapLeftGameInputProcessor__new_1 p_scrollMapPlayerGameInput this;
+    ScrollMapLeftGameInputProcessor__clinit();
+    this = jnew(jcid_ScrollMapLeftGameInputProcessor, jsize_ScrollMapLeftGameInputProcessor);
+    ScrollMapLeftGameInputProcessor__init_1(this, p_scrollMapPlayerGameInput);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ScrollMapLeftGameInputProcessor__m_processEvent_2__pOO 3
+[ ScrollMapLeftGameInputProcessor__m_processEvent_2__pOO this p_allbinaryLayerManager p_gameKeyEvent l_allbinaryLayerManager l_gameKeyEvent;
+    l_allbinaryLayerManager = p_allbinaryLayerManager;
+    l_gameKeyEvent = p_gameKeyEvent;
+    jm_left_0(ScrollMapLeftGameInputProcessor__uget_scrollMapPlayerGameInput(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall ScrollMapGameInputProcessor__clinit 0
+! jcall ScrollMapGameInputProcessor__init_1 2
+! jcall ScrollMapLeftGameInputProcessor__clinit 0
+! jcall ScrollMapLeftGameInputProcessor__initFields 1
+! jcall ScrollMapLeftGameInputProcessor__init_1 2
+! jcall ScrollMapLeftGameInputProcessor__uget_scrollMapPlayerGameInput 1
+! jcall jm_left_0 1
+! jcall jnew 2
+

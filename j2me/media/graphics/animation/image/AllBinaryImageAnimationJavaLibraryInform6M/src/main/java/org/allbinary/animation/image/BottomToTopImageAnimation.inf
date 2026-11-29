@@ -1,0 +1,144 @@
+! jpackage org.allbinary.animation.image
+! jclass BottomToTopImageAnimation extends ImageSegmentAnimation
+! jfield BottomToTopImageAnimation startHeight currentHeight anchor
+Global BottomToTopImageAnimation__sinit = 0;
+! jfn BottomToTopImageAnimation__clinit 0
+[ BottomToTopImageAnimation__clinit;
+    if ((BottomToTopImageAnimation__sinit ~= 0)) {
+        return 0;
+    }
+    BottomToTopImageAnimation__sinit = 1;
+    ImageSegmentAnimation__clinit();
+    return 0;
+    return 0;
+];
+! jfn BottomToTopImageAnimation__initFields 1
+[ BottomToTopImageAnimation__initFields this;
+    BottomToTopImageAnimation__uset_anchor(this, Anchor__sget_TOP_LEFT());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BottomToTopImageAnimation__init_2 3
+[ BottomToTopImageAnimation__init_2 this p_image p_animationBehavior l_image l_animationBehavior;
+    l_image = p_image;
+    l_animationBehavior = p_animationBehavior;
+    ImageSegmentAnimation__init_3(this, l_image, PrimitiveIntUtil__s_getArrayInstance_0(), l_animationBehavior);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BottomToTopImageAnimation__initFields(this);
+    jm_setFrame_1__hI(this, (jm_getSize_0(this) - 1));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BottomToTopImageAnimation__new_2 2
+[ BottomToTopImageAnimation__new_2 p_image p_animationBehavior this;
+    BottomToTopImageAnimation__clinit();
+    this = jnew(jcid_BottomToTopImageAnimation, jsize_BottomToTopImageAnimation);
+    BottomToTopImageAnimation__init_2(this, p_image, p_animationBehavior);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn BottomToTopImageAnimation__m_nextFrame_0 1
+[ BottomToTopImageAnimation__m_nextFrame_0 this;
+    ImageSegmentAnimation__m_previousFrame_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_update_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BottomToTopImageAnimation__m_previousFrame_0 1
+[ BottomToTopImageAnimation__m_previousFrame_0 this;
+    ImageSegmentAnimation__m_nextFrame_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_update_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BottomToTopImageAnimation__m_setFrame_1__pI 2
+[ BottomToTopImageAnimation__m_setFrame_1__pI this p_index l_index;
+    l_index = p_index;
+    ImageSegmentAnimation__m_setFrame_1__hI(this, l_index);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_update_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BottomToTopImageAnimation__m_update_0 1
+[ BottomToTopImageAnimation__m_update_0 this;
+    BottomToTopImageAnimation__uset_startHeight(this, jidiv((jm_getDrawHeight_0(this) * jm_getFrame_0(this)), jm_getSize_0(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BottomToTopImageAnimation__uset_currentHeight(this, (jm_getDrawHeight_0(this) - BottomToTopImageAnimation__uget_startHeight(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BottomToTopImageAnimation__m_paintXY_3__pOII 4
+[ BottomToTopImageAnimation__m_paintXY_3__pOII this p_graphics p_x p_y l_graphics l_x l_y;
+    l_graphics = p_graphics;
+    l_x = p_x;
+    l_y = p_y;
+    jm_drawRegion_9__hUIIIIIIII(l_graphics, jm_getImage_0(this), jm_getStartX_0(this), BottomToTopImageAnimation__uget_startHeight(this), jm_getDrawWidth_0(this), BottomToTopImageAnimation__uget_currentHeight(this), Sprite__sget_TRANS_NONE(), l_x, (l_y + BottomToTopImageAnimation__uget_startHeight(this)), BottomToTopImageAnimation__uget_anchor(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall Anchor__sget_TOP_LEFT 0
+! jcall BottomToTopImageAnimation__clinit 0
+! jcall BottomToTopImageAnimation__initFields 1
+! jcall BottomToTopImageAnimation__init_2 3
+! jcall BottomToTopImageAnimation__uget_anchor 1
+! jcall BottomToTopImageAnimation__uget_currentHeight 1
+! jcall BottomToTopImageAnimation__uget_startHeight 1
+! jcall BottomToTopImageAnimation__uset_anchor 2
+! jcall BottomToTopImageAnimation__uset_currentHeight 2
+! jcall BottomToTopImageAnimation__uset_startHeight 2
+! jcall ImageSegmentAnimation__clinit 0
+! jcall ImageSegmentAnimation__init_3 4
+! jcall ImageSegmentAnimation__m_nextFrame_0 1
+! jcall ImageSegmentAnimation__m_previousFrame_0 1
+! jcall ImageSegmentAnimation__m_setFrame_1__hI 2
+! jcall PrimitiveIntUtil__s_getArrayInstance_0 0
+! jcall Sprite__sget_TRANS_NONE 0
+! jcall jidiv 2
+! jcall jm_drawRegion_9__hUIIIIIIII 10
+! jcall jm_getDrawHeight_0 1
+! jcall jm_getDrawWidth_0 1
+! jcall jm_getFrame_0 1
+! jcall jm_getImage_0 1
+! jcall jm_getSize_0 1
+! jcall jm_getStartX_0 1
+! jcall jm_setFrame_1__hI 2
+! jcall jm_update_0 1
+! jcall jnew 2
+

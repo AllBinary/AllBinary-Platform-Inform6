@@ -1,0 +1,127 @@
+! jpackage org.allbinary.thread
+! jclass PrimaryThreadPool extends ThreadPool
+Global PrimaryThreadPool__sinit = 0;
+Global PrimaryThreadPool__sv_THREAD_POOL = 0;
+! jfn PrimaryThreadPool__sget_THREAD_POOL 0
+[ PrimaryThreadPool__sget_THREAD_POOL;
+    PrimaryThreadPool__clinit();
+    return PrimaryThreadPool__sv_THREAD_POOL;
+    return 0;
+];
+! jfn PrimaryThreadPool__sset_THREAD_POOL 1
+[ PrimaryThreadPool__sset_THREAD_POOL v;
+    PrimaryThreadPool__clinit();
+    PrimaryThreadPool__sv_THREAD_POOL = v;
+    return v;
+    return 0;
+];
+! jfn PrimaryThreadPool__clinit 0
+[ PrimaryThreadPool__clinit;
+    if ((PrimaryThreadPool__sinit ~= 0)) {
+        return 0;
+    }
+    PrimaryThreadPool__sinit = 1;
+    ThreadPool__clinit();
+    PrimaryThreadPool__sv_THREAD_POOL = ThreadPool__new_3(jr_str(jr_lit(jls_074de7e7c226d5c6)), 1, ThreadPool__sget_NORMAL_PRIORITY());
+    return 0;
+    return 0;
+];
+! jfn PrimaryThreadPool__initFields 1
+[ PrimaryThreadPool__initFields this;
+    return 0;
+    return 0;
+];
+! jfn PrimaryThreadPool__s_getInstance_0 0
+[ PrimaryThreadPool__s_getInstance_0;
+    PrimaryThreadPool__clinit();
+    return PrimaryThreadPool__sget_THREAD_POOL();
+    return 0;
+    return 0;
+];
+! jfn PrimaryThreadPool__init_3 4
+[ PrimaryThreadPool__init_3 this p_poolName p_numThreads p_priority l_poolName l_numThreads l_priority;
+    l_poolName = p_poolName;
+    l_numThreads = p_numThreads;
+    l_priority = p_priority;
+    ThreadPool__init_3(this, l_poolName, l_numThreads, l_priority);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PrimaryThreadPool__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn PrimaryThreadPool__new_3 3
+[ PrimaryThreadPool__new_3 p_poolName p_numThreads p_priority this;
+    PrimaryThreadPool__clinit();
+    this = jnew(jcid_PrimaryThreadPool, jsize_PrimaryThreadPool);
+    PrimaryThreadPool__init_3(this, p_poolName, p_numThreads, p_priority);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn PrimaryThreadPool__m_runTask_1__pO 2
+[ PrimaryThreadPool__m_runTask_1__pO this p_task l_task;
+    l_task = p_task;
+    jm_putF_3__hSOS(PrimaryThreadPool__uget_logUtil(this), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(StringMaker__new_0(), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_task)), System__s_currentTimeMillis_0())), this, jgetf_ADD_TASK(PrimaryThreadPool__uget_threadPoolStrings(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ThreadPool__m_runTask_1__hO(this, l_task);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn PrimaryThreadPool__m_startTask_1__pO 2
+[ PrimaryThreadPool__m_startTask_1__pO this p_task l_task;
+    l_task = p_task;
+    jm_putF_3__hSOS(PrimaryThreadPool__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_TASK(PrimaryThreadPool__uget_threadPoolStrings(this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_task))), this, jgetf_RUN(PrimaryThreadPool__uget_commonStrings(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn PrimaryThreadPool__m_completedTask_1__pO 2
+[ PrimaryThreadPool__m_completedTask_1__pO this p_task l_task;
+    l_task = p_task;
+    jm_putF_3__hSOS(PrimaryThreadPool__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_COMPLETE_TASK(PrimaryThreadPool__uget_threadPoolStrings(this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_task))), this, jgetf_RUN(PrimaryThreadPool__uget_commonStrings(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_074de7e7c226d5c6 80 114 105 109 97 114 121
+! jcall PrimaryThreadPool__clinit 0
+! jcall PrimaryThreadPool__initFields 1
+! jcall PrimaryThreadPool__init_3 4
+! jcall PrimaryThreadPool__sget_THREAD_POOL 0
+! jcall PrimaryThreadPool__uget_commonStrings 1
+! jcall PrimaryThreadPool__uget_logUtil 1
+! jcall PrimaryThreadPool__uget_threadPoolStrings 1
+! jcall StringMaker__new_0 0
+! jcall StringUtil__s_getInstance_0 0
+! jcall System__s_currentTimeMillis_0 0
+! jcall ThreadPool__clinit 0
+! jcall ThreadPool__init_3 4
+! jcall ThreadPool__m_runTask_1__hO 2
+! jcall ThreadPool__new_3 3
+! jcall ThreadPool__sget_NORMAL_PRIORITY 0
+! jcall jgetf_ADD_TASK 1
+! jcall jgetf_COMPLETE_TASK 1
+! jcall jgetf_RUN 1
+! jcall jgetf_START_TASK 1
+! jcall jm_append_1__hS 2
+! jcall jm_appendlong_1__hL 2
+! jcall jm_putF_3__hSOS 4
+! jcall jm_toString_0 1
+! jcall jm_toString_1__hO 2
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

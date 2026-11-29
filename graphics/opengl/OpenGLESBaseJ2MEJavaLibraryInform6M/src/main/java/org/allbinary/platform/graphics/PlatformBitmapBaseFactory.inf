@@ -1,0 +1,73 @@
+! jpackage org.allbinary.platform.graphics
+! jclass PlatformBitmapBaseFactory extends Object
+Global PlatformBitmapBaseFactory__sinit = 0;
+Global PlatformBitmapBaseFactory__sv_NULL_PLATFORM_BITMAP_BASE_FACTORY = 0;
+! jfn PlatformBitmapBaseFactory__sget_NULL_PLATFORM_BITMAP_BASE_FACTORY 0
+[ PlatformBitmapBaseFactory__sget_NULL_PLATFORM_BITMAP_BASE_FACTORY;
+    PlatformBitmapBaseFactory__clinit();
+    return PlatformBitmapBaseFactory__sv_NULL_PLATFORM_BITMAP_BASE_FACTORY;
+    return 0;
+];
+! jfn PlatformBitmapBaseFactory__sset_NULL_PLATFORM_BITMAP_BASE_FACTORY 1
+[ PlatformBitmapBaseFactory__sset_NULL_PLATFORM_BITMAP_BASE_FACTORY v;
+    PlatformBitmapBaseFactory__clinit();
+    PlatformBitmapBaseFactory__sv_NULL_PLATFORM_BITMAP_BASE_FACTORY = v;
+    return v;
+    return 0;
+];
+! jfn PlatformBitmapBaseFactory__clinit 0
+[ PlatformBitmapBaseFactory__clinit;
+    if ((PlatformBitmapBaseFactory__sinit ~= 0)) {
+        return 0;
+    }
+    PlatformBitmapBaseFactory__sinit = 1;
+    Object__clinit();
+    PlatformBitmapBaseFactory__sv_NULL_PLATFORM_BITMAP_BASE_FACTORY = PlatformBitmapBaseFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn PlatformBitmapBaseFactory__initFields 1
+[ PlatformBitmapBaseFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn PlatformBitmapBaseFactory__init_0 1
+[ PlatformBitmapBaseFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return PlatformBitmapBaseFactory__initFields(this);
+    return 0;
+];
+! jfn PlatformBitmapBaseFactory__new_0 0
+[ PlatformBitmapBaseFactory__new_0 this;
+    PlatformBitmapBaseFactory__clinit();
+    this = jnew(jcid_PlatformBitmapBaseFactory, jsize_PlatformBitmapBaseFactory);
+    PlatformBitmapBaseFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn PlatformBitmapBaseFactory__m_createBitmap_1__pO 2
+[ PlatformBitmapBaseFactory__m_createBitmap_1__pO this p_image l_image;
+    l_image = p_image;
+    jthrow(RuntimeException__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall PlatformBitmapBaseFactory__clinit 0
+! jcall PlatformBitmapBaseFactory__initFields 1
+! jcall PlatformBitmapBaseFactory__init_0 1
+! jcall PlatformBitmapBaseFactory__new_0 0
+! jcall RuntimeException__new_0 0
+! jcall jnew 2
+! jcall jthrow 1
+

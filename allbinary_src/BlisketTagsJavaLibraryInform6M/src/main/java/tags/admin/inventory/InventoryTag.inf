@@ -1,0 +1,179 @@
+! jpackage tags.admin.inventory
+! jclass InventoryTag extends StoreValidationTransformTag
+Global InventoryTag__sinit = 0;
+! jfn InventoryTag__clinit 0
+[ InventoryTag__clinit;
+    if ((InventoryTag__sinit ~= 0)) {
+        return 0;
+    }
+    InventoryTag__sinit = 1;
+    StoreValidationTransformTag__clinit();
+    return 0;
+    return 0;
+];
+! jfn InventoryTag__initFields 1
+[ InventoryTag__initFields this;
+    return 0;
+    return 0;
+];
+! jfn InventoryTag__init_0 1
+[ InventoryTag__init_0 this;
+    StoreValidationTransformTag__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InventoryTag__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn InventoryTag__new_0 0
+[ InventoryTag__new_0 this;
+    InventoryTag__clinit();
+    this = jnew(jcid_InventoryTag, jsize_InventoryTag);
+    InventoryTag__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn InventoryTag__m_doStartTag_0 1
+[ InventoryTag__m_doStartTag_0 this l_e;
+    while (1) {
+        if ((jm_getCommand_0(this) ~= 0)) {
+            if ((jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_VIEW()) == 0)) {
+                jthrow(Exception__new_1(jr_concat(jr_str(jr_lit(jls_1249c38411b28ec9)), jr_strOf(jm_getCommand_0(this)))));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+            }
+            else if ((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_INSERT(InventoryTag__uget_commonStrings(this))) == 0)) {
+                jm_setName_1__hS(this, jr_str(jr_lit(jls_5c26d60f41c1fb41)));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                jm_setObjectFile_1__hS(this, jr_str(jr_lit(jls_0eea5a671258f0b3)));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+            }
+            else if ((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_DELETE(InventoryTag__uget_commonStrings(this))) == 0)) {
+                jm_setName_1__hS(this, jr_str(jr_lit(jls_ddd7b4b900aa06ad)));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                jm_setObjectFile_1__hS(this, jr_str(jr_lit(jls_d4f73ebbd2b09300)));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+            }
+            else if ((jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_EDIT()) == 0)) {
+                jm_setName_1__hS(this, jr_str(jr_lit(jls_31513efc26b87f0b)));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                jm_setObjectFile_1__hS(this, jr_str(jr_lit(jls_12fb9d1138e2263d)));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+            }
+            else if ((jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_NEW()) == 0)) {
+                jm_setName_1__hS(this, jr_str(jr_lit(jls_b51c3ec940707c53)));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                jm_setObjectFile_1__hS(this, jr_str(jr_lit(jls_67603a7587bf4944)));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+            }
+            else if ((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_UPDATE(InventoryTag__uget_commonStrings(this))) == 0)) {
+                jm_setName_1__hS(this, jr_str(jr_lit(jls_49474e5691f6609a)));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                jm_setObjectFile_1__hS(this, jr_str(jr_lit(jls_7883b58d4b8d39a8)));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+            }
+            else {
+                jthrow(Exception__new_1(jr_concat(jr_str(jr_lit(jls_1249c38411b28ec9)), jr_strOf(jm_getCommand_0(this)))));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+            }
+            return StoreValidationTransformTag__m_doStartTag_0(this);
+        }
+        jthrow(Exception__new_1(jr_str(jr_lit(jls_9dc8fcc0780ca77c))));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_LicensingException)))) {
+        l_e = jexc;
+        jexc = 0;
+        AbResponseHandler__s_sendJspTagLicensingRedirect_2__hUU(InventoryTag__uget_pageContext(this), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        return InventoryTag__uget_SKIP_BODY(this);
+    }
+    else if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        AbResponseHandler__s_sendJspTagRedirect_2__hUU(InventoryTag__uget_pageContext(this), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        return InventoryTag__uget_SKIP_BODY(this);
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_0eea5a671258f0b3 118 105 101 119 115 46 97 100 109 105 110 46 105 110 118 101 110 116 111 114 121 46 65 100 100 70 105 108 101 86 97 108 105 100 97 116 105 111 110 86 105 101 119
+! jstr jls_1249c38411b28ec9 78 111 32 83 117 99 104 32 86 105 101 119 32 67 111 109 109 97 110 100 58 32
+! jstr jls_12fb9d1138e2263d 118 105 101 119 115 46 97 100 109 105 110 46 105 110 118 101 110 116 111 114 121 46 69 100 105 116 86 97 108 105 100 97 116 105 111 110 86 105 101 119
+! jstr jls_31513efc26b87f0b 69 100 105 116 32 73 110 118 101 110 116 111 114 121 32 73 116 101 109 32 86 97 108 105 100 97 116 105 111 110 32 86 105 101 119
+! jstr jls_49474e5691f6609a 85 112 100 97 116 101 32 73 110 118 101 110 116 111 114 121 32 73 116 101 109 32 86 97 108 105 100 97 116 105 111 110 32 86 105 101 119
+! jstr jls_5c26d60f41c1fb41 65 100 100 32 73 110 118 101 110 116 111 114 121 32 73 116 101 109 32 86 97 108 105 100 97 116 105 111 110 32 86 105 101 119
+! jstr jls_67603a7587bf4944 118 105 101 119 115 46 97 100 109 105 110 46 105 110 118 101 110 116 111 114 121 46 78 101 119 86 97 108 105 100 97 116 105 111 110 86 105 101 119
+! jstr jls_7883b58d4b8d39a8 118 105 101 119 115 46 97 100 109 105 110 46 105 110 118 101 110 116 111 114 121 46 85 112 100 97 116 101 70 105 108 101 86 97 108 105 100 97 116 105 111 110 86 105 101 119
+! jstr jls_9dc8fcc0780ca77c 67 111 109 109 97 110 100 32 78 117 108 108
+! jstr jls_b51c3ec940707c53 78 101 119 32 73 110 118 101 110 116 111 114 121 32 73 116 101 109 32 86 97 108 105 100 97 116 105 111 110 32 86 105 101 119
+! jstr jls_d4f73ebbd2b09300 118 105 101 119 115 46 97 100 109 105 110 46 105 110 118 101 110 116 111 114 121 46 68 101 108 101 116 101 70 105 108 101 86 97 108 105 100 97 116 105 111 110 86 105 101 119
+! jstr jls_ddd7b4b900aa06ad 68 101 108 101 116 101 32 73 110 118 101 110 116 111 114 121 32 73 116 101 109 32 86 97 108 105 100 97 116 105 111 110 32 86 105 101 119
+! jcall AbResponseHandler__s_sendJspTagLicensingRedirect_2__hUU 2
+! jcall AbResponseHandler__s_sendJspTagRedirect_2__hUU 2
+! jcall Exception__new_1 1
+! jcall GLOBALS2__sget_EDIT 0
+! jcall GLOBALS2__sget_NEW 0
+! jcall GLOBALS2__sget_VIEW 0
+! jcall InventoryTag__clinit 0
+! jcall InventoryTag__initFields 1
+! jcall InventoryTag__init_0 1
+! jcall InventoryTag__uget_SKIP_BODY 1
+! jcall InventoryTag__uget_commonStrings 1
+! jcall InventoryTag__uget_pageContext 1
+! jcall StoreValidationTransformTag__clinit 0
+! jcall StoreValidationTransformTag__init_0 1
+! jcall StoreValidationTransformTag__m_doStartTag_0 1
+! jcall jgetf_DELETE 1
+! jcall jgetf_INSERT 1
+! jcall jgetf_UPDATE 1
+! jcall jm_compareTo_1__hS 2
+! jcall jm_getCommand_0 1
+! jcall jm_setName_1__hS 2
+! jcall jm_setObjectFile_1__hS 2
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_concat 2
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jr_strOf 1
+! jcall jthrow 1
+

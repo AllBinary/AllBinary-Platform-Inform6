@@ -1,0 +1,211 @@
+! jpackage org.apache.commons.fileupload
+! jclass FileItemUtil extends Object
+! jfield FileItemUtil logUtil DEFAULT_CHARSET
+Global FileItemUtil__sinit = 0;
+Global FileItemUtil__sv_instance = 0;
+! jfn FileItemUtil__sget_instance 0
+[ FileItemUtil__sget_instance;
+    FileItemUtil__clinit();
+    return FileItemUtil__sv_instance;
+    return 0;
+];
+! jfn FileItemUtil__sset_instance 1
+[ FileItemUtil__sset_instance v;
+    FileItemUtil__clinit();
+    FileItemUtil__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn FileItemUtil__clinit 0
+[ FileItemUtil__clinit;
+    if ((FileItemUtil__sinit ~= 0)) {
+        return 0;
+    }
+    FileItemUtil__sinit = 1;
+    Object__clinit();
+    FileItemUtil__sv_instance = FileItemUtil__new_0();
+    return 0;
+    return 0;
+];
+! jfn FileItemUtil__initFields 1
+[ FileItemUtil__initFields this;
+    FileItemUtil__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    FileItemUtil__uset_DEFAULT_CHARSET(this, jr_str(jr_lit(jls_0e4bb4efc30ec129)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn FileItemUtil__init_0 1
+[ FileItemUtil__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return FileItemUtil__initFields(this);
+    return 0;
+];
+! jfn FileItemUtil__new_0 0
+[ FileItemUtil__new_0 this;
+    FileItemUtil__clinit();
+    this = jnew(jcid_FileItemUtil, jsize_FileItemUtil);
+    FileItemUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn FileItemUtil__s_getInstance_0 0
+[ FileItemUtil__s_getInstance_0;
+    FileItemUtil__clinit();
+    return FileItemUtil__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn FileItemUtil__m_getString_1__pA 2
+[ FileItemUtil__m_getString_1__pA this p_byteArray l_byteArray;
+    l_byteArray = p_byteArray;
+    return jr_newString1(l_byteArray);
+    return 0;
+    return 0;
+];
+! jfn FileItemUtil__m_getString_1__pO 2
+[ FileItemUtil__m_getString_1__pO this p_fileItem l_fileItem;
+    l_fileItem = p_fileItem;
+    return jr_newString1(jm_getBytes_1__hO(this, l_fileItem));
+    return 0;
+    return 0;
+];
+! jfn FileItemUtil__m_getBytes_1__pO 2
+[ FileItemUtil__m_getBytes_1__pO this p_fileItem l_fileItem l_streamUtil l_inputStream l_outputStream l_stringBuffer jsave_N70239;
+    l_fileItem = p_fileItem;
+    l_streamUtil = StreamUtil__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_inputStream = 0;
+    l_outputStream = 0;
+    while (1) {
+        l_inputStream = jm_openStream_0(l_fileItem);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_outputStream = ByteArrayOutputStream__new_0();
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if (jm_isFormField_0(l_fileItem)) {
+            jm_putF_3__hSOS(FileItemUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_c06ad053df665562)), jr_strOf(jm_getFieldName_0(l_fileItem))), this, jr_str(jr_lit(jls_073d3eabcd3870d3)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        else {
+            l_stringBuffer = StringMaker__new_0();
+            if ((jexc ~= 0)) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_c0262f4b429cbbb4)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+            jm_append_1__hU(l_stringBuffer, jm_getFieldName_0(l_fileItem));
+            if ((jexc ~= 0)) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_c2ed064c440b1641)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jm_getName_0(l_fileItem));
+            if ((jexc ~= 0)) {
+                break;
+            }
+            jm_putF_3__hSOS(FileItemUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_073d3eabcd3870d3)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        l_outputStream = jm_get_3__hOOA(l_streamUtil, l_inputStream, l_outputStream, jr_newArray(16384));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        return jm_toByteArray_0(l_outputStream);
+        break;
+    }
+    jsave_N70239 = jexc;
+    jexc = 0;
+    jm_close_1__hO(l_streamUtil, l_outputStream);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_close_1__hO(l_streamUtil, l_inputStream);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((jexc == 0)) {
+        jexc = jsave_N70239;
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn FileItemUtil__m_write_2__pOO 3
+[ FileItemUtil__m_write_2__pOO this p_fileItem p_file l_fileItem l_file;
+    l_fileItem = p_fileItem;
+    l_file = p_file;
+    jm_write_1__hU(l_fileItem, AbFileNativeUtil__s_get_1__hO(l_file));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_073d3eabcd3870d3 119 114 105 116 101 40 41
+! jstr jls_0e4bb4efc30ec129 73 83 79 45 56 56 53 57 45 49
+! jstr jls_c0262f4b429cbbb4 85 112 108 111 97 100 101 100 32 70 105 108 101 32 70 105 101 108 100 78 97 109 101 58 32
+! jstr jls_c06ad053df665562 70 105 108 101 73 116 101 109 83 116 114 101 97 109 32 70 105 101 108 100 78 97 109 101 58 32
+! jstr jls_c2ed064c440b1641 32 110 97 109 101 32 61 32
+! jcall AbFileNativeUtil__s_get_1__hO 1
+! jcall ByteArrayOutputStream__new_0 0
+! jcall FileItemUtil__clinit 0
+! jcall FileItemUtil__initFields 1
+! jcall FileItemUtil__init_0 1
+! jcall FileItemUtil__new_0 0
+! jcall FileItemUtil__sget_instance 0
+! jcall FileItemUtil__uget_logUtil 1
+! jcall FileItemUtil__uset_DEFAULT_CHARSET 2
+! jcall FileItemUtil__uset_logUtil 2
+! jcall LogUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StreamUtil__s_getInstance_0 0
+! jcall StringMaker__new_0 0
+! jcall jm_append_1__hS 2
+! jcall jm_append_1__hU 2
+! jcall jm_close_1__hO 2
+! jcall jm_getBytes_1__hO 2
+! jcall jm_getFieldName_0 1
+! jcall jm_getName_0 1
+! jcall jm_get_3__hOOA 4
+! jcall jm_isFormField_0 1
+! jcall jm_openStream_0 1
+! jcall jm_putF_3__hSOS 4
+! jcall jm_toByteArray_0 1
+! jcall jm_toString_0 1
+! jcall jm_write_1__hU 2
+! jcall jnew 2
+! jcall jr_concat 2
+! jcall jr_lit 1
+! jcall jr_newArray 1
+! jcall jr_newString1 1
+! jcall jr_str 1
+! jcall jr_strOf 1
+

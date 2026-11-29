@@ -1,0 +1,85 @@
+! jpackage org.allbinary.game.view
+! jclass TileLayerPositionIntoViewPosition extends ViewPosition
+! jfield TileLayerPositionIntoViewPosition tiledLayer
+Global TileLayerPositionIntoViewPosition__sinit = 0;
+! jfn TileLayerPositionIntoViewPosition__clinit 0
+[ TileLayerPositionIntoViewPosition__clinit;
+    if ((TileLayerPositionIntoViewPosition__sinit ~= 0)) {
+        return 0;
+    }
+    TileLayerPositionIntoViewPosition__sinit = 1;
+    ViewPosition__clinit();
+    return 0;
+    return 0;
+];
+! jfn TileLayerPositionIntoViewPosition__initFields 1
+[ TileLayerPositionIntoViewPosition__initFields this;
+    TileLayerPositionIntoViewPosition__uset_tiledLayer(this, NullLayer__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TileLayerPositionIntoViewPosition__init_0 1
+[ TileLayerPositionIntoViewPosition__init_0 this;
+    ViewPosition__init_3(this, 0, 0, 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TileLayerPositionIntoViewPosition__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn TileLayerPositionIntoViewPosition__new_0 0
+[ TileLayerPositionIntoViewPosition__new_0 this;
+    TileLayerPositionIntoViewPosition__clinit();
+    this = jnew(jcid_TileLayerPositionIntoViewPosition, jsize_TileLayerPositionIntoViewPosition);
+    TileLayerPositionIntoViewPosition__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn TileLayerPositionIntoViewPosition__m_getX_0 1
+[ TileLayerPositionIntoViewPosition__m_getX_0 this;
+    return (ViewPosition__m_getX_0(this) - jm_getXP_0(TileLayerPositionIntoViewPosition__uget_tiledLayer(this)));
+    return 0;
+    return 0;
+];
+! jfn TileLayerPositionIntoViewPosition__m_getY_0 1
+[ TileLayerPositionIntoViewPosition__m_getY_0 this;
+    return (ViewPosition__m_getY_0(this) - jm_getYP_0(TileLayerPositionIntoViewPosition__uget_tiledLayer(this)));
+    return 0;
+    return 0;
+];
+! jfn TileLayerPositionIntoViewPosition__m_getZ_0 1
+[ TileLayerPositionIntoViewPosition__m_getZ_0 this;
+    return (ViewPosition__m_getZ_0(this) - jm_getZP_0(TileLayerPositionIntoViewPosition__uget_tiledLayer(this)));
+    return 0;
+    return 0;
+];
+! jfn TileLayerPositionIntoViewPosition__m_setTiledLayer_1__pO 2
+[ TileLayerPositionIntoViewPosition__m_setTiledLayer_1__pO this p_tiledLayer l_tiledLayer;
+    l_tiledLayer = p_tiledLayer;
+    TileLayerPositionIntoViewPosition__uset_tiledLayer(this, l_tiledLayer);
+    return 0;
+    return 0;
+];
+! jcall NullLayer__s_getInstance_0 0
+! jcall TileLayerPositionIntoViewPosition__clinit 0
+! jcall TileLayerPositionIntoViewPosition__initFields 1
+! jcall TileLayerPositionIntoViewPosition__init_0 1
+! jcall TileLayerPositionIntoViewPosition__uget_tiledLayer 1
+! jcall TileLayerPositionIntoViewPosition__uset_tiledLayer 2
+! jcall ViewPosition__clinit 0
+! jcall ViewPosition__init_3 4
+! jcall ViewPosition__m_getX_0 1
+! jcall ViewPosition__m_getY_0 1
+! jcall ViewPosition__m_getZ_0 1
+! jcall jm_getXP_0 1
+! jcall jm_getYP_0 1
+! jcall jm_getZP_0 1
+! jcall jnew 2
+

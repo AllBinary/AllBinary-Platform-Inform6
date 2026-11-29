@@ -1,0 +1,228 @@
+! jpackage org.allbinary.game.displayable.canvas
+! jclass CheatGameInputProcessor extends PlayerGameInput
+! jfield CheatGameInputProcessor PROCESS_GAME gameCanvas gameKeyFactory
+Global CheatGameInputProcessor__sinit = 0;
+Global CheatGameInputProcessor__sv_inputProcessor = 0;
+! jfn CheatGameInputProcessor__sget_inputProcessor 0
+[ CheatGameInputProcessor__sget_inputProcessor;
+    CheatGameInputProcessor__clinit();
+    return CheatGameInputProcessor__sv_inputProcessor;
+    return 0;
+];
+! jfn CheatGameInputProcessor__sset_inputProcessor 1
+[ CheatGameInputProcessor__sset_inputProcessor v;
+    CheatGameInputProcessor__clinit();
+    CheatGameInputProcessor__sv_inputProcessor = v;
+    return v;
+    return 0;
+];
+! jfn CheatGameInputProcessor__clinit 0
+[ CheatGameInputProcessor__clinit;
+    if ((CheatGameInputProcessor__sinit ~= 0)) {
+        return 0;
+    }
+    CheatGameInputProcessor__sinit = 1;
+    PlayerGameInput__clinit();
+    CheatGameInputProcessor__sv_inputProcessor = SpecialGameInputFactory__sget_NO_SPECIAL_GAME_INPUT();
+    return 0;
+    return 0;
+];
+! jfn CheatGameInputProcessor__initFields 1
+[ CheatGameInputProcessor__initFields this;
+    CheatGameInputProcessor__uset_PROCESS_GAME(this, jr_str(jr_lit(jls_8db49df196be06db)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CheatGameInputProcessor__uset_gameKeyFactory(this, GameKeyFactory__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn CheatGameInputProcessor__init_1 2
+[ CheatGameInputProcessor__init_1 this p_gameCanvas l_gameCanvas;
+    l_gameCanvas = p_gameCanvas;
+    PlayerGameInput__init_3(this, BasicArrayListD__new_0(), BasicArrayListD__new_0(), ($FFFFFFFF));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CheatGameInputProcessor__initFields(this);
+    CheatGameInputProcessor__uset_gameCanvas(this, l_gameCanvas);
+    return 0;
+    return 0;
+];
+! jfn CheatGameInputProcessor__new_1 1
+[ CheatGameInputProcessor__new_1 p_gameCanvas this;
+    CheatGameInputProcessor__clinit();
+    this = jnew(jcid_CheatGameInputProcessor, jsize_CheatGameInputProcessor);
+    CheatGameInputProcessor__init_1(this, p_gameCanvas);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn CheatGameInputProcessor__m_update_0 1
+[ CheatGameInputProcessor__m_update_0 this l_gameLayerManager l_list l_size l_index jfirst_N83136 l_anyType l_key l_e;
+    while (1) {
+        l_gameLayerManager = jm_getLayerManager_0(CheatGameInputProcessor__uget_gameCanvas(this));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_list = jm_getGameKeyEventList_0(this);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_size = jm_size_0(l_list);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_index = 0;
+        jfirst_N83136 = 1;
+        while (1) {
+            if ((~~ jfirst_N83136)) {
+                l_index = (l_index + 1);
+            }
+            jfirst_N83136 = 0;
+            if ((~~ (l_index < l_size))) {
+                break;
+            }
+            l_anyType = jr_aget(jgetf_objectArray(l_list), l_index);
+            if ((jexc ~= 0)) {
+                break;
+            }
+            l_key = GameKeyEventUtil__s_getKey_1__hO(l_anyType);
+            if ((jexc ~= 0)) {
+                break;
+            }
+            if ((l_key == jm_getId_0(jgetf_LEVEL_DOWN(CheatGameInputProcessor__uget_gameKeyFactory(this))))) {
+                jm_strafeLeft_0(CheatGameInputProcessor__sget_inputProcessor());
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                break;
+            }
+            else if ((l_key == jm_getId_0(jgetf_LEVEL_UP(CheatGameInputProcessor__uget_gameKeyFactory(this))))) {
+                jm_strafeRight_0(CheatGameInputProcessor__sget_inputProcessor());
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                break;
+            }
+            if ((l_key == jm_getId_0(jgetf_LEFT(CheatGameInputProcessor__uget_gameKeyFactory(this))))) {
+                jm_left_0(CheatGameInputProcessor__sget_inputProcessor());
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                break;
+            }
+            else if ((l_key == jm_getId_0(jgetf_RIGHT(CheatGameInputProcessor__uget_gameKeyFactory(this))))) {
+                jm_right_0(CheatGameInputProcessor__sget_inputProcessor());
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                break;
+            }
+            else if ((l_key == jm_getId_0(jgetf_UP(CheatGameInputProcessor__uget_gameKeyFactory(this))))) {
+                jm_up_0(CheatGameInputProcessor__sget_inputProcessor());
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                break;
+            }
+            else if ((l_key == jm_getId_0(jgetf_DOWN(CheatGameInputProcessor__uget_gameKeyFactory(this))))) {
+                jm_down_0(CheatGameInputProcessor__sget_inputProcessor());
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                break;
+            }
+            else if ((l_key == jm_getId_0(jgetf_KEY_NUM1(CheatGameInputProcessor__uget_gameKeyFactory(this))))) {
+                jm_special1_2__hOU(CheatGameInputProcessor__sget_inputProcessor(), l_gameLayerManager, GameKeyEvent__sget_NONE());
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                break;
+            }
+            else if ((l_key == jm_getId_0(jgetf_KEY_NUM3(CheatGameInputProcessor__uget_gameKeyFactory(this))))) {
+                jm_special2_2__hOU(CheatGameInputProcessor__sget_inputProcessor(), l_gameLayerManager, GameKeyEvent__sget_NONE());
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                break;
+            }
+        }
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_clear_0(l_list);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(CheatGameInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(CheatGameInputProcessor__uget_commonStrings(this)), this, jgetf_UPDATE(CheatGameInputProcessor__uget_commonStrings(this)), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_8db49df196be06db 112 114 111 99 101 115 115 71 97 109 101
+! jcall BasicArrayListD__new_0 0
+! jcall CheatGameInputProcessor__clinit 0
+! jcall CheatGameInputProcessor__initFields 1
+! jcall CheatGameInputProcessor__init_1 2
+! jcall CheatGameInputProcessor__sget_inputProcessor 0
+! jcall CheatGameInputProcessor__uget_commonStrings 1
+! jcall CheatGameInputProcessor__uget_gameCanvas 1
+! jcall CheatGameInputProcessor__uget_gameKeyFactory 1
+! jcall CheatGameInputProcessor__uget_logUtil 1
+! jcall CheatGameInputProcessor__uset_PROCESS_GAME 2
+! jcall CheatGameInputProcessor__uset_gameCanvas 2
+! jcall CheatGameInputProcessor__uset_gameKeyFactory 2
+! jcall GameKeyEventUtil__s_getKey_1__hO 1
+! jcall GameKeyEvent__sget_NONE 0
+! jcall GameKeyFactory__s_getInstance_0 0
+! jcall PlayerGameInput__clinit 0
+! jcall PlayerGameInput__init_3 4
+! jcall SpecialGameInputFactory__sget_NO_SPECIAL_GAME_INPUT 0
+! jcall jgetf_DOWN 1
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_KEY_NUM1 1
+! jcall jgetf_KEY_NUM3 1
+! jcall jgetf_LEFT 1
+! jcall jgetf_LEVEL_DOWN 1
+! jcall jgetf_LEVEL_UP 1
+! jcall jgetf_RIGHT 1
+! jcall jgetf_UP 1
+! jcall jgetf_UPDATE 1
+! jcall jgetf_objectArray 1
+! jcall jm_clear_0 1
+! jcall jm_down_0 1
+! jcall jm_getGameKeyEventList_0 1
+! jcall jm_getId_0 1
+! jcall jm_getLayerManager_0 1
+! jcall jm_left_0 1
+! jcall jm_put_4__hSOSU 5
+! jcall jm_right_0 1
+! jcall jm_size_0 1
+! jcall jm_special1_2__hOU 3
+! jcall jm_special2_2__hOU 3
+! jcall jm_strafeLeft_0 1
+! jcall jm_strafeRight_0 1
+! jcall jm_up_0 1
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_catch 1
+! jcall jr_lit 1
+! jcall jr_str 1
+

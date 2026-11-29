@@ -1,0 +1,80 @@
+! jpackage org.allbinary.graphics.form
+! jclass ItemIndexPaintable extends Object
+Global ItemIndexPaintable__sinit = 0;
+Global ItemIndexPaintable__sv_instance = 0;
+! jfn ItemIndexPaintable__sget_instance 0
+[ ItemIndexPaintable__sget_instance;
+    ItemIndexPaintable__clinit();
+    return ItemIndexPaintable__sv_instance;
+    return 0;
+];
+! jfn ItemIndexPaintable__sset_instance 1
+[ ItemIndexPaintable__sset_instance v;
+    ItemIndexPaintable__clinit();
+    ItemIndexPaintable__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn ItemIndexPaintable__clinit 0
+[ ItemIndexPaintable__clinit;
+    if ((ItemIndexPaintable__sinit ~= 0)) {
+        return 0;
+    }
+    ItemIndexPaintable__sinit = 1;
+    Object__clinit();
+    ItemIndexPaintable__sv_instance = ItemIndexPaintable__new_0();
+    return 0;
+    return 0;
+];
+! jfn ItemIndexPaintable__initFields 1
+[ ItemIndexPaintable__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ItemIndexPaintable__init_0 1
+[ ItemIndexPaintable__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return ItemIndexPaintable__initFields(this);
+    return 0;
+];
+! jfn ItemIndexPaintable__new_0 0
+[ ItemIndexPaintable__new_0 this;
+    ItemIndexPaintable__clinit();
+    this = jnew(jcid_ItemIndexPaintable, jsize_ItemIndexPaintable);
+    ItemIndexPaintable__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ItemIndexPaintable__s_getInstance_0 0
+[ ItemIndexPaintable__s_getInstance_0;
+    ItemIndexPaintable__clinit();
+    return ItemIndexPaintable__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn ItemIndexPaintable__m_paint_5__pOIOII 6
+[ ItemIndexPaintable__m_paint_5__pOIOII this p_graphics p_index p_item p_dx p_dy l_graphics l_index l_item l_dx l_dy;
+    l_graphics = p_graphics;
+    l_index = p_index;
+    l_item = p_item;
+    l_dx = p_dx;
+    l_dy = p_dy;
+    return 0;
+    return 0;
+    return 0;
+];
+! jcall ItemIndexPaintable__clinit 0
+! jcall ItemIndexPaintable__initFields 1
+! jcall ItemIndexPaintable__init_0 1
+! jcall ItemIndexPaintable__new_0 0
+! jcall ItemIndexPaintable__sget_instance 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

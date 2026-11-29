@@ -1,0 +1,14 @@
+! jpackage org.allbinary.device
+! jinterface GraphicsInterface
+! jabstract GraphicsInterface setFontDebug_2
+Global GraphicsInterface__sinit = 0;
+! jfn GraphicsInterface__clinit 0
+[ GraphicsInterface__clinit;
+    if ((GraphicsInterface__sinit ~= 0)) {
+        return 0;
+    }
+    GraphicsInterface__sinit = 1;
+    return 0;
+    return 0;
+];
+

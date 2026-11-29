@@ -1,0 +1,246 @@
+! jpackage org.allbinary.business.user.commerce.inventory.item
+! jclass BasicItemData extends Object
+! jfield BasicItemData ITEM TOTAL ID NUMBER INBASKETS WEIGHT NEWORUSED SUMMARY DISTRIBUTOR IDUSEDBYDISTRIBUTOR PRODUCEDBY PRODUCTIONDATE STARTPRODUCTIONDATE DESCRIPTION KEYWORDS CATEGORY TYPE IMAGE SMALLIMAGE MEDIUMIMAGE LARGEIMAGE PRICE COMMENT CUSTOMS DOWNLOADS GROUPS OPTIONS PERMISSIONS SPECIALS
+Global BasicItemData__sinit = 0;
+Global BasicItemData__sv_instance = 0;
+! jfn BasicItemData__sget_instance 0
+[ BasicItemData__sget_instance;
+    BasicItemData__clinit();
+    return BasicItemData__sv_instance;
+    return 0;
+];
+! jfn BasicItemData__sset_instance 1
+[ BasicItemData__sset_instance v;
+    BasicItemData__clinit();
+    BasicItemData__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn BasicItemData__clinit 0
+[ BasicItemData__clinit;
+    if ((BasicItemData__sinit ~= 0)) {
+        return 0;
+    }
+    BasicItemData__sinit = 1;
+    Object__clinit();
+    BasicItemData__sv_instance = BasicItemData__new_0();
+    return 0;
+    return 0;
+];
+! jfn BasicItemData__initFields 1
+[ BasicItemData__initFields this;
+    BasicItemData__uset_ITEM(this, jr_str(jr_lit(jls_67925cb3a4f4ed1a)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicItemData__uset_TOTAL(this, jr_str(jr_lit(jls_119d5424400d84be)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicItemData__uset_ID(this, jr_str(jr_lit(jls_adcd496b973c27d2)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicItemData__uset_NUMBER(this, jr_str(jr_lit(jls_127478e807ee4cf7)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicItemData__uset_INBASKETS(this, jr_str(jr_lit(jls_d1d0ea2c0cf66205)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicItemData__uset_WEIGHT(this, jr_str(jr_lit(jls_5d00dad13889e016)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicItemData__uset_NEWORUSED(this, jr_str(jr_lit(jls_22d113e715af915c)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicItemData__uset_SUMMARY(this, jr_str(jr_lit(jls_b2d61792a5963e11)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicItemData__uset_DISTRIBUTOR(this, jr_str(jr_lit(jls_41b190f18c015d8d)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicItemData__uset_IDUSEDBYDISTRIBUTOR(this, jr_str(jr_lit(jls_d03afc52604c4006)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicItemData__uset_PRODUCEDBY(this, jr_str(jr_lit(jls_4c134ce1bfd5eea5)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicItemData__uset_PRODUCTIONDATE(this, jr_str(jr_lit(jls_17fb8680883c6192)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicItemData__uset_STARTPRODUCTIONDATE(this, jr_str(jr_lit(jls_804bd4ef140ee5a4)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicItemData__uset_DESCRIPTION(this, jr_str(jr_lit(jls_2bfb727f7bea06a0)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicItemData__uset_KEYWORDS(this, jr_str(jr_lit(jls_a70e3f87623ae3d3)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicItemData__uset_CATEGORY(this, jr_str(jr_lit(jls_7a015c2479f9e1bf)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicItemData__uset_TYPE(this, jr_str(jr_lit(jls_bdd7caf3e2978781)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicItemData__uset_IMAGE(this, jr_str(jr_lit(jls_ac1242e9ae00c4f1)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicItemData__uset_SMALLIMAGE(this, jr_str(jr_lit(jls_797243bc2c32f366)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicItemData__uset_MEDIUMIMAGE(this, jr_str(jr_lit(jls_d799380a81f4f8ab)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicItemData__uset_LARGEIMAGE(this, jr_str(jr_lit(jls_45c7ec7740bd0b08)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicItemData__uset_PRICE(this, jr_str(jr_lit(jls_8e4cfc0cbf532222)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicItemData__uset_COMMENT(this, jr_str(jr_lit(jls_977308b8d2a35a12)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicItemData__uset_CUSTOMS(this, jr_str(jr_lit(jls_543fa287c93c144f)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicItemData__uset_DOWNLOADS(this, jr_str(jr_lit(jls_281a00398a9aa913)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicItemData__uset_GROUPS(this, jr_str(jr_lit(jls_6487a37afb653769)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicItemData__uset_OPTIONS(this, jr_str(jr_lit(jls_f1edd98b491280f0)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicItemData__uset_PERMISSIONS(this, jr_str(jr_lit(jls_942fef6ff8443e3f)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BasicItemData__uset_SPECIALS(this, jr_str(jr_lit(jls_bfeafe69202a1f54)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn BasicItemData__init_0 1
+[ BasicItemData__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return BasicItemData__initFields(this);
+    return 0;
+];
+! jfn BasicItemData__new_0 0
+[ BasicItemData__new_0 this;
+    BasicItemData__clinit();
+    this = jnew(jcid_BasicItemData, jsize_BasicItemData);
+    BasicItemData__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn BasicItemData__s_getInstance_0 0
+[ BasicItemData__s_getInstance_0;
+    BasicItemData__clinit();
+    return BasicItemData__sget_instance();
+    return 0;
+    return 0;
+];
+! jstr jls_119d5424400d84be 66 65 83 73 67 73 84 69 77 95 84 79 84 65 76
+! jstr jls_127478e807ee4cf7 66 65 83 73 67 73 84 69 77 95 78 85 77 66 69 82
+! jstr jls_17fb8680883c6192 66 65 83 73 67 73 84 69 77 95 80 82 79 68 85 67 84 73 79 78 68 65 84 69
+! jstr jls_22d113e715af915c 66 65 83 73 67 73 84 69 77 95 78 69 87 95 79 82 95 85 83 69 68
+! jstr jls_281a00398a9aa913 66 65 83 73 67 73 84 69 77 95 68 79 87 78 76 79 65 68 83
+! jstr jls_2bfb727f7bea06a0 66 65 83 73 67 73 84 69 77 95 68 69 83 67 82 73 80 84 73 79 78
+! jstr jls_41b190f18c015d8d 66 65 83 73 67 73 84 69 77 95 68 73 83 84 82 73 66 85 84 79 82
+! jstr jls_45c7ec7740bd0b08 66 65 83 73 67 73 84 69 77 95 76 65 82 71 69 95 73 77 71
+! jstr jls_4c134ce1bfd5eea5 66 65 83 73 67 73 84 69 77 95 80 82 79 68 85 67 69 68 66 89
+! jstr jls_543fa287c93c144f 66 65 83 73 67 73 84 69 77 95 67 85 83 84 79 77 83
+! jstr jls_5d00dad13889e016 66 65 83 73 67 73 84 69 77 95 87 69 73 71 72 84
+! jstr jls_6487a37afb653769 66 65 83 73 67 73 84 69 77 95 71 82 79 85 80 83
+! jstr jls_67925cb3a4f4ed1a 66 65 83 73 67 73 84 69 77
+! jstr jls_797243bc2c32f366 66 65 83 73 67 73 84 69 77 95 83 77 65 76 76 95 73 77 71
+! jstr jls_7a015c2479f9e1bf 66 65 83 73 67 73 84 69 77 95 67 65 84 69 71 79 82 89
+! jstr jls_804bd4ef140ee5a4 66 65 83 73 67 73 84 69 77 95 83 84 65 82 84 80 82 79 68 85 67 84 73 79 78 68 65 84 69
+! jstr jls_8e4cfc0cbf532222 66 65 83 73 67 73 84 69 77 95 80 82 73 67 69
+! jstr jls_942fef6ff8443e3f 66 65 83 73 67 73 84 69 77 95 80 69 82 77 73 83 83 73 79 78 83
+! jstr jls_977308b8d2a35a12 66 65 83 73 67 73 84 69 77 95 67 79 77 77 69 78 84
+! jstr jls_a70e3f87623ae3d3 66 65 83 73 67 73 84 69 77 95 75 69 89 87 79 82 68 83
+! jstr jls_ac1242e9ae00c4f1 66 65 83 73 67 73 84 69 77 95 73 77 71
+! jstr jls_adcd496b973c27d2 66 65 83 73 67 73 84 69 77 95 73 68
+! jstr jls_b2d61792a5963e11 66 65 83 73 67 73 84 69 77 95 83 85 77 77 65 82 89
+! jstr jls_bdd7caf3e2978781 66 65 83 73 67 73 84 69 77 95 84 89 80 69
+! jstr jls_bfeafe69202a1f54 66 65 83 73 67 73 84 69 77 95 83 80 69 67 73 65 76 83
+! jstr jls_d03afc52604c4006 66 65 83 73 67 73 84 69 77 95 73 68 85 83 69 68 66 89 68 73 83 84 82 73 66 85 84 79 82
+! jstr jls_d1d0ea2c0cf66205 66 65 83 73 67 73 84 69 77 95 73 78 95 66 65 83 75 69 84 83
+! jstr jls_d799380a81f4f8ab 66 65 83 73 67 73 84 69 77 95 77 69 68 73 85 77 95 73 77 71
+! jstr jls_f1edd98b491280f0 66 65 83 73 67 73 84 69 77 95 79 80 84 73 79 78 83
+! jcall BasicItemData__clinit 0
+! jcall BasicItemData__initFields 1
+! jcall BasicItemData__init_0 1
+! jcall BasicItemData__new_0 0
+! jcall BasicItemData__sget_instance 0
+! jcall BasicItemData__uset_CATEGORY 2
+! jcall BasicItemData__uset_COMMENT 2
+! jcall BasicItemData__uset_CUSTOMS 2
+! jcall BasicItemData__uset_DESCRIPTION 2
+! jcall BasicItemData__uset_DISTRIBUTOR 2
+! jcall BasicItemData__uset_DOWNLOADS 2
+! jcall BasicItemData__uset_GROUPS 2
+! jcall BasicItemData__uset_ID 2
+! jcall BasicItemData__uset_IDUSEDBYDISTRIBUTOR 2
+! jcall BasicItemData__uset_IMAGE 2
+! jcall BasicItemData__uset_INBASKETS 2
+! jcall BasicItemData__uset_ITEM 2
+! jcall BasicItemData__uset_KEYWORDS 2
+! jcall BasicItemData__uset_LARGEIMAGE 2
+! jcall BasicItemData__uset_MEDIUMIMAGE 2
+! jcall BasicItemData__uset_NEWORUSED 2
+! jcall BasicItemData__uset_NUMBER 2
+! jcall BasicItemData__uset_OPTIONS 2
+! jcall BasicItemData__uset_PERMISSIONS 2
+! jcall BasicItemData__uset_PRICE 2
+! jcall BasicItemData__uset_PRODUCEDBY 2
+! jcall BasicItemData__uset_PRODUCTIONDATE 2
+! jcall BasicItemData__uset_SMALLIMAGE 2
+! jcall BasicItemData__uset_SPECIALS 2
+! jcall BasicItemData__uset_STARTPRODUCTIONDATE 2
+! jcall BasicItemData__uset_SUMMARY 2
+! jcall BasicItemData__uset_TOTAL 2
+! jcall BasicItemData__uset_TYPE 2
+! jcall BasicItemData__uset_WEIGHT 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

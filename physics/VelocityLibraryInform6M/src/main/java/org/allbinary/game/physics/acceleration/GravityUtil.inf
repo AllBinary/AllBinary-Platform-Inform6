@@ -1,0 +1,93 @@
+! jpackage org.allbinary.game.physics.acceleration
+! jclass GravityUtil extends Object
+! jfield GravityUtil GAME_GRAVITY_VELOCITY MAX_GAME_VELOCITY
+Global GravityUtil__sinit = 0;
+Global GravityUtil__sv_instance = 0;
+! jfn GravityUtil__sget_instance 0
+[ GravityUtil__sget_instance;
+    GravityUtil__clinit();
+    return GravityUtil__sv_instance;
+    return 0;
+];
+! jfn GravityUtil__sset_instance 1
+[ GravityUtil__sset_instance v;
+    GravityUtil__clinit();
+    GravityUtil__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn GravityUtil__clinit 0
+[ GravityUtil__clinit;
+    if ((GravityUtil__sinit ~= 0)) {
+        return 0;
+    }
+    GravityUtil__sinit = 1;
+    Object__clinit();
+    GravityUtil__sv_instance = GravityUtil__new_0();
+    return 0;
+    return 0;
+];
+! jfn GravityUtil__initFields 1
+[ GravityUtil__initFields this;
+    GravityUtil__uset_GAME_GRAVITY_VELOCITY(this, 1800);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GravityUtil__uset_MAX_GAME_VELOCITY(this, 18000);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GravityUtil__init_0 1
+[ GravityUtil__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return GravityUtil__initFields(this);
+    return 0;
+];
+! jfn GravityUtil__new_0 0
+[ GravityUtil__new_0 this;
+    GravityUtil__clinit();
+    this = jnew(jcid_GravityUtil, jsize_GravityUtil);
+    GravityUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn GravityUtil__s_getInstance_0 0
+[ GravityUtil__s_getInstance_0;
+    GravityUtil__clinit();
+    return GravityUtil__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn GravityUtil__m_process_2__pOI 3
+[ GravityUtil__m_process_2__pOI this p_velocityProperties p_customGravity l_velocityProperties l_customGravity;
+    l_velocityProperties = p_velocityProperties;
+    l_customGravity = p_customGravity;
+    jm_addint_1__hI(jm_getVelocityYBasicDecimalP_0(l_velocityProperties), l_customGravity);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall GravityUtil__clinit 0
+! jcall GravityUtil__initFields 1
+! jcall GravityUtil__init_0 1
+! jcall GravityUtil__new_0 0
+! jcall GravityUtil__sget_instance 0
+! jcall GravityUtil__uset_GAME_GRAVITY_VELOCITY 2
+! jcall GravityUtil__uset_MAX_GAME_VELOCITY 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jm_addint_1__hI 2
+! jcall jm_getVelocityYBasicDecimalP_0 1
+! jcall jnew 2
+

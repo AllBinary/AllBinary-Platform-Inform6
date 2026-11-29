@@ -1,0 +1,101 @@
+! jpackage org.allbinary.logic.io.file
+! jclass FileUnamedUtil extends Object
+! jfield FileUnamedUtil commonSeps
+Global FileUnamedUtil__sinit = 0;
+Global FileUnamedUtil__sv_instance = 0;
+! jfn FileUnamedUtil__sget_instance 0
+[ FileUnamedUtil__sget_instance;
+    FileUnamedUtil__clinit();
+    return FileUnamedUtil__sv_instance;
+    return 0;
+];
+! jfn FileUnamedUtil__sset_instance 1
+[ FileUnamedUtil__sset_instance v;
+    FileUnamedUtil__clinit();
+    FileUnamedUtil__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn FileUnamedUtil__clinit 0
+[ FileUnamedUtil__clinit;
+    if ((FileUnamedUtil__sinit ~= 0)) {
+        return 0;
+    }
+    FileUnamedUtil__sinit = 1;
+    Object__clinit();
+    FileUnamedUtil__sv_instance = FileUnamedUtil__new_0();
+    return 0;
+    return 0;
+];
+! jfn FileUnamedUtil__initFields 1
+[ FileUnamedUtil__initFields this;
+    FileUnamedUtil__uset_commonSeps(this, CommonSeps__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn FileUnamedUtil__init_0 1
+[ FileUnamedUtil__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return FileUnamedUtil__initFields(this);
+    return 0;
+];
+! jfn FileUnamedUtil__new_0 0
+[ FileUnamedUtil__new_0 this;
+    FileUnamedUtil__clinit();
+    this = jnew(jcid_FileUnamedUtil, jsize_FileUnamedUtil);
+    FileUnamedUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn FileUnamedUtil__s_getInstance_0 0
+[ FileUnamedUtil__s_getInstance_0;
+    FileUnamedUtil__clinit();
+    return FileUnamedUtil__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn FileUnamedUtil__m_process_1__pS 2
+[ FileUnamedUtil__m_process_1__pS this p_string l_string l_simplifiedString;
+    l_string = p_string;
+    l_simplifiedString = jm_toLowerCase_0(l_string);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_simplifiedString = jm_replace_2__hSS(l_simplifiedString, jgetf_SPACE(FileUnamedUtil__uget_commonSeps(this)), jgetf_UNDERSCORE(FileUnamedUtil__uget_commonSeps(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_simplifiedString = jm_replace_2__hSS(l_simplifiedString, jgetf_DASH(FileUnamedUtil__uget_commonSeps(this)), jgetf_UNDERSCORE(FileUnamedUtil__uget_commonSeps(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_simplifiedString;
+    return 0;
+    return 0;
+];
+! jcall CommonSeps__s_getInstance_0 0
+! jcall FileUnamedUtil__clinit 0
+! jcall FileUnamedUtil__initFields 1
+! jcall FileUnamedUtil__init_0 1
+! jcall FileUnamedUtil__new_0 0
+! jcall FileUnamedUtil__sget_instance 0
+! jcall FileUnamedUtil__uget_commonSeps 1
+! jcall FileUnamedUtil__uset_commonSeps 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jgetf_DASH 1
+! jcall jgetf_SPACE 1
+! jcall jgetf_UNDERSCORE 1
+! jcall jm_replace_2__hSS 3
+! jcall jm_toLowerCase_0 1
+! jcall jnew 2
+

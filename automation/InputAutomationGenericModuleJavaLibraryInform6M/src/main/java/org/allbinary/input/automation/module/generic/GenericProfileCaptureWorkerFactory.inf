@@ -1,0 +1,101 @@
+! jpackage org.allbinary.input.automation.module.generic
+! jclass GenericProfileCaptureWorkerFactory extends Object
+Global GenericProfileCaptureWorkerFactory__sinit = 0;
+! jfn GenericProfileCaptureWorkerFactory__clinit 0
+[ GenericProfileCaptureWorkerFactory__clinit;
+    if ((GenericProfileCaptureWorkerFactory__sinit ~= 0)) {
+        return 0;
+    }
+    GenericProfileCaptureWorkerFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn GenericProfileCaptureWorkerFactory__initFields 1
+[ GenericProfileCaptureWorkerFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn GenericProfileCaptureWorkerFactory__init_0 1
+[ GenericProfileCaptureWorkerFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GenericProfileCaptureWorkerFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn GenericProfileCaptureWorkerFactory__new_0 0
+[ GenericProfileCaptureWorkerFactory__new_0 this;
+    GenericProfileCaptureWorkerFactory__clinit();
+    this = jnew(jcid_GenericProfileCaptureWorkerFactory, jsize_GenericProfileCaptureWorkerFactory);
+    GenericProfileCaptureWorkerFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn GenericProfileCaptureWorkerFactory__s_getInstance_1__pO 1
+[ GenericProfileCaptureWorkerFactory__s_getInstance_1__pO p_genericProfile l_genericProfile l_vector l_size l_index jfirst_N68048 l_genericProfileDataWorkerType;
+    GenericProfileCaptureWorkerFactory__clinit();
+    l_genericProfile = p_genericProfile;
+    l_vector = jm_getGenericProfileDataWorkerTypeVector_0(l_genericProfile);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_size = jm_size_0(l_vector);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_index = 0;
+    jfirst_N68048 = 1;
+    while (1) {
+        if ((~~ jfirst_N68048)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N68048 = 0;
+        if ((~~ (l_index < l_size))) {
+            break;
+        }
+        l_genericProfileDataWorkerType = jm_get_1__hI(l_vector, l_index);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if ((l_genericProfileDataWorkerType == GenericProfileDataWorkerType__sget_SCREEN_CAPTURE())) {
+            return ScreenCaptureImagesWorker__new_0();
+        }
+        else if ((l_genericProfileDataWorkerType == GenericProfileDataWorkerType__sget_SAVED_CAPTURE())) {
+            return SavedCaptureImagesWorker__new_1(l_genericProfileDataWorkerType);
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jthrow(Exception__new_1(jr_str(jr_lit(jls_37b5eda8c818f19d))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_37b5eda8c818f19d 78 111 32 67 97 112 116 117 114 101 87 111 114 107 101 114 73 110 116 101 114 102 97 99 101 32 115 112 101 99 105 102 105 101 100 32 105 110 32 71 101 110 101 114 105 99 80 114 111 102 105 108 101
+! jcall Exception__new_1 1
+! jcall GenericProfileCaptureWorkerFactory__clinit 0
+! jcall GenericProfileCaptureWorkerFactory__initFields 1
+! jcall GenericProfileCaptureWorkerFactory__init_0 1
+! jcall GenericProfileDataWorkerType__sget_SAVED_CAPTURE 0
+! jcall GenericProfileDataWorkerType__sget_SCREEN_CAPTURE 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall SavedCaptureImagesWorker__new_1 1
+! jcall ScreenCaptureImagesWorker__new_0 0
+! jcall jm_getGenericProfileDataWorkerTypeVector_0 1
+! jcall jm_get_1__hI 2
+! jcall jm_size_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jthrow 1
+

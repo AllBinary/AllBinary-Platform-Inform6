@@ -1,0 +1,170 @@
+! jpackage org.allbinary.logic.string
+! jclass StringUtil extends Object
+! jfield StringUtil INIT_STRING NULL_STRING EMPTY_STRING ONE_EMPTY_STRING_ARRAY ONE_EMPTY_STRING_ARRAY_OF_ARRAYS stringArray
+Global StringUtil__sinit = 0;
+Global StringUtil__sv_instance = 0;
+! jfn StringUtil__sget_instance 0
+[ StringUtil__sget_instance;
+    StringUtil__clinit();
+    return StringUtil__sv_instance;
+    return 0;
+];
+! jfn StringUtil__sset_instance 1
+[ StringUtil__sset_instance v;
+    StringUtil__clinit();
+    StringUtil__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn StringUtil__clinit 0
+[ StringUtil__clinit;
+    if ((StringUtil__sinit ~= 0)) {
+        return 0;
+    }
+    StringUtil__sinit = 1;
+    Object__clinit();
+    StringUtil__sv_instance = StringUtil__new_0();
+    return 0;
+    return 0;
+];
+! jfn StringUtil__initFields 1
+[ StringUtil__initFields this;
+    StringUtil__uset_INIT_STRING(this, jr_newString1(jr_str(jr_lit(jls_d41d8cd98f00b204))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    StringUtil__uset_NULL_STRING(this, jr_str(jr_lit(jls_37a6259cc0c1dae2)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    StringUtil__uset_EMPTY_STRING(this, jr_str(jr_lit(jls_d41d8cd98f00b204)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    StringUtil__uset_ONE_EMPTY_STRING_ARRAY(this, jr_ai1(jr_newArray(1), 0, StringUtil__uget_EMPTY_STRING(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    StringUtil__uset_ONE_EMPTY_STRING_ARRAY_OF_ARRAYS(this, jr_newArray2(0, 0));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    StringUtil__uset_stringArray(this, jr_newArray(0));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn StringUtil__s_getInstance_0 0
+[ StringUtil__s_getInstance_0;
+    StringUtil__clinit();
+    return StringUtil__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn StringUtil__init_0 1
+[ StringUtil__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    StringUtil__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn StringUtil__new_0 0
+[ StringUtil__new_0 this;
+    StringUtil__clinit();
+    this = jnew(jcid_StringUtil, jsize_StringUtil);
+    StringUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn StringUtil__m_getNonNull_1__pS 2
+[ StringUtil__m_getNonNull_1__pS this p_string l_string;
+    l_string = p_string;
+    return l_string;
+    return 0;
+    return 0;
+];
+! jfn StringUtil__m_getArrayInstance_0 1
+[ StringUtil__m_getArrayInstance_0 this;
+    return StringUtil__uget_stringArray(this);
+    return 0;
+    return 0;
+];
+! jfn StringUtil__m_count_2__pSC 3
+[ StringUtil__m_count_2__pSC this p_string p_aChar l_string l_aChar l_count l_size l_index jfirst_N66891;
+    l_string = p_string;
+    l_aChar = p_aChar;
+    l_count = 0;
+    l_size = jm_length_0(l_string);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_index = 0;
+    jfirst_N66891 = 1;
+    while (1) {
+        if ((~~ jfirst_N66891)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N66891 = 0;
+        if ((~~ (l_index < l_size))) {
+            break;
+        }
+        if ((jm_charAt_1__hI(l_string, l_index) == l_aChar)) {
+            l_count = (l_count + 1);
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_count;
+    return 0;
+    return 0;
+];
+! jfn StringUtil__m_toString_1__pO 2
+[ StringUtil__m_toString_1__pO this p_anyType l_anyType;
+    l_anyType = p_anyType;
+    if ((l_anyType ~= 0)) {
+        return jm_toString_0(l_anyType);
+    }
+    else {
+        return StringUtil__uget_NULL_STRING(this);
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_37a6259cc0c1dae2 110 117 108 108
+! jstr jls_d41d8cd98f00b204
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StringUtil__clinit 0
+! jcall StringUtil__initFields 1
+! jcall StringUtil__init_0 1
+! jcall StringUtil__new_0 0
+! jcall StringUtil__sget_instance 0
+! jcall StringUtil__uget_EMPTY_STRING 1
+! jcall StringUtil__uget_NULL_STRING 1
+! jcall StringUtil__uget_stringArray 1
+! jcall StringUtil__uset_EMPTY_STRING 2
+! jcall StringUtil__uset_INIT_STRING 2
+! jcall StringUtil__uset_NULL_STRING 2
+! jcall StringUtil__uset_ONE_EMPTY_STRING_ARRAY 2
+! jcall StringUtil__uset_ONE_EMPTY_STRING_ARRAY_OF_ARRAYS 2
+! jcall StringUtil__uset_stringArray 2
+! jcall jm_charAt_1__hI 2
+! jcall jm_length_0 1
+! jcall jm_toString_0 1
+! jcall jnew 2
+! jcall jr_ai1 3
+! jcall jr_lit 1
+! jcall jr_newArray 1
+! jcall jr_newArray2 2
+! jcall jr_newString1 1
+! jcall jr_str 1
+

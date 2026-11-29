@@ -1,0 +1,80 @@
+! jpackage org.allbinary.logic.math
+! jclass ScaleFactorFactory extends Object
+! jfield ScaleFactorFactory DEFAULT_SCALE_FACTOR DEFAULT_SCALE_VALUE
+Global ScaleFactorFactory__sinit = 0;
+Global ScaleFactorFactory__sv_instance = 0;
+! jfn ScaleFactorFactory__sget_instance 0
+[ ScaleFactorFactory__sget_instance;
+    ScaleFactorFactory__clinit();
+    return ScaleFactorFactory__sv_instance;
+    return 0;
+];
+! jfn ScaleFactorFactory__sset_instance 1
+[ ScaleFactorFactory__sset_instance v;
+    ScaleFactorFactory__clinit();
+    ScaleFactorFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn ScaleFactorFactory__clinit 0
+[ ScaleFactorFactory__clinit;
+    if ((ScaleFactorFactory__sinit ~= 0)) {
+        return 0;
+    }
+    ScaleFactorFactory__sinit = 1;
+    Object__clinit();
+    ScaleFactorFactory__sv_instance = ScaleFactorFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn ScaleFactorFactory__initFields 1
+[ ScaleFactorFactory__initFields this;
+    ScaleFactorFactory__uset_DEFAULT_SCALE_FACTOR(this, 10);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ScaleFactorFactory__uset_DEFAULT_SCALE_VALUE(this, 1024);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ScaleFactorFactory__init_0 1
+[ ScaleFactorFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return ScaleFactorFactory__initFields(this);
+    return 0;
+];
+! jfn ScaleFactorFactory__new_0 0
+[ ScaleFactorFactory__new_0 this;
+    ScaleFactorFactory__clinit();
+    this = jnew(jcid_ScaleFactorFactory, jsize_ScaleFactorFactory);
+    ScaleFactorFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ScaleFactorFactory__s_getInstance_0 0
+[ ScaleFactorFactory__s_getInstance_0;
+    ScaleFactorFactory__clinit();
+    return ScaleFactorFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall ScaleFactorFactory__clinit 0
+! jcall ScaleFactorFactory__initFields 1
+! jcall ScaleFactorFactory__init_0 1
+! jcall ScaleFactorFactory__new_0 0
+! jcall ScaleFactorFactory__sget_instance 0
+! jcall ScaleFactorFactory__uset_DEFAULT_SCALE_FACTOR 2
+! jcall ScaleFactorFactory__uset_DEFAULT_SCALE_VALUE 2
+! jcall jnew 2
+

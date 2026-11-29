@@ -1,0 +1,74 @@
+! jpackage org.allbinary.animation.image
+! jclass BottomToTopImageAnimationFactory extends BaseImageAnimationFactory
+Global BottomToTopImageAnimationFactory__sinit = 0;
+! jfn BottomToTopImageAnimationFactory__clinit 0
+[ BottomToTopImageAnimationFactory__clinit;
+    if ((BottomToTopImageAnimationFactory__sinit ~= 0)) {
+        return 0;
+    }
+    BottomToTopImageAnimationFactory__sinit = 1;
+    BaseImageAnimationFactory__clinit();
+    return 0;
+    return 0;
+];
+! jfn BottomToTopImageAnimationFactory__initFields 1
+[ BottomToTopImageAnimationFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn BottomToTopImageAnimationFactory__init_2 3
+[ BottomToTopImageAnimationFactory__init_2 this p_image p_animationBehaviorFactory l_image l_animationBehaviorFactory;
+    l_image = p_image;
+    l_animationBehaviorFactory = p_animationBehaviorFactory;
+    BaseImageAnimationFactory__init_7(this, l_image, PrimitiveIntUtil__s_getArrayInstance_0(), jm_getWidth_0(l_image), jm_getHeight_0(l_image), 0, 0, l_animationBehaviorFactory);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BottomToTopImageAnimationFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn BottomToTopImageAnimationFactory__new_2 2
+[ BottomToTopImageAnimationFactory__new_2 p_image p_animationBehaviorFactory this;
+    BottomToTopImageAnimationFactory__clinit();
+    this = jnew(jcid_BottomToTopImageAnimationFactory, jsize_BottomToTopImageAnimationFactory);
+    BottomToTopImageAnimationFactory__init_2(this, p_image, p_animationBehaviorFactory);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn BottomToTopImageAnimationFactory__m_getInstance_1__pI 2
+[ BottomToTopImageAnimationFactory__m_getInstance_1__pI this p_instanceId l_instanceId l_scaledImage;
+    l_instanceId = p_instanceId;
+    l_scaledImage = jm_createImage_5__hUIIII(BottomToTopImageAnimationFactory__uget_animationFactoryImageScaleUtil(this), jm_getImage_0(this), jgetf_width(BottomToTopImageAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_height(BottomToTopImageAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_scaleWidth(BottomToTopImageAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(BottomToTopImageAnimationFactory__uget_scaleProperties(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return BottomToTopImageAnimation__new_2(l_scaledImage, jm_getOrCreateInstance_0(BottomToTopImageAnimationFactory__uget_animationBehaviorFactory(this)));
+    return 0;
+    return 0;
+];
+! jcall BaseImageAnimationFactory__clinit 0
+! jcall BaseImageAnimationFactory__init_7 8
+! jcall BottomToTopImageAnimationFactory__clinit 0
+! jcall BottomToTopImageAnimationFactory__initFields 1
+! jcall BottomToTopImageAnimationFactory__init_2 3
+! jcall BottomToTopImageAnimationFactory__uget_animationBehaviorFactory 1
+! jcall BottomToTopImageAnimationFactory__uget_animationFactoryImageScaleUtil 1
+! jcall BottomToTopImageAnimationFactory__uget_animationFactoryInitializationVisitor 1
+! jcall BottomToTopImageAnimationFactory__uget_scaleProperties 1
+! jcall BottomToTopImageAnimation__new_2 2
+! jcall PrimitiveIntUtil__s_getArrayInstance_0 0
+! jcall jgetf_height 1
+! jcall jgetf_scaleHeight 1
+! jcall jgetf_scaleWidth 1
+! jcall jgetf_width 1
+! jcall jm_createImage_5__hUIIII 6
+! jcall jm_getHeight_0 1
+! jcall jm_getImage_0 1
+! jcall jm_getOrCreateInstance_0 1
+! jcall jm_getWidth_0 1
+! jcall jnew 2
+

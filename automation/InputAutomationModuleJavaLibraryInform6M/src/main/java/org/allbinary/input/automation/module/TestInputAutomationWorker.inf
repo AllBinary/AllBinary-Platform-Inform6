@@ -1,0 +1,98 @@
+! jpackage org.allbinary.input.automation.module
+! jclass TestInputAutomationWorker extends Object
+! jfield TestInputAutomationWorker captureWorker imageComparisonWorker motionRectanglesWorker changedPixelsImageComparisonResultsWorker saveMotionRectanglesAsImagesWorker moveMouseToFirstMotionRectanglesResultsWorker
+Global TestInputAutomationWorker__sinit = 0;
+! jfn TestInputAutomationWorker__clinit 0
+[ TestInputAutomationWorker__clinit;
+    if ((TestInputAutomationWorker__sinit ~= 0)) {
+        return 0;
+    }
+    TestInputAutomationWorker__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn TestInputAutomationWorker__initFields 1
+[ TestInputAutomationWorker__initFields this;
+    return 0;
+    return 0;
+];
+! jfn TestInputAutomationWorker__init_0 1
+[ TestInputAutomationWorker__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TestInputAutomationWorker__initFields(this);
+    TestInputAutomationWorker__uset_captureWorker(this, ScreenCaptureImagesWorker__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TestInputAutomationWorker__uset_changedPixelsImageComparisonResultsWorker(this, SaveImageComparisonWorker__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TestInputAutomationWorker__uset_saveMotionRectanglesAsImagesWorker(this, SaveMotionRectanglesResultsWorker__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TestInputAutomationWorker__uset_moveMouseToFirstMotionRectanglesResultsWorker(this, TestInputForMotionRectanglesResultsWorker__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_addListenerInterface_1__hO(TestInputAutomationWorker__uget_motionRectanglesWorker(this), TestInputAutomationWorker__uget_saveMotionRectanglesAsImagesWorker(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_addListenerInterface_1__hO(TestInputAutomationWorker__uget_motionRectanglesWorker(this), TestInputAutomationWorker__uget_moveMouseToFirstMotionRectanglesResultsWorker(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_addListenerInterface_1__hO(TestInputAutomationWorker__uget_imageComparisonWorker(this), TestInputAutomationWorker__uget_changedPixelsImageComparisonResultsWorker(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_addListenerInterface_1__hO(TestInputAutomationWorker__uget_imageComparisonWorker(this), TestInputAutomationWorker__uget_motionRectanglesWorker(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_addListenerInterface_1__hO(TestInputAutomationWorker__uget_captureWorker(this), TestInputAutomationWorker__uget_imageComparisonWorker(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TestInputAutomationWorker__new_0 0
+[ TestInputAutomationWorker__new_0 this;
+    TestInputAutomationWorker__clinit();
+    this = jnew(jcid_TestInputAutomationWorker, jsize_TestInputAutomationWorker);
+    TestInputAutomationWorker__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall SaveImageComparisonWorker__new_0 0
+! jcall SaveMotionRectanglesResultsWorker__new_0 0
+! jcall ScreenCaptureImagesWorker__new_0 0
+! jcall TestInputAutomationWorker__clinit 0
+! jcall TestInputAutomationWorker__initFields 1
+! jcall TestInputAutomationWorker__init_0 1
+! jcall TestInputAutomationWorker__uget_captureWorker 1
+! jcall TestInputAutomationWorker__uget_changedPixelsImageComparisonResultsWorker 1
+! jcall TestInputAutomationWorker__uget_imageComparisonWorker 1
+! jcall TestInputAutomationWorker__uget_motionRectanglesWorker 1
+! jcall TestInputAutomationWorker__uget_moveMouseToFirstMotionRectanglesResultsWorker 1
+! jcall TestInputAutomationWorker__uget_saveMotionRectanglesAsImagesWorker 1
+! jcall TestInputAutomationWorker__uset_captureWorker 2
+! jcall TestInputAutomationWorker__uset_changedPixelsImageComparisonResultsWorker 2
+! jcall TestInputAutomationWorker__uset_moveMouseToFirstMotionRectanglesResultsWorker 2
+! jcall TestInputAutomationWorker__uset_saveMotionRectanglesAsImagesWorker 2
+! jcall TestInputForMotionRectanglesResultsWorker__new_0 0
+! jcall jm_addListenerInterface_1__hO 2
+! jcall jnew 2
+

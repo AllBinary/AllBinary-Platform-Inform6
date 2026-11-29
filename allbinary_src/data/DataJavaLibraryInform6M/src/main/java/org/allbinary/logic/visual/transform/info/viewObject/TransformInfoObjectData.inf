@@ -1,0 +1,85 @@
+! jpackage org.allbinary.logic.visual.transform.info.viewObject
+! jclass TransformInfoObjectData extends Object
+! jfield TransformInfoObjectData UNCRYPTED_EXTENSION ENCRYPTED_EXTENSION
+Global TransformInfoObjectData__sinit = 0;
+Global TransformInfoObjectData__sv_instance = 0;
+! jfn TransformInfoObjectData__sget_instance 0
+[ TransformInfoObjectData__sget_instance;
+    TransformInfoObjectData__clinit();
+    return TransformInfoObjectData__sv_instance;
+    return 0;
+];
+! jfn TransformInfoObjectData__sset_instance 1
+[ TransformInfoObjectData__sset_instance v;
+    TransformInfoObjectData__clinit();
+    TransformInfoObjectData__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn TransformInfoObjectData__clinit 0
+[ TransformInfoObjectData__clinit;
+    if ((TransformInfoObjectData__sinit ~= 0)) {
+        return 0;
+    }
+    TransformInfoObjectData__sinit = 1;
+    Object__clinit();
+    TransformInfoObjectData__sv_instance = TransformInfoObjectData__new_0();
+    return 0;
+    return 0;
+];
+! jfn TransformInfoObjectData__initFields 1
+[ TransformInfoObjectData__initFields this;
+    TransformInfoObjectData__uset_UNCRYPTED_EXTENSION(this, jr_str(jr_lit(jls_a2f2ed4f8ebc2cbb)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TransformInfoObjectData__uset_ENCRYPTED_EXTENSION(this, jr_str(jr_lit(jls_8fe07056d5ef1e6a)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TransformInfoObjectData__s_getInstance_0 0
+[ TransformInfoObjectData__s_getInstance_0;
+    TransformInfoObjectData__clinit();
+    return TransformInfoObjectData__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn TransformInfoObjectData__init_0 1
+[ TransformInfoObjectData__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TransformInfoObjectData__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn TransformInfoObjectData__new_0 0
+[ TransformInfoObjectData__new_0 this;
+    TransformInfoObjectData__clinit();
+    this = jnew(jcid_TransformInfoObjectData, jsize_TransformInfoObjectData);
+    TransformInfoObjectData__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jstr jls_8fe07056d5ef1e6a 97 98 119
+! jstr jls_a2f2ed4f8ebc2cbb 99 108 97 115 115
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall TransformInfoObjectData__clinit 0
+! jcall TransformInfoObjectData__initFields 1
+! jcall TransformInfoObjectData__init_0 1
+! jcall TransformInfoObjectData__new_0 0
+! jcall TransformInfoObjectData__sget_instance 0
+! jcall TransformInfoObjectData__uset_ENCRYPTED_EXTENSION 2
+! jcall TransformInfoObjectData__uset_UNCRYPTED_EXTENSION 2
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

@@ -1,0 +1,116 @@
+! jpackage org.allbinary.animation.image
+! jclass AdjustedImageAnimation extends ImageAnimation
+! jfield AdjustedImageAnimation dx dy
+Global AdjustedImageAnimation__sinit = 0;
+! jfn AdjustedImageAnimation__clinit 0
+[ AdjustedImageAnimation__clinit;
+    if ((AdjustedImageAnimation__sinit ~= 0)) {
+        return 0;
+    }
+    AdjustedImageAnimation__sinit = 1;
+    ImageAnimation__clinit();
+    return 0;
+    return 0;
+];
+! jfn AdjustedImageAnimation__initFields 1
+[ AdjustedImageAnimation__initFields this;
+    return 0;
+    return 0;
+];
+! jfn AdjustedImageAnimation__init_4 5
+[ AdjustedImageAnimation__init_4 this p_image p_dx p_dy p_animationBehavior l_image l_dx l_dy l_animationBehavior;
+    l_image = p_image;
+    l_dx = p_dx;
+    l_dy = p_dy;
+    l_animationBehavior = p_animationBehavior;
+    ImageAnimation__init_2(this, l_image, l_animationBehavior);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AdjustedImageAnimation__initFields(this);
+    jm_init_2__hII(this, l_dx, l_dy);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AdjustedImageAnimation__new_4 4
+[ AdjustedImageAnimation__new_4 p_image p_dx p_dy p_animationBehavior this;
+    AdjustedImageAnimation__clinit();
+    this = jnew(jcid_AdjustedImageAnimation, jsize_AdjustedImageAnimation);
+    AdjustedImageAnimation__init_4(this, p_image, p_dx, p_dy, p_animationBehavior);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AdjustedImageAnimation__m_init_2__pII 3
+[ AdjustedImageAnimation__m_init_2__pII this p_dx p_dy l_dx l_dy;
+    l_dx = p_dx;
+    l_dy = p_dy;
+    jm_setDx_1__hI(this, l_dx);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setDy_1__hI(this, l_dy);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AdjustedImageAnimation__m_paintXY_3__pOII 4
+[ AdjustedImageAnimation__m_paintXY_3__pOII this p_graphics p_x p_y l_graphics l_x l_y;
+    l_graphics = p_graphics;
+    l_x = p_x;
+    l_y = p_y;
+    ImageAnimation__m_paintXY_3__hOII(this, l_graphics, (l_x + AdjustedImageAnimation__uget_dx(this)), (l_y + AdjustedImageAnimation__uget_dy(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AdjustedImageAnimation__m_setDx_1__pI 2
+[ AdjustedImageAnimation__m_setDx_1__pI this p_dx l_dx;
+    l_dx = p_dx;
+    AdjustedImageAnimation__uset_dx(this, l_dx);
+    return 0;
+    return 0;
+];
+! jfn AdjustedImageAnimation__m_getDx_0 1
+[ AdjustedImageAnimation__m_getDx_0 this;
+    return AdjustedImageAnimation__uget_dx(this);
+    return 0;
+    return 0;
+];
+! jfn AdjustedImageAnimation__m_setDy_1__pI 2
+[ AdjustedImageAnimation__m_setDy_1__pI this p_dy l_dy;
+    l_dy = p_dy;
+    AdjustedImageAnimation__uset_dy(this, l_dy);
+    return 0;
+    return 0;
+];
+! jfn AdjustedImageAnimation__m_getDy_0 1
+[ AdjustedImageAnimation__m_getDy_0 this;
+    return AdjustedImageAnimation__uget_dy(this);
+    return 0;
+    return 0;
+];
+! jcall AdjustedImageAnimation__clinit 0
+! jcall AdjustedImageAnimation__initFields 1
+! jcall AdjustedImageAnimation__init_4 5
+! jcall AdjustedImageAnimation__uget_dx 1
+! jcall AdjustedImageAnimation__uget_dy 1
+! jcall AdjustedImageAnimation__uset_dx 2
+! jcall AdjustedImageAnimation__uset_dy 2
+! jcall ImageAnimation__clinit 0
+! jcall ImageAnimation__init_2 3
+! jcall ImageAnimation__m_paintXY_3__hOII 4
+! jcall jm_init_2__hII 3
+! jcall jm_setDx_1__hI 2
+! jcall jm_setDy_1__hI 2
+! jcall jnew 2
+

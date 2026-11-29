@@ -1,0 +1,207 @@
+! jpackage org.allbinary.game.input.event
+! jclass DownKeyEventHandler extends DownKeyEventHandlerBase
+! jfield DownKeyEventHandler playerInputIdFactory
+Global DownKeyEventHandler__sinit = 0;
+Global DownKeyEventHandler__sv_instance = 0;
+! jfn DownKeyEventHandler__sget_instance 0
+[ DownKeyEventHandler__sget_instance;
+    DownKeyEventHandler__clinit();
+    return DownKeyEventHandler__sv_instance;
+    return 0;
+];
+! jfn DownKeyEventHandler__sset_instance 1
+[ DownKeyEventHandler__sset_instance v;
+    DownKeyEventHandler__clinit();
+    DownKeyEventHandler__sv_instance = v;
+    return v;
+    return 0;
+];
+Global DownKeyEventHandler__sv_instanceArray = 0;
+! jfn DownKeyEventHandler__sget_instanceArray 0
+[ DownKeyEventHandler__sget_instanceArray;
+    DownKeyEventHandler__clinit();
+    return DownKeyEventHandler__sv_instanceArray;
+    return 0;
+];
+! jfn DownKeyEventHandler__sset_instanceArray 1
+[ DownKeyEventHandler__sset_instanceArray v;
+    DownKeyEventHandler__clinit();
+    DownKeyEventHandler__sv_instanceArray = v;
+    return v;
+    return 0;
+];
+! jfn DownKeyEventHandler__clinit 0
+[ DownKeyEventHandler__clinit;
+    if ((DownKeyEventHandler__sinit ~= 0)) {
+        return 0;
+    }
+    DownKeyEventHandler__sinit = 1;
+    DownKeyEventHandlerBase__clinit();
+    DownKeyEventHandler__sv_instance = DownKeyEventHandler__new_0();
+    DownKeyEventHandler__sv_instanceArray = jr_ai6(jr_newArray(6), 0, DownKeyEventHandlerBase__new_0(), DownKeyEventHandlerBase__new_0(), DownKeyEventHandlerBase__new_0(), DownKeyEventHandlerBase__new_0(), DownKeyEventHandlerBase__new_0(), DownKeyEventHandlerBase__new_0());
+    return 0;
+    return 0;
+];
+! jfn DownKeyEventHandler__initFields 1
+[ DownKeyEventHandler__initFields this;
+    DownKeyEventHandler__uset_playerInputIdFactory(this, LocalPlayerInputIdFactory__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn DownKeyEventHandler__s_getInstance_0 0
+[ DownKeyEventHandler__s_getInstance_0;
+    DownKeyEventHandler__clinit();
+    return DownKeyEventHandler__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn DownKeyEventHandler__m_getInstanceForDevice_1__pI 2
+[ DownKeyEventHandler__m_getInstanceForDevice_1__pI this p_deviceId l_deviceId l_playerInputId;
+    l_deviceId = p_deviceId;
+    l_playerInputId = jm_getPlayerForDevice_1__hI(DownKeyEventHandler__uget_playerInputIdFactory(this), l_deviceId);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return jr_aget(DownKeyEventHandler__sget_instanceArray(), l_playerInputId);
+    return 0;
+    return 0;
+];
+! jfn DownKeyEventHandler__m_getInstanceForPlayer_1__pI 2
+[ DownKeyEventHandler__m_getInstanceForPlayer_1__pI this p_playerInputId l_playerInputId;
+    l_playerInputId = p_playerInputId;
+    return jr_aget(DownKeyEventHandler__sget_instanceArray(), l_playerInputId);
+    return 0;
+    return 0;
+];
+! jfn DownKeyEventHandler__init_0 1
+[ DownKeyEventHandler__init_0 this;
+    DownKeyEventHandlerBase__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    DownKeyEventHandler__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn DownKeyEventHandler__new_0 0
+[ DownKeyEventHandler__new_0 this;
+    DownKeyEventHandler__clinit();
+    this = jnew(jcid_DownKeyEventHandler, jsize_DownKeyEventHandler);
+    DownKeyEventHandler__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn DownKeyEventHandler__m_removeAllListeners_0 1
+[ DownKeyEventHandler__m_removeAllListeners_0 this l_index jfirst_N67451;
+    DownKeyEventHandlerBase__m_removeAllListeners_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_index = (jr_alen(DownKeyEventHandler__sget_instanceArray()) - 1);
+    jfirst_N67451 = 1;
+    while (1) {
+        if ((~~ jfirst_N67451)) {
+            l_index = (l_index - 1);
+        }
+        jfirst_N67451 = 0;
+        if ((~~ (l_index >= 0))) {
+            break;
+        }
+        jm_removeAllListeners_0(jr_aget(DownKeyEventHandler__sget_instanceArray(), l_index));
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO 2
+[ DownKeyEventHandler__m_removeListenerSingleThreaded_1__pO this p_eventListenerInterface l_eventListenerInterface l_index jfirst_N67652;
+    l_eventListenerInterface = p_eventListenerInterface;
+    DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO(this, l_eventListenerInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_index = (jr_alen(DownKeyEventHandler__sget_instanceArray()) - 1);
+    jfirst_N67652 = 1;
+    while (1) {
+        if ((~~ jfirst_N67652)) {
+            l_index = (l_index - 1);
+        }
+        jfirst_N67652 = 0;
+        if ((~~ (l_index >= 0))) {
+            break;
+        }
+        jm_removeListenerSingleThreaded_1__hO(jr_aget(DownKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface);
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn DownKeyEventHandler__m_removeListener_1__pO 2
+[ DownKeyEventHandler__m_removeListener_1__pO this p_eventListenerInterface l_eventListenerInterface l_index jfirst_N67884;
+    l_eventListenerInterface = p_eventListenerInterface;
+    DownKeyEventHandlerBase__m_removeListener_1__hO(this, l_eventListenerInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_index = (jr_alen(DownKeyEventHandler__sget_instanceArray()) - 1);
+    jfirst_N67884 = 1;
+    while (1) {
+        if ((~~ jfirst_N67884)) {
+            l_index = (l_index - 1);
+        }
+        jfirst_N67884 = 0;
+        if ((~~ (l_index >= 0))) {
+            break;
+        }
+        jm_removeListener_1__hO(jr_aget(DownKeyEventHandler__sget_instanceArray(), l_index), l_eventListenerInterface);
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall DownKeyEventHandlerBase__clinit 0
+! jcall DownKeyEventHandlerBase__init_0 1
+! jcall DownKeyEventHandlerBase__m_removeAllListeners_0 1
+! jcall DownKeyEventHandlerBase__m_removeListenerSingleThreaded_1__hO 2
+! jcall DownKeyEventHandlerBase__m_removeListener_1__hO 2
+! jcall DownKeyEventHandlerBase__new_0 0
+! jcall DownKeyEventHandler__clinit 0
+! jcall DownKeyEventHandler__initFields 1
+! jcall DownKeyEventHandler__init_0 1
+! jcall DownKeyEventHandler__new_0 0
+! jcall DownKeyEventHandler__sget_instance 0
+! jcall DownKeyEventHandler__sget_instanceArray 0
+! jcall DownKeyEventHandler__uget_playerInputIdFactory 1
+! jcall DownKeyEventHandler__uset_playerInputIdFactory 2
+! jcall LocalPlayerInputIdFactory__s_getInstance_0 0
+! jcall jm_getPlayerForDevice_1__hI 2
+! jcall jm_removeAllListeners_0 1
+! jcall jm_removeListenerSingleThreaded_1__hO 2
+! jcall jm_removeListener_1__hO 2
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_ai6 8
+! jcall jr_alen 1
+! jcall jr_newArray 1
+

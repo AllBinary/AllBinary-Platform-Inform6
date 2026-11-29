@@ -1,0 +1,356 @@
+! jpackage org.allbinary.servlet.file
+! jclass UploadFileServlet extends HttpServlet
+! jfield UploadFileServlet logUtil commonStrings requestHashMap fileName
+Global UploadFileServlet__sinit = 0;
+! jfn UploadFileServlet__clinit 0
+[ UploadFileServlet__clinit;
+    if ((UploadFileServlet__sinit ~= 0)) {
+        return 0;
+    }
+    UploadFileServlet__sinit = 1;
+    HttpServlet__clinit();
+    return 0;
+    return 0;
+];
+! jfn UploadFileServlet__initFields 1
+[ UploadFileServlet__initFields this;
+    UploadFileServlet__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UploadFileServlet__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn UploadFileServlet__init_0 1
+[ UploadFileServlet__init_0 this;
+    HttpServlet__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return UploadFileServlet__initFields(this);
+    return 0;
+];
+! jfn UploadFileServlet__new_0 0
+[ UploadFileServlet__new_0 this;
+    UploadFileServlet__clinit();
+    this = jnew(jcid_UploadFileServlet, jsize_UploadFileServlet);
+    UploadFileServlet__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn UploadFileServlet__m_processRequest_2__pOO 3
+[ UploadFileServlet__m_processRequest_2__pOO this p_request p_response l_request l_response l_isError l_inputStream l_filePath l_hashMap l_authenticationHelper l_e jsave_N73397;
+    l_request = p_request;
+    l_response = p_response;
+    l_isError = 0;
+    l_inputStream = 0;
+    while (1) {
+        jm_init_1__hO(BlisketServletUtil__s_getInstance_0(), l_request);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        UploadFileServlet__uset_requestHashMap(this, jm_toHashMap_0(MultipartRequestParams__new_1(l_request)));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_filePath = jm_get_1__hS(UploadFileServlet__uget_requestHashMap(this), jgetf_UPLOAD_TO_FILE_PATH(FileUploadData__s_getInstance_0()));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if ((l_filePath == 0)) {
+            l_isError = 1;
+            jm_sendError_1__hU(l_response, HttpServletResponse__sget_SC_NOT_FOUND());
+            if ((jexc ~= 0)) {
+                break;
+            }
+            return 0;
+        }
+        l_hashMap = jm_createHashMap_0(StdUtil__s_getInstance_0());
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_authenticationHelper = jm_getInstance_2__hOO(AuthenticationHelperFactory__new_0(), l_hashMap, l_request);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if (jm_isAuthenticated_0(l_authenticationHelper)) {
+            if (jm_isAuthorized_2__hOS(AuthenticationHelperUtil__s_getInstance_0(), l_authenticationHelper, l_filePath)) {
+                jm_saveFile_1__hS(this, l_filePath);
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                jm_setContentType_1__hS(l_response, jr_str(jr_lit(jls_46849f4a4904cf0d)));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                jm_write_1__hU(jm_getOutputStream_0(l_response), jm_getBytes_0(jr_str(jr_lit(jls_36f919521848d86b))));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+            }
+            else {
+                l_isError = 1;
+                jm_sendError_2__hUS(l_response, HttpServletResponse__sget_SC_UNAUTHORIZED(), jr_str(jr_lit(jls_e3b637b196b1b129)));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+            }
+        }
+        else {
+            l_isError = 1;
+            jm_sendError_2__hUS(l_response, HttpServletResponse__sget_SC_UNAUTHORIZED(), jr_str(jr_lit(jls_a48df38ec86b366b)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(UploadFileServlet__uget_logUtil(this), jgetf_EXCEPTION(UploadFileServlet__uget_commonStrings(this)), this, jr_str(jr_lit(jls_b01a53067920eb75)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        l_isError = 1;
+        jm_sendError_1__hU(l_response, HttpServletResponse__sget_SC_NOT_FOUND());
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    jsave_N73397 = jexc;
+    jexc = 0;
+    if ((~~ l_isError)) {
+        jm_close_1__hU(StreamUtil__s_getInstance_0(), jm_getOutputStream_0(l_response));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((~~ jm_close_1__hO(StreamUtil__s_getInstance_0(), l_inputStream))) {
+    }
+    if ((jexc == 0)) {
+        jexc = jsave_N73397;
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn UploadFileServlet__m_saveFile_1__pS 2
+[ UploadFileServlet__m_saveFile_1__pS this p_filePath l_filePath l_fileOutputStream l_fileItem l_file l_stringBuffer l_byteArray jsave_N74590;
+    l_filePath = p_filePath;
+    l_fileOutputStream = 0;
+    while (1) {
+        l_fileItem = jm_get_1__hS(UploadFileServlet__uget_requestHashMap(this), jgetf_FILE_DATA(FileUploadData__s_getInstance_0()));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if (((l_fileItem ~= 0) && (jm_getSize_0(l_fileItem) > 1))) {
+            UploadFileServlet__uset_fileName(this, jm_generateFileName_1__hS(HttpRequestUtil__s_getInstance_0(), jm_getName_0(l_fileItem)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+            if ((jm_endsWith_1__hS(l_filePath, jr_str(jr_lit(jls_6666cd76f9695646))) || jm_endsWith_1__hS(l_filePath, jr_str(jr_lit(jls_7f8137798425a7fe))))) {
+                l_filePath = jr_concat(l_filePath, UploadFileServlet__uget_fileName(this));
+            }
+            l_file = AbFile__s_createAbFile_1__hS(jr_concat(URLGLOBALS__s_getWebappPath_0(), l_filePath));
+            if ((jexc ~= 0)) {
+                break;
+            }
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()))) {
+                l_stringBuffer = StringMaker__new_0();
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_c07d0e1ef596cbb0)));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                jm_append_1__hS(l_stringBuffer, UploadFileServlet__uget_fileName(this));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_940bc0d11372b5d0)));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_file));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                jm_putF_3__hSOS(UploadFileServlet__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_str(jr_lit(jls_3a60e14cd06d3196)));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+            }
+            HttpFileUploadUtil__s_log_1__hO(l_fileItem);
+            if ((jexc ~= 0)) {
+                break;
+            }
+            l_byteArray = jm_get_0(l_fileItem);
+            if ((jexc ~= 0)) {
+                break;
+            }
+            if (jm_isFile_0(l_file)) {
+                jm_delete_0(l_file);
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                jm_createNewFile_0(l_file);
+                if ((jexc ~= 0)) {
+                    break;
+                }
+            }
+            l_fileOutputStream = AbFileOutputStream__s_createFromAbFile_1__hO(l_file);
+            if ((jexc ~= 0)) {
+                break;
+            }
+            jm_write_1__hA(l_fileOutputStream, l_byteArray);
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        break;
+    }
+    jsave_N74590 = jexc;
+    jexc = 0;
+    if ((l_fileOutputStream ~= 0)) {
+        jm_close_0(l_fileOutputStream);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc == 0)) {
+        jexc = jsave_N74590;
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn UploadFileServlet__m_doGet_2__pOO 3
+[ UploadFileServlet__m_doGet_2__pOO this p_request p_response l_request l_response;
+    l_request = p_request;
+    l_response = p_response;
+    jm_processRequest_2__hOO(this, l_request, l_response);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn UploadFileServlet__m_doPost_2__pOO 3
+[ UploadFileServlet__m_doPost_2__pOO this p_request p_response l_request l_response;
+    l_request = p_request;
+    l_response = p_response;
+    jm_processRequest_2__hOO(this, l_request, l_response);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn UploadFileServlet__m_getServletInfo_0 1
+[ UploadFileServlet__m_getServletInfo_0 this;
+    return jr_str(jr_lit(jls_4965af55c2023322));
+    return 0;
+    return 0;
+];
+! jstr jls_36f919521848d86b 79 75 33
+! jstr jls_3a60e14cd06d3196 115 97 118 101 70 105 108 101 40 41
+! jstr jls_46849f4a4904cf0d 116 101 120 116 47 112 108 97 105 110
+! jstr jls_4965af55c2023322 85 112 108 111 97 100 32 67 108 111 117 100 32 70 105 108 101 115
+! jstr jls_6666cd76f9695646 47
+! jstr jls_7f8137798425a7fe 92
+! jstr jls_940bc0d11372b5d0 32 78 101 119 32 70 105 108 101 58 32
+! jstr jls_a48df38ec86b366b 80 108 101 97 115 101 32 76 111 103 105 110
+! jstr jls_b01a53067920eb75 112 114 111 99 101 115 115 82 101 113 117 101 115 116 40 41
+! jstr jls_c07d0e1ef596cbb0 85 112 108 111 97 100 101 100 32 70 105 108 101 58 32
+! jstr jls_e3b637b196b1b129 89 111 117 32 97 114 101 32 110 111 116 32 65 117 116 104 111 114 105 122 101 100
+! jcall AbFileOutputStream__s_createFromAbFile_1__hO 1
+! jcall AbFile__s_createAbFile_1__hS 1
+! jcall AuthenticationHelperFactory__new_0 0
+! jcall AuthenticationHelperUtil__s_getInstance_0 0
+! jcall BlisketServletUtil__s_getInstance_0 0
+! jcall CommonStrings__s_getInstance_0 0
+! jcall FileUploadData__s_getInstance_0 0
+! jcall HttpFileUploadUtil__s_log_1__hO 1
+! jcall HttpRequestUtil__s_getInstance_0 0
+! jcall HttpServletResponse__sget_SC_NOT_FOUND 0
+! jcall HttpServletResponse__sget_SC_UNAUTHORIZED 0
+! jcall HttpServlet__clinit 0
+! jcall HttpServlet__init_0 1
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall MultipartRequestParams__new_1 1
+! jcall StdUtil__s_getInstance_0 0
+! jcall StreamUtil__s_getInstance_0 0
+! jcall StringMaker__new_0 0
+! jcall URLGLOBALS__s_getWebappPath_0 0
+! jcall UploadFileServlet__clinit 0
+! jcall UploadFileServlet__initFields 1
+! jcall UploadFileServlet__init_0 1
+! jcall UploadFileServlet__uget_commonStrings 1
+! jcall UploadFileServlet__uget_fileName 1
+! jcall UploadFileServlet__uget_logUtil 1
+! jcall UploadFileServlet__uget_requestHashMap 1
+! jcall UploadFileServlet__uset_commonStrings 2
+! jcall UploadFileServlet__uset_fileName 2
+! jcall UploadFileServlet__uset_logUtil 2
+! jcall UploadFileServlet__uset_requestHashMap 2
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_FILE_DATA 1
+! jcall jgetf_HTTPREQUEST 1
+! jcall jgetf_UPLOAD_TO_FILE_PATH 1
+! jcall jgetf_VIEWERROR 1
+! jcall jm_append_1__hS 2
+! jcall jm_close_0 1
+! jcall jm_close_1__hO 2
+! jcall jm_close_1__hU 2
+! jcall jm_contains_1__hU 2
+! jcall jm_createHashMap_0 1
+! jcall jm_createNewFile_0 1
+! jcall jm_delete_0 1
+! jcall jm_endsWith_1__hS 2
+! jcall jm_generateFileName_1__hS 2
+! jcall jm_getBytes_0 1
+! jcall jm_getInstance_2__hOO 3
+! jcall jm_getName_0 1
+! jcall jm_getOutputStream_0 1
+! jcall jm_getPath_0 1
+! jcall jm_getSize_0 1
+! jcall jm_get_0 1
+! jcall jm_get_1__hS 2
+! jcall jm_init_1__hO 2
+! jcall jm_isAuthenticated_0 1
+! jcall jm_isAuthorized_2__hOS 3
+! jcall jm_isFile_0 1
+! jcall jm_processRequest_2__hOO 3
+! jcall jm_putF_3__hSOS 4
+! jcall jm_put_4__hSOSU 5
+! jcall jm_saveFile_1__hS 2
+! jcall jm_sendError_1__hU 2
+! jcall jm_sendError_2__hUS 3
+! jcall jm_setContentType_1__hS 2
+! jcall jm_toHashMap_0 1
+! jcall jm_toString_0 1
+! jcall jm_write_1__hA 2
+! jcall jm_write_1__hU 2
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_concat 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

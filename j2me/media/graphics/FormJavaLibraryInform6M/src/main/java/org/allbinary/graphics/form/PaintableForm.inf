@@ -1,0 +1,148 @@
+! jpackage org.allbinary.graphics.form
+! jclass PaintableForm extends ABCustomForm
+! jfield PaintableForm canvasStrings rectangle x y formType
+Global PaintableForm__sinit = 0;
+Global PaintableForm__sv_NULL_PAINTABLE_FORM = 0;
+! jfn PaintableForm__sget_NULL_PAINTABLE_FORM 0
+[ PaintableForm__sget_NULL_PAINTABLE_FORM;
+    PaintableForm__clinit();
+    return PaintableForm__sv_NULL_PAINTABLE_FORM;
+    return 0;
+];
+! jfn PaintableForm__sset_NULL_PAINTABLE_FORM 1
+[ PaintableForm__sset_NULL_PAINTABLE_FORM v;
+    PaintableForm__clinit();
+    PaintableForm__sv_NULL_PAINTABLE_FORM = v;
+    return v;
+    return 0;
+];
+! jfn PaintableForm__clinit 0
+[ PaintableForm__clinit;
+    if ((PaintableForm__sinit ~= 0)) {
+        return 0;
+    }
+    PaintableForm__sinit = 1;
+    ABCustomForm__clinit();
+    PaintableForm__sv_NULL_PAINTABLE_FORM = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    return 0;
+    return 0;
+];
+! jfn PaintableForm__initFields 1
+[ PaintableForm__initFields this;
+    PaintableForm__uset_canvasStrings(this, CanvasStrings__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PaintableForm__uset_rectangle(this, RectangleFactory__sget_SINGLETON());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PaintableForm__uset_formType(this, jgetf_NULL_FORM_TYPE(FormTypeFactory__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn PaintableForm__s_getNullPaintableForm_0 0
+[ PaintableForm__s_getNullPaintableForm_0;
+    PaintableForm__clinit();
+    if ((PaintableForm__sget_NULL_PAINTABLE_FORM() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()))) {
+        PaintableForm__sset_NULL_PAINTABLE_FORM(PaintableForm__new_4(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jr_newArray(0), jgetf_BLACK(BasicColorFactory__s_getInstance_0()), jgetf_WHITE(BasicColorFactory__s_getInstance_0())));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return PaintableForm__sget_NULL_PAINTABLE_FORM();
+    return 0;
+    return 0;
+];
+! jfn PaintableForm__init_4 5
+[ PaintableForm__init_4 this p_title p_items p_backgroundBasicColor p_foregroundBasicColor l_title l_items l_backgroundBasicColor l_foregroundBasicColor;
+    l_title = p_title;
+    l_items = p_items;
+    l_backgroundBasicColor = p_backgroundBasicColor;
+    l_foregroundBasicColor = p_foregroundBasicColor;
+    ABCustomForm__init_4(this, l_title, l_items, l_backgroundBasicColor, l_foregroundBasicColor);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PaintableForm__initFields(this);
+    jm_setSelectedIndex_1__hI(this, 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn PaintableForm__new_4 4
+[ PaintableForm__new_4 p_title p_items p_backgroundBasicColor p_foregroundBasicColor this;
+    PaintableForm__clinit();
+    this = jnew(jcid_PaintableForm, jsize_PaintableForm);
+    PaintableForm__init_4(this, p_title, p_items, p_backgroundBasicColor, p_foregroundBasicColor);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn PaintableForm__m_init_2__pOO 3
+[ PaintableForm__m_init_2__pOO this p_rectangle p_formType l_rectangle l_formType l_point;
+    l_rectangle = p_rectangle;
+    l_formType = p_formType;
+    PaintableForm__uset_rectangle(this, l_rectangle);
+    l_point = jm_getPoint_0(PaintableForm__uget_rectangle(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PaintableForm__uset_x(this, jm_getX_0(l_point));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PaintableForm__uset_y(this, jm_getY_0(l_point));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PaintableForm__uset_formType(this, l_formType);
+    return 0;
+    return 0;
+];
+! jfn PaintableForm__m_getWidth_0 1
+[ PaintableForm__m_getWidth_0 this;
+    return jm_getWidth_0(PaintableForm__uget_rectangle(this));
+    return 0;
+    return 0;
+];
+! jcall ABCustomForm__clinit 0
+! jcall ABCustomForm__init_4 5
+! jcall BasicColorFactory__s_getInstance_0 0
+! jcall CanvasStrings__s_getInstance_0 0
+! jcall FormTypeFactory__s_getInstance_0 0
+! jcall NullUtil__s_getInstance_0 0
+! jcall PaintableForm__clinit 0
+! jcall PaintableForm__initFields 1
+! jcall PaintableForm__init_4 5
+! jcall PaintableForm__new_4 4
+! jcall PaintableForm__sget_NULL_PAINTABLE_FORM 0
+! jcall PaintableForm__sset_NULL_PAINTABLE_FORM 1
+! jcall PaintableForm__uget_rectangle 1
+! jcall PaintableForm__uset_canvasStrings 2
+! jcall PaintableForm__uset_formType 2
+! jcall PaintableForm__uset_rectangle 2
+! jcall PaintableForm__uset_x 2
+! jcall PaintableForm__uset_y 2
+! jcall RectangleFactory__sget_SINGLETON 0
+! jcall StringUtil__s_getInstance_0 0
+! jcall jgetf_BLACK 1
+! jcall jgetf_EMPTY_STRING 1
+! jcall jgetf_NULL_FORM_TYPE 1
+! jcall jgetf_NULL_OBJECT 1
+! jcall jgetf_WHITE 1
+! jcall jm_getPoint_0 1
+! jcall jm_getWidth_0 1
+! jcall jm_getX_0 1
+! jcall jm_getY_0 1
+! jcall jm_setSelectedIndex_1__hI 2
+! jcall jnew 2
+! jcall jr_newArray 1
+

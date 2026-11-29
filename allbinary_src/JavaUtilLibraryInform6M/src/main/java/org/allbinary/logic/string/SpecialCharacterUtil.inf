@@ -1,0 +1,199 @@
+! jpackage org.allbinary.logic.string
+! jclass SpecialCharacterUtil extends Object
+Global SpecialCharacterUtil__sinit = 0;
+! jfn SpecialCharacterUtil__clinit 0
+[ SpecialCharacterUtil__clinit;
+    if ((SpecialCharacterUtil__sinit ~= 0)) {
+        return 0;
+    }
+    SpecialCharacterUtil__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn SpecialCharacterUtil__initFields 1
+[ SpecialCharacterUtil__initFields this;
+    return 0;
+    return 0;
+];
+! jfn SpecialCharacterUtil__init_0 1
+[ SpecialCharacterUtil__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return SpecialCharacterUtil__initFields(this);
+    return 0;
+];
+! jfn SpecialCharacterUtil__new_0 0
+[ SpecialCharacterUtil__new_0 this;
+    SpecialCharacterUtil__clinit();
+    this = jnew(jcid_SpecialCharacterUtil, jsize_SpecialCharacterUtil);
+    SpecialCharacterUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn SpecialCharacterUtil__s_getHashMap_0 0
+[ SpecialCharacterUtil__s_getHashMap_0 l_commonSeps l_commonPhoneStrings l_stringUtil l_hashMap;
+    SpecialCharacterUtil__clinit();
+    l_commonSeps = CommonSeps__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_commonPhoneStrings = CommonPhoneStrings__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_stringUtil = StringUtil__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_hashMap = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hSS(l_hashMap, jr_str(jr_lit(jls_9033e0e305f247c0)), jgetf_EMPTY_STRING(l_stringUtil));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hSS(l_hashMap, jr_str(jr_lit(jls_518ed29525738ceb)), jgetf_EMPTY_STRING(l_stringUtil));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_POUND(l_commonPhoneStrings), jgetf_EMPTY_STRING(l_stringUtil));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hSS(l_hashMap, jr_str(jr_lit(jls_c3e97dd6e97fb512)), jgetf_EMPTY_STRING(l_stringUtil));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hSS(l_hashMap, jr_str(jr_lit(jls_0bcef9c45bd8a48e)), jgetf_EMPTY_STRING(l_stringUtil));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hSS(l_hashMap, jr_str(jr_lit(jls_7e6a2afe551e067a)), jgetf_EMPTY_STRING(l_stringUtil));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_AMPERSAND(l_commonSeps), jgetf_EMPTY_STRING(l_stringUtil));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_STAR(l_commonPhoneStrings), jgetf_EMPTY_STRING(l_stringUtil));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_PARENTHESIS_OPEN(l_commonSeps), jgetf_EMPTY_STRING(l_stringUtil));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_PARENTHESIS_CLOSE(l_commonSeps), jgetf_EMPTY_STRING(l_stringUtil));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_DASH(l_commonSeps), jgetf_EMPTY_STRING(l_stringUtil));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_UNDERSCORE(l_commonSeps), jgetf_EMPTY_STRING(l_stringUtil));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_PLUS(MathData__s_getInstance_0()), jgetf_EMPTY_STRING(l_stringUtil));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_EQUALS(l_commonSeps), jgetf_EMPTY_STRING(l_stringUtil));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hSS(l_hashMap, jr_str(jr_lit(jls_7f8137798425a7fe)), jgetf_EMPTY_STRING(l_stringUtil));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hSS(l_hashMap, jr_str(jr_lit(jls_b99834bc19bbad24)), jgetf_EMPTY_STRING(l_stringUtil));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_EXTENSION_SEP(AbPathData__s_getInstance_0()), jgetf_EMPTY_STRING(l_stringUtil));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hSS(l_hashMap, jr_str(jr_lit(jls_c0cb5f0fcf239ab3)), jgetf_EMPTY_STRING(l_stringUtil));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hSS(l_hashMap, jr_str(jr_lit(jls_524a507821789980)), jgetf_EMPTY_STRING(l_stringUtil));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hSS(l_hashMap, jr_str(jr_lit(jls_cedf8da05466bb54)), jgetf_EMPTY_STRING(l_stringUtil));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hSS(l_hashMap, jr_str(jr_lit(jls_d1457b72c3fb323a)), jgetf_EMPTY_STRING(l_stringUtil));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_SEPARATOR(AbPathData__s_getInstance_0()), jgetf_EMPTY_STRING(l_stringUtil));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hSS(l_hashMap, jr_str(jr_lit(jls_4c761f170e016836)), jgetf_EMPTY_STRING(l_stringUtil));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hSS(l_hashMap, jr_str(jr_lit(jls_833344d5e1432da8)), jgetf_EMPTY_STRING(l_stringUtil));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_hashMap;
+    return 0;
+    return 0;
+];
+! jstr jls_0bcef9c45bd8a48e 37
+! jstr jls_4c761f170e016836 126
+! jstr jls_518ed29525738ceb 64
+! jstr jls_524a507821789980 60
+! jstr jls_7e6a2afe551e067a 94
+! jstr jls_7f8137798425a7fe 92
+! jstr jls_833344d5e1432da8 96
+! jstr jls_9033e0e305f247c0 33
+! jstr jls_b99834bc19bbad24 124
+! jstr jls_c0cb5f0fcf239ab3 44
+! jstr jls_c3e97dd6e97fb512 36
+! jstr jls_cedf8da05466bb54 62
+! jstr jls_d1457b72c3fb323a 63
+! jcall AbPathData__s_getInstance_0 0
+! jcall CommonPhoneStrings__s_getInstance_0 0
+! jcall CommonSeps__s_getInstance_0 0
+! jcall MathData__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall SpecialCharacterUtil__clinit 0
+! jcall SpecialCharacterUtil__initFields 1
+! jcall SpecialCharacterUtil__init_0 1
+! jcall StdUtil__s_getInstance_0 0
+! jcall StringUtil__s_getInstance_0 0
+! jcall jgetf_AMPERSAND 1
+! jcall jgetf_DASH 1
+! jcall jgetf_EMPTY_STRING 1
+! jcall jgetf_EQUALS 1
+! jcall jgetf_EXTENSION_SEP 1
+! jcall jgetf_PARENTHESIS_CLOSE 1
+! jcall jgetf_PARENTHESIS_OPEN 1
+! jcall jgetf_PLUS 1
+! jcall jgetf_POUND 1
+! jcall jgetf_SEPARATOR 1
+! jcall jgetf_STAR 1
+! jcall jgetf_UNDERSCORE 1
+! jcall jm_createHashMap_0 1
+! jcall jm_put_2__hSS 3
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

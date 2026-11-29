@@ -1,0 +1,14 @@
+! jpackage org.allbinary.game.identification
+! jinterface GroupInterfaceCompositeInterface
+! jabstract GroupInterfaceCompositeInterface getGroupInterface_0
+Global GroupInterfaceCompositeInterface__sinit = 0;
+! jfn GroupInterfaceCompositeInterface__clinit 0
+[ GroupInterfaceCompositeInterface__clinit;
+    if ((GroupInterfaceCompositeInterface__sinit ~= 0)) {
+        return 0;
+    }
+    GroupInterfaceCompositeInterface__sinit = 1;
+    return 0;
+    return 0;
+];
+

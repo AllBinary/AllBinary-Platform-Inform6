@@ -1,0 +1,126 @@
+! jpackage org.allbinary.game.layer.drop
+! jclass DropLayerFactory extends Object
+! jfield DropLayerFactory list basicArrayListUtil
+Global DropLayerFactory__sinit = 0;
+Global DropLayerFactory__sv_DROP_LAYER_FACTORY = 0;
+! jfn DropLayerFactory__sget_DROP_LAYER_FACTORY 0
+[ DropLayerFactory__sget_DROP_LAYER_FACTORY;
+    DropLayerFactory__clinit();
+    return DropLayerFactory__sv_DROP_LAYER_FACTORY;
+    return 0;
+];
+! jfn DropLayerFactory__sset_DROP_LAYER_FACTORY 1
+[ DropLayerFactory__sset_DROP_LAYER_FACTORY v;
+    DropLayerFactory__clinit();
+    DropLayerFactory__sv_DROP_LAYER_FACTORY = v;
+    return v;
+    return 0;
+];
+! jfn DropLayerFactory__clinit 0
+[ DropLayerFactory__clinit;
+    if ((DropLayerFactory__sinit ~= 0)) {
+        return 0;
+    }
+    DropLayerFactory__sinit = 1;
+    Object__clinit();
+    DropLayerFactory__sv_DROP_LAYER_FACTORY = DropLayerFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn DropLayerFactory__initFields 1
+[ DropLayerFactory__initFields this;
+    DropLayerFactory__uset_list(this, BasicArrayListD__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    DropLayerFactory__uset_basicArrayListUtil(this, BasicArrayListUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn DropLayerFactory__init_0 1
+[ DropLayerFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    DropLayerFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn DropLayerFactory__new_0 0
+[ DropLayerFactory__new_0 this;
+    DropLayerFactory__clinit();
+    this = jnew(jcid_DropLayerFactory, jsize_DropLayerFactory);
+    DropLayerFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn DropLayerFactory__m_clear_0 1
+[ DropLayerFactory__m_clear_0 this;
+    jm_clear_0(DropLayerFactory__uget_list(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn DropLayerFactory__s_getInstance_0 0
+[ DropLayerFactory__s_getInstance_0;
+    DropLayerFactory__clinit();
+    return DropLayerFactory__sget_DROP_LAYER_FACTORY();
+    return 0;
+    return 0;
+];
+! jfn DropLayerFactory__m_getSize_0 1
+[ DropLayerFactory__m_getSize_0 this;
+    return jm_size_0(DropLayerFactory__uget_list(this));
+    return 0;
+    return 0;
+];
+! jfn DropLayerFactory__m_getRandomInstance_0 1
+[ DropLayerFactory__m_getRandomInstance_0 this;
+    return jm_getRandom_1__hO(DropLayerFactory__uget_basicArrayListUtil(this), DropLayerFactory__uget_list(this));
+    return 0;
+    return 0;
+];
+! jfn DropLayerFactory__m_add_1__pO 2
+[ DropLayerFactory__m_add_1__pO this p_layerInterfaceFactoryInterface l_layerInterfaceFactoryInterface;
+    l_layerInterfaceFactoryInterface = p_layerInterfaceFactoryInterface;
+    jm_add_1__hO(DropLayerFactory__uget_list(this), l_layerInterfaceFactoryInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn DropLayerFactory__m_getList_0 1
+[ DropLayerFactory__m_getList_0 this;
+    return DropLayerFactory__uget_list(this);
+    return 0;
+    return 0;
+];
+! jcall BasicArrayListD__new_0 0
+! jcall BasicArrayListUtil__s_getInstance_0 0
+! jcall DropLayerFactory__clinit 0
+! jcall DropLayerFactory__initFields 1
+! jcall DropLayerFactory__init_0 1
+! jcall DropLayerFactory__new_0 0
+! jcall DropLayerFactory__sget_DROP_LAYER_FACTORY 0
+! jcall DropLayerFactory__uget_basicArrayListUtil 1
+! jcall DropLayerFactory__uget_list 1
+! jcall DropLayerFactory__uset_basicArrayListUtil 2
+! jcall DropLayerFactory__uset_list 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jm_add_1__hO 2
+! jcall jm_clear_0 1
+! jcall jm_getRandom_1__hO 2
+! jcall jm_size_0 1
+! jcall jnew 2
+

@@ -1,0 +1,111 @@
+! jpackage org.allbinary.canvas
+! jclass GameStatisticsFactory extends AndroidGameStatistics
+! jfield GameStatisticsFactory stringBuffer
+Global GameStatisticsFactory__sinit = 0;
+Global GameStatisticsFactory__sv_SINGLETON = 0;
+! jfn GameStatisticsFactory__sget_SINGLETON 0
+[ GameStatisticsFactory__sget_SINGLETON;
+    GameStatisticsFactory__clinit();
+    return GameStatisticsFactory__sv_SINGLETON;
+    return 0;
+];
+! jfn GameStatisticsFactory__sset_SINGLETON 1
+[ GameStatisticsFactory__sset_SINGLETON v;
+    GameStatisticsFactory__clinit();
+    GameStatisticsFactory__sv_SINGLETON = v;
+    return v;
+    return 0;
+];
+! jfn GameStatisticsFactory__clinit 0
+[ GameStatisticsFactory__clinit;
+    if ((GameStatisticsFactory__sinit ~= 0)) {
+        return 0;
+    }
+    GameStatisticsFactory__sinit = 1;
+    AndroidGameStatistics__clinit();
+    GameStatisticsFactory__sv_SINGLETON = GameStatisticsFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn GameStatisticsFactory__initFields 1
+[ GameStatisticsFactory__initFields this;
+    GameStatisticsFactory__uset_stringBuffer(this, StringMaker__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GameStatisticsFactory__init_0 1
+[ GameStatisticsFactory__init_0 this;
+    AndroidGameStatistics__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return GameStatisticsFactory__initFields(this);
+    return 0;
+];
+! jfn GameStatisticsFactory__new_0 0
+[ GameStatisticsFactory__new_0 this;
+    GameStatisticsFactory__clinit();
+    this = jnew(jcid_GameStatisticsFactory, jsize_GameStatisticsFactory);
+    GameStatisticsFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn GameStatisticsFactory__s_getInstance_0 0
+[ GameStatisticsFactory__s_getInstance_0;
+    GameStatisticsFactory__clinit();
+    return GameStatisticsFactory__sget_SINGLETON();
+    return 0;
+    return 0;
+];
+! jfn GameStatisticsFactory__m_add_1__pS 2
+[ GameStatisticsFactory__m_add_1__pS this p_string l_string;
+    l_string = p_string;
+    if ((jm_length_0(GameStatisticsFactory__uget_stringBuffer(this)) > 12000)) {
+        jm_delete_2__hII(GameStatisticsFactory__uget_stringBuffer(this), 0, jm_length_0(GameStatisticsFactory__uget_stringBuffer(this)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_append_1__hS(GameStatisticsFactory__uget_stringBuffer(this), jr_str(jr_lit(jls_23e75e48b029efa7)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    jm_append_1__hS(GameStatisticsFactory__uget_stringBuffer(this), l_string);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GameStatisticsFactory__m_toString_0 1
+[ GameStatisticsFactory__m_toString_0 this;
+    return jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), AndroidGameStatistics__m_toString_0(this)), jm_toString_0(GameStatisticsFactory__uget_stringBuffer(this))));
+    return 0;
+    return 0;
+];
+! jstr jls_23e75e48b029efa7 79 108 100 32 83 116 97 116 115 32 67 108 101 97 114 101 100
+! jcall AndroidGameStatistics__clinit 0
+! jcall AndroidGameStatistics__init_0 1
+! jcall AndroidGameStatistics__m_toString_0 1
+! jcall GameStatisticsFactory__clinit 0
+! jcall GameStatisticsFactory__initFields 1
+! jcall GameStatisticsFactory__init_0 1
+! jcall GameStatisticsFactory__new_0 0
+! jcall GameStatisticsFactory__sget_SINGLETON 0
+! jcall GameStatisticsFactory__uget_stringBuffer 1
+! jcall GameStatisticsFactory__uset_stringBuffer 2
+! jcall StringMaker__new_0 0
+! jcall jm_append_1__hS 2
+! jcall jm_delete_2__hII 3
+! jcall jm_length_0 1
+! jcall jm_toString_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

@@ -1,0 +1,52 @@
+! jpackage org.allbinary
+! jclass AvianUtil extends Object
+Global AvianUtil__sinit = 0;
+! jfn AvianUtil__clinit 0
+[ AvianUtil__clinit;
+    if ((AvianUtil__sinit ~= 0)) {
+        return 0;
+    }
+    AvianUtil__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn AvianUtil__initFields 1
+[ AvianUtil__initFields this;
+    return 0;
+    return 0;
+];
+! jfn AvianUtil__init_0 1
+[ AvianUtil__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return AvianUtil__initFields(this);
+    return 0;
+];
+! jfn AvianUtil__new_0 0
+[ AvianUtil__new_0 this;
+    AvianUtil__clinit();
+    this = jnew(jcid_AvianUtil, jsize_AvianUtil);
+    AvianUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AvianUtil__s_isAvian_0 0
+[ AvianUtil__s_isAvian_0;
+    AvianUtil__clinit();
+    return 0;
+    return 0;
+    return 0;
+];
+! jcall AvianUtil__clinit 0
+! jcall AvianUtil__initFields 1
+! jcall AvianUtil__init_0 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

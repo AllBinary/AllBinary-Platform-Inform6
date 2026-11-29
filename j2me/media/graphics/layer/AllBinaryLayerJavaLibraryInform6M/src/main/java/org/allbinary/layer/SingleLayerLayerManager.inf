@@ -1,0 +1,47 @@
+! jpackage org.allbinary.layer
+! jclass SingleLayerLayerManager extends LayerManager
+Global SingleLayerLayerManager__sinit = 0;
+! jfn SingleLayerLayerManager__clinit 0
+[ SingleLayerLayerManager__clinit;
+    if ((SingleLayerLayerManager__sinit ~= 0)) {
+        return 0;
+    }
+    SingleLayerLayerManager__sinit = 1;
+    LayerManager__clinit();
+    return 0;
+    return 0;
+];
+! jfn SingleLayerLayerManager__initFields 1
+[ SingleLayerLayerManager__initFields this;
+    return 0;
+    return 0;
+];
+! jfn SingleLayerLayerManager__init_0 1
+[ SingleLayerLayerManager__init_0 this;
+    LayerManager__init_1(this, LayerManagerNoDebug__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    SingleLayerLayerManager__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn SingleLayerLayerManager__new_0 0
+[ SingleLayerLayerManager__new_0 this;
+    SingleLayerLayerManager__clinit();
+    this = jnew(jcid_SingleLayerLayerManager, jsize_SingleLayerLayerManager);
+    SingleLayerLayerManager__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall LayerManagerNoDebug__s_getInstance_0 0
+! jcall LayerManager__clinit 0
+! jcall LayerManager__init_1 2
+! jcall SingleLayerLayerManager__clinit 0
+! jcall SingleLayerLayerManager__initFields 1
+! jcall SingleLayerLayerManager__init_0 1
+! jcall jnew 2
+

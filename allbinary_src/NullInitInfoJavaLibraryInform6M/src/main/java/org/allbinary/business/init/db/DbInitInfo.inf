@@ -1,0 +1,85 @@
+! jpackage org.allbinary.business.init.db
+! jclass DbInitInfo extends DbConnectionInfo
+Global DbInitInfo__sinit = 0;
+! jfn DbInitInfo__clinit 0
+[ DbInitInfo__clinit;
+    if ((DbInitInfo__sinit ~= 0)) {
+        return 0;
+    }
+    DbInitInfo__sinit = 1;
+    DbConnectionInfo__clinit();
+    return 0;
+    return 0;
+];
+! jfn DbInitInfo__initFields 1
+[ DbInitInfo__initFields this;
+    return 0;
+    return 0;
+];
+! jfn DbInitInfo__init_2 3
+[ DbInitInfo__init_2 this p_initFileName p_read l_initFileName l_read;
+    l_initFileName = p_initFileName;
+    l_read = p_read;
+    DbConnectionInfo__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    DbInitInfo__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn DbInitInfo__new_2 2
+[ DbInitInfo__new_2 p_initFileName p_read this;
+    DbInitInfo__clinit();
+    this = jnew(jcid_DbInitInfo, jsize_DbInitInfo);
+    DbInitInfo__init_2(this, p_initFileName, p_read);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn DbInitInfo__m_getUrl_0 1
+[ DbInitInfo__m_getUrl_0 this l_url;
+    l_url = DbConnectionInfo__m_getUrl_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PreLogUtil__s_put_3__hSOS(jr_concat(jr_str(jr_lit(jls_040cb6176596217b)), l_url), this, jr_str(jr_lit(jls_68d983b12c3241b9)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_url;
+    return 0;
+    return 0;
+];
+! jfn DbInitInfo__m_write_0 1
+[ DbInitInfo__m_write_0 this;
+    return 0;
+    return 0;
+];
+! jfn DbInitInfo__m_load_0 1
+[ DbInitInfo__m_load_0 this;
+    return 0;
+    return 0;
+];
+! jfn DbInitInfo__m_setHasRead_1__pZ 2
+[ DbInitInfo__m_setHasRead_1__pZ this p_value l_value;
+    l_value = p_value;
+    return 0;
+    return 0;
+];
+! jstr jls_040cb6176596217b 85 114 108 58 32
+! jstr jls_68d983b12c3241b9 103 101 116 85 114 108
+! jcall DbConnectionInfo__clinit 0
+! jcall DbConnectionInfo__init_0 1
+! jcall DbConnectionInfo__m_getUrl_0 1
+! jcall DbInitInfo__clinit 0
+! jcall DbInitInfo__initFields 1
+! jcall DbInitInfo__init_2 3
+! jcall PreLogUtil__s_put_3__hSOS 3
+! jcall jnew 2
+! jcall jr_concat 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

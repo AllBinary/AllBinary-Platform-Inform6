@@ -1,0 +1,69 @@
+! jpackage org.allbinary.graphics.opengles.shader
+! jclass LoadedShaderManager extends Object
+Global LoadedShaderManager__sinit = 0;
+Global LoadedShaderManager__sv_instance = 0;
+! jfn LoadedShaderManager__sget_instance 0
+[ LoadedShaderManager__sget_instance;
+    LoadedShaderManager__clinit();
+    return LoadedShaderManager__sv_instance;
+    return 0;
+];
+! jfn LoadedShaderManager__sset_instance 1
+[ LoadedShaderManager__sset_instance v;
+    LoadedShaderManager__clinit();
+    LoadedShaderManager__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn LoadedShaderManager__clinit 0
+[ LoadedShaderManager__clinit;
+    if ((LoadedShaderManager__sinit ~= 0)) {
+        return 0;
+    }
+    LoadedShaderManager__sinit = 1;
+    Object__clinit();
+    LoadedShaderManager__sv_instance = ShaderManager__new_2(($FFFFFFFF), ($FFFFFFFF));
+    return 0;
+    return 0;
+];
+! jfn LoadedShaderManager__initFields 1
+[ LoadedShaderManager__initFields this;
+    return 0;
+    return 0;
+];
+! jfn LoadedShaderManager__init_0 1
+[ LoadedShaderManager__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return LoadedShaderManager__initFields(this);
+    return 0;
+];
+! jfn LoadedShaderManager__new_0 0
+[ LoadedShaderManager__new_0 this;
+    LoadedShaderManager__clinit();
+    this = jnew(jcid_LoadedShaderManager, jsize_LoadedShaderManager);
+    LoadedShaderManager__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn LoadedShaderManager__s_getInstance_0 0
+[ LoadedShaderManager__s_getInstance_0;
+    LoadedShaderManager__clinit();
+    return LoadedShaderManager__sget_instance();
+    return 0;
+    return 0;
+];
+! jcall LoadedShaderManager__clinit 0
+! jcall LoadedShaderManager__initFields 1
+! jcall LoadedShaderManager__init_0 1
+! jcall LoadedShaderManager__sget_instance 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall ShaderManager__new_2 2
+! jcall jnew 2
+

@@ -1,0 +1,79 @@
+! jpackage org.allbinary.logic.io
+! jclass InputTypeData extends Object
+! jfield InputTypeData NAME
+Global InputTypeData__sinit = 0;
+Global InputTypeData__sv_instance = 0;
+! jfn InputTypeData__sget_instance 0
+[ InputTypeData__sget_instance;
+    InputTypeData__clinit();
+    return InputTypeData__sv_instance;
+    return 0;
+];
+! jfn InputTypeData__sset_instance 1
+[ InputTypeData__sset_instance v;
+    InputTypeData__clinit();
+    InputTypeData__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn InputTypeData__clinit 0
+[ InputTypeData__clinit;
+    if ((InputTypeData__sinit ~= 0)) {
+        return 0;
+    }
+    InputTypeData__sinit = 1;
+    Object__clinit();
+    InputTypeData__sv_instance = InputTypeData__new_0();
+    return 0;
+    return 0;
+];
+! jfn InputTypeData__initFields 1
+[ InputTypeData__initFields this;
+    InputTypeData__uset_NAME(this, jr_str(jr_lit(jls_a0df6893769ef187)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn InputTypeData__s_getInstance_0 0
+[ InputTypeData__s_getInstance_0;
+    InputTypeData__clinit();
+    return InputTypeData__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn InputTypeData__init_0 1
+[ InputTypeData__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InputTypeData__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn InputTypeData__new_0 0
+[ InputTypeData__new_0 this;
+    InputTypeData__clinit();
+    this = jnew(jcid_InputTypeData, jsize_InputTypeData);
+    InputTypeData__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jstr jls_a0df6893769ef187 73 78 80 85 84 95 84 89 80 69 95 78 65 77 69
+! jcall InputTypeData__clinit 0
+! jcall InputTypeData__initFields 1
+! jcall InputTypeData__init_0 1
+! jcall InputTypeData__new_0 0
+! jcall InputTypeData__sget_instance 0
+! jcall InputTypeData__uset_NAME 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

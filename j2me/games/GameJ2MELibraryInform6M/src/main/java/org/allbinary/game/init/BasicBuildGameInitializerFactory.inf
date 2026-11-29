@@ -1,0 +1,68 @@
+! jpackage org.allbinary.game.init
+! jclass BasicBuildGameInitializerFactory extends Object implements GameInitializationInterfaceFactoryInterface
+Global BasicBuildGameInitializerFactory__sinit = 0;
+Global BasicBuildGameInitializerFactory__sv_NULL_BASE_BUILD_GMAE_INITIALIZER_FACTORY = 0;
+! jfn BasicBuildGameInitializerFactory__sget_NULL_BASE_BUILD_GMAE_INITIALIZER_FACTORY 0
+[ BasicBuildGameInitializerFactory__sget_NULL_BASE_BUILD_GMAE_INITIALIZER_FACTORY;
+    BasicBuildGameInitializerFactory__clinit();
+    return BasicBuildGameInitializerFactory__sv_NULL_BASE_BUILD_GMAE_INITIALIZER_FACTORY;
+    return 0;
+];
+! jfn BasicBuildGameInitializerFactory__sset_NULL_BASE_BUILD_GMAE_INITIALIZER_FACTORY 1
+[ BasicBuildGameInitializerFactory__sset_NULL_BASE_BUILD_GMAE_INITIALIZER_FACTORY v;
+    BasicBuildGameInitializerFactory__clinit();
+    BasicBuildGameInitializerFactory__sv_NULL_BASE_BUILD_GMAE_INITIALIZER_FACTORY = v;
+    return v;
+    return 0;
+];
+! jfn BasicBuildGameInitializerFactory__clinit 0
+[ BasicBuildGameInitializerFactory__clinit;
+    if ((BasicBuildGameInitializerFactory__sinit ~= 0)) {
+        return 0;
+    }
+    BasicBuildGameInitializerFactory__sinit = 1;
+    Object__clinit();
+    BasicBuildGameInitializerFactory__sv_NULL_BASE_BUILD_GMAE_INITIALIZER_FACTORY = BasicBuildGameInitializerFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn BasicBuildGameInitializerFactory__initFields 1
+[ BasicBuildGameInitializerFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn BasicBuildGameInitializerFactory__init_0 1
+[ BasicBuildGameInitializerFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return BasicBuildGameInitializerFactory__initFields(this);
+    return 0;
+];
+! jfn BasicBuildGameInitializerFactory__new_0 0
+[ BasicBuildGameInitializerFactory__new_0 this;
+    BasicBuildGameInitializerFactory__clinit();
+    this = jnew(jcid_BasicBuildGameInitializerFactory, jsize_BasicBuildGameInitializerFactory);
+    BasicBuildGameInitializerFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn BasicBuildGameInitializerFactory__m_getInstance_0 1
+[ BasicBuildGameInitializerFactory__m_getInstance_0 this;
+    return BaseGameInitialization__sget_NULL_BASE_GAME_INITIALIZATION();
+    return 0;
+    return 0;
+];
+! jcall BaseGameInitialization__sget_NULL_BASE_GAME_INITIALIZATION 0
+! jcall BasicBuildGameInitializerFactory__clinit 0
+! jcall BasicBuildGameInitializerFactory__initFields 1
+! jcall BasicBuildGameInitializerFactory__init_0 1
+! jcall BasicBuildGameInitializerFactory__new_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

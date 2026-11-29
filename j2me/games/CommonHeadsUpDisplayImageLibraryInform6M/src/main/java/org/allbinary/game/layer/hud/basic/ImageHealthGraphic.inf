@@ -1,0 +1,136 @@
+! jpackage org.allbinary.game.layer.hud.basic
+! jclass ImageHealthGraphic extends HealthGraphic
+! jfield ImageHealthGraphic image
+Global ImageHealthGraphic__sinit = 0;
+! jfn ImageHealthGraphic__clinit 0
+[ ImageHealthGraphic__clinit;
+    if ((ImageHealthGraphic__sinit ~= 0)) {
+        return 0;
+    }
+    ImageHealthGraphic__sinit = 1;
+    HealthGraphic__clinit();
+    return 0;
+    return 0;
+];
+! jfn ImageHealthGraphic__initFields 1
+[ ImageHealthGraphic__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ImageHealthGraphic__init_4 5
+[ ImageHealthGraphic__init_4 this p_animationInterface p_healthInterface p_location p_direction l_animationInterface l_healthInterface l_location l_direction l_imageCacheFactory l_numOfHealth jfirst_N71179 jfirst_N71337 l_index jfirst_N71345;
+    l_animationInterface = p_animationInterface;
+    l_healthInterface = p_healthInterface;
+    l_location = p_location;
+    l_direction = p_direction;
+    HealthGraphic__init_4(this, l_animationInterface, l_healthInterface, l_location, l_direction);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ImageHealthGraphic__initFields(this);
+    ImageHealthGraphic__uset_image(this, jr_newArray(jm_getMaxHealth_0(ImageHealthGraphic__uget_healthInterface(this))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_imageCacheFactory = ImageCacheFactory__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_numOfHealth = 0;
+    jfirst_N71179 = 1;
+    while (1) {
+        if ((~~ jfirst_N71179)) {
+            l_numOfHealth = (l_numOfHealth + 1);
+        }
+        jfirst_N71179 = 0;
+        if ((~~ (l_numOfHealth <= ImageHealthGraphic__uget_max(this)))) {
+            break;
+        }
+        jr_aset(ImageHealthGraphic__uget_image(this), l_numOfHealth, jm_get_3__hOII(l_imageCacheFactory, this, (l_numOfHealth + (1 * 10)), 10));
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_numOfHealth = 0;
+    jfirst_N71337 = 1;
+    while (1) {
+        if ((~~ jfirst_N71337)) {
+            l_numOfHealth = (l_numOfHealth + 1);
+        }
+        jfirst_N71337 = 0;
+        if ((~~ (l_numOfHealth <= ImageHealthGraphic__uget_max(this)))) {
+            break;
+        }
+        l_index = 0;
+        jfirst_N71345 = 1;
+        while (1) {
+            if ((~~ jfirst_N71345)) {
+                l_index = (l_index + 1);
+            }
+            jfirst_N71345 = 0;
+            if ((~~ (l_index < l_numOfHealth))) {
+                break;
+            }
+            jm_paint_3__hUII(ImageHealthGraphic__uget_animationInterface(this), jm_getGraphics_0(jr_aget(ImageHealthGraphic__uget_image(this), l_numOfHealth)), (l_numOfHealth * 10), 0);
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn ImageHealthGraphic__new_4 4
+[ ImageHealthGraphic__new_4 p_animationInterface p_healthInterface p_location p_direction this;
+    ImageHealthGraphic__clinit();
+    this = jnew(jcid_ImageHealthGraphic, jsize_ImageHealthGraphic);
+    ImageHealthGraphic__init_4(this, p_animationInterface, p_healthInterface, p_location, p_direction);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ImageHealthGraphic__m_paint_1__pO 2
+[ ImageHealthGraphic__m_paint_1__pO this p_graphics l_graphics;
+    l_graphics = p_graphics;
+    jm_drawImage_4__hOUUI(l_graphics, jr_aget(ImageHealthGraphic__uget_image(this), ImageHealthGraphic__uget_max(this)), ImageHealthGraphic__uget_x(this), ImageHealthGraphic__uget_y(this), Anchor__sget_TOP_LEFT());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall Anchor__sget_TOP_LEFT 0
+! jcall HealthGraphic__clinit 0
+! jcall HealthGraphic__init_4 5
+! jcall ImageCacheFactory__s_getInstance_0 0
+! jcall ImageHealthGraphic__clinit 0
+! jcall ImageHealthGraphic__initFields 1
+! jcall ImageHealthGraphic__init_4 5
+! jcall ImageHealthGraphic__uget_animationInterface 1
+! jcall ImageHealthGraphic__uget_healthInterface 1
+! jcall ImageHealthGraphic__uget_image 1
+! jcall ImageHealthGraphic__uget_max 1
+! jcall ImageHealthGraphic__uget_x 1
+! jcall ImageHealthGraphic__uget_y 1
+! jcall ImageHealthGraphic__uset_image 2
+! jcall jm_drawImage_4__hOUUI 5
+! jcall jm_getGraphics_0 1
+! jcall jm_getMaxHealth_0 1
+! jcall jm_get_3__hOII 4
+! jcall jm_paint_3__hUII 4
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_aset 3
+! jcall jr_newArray 1
+

@@ -1,0 +1,72 @@
+! jpackage org.allbinary.business.user.commerce.money.payment.gateway
+! jclass PaymentGatewayMapping extends Object implements TableMappingInterface
+! jfield PaymentGatewayMapping paymentGatewayInterface
+Global PaymentGatewayMapping__sinit = 0;
+! jfn PaymentGatewayMapping__clinit 0
+[ PaymentGatewayMapping__clinit;
+    if ((PaymentGatewayMapping__sinit ~= 0)) {
+        return 0;
+    }
+    PaymentGatewayMapping__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn PaymentGatewayMapping__initFields 1
+[ PaymentGatewayMapping__initFields this;
+    return 0;
+    return 0;
+];
+! jfn PaymentGatewayMapping__init_1 2
+[ PaymentGatewayMapping__init_1 this p_paymentGatewayInterface l_paymentGatewayInterface;
+    l_paymentGatewayInterface = p_paymentGatewayInterface;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PaymentGatewayMapping__initFields(this);
+    PaymentGatewayMapping__uset_paymentGatewayInterface(this, l_paymentGatewayInterface);
+    return 0;
+    return 0;
+];
+! jfn PaymentGatewayMapping__new_1 1
+[ PaymentGatewayMapping__new_1 p_paymentGatewayInterface this;
+    PaymentGatewayMapping__clinit();
+    this = jnew(jcid_PaymentGatewayMapping, jsize_PaymentGatewayMapping);
+    PaymentGatewayMapping__init_1(this, p_paymentGatewayInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn PaymentGatewayMapping__m_toHashMap_0 1
+[ PaymentGatewayMapping__m_toHashMap_0 this;
+    return jm_toHashMap_1__hZ(PaymentGatewayMapping__uget_paymentGatewayInterface(this), 0);
+    return 0;
+    return 0;
+];
+! jfn PaymentGatewayMapping__m_toVector_0 1
+[ PaymentGatewayMapping__m_toVector_0 this;
+    return jm_toVector_1__hZ(PaymentGatewayMapping__uget_paymentGatewayInterface(this), 0);
+    return 0;
+    return 0;
+];
+! jfn PaymentGatewayMapping__m_getKey_0 1
+[ PaymentGatewayMapping__m_getKey_0 this;
+    return jm_getKey_0(PaymentGatewayMapping__uget_paymentGatewayInterface(this));
+    return 0;
+    return 0;
+];
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall PaymentGatewayMapping__clinit 0
+! jcall PaymentGatewayMapping__initFields 1
+! jcall PaymentGatewayMapping__init_1 2
+! jcall PaymentGatewayMapping__uget_paymentGatewayInterface 1
+! jcall PaymentGatewayMapping__uset_paymentGatewayInterface 2
+! jcall jm_getKey_0 1
+! jcall jm_toHashMap_1__hZ 2
+! jcall jm_toVector_1__hZ 2
+! jcall jnew 2
+

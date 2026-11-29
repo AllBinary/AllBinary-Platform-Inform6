@@ -1,0 +1,61 @@
+! jpackage org.allbinary.business.user.modules.admin.store.web
+! jclass WebStoreAdminUserFactory extends Object implements UserFactoryInterface
+Global WebStoreAdminUserFactory__sinit = 0;
+! jfn WebStoreAdminUserFactory__clinit 0
+[ WebStoreAdminUserFactory__clinit;
+    if ((WebStoreAdminUserFactory__sinit ~= 0)) {
+        return 0;
+    }
+    WebStoreAdminUserFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn WebStoreAdminUserFactory__initFields 1
+[ WebStoreAdminUserFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn WebStoreAdminUserFactory__init_0 1
+[ WebStoreAdminUserFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    WebStoreAdminUserFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn WebStoreAdminUserFactory__new_0 0
+[ WebStoreAdminUserFactory__new_0 this;
+    WebStoreAdminUserFactory__clinit();
+    this = jnew(jcid_WebStoreAdminUserFactory, jsize_WebStoreAdminUserFactory);
+    WebStoreAdminUserFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn WebStoreAdminUserFactory__m_getInstance_0 1
+[ WebStoreAdminUserFactory__m_getInstance_0 this;
+    return WebStoreAdminUser__new_0();
+    return 0;
+    return 0;
+];
+! jfn WebStoreAdminUserFactory__m_getInstance_1__pO 2
+[ WebStoreAdminUserFactory__m_getInstance_1__pO this p_hashMap l_hashMap;
+    l_hashMap = p_hashMap;
+    return WebStoreAdminUser__new_1(l_hashMap);
+    return 0;
+    return 0;
+];
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall WebStoreAdminUserFactory__clinit 0
+! jcall WebStoreAdminUserFactory__initFields 1
+! jcall WebStoreAdminUserFactory__init_0 1
+! jcall WebStoreAdminUser__new_0 0
+! jcall WebStoreAdminUser__new_1 1
+! jcall jnew 2
+

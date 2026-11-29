@@ -1,0 +1,112 @@
+! jpackage org.allbinary.game.view
+! jclass StaticTileLayerIntoPositionViewPosition extends ViewPosition
+Global StaticTileLayerIntoPositionViewPosition__sinit = 0;
+Global StaticTileLayerIntoPositionViewPosition__sv_tiledLayer = 0;
+! jfn StaticTileLayerIntoPositionViewPosition__sget_tiledLayer 0
+[ StaticTileLayerIntoPositionViewPosition__sget_tiledLayer;
+    StaticTileLayerIntoPositionViewPosition__clinit();
+    return StaticTileLayerIntoPositionViewPosition__sv_tiledLayer;
+    return 0;
+];
+! jfn StaticTileLayerIntoPositionViewPosition__sset_tiledLayer 1
+[ StaticTileLayerIntoPositionViewPosition__sset_tiledLayer v;
+    StaticTileLayerIntoPositionViewPosition__clinit();
+    StaticTileLayerIntoPositionViewPosition__sv_tiledLayer = v;
+    return v;
+    return 0;
+];
+Global StaticTileLayerIntoPositionViewPosition__sv_layer = 0;
+! jfn StaticTileLayerIntoPositionViewPosition__sget_layer 0
+[ StaticTileLayerIntoPositionViewPosition__sget_layer;
+    StaticTileLayerIntoPositionViewPosition__clinit();
+    return StaticTileLayerIntoPositionViewPosition__sv_layer;
+    return 0;
+];
+! jfn StaticTileLayerIntoPositionViewPosition__sset_layer 1
+[ StaticTileLayerIntoPositionViewPosition__sset_layer v;
+    StaticTileLayerIntoPositionViewPosition__clinit();
+    StaticTileLayerIntoPositionViewPosition__sv_layer = v;
+    return v;
+    return 0;
+];
+! jfn StaticTileLayerIntoPositionViewPosition__clinit 0
+[ StaticTileLayerIntoPositionViewPosition__clinit;
+    if ((StaticTileLayerIntoPositionViewPosition__sinit ~= 0)) {
+        return 0;
+    }
+    StaticTileLayerIntoPositionViewPosition__sinit = 1;
+    ViewPosition__clinit();
+    StaticTileLayerIntoPositionViewPosition__sv_tiledLayer = NullLayer__s_getInstance_0();
+    StaticTileLayerIntoPositionViewPosition__sv_layer = AllBinaryLayer__sget_NULL_ALLBINARY_LAYER();
+    return 0;
+    return 0;
+];
+! jfn StaticTileLayerIntoPositionViewPosition__initFields 1
+[ StaticTileLayerIntoPositionViewPosition__initFields this;
+    return 0;
+    return 0;
+];
+! jfn StaticTileLayerIntoPositionViewPosition__init_0 1
+[ StaticTileLayerIntoPositionViewPosition__init_0 this;
+    ViewPosition__init_3(this, 0, 0, 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    StaticTileLayerIntoPositionViewPosition__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn StaticTileLayerIntoPositionViewPosition__new_0 0
+[ StaticTileLayerIntoPositionViewPosition__new_0 this;
+    StaticTileLayerIntoPositionViewPosition__clinit();
+    this = jnew(jcid_StaticTileLayerIntoPositionViewPosition, jsize_StaticTileLayerIntoPositionViewPosition);
+    StaticTileLayerIntoPositionViewPosition__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn StaticTileLayerIntoPositionViewPosition__m_getX_0 1
+[ StaticTileLayerIntoPositionViewPosition__m_getX_0 this;
+    return (ViewPosition__m_getX_0(this) - jm_getXP_0(StaticTileLayerIntoPositionViewPosition__sget_tiledLayer()));
+    return 0;
+    return 0;
+];
+! jfn StaticTileLayerIntoPositionViewPosition__m_getY_0 1
+[ StaticTileLayerIntoPositionViewPosition__m_getY_0 this;
+    return (ViewPosition__m_getY_0(this) - jm_getYP_0(StaticTileLayerIntoPositionViewPosition__sget_tiledLayer()));
+    return 0;
+    return 0;
+];
+! jfn StaticTileLayerIntoPositionViewPosition__m_getZ_0 1
+[ StaticTileLayerIntoPositionViewPosition__m_getZ_0 this;
+    return (ViewPosition__m_getZ_0(this) - jm_getZP_0(StaticTileLayerIntoPositionViewPosition__sget_tiledLayer()));
+    return 0;
+    return 0;
+];
+! jfn StaticTileLayerIntoPositionViewPosition__s_setTiledLayer_1__pO 1
+[ StaticTileLayerIntoPositionViewPosition__s_setTiledLayer_1__pO p_tiledLayer l_tiledLayer;
+    StaticTileLayerIntoPositionViewPosition__clinit();
+    l_tiledLayer = p_tiledLayer;
+    StaticTileLayerIntoPositionViewPosition__sset_tiledLayer(l_tiledLayer);
+    return 0;
+    return 0;
+];
+! jcall AllBinaryLayer__sget_NULL_ALLBINARY_LAYER 0
+! jcall NullLayer__s_getInstance_0 0
+! jcall StaticTileLayerIntoPositionViewPosition__clinit 0
+! jcall StaticTileLayerIntoPositionViewPosition__initFields 1
+! jcall StaticTileLayerIntoPositionViewPosition__init_0 1
+! jcall StaticTileLayerIntoPositionViewPosition__sget_tiledLayer 0
+! jcall StaticTileLayerIntoPositionViewPosition__sset_tiledLayer 1
+! jcall ViewPosition__clinit 0
+! jcall ViewPosition__init_3 4
+! jcall ViewPosition__m_getX_0 1
+! jcall ViewPosition__m_getY_0 1
+! jcall ViewPosition__m_getZ_0 1
+! jcall jm_getXP_0 1
+! jcall jm_getYP_0 1
+! jcall jm_getZP_0 1
+! jcall jnew 2
+

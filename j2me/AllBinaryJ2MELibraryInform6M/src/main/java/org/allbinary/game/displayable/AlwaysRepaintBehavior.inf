@@ -1,0 +1,124 @@
+! jpackage org.allbinary.game.displayable
+! jclass AlwaysRepaintBehavior extends RepaintBehavior
+! jfield AlwaysRepaintBehavior NAME
+Global AlwaysRepaintBehavior__sinit = 0;
+Global AlwaysRepaintBehavior__sv_instanceC = 0;
+! jfn AlwaysRepaintBehavior__sget_instanceC 0
+[ AlwaysRepaintBehavior__sget_instanceC;
+    AlwaysRepaintBehavior__clinit();
+    return AlwaysRepaintBehavior__sv_instanceC;
+    return 0;
+];
+! jfn AlwaysRepaintBehavior__sset_instanceC 1
+[ AlwaysRepaintBehavior__sset_instanceC v;
+    AlwaysRepaintBehavior__clinit();
+    AlwaysRepaintBehavior__sv_instanceC = v;
+    return v;
+    return 0;
+];
+! jfn AlwaysRepaintBehavior__clinit 0
+[ AlwaysRepaintBehavior__clinit;
+    if ((AlwaysRepaintBehavior__sinit ~= 0)) {
+        return 0;
+    }
+    AlwaysRepaintBehavior__sinit = 1;
+    RepaintBehavior__clinit();
+    AlwaysRepaintBehavior__sv_instanceC = AlwaysRepaintBehavior__new_0();
+    return 0;
+    return 0;
+];
+! jfn AlwaysRepaintBehavior__initFields 1
+[ AlwaysRepaintBehavior__initFields this;
+    AlwaysRepaintBehavior__uset_NAME(this, jr_str(jr_lit(jls_f9558a1ab1397862)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AlwaysRepaintBehavior__init_0 1
+[ AlwaysRepaintBehavior__init_0 this;
+    RepaintBehavior__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return AlwaysRepaintBehavior__initFields(this);
+    return 0;
+];
+! jfn AlwaysRepaintBehavior__new_0 0
+[ AlwaysRepaintBehavior__new_0 this;
+    AlwaysRepaintBehavior__clinit();
+    this = jnew(jcid_AlwaysRepaintBehavior, jsize_AlwaysRepaintBehavior);
+    AlwaysRepaintBehavior__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AlwaysRepaintBehavior__s_getInstance_0 0
+[ AlwaysRepaintBehavior__s_getInstance_0;
+    AlwaysRepaintBehavior__clinit();
+    return AlwaysRepaintBehavior__sget_instanceC();
+    return 0;
+    return 0;
+];
+! jfn AlwaysRepaintBehavior__m_repaint_1__pO 2
+[ AlwaysRepaintBehavior__m_repaint_1__pO this p_canvas l_canvas l_features l_openGLFeatureFactory l_thread;
+    l_canvas = p_canvas;
+    l_features = Features__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_openGLFeatureFactory = OpenGLFeatureFactory__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if (jm_isFeature_1__hU(l_features, jgetf_OPENGL(l_openGLFeatureFactory))) {
+        jm_process_0(DisplayInfoSingleton__s_getInstance_0());
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    else {
+        l_thread = Thread__new_2(RepaintRunnable__new_1(l_canvas), AlwaysRepaintBehavior__uget_NAME(this));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_start_0(l_thread);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn AlwaysRepaintBehavior__m_onChangeRepaint_1__pO 2
+[ AlwaysRepaintBehavior__m_onChangeRepaint_1__pO this p_canvas l_canvas;
+    l_canvas = p_canvas;
+    return 0;
+    return 0;
+];
+! jstr jls_f9558a1ab1397862 65 108 119 97 121 115 82 101 112 97 105 110 116 66 101 104 97 118 105 111 114
+! jcall AlwaysRepaintBehavior__clinit 0
+! jcall AlwaysRepaintBehavior__initFields 1
+! jcall AlwaysRepaintBehavior__init_0 1
+! jcall AlwaysRepaintBehavior__new_0 0
+! jcall AlwaysRepaintBehavior__sget_instanceC 0
+! jcall AlwaysRepaintBehavior__uget_NAME 1
+! jcall AlwaysRepaintBehavior__uset_NAME 2
+! jcall DisplayInfoSingleton__s_getInstance_0 0
+! jcall Features__s_getInstance_0 0
+! jcall OpenGLFeatureFactory__s_getInstance_0 0
+! jcall RepaintBehavior__clinit 0
+! jcall RepaintBehavior__init_0 1
+! jcall RepaintRunnable__new_1 1
+! jcall Thread__new_2 2
+! jcall jgetf_OPENGL 1
+! jcall jm_isFeature_1__hU 2
+! jcall jm_process_0 1
+! jcall jm_start_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

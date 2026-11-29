@@ -1,0 +1,61 @@
+! jpackage org.allbinary.business.user.modules.admin.store.web.view.editor
+! jclass ViewEditorWebStoreAdminUserFactory extends Object implements UserFactoryInterface
+Global ViewEditorWebStoreAdminUserFactory__sinit = 0;
+! jfn ViewEditorWebStoreAdminUserFactory__clinit 0
+[ ViewEditorWebStoreAdminUserFactory__clinit;
+    if ((ViewEditorWebStoreAdminUserFactory__sinit ~= 0)) {
+        return 0;
+    }
+    ViewEditorWebStoreAdminUserFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn ViewEditorWebStoreAdminUserFactory__initFields 1
+[ ViewEditorWebStoreAdminUserFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ViewEditorWebStoreAdminUserFactory__init_0 1
+[ ViewEditorWebStoreAdminUserFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ViewEditorWebStoreAdminUserFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn ViewEditorWebStoreAdminUserFactory__new_0 0
+[ ViewEditorWebStoreAdminUserFactory__new_0 this;
+    ViewEditorWebStoreAdminUserFactory__clinit();
+    this = jnew(jcid_ViewEditorWebStoreAdminUserFactory, jsize_ViewEditorWebStoreAdminUserFactory);
+    ViewEditorWebStoreAdminUserFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ViewEditorWebStoreAdminUserFactory__m_getInstance_0 1
+[ ViewEditorWebStoreAdminUserFactory__m_getInstance_0 this;
+    return ViewEditorWebStoreAdminUser__new_0();
+    return 0;
+    return 0;
+];
+! jfn ViewEditorWebStoreAdminUserFactory__m_getInstance_1__pO 2
+[ ViewEditorWebStoreAdminUserFactory__m_getInstance_1__pO this p_hashMap l_hashMap;
+    l_hashMap = p_hashMap;
+    return ViewEditorWebStoreAdminUser__new_1(l_hashMap);
+    return 0;
+    return 0;
+];
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall ViewEditorWebStoreAdminUserFactory__clinit 0
+! jcall ViewEditorWebStoreAdminUserFactory__initFields 1
+! jcall ViewEditorWebStoreAdminUserFactory__init_0 1
+! jcall ViewEditorWebStoreAdminUser__new_0 0
+! jcall ViewEditorWebStoreAdminUser__new_1 1
+! jcall jnew 2
+

@@ -1,0 +1,254 @@
+! jpackage org.allbinary.logic.system.security.licensing.registration
+! jclass RegistrationConfiguration extends Object
+! jfield RegistrationConfiguration logUtil registrationCode NAME FILE
+Global RegistrationConfiguration__sinit = 0;
+Global RegistrationConfiguration__sv_SINGLETON = 0;
+! jfn RegistrationConfiguration__sget_SINGLETON 0
+[ RegistrationConfiguration__sget_SINGLETON;
+    RegistrationConfiguration__clinit();
+    return RegistrationConfiguration__sv_SINGLETON;
+    return 0;
+];
+! jfn RegistrationConfiguration__sset_SINGLETON 1
+[ RegistrationConfiguration__sset_SINGLETON v;
+    RegistrationConfiguration__clinit();
+    RegistrationConfiguration__sv_SINGLETON = v;
+    return v;
+    return 0;
+];
+! jfn RegistrationConfiguration__clinit 0
+[ RegistrationConfiguration__clinit;
+    if ((RegistrationConfiguration__sinit ~= 0)) {
+        return 0;
+    }
+    RegistrationConfiguration__sinit = 1;
+    Object__clinit();
+    RegistrationConfiguration__sv_SINGLETON = RegistrationConfiguration__new_0();
+    return 0;
+    return 0;
+];
+! jfn RegistrationConfiguration__initFields 1
+[ RegistrationConfiguration__initFields this;
+    RegistrationConfiguration__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    RegistrationConfiguration__uset_registrationCode(this, jr_str(jr_lit(jls_7228ce4a04007fde)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    RegistrationConfiguration__uset_NAME(this, jr_str(jr_lit(jls_230ea2fdb64e06d8)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    RegistrationConfiguration__uset_FILE(this, jr_str(jr_lit(jls_b17628546ba1b51f)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn RegistrationConfiguration__init_0 1
+[ RegistrationConfiguration__init_0 this l_e l_commonStrings;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    RegistrationConfiguration__initFields(this);
+    while (1) {
+        if (jm_isFile_1__hS(FileFactory__s_getInstance_0(), RegistrationConfiguration__uget_FILE(this))) {
+            jm_read_0(this);
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        else {
+            jm_write_0(this);
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        l_commonStrings = CommonStrings__s_getInstance_0();
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_put_4__hSOSU(RegistrationConfiguration__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn RegistrationConfiguration__new_0 0
+[ RegistrationConfiguration__new_0 this;
+    RegistrationConfiguration__clinit();
+    this = jnew(jcid_RegistrationConfiguration, jsize_RegistrationConfiguration);
+    RegistrationConfiguration__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn RegistrationConfiguration__s_getInstance_0 0
+[ RegistrationConfiguration__s_getInstance_0;
+    RegistrationConfiguration__clinit();
+    return RegistrationConfiguration__sget_SINGLETON();
+    return 0;
+    return 0;
+];
+! jfn RegistrationConfiguration__m_read_0 1
+[ RegistrationConfiguration__m_read_0 this l_fileInputStreamFactory l_fileInputStream l_dataInputStream;
+    l_fileInputStreamFactory = FileStreamFactory__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_fileInputStream = jm_getFileInputStreamInstance_2__hSS(l_fileInputStreamFactory, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), RegistrationConfiguration__uget_FILE(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_dataInputStream = DataInputStream__new_1(l_fileInputStream);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setRegistrationCode_1__hS(this, jm_readUTF_0(l_dataInputStream));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_85611aa86b725401))), jm_toString_0(this))), this, jr_str(jr_lit(jls_ecae13117d6f0584)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn RegistrationConfiguration__m_write_0 1
+[ RegistrationConfiguration__m_write_0 this l_dataOutputStream l_fileInputStreamFactory l_fileOutputStream jsave_N71475;
+    l_dataOutputStream = 0;
+    while (1) {
+        jm_putF_3__hSOS(RegistrationConfiguration__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_eb34348b7bac344a))), jm_toString_0(this))), this, jr_str(jr_lit(jls_efb2a684e4afb7d5)));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_fileInputStreamFactory = FileStreamFactory__s_getInstance_0();
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_fileOutputStream = jm_getFileOutputStreamInstance_2__hSS(l_fileInputStreamFactory, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), RegistrationConfiguration__uget_FILE(this));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_dataOutputStream = AbDataOutputStream__new_1(l_fileOutputStream);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_writeUTF_1__hO(l_dataOutputStream, jm_getRegistrationCode_0(this));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_flush_0(l_dataOutputStream);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        break;
+    }
+    jsave_N71475 = jexc;
+    jexc = 0;
+    jm_close_1__hO(StreamUtil__s_getInstance_0(), l_dataOutputStream);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((jexc == 0)) {
+        jexc = jsave_N71475;
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn RegistrationConfiguration__m_toString_0 1
+[ RegistrationConfiguration__m_toString_0 this;
+    return jm_toString_0(jm_append_1(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_5dcec1eb46ab1f2e))), jr_strOf(jm_getRegistrationCode_0(this))));
+    return 0;
+    return 0;
+];
+! jfn RegistrationConfiguration__m_setRegistrationCode_1__pS 2
+[ RegistrationConfiguration__m_setRegistrationCode_1__pS this p_registrationCode l_registrationCode;
+    l_registrationCode = p_registrationCode;
+    RegistrationConfiguration__uset_registrationCode(this, l_registrationCode);
+    return 0;
+    return 0;
+];
+! jfn RegistrationConfiguration__m_getRegistrationCode_0 1
+[ RegistrationConfiguration__m_getRegistrationCode_0 this;
+    return RegistrationConfiguration__uget_registrationCode(this);
+    return 0;
+    return 0;
+];
+! jstr jls_230ea2fdb64e06d8 114 101 103 105 115 116 114 97 116 105 111 110 105 100
+! jstr jls_5dcec1eb46ab1f2e 82 101 103 105 115 116 114 97 116 105 111 110 32 67 111 100 101 58 32
+! jstr jls_7228ce4a04007fde 78 111 32 82 101 103 105 115 116 114 97 116 105 111 110 32 67 111 100 101
+! jstr jls_85611aa86b725401 82 101 97 100 32 67 111 110 102 105 103 117 114 97 116 105 111 110 58 32
+! jstr jls_b17628546ba1b51f 82 101 103 105 115 116 114 97 116 105 111 110 46 100 97 116
+! jstr jls_eb34348b7bac344a 87 114 105 116 101 32 67 111 110 102 105 103 117 114 97 116 105 111 110 58 32
+! jstr jls_ecae13117d6f0584 114 101 97 100
+! jstr jls_efb2a684e4afb7d5 119 114 105 116 101
+! jcall AbDataOutputStream__new_1 1
+! jcall CommonStrings__s_getInstance_0 0
+! jcall DataInputStream__new_1 1
+! jcall FileFactory__s_getInstance_0 0
+! jcall FileStreamFactory__s_getInstance_0 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall PreLogUtil__s_put_3__hSOS 3
+! jcall RegistrationConfiguration__clinit 0
+! jcall RegistrationConfiguration__initFields 1
+! jcall RegistrationConfiguration__init_0 1
+! jcall RegistrationConfiguration__new_0 0
+! jcall RegistrationConfiguration__sget_SINGLETON 0
+! jcall RegistrationConfiguration__uget_FILE 1
+! jcall RegistrationConfiguration__uget_logUtil 1
+! jcall RegistrationConfiguration__uget_registrationCode 1
+! jcall RegistrationConfiguration__uset_FILE 2
+! jcall RegistrationConfiguration__uset_NAME 2
+! jcall RegistrationConfiguration__uset_logUtil 2
+! jcall RegistrationConfiguration__uset_registrationCode 2
+! jcall StreamUtil__s_getInstance_0 0
+! jcall StringMaker__new_0 0
+! jcall StringUtil__s_getInstance_0 0
+! jcall jgetf_CONSTRUCTOR 1
+! jcall jgetf_EMPTY_STRING 1
+! jcall jgetf_EXCEPTION 1
+! jcall jm_append_1 2
+! jcall jm_append_1__hS 2
+! jcall jm_close_1__hO 2
+! jcall jm_flush_0 1
+! jcall jm_getFileInputStreamInstance_2__hSS 3
+! jcall jm_getFileOutputStreamInstance_2__hSS 3
+! jcall jm_getRegistrationCode_0 1
+! jcall jm_isFile_1__hS 2
+! jcall jm_putF_3__hSOS 4
+! jcall jm_put_4__hSOSU 5
+! jcall jm_readUTF_0 1
+! jcall jm_read_0 1
+! jcall jm_setRegistrationCode_1__hS 2
+! jcall jm_toString_0 1
+! jcall jm_writeUTF_1__hO 2
+! jcall jm_write_0 1
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jr_strOf 1
+

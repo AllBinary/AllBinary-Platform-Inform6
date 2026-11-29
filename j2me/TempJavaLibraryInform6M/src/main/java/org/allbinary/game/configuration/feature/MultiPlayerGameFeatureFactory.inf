@@ -1,0 +1,76 @@
+! jpackage org.allbinary.game.configuration.feature
+! jclass MultiPlayerGameFeatureFactory extends Object
+Global MultiPlayerGameFeatureFactory__sinit = 0;
+Global MultiPlayerGameFeatureFactory__sv_instance = 0;
+! jfn MultiPlayerGameFeatureFactory__sget_instance 0
+[ MultiPlayerGameFeatureFactory__sget_instance;
+    MultiPlayerGameFeatureFactory__clinit();
+    return MultiPlayerGameFeatureFactory__sv_instance;
+    return 0;
+];
+! jfn MultiPlayerGameFeatureFactory__sset_instance 1
+[ MultiPlayerGameFeatureFactory__sset_instance v;
+    MultiPlayerGameFeatureFactory__clinit();
+    MultiPlayerGameFeatureFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn MultiPlayerGameFeatureFactory__clinit 0
+[ MultiPlayerGameFeatureFactory__clinit;
+    if ((MultiPlayerGameFeatureFactory__sinit ~= 0)) {
+        return 0;
+    }
+    MultiPlayerGameFeatureFactory__sinit = 1;
+    Object__clinit();
+    MultiPlayerGameFeatureFactory__sv_instance = MultiPlayerGameFeatureFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn MultiPlayerGameFeatureFactory__initFields 1
+[ MultiPlayerGameFeatureFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn MultiPlayerGameFeatureFactory__s_getInstance_0 0
+[ MultiPlayerGameFeatureFactory__s_getInstance_0;
+    MultiPlayerGameFeatureFactory__clinit();
+    return MultiPlayerGameFeatureFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn MultiPlayerGameFeatureFactory__init_0 1
+[ MultiPlayerGameFeatureFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MultiPlayerGameFeatureFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn MultiPlayerGameFeatureFactory__new_0 0
+[ MultiPlayerGameFeatureFactory__new_0 this;
+    MultiPlayerGameFeatureFactory__clinit();
+    this = jnew(jcid_MultiPlayerGameFeatureFactory, jsize_MultiPlayerGameFeatureFactory);
+    MultiPlayerGameFeatureFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn MultiPlayerGameFeatureFactory__m_addCommands_1__pO 2
+[ MultiPlayerGameFeatureFactory__m_addCommands_1__pO this p_anyType l_anyType;
+    l_anyType = p_anyType;
+    return 0;
+    return 0;
+];
+! jcall MultiPlayerGameFeatureFactory__clinit 0
+! jcall MultiPlayerGameFeatureFactory__initFields 1
+! jcall MultiPlayerGameFeatureFactory__init_0 1
+! jcall MultiPlayerGameFeatureFactory__new_0 0
+! jcall MultiPlayerGameFeatureFactory__sget_instance 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

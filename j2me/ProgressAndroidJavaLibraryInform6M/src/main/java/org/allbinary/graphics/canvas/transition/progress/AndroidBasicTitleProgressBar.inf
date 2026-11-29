@@ -1,0 +1,883 @@
+! jpackage org.allbinary.graphics.canvas.transition.progress
+! jclass AndroidBasicTitleProgressBar extends ProgressCanvas implements DisplayChangeEventListener
+! jfield AndroidBasicTitleProgressBar showTitleProgressBarRunnable dismissTitleProgressBarRunnable titleProgressDialogPortionSetProgressRunnable titleProgressDialogSetProgressRunnable midletActivity portion IMAGE image animation
+Global AndroidBasicTitleProgressBar__sinit = 0;
+Global AndroidBasicTitleProgressBar__sv_RESOURCE = 0;
+! jfn AndroidBasicTitleProgressBar__sget_RESOURCE 0
+[ AndroidBasicTitleProgressBar__sget_RESOURCE;
+    AndroidBasicTitleProgressBar__clinit();
+    return AndroidBasicTitleProgressBar__sv_RESOURCE;
+    return 0;
+];
+! jfn AndroidBasicTitleProgressBar__sset_RESOURCE 1
+[ AndroidBasicTitleProgressBar__sset_RESOURCE v;
+    AndroidBasicTitleProgressBar__clinit();
+    AndroidBasicTitleProgressBar__sv_RESOURCE = v;
+    return v;
+    return 0;
+];
+Global AndroidBasicTitleProgressBar__sv_background = 0;
+! jfn AndroidBasicTitleProgressBar__sget_background 0
+[ AndroidBasicTitleProgressBar__sget_background;
+    AndroidBasicTitleProgressBar__clinit();
+    return AndroidBasicTitleProgressBar__sv_background;
+    return 0;
+];
+! jfn AndroidBasicTitleProgressBar__sset_background 1
+[ AndroidBasicTitleProgressBar__sset_background v;
+    AndroidBasicTitleProgressBar__clinit();
+    AndroidBasicTitleProgressBar__sv_background = v;
+    return v;
+    return 0;
+];
+! jfn AndroidBasicTitleProgressBar__clinit 0
+[ AndroidBasicTitleProgressBar__clinit;
+    if ((AndroidBasicTitleProgressBar__sinit ~= 0)) {
+        return 0;
+    }
+    AndroidBasicTitleProgressBar__sinit = 1;
+    ProgressCanvas__clinit();
+    AndroidBasicTitleProgressBar__sv_RESOURCE = jr_str(jr_lit(jls_7ccff502c22b8950));
+    return 0;
+    return 0;
+];
+! jfn AndroidBasicTitleProgressBar__initFields 1
+[ AndroidBasicTitleProgressBar__initFields this;
+    AndroidBasicTitleProgressBar__uset_showTitleProgressBarRunnable(this, NullRunnable__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AndroidBasicTitleProgressBar__uset_dismissTitleProgressBarRunnable(this, NullRunnable__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AndroidBasicTitleProgressBar__uset_titleProgressDialogPortionSetProgressRunnable(this, NullRunnable__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AndroidBasicTitleProgressBar__uset_titleProgressDialogSetProgressRunnable(this, NullRunnable__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AndroidBasicTitleProgressBar__uset_midletActivity(this, AndroidUtil__sget_NULL_ACTIVITY());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AndroidBasicTitleProgressBar__uset_portion(this, 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AndroidBasicTitleProgressBar__uset_IMAGE(this, jr_newArray(4));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AndroidBasicTitleProgressBar__uset_image(this, NullImage__sget_NULL_IMAGE());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AndroidBasicTitleProgressBar__uset_animation(this, jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AndroidBasicTitleProgressBar__init_3 4
+[ AndroidBasicTitleProgressBar__init_3 this p_title p_backgroundBasicColor p_foregroundBasicColor l_title l_backgroundBasicColor l_foregroundBasicColor l_size l_index jfirst_N86435;
+    l_title = p_title;
+    l_backgroundBasicColor = p_backgroundBasicColor;
+    l_foregroundBasicColor = p_foregroundBasicColor;
+    ProgressCanvas__init_3(this, l_title, l_backgroundBasicColor, l_foregroundBasicColor);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AndroidBasicTitleProgressBar__initFields(this);
+    jm_init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_addListenerInterface_1__hO(DisplayChangeEventHandler__s_getInstance_0(), this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_size = jr_alen(AndroidBasicTitleProgressBar__uget_IMAGE(this));
+    l_index = 0;
+    jfirst_N86435 = 1;
+    while (1) {
+        if ((~~ jfirst_N86435)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N86435 = 0;
+        if ((~~ (l_index < l_size))) {
+            break;
+        }
+        jr_aset(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_index, NullImage__sget_NULL_IMAGE());
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AndroidBasicTitleProgressBar__new_3 3
+[ AndroidBasicTitleProgressBar__new_3 p_title p_backgroundBasicColor p_foregroundBasicColor this;
+    AndroidBasicTitleProgressBar__clinit();
+    this = jnew(jcid_AndroidBasicTitleProgressBar, jsize_AndroidBasicTitleProgressBar);
+    AndroidBasicTitleProgressBar__init_3(this, p_title, p_backgroundBasicColor, p_foregroundBasicColor);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AndroidBasicTitleProgressBar__m_init_0 1
+[ AndroidBasicTitleProgressBar__m_init_0 this l_e;
+    while (1) {
+        if ((AndroidBasicTitleProgressBar__sget_background() ~= 0)) {
+            jm_addResource_2__hSO(ResourceUtil__s_getInstance_0(), AndroidBasicTitleProgressBar__sget_RESOURCE(), Integer__new_1(AndroidBasicTitleProgressBar__sget_background()));
+            if ((jexc ~= 0)) {
+                break;
+            }
+            GameFeatureImageCacheFactory__s_init_0();
+            if ((jexc ~= 0)) {
+                break;
+            }
+            AndroidBasicTitleProgressBar__uset_image(this, jm_getWithKey_1__hS(ImageCacheFactory__s_getInstance_0(), AndroidBasicTitleProgressBar__sget_RESOURCE()));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(AndroidBasicTitleProgressBar__uget_logUtil(this), jgetf_EXCEPTION(AndroidBasicTitleProgressBar__uget_commonStrings(this)), this, jgetf_INIT(AndroidBasicTitleProgressBar__uget_commonStrings(this)), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AndroidBasicTitleProgressBar__m_initActivity_1__pO 2
+[ AndroidBasicTitleProgressBar__m_initActivity_1__pO this p_activity l_activity l_e;
+    l_activity = p_activity;
+    while (1) {
+        if ((AndroidBasicTitleProgressBar__uget_midletActivity(this) ~= l_activity)) {
+            AndroidBasicTitleProgressBar__uset_midletActivity(this, l_activity);
+            AndroidBasicTitleProgressBar__uset_showTitleProgressBarRunnable(this, ShowTitleProgressBarRunnable__new_2(AndroidBasicTitleProgressBar__uget_midletActivity(this), this));
+            if ((jexc ~= 0)) {
+                break;
+            }
+            AndroidBasicTitleProgressBar__uset_dismissTitleProgressBarRunnable(this, DismissTitleProgressBarRunnable__new_2(AndroidBasicTitleProgressBar__uget_midletActivity(this), this));
+            if ((jexc ~= 0)) {
+                break;
+            }
+            AndroidBasicTitleProgressBar__uset_titleProgressDialogSetProgressRunnable(this, TitleProgressBarSetProgressRunnable__new_2(AndroidBasicTitleProgressBar__uget_midletActivity(this), this));
+            if ((jexc ~= 0)) {
+                break;
+            }
+            AndroidBasicTitleProgressBar__uset_titleProgressDialogPortionSetProgressRunnable(this, TitleProgressBarPortionSetProgressRunnable__new_2(AndroidBasicTitleProgressBar__uget_midletActivity(this), this));
+            if ((jexc ~= 0)) {
+                break;
+            }
+            jm_loadProgressImages_0(this);
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        jm_updateCurrent_0(this);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(AndroidBasicTitleProgressBar__uget_logUtil(this), jgetf_EXCEPTION(AndroidBasicTitleProgressBar__uget_commonStrings(this)), this, jgetf_INIT(AndroidBasicTitleProgressBar__uget_commonStrings(this)), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AndroidBasicTitleProgressBar__m_updateCurrent_0 1
+[ AndroidBasicTitleProgressBar__m_updateCurrent_0 this l_displayInfo l_currentImage l_e;
+    while (1) {
+        if ((~~ jm_isBackground_0(this))) {
+            AndroidBasicTitleProgressBar__uset_animation(this, jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        else if ((AndroidBasicTitleProgressBar__sget_background() ~= 0)) {
+            l_displayInfo = DisplayInfoSingleton__s_getInstance_0();
+            if ((jexc ~= 0)) {
+                break;
+            }
+            l_currentImage = 0;
+            if (jm_isPortrait_0(l_displayInfo)) {
+                l_currentImage = jm_getImage_1__hI(this, 0);
+                if ((jexc ~= 0)) {
+                    break;
+                }
+            }
+            else {
+                l_currentImage = jm_getImage_1__hI(this, 2);
+                if ((jexc ~= 0)) {
+                    break;
+                }
+            }
+            if ((l_currentImage == 0)) {
+                AndroidBasicTitleProgressBar__uset_animation(this, jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+            }
+            else {
+                AndroidBasicTitleProgressBar__uset_animation(this, ImageAnimation__new_2(l_currentImage, AnimationBehavior__s_getInstance_0()));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+            }
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(AndroidBasicTitleProgressBar__uget_logUtil(this), jgetf_EXCEPTION(AndroidBasicTitleProgressBar__uget_commonStrings(this)), this, jgetf_UPDATE(AndroidBasicTitleProgressBar__uget_commonStrings(this)), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AndroidBasicTitleProgressBar__m_onEvent_1__pO 2
+[ AndroidBasicTitleProgressBar__m_onEvent_1__pO this p_eventObject l_eventObject;
+    l_eventObject = p_eventObject;
+    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AndroidBasicTitleProgressBar__m_onDisplayChangeEvent_1__pO 2
+[ AndroidBasicTitleProgressBar__m_onDisplayChangeEvent_1__pO this p_displayChangeEvent l_displayChangeEvent l_e;
+    l_displayChangeEvent = p_displayChangeEvent;
+    while (1) {
+        jm_loadProgressImages_0(this);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_updateCurrent_0(this);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        jm_putF_3__hSOS(AndroidBasicTitleProgressBar__uget_logUtil(this), jr_concat(jgetf_EXCEPTION_LABEL(AndroidBasicTitleProgressBar__uget_commonStrings(this)), jm_getStackTrace_1__hU(ExceptionUtil__s_getInstance_0(), l_e)), this, jgetf_ON_DISPLAY_CHANGE_EVENT(AndroidBasicTitleProgressBar__uget_canvasStrings(this)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        AndroidBasicTitleProgressBar__uset_animation(this, jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AndroidBasicTitleProgressBar__m_loadProgressImages_0 1
+[ AndroidBasicTitleProgressBar__m_loadProgressImages_0 this l_displayInfo l_lastWidth l_lastHeight l_e;
+    while (1) {
+        l_displayInfo = DisplayInfoSingleton__s_getInstance_0();
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_lastWidth = jm_getLastWidth_0(l_displayInfo);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_lastHeight = jm_getLastHeight_0(l_displayInfo);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if (jm_isPortraitWH_2__hII(l_displayInfo, l_lastWidth, l_lastHeight)) {
+            jm_setImages_3__hIII(this, 0, l_lastWidth, l_lastHeight);
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        else {
+            jm_setImages_3__hIII(this, 2, l_lastWidth, l_lastHeight);
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_IllegalArgumentException)))) {
+        l_e = jexc;
+        jexc = 0;
+        jm_putF_3__hSOS(AndroidBasicTitleProgressBar__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_62dc947ce80c2e26)), jm_getStackTrace_1__hU(ExceptionUtil__s_getInstance_0(), l_e)), this, jr_str(jr_lit(jls_95a1b81f4610bd17)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        AndroidBasicTitleProgressBar__uset_animation(this, jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    else if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        jm_putF_3__hSOS(AndroidBasicTitleProgressBar__uget_logUtil(this), jr_concat(jgetf_EXCEPTION_LABEL(AndroidBasicTitleProgressBar__uget_commonStrings(this)), jm_getStackTrace_1__hU(ExceptionUtil__s_getInstance_0(), l_e)), this, jr_str(jr_lit(jls_95a1b81f4610bd17)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        AndroidBasicTitleProgressBar__uset_animation(this, jm_getInstance_1__hI(NullAnimationFactory__s_getFactoryInstance_0(), 0));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AndroidBasicTitleProgressBar__m_isInitialized_0 1
+[ AndroidBasicTitleProgressBar__m_isInitialized_0 this;
+    if ((AndroidBasicTitleProgressBar__uget_midletActivity(this) ~= AndroidUtil__sget_NULL_ACTIVITY())) {
+        return 1;
+    }
+    else {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AndroidBasicTitleProgressBar__m_start_0 1
+[ AndroidBasicTitleProgressBar__m_start_0 this l_e;
+    while (1) {
+        jm_putF_3__hSOS(AndroidBasicTitleProgressBar__uget_logUtil(this), jgetf_START(AndroidBasicTitleProgressBar__uget_commonStrings(this)), this, jgetf_START_METHOD_NAME(AndroidBasicTitleProgressBar__uget_commonStrings(this)));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        ProgressCanvas__m_start_0(this);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_runOnUiThread_1__hO(AndroidBasicTitleProgressBar__uget_midletActivity(this), AndroidBasicTitleProgressBar__uget_showTitleProgressBarRunnable(this));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(AndroidBasicTitleProgressBar__uget_logUtil(this), jgetf_EXCEPTION(AndroidBasicTitleProgressBar__uget_commonStrings(this)), this, jgetf_START_METHOD_NAME(AndroidBasicTitleProgressBar__uget_commonStrings(this)), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AndroidBasicTitleProgressBar__m_end_0 1
+[ AndroidBasicTitleProgressBar__m_end_0 this l_e;
+    while (1) {
+        jm_putF_3__hSOS(AndroidBasicTitleProgressBar__uget_logUtil(this), jgetf_START(AndroidBasicTitleProgressBar__uget_commonStrings(this)), this, jgetf_END_METHOD_NAME(AndroidBasicTitleProgressBar__uget_commonStrings(this)));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_runOnUiThread_1__hO(AndroidBasicTitleProgressBar__uget_midletActivity(this), AndroidBasicTitleProgressBar__uget_dismissTitleProgressBarRunnable(this));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        ProgressCanvas__m_end_0(this);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(AndroidBasicTitleProgressBar__uget_logUtil(this), jgetf_EXCEPTION(AndroidBasicTitleProgressBar__uget_commonStrings(this)), this, jgetf_END_METHOD_NAME(AndroidBasicTitleProgressBar__uget_commonStrings(this)), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AndroidBasicTitleProgressBar__m_addEarlyPortion_3__pISI 4
+[ AndroidBasicTitleProgressBar__m_addEarlyPortion_3__pISI this p_value p_text p_index l_value l_text l_index l_e;
+    l_value = p_value;
+    l_text = p_text;
+    l_index = p_index;
+    while (1) {
+        AndroidBasicTitleProgressBar__uset_portion(this, l_value);
+        ProgressCanvas__m_addEarlyPortion_3__hISI(this, l_value, l_text, l_index);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if ((AndroidBasicTitleProgressBar__uget_midletActivity(this) ~= AndroidUtil__sget_NULL_ACTIVITY())) {
+            jm_runOnUiThread_1__hO(AndroidBasicTitleProgressBar__uget_midletActivity(this), AndroidBasicTitleProgressBar__uget_titleProgressDialogPortionSetProgressRunnable(this));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        jm_put_4__hSOUU(AndroidBasicTitleProgressBar__uget_logUtil(this), jgetf_EXCEPTION(AndroidBasicTitleProgressBar__uget_commonStrings(this)), this, AndroidBasicTitleProgressBar__uget_ADD_PORTION(this), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AndroidBasicTitleProgressBar__m_addPortion_3__pISI 4
+[ AndroidBasicTitleProgressBar__m_addPortion_3__pISI this p_value p_text p_index l_value l_text l_index l_e;
+    l_value = p_value;
+    l_text = p_text;
+    l_index = p_index;
+    while (1) {
+        AndroidBasicTitleProgressBar__uset_portion(this, l_value);
+        ProgressCanvas__m_addPortion_3__hISI(this, l_value, l_text, l_index);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_runOnUiThread_1__hO(AndroidBasicTitleProgressBar__uget_midletActivity(this), AndroidBasicTitleProgressBar__uget_titleProgressDialogPortionSetProgressRunnable(this));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        jm_put_4__hSOUU(AndroidBasicTitleProgressBar__uget_logUtil(this), jgetf_EXCEPTION(AndroidBasicTitleProgressBar__uget_commonStrings(this)), this, AndroidBasicTitleProgressBar__uget_ADD_PORTION(this), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AndroidBasicTitleProgressBar__m_addNormalPortion_2__pIS 3
+[ AndroidBasicTitleProgressBar__m_addNormalPortion_2__pIS this p_value p_text l_value l_text l_e;
+    l_value = p_value;
+    l_text = p_text;
+    while (1) {
+        AndroidBasicTitleProgressBar__uset_portion(this, l_value);
+        ProgressCanvas__m_addNormalPortion_2__hIS(this, l_value, l_text);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_runOnUiThread_1__hO(AndroidBasicTitleProgressBar__uget_midletActivity(this), AndroidBasicTitleProgressBar__uget_titleProgressDialogPortionSetProgressRunnable(this));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        jm_put_4__hSOUU(AndroidBasicTitleProgressBar__uget_logUtil(this), jgetf_EXCEPTION(AndroidBasicTitleProgressBar__uget_commonStrings(this)), this, AndroidBasicTitleProgressBar__uget_ADD_PORTION(this), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AndroidBasicTitleProgressBar__m_setValue_1__pI 2
+[ AndroidBasicTitleProgressBar__m_setValue_1__pI this p_value l_value l_e;
+    l_value = p_value;
+    while (1) {
+        ProgressCanvas__m_setValue_1__hI(this, l_value);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_runOnUiThread_1__hO(AndroidBasicTitleProgressBar__uget_midletActivity(this), AndroidBasicTitleProgressBar__uget_titleProgressDialogSetProgressRunnable(this));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(AndroidBasicTitleProgressBar__uget_logUtil(this), jgetf_EXCEPTION(AndroidBasicTitleProgressBar__uget_commonStrings(this)), this, jr_str(jr_lit(jls_d8d86578aa4d5aff)), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AndroidBasicTitleProgressBar__m_waitUntilDisplayed_0 1
+[ AndroidBasicTitleProgressBar__m_waitUntilDisplayed_0 this;
+    return 0;
+    return 0;
+];
+! jfn AndroidBasicTitleProgressBar__m_setImages_3__pIII 4
+[ AndroidBasicTitleProgressBar__m_setImages_3__pIII this p_index p_lastWidth p_lastHeight l_index l_lastWidth l_lastHeight l_image l_nextIndex;
+    l_index = p_index;
+    l_lastWidth = p_lastWidth;
+    l_lastHeight = p_lastHeight;
+    l_image = AndroidBasicTitleProgressBar__uget_image(this);
+    if ((l_image ~= NullImage__sget_NULL_IMAGE())) {
+        if (jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_FULL_SCREEN(MainFeatureFactory__s_getInstance_0()))) {
+            if ((jr_aget(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_index) == NullImage__sget_NULL_IMAGE())) {
+                jr_aset(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_index, jm_createImage2_7__hUODDDDZ(ImageScaleUtil__s_getInstance_0(), ImageCacheFactory__s_getInstance_0(), l_image, jr_itof(l_lastWidth), jr_itof(jm_getWidth_0(l_image)), jr_fsub(jr_itof(l_lastHeight), $41A00000), jr_itof(jm_getHeight_0(l_image)), 0));
+                if ((jexc ~= 0)) {
+                    return 0;
+                }
+            }
+        }
+        else {
+            l_nextIndex = (l_index + 1);
+            if ((jr_aget(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_nextIndex) == NullImage__sget_NULL_IMAGE())) {
+                jr_aset(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_nextIndex, jm_createImage2_7__hUODDDDZ(ImageScaleUtil__s_getInstance_0(), ImageCacheFactory__s_getInstance_0(), l_image, jr_itof(l_lastWidth), jr_itof(jm_getWidth_0(l_image)), jr_fsub(jr_itof(l_lastHeight), $41E00000), jr_itof(jm_getHeight_0(l_image)), 0));
+                if ((jexc ~= 0)) {
+                    return 0;
+                }
+            }
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn AndroidBasicTitleProgressBar__m_initOpenGL_1__pO 2
+[ AndroidBasicTitleProgressBar__m_initOpenGL_1__pO this p_graphics l_graphics l_preResourceImageUtil l_size l_index jfirst_N91761;
+    l_graphics = p_graphics;
+    jm_putF_3__hSOS(AndroidBasicTitleProgressBar__uget_logUtil(this), jgetf_START(AndroidBasicTitleProgressBar__uget_commonStrings(this)), this, jgetf_INIT(AndroidBasicTitleProgressBar__uget_commonStrings(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AndroidBasicTitleProgressBar__uset_image(this, jm_getWithKey_1__hS(GameFeatureImageCacheFactory__s_getInstance_0(), AndroidBasicTitleProgressBar__sget_RESOURCE()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_preResourceImageUtil = PreResourceImageUtil__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_size = jr_alen(AndroidBasicTitleProgressBar__uget_IMAGE(this));
+    l_index = 0;
+    jfirst_N91761 = 1;
+    while (1) {
+        if ((~~ jfirst_N91761)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N91761 = 0;
+        if ((~~ (l_index < l_size))) {
+            break;
+        }
+        if ((jr_aget(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_index) ~= NullImage__sget_NULL_IMAGE())) {
+            jr_aset(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_index, jm_encapsulate_1__hO(l_preResourceImageUtil, jr_aget(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_index)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_updateCurrent_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AndroidBasicTitleProgressBar__m_update_1__pO 2
+[ AndroidBasicTitleProgressBar__m_update_1__pO this p_graphics l_graphics l_preResourceImageUtil l_size l_index jfirst_N92276;
+    l_graphics = p_graphics;
+    jm_putF_3__hSOS(AndroidBasicTitleProgressBar__uget_logUtil(this), jgetf_START(AndroidBasicTitleProgressBar__uget_commonStrings(this)), this, jgetf_UPDATE(AndroidBasicTitleProgressBar__uget_commonStrings(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_initOpenGL_1__hO(this, l_graphics);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AndroidBasicTitleProgressBar__uset_image(this, jm_getWithKey_1__hS(GameFeatureImageCacheFactory__s_getInstance_0(), AndroidBasicTitleProgressBar__sget_RESOURCE()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_preResourceImageUtil = PreResourceImageUtil__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_size = jr_alen(AndroidBasicTitleProgressBar__uget_IMAGE(this));
+    l_index = 0;
+    jfirst_N92276 = 1;
+    while (1) {
+        if ((~~ jfirst_N92276)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N92276 = 0;
+        if ((~~ (l_index < l_size))) {
+            break;
+        }
+        if ((jr_aget(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_index) ~= NullImage__sget_NULL_IMAGE())) {
+            jm_update_2__hOO(l_preResourceImageUtil, l_graphics, jr_aget(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_index));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AndroidBasicTitleProgressBar__m_getImage_1__pI 2
+[ AndroidBasicTitleProgressBar__m_getImage_1__pI this p_index l_index l_image;
+    l_index = p_index;
+    l_image = NullImage__sget_NULL_IMAGE();
+    if (jm_isFeature_1__hU(Features__s_getInstance_0(), jgetf_FULL_SCREEN(MainFeatureFactory__s_getInstance_0()))) {
+        l_image = jr_aget(AndroidBasicTitleProgressBar__uget_IMAGE(this), l_index);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    else {
+        l_image = jr_aget(AndroidBasicTitleProgressBar__uget_IMAGE(this), (l_index + 1));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return l_image;
+    return 0;
+    return 0;
+];
+! jfn AndroidBasicTitleProgressBar__m_paint2_1__pO 2
+[ AndroidBasicTitleProgressBar__m_paint2_1__pO this p_graphics l_graphics l_e;
+    l_graphics = p_graphics;
+    while (1) {
+        jm_paintXY_3__hOII(AndroidBasicTitleProgressBar__uget_animation(this), l_graphics, 0, 20);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        ProgressCanvas__m_paint2_1__hO(this, l_graphics);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(AndroidBasicTitleProgressBar__uget_logUtil(this), jgetf_EXCEPTION(AndroidBasicTitleProgressBar__uget_commonStrings(this)), this, jgetf_PAINT(AndroidBasicTitleProgressBar__uget_canvasStrings(this)), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AndroidBasicTitleProgressBar__s_setBackgroundResource_1__pI 1
+[ AndroidBasicTitleProgressBar__s_setBackgroundResource_1__pI p_background l_background;
+    AndroidBasicTitleProgressBar__clinit();
+    l_background = p_background;
+    AndroidBasicTitleProgressBar__sset_background(l_background);
+    return 0;
+    return 0;
+];
+! jfn AndroidBasicTitleProgressBar__m_setBackground_1__pZ 2
+[ AndroidBasicTitleProgressBar__m_setBackground_1__pZ this p_background l_background;
+    l_background = p_background;
+    ProgressCanvas__m_setBackground_1__hZ(this, l_background);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_updateCurrent_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AndroidBasicTitleProgressBar__m_setPortion_1__pI 2
+[ AndroidBasicTitleProgressBar__m_setPortion_1__pI this p_portion l_portion;
+    l_portion = p_portion;
+    AndroidBasicTitleProgressBar__uset_portion(this, l_portion);
+    return 0;
+    return 0;
+];
+! jfn AndroidBasicTitleProgressBar__m_getPortion_0 1
+[ AndroidBasicTitleProgressBar__m_getPortion_0 this;
+    return AndroidBasicTitleProgressBar__uget_portion(this);
+    return 0;
+    return 0;
+];
+! jstr jls_62dc947ce80c2e26 73 108 108 101 103 97 108 65 114 103 117 109 101 110 116 69 120 99 101 112 116 105 111 110 32
+! jstr jls_7ccff502c22b8950 80 114 111 103 114 101 115 115 73 109 97 103 101
+! jstr jls_95a1b81f4610bd17 108 111 97 100 80 114 111 103 114 101 115 115 73 109 97 103 101 115
+! jstr jls_d8d86578aa4d5aff 115 101 116 86 97 108 117 101
+! jcall AndroidBasicTitleProgressBar__clinit 0
+! jcall AndroidBasicTitleProgressBar__initFields 1
+! jcall AndroidBasicTitleProgressBar__init_3 4
+! jcall AndroidBasicTitleProgressBar__sget_RESOURCE 0
+! jcall AndroidBasicTitleProgressBar__sget_background 0
+! jcall AndroidBasicTitleProgressBar__sset_background 1
+! jcall AndroidBasicTitleProgressBar__uget_ADD_PORTION 1
+! jcall AndroidBasicTitleProgressBar__uget_IMAGE 1
+! jcall AndroidBasicTitleProgressBar__uget_animation 1
+! jcall AndroidBasicTitleProgressBar__uget_canvasStrings 1
+! jcall AndroidBasicTitleProgressBar__uget_commonStrings 1
+! jcall AndroidBasicTitleProgressBar__uget_dismissTitleProgressBarRunnable 1
+! jcall AndroidBasicTitleProgressBar__uget_image 1
+! jcall AndroidBasicTitleProgressBar__uget_logUtil 1
+! jcall AndroidBasicTitleProgressBar__uget_midletActivity 1
+! jcall AndroidBasicTitleProgressBar__uget_portion 1
+! jcall AndroidBasicTitleProgressBar__uget_showTitleProgressBarRunnable 1
+! jcall AndroidBasicTitleProgressBar__uget_titleProgressDialogPortionSetProgressRunnable 1
+! jcall AndroidBasicTitleProgressBar__uget_titleProgressDialogSetProgressRunnable 1
+! jcall AndroidBasicTitleProgressBar__uset_IMAGE 2
+! jcall AndroidBasicTitleProgressBar__uset_animation 2
+! jcall AndroidBasicTitleProgressBar__uset_dismissTitleProgressBarRunnable 2
+! jcall AndroidBasicTitleProgressBar__uset_image 2
+! jcall AndroidBasicTitleProgressBar__uset_midletActivity 2
+! jcall AndroidBasicTitleProgressBar__uset_portion 2
+! jcall AndroidBasicTitleProgressBar__uset_showTitleProgressBarRunnable 2
+! jcall AndroidBasicTitleProgressBar__uset_titleProgressDialogPortionSetProgressRunnable 2
+! jcall AndroidBasicTitleProgressBar__uset_titleProgressDialogSetProgressRunnable 2
+! jcall AndroidUtil__sget_NULL_ACTIVITY 0
+! jcall AnimationBehavior__s_getInstance_0 0
+! jcall DismissTitleProgressBarRunnable__new_2 2
+! jcall DisplayChangeEventHandler__s_getInstance_0 0
+! jcall DisplayInfoSingleton__s_getInstance_0 0
+! jcall EventStrings__s_getInstance_0 0
+! jcall ExceptionUtil__s_getInstance_0 0
+! jcall Features__s_getInstance_0 0
+! jcall ForcedLogUtil__s_log_2__hSO 2
+! jcall GameFeatureImageCacheFactory__s_getInstance_0 0
+! jcall GameFeatureImageCacheFactory__s_init_0 0
+! jcall ImageAnimation__new_2 2
+! jcall ImageCacheFactory__s_getInstance_0 0
+! jcall ImageScaleUtil__s_getInstance_0 0
+! jcall Integer__new_1 1
+! jcall MainFeatureFactory__s_getInstance_0 0
+! jcall NullAnimationFactory__s_getFactoryInstance_0 0
+! jcall NullImage__sget_NULL_IMAGE 0
+! jcall NullRunnable__s_getInstance_0 0
+! jcall PreResourceImageUtil__s_getInstance_0 0
+! jcall ProgressCanvas__clinit 0
+! jcall ProgressCanvas__init_3 4
+! jcall ProgressCanvas__m_addEarlyPortion_3__hISI 4
+! jcall ProgressCanvas__m_addNormalPortion_2__hIS 3
+! jcall ProgressCanvas__m_addPortion_3__hISI 4
+! jcall ProgressCanvas__m_end_0 1
+! jcall ProgressCanvas__m_paint2_1__hO 2
+! jcall ProgressCanvas__m_setBackground_1__hZ 2
+! jcall ProgressCanvas__m_setValue_1__hI 2
+! jcall ProgressCanvas__m_start_0 1
+! jcall ResourceUtil__s_getInstance_0 0
+! jcall ShowTitleProgressBarRunnable__new_2 2
+! jcall TitleProgressBarPortionSetProgressRunnable__new_2 2
+! jcall TitleProgressBarSetProgressRunnable__new_2 2
+! jcall jgetf_END_METHOD_NAME 1
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_EXCEPTION_LABEL 1
+! jcall jgetf_FULL_SCREEN 1
+! jcall jgetf_INIT 1
+! jcall jgetf_ON_DISPLAY_CHANGE_EVENT 1
+! jcall jgetf_PAINT 1
+! jcall jgetf_PERFORMANCE_MESSAGE 1
+! jcall jgetf_START 1
+! jcall jgetf_START_METHOD_NAME 1
+! jcall jgetf_UPDATE 1
+! jcall jm_addListenerInterface_1__hO 2
+! jcall jm_addResource_2__hSO 3
+! jcall jm_createImage2_7__hUODDDDZ 8
+! jcall jm_encapsulate_1__hO 2
+! jcall jm_getHeight_0 1
+! jcall jm_getImage_1__hI 2
+! jcall jm_getInstance_1__hI 2
+! jcall jm_getLastHeight_0 1
+! jcall jm_getLastWidth_0 1
+! jcall jm_getStackTrace_1__hU 2
+! jcall jm_getWidth_0 1
+! jcall jm_getWithKey_1__hS 2
+! jcall jm_initOpenGL_1__hO 2
+! jcall jm_init_0 1
+! jcall jm_isBackground_0 1
+! jcall jm_isFeature_1__hU 2
+! jcall jm_isPortraitWH_2__hII 3
+! jcall jm_isPortrait_0 1
+! jcall jm_loadProgressImages_0 1
+! jcall jm_paintXY_3__hOII 4
+! jcall jm_putF_3__hSOS 4
+! jcall jm_put_4__hSOSU 5
+! jcall jm_put_4__hSOUU 5
+! jcall jm_runOnUiThread_1__hO 2
+! jcall jm_setImages_3__hIII 4
+! jcall jm_updateCurrent_0 1
+! jcall jm_update_2__hOO 3
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_alen 1
+! jcall jr_aset 3
+! jcall jr_catch 1
+! jcall jr_concat 2
+! jcall jr_lit 1
+! jcall jr_newArray 1
+! jcall jr_str 1
+

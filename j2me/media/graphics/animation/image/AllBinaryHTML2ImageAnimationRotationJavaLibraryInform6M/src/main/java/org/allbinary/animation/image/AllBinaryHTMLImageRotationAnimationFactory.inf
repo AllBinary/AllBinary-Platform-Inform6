@@ -1,0 +1,147 @@
+! jpackage org.allbinary.animation.image
+! jclass AllBinaryHTMLImageRotationAnimationFactory extends BaseImageAnimationFactory
+! jfield AllBinaryHTMLImageRotationAnimationFactory angleIncrement
+Global AllBinaryHTMLImageRotationAnimationFactory__sinit = 0;
+! jfn AllBinaryHTMLImageRotationAnimationFactory__clinit 0
+[ AllBinaryHTMLImageRotationAnimationFactory__clinit;
+    if ((AllBinaryHTMLImageRotationAnimationFactory__sinit ~= 0)) {
+        return 0;
+    }
+    AllBinaryHTMLImageRotationAnimationFactory__sinit = 1;
+    BaseImageAnimationFactory__clinit();
+    return 0;
+    return 0;
+];
+! jfn AllBinaryHTMLImageRotationAnimationFactory__initFields 1
+[ AllBinaryHTMLImageRotationAnimationFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn AllBinaryHTMLImageRotationAnimationFactory__s_createFactoryADXY_7__pOIIIIIO 7
+[ AllBinaryHTMLImageRotationAnimationFactory__s_createFactoryADXY_7__pOIIIIIO p_image p_width p_height p_dx p_dy p_angleIncrement p_animationBehaviorFactory l_image l_width l_height l_dx l_dy l_angleIncrement l_animationBehaviorFactory l_htmlImageRotationAnimationFactory;
+    AllBinaryHTMLImageRotationAnimationFactory__clinit();
+    l_image = p_image;
+    l_width = p_width;
+    l_height = p_height;
+    l_dx = p_dx;
+    l_dy = p_dy;
+    l_angleIncrement = p_angleIncrement;
+    l_animationBehaviorFactory = p_animationBehaviorFactory;
+    l_htmlImageRotationAnimationFactory = AllBinaryHTMLImageRotationAnimationFactory__new_5(l_image, l_width, l_height, l_angleIncrement, l_animationBehaviorFactory);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_init_2__hII(l_htmlImageRotationAnimationFactory, l_dx, l_dy);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_htmlImageRotationAnimationFactory;
+    return 0;
+    return 0;
+];
+! jfn AllBinaryHTMLImageRotationAnimationFactory__init_5 6
+[ AllBinaryHTMLImageRotationAnimationFactory__init_5 this p_image p_width p_height p_angleIncrement p_animationBehaviorFactory l_image l_width l_height l_angleIncrement l_animationBehaviorFactory;
+    l_image = p_image;
+    l_width = p_width;
+    l_height = p_height;
+    l_angleIncrement = p_angleIncrement;
+    l_animationBehaviorFactory = p_animationBehaviorFactory;
+    BaseImageAnimationFactory__init_7(this, l_image, PrimitiveIntUtil__s_getArrayInstance_0(), l_width, l_height, 0, 0, l_animationBehaviorFactory);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AllBinaryHTMLImageRotationAnimationFactory__initFields(this);
+    AllBinaryHTMLImageRotationAnimationFactory__uset_angleIncrement(this, l_angleIncrement);
+    return 0;
+    return 0;
+];
+! jfn AllBinaryHTMLImageRotationAnimationFactory__new_5 5
+[ AllBinaryHTMLImageRotationAnimationFactory__new_5 p_image p_width p_height p_angleIncrement p_animationBehaviorFactory this;
+    AllBinaryHTMLImageRotationAnimationFactory__clinit();
+    this = jnew(jcid_AllBinaryHTMLImageRotationAnimationFactory, jsize_AllBinaryHTMLImageRotationAnimationFactory);
+    AllBinaryHTMLImageRotationAnimationFactory__init_5(this, p_image, p_width, p_height, p_angleIncrement, p_animationBehaviorFactory);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AllBinaryHTMLImageRotationAnimationFactory__m_init_2__pII 3
+[ AllBinaryHTMLImageRotationAnimationFactory__m_init_2__pII this p_dx p_dy l_dx l_dy;
+    l_dx = p_dx;
+    l_dy = p_dy;
+    jsetf_dx(AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this), l_dx);
+    jsetf_dy(AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this), l_dy);
+    jsetf_originalDx(AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this), l_dx);
+    jsetf_originalDy(AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this), l_dy);
+    return 0;
+    return 0;
+];
+! jfn AllBinaryHTMLImageRotationAnimationFactory__m_getInstance_1__pI 2
+[ AllBinaryHTMLImageRotationAnimationFactory__m_getInstance_1__pI this p_instanceId l_instanceId l_scaledImage l_copyOfScaledImage;
+    l_instanceId = p_instanceId;
+    l_scaledImage = jm_createImage_5__hUIIII(AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(this), jm_getImage_0(this), jgetf_width(AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_height(AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_scaleWidth(AllBinaryHTMLImageRotationAnimationFactory__uget_scaleProperties(this)), jgetf_scaleHeight(AllBinaryHTMLImageRotationAnimationFactory__uget_scaleProperties(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_copyOfScaledImage = jm_createImage_1__hO(ImageCopyUtil__s_getInstance_0(), l_scaledImage);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if (((jgetf_dx(AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)) ~= 0) || (jgetf_dy(AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)) ~= 0))) {
+        jm_processAdjust_1__hO(AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil(this), this);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        return AllBinaryAdjustedHTMLImageRotationAnimation__new_7(l_scaledImage, l_copyOfScaledImage, AngleInfo__s_getInstance_1__hI(jm_getAngleIncrement_0(this)), jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()), jgetf_dx(AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jgetf_dy(AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor(this)), jm_getOrCreateInstance_0(AllBinaryHTMLImageRotationAnimationFactory__uget_animationBehaviorFactory(this)));
+    }
+    else {
+        return AllBinaryHTMLImageRotationAnimation__new_5(l_scaledImage, l_copyOfScaledImage, AngleInfo__s_getInstance_1__hI(AllBinaryHTMLImageRotationAnimationFactory__uget_angleIncrement(this)), jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0()), jm_getOrCreateInstance_0(AllBinaryHTMLImageRotationAnimationFactory__uget_animationBehaviorFactory(this)));
+    }
+    return 0;
+    return 0;
+];
+! jfn AllBinaryHTMLImageRotationAnimationFactory__m_getAngleIncrement_0 1
+[ AllBinaryHTMLImageRotationAnimationFactory__m_getAngleIncrement_0 this;
+    return AllBinaryHTMLImageRotationAnimationFactory__uget_angleIncrement(this);
+    return 0;
+    return 0;
+];
+! jcall AllBinaryAdjustedHTMLImageRotationAnimation__new_7 7
+! jcall AllBinaryHTMLImageRotationAnimationFactory__clinit 0
+! jcall AllBinaryHTMLImageRotationAnimationFactory__initFields 1
+! jcall AllBinaryHTMLImageRotationAnimationFactory__init_5 6
+! jcall AllBinaryHTMLImageRotationAnimationFactory__new_5 5
+! jcall AllBinaryHTMLImageRotationAnimationFactory__uget_angleIncrement 1
+! jcall AllBinaryHTMLImageRotationAnimationFactory__uget_animationBehaviorFactory 1
+! jcall AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryImageScaleUtil 1
+! jcall AllBinaryHTMLImageRotationAnimationFactory__uget_animationFactoryInitializationVisitor 1
+! jcall AllBinaryHTMLImageRotationAnimationFactory__uget_scaleProperties 1
+! jcall AllBinaryHTMLImageRotationAnimationFactory__uset_angleIncrement 2
+! jcall AllBinaryHTMLImageRotationAnimation__new_5 5
+! jcall AngleFactory__s_getInstance_0 0
+! jcall AngleInfo__s_getInstance_1__hI 1
+! jcall BaseImageAnimationFactory__clinit 0
+! jcall BaseImageAnimationFactory__init_7 8
+! jcall ImageCopyUtil__s_getInstance_0 0
+! jcall PrimitiveIntUtil__s_getArrayInstance_0 0
+! jcall jgetf_TOTAL_ANGLE 1
+! jcall jgetf_dx 1
+! jcall jgetf_dy 1
+! jcall jgetf_height 1
+! jcall jgetf_scaleHeight 1
+! jcall jgetf_scaleWidth 1
+! jcall jgetf_width 1
+! jcall jm_createImage_1__hO 2
+! jcall jm_createImage_5__hUIIII 6
+! jcall jm_getAngleIncrement_0 1
+! jcall jm_getImage_0 1
+! jcall jm_getOrCreateInstance_0 1
+! jcall jm_init_2__hII 3
+! jcall jm_processAdjust_1__hO 2
+! jcall jnew 2
+! jcall jsetf_dx 2
+! jcall jsetf_dy 2
+! jcall jsetf_originalDx 2
+! jcall jsetf_originalDy 2
+

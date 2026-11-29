@@ -1,0 +1,187 @@
+! jpackage org.allbinary.logic.visual.transform.generator
+! jclass TransformGeneratorUtil extends Object
+! jfield TransformGeneratorUtil logUtil
+Global TransformGeneratorUtil__sinit = 0;
+Global TransformGeneratorUtil__sv_instance = 0;
+! jfn TransformGeneratorUtil__sget_instance 0
+[ TransformGeneratorUtil__sget_instance;
+    TransformGeneratorUtil__clinit();
+    return TransformGeneratorUtil__sv_instance;
+    return 0;
+];
+! jfn TransformGeneratorUtil__sset_instance 1
+[ TransformGeneratorUtil__sset_instance v;
+    TransformGeneratorUtil__clinit();
+    TransformGeneratorUtil__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn TransformGeneratorUtil__clinit 0
+[ TransformGeneratorUtil__clinit;
+    if ((TransformGeneratorUtil__sinit ~= 0)) {
+        return 0;
+    }
+    TransformGeneratorUtil__sinit = 1;
+    Object__clinit();
+    TransformGeneratorUtil__sv_instance = TransformGeneratorUtil__new_0();
+    return 0;
+    return 0;
+];
+! jfn TransformGeneratorUtil__initFields 1
+[ TransformGeneratorUtil__initFields this;
+    TransformGeneratorUtil__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TransformGeneratorUtil__s_getInstance_0 0
+[ TransformGeneratorUtil__s_getInstance_0;
+    TransformGeneratorUtil__clinit();
+    return TransformGeneratorUtil__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn TransformGeneratorUtil__init_0 1
+[ TransformGeneratorUtil__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TransformGeneratorUtil__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn TransformGeneratorUtil__new_0 0
+[ TransformGeneratorUtil__new_0 this;
+    TransformGeneratorUtil__clinit();
+    this = jnew(jcid_TransformGeneratorUtil, jsize_TransformGeneratorUtil);
+    TransformGeneratorUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn TransformGeneratorUtil__m_generate_3__pOOO 4
+[ TransformGeneratorUtil__m_generate_3__pOOO this p_abeClientInformation p_transformInfoInterface p_ownerTransformInfoInterface l_abeClientInformation l_transformInfoInterface l_ownerTransformInfoInterface l_componentInterface l_result l_httpTransformInfoInterface l_inputOutputTypeData l_e;
+    l_abeClientInformation = p_abeClientInformation;
+    l_transformInfoInterface = p_transformInfoInterface;
+    l_ownerTransformInfoInterface = p_ownerTransformInfoInterface;
+    while (1) {
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(TransformGeneratorUtil__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_ad15d40d11e6469a)), jm_getName_0(l_transformInfoInterface)), this, jr_str(jr_lit(jls_5af88faf08a9099a)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        l_componentInterface = jm_getInstance_3__hOSO(TransformFactory__s_getInstance_0(), l_abeClientInformation, jm_getName_0(l_transformInfoInterface), l_ownerTransformInfoInterface);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_result = jm_view_0(l_componentInterface);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_httpTransformInfoInterface = jm_getTransformInfoInterface_0(l_componentInterface);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_inputOutputTypeData = InputOutputTypeData__s_getInstance_0();
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if ((jm_indexOf_1__hS(l_result, jr_str(jr_lit(jls_be90728c11bf708f))) >= 0)) {
+            jm_put_2__hSS(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jgetf_NAME(l_inputOutputTypeData), jgetf_DEFAULT(l_inputOutputTypeData));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        else {
+            jm_put_2__hSS(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jgetf_NAME(l_inputOutputTypeData), jgetf_DEFAULT_FRAGMENT(l_inputOutputTypeData));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        jm_process_1__hS(StoreFileGenerator__new_1(jm_getTransformInfoInterface_0(l_componentInterface)), l_result);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(TransformGeneratorUtil__uget_logUtil(this), jr_str(jr_lit(jls_673d91b4c28e4894)), this, jr_str(jr_lit(jls_5af88faf08a9099a)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        jthrow(l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TransformGeneratorUtil__m_generate_3__pOOO 4
+[ TransformGeneratorUtil__m_generate_3__pOOO this p_abeClientInformation p_transformInfoDomNode p_ownerTransformInfoInterface l_abeClientInformation l_transformInfoDomNode l_ownerTransformInfoInterface;
+    l_abeClientInformation = p_abeClientInformation;
+    l_transformInfoDomNode = p_transformInfoDomNode;
+    l_ownerTransformInfoInterface = p_ownerTransformInfoInterface;
+    jm_generate_3__hOUO(this, l_abeClientInformation, jm_getTransformInfoInterface_0(l_transformInfoDomNode), l_ownerTransformInfoInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_5af88faf08a9099a 103 101 110 101 114 97 116 101 40 41
+! jstr jls_673d91b4c28e4894 70 97 105 108 101 100 32 116 111 32 103 101 110 101 114 97 116 101 32 97 32 118 105 101 119
+! jstr jls_ad15d40d11e6469a 71 101 110 101 114 97 116 105 110 103 32 86 105 101 119 58 32
+! jstr jls_be90728c11bf708f 60 72 84 77 76 62
+! jcall InputOutputTypeData__s_getInstance_0 0
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StoreFileGenerator__new_1 1
+! jcall TransformFactory__s_getInstance_0 0
+! jcall TransformGeneratorUtil__clinit 0
+! jcall TransformGeneratorUtil__initFields 1
+! jcall TransformGeneratorUtil__init_0 1
+! jcall TransformGeneratorUtil__new_0 0
+! jcall TransformGeneratorUtil__sget_instance 0
+! jcall TransformGeneratorUtil__uget_logUtil 1
+! jcall TransformGeneratorUtil__uset_logUtil 2
+! jcall jgetf_DEFAULT 1
+! jcall jgetf_DEFAULT_FRAGMENT 1
+! jcall jgetf_NAME 1
+! jcall jgetf_SQLTAGSERROR 1
+! jcall jgetf_VIEW 1
+! jcall jm_contains_1__hU 2
+! jcall jm_generate_3__hOUO 4
+! jcall jm_getInstance_3__hOSO 4
+! jcall jm_getName_0 1
+! jcall jm_getPropertiesHashMap_0 1
+! jcall jm_getTransformInfoInterface_0 1
+! jcall jm_indexOf_1__hS 2
+! jcall jm_process_1__hS 2
+! jcall jm_putF_3__hSOS 4
+! jcall jm_put_2__hSS 3
+! jcall jm_put_4__hSOSU 5
+! jcall jm_view_0 1
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_concat 2
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jthrow 1
+

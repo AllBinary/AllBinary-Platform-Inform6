@@ -1,0 +1,280 @@
+! jpackage views
+! jclass HttpComponentView extends TransformInfoHttpComposite implements TransformInterface
+! jfield HttpComponentView logUtil abeClientInformation domNodeInterfaceVector transformDocumentInterface NO_TYPE
+Global HttpComponentView__sinit = 0;
+! jfn HttpComponentView__clinit 0
+[ HttpComponentView__clinit;
+    if ((HttpComponentView__sinit ~= 0)) {
+        return 0;
+    }
+    HttpComponentView__sinit = 1;
+    TransformInfoHttpComposite__clinit();
+    return 0;
+    return 0;
+];
+! jfn HttpComponentView__initFields 1
+[ HttpComponentView__initFields this;
+    HttpComponentView__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    HttpComponentView__uset_abeClientInformation(this, ServiceClientInformationInterfaceFactory__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    HttpComponentView__uset_NO_TYPE(this, 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn HttpComponentView__init_1 2
+[ HttpComponentView__init_1 this p_transformInfoInterface l_transformInfoInterface;
+    l_transformInfoInterface = p_transformInfoInterface;
+    TransformInfoHttpComposite__init_1(this, l_transformInfoInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    HttpComponentView__initFields(this);
+    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(HttpComponentView__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_a3719120b49eb653)), jm_getName_0(l_transformInfoInterface)), this, jgetf_CONSTRUCTOR(HttpComponentView__uget_commonStrings(this)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    HttpComponentView__uset_domNodeInterfaceVector(this, BasicArrayListD__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setTransformDocumentInterface_1__hU(this, TransformHttpRequestDocumentFactory__s_getInstance_2__hUU(jm_getPageContext_0(this), jm_getWeblisketSession_0(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn HttpComponentView__new_1 1
+[ HttpComponentView__new_1 p_transformInfoInterface this;
+    HttpComponentView__clinit();
+    this = jnew(jcid_HttpComponentView, jsize_HttpComponentView);
+    HttpComponentView__init_1(this, p_transformInfoInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn HttpComponentView__m_getTypeId_0 1
+[ HttpComponentView__m_getTypeId_0 this;
+    return HttpComponentView__uget_NO_TYPE(this);
+    return 0;
+    return 0;
+];
+! jfn HttpComponentView__m_getTransformDocumentInterface_0 1
+[ HttpComponentView__m_getTransformDocumentInterface_0 this;
+    return HttpComponentView__uget_transformDocumentInterface(this);
+    return 0;
+    return 0;
+];
+! jfn HttpComponentView__m_setTransformDocumentInterface_1__pO 2
+[ HttpComponentView__m_setTransformDocumentInterface_1__pO this p_transformDocumentInterface l_transformDocumentInterface;
+    l_transformDocumentInterface = p_transformDocumentInterface;
+    HttpComponentView__uset_transformDocumentInterface(this, l_transformDocumentInterface);
+    return 0;
+    return 0;
+];
+! jfn HttpComponentView__m_addDomNodeInterface_1__pO 2
+[ HttpComponentView__m_addDomNodeInterface_1__pO this p_domNodeInterface l_domNodeInterface;
+    l_domNodeInterface = p_domNodeInterface;
+    jm_add_1__hO(HttpComponentView__uget_domNodeInterfaceVector(this), l_domNodeInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn HttpComponentView__m_toXmlDoc_0 1
+[ HttpComponentView__m_toXmlDoc_0 this l_size l_index jfirst_N72441 l_domNodeInterface l_e;
+    while (1) {
+        l_size = jm_size_0(HttpComponentView__uget_domNodeInterfaceVector(this));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_index = 0;
+        jfirst_N72441 = 1;
+        while (1) {
+            if ((~~ jfirst_N72441)) {
+                l_index = (l_index + 1);
+            }
+            jfirst_N72441 = 0;
+            if ((~~ (l_index < l_size))) {
+                break;
+            }
+            l_domNodeInterface = jm_get_1__hI(HttpComponentView__uget_domNodeInterfaceVector(this), l_index);
+            if ((jexc ~= 0)) {
+                break;
+            }
+            jm_appendChild_1__hU(jm_getBaseNode_0(HttpComponentView__uget_transformDocumentInterface(this)), jm_toXmlNode_1__hU(l_domNodeInterface, jm_getDoc_0(HttpComponentView__uget_transformDocumentInterface(this))));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        if ((jexc ~= 0)) {
+            break;
+        }
+        return jm_getDoc_0(jm_getTransformDocumentInterface_0(this));
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(HttpComponentView__uget_logUtil(this), jgetf_EXCEPTION(HttpComponentView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_d9e43321ef33f9bd)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        jthrow(l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn HttpComponentView__m_getDoc_0 1
+[ HttpComponentView__m_getDoc_0 this l_document l_node l_dataNode;
+    l_document = jm_getDataDocument_0(jm_getTransformInfoInterface_0(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_node = DomNodeHelper__s_getFirstChildElement_1__hO(l_document);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((l_node ~= 0)) {
+        l_dataNode = jm_importNode_2__hOZ(jm_getDoc_0(jm_getTransformDocumentInterface_0(this)), l_node, 1);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        if ((l_dataNode ~= 0)) {
+            jm_appendChild_1__hO(jm_getBaseNode_0(jm_getTransformDocumentInterface_0(this)), l_dataNode);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+    }
+    return jm_getDoc_0(jm_getTransformDocumentInterface_0(this));
+    return 0;
+    return 0;
+];
+! jfn HttpComponentView__m_view_0 1
+[ HttpComponentView__m_view_0 this l_success l_result l_e;
+    while (1) {
+        jm_toXmlDoc_0(this);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_success = XmlDocumentHelper__s_toString_1__hO(jm_getDoc_0(this));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_result = jm_translate_1__hS(BasicTransformer__new_2(HttpComponentView__uget_abeClientInformation(this), jm_getTransformInfoInterface_0(this)), l_success);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        return l_result;
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(HttpComponentView__uget_logUtil(this), jgetf_EXCEPTION(HttpComponentView__uget_commonStrings(this)), this, jr_str(jr_lit(jls_e7d89f033c027be4)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        jthrow(l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn HttpComponentView__m_getTransformInfoInterface_0 1
+[ HttpComponentView__m_getTransformInfoInterface_0 this;
+    return TransformInfoHttpComposite__m_getTransformInfoInterface_0(this);
+    return 0;
+    return 0;
+];
+! jstr jls_a3719120b49eb653 86 105 101 119 32 78 97 109 101 58 32
+! jstr jls_d9e43321ef33f9bd 116 111 88 109 108 68 111 99 40 41
+! jstr jls_e7d89f033c027be4 118 105 101 119 40 41
+! jcall BasicArrayListD__new_0 0
+! jcall BasicTransformer__new_2 2
+! jcall DomNodeHelper__s_getFirstChildElement_1__hO 1
+! jcall HttpComponentView__clinit 0
+! jcall HttpComponentView__initFields 1
+! jcall HttpComponentView__init_1 2
+! jcall HttpComponentView__uget_NO_TYPE 1
+! jcall HttpComponentView__uget_abeClientInformation 1
+! jcall HttpComponentView__uget_commonStrings 1
+! jcall HttpComponentView__uget_domNodeInterfaceVector 1
+! jcall HttpComponentView__uget_logUtil 1
+! jcall HttpComponentView__uget_transformDocumentInterface 1
+! jcall HttpComponentView__uset_NO_TYPE 2
+! jcall HttpComponentView__uset_abeClientInformation 2
+! jcall HttpComponentView__uset_domNodeInterfaceVector 2
+! jcall HttpComponentView__uset_logUtil 2
+! jcall HttpComponentView__uset_transformDocumentInterface 2
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall ServiceClientInformationInterfaceFactory__s_getInstance_0 0
+! jcall TransformHttpRequestDocumentFactory__s_getInstance_2__hUU 2
+! jcall TransformInfoHttpComposite__clinit 0
+! jcall TransformInfoHttpComposite__init_1 2
+! jcall TransformInfoHttpComposite__m_getTransformInfoInterface_0 1
+! jcall XmlDocumentHelper__s_toString_1__hO 1
+! jcall jgetf_CONSTRUCTOR 1
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_TAGHELPERERROR 1
+! jcall jgetf_VIEW 1
+! jcall jgetf_VIEWERROR 1
+! jcall jm_add_1__hO 2
+! jcall jm_appendChild_1__hO 2
+! jcall jm_appendChild_1__hU 2
+! jcall jm_contains_1__hU 2
+! jcall jm_getBaseNode_0 1
+! jcall jm_getDataDocument_0 1
+! jcall jm_getDoc_0 1
+! jcall jm_getName_0 1
+! jcall jm_getPageContext_0 1
+! jcall jm_getTransformDocumentInterface_0 1
+! jcall jm_getTransformInfoInterface_0 1
+! jcall jm_getWeblisketSession_0 1
+! jcall jm_get_1__hI 2
+! jcall jm_importNode_2__hOZ 3
+! jcall jm_putF_3__hSOS 4
+! jcall jm_put_4__hSOSU 5
+! jcall jm_setTransformDocumentInterface_1__hU 2
+! jcall jm_size_0 1
+! jcall jm_toXmlDoc_0 1
+! jcall jm_toXmlNode_1__hU 2
+! jcall jm_translate_1__hS 2
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_concat 2
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jthrow 1
+

@@ -1,0 +1,64 @@
+! jpackage org.allbinary.input.automation.actions.script.condition
+! jclass GenericProfileActionScriptConditionData extends Object
+Global GenericProfileActionScriptConditionData__sinit = 0;
+Global GenericProfileActionScriptConditionData__sv_NAME = 0;
+! jfn GenericProfileActionScriptConditionData__sget_NAME 0
+[ GenericProfileActionScriptConditionData__sget_NAME;
+    GenericProfileActionScriptConditionData__clinit();
+    return GenericProfileActionScriptConditionData__sv_NAME;
+    return 0;
+];
+! jfn GenericProfileActionScriptConditionData__sset_NAME 1
+[ GenericProfileActionScriptConditionData__sset_NAME v;
+    GenericProfileActionScriptConditionData__clinit();
+    GenericProfileActionScriptConditionData__sv_NAME = v;
+    return v;
+    return 0;
+];
+! jfn GenericProfileActionScriptConditionData__clinit 0
+[ GenericProfileActionScriptConditionData__clinit;
+    if ((GenericProfileActionScriptConditionData__sinit ~= 0)) {
+        return 0;
+    }
+    GenericProfileActionScriptConditionData__sinit = 1;
+    Object__clinit();
+    GenericProfileActionScriptConditionData__sv_NAME = jr_str(jr_lit(jls_c2645d4d5472bdcd));
+    return 0;
+    return 0;
+];
+! jfn GenericProfileActionScriptConditionData__initFields 1
+[ GenericProfileActionScriptConditionData__initFields this;
+    return 0;
+    return 0;
+];
+! jfn GenericProfileActionScriptConditionData__init_0 1
+[ GenericProfileActionScriptConditionData__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GenericProfileActionScriptConditionData__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn GenericProfileActionScriptConditionData__new_0 0
+[ GenericProfileActionScriptConditionData__new_0 this;
+    GenericProfileActionScriptConditionData__clinit();
+    this = jnew(jcid_GenericProfileActionScriptConditionData, jsize_GenericProfileActionScriptConditionData);
+    GenericProfileActionScriptConditionData__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jstr jls_c2645d4d5472bdcd 71 69 78 69 82 73 67 95 67 79 78 70 73 71 85 82 65 84 73 79 78 95 80 82 79 70 73 76 69 95 65 67 84 73 79 78 95 73 70 95 78 65 77 69
+! jcall GenericProfileActionScriptConditionData__clinit 0
+! jcall GenericProfileActionScriptConditionData__initFields 1
+! jcall GenericProfileActionScriptConditionData__init_0 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

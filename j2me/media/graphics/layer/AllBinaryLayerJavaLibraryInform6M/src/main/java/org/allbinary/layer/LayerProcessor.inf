@@ -1,0 +1,125 @@
+! jpackage org.allbinary.layer
+! jclass LayerProcessor extends Object implements LayerProcessorInterface
+! jfield LayerProcessor commonStrings layerManager
+Global LayerProcessor__sinit = 0;
+! jfn LayerProcessor__clinit 0
+[ LayerProcessor__clinit;
+    if ((LayerProcessor__sinit ~= 0)) {
+        return 0;
+    }
+    LayerProcessor__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn LayerProcessor__initFields 1
+[ LayerProcessor__initFields this;
+    LayerProcessor__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn LayerProcessor__init_1 2
+[ LayerProcessor__init_1 this p_layerManager l_layerManager;
+    l_layerManager = p_layerManager;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    LayerProcessor__initFields(this);
+    LayerProcessor__uset_layerManager(this, l_layerManager);
+    return 0;
+    return 0;
+];
+! jfn LayerProcessor__new_1 1
+[ LayerProcessor__new_1 p_layerManager this;
+    LayerProcessor__clinit();
+    this = jnew(jcid_LayerProcessor, jsize_LayerProcessor);
+    LayerProcessor__init_1(this, p_layerManager);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn LayerProcessor__m_processAt_3__pOOI 4
+[ LayerProcessor__m_processAt_3__pOOI this p_allBinaryLayerManager p_layerInterface p_index l_allBinaryLayerManager l_layerInterface l_index;
+    l_allBinaryLayerManager = p_allBinaryLayerManager;
+    l_layerInterface = p_layerInterface;
+    l_index = p_index;
+    jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(LayerProcessor__uget_commonStrings(this))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn LayerProcessor__m_isProcessorLayer_1__pO 2
+[ LayerProcessor__m_isProcessorLayer_1__pO this p_layerInterface l_layerInterface;
+    l_layerInterface = p_layerInterface;
+    jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(LayerProcessor__uget_commonStrings(this))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn LayerProcessor__m_getLayerManager_0 1
+[ LayerProcessor__m_getLayerManager_0 this;
+    return LayerProcessor__uget_layerManager(this);
+    return 0;
+    return 0;
+];
+! jfn LayerProcessor__m_process_1__pO 2
+[ LayerProcessor__m_process_1__pO this p_allBinaryLayerManager l_allBinaryLayerManager l_layerManager l_size l_index jfirst_N69925;
+    l_allBinaryLayerManager = p_allBinaryLayerManager;
+    l_layerManager = jm_getLayerManager_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_size = jm_getSize_0(l_layerManager);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_index = 0;
+    jfirst_N69925 = 1;
+    while (1) {
+        if ((~~ jfirst_N69925)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N69925 = 0;
+        if ((~~ (l_index < l_size))) {
+            break;
+        }
+        jm_processAt_3__hOOI(this, l_allBinaryLayerManager, jm_getLayerAt_1__hI(l_layerManager, l_index), l_index);
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall CommonStrings__s_getInstance_0 0
+! jcall Exception__new_1 1
+! jcall LayerProcessor__clinit 0
+! jcall LayerProcessor__initFields 1
+! jcall LayerProcessor__init_1 2
+! jcall LayerProcessor__uget_commonStrings 1
+! jcall LayerProcessor__uget_layerManager 1
+! jcall LayerProcessor__uset_commonStrings 2
+! jcall LayerProcessor__uset_layerManager 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jgetf_NOT_IMPLEMENTED 1
+! jcall jm_getLayerAt_1__hI 2
+! jcall jm_getLayerManager_0 1
+! jcall jm_getSize_0 1
+! jcall jm_processAt_3__hOOI 4
+! jcall jnew 2
+! jcall jthrow 1
+

@@ -1,0 +1,80 @@
+! jpackage org.allbinary.business.user.commerce.money.tax.components
+! jclass TaxData extends Object
+Global TaxData__sinit = 0;
+Global TaxData__sv_NAME = 0;
+! jfn TaxData__sget_NAME 0
+[ TaxData__sget_NAME;
+    TaxData__clinit();
+    return TaxData__sv_NAME;
+    return 0;
+];
+! jfn TaxData__sset_NAME 1
+[ TaxData__sset_NAME v;
+    TaxData__clinit();
+    TaxData__sv_NAME = v;
+    return v;
+    return 0;
+];
+Global TaxData__sv_RATE = 0;
+! jfn TaxData__sget_RATE 0
+[ TaxData__sget_RATE;
+    TaxData__clinit();
+    return TaxData__sv_RATE;
+    return 0;
+];
+! jfn TaxData__sset_RATE 1
+[ TaxData__sset_RATE v;
+    TaxData__clinit();
+    TaxData__sv_RATE = v;
+    return v;
+    return 0;
+];
+! jfn TaxData__clinit 0
+[ TaxData__clinit;
+    if ((TaxData__sinit ~= 0)) {
+        return 0;
+    }
+    TaxData__sinit = 1;
+    Object__clinit();
+    TaxData__sv_NAME = jr_str(jr_lit(jls_a2c4d64f4016c78a));
+    TaxData__sv_RATE = jr_str(jr_lit(jls_cbc508e35253183a));
+    return 0;
+    return 0;
+];
+! jfn TaxData__initFields 1
+[ TaxData__initFields this;
+    return 0;
+    return 0;
+];
+! jfn TaxData__init_0 1
+[ TaxData__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    TaxData__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn TaxData__new_0 0
+[ TaxData__new_0 this;
+    TaxData__clinit();
+    this = jnew(jcid_TaxData, jsize_TaxData);
+    TaxData__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jstr jls_a2c4d64f4016c78a 84 65 88 95 78 65 77 69
+! jstr jls_cbc508e35253183a 84 65 88 95 82 65 84 69
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall TaxData__clinit 0
+! jcall TaxData__initFields 1
+! jcall TaxData__init_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

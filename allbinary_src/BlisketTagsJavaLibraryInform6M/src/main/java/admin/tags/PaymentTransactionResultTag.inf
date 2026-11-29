@@ -1,0 +1,57 @@
+! jpackage admin.tags
+! jclass PaymentTransactionResultTag extends TableTag
+Global PaymentTransactionResultTag__sinit = 0;
+! jfn PaymentTransactionResultTag__clinit 0
+[ PaymentTransactionResultTag__clinit;
+    if ((PaymentTransactionResultTag__sinit ~= 0)) {
+        return 0;
+    }
+    PaymentTransactionResultTag__sinit = 1;
+    TableTag__clinit();
+    return 0;
+    return 0;
+];
+! jfn PaymentTransactionResultTag__initFields 1
+[ PaymentTransactionResultTag__initFields this;
+    return 0;
+    return 0;
+];
+! jfn PaymentTransactionResultTag__init_0 1
+[ PaymentTransactionResultTag__init_0 this;
+    TableTag__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PaymentTransactionResultTag__initFields(this);
+    jm_setTagHelperFactory_1__hO(this, PaymentTransactionResultHelperFactory__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setTagRequestHelperFactory_1__hO(this, PaymentTransactionResultHelperFactory__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn PaymentTransactionResultTag__new_0 0
+[ PaymentTransactionResultTag__new_0 this;
+    PaymentTransactionResultTag__clinit();
+    this = jnew(jcid_PaymentTransactionResultTag, jsize_PaymentTransactionResultTag);
+    PaymentTransactionResultTag__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall PaymentTransactionResultHelperFactory__new_0 0
+! jcall PaymentTransactionResultTag__clinit 0
+! jcall PaymentTransactionResultTag__initFields 1
+! jcall PaymentTransactionResultTag__init_0 1
+! jcall TableTag__clinit 0
+! jcall TableTag__init_0 1
+! jcall jm_setTagHelperFactory_1__hO 2
+! jcall jm_setTagRequestHelperFactory_1__hO 2
+! jcall jnew 2
+

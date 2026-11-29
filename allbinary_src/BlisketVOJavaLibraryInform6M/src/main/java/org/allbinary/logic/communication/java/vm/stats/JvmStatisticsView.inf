@@ -1,0 +1,64 @@
+! jpackage org.allbinary.logic.communication.java.vm.stats
+! jclass JvmStatisticsView extends JvmStatisticsMapping implements DomNodeInterface
+Global JvmStatisticsView__sinit = 0;
+! jfn JvmStatisticsView__clinit 0
+[ JvmStatisticsView__clinit;
+    if ((JvmStatisticsView__sinit ~= 0)) {
+        return 0;
+    }
+    JvmStatisticsView__sinit = 1;
+    JvmStatisticsMapping__clinit();
+    return 0;
+    return 0;
+];
+! jfn JvmStatisticsView__initFields 1
+[ JvmStatisticsView__initFields this;
+    return 0;
+    return 0;
+];
+! jfn JvmStatisticsView__init_0 1
+[ JvmStatisticsView__init_0 this;
+    JvmStatisticsMapping__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    JvmStatisticsView__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn JvmStatisticsView__new_0 0
+[ JvmStatisticsView__new_0 this;
+    JvmStatisticsView__clinit();
+    this = jnew(jcid_JvmStatisticsView, jsize_JvmStatisticsView);
+    JvmStatisticsView__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn JvmStatisticsView__m_toXmlNode_1__pO 2
+[ JvmStatisticsView__m_toXmlNode_1__pO this p_document l_document l_hashMap l_node;
+    l_document = p_document;
+    l_hashMap = jm_toHashMap_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_node = ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, JvmStatisticsData__sget_NAME(), l_hashMap);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_node;
+    return 0;
+    return 0;
+];
+! jcall JvmStatisticsData__sget_NAME 0
+! jcall JvmStatisticsMapping__clinit 0
+! jcall JvmStatisticsMapping__init_0 1
+! jcall JvmStatisticsView__clinit 0
+! jcall JvmStatisticsView__initFields 1
+! jcall JvmStatisticsView__init_0 1
+! jcall ModDomHelper__s_createNameValueNodes_3__hOSO 3
+! jcall jm_toHashMap_0 1
+! jcall jnew 2
+

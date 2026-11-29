@@ -1,0 +1,84 @@
+! jpackage org.allbinary.logic.communication.log.config.type
+! jclass LogConfigTypesData extends Object
+! jfield LogConfigTypesData NAME DESCRIPTION
+Global LogConfigTypesData__sinit = 0;
+Global LogConfigTypesData__sv_instance = 0;
+! jfn LogConfigTypesData__sget_instance 0
+[ LogConfigTypesData__sget_instance;
+    LogConfigTypesData__clinit();
+    return LogConfigTypesData__sv_instance;
+    return 0;
+];
+! jfn LogConfigTypesData__sset_instance 1
+[ LogConfigTypesData__sset_instance v;
+    LogConfigTypesData__clinit();
+    LogConfigTypesData__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn LogConfigTypesData__clinit 0
+[ LogConfigTypesData__clinit;
+    if ((LogConfigTypesData__sinit ~= 0)) {
+        return 0;
+    }
+    LogConfigTypesData__sinit = 1;
+    Object__clinit();
+    LogConfigTypesData__sv_instance = LogConfigTypesData__new_0();
+    return 0;
+    return 0;
+];
+! jfn LogConfigTypesData__initFields 1
+[ LogConfigTypesData__initFields this;
+    LogConfigTypesData__uset_NAME(this, jr_str(jr_lit(jls_6831afa068c384fb)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    LogConfigTypesData__uset_DESCRIPTION(this, jr_str(jr_lit(jls_74054ccb9b5e28de)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn LogConfigTypesData__init_0 1
+[ LogConfigTypesData__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return LogConfigTypesData__initFields(this);
+    return 0;
+];
+! jfn LogConfigTypesData__new_0 0
+[ LogConfigTypesData__new_0 this;
+    LogConfigTypesData__clinit();
+    this = jnew(jcid_LogConfigTypesData, jsize_LogConfigTypesData);
+    LogConfigTypesData__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn LogConfigTypesData__s_getInstance_0 0
+[ LogConfigTypesData__s_getInstance_0;
+    LogConfigTypesData__clinit();
+    return LogConfigTypesData__sget_instance();
+    return 0;
+    return 0;
+];
+! jstr jls_6831afa068c384fb 76 79 71 95 67 79 78 70 73 71 95 84 89 80 69 83 95 78 65 77 69
+! jstr jls_74054ccb9b5e28de 76 79 71 95 67 79 78 70 73 71 95 84 89 80 69 83 95 68 69 83 67 82 73 80 84 73 79 78
+! jcall LogConfigTypesData__clinit 0
+! jcall LogConfigTypesData__initFields 1
+! jcall LogConfigTypesData__init_0 1
+! jcall LogConfigTypesData__new_0 0
+! jcall LogConfigTypesData__sget_instance 0
+! jcall LogConfigTypesData__uset_DESCRIPTION 2
+! jcall LogConfigTypesData__uset_NAME 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

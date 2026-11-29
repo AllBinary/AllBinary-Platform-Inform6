@@ -1,0 +1,96 @@
+! jpackage org.allbinary.media.graphics.geography.map.event
+! jclass GeographicMapCellPositionEventUtil extends Object
+! jfield GeographicMapCellPositionEventUtil geographicMapCellPositionEvent geographicMapCellPositionEventHandler
+Global GeographicMapCellPositionEventUtil__sinit = 0;
+! jfn GeographicMapCellPositionEventUtil__clinit 0
+[ GeographicMapCellPositionEventUtil__clinit;
+    if ((GeographicMapCellPositionEventUtil__sinit ~= 0)) {
+        return 0;
+    }
+    GeographicMapCellPositionEventUtil__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn GeographicMapCellPositionEventUtil__initFields 1
+[ GeographicMapCellPositionEventUtil__initFields this;
+    GeographicMapCellPositionEventUtil__uset_geographicMapCellPositionEventHandler(this, GeographicMapCellPositionEventHandler__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GeographicMapCellPositionEventUtil__init_1 2
+[ GeographicMapCellPositionEventUtil__init_1 this p_anyType l_anyType;
+    l_anyType = p_anyType;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GeographicMapCellPositionEventUtil__initFields(this);
+    GeographicMapCellPositionEventUtil__uset_geographicMapCellPositionEvent(this, GeographicMapCellPositionEvent__new_2(l_anyType, jgetf_NONE(CellPositionFactory__s_getInstance_0())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GeographicMapCellPositionEventUtil__new_1 1
+[ GeographicMapCellPositionEventUtil__new_1 p_anyType this;
+    GeographicMapCellPositionEventUtil__clinit();
+    this = jnew(jcid_GeographicMapCellPositionEventUtil, jsize_GeographicMapCellPositionEventUtil);
+    GeographicMapCellPositionEventUtil__init_1(this, p_anyType);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn GeographicMapCellPositionEventUtil__m_update_1__pO 2
+[ GeographicMapCellPositionEventUtil__m_update_1__pO this p_geographicMapCellPositionTracking l_geographicMapCellPositionTracking;
+    l_geographicMapCellPositionTracking = p_geographicMapCellPositionTracking;
+    jm_setGeographicMapCellPosition_1__hU(GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEvent(this), jm_getCurrentGeographicMapCellPosition_0(l_geographicMapCellPositionTracking));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_fireEvent_1__hO(GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEventHandler(this), GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEvent(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GeographicMapCellPositionEventUtil__m_remove_1__pO 2
+[ GeographicMapCellPositionEventUtil__m_remove_1__pO this p_geographicMapCellPositionTracking l_geographicMapCellPositionTracking;
+    l_geographicMapCellPositionTracking = p_geographicMapCellPositionTracking;
+    jm_setGeographicMapCellPosition_1__hU(GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEvent(this), jm_getCurrentGeographicMapCellPosition_0(l_geographicMapCellPositionTracking));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_fireRemoveEvent_1__hO(GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEventHandler(this), GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEvent(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall CellPositionFactory__s_getInstance_0 0
+! jcall GeographicMapCellPositionEventHandler__s_getInstance_0 0
+! jcall GeographicMapCellPositionEventUtil__clinit 0
+! jcall GeographicMapCellPositionEventUtil__initFields 1
+! jcall GeographicMapCellPositionEventUtil__init_1 2
+! jcall GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEvent 1
+! jcall GeographicMapCellPositionEventUtil__uget_geographicMapCellPositionEventHandler 1
+! jcall GeographicMapCellPositionEventUtil__uset_geographicMapCellPositionEvent 2
+! jcall GeographicMapCellPositionEventUtil__uset_geographicMapCellPositionEventHandler 2
+! jcall GeographicMapCellPositionEvent__new_2 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jgetf_NONE 1
+! jcall jm_fireEvent_1__hO 2
+! jcall jm_fireRemoveEvent_1__hO 2
+! jcall jm_getCurrentGeographicMapCellPosition_0 1
+! jcall jm_setGeographicMapCellPosition_1__hU 2
+! jcall jnew 2
+

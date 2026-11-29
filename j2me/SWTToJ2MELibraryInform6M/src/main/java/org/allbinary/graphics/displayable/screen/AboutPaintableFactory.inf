@@ -1,0 +1,102 @@
+! jpackage org.allbinary.graphics.displayable.screen
+! jclass AboutPaintableFactory extends Object
+! jfield AboutPaintableFactory paintableArray
+Global AboutPaintableFactory__sinit = 0;
+Global AboutPaintableFactory__sv_instance = 0;
+! jfn AboutPaintableFactory__sget_instance 0
+[ AboutPaintableFactory__sget_instance;
+    AboutPaintableFactory__clinit();
+    return AboutPaintableFactory__sv_instance;
+    return 0;
+];
+! jfn AboutPaintableFactory__sset_instance 1
+[ AboutPaintableFactory__sset_instance v;
+    AboutPaintableFactory__clinit();
+    AboutPaintableFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn AboutPaintableFactory__clinit 0
+[ AboutPaintableFactory__clinit;
+    if ((AboutPaintableFactory__sinit ~= 0)) {
+        return 0;
+    }
+    AboutPaintableFactory__sinit = 1;
+    Object__clinit();
+    AboutPaintableFactory__sv_instance = AboutPaintableFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn AboutPaintableFactory__initFields 1
+[ AboutPaintableFactory__initFields this;
+    AboutPaintableFactory__uset_paintableArray(this, jr_ai1(jr_newArray(1), 0, NullPaintable__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AboutPaintableFactory__s_getInstance_0 0
+[ AboutPaintableFactory__s_getInstance_0;
+    AboutPaintableFactory__clinit();
+    return AboutPaintableFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn AboutPaintableFactory__init_0 1
+[ AboutPaintableFactory__init_0 this l_INFO l_DEVELOPERS;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AboutPaintableFactory__initFields(this);
+    l_INFO = jr_ai5(jr_newArray(5), 0, jr_str(jr_lit(jls_6e0960e738596d90)), jr_str(jr_lit(jls_d831636c5ca9282e)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jr_str(jr_lit(jls_c2cdf66eacde896c)), jr_str(jr_lit(jls_3e946c0f3cdf6e74)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_DEVELOPERS = jr_ai2(jr_newArray(2), 0, jr_str(jr_lit(jls_3cc1e2f1eb715649)), jr_str(jr_lit(jls_f46b5a29667d9239)));
+    AboutPaintableFactory__uset_paintableArray(this, jm_getPaintableArrayInstance_0(AboutPaintable__s_getInstance_2__hAA(l_INFO, l_DEVELOPERS)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AboutPaintableFactory__new_0 0
+[ AboutPaintableFactory__new_0 this;
+    AboutPaintableFactory__clinit();
+    this = jnew(jcid_AboutPaintableFactory, jsize_AboutPaintableFactory);
+    AboutPaintableFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jstr jls_3cc1e2f1eb715649 68 101 118 101 108 111 112 101 100 32 66 121 58
+! jstr jls_3e946c0f3cdf6e74 115 117 112 112 111 114 116 64 97 108 108 98 105 110 97 114 121 46 99 111 109
+! jstr jls_6e0960e738596d90 66 117 105 108 116 32 119 105 116 104 32 116 104 101
+! jstr jls_c2cdf66eacde896c 67 111 109 109 101 110 116 115 32 111 114 32 81 117 101 115 116 105 111 110 115 58
+! jstr jls_d831636c5ca9282e 65 108 108 66 105 110 97 114 121 32 80 108 97 116 102 111 114 109
+! jstr jls_f46b5a29667d9239 84 114 97 118 105 115 32 66 101 114 116 104 101 108 111 116
+! jcall AboutPaintableFactory__clinit 0
+! jcall AboutPaintableFactory__initFields 1
+! jcall AboutPaintableFactory__init_0 1
+! jcall AboutPaintableFactory__new_0 0
+! jcall AboutPaintableFactory__sget_instance 0
+! jcall AboutPaintableFactory__uset_paintableArray 2
+! jcall AboutPaintable__s_getInstance_2__hAA 2
+! jcall NullPaintable__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StringUtil__s_getInstance_0 0
+! jcall jgetf_EMPTY_STRING 1
+! jcall jm_getPaintableArrayInstance_0 1
+! jcall jnew 2
+! jcall jr_ai1 3
+! jcall jr_ai2 4
+! jcall jr_ai5 7
+! jcall jr_lit 1
+! jcall jr_newArray 1
+! jcall jr_str 1
+

@@ -1,0 +1,253 @@
+! jpackage org.allbinary.game.displayable.canvas
+! jclass GameCanvasInputProcessor extends InputProcessor
+! jfield GameCanvasInputProcessor logUtil allBinaryGameCanvas downGameKeyEventHandler upGameKeyEventHandler downKeyEventHandler smallIntegerSingletonFactory inputToGameKeyMapping NONE gameKeyEventFactory
+Global GameCanvasInputProcessor__sinit = 0;
+! jfn GameCanvasInputProcessor__clinit 0
+[ GameCanvasInputProcessor__clinit;
+    if ((GameCanvasInputProcessor__sinit ~= 0)) {
+        return 0;
+    }
+    GameCanvasInputProcessor__sinit = 1;
+    InputProcessor__clinit();
+    return 0;
+    return 0;
+];
+! jfn GameCanvasInputProcessor__initFields 1
+[ GameCanvasInputProcessor__initFields this;
+    GameCanvasInputProcessor__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GameCanvasInputProcessor__uset_downGameKeyEventHandler(this, DownGameKeyEventHandler__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GameCanvasInputProcessor__uset_upGameKeyEventHandler(this, UpGameKeyEventHandler__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GameCanvasInputProcessor__uset_downKeyEventHandler(this, DownKeyEventHandler__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GameCanvasInputProcessor__uset_smallIntegerSingletonFactory(this, SmallIntegerSingletonFactory__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GameCanvasInputProcessor__uset_inputToGameKeyMapping(this, jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GameCanvasInputProcessor__uset_NONE(this, jgetf_NONE(GameKeyFactory__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GameCanvasInputProcessor__uset_gameKeyEventFactory(this, GameKeyEventFactory__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GameCanvasInputProcessor__init_1 2
+[ GameCanvasInputProcessor__init_1 this p_allBinaryGameCanvas l_allBinaryGameCanvas;
+    l_allBinaryGameCanvas = p_allBinaryGameCanvas;
+    InputProcessor__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GameCanvasInputProcessor__initFields(this);
+    GameCanvasInputProcessor__uset_allBinaryGameCanvas(this, l_allBinaryGameCanvas);
+    jm_init_1__hO(GameCanvasInputProcessor__uget_inputToGameKeyMapping(this), GameCanvasInputProcessor__uget_allBinaryGameCanvas(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GameCanvasInputProcessor__new_1 1
+[ GameCanvasInputProcessor__new_1 p_allBinaryGameCanvas this;
+    GameCanvasInputProcessor__clinit();
+    this = jnew(jcid_GameCanvasInputProcessor, jsize_GameCanvasInputProcessor);
+    GameCanvasInputProcessor__init_1(this, p_allBinaryGameCanvas);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn GameCanvasInputProcessor__m_keyPressedByDevice_2__pII 3
+[ GameCanvasInputProcessor__m_keyPressedByDevice_2__pII this p_keyCode p_deviceId l_keyCode l_deviceId l_gameKey l_gameKeyEvent l_keyCodeAsInteger l_e;
+    l_keyCode = p_keyCode;
+    l_deviceId = p_deviceId;
+    while (1) {
+        l_gameKey = jm_getInstanceForCanvas_2__hOI(GameCanvasInputProcessor__uget_inputToGameKeyMapping(this), GameCanvasInputProcessor__uget_allBinaryGameCanvas(this), l_keyCode);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if ((l_gameKey ~= GameCanvasInputProcessor__uget_NONE(this))) {
+            l_gameKeyEvent = jm_getInstanceForInput_2__hOO(GameCanvasInputProcessor__uget_gameKeyEventFactory(this), GameCanvasInputProcessor__uget_allBinaryGameCanvas(this), l_gameKey);
+            if ((jexc ~= 0)) {
+                break;
+            }
+            jm_fireEvent_1__hO(GameCanvasInputProcessor__uget_downGameKeyEventHandler(this), l_gameKeyEvent);
+            if ((jexc ~= 0)) {
+                break;
+            }
+            jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(GameCanvasInputProcessor__uget_downGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent);
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        else {
+            jm_putF_3__hSOS(GameCanvasInputProcessor__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_NO_KEY(GameCanvasInputProcessor__uget_gameInputStrings(this))), l_keyCode)), this, jgetf_ADD_KEY_EVENT(GameCanvasInputProcessor__uget_gameInputStrings(this)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        l_keyCodeAsInteger = jm_getAtNoThrow_1__hI(GameCanvasInputProcessor__uget_smallIntegerSingletonFactory(this), l_keyCode);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_fireEventI_1__hO(GameCanvasInputProcessor__uget_downKeyEventHandler(this), l_keyCodeAsInteger);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jm_fireEventI_1__hO(jm_getInstanceForDevice_1__hI(GameCanvasInputProcessor__uget_downKeyEventHandler(this), l_deviceId), l_keyCodeAsInteger);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(GameCanvasInputProcessor__uget_logUtil(this), jr_str(jr_lit(jls_63e7df8783eba40b)), this, jgetf_ADD_KEY_EVENT(GameCanvasInputProcessor__uget_gameInputStrings(this)), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII 4
+[ GameCanvasInputProcessor__m_keyReleasedByDevice_3__pOII this p_canvas p_keyCode p_deviceId l_canvas l_keyCode l_deviceId;
+    l_canvas = p_canvas;
+    l_keyCode = p_keyCode;
+    l_deviceId = p_deviceId;
+    jm_removeGameKeyEvent_4__hOIIZ(this, l_canvas, l_keyCode, l_deviceId, 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ 5
+[ GameCanvasInputProcessor__m_removeGameKeyEvent_4__pOIIZ this p_canvas p_keyCode p_deviceId p_repeated l_canvas l_keyCode l_deviceId l_repeated l_gameKey l_gameKeyEventSourceInterface l_gameKeyEvent l_e;
+    l_canvas = p_canvas;
+    l_keyCode = p_keyCode;
+    l_deviceId = p_deviceId;
+    l_repeated = p_repeated;
+    while (1) {
+        l_gameKey = jm_getInstanceForCanvas_2__hOI(GameCanvasInputProcessor__uget_inputToGameKeyMapping(this), l_canvas, l_keyCode);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if ((l_gameKey ~= GameCanvasInputProcessor__uget_NONE(this))) {
+            l_gameKeyEventSourceInterface = l_canvas;
+            l_gameKeyEvent = jm_getInstanceForInput_2__hOO(GameCanvasInputProcessor__uget_gameKeyEventFactory(this), l_gameKeyEventSourceInterface, l_gameKey);
+            if ((jexc ~= 0)) {
+                break;
+            }
+            jm_fireEvent_1__hO(GameCanvasInputProcessor__uget_upGameKeyEventHandler(this), l_gameKeyEvent);
+            if ((jexc ~= 0)) {
+                break;
+            }
+            jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(GameCanvasInputProcessor__uget_upGameKeyEventHandler(this), l_deviceId), l_gameKeyEvent);
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        else {
+            jm_putF_3__hSOS(GameCanvasInputProcessor__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_NO_KEY(GameCanvasInputProcessor__uget_gameInputStrings(this))), l_keyCode)), this, jgetf_REMOVE_KEY_EVENT(GameCanvasInputProcessor__uget_gameInputStrings(this)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        jm_put_4__hSOSU(GameCanvasInputProcessor__uget_logUtil(this), jr_str(jr_lit(jls_63e7df8783eba40b)), this, jgetf_REMOVE_KEY_EVENT(GameCanvasInputProcessor__uget_gameInputStrings(this)), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_63e7df8783eba40b 75 101 121 32 69 118 101 110 116 32 69 114 114 111 114
+! jcall DownGameKeyEventHandler__s_getInstance_0 0
+! jcall DownKeyEventHandler__s_getInstance_0 0
+! jcall GameCanvasInputProcessor__clinit 0
+! jcall GameCanvasInputProcessor__initFields 1
+! jcall GameCanvasInputProcessor__init_1 2
+! jcall GameCanvasInputProcessor__uget_NONE 1
+! jcall GameCanvasInputProcessor__uget_allBinaryGameCanvas 1
+! jcall GameCanvasInputProcessor__uget_downGameKeyEventHandler 1
+! jcall GameCanvasInputProcessor__uget_downKeyEventHandler 1
+! jcall GameCanvasInputProcessor__uget_gameInputStrings 1
+! jcall GameCanvasInputProcessor__uget_gameKeyEventFactory 1
+! jcall GameCanvasInputProcessor__uget_inputToGameKeyMapping 1
+! jcall GameCanvasInputProcessor__uget_logUtil 1
+! jcall GameCanvasInputProcessor__uget_smallIntegerSingletonFactory 1
+! jcall GameCanvasInputProcessor__uget_upGameKeyEventHandler 1
+! jcall GameCanvasInputProcessor__uset_NONE 2
+! jcall GameCanvasInputProcessor__uset_allBinaryGameCanvas 2
+! jcall GameCanvasInputProcessor__uset_downGameKeyEventHandler 2
+! jcall GameCanvasInputProcessor__uset_downKeyEventHandler 2
+! jcall GameCanvasInputProcessor__uset_gameKeyEventFactory 2
+! jcall GameCanvasInputProcessor__uset_inputToGameKeyMapping 2
+! jcall GameCanvasInputProcessor__uset_logUtil 2
+! jcall GameCanvasInputProcessor__uset_smallIntegerSingletonFactory 2
+! jcall GameCanvasInputProcessor__uset_upGameKeyEventHandler 2
+! jcall GameKeyEventFactory__s_getInstance_0 0
+! jcall GameKeyFactory__s_getInstance_0 0
+! jcall InputProcessor__clinit 0
+! jcall InputProcessor__init_0 1
+! jcall LogUtil__s_getInstance_0 0
+! jcall PlatformInputMappingFactory__s_getInstance_0 0
+! jcall SmallIntegerSingletonFactory__s_getInstance_0 0
+! jcall StringMaker__new_0 0
+! jcall UpGameKeyEventHandler__s_getInstance_0 0
+! jcall jgetf_ADD_KEY_EVENT 1
+! jcall jgetf_NONE 1
+! jcall jgetf_NO_KEY 1
+! jcall jgetf_REMOVE_KEY_EVENT 1
+! jcall jm_append_1__hS 2
+! jcall jm_appendint_1__hI 2
+! jcall jm_fireEventI_1__hO 2
+! jcall jm_fireEvent_1__hO 2
+! jcall jm_getAtNoThrow_1__hI 2
+! jcall jm_getInputMapping_0 1
+! jcall jm_getInstanceForCanvas_2__hOI 3
+! jcall jm_getInstanceForDevice_1__hI 2
+! jcall jm_getInstanceForInput_2__hOO 3
+! jcall jm_getPersistentInputMappingInstance_0 1
+! jcall jm_init_1__hO 2
+! jcall jm_putF_3__hSOS 4
+! jcall jm_put_4__hSOSU 5
+! jcall jm_removeGameKeyEvent_4__hOIIZ 5
+! jcall jm_toString_0 1
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_lit 1
+! jcall jr_str 1
+

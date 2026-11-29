@@ -1,0 +1,64 @@
+! jpackage org.allbinary.game.displayable.canvas
+! jclass PreGameScrollSelectionForm extends ScrollCurrentSelectionForm
+Global PreGameScrollSelectionForm__sinit = 0;
+! jfn PreGameScrollSelectionForm__clinit 0
+[ PreGameScrollSelectionForm__clinit;
+    if ((PreGameScrollSelectionForm__sinit ~= 0)) {
+        return 0;
+    }
+    PreGameScrollSelectionForm__sinit = 1;
+    ScrollCurrentSelectionForm__clinit();
+    return 0;
+    return 0;
+];
+! jfn PreGameScrollSelectionForm__initFields 1
+[ PreGameScrollSelectionForm__initFields this;
+    return 0;
+    return 0;
+];
+! jfn PreGameScrollSelectionForm__init_5 6
+[ PreGameScrollSelectionForm__init_5 this p_title p_items p_formPaintableFactory p_backgroundBasicColor p_foregroundBasicColor l_title l_items l_formPaintableFactory l_backgroundBasicColor l_foregroundBasicColor;
+    l_title = p_title;
+    l_items = p_items;
+    l_formPaintableFactory = p_formPaintableFactory;
+    l_backgroundBasicColor = p_backgroundBasicColor;
+    l_foregroundBasicColor = p_foregroundBasicColor;
+    ScrollCurrentSelectionForm__init_8(this, l_title, l_items, l_formPaintableFactory, 0, 3, 0, l_backgroundBasicColor, l_foregroundBasicColor);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PreGameScrollSelectionForm__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn PreGameScrollSelectionForm__new_5 5
+[ PreGameScrollSelectionForm__new_5 p_title p_items p_formPaintableFactory p_backgroundBasicColor p_foregroundBasicColor this;
+    PreGameScrollSelectionForm__clinit();
+    this = jnew(jcid_PreGameScrollSelectionForm, jsize_PreGameScrollSelectionForm);
+    PreGameScrollSelectionForm__init_5(this, p_title, p_items, p_formPaintableFactory, p_backgroundBasicColor, p_foregroundBasicColor);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn PreGameScrollSelectionForm__m_init_1__pO 2
+[ PreGameScrollSelectionForm__m_init_1__pO this p_rectangle l_rectangle;
+    l_rectangle = p_rectangle;
+    ScrollCurrentSelectionForm__m_init_2__hOU(this, l_rectangle, jgetf_TEMP_HORIZONTAL_FORM(FormTypeFactory__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall FormTypeFactory__s_getInstance_0 0
+! jcall PreGameScrollSelectionForm__clinit 0
+! jcall PreGameScrollSelectionForm__initFields 1
+! jcall PreGameScrollSelectionForm__init_5 6
+! jcall ScrollCurrentSelectionForm__clinit 0
+! jcall ScrollCurrentSelectionForm__init_8 9
+! jcall ScrollCurrentSelectionForm__m_init_2__hOU 3
+! jcall jgetf_TEMP_HORIZONTAL_FORM 1
+! jcall jnew 2
+

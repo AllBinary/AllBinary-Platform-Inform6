@@ -1,0 +1,358 @@
+! jpackage org.allbinary.input
+! jclass KeySingletonFactory extends Object
+! jfield KeySingletonFactory logUtil
+Global KeySingletonFactory__sinit = 0;
+Global KeySingletonFactory__sv_keyStringHashtable = 0;
+! jfn KeySingletonFactory__sget_keyStringHashtable 0
+[ KeySingletonFactory__sget_keyStringHashtable;
+    KeySingletonFactory__clinit();
+    return KeySingletonFactory__sv_keyStringHashtable;
+    return 0;
+];
+! jfn KeySingletonFactory__sset_keyStringHashtable 1
+[ KeySingletonFactory__sset_keyStringHashtable v;
+    KeySingletonFactory__clinit();
+    KeySingletonFactory__sv_keyStringHashtable = v;
+    return v;
+    return 0;
+];
+Global KeySingletonFactory__sv_keyArray = 0;
+! jfn KeySingletonFactory__sget_keyArray 0
+[ KeySingletonFactory__sget_keyArray;
+    KeySingletonFactory__clinit();
+    return KeySingletonFactory__sv_keyArray;
+    return 0;
+];
+! jfn KeySingletonFactory__sset_keyArray 1
+[ KeySingletonFactory__sset_keyArray v;
+    KeySingletonFactory__clinit();
+    KeySingletonFactory__sv_keyArray = v;
+    return v;
+    return 0;
+];
+! jfn KeySingletonFactory__clinit 0
+[ KeySingletonFactory__clinit l_logUtil l_commonStrings l_STATIC_BLOCK l_index jfirst_N72130 l_keyAsString l_e;
+    if ((KeySingletonFactory__sinit ~= 0)) {
+        return 0;
+    }
+    KeySingletonFactory__sinit = 1;
+    Object__clinit();
+    KeySingletonFactory__sv_keyStringHashtable = jm_createHashtable_0(StdUtil__s_getInstance_0());
+    KeySingletonFactory__sv_keyArray = jr_ai3(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_ai8(jr_newArray(187), 0, AwtKeyEvent__sget_VK_0(), AwtKeyEvent__sget_VK_1(), AwtKeyEvent__sget_VK_2(), AwtKeyEvent__sget_VK_3(), AwtKeyEvent__sget_VK_4(), AwtKeyEvent__sget_VK_5(), AwtKeyEvent__sget_VK_6(), AwtKeyEvent__sget_VK_7()), 8, AwtKeyEvent__sget_VK_8(), AwtKeyEvent__sget_VK_9(), AwtKeyEvent__sget_VK_A(), AwtKeyEvent__sget_VK_B(), AwtKeyEvent__sget_VK_C(), AwtKeyEvent__sget_VK_D(), AwtKeyEvent__sget_VK_E(), AwtKeyEvent__sget_VK_F()), 16, AwtKeyEvent__sget_VK_G(), AwtKeyEvent__sget_VK_H(), AwtKeyEvent__sget_VK_I(), AwtKeyEvent__sget_VK_J(), AwtKeyEvent__sget_VK_K(), AwtKeyEvent__sget_VK_L(), AwtKeyEvent__sget_VK_M(), AwtKeyEvent__sget_VK_N()), 24, AwtKeyEvent__sget_VK_O(), AwtKeyEvent__sget_VK_Q(), AwtKeyEvent__sget_VK_R(), AwtKeyEvent__sget_VK_S(), AwtKeyEvent__sget_VK_T(), AwtKeyEvent__sget_VK_U(), AwtKeyEvent__sget_VK_V(), AwtKeyEvent__sget_VK_W()), 32, AwtKeyEvent__sget_VK_X(), AwtKeyEvent__sget_VK_Y(), AwtKeyEvent__sget_VK_Z(), AwtKeyEvent__sget_VK_NUMPAD0(), AwtKeyEvent__sget_VK_NUMPAD1(), AwtKeyEvent__sget_VK_NUMPAD2(), AwtKeyEvent__sget_VK_NUMPAD3(), AwtKeyEvent__sget_VK_NUMPAD4()), 40, AwtKeyEvent__sget_VK_NUMPAD5(), AwtKeyEvent__sget_VK_NUMPAD6(), AwtKeyEvent__sget_VK_NUMPAD7(), AwtKeyEvent__sget_VK_NUMPAD8(), AwtKeyEvent__sget_VK_NUMPAD9(), AwtKeyEvent__sget_VK_NUM_LOCK(), AwtKeyEvent__sget_VK_F1(), AwtKeyEvent__sget_VK_F2()), 48, AwtKeyEvent__sget_VK_F3(), AwtKeyEvent__sget_VK_F4(), AwtKeyEvent__sget_VK_F5(), AwtKeyEvent__sget_VK_F6(), AwtKeyEvent__sget_VK_F7(), AwtKeyEvent__sget_VK_F8(), AwtKeyEvent__sget_VK_F9(), AwtKeyEvent__sget_VK_F10()), 56, AwtKeyEvent__sget_VK_F11(), AwtKeyEvent__sget_VK_F12(), AwtKeyEvent__sget_VK_F13(), AwtKeyEvent__sget_VK_F14(), AwtKeyEvent__sget_VK_F15(), AwtKeyEvent__sget_VK_F16(), AwtKeyEvent__sget_VK_F17(), AwtKeyEvent__sget_VK_F18()), 64, AwtKeyEvent__sget_VK_F19(), AwtKeyEvent__sget_VK_F20(), AwtKeyEvent__sget_VK_F21(), AwtKeyEvent__sget_VK_F22(), AwtKeyEvent__sget_VK_F23(), AwtKeyEvent__sget_VK_F24(), AwtKeyEvent__sget_VK_ACCEPT(), AwtKeyEvent__sget_VK_ADD()), 72, AwtKeyEvent__sget_VK_AGAIN(), AwtKeyEvent__sget_VK_ALL_CANDIDATES(), AwtKeyEvent__sget_VK_ALPHANUMERIC(), AwtKeyEvent__sget_VK_ALT(), AwtKeyEvent__sget_VK_ALT_GRAPH(), AwtKeyEvent__sget_VK_AMPERSAND(), AwtKeyEvent__sget_VK_ASTERISK(), AwtKeyEvent__sget_VK_AT()), 80, AwtKeyEvent__sget_VK_BACK_QUOTE(), AwtKeyEvent__sget_VK_BACK_SLASH(), AwtKeyEvent__sget_VK_BACK_SPACE(), AwtKeyEvent__sget_VK_BEGIN(), AwtKeyEvent__sget_VK_BRACELEFT(), AwtKeyEvent__sget_VK_BRACERIGHT(), AwtKeyEvent__sget_VK_CANCEL(), AwtKeyEvent__sget_VK_CAPS_LOCK()), 88, AwtKeyEvent__sget_VK_CIRCUMFLEX(), AwtKeyEvent__sget_VK_CLEAR(), AwtKeyEvent__sget_VK_CLOSE_BRACKET(), AwtKeyEvent__sget_VK_CODE_INPUT(), AwtKeyEvent__sget_VK_COLON(), AwtKeyEvent__sget_VK_COMMA(), AwtKeyEvent__sget_VK_COMPOSE(), AwtKeyEvent__sget_VK_CONTEXT_MENU()), 96, AwtKeyEvent__sget_VK_CONTROL(), AwtKeyEvent__sget_VK_CONVERT(), AwtKeyEvent__sget_VK_COPY(), AwtKeyEvent__sget_VK_CUT(), AwtKeyEvent__sget_VK_DEAD_ABOVEDOT(), AwtKeyEvent__sget_VK_DEAD_ABOVERING(), AwtKeyEvent__sget_VK_DEAD_ACUTE(), AwtKeyEvent__sget_VK_DEAD_BREVE()), 104, AwtKeyEvent__sget_VK_DEAD_CARON(), AwtKeyEvent__sget_VK_DEAD_CEDILLA(), AwtKeyEvent__sget_VK_DEAD_CIRCUMFLEX(), AwtKeyEvent__sget_VK_DEAD_DIAERESIS(), AwtKeyEvent__sget_VK_DEAD_DOUBLEACUTE(), AwtKeyEvent__sget_VK_DEAD_GRAVE(), AwtKeyEvent__sget_VK_DEAD_IOTA(), AwtKeyEvent__sget_VK_DEAD_MACRON()), 112, AwtKeyEvent__sget_VK_DEAD_OGONEK(), AwtKeyEvent__sget_VK_DEAD_SEMIVOICED_SOUND(), AwtKeyEvent__sget_VK_DEAD_TILDE(), AwtKeyEvent__sget_VK_DEAD_VOICED_SOUND(), AwtKeyEvent__sget_VK_DECIMAL(), AwtKeyEvent__sget_VK_DELETE(), AwtKeyEvent__sget_VK_DIVIDE(), AwtKeyEvent__sget_VK_DOLLAR()), 120, AwtKeyEvent__sget_VK_DOWN(), AwtKeyEvent__sget_VK_END(), AwtKeyEvent__sget_VK_ENTER(), AwtKeyEvent__sget_VK_EQUALS(), AwtKeyEvent__sget_VK_ESCAPE(), AwtKeyEvent__sget_VK_EURO_SIGN(), AwtKeyEvent__sget_VK_EXCLAMATION_MARK(), AwtKeyEvent__sget_VK_FINAL()), 128, AwtKeyEvent__sget_VK_FIND(), AwtKeyEvent__sget_VK_FULL_WIDTH(), AwtKeyEvent__sget_VK_GREATER(), AwtKeyEvent__sget_VK_HALF_WIDTH(), AwtKeyEvent__sget_VK_HELP(), AwtKeyEvent__sget_VK_HIRAGANA(), AwtKeyEvent__sget_VK_HOME(), AwtKeyEvent__sget_VK_INPUT_METHOD_ON_OFF()), 136, AwtKeyEvent__sget_VK_INSERT(), AwtKeyEvent__sget_VK_INVERTED_EXCLAMATION_MARK(), AwtKeyEvent__sget_VK_JAPANESE_HIRAGANA(), AwtKeyEvent__sget_VK_JAPANESE_KATAKANA(), AwtKeyEvent__sget_VK_JAPANESE_ROMAN(), AwtKeyEvent__sget_VK_KANA(), AwtKeyEvent__sget_VK_KANA_LOCK(), AwtKeyEvent__sget_VK_KANJI()), 144, AwtKeyEvent__sget_VK_KATAKANA(), AwtKeyEvent__sget_VK_KP_DOWN(), AwtKeyEvent__sget_VK_KP_LEFT(), AwtKeyEvent__sget_VK_KP_RIGHT(), AwtKeyEvent__sget_VK_KP_UP(), AwtKeyEvent__sget_VK_LEFT(), AwtKeyEvent__sget_VK_LEFT_PARENTHESIS(), AwtKeyEvent__sget_VK_LESS()), 152, AwtKeyEvent__sget_VK_META(), AwtKeyEvent__sget_VK_MINUS(), AwtKeyEvent__sget_VK_MODECHANGE(), AwtKeyEvent__sget_VK_MULTIPLY(), AwtKeyEvent__sget_VK_NONCONVERT(), AwtKeyEvent__sget_VK_NUMBER_SIGN(), AwtKeyEvent__sget_VK_OPEN_BRACKET(), AwtKeyEvent__sget_VK_PAGE_DOWN()), 160, AwtKeyEvent__sget_VK_PAGE_UP(), AwtKeyEvent__sget_VK_PASTE(), AwtKeyEvent__sget_VK_PAUSE(), AwtKeyEvent__sget_VK_PERIOD(), AwtKeyEvent__sget_VK_PLUS(), AwtKeyEvent__sget_VK_PREVIOUS_CANDIDATE(), AwtKeyEvent__sget_VK_PRINTSCREEN(), AwtKeyEvent__sget_VK_PROPS()), 168, AwtKeyEvent__sget_VK_QUOTE(), AwtKeyEvent__sget_VK_QUOTEDBL(), AwtKeyEvent__sget_VK_RIGHT(), AwtKeyEvent__sget_VK_RIGHT_PARENTHESIS(), AwtKeyEvent__sget_VK_SCROLL_LOCK(), AwtKeyEvent__sget_VK_SEMICOLON(), AwtKeyEvent__sget_VK_SEPARATER(), AwtKeyEvent__sget_VK_SEPARATOR()), 176, AwtKeyEvent__sget_VK_SHIFT(), AwtKeyEvent__sget_VK_SLASH(), AwtKeyEvent__sget_VK_SPACE(), AwtKeyEvent__sget_VK_STOP(), AwtKeyEvent__sget_VK_SUBTRACT(), AwtKeyEvent__sget_VK_TAB(), AwtKeyEvent__sget_VK_UNDEFINED(), AwtKeyEvent__sget_VK_UNDERSCORE()), 184, AwtKeyEvent__sget_VK_UNDO(), AwtKeyEvent__sget_VK_UP(), AwtKeyEvent__sget_VK_WINDOWS());
+    l_logUtil = LogUtil__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_commonStrings = CommonStrings__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_STATIC_BLOCK = jr_str(jr_lit(jls_8573e08734022cd1));
+    while (1) {
+        l_index = 0;
+        jfirst_N72130 = 1;
+        while (1) {
+            if ((~~ jfirst_N72130)) {
+                l_index = (l_index + 1);
+            }
+            jfirst_N72130 = 0;
+            if ((~~ (l_index < jr_alen(KeySingletonFactory__uget_keyArray(0))))) {
+                break;
+            }
+            l_keyAsString = AwtKeyEvent__s_getKeyText_1__hO(jr_aget(KeySingletonFactory__uget_keyArray(0), l_index));
+            if ((jexc ~= 0)) {
+                break;
+            }
+            jm_put_2__hSO(KeySingletonFactory__sget_keyStringHashtable(), l_keyAsString, jr_aget(KeySingletonFactory__uget_keyArray(0), l_index));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        if ((jexc ~= 0)) {
+            break;
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        jm_put_4__hSSSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_str(jr_lit(jls_f69dfa450e9d7cec)), l_STATIC_BLOCK, l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn KeySingletonFactory__initFields 1
+[ KeySingletonFactory__initFields this;
+    KeySingletonFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn KeySingletonFactory__init_0 1
+[ KeySingletonFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    KeySingletonFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn KeySingletonFactory__new_0 0
+[ KeySingletonFactory__new_0 this;
+    KeySingletonFactory__clinit();
+    this = jnew(jcid_KeySingletonFactory, jsize_KeySingletonFactory);
+    KeySingletonFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn KeySingletonFactory__s_getHashtable_0 0
+[ KeySingletonFactory__s_getHashtable_0;
+    KeySingletonFactory__clinit();
+    return KeySingletonFactory__sget_keyStringHashtable();
+    return 0;
+    return 0;
+];
+! jfn KeySingletonFactory__s_getInstance_1__pI 1
+[ KeySingletonFactory__s_getInstance_1__pI p_index l_index;
+    KeySingletonFactory__clinit();
+    l_index = p_index;
+    return Integer__s_valueOf_1__hI(l_index);
+    return 0;
+    return 0;
+];
+! jfn KeySingletonFactory__s_getArray_0 0
+[ KeySingletonFactory__s_getArray_0;
+    KeySingletonFactory__clinit();
+    return KeySingletonFactory__sget_keyArray();
+    return 0;
+    return 0;
+];
+! jstr jls_8573e08734022cd1 83 116 97 116 105 99 32 66 108 111 99 107
+! jstr jls_f69dfa450e9d7cec 75 101 121 83 105 110 103 108 101 70 97 99 116 111 114 121
+! jcall AwtKeyEvent__s_getKeyText_1__hO 1
+! jcall AwtKeyEvent__sget_VK_0 0
+! jcall AwtKeyEvent__sget_VK_1 0
+! jcall AwtKeyEvent__sget_VK_2 0
+! jcall AwtKeyEvent__sget_VK_3 0
+! jcall AwtKeyEvent__sget_VK_4 0
+! jcall AwtKeyEvent__sget_VK_5 0
+! jcall AwtKeyEvent__sget_VK_6 0
+! jcall AwtKeyEvent__sget_VK_7 0
+! jcall AwtKeyEvent__sget_VK_8 0
+! jcall AwtKeyEvent__sget_VK_9 0
+! jcall AwtKeyEvent__sget_VK_A 0
+! jcall AwtKeyEvent__sget_VK_ACCEPT 0
+! jcall AwtKeyEvent__sget_VK_ADD 0
+! jcall AwtKeyEvent__sget_VK_AGAIN 0
+! jcall AwtKeyEvent__sget_VK_ALL_CANDIDATES 0
+! jcall AwtKeyEvent__sget_VK_ALPHANUMERIC 0
+! jcall AwtKeyEvent__sget_VK_ALT 0
+! jcall AwtKeyEvent__sget_VK_ALT_GRAPH 0
+! jcall AwtKeyEvent__sget_VK_AMPERSAND 0
+! jcall AwtKeyEvent__sget_VK_ASTERISK 0
+! jcall AwtKeyEvent__sget_VK_AT 0
+! jcall AwtKeyEvent__sget_VK_B 0
+! jcall AwtKeyEvent__sget_VK_BACK_QUOTE 0
+! jcall AwtKeyEvent__sget_VK_BACK_SLASH 0
+! jcall AwtKeyEvent__sget_VK_BACK_SPACE 0
+! jcall AwtKeyEvent__sget_VK_BEGIN 0
+! jcall AwtKeyEvent__sget_VK_BRACELEFT 0
+! jcall AwtKeyEvent__sget_VK_BRACERIGHT 0
+! jcall AwtKeyEvent__sget_VK_C 0
+! jcall AwtKeyEvent__sget_VK_CANCEL 0
+! jcall AwtKeyEvent__sget_VK_CAPS_LOCK 0
+! jcall AwtKeyEvent__sget_VK_CIRCUMFLEX 0
+! jcall AwtKeyEvent__sget_VK_CLEAR 0
+! jcall AwtKeyEvent__sget_VK_CLOSE_BRACKET 0
+! jcall AwtKeyEvent__sget_VK_CODE_INPUT 0
+! jcall AwtKeyEvent__sget_VK_COLON 0
+! jcall AwtKeyEvent__sget_VK_COMMA 0
+! jcall AwtKeyEvent__sget_VK_COMPOSE 0
+! jcall AwtKeyEvent__sget_VK_CONTEXT_MENU 0
+! jcall AwtKeyEvent__sget_VK_CONTROL 0
+! jcall AwtKeyEvent__sget_VK_CONVERT 0
+! jcall AwtKeyEvent__sget_VK_COPY 0
+! jcall AwtKeyEvent__sget_VK_CUT 0
+! jcall AwtKeyEvent__sget_VK_D 0
+! jcall AwtKeyEvent__sget_VK_DEAD_ABOVEDOT 0
+! jcall AwtKeyEvent__sget_VK_DEAD_ABOVERING 0
+! jcall AwtKeyEvent__sget_VK_DEAD_ACUTE 0
+! jcall AwtKeyEvent__sget_VK_DEAD_BREVE 0
+! jcall AwtKeyEvent__sget_VK_DEAD_CARON 0
+! jcall AwtKeyEvent__sget_VK_DEAD_CEDILLA 0
+! jcall AwtKeyEvent__sget_VK_DEAD_CIRCUMFLEX 0
+! jcall AwtKeyEvent__sget_VK_DEAD_DIAERESIS 0
+! jcall AwtKeyEvent__sget_VK_DEAD_DOUBLEACUTE 0
+! jcall AwtKeyEvent__sget_VK_DEAD_GRAVE 0
+! jcall AwtKeyEvent__sget_VK_DEAD_IOTA 0
+! jcall AwtKeyEvent__sget_VK_DEAD_MACRON 0
+! jcall AwtKeyEvent__sget_VK_DEAD_OGONEK 0
+! jcall AwtKeyEvent__sget_VK_DEAD_SEMIVOICED_SOUND 0
+! jcall AwtKeyEvent__sget_VK_DEAD_TILDE 0
+! jcall AwtKeyEvent__sget_VK_DEAD_VOICED_SOUND 0
+! jcall AwtKeyEvent__sget_VK_DECIMAL 0
+! jcall AwtKeyEvent__sget_VK_DELETE 0
+! jcall AwtKeyEvent__sget_VK_DIVIDE 0
+! jcall AwtKeyEvent__sget_VK_DOLLAR 0
+! jcall AwtKeyEvent__sget_VK_DOWN 0
+! jcall AwtKeyEvent__sget_VK_E 0
+! jcall AwtKeyEvent__sget_VK_END 0
+! jcall AwtKeyEvent__sget_VK_ENTER 0
+! jcall AwtKeyEvent__sget_VK_EQUALS 0
+! jcall AwtKeyEvent__sget_VK_ESCAPE 0
+! jcall AwtKeyEvent__sget_VK_EURO_SIGN 0
+! jcall AwtKeyEvent__sget_VK_EXCLAMATION_MARK 0
+! jcall AwtKeyEvent__sget_VK_F 0
+! jcall AwtKeyEvent__sget_VK_F1 0
+! jcall AwtKeyEvent__sget_VK_F10 0
+! jcall AwtKeyEvent__sget_VK_F11 0
+! jcall AwtKeyEvent__sget_VK_F12 0
+! jcall AwtKeyEvent__sget_VK_F13 0
+! jcall AwtKeyEvent__sget_VK_F14 0
+! jcall AwtKeyEvent__sget_VK_F15 0
+! jcall AwtKeyEvent__sget_VK_F16 0
+! jcall AwtKeyEvent__sget_VK_F17 0
+! jcall AwtKeyEvent__sget_VK_F18 0
+! jcall AwtKeyEvent__sget_VK_F19 0
+! jcall AwtKeyEvent__sget_VK_F2 0
+! jcall AwtKeyEvent__sget_VK_F20 0
+! jcall AwtKeyEvent__sget_VK_F21 0
+! jcall AwtKeyEvent__sget_VK_F22 0
+! jcall AwtKeyEvent__sget_VK_F23 0
+! jcall AwtKeyEvent__sget_VK_F24 0
+! jcall AwtKeyEvent__sget_VK_F3 0
+! jcall AwtKeyEvent__sget_VK_F4 0
+! jcall AwtKeyEvent__sget_VK_F5 0
+! jcall AwtKeyEvent__sget_VK_F6 0
+! jcall AwtKeyEvent__sget_VK_F7 0
+! jcall AwtKeyEvent__sget_VK_F8 0
+! jcall AwtKeyEvent__sget_VK_F9 0
+! jcall AwtKeyEvent__sget_VK_FINAL 0
+! jcall AwtKeyEvent__sget_VK_FIND 0
+! jcall AwtKeyEvent__sget_VK_FULL_WIDTH 0
+! jcall AwtKeyEvent__sget_VK_G 0
+! jcall AwtKeyEvent__sget_VK_GREATER 0
+! jcall AwtKeyEvent__sget_VK_H 0
+! jcall AwtKeyEvent__sget_VK_HALF_WIDTH 0
+! jcall AwtKeyEvent__sget_VK_HELP 0
+! jcall AwtKeyEvent__sget_VK_HIRAGANA 0
+! jcall AwtKeyEvent__sget_VK_HOME 0
+! jcall AwtKeyEvent__sget_VK_I 0
+! jcall AwtKeyEvent__sget_VK_INPUT_METHOD_ON_OFF 0
+! jcall AwtKeyEvent__sget_VK_INSERT 0
+! jcall AwtKeyEvent__sget_VK_INVERTED_EXCLAMATION_MARK 0
+! jcall AwtKeyEvent__sget_VK_J 0
+! jcall AwtKeyEvent__sget_VK_JAPANESE_HIRAGANA 0
+! jcall AwtKeyEvent__sget_VK_JAPANESE_KATAKANA 0
+! jcall AwtKeyEvent__sget_VK_JAPANESE_ROMAN 0
+! jcall AwtKeyEvent__sget_VK_K 0
+! jcall AwtKeyEvent__sget_VK_KANA 0
+! jcall AwtKeyEvent__sget_VK_KANA_LOCK 0
+! jcall AwtKeyEvent__sget_VK_KANJI 0
+! jcall AwtKeyEvent__sget_VK_KATAKANA 0
+! jcall AwtKeyEvent__sget_VK_KP_DOWN 0
+! jcall AwtKeyEvent__sget_VK_KP_LEFT 0
+! jcall AwtKeyEvent__sget_VK_KP_RIGHT 0
+! jcall AwtKeyEvent__sget_VK_KP_UP 0
+! jcall AwtKeyEvent__sget_VK_L 0
+! jcall AwtKeyEvent__sget_VK_LEFT 0
+! jcall AwtKeyEvent__sget_VK_LEFT_PARENTHESIS 0
+! jcall AwtKeyEvent__sget_VK_LESS 0
+! jcall AwtKeyEvent__sget_VK_M 0
+! jcall AwtKeyEvent__sget_VK_META 0
+! jcall AwtKeyEvent__sget_VK_MINUS 0
+! jcall AwtKeyEvent__sget_VK_MODECHANGE 0
+! jcall AwtKeyEvent__sget_VK_MULTIPLY 0
+! jcall AwtKeyEvent__sget_VK_N 0
+! jcall AwtKeyEvent__sget_VK_NONCONVERT 0
+! jcall AwtKeyEvent__sget_VK_NUMBER_SIGN 0
+! jcall AwtKeyEvent__sget_VK_NUMPAD0 0
+! jcall AwtKeyEvent__sget_VK_NUMPAD1 0
+! jcall AwtKeyEvent__sget_VK_NUMPAD2 0
+! jcall AwtKeyEvent__sget_VK_NUMPAD3 0
+! jcall AwtKeyEvent__sget_VK_NUMPAD4 0
+! jcall AwtKeyEvent__sget_VK_NUMPAD5 0
+! jcall AwtKeyEvent__sget_VK_NUMPAD6 0
+! jcall AwtKeyEvent__sget_VK_NUMPAD7 0
+! jcall AwtKeyEvent__sget_VK_NUMPAD8 0
+! jcall AwtKeyEvent__sget_VK_NUMPAD9 0
+! jcall AwtKeyEvent__sget_VK_NUM_LOCK 0
+! jcall AwtKeyEvent__sget_VK_O 0
+! jcall AwtKeyEvent__sget_VK_OPEN_BRACKET 0
+! jcall AwtKeyEvent__sget_VK_PAGE_DOWN 0
+! jcall AwtKeyEvent__sget_VK_PAGE_UP 0
+! jcall AwtKeyEvent__sget_VK_PASTE 0
+! jcall AwtKeyEvent__sget_VK_PAUSE 0
+! jcall AwtKeyEvent__sget_VK_PERIOD 0
+! jcall AwtKeyEvent__sget_VK_PLUS 0
+! jcall AwtKeyEvent__sget_VK_PREVIOUS_CANDIDATE 0
+! jcall AwtKeyEvent__sget_VK_PRINTSCREEN 0
+! jcall AwtKeyEvent__sget_VK_PROPS 0
+! jcall AwtKeyEvent__sget_VK_Q 0
+! jcall AwtKeyEvent__sget_VK_QUOTE 0
+! jcall AwtKeyEvent__sget_VK_QUOTEDBL 0
+! jcall AwtKeyEvent__sget_VK_R 0
+! jcall AwtKeyEvent__sget_VK_RIGHT 0
+! jcall AwtKeyEvent__sget_VK_RIGHT_PARENTHESIS 0
+! jcall AwtKeyEvent__sget_VK_S 0
+! jcall AwtKeyEvent__sget_VK_SCROLL_LOCK 0
+! jcall AwtKeyEvent__sget_VK_SEMICOLON 0
+! jcall AwtKeyEvent__sget_VK_SEPARATER 0
+! jcall AwtKeyEvent__sget_VK_SEPARATOR 0
+! jcall AwtKeyEvent__sget_VK_SHIFT 0
+! jcall AwtKeyEvent__sget_VK_SLASH 0
+! jcall AwtKeyEvent__sget_VK_SPACE 0
+! jcall AwtKeyEvent__sget_VK_STOP 0
+! jcall AwtKeyEvent__sget_VK_SUBTRACT 0
+! jcall AwtKeyEvent__sget_VK_T 0
+! jcall AwtKeyEvent__sget_VK_TAB 0
+! jcall AwtKeyEvent__sget_VK_U 0
+! jcall AwtKeyEvent__sget_VK_UNDEFINED 0
+! jcall AwtKeyEvent__sget_VK_UNDERSCORE 0
+! jcall AwtKeyEvent__sget_VK_UNDO 0
+! jcall AwtKeyEvent__sget_VK_UP 0
+! jcall AwtKeyEvent__sget_VK_V 0
+! jcall AwtKeyEvent__sget_VK_W 0
+! jcall AwtKeyEvent__sget_VK_WINDOWS 0
+! jcall AwtKeyEvent__sget_VK_X 0
+! jcall AwtKeyEvent__sget_VK_Y 0
+! jcall AwtKeyEvent__sget_VK_Z 0
+! jcall CommonStrings__s_getInstance_0 0
+! jcall Integer__s_valueOf_1__hI 1
+! jcall KeySingletonFactory__clinit 0
+! jcall KeySingletonFactory__initFields 1
+! jcall KeySingletonFactory__init_0 1
+! jcall KeySingletonFactory__sget_keyArray 0
+! jcall KeySingletonFactory__sget_keyStringHashtable 0
+! jcall KeySingletonFactory__uget_keyArray 1
+! jcall KeySingletonFactory__uset_logUtil 2
+! jcall LogUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StdUtil__s_getInstance_0 0
+! jcall jgetf_EXCEPTION 1
+! jcall jm_createHashtable_0 1
+! jcall jm_put_2__hSO 3
+! jcall jm_put_4__hSSSU 5
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_ai3 5
+! jcall jr_ai8 10
+! jcall jr_alen 1
+! jcall jr_catch 1
+! jcall jr_lit 1
+! jcall jr_newArray 1
+! jcall jr_str 1
+

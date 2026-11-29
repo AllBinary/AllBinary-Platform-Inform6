@@ -1,0 +1,114 @@
+! jpackage org.allbinary.media.image.cache
+! jclass BufferedImageInfoFactory extends Object
+Global BufferedImageInfoFactory__sinit = 0;
+Global BufferedImageInfoFactory__sv_hashMap = 0;
+! jfn BufferedImageInfoFactory__sget_hashMap 0
+[ BufferedImageInfoFactory__sget_hashMap;
+    BufferedImageInfoFactory__clinit();
+    return BufferedImageInfoFactory__sv_hashMap;
+    return 0;
+];
+! jfn BufferedImageInfoFactory__sset_hashMap 1
+[ BufferedImageInfoFactory__sset_hashMap v;
+    BufferedImageInfoFactory__clinit();
+    BufferedImageInfoFactory__sv_hashMap = v;
+    return v;
+    return 0;
+];
+! jfn BufferedImageInfoFactory__clinit 0
+[ BufferedImageInfoFactory__clinit;
+    if ((BufferedImageInfoFactory__sinit ~= 0)) {
+        return 0;
+    }
+    BufferedImageInfoFactory__sinit = 1;
+    Object__clinit();
+    BufferedImageInfoFactory__sv_hashMap = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    return 0;
+    return 0;
+];
+! jfn BufferedImageInfoFactory__initFields 1
+[ BufferedImageInfoFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn BufferedImageInfoFactory__init_0 1
+[ BufferedImageInfoFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    BufferedImageInfoFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn BufferedImageInfoFactory__new_0 0
+[ BufferedImageInfoFactory__new_0 this;
+    BufferedImageInfoFactory__clinit();
+    this = jnew(jcid_BufferedImageInfoFactory, jsize_BufferedImageInfoFactory);
+    BufferedImageInfoFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn BufferedImageInfoFactory__s_getInstance_3__pIII 3
+[ BufferedImageInfoFactory__s_getInstance_3__pIII p_width p_height p_type l_width l_height l_type l_stringbuffer l_key l_bufferedImageInfo;
+    BufferedImageInfoFactory__clinit();
+    l_width = p_width;
+    l_height = p_height;
+    l_type = p_type;
+    l_stringbuffer = StringMaker__new_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_appendint_1__hI(l_stringbuffer, l_width);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_appendint_1__hI(l_stringbuffer, l_height);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_appendint_1__hI(l_stringbuffer, l_type);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_key = jm_toString_0(l_stringbuffer);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_bufferedImageInfo = jm_get_1__hS(BufferedImageInfoFactory__sget_hashMap(), l_key);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((l_bufferedImageInfo == 0)) {
+        l_bufferedImageInfo = BufferedImageInfo__new_3(l_width, l_height, l_type);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_put_2__hSO(BufferedImageInfoFactory__sget_hashMap(), l_key, l_bufferedImageInfo);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return l_bufferedImageInfo;
+    return 0;
+    return 0;
+];
+! jcall BufferedImageInfoFactory__clinit 0
+! jcall BufferedImageInfoFactory__initFields 1
+! jcall BufferedImageInfoFactory__init_0 1
+! jcall BufferedImageInfoFactory__sget_hashMap 0
+! jcall BufferedImageInfo__new_3 3
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StdUtil__s_getInstance_0 0
+! jcall StringMaker__new_0 0
+! jcall jm_appendint_1__hI 2
+! jcall jm_createHashMap_0 1
+! jcall jm_get_1__hS 2
+! jcall jm_put_2__hSO 3
+! jcall jm_toString_0 1
+! jcall jnew 2
+

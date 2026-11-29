@@ -1,0 +1,45 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>TouchInputLibraryPInform6</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>TouchInputLibraryPInform6</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+
+        <module>../TouchButtonBaseJavaLibraryInform6M</module>
+        <module>../TouchButtonMappingJavaLibraryInform6M</module>
+        <module>../NoTouchButtonJavaLibraryInform6M</module>
+        <module>../TouchScreenJavaLibraryInform6M</module>
+        <module>../TouchButtonJavaLibraryInform6M</module>
+        
+        <!-- Not really required here -->
+        <module>../platform/me/TouchScreenJ2MENoneJavaLibraryInform6M</module>
+        <module>../platform/me/TouchScreenJ2MEJavaLibraryInform6M</module>
+        
+        <module>../platform/me/TouchJ2MEJavaLibraryInform6M</module>
+        
+    </modules>
+
+</project>
+

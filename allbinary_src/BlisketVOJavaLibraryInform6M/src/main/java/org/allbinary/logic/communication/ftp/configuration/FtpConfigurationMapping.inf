@@ -1,0 +1,123 @@
+! jpackage org.allbinary.logic.communication.ftp.configuration
+! jclass FtpConfigurationMapping extends Object implements TableMappingInterface
+! jfield FtpConfigurationMapping ftpConfigurationInterface
+Global FtpConfigurationMapping__sinit = 0;
+! jfn FtpConfigurationMapping__clinit 0
+[ FtpConfigurationMapping__clinit;
+    if ((FtpConfigurationMapping__sinit ~= 0)) {
+        return 0;
+    }
+    FtpConfigurationMapping__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn FtpConfigurationMapping__initFields 1
+[ FtpConfigurationMapping__initFields this;
+    return 0;
+    return 0;
+];
+! jfn FtpConfigurationMapping__init_1 2
+[ FtpConfigurationMapping__init_1 this p_ftpConfigurationInterface l_ftpConfigurationInterface;
+    l_ftpConfigurationInterface = p_ftpConfigurationInterface;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    FtpConfigurationMapping__initFields(this);
+    FtpConfigurationMapping__uset_ftpConfigurationInterface(this, l_ftpConfigurationInterface);
+    return 0;
+    return 0;
+];
+! jfn FtpConfigurationMapping__new_1 1
+[ FtpConfigurationMapping__new_1 p_ftpConfigurationInterface this;
+    FtpConfigurationMapping__clinit();
+    this = jnew(jcid_FtpConfigurationMapping, jsize_FtpConfigurationMapping);
+    FtpConfigurationMapping__init_1(this, p_ftpConfigurationInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn FtpConfigurationMapping__m_toHashMap_0 1
+[ FtpConfigurationMapping__m_toHashMap_0 this l_hashMap;
+    l_hashMap = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hSS(l_hashMap, FtpConfigurationData__sget_SERVER(), jm_getServer_0(FtpConfigurationMapping__uget_ftpConfigurationInterface(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hSS(l_hashMap, FtpConfigurationData__sget_USERNAME(), jm_getUserName_0(FtpConfigurationMapping__uget_ftpConfigurationInterface(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hSS(l_hashMap, FtpConfigurationData__sget_PASSWORD(), jm_getPassword_0(FtpConfigurationMapping__uget_ftpConfigurationInterface(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hSS(l_hashMap, FtpConfigurationData__sget_PATH(), jm_getPath_0(FtpConfigurationMapping__uget_ftpConfigurationInterface(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_hashMap;
+    return 0;
+    return 0;
+];
+! jfn FtpConfigurationMapping__m_getKey_0 1
+[ FtpConfigurationMapping__m_getKey_0 this;
+    return FtpConfigurationData__sget_NAME();
+    return 0;
+    return 0;
+];
+! jfn FtpConfigurationMapping__m_toVector_0 1
+[ FtpConfigurationMapping__m_toVector_0 this l_vector;
+    l_vector = BasicArrayListD__new_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_1__hS(l_vector, jm_getServer_0(FtpConfigurationMapping__uget_ftpConfigurationInterface(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_1__hS(l_vector, jm_getUserName_0(FtpConfigurationMapping__uget_ftpConfigurationInterface(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_1__hS(l_vector, jm_getPassword_0(FtpConfigurationMapping__uget_ftpConfigurationInterface(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_1__hS(l_vector, jm_getPath_0(FtpConfigurationMapping__uget_ftpConfigurationInterface(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_vector;
+    return 0;
+    return 0;
+];
+! jcall BasicArrayListD__new_0 0
+! jcall FtpConfigurationData__sget_NAME 0
+! jcall FtpConfigurationData__sget_PASSWORD 0
+! jcall FtpConfigurationData__sget_PATH 0
+! jcall FtpConfigurationData__sget_SERVER 0
+! jcall FtpConfigurationData__sget_USERNAME 0
+! jcall FtpConfigurationMapping__clinit 0
+! jcall FtpConfigurationMapping__initFields 1
+! jcall FtpConfigurationMapping__init_1 2
+! jcall FtpConfigurationMapping__uget_ftpConfigurationInterface 1
+! jcall FtpConfigurationMapping__uset_ftpConfigurationInterface 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StdUtil__s_getInstance_0 0
+! jcall jm_add_1__hS 2
+! jcall jm_createHashMap_0 1
+! jcall jm_getPassword_0 1
+! jcall jm_getPath_0 1
+! jcall jm_getServer_0 1
+! jcall jm_getUserName_0 1
+! jcall jm_put_2__hSS 3
+! jcall jnew 2
+

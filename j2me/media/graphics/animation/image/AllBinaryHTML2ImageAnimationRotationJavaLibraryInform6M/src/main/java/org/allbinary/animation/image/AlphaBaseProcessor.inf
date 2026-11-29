@@ -1,0 +1,78 @@
+! jpackage org.allbinary.animation.image
+! jclass AlphaBaseProcessor extends Object
+Global AlphaBaseProcessor__sinit = 0;
+Global AlphaBaseProcessor__sv_instance = 0;
+! jfn AlphaBaseProcessor__sget_instance 0
+[ AlphaBaseProcessor__sget_instance;
+    AlphaBaseProcessor__clinit();
+    return AlphaBaseProcessor__sv_instance;
+    return 0;
+];
+! jfn AlphaBaseProcessor__sset_instance 1
+[ AlphaBaseProcessor__sset_instance v;
+    AlphaBaseProcessor__clinit();
+    AlphaBaseProcessor__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn AlphaBaseProcessor__clinit 0
+[ AlphaBaseProcessor__clinit;
+    if ((AlphaBaseProcessor__sinit ~= 0)) {
+        return 0;
+    }
+    AlphaBaseProcessor__sinit = 1;
+    Object__clinit();
+    AlphaBaseProcessor__sv_instance = AlphaBaseProcessor__new_0();
+    return 0;
+    return 0;
+];
+! jfn AlphaBaseProcessor__initFields 1
+[ AlphaBaseProcessor__initFields this;
+    return 0;
+    return 0;
+];
+! jfn AlphaBaseProcessor__init_0 1
+[ AlphaBaseProcessor__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return AlphaBaseProcessor__initFields(this);
+    return 0;
+];
+! jfn AlphaBaseProcessor__new_0 0
+[ AlphaBaseProcessor__new_0 this;
+    AlphaBaseProcessor__clinit();
+    this = jnew(jcid_AlphaBaseProcessor, jsize_AlphaBaseProcessor);
+    AlphaBaseProcessor__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AlphaBaseProcessor__s_getInstance_0 0
+[ AlphaBaseProcessor__s_getInstance_0;
+    AlphaBaseProcessor__clinit();
+    return AlphaBaseProcessor__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn AlphaBaseProcessor__m_setAlpha_4__pOOOI 5
+[ AlphaBaseProcessor__m_setAlpha_4__pOOOI this p_imageModifierUtil p_originalImage p_imageToShow p_alpha l_imageModifierUtil l_originalImage l_imageToShow l_alpha;
+    l_imageModifierUtil = p_imageModifierUtil;
+    l_originalImage = p_originalImage;
+    l_imageToShow = p_imageToShow;
+    l_alpha = p_alpha;
+    return 0;
+    return 0;
+];
+! jcall AlphaBaseProcessor__clinit 0
+! jcall AlphaBaseProcessor__initFields 1
+! jcall AlphaBaseProcessor__init_0 1
+! jcall AlphaBaseProcessor__new_0 0
+! jcall AlphaBaseProcessor__sget_instance 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

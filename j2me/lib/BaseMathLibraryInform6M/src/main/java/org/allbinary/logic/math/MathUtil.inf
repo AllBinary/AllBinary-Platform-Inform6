@@ -1,0 +1,167 @@
+! jpackage org.allbinary.logic.math
+! jclass MathUtil extends Object
+! jfield MathUtil ACCURACY
+Global MathUtil__sinit = 0;
+Global MathUtil__sv_instance = 0;
+! jfn MathUtil__sget_instance 0
+[ MathUtil__sget_instance;
+    MathUtil__clinit();
+    return MathUtil__sv_instance;
+    return 0;
+];
+! jfn MathUtil__sset_instance 1
+[ MathUtil__sset_instance v;
+    MathUtil__clinit();
+    MathUtil__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn MathUtil__clinit 0
+[ MathUtil__clinit;
+    if ((MathUtil__sinit ~= 0)) {
+        return 0;
+    }
+    MathUtil__sinit = 1;
+    Object__clinit();
+    MathUtil__sv_instance = MathUtil__new_0();
+    return 0;
+    return 0;
+];
+! jfn MathUtil__initFields 1
+[ MathUtil__initFields this;
+    MathUtil__uset_ACCURACY(this, 100);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn MathUtil__init_0 1
+[ MathUtil__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return MathUtil__initFields(this);
+    return 0;
+];
+! jfn MathUtil__new_0 0
+[ MathUtil__new_0 this;
+    MathUtil__clinit();
+    this = jnew(jcid_MathUtil, jsize_MathUtil);
+    MathUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn MathUtil__s_getInstance_0 0
+[ MathUtil__s_getInstance_0;
+    MathUtil__clinit();
+    return MathUtil__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn MathUtil__m_getTotalDigits_1__pI 2
+[ MathUtil__m_getTotalDigits_1__pI this p_digits l_digits l_total;
+    l_digits = p_digits;
+    l_total = 0;
+    while ((l_digits > 0)) {
+        l_digits = jidiv(l_digits, 10);
+        l_total = (l_total + 1);
+    }
+    return l_total;
+    return 0;
+    return 0;
+];
+! jfn MathUtil__m_sqrt_1__pI 2
+[ MathUtil__m_sqrt_1__pI this p_value l_value l_accumulated l_result jfirst_N66096;
+    l_value = p_value;
+    if ((l_value <= 1)) {
+        return l_value;
+    }
+    l_accumulated = jishr(l_value, 1);
+    l_result = jishr(((l_accumulated + (jidiv(l_value, l_accumulated)))), 1);
+    jfirst_N66096 = 1;
+    while (1) {
+        if (((~~ jfirst_N66096) && (~~ (l_accumulated > l_result)))) {
+            break;
+        }
+        jfirst_N66096 = 0;
+        l_accumulated = l_result;
+        l_result = jishr(((l_accumulated + (jidiv(l_value, l_accumulated)))), 1);
+    }
+    return l_accumulated;
+    return 0;
+    return 0;
+];
+! jfn MathUtil__m_sqrtd_1__pI 2
+[ MathUtil__m_sqrtd_1__pI this p_x l_x l_result l_index jfirst_N66452;
+    l_x = p_x;
+    if ((l_x == 0)) {
+        return $00000000;
+    }
+    if ((l_x < 0)) {
+        return jr_fsub($00000000, $3F800000);
+    }
+    l_result = jr_itof(l_x);
+    l_index = 0;
+    jfirst_N66452 = 1;
+    while (1) {
+        if ((~~ jfirst_N66452)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N66452 = 0;
+        if ((~~ (l_index < MathUtil__uget_ACCURACY(this)))) {
+            break;
+        }
+        l_result = jr_fdiv((jr_fadd(l_result, (jr_fdiv(jr_itof(l_x), l_result)))), $40000000);
+    }
+    return l_result;
+    return 0;
+    return 0;
+];
+! jfn MathUtil__m_abs_1__pI 2
+[ MathUtil__m_abs_1__pI this p_value l_value jq__0;
+    l_value = p_value;
+    return (((((l_value < 0))) && ((jq__0 = (0 - l_value)) | 1)) || ((jq__0 = l_value) | 1), jq__0);
+    return 0;
+    return 0;
+];
+! jfn MathUtil__m_abslong_1__pL 2
+[ MathUtil__m_abslong_1__pL this p_value l_value jq__0;
+    l_value = p_value;
+    return (((((l_value < 0))) && ((jq__0 = (- l_value)) | 1)) || ((jq__0 = l_value) | 1), jq__0);
+    return 0;
+    return 0;
+];
+! jfn MathUtil__m_min_2__pII 3
+[ MathUtil__m_min_2__pII this p_value p_value2 l_value l_value2 jq__0;
+    l_value = p_value;
+    l_value2 = p_value2;
+    return (((((l_value <= l_value2))) && ((jq__0 = l_value) | 1)) || ((jq__0 = l_value2) | 1), jq__0);
+    return 0;
+    return 0;
+];
+! jfn MathUtil__m_max_2__pII 3
+[ MathUtil__m_max_2__pII this p_value p_value2 l_value l_value2 jq__0;
+    l_value = p_value;
+    l_value2 = p_value2;
+    return (((((l_value >= l_value2))) && ((jq__0 = l_value) | 1)) || ((jq__0 = l_value2) | 1), jq__0);
+    return 0;
+    return 0;
+];
+! jcall MathUtil__clinit 0
+! jcall MathUtil__initFields 1
+! jcall MathUtil__init_0 1
+! jcall MathUtil__new_0 0
+! jcall MathUtil__sget_instance 0
+! jcall MathUtil__uget_ACCURACY 1
+! jcall MathUtil__uset_ACCURACY 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jidiv 2
+! jcall jishr 2
+! jcall jnew 2
+

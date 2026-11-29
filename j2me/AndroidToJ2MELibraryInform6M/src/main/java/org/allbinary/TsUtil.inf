@@ -1,0 +1,212 @@
+! jpackage org.allbinary
+! jclass TsUtil extends Object
+Global TsUtil__sinit = 0;
+Global TsUtil__sv_instance = 0;
+! jfn TsUtil__sget_instance 0
+[ TsUtil__sget_instance;
+    TsUtil__clinit();
+    return TsUtil__sv_instance;
+    return 0;
+];
+! jfn TsUtil__sset_instance 1
+[ TsUtil__sset_instance v;
+    TsUtil__clinit();
+    TsUtil__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn TsUtil__clinit 0
+[ TsUtil__clinit;
+    if ((TsUtil__sinit ~= 0)) {
+        return 0;
+    }
+    TsUtil__sinit = 1;
+    Object__clinit();
+    TsUtil__sv_instance = TsUtil__new_0();
+    return 0;
+    return 0;
+];
+! jfn TsUtil__initFields 1
+[ TsUtil__initFields this;
+    return 0;
+    return 0;
+];
+! jfn TsUtil__init_0 1
+[ TsUtil__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return TsUtil__initFields(this);
+    return 0;
+];
+! jfn TsUtil__new_0 0
+[ TsUtil__new_0 this;
+    TsUtil__clinit();
+    this = jnew(jcid_TsUtil, jsize_TsUtil);
+    TsUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn TsUtil__s_getInstance_0 0
+[ TsUtil__s_getInstance_0;
+    TsUtil__clinit();
+    return TsUtil__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn TsUtil__m_longBitsToDouble_1__pL 2
+[ TsUtil__m_longBitsToDouble_1__pL this p_bits l_bits;
+    l_bits = p_bits;
+    return Double__s_longBitsToDouble_1__hL(l_bits);
+    return 0;
+    return 0;
+];
+! jfn TsUtil__m_intBitsToFloat_1__pI 2
+[ TsUtil__m_intBitsToFloat_1__pI this p_bits l_bits;
+    l_bits = p_bits;
+    return Float__s_intBitsToFloat_1__hI(l_bits);
+    return 0;
+    return 0;
+];
+! jfn TsUtil__m_hashCode_1__pO 2
+[ TsUtil__m_hashCode_1__pO this p_anyType l_anyType;
+    l_anyType = p_anyType;
+    return jm_hashCode_0(l_anyType);
+    return 0;
+    return 0;
+];
+! jfn TsUtil__m_waitFor_2__pOL 3
+[ TsUtil__m_waitFor_2__pOL this p_any p_timeoutMillis l_any l_timeoutMillis l_anyType;
+    l_any = p_any;
+    l_timeoutMillis = p_timeoutMillis;
+    l_anyType = l_any;
+    jm_wait_1__hL(l_anyType, l_timeoutMillis);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TsUtil__m_getRecord_2__pOI 3
+[ TsUtil__m_getRecord_2__pOI this p_anyType p_recordId l_anyType l_recordId l_recordStore l_data jq__0;
+    l_anyType = p_anyType;
+    l_recordId = p_recordId;
+    l_recordStore = l_anyType;
+    l_data = 0;
+    l_data = jr_newArray(jm_getRecordSize_1__hI(l_recordStore, l_recordId));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_getRecord_3__hIAI(l_recordStore, l_recordId, l_data, 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return ((((jr_alen(l_data) < 1)) && ((jq__0 = jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0())) | 1)) || ((jq__0 = l_data) | 1), jq__0);
+    return 0;
+    return 0;
+];
+! jfn TsUtil__m_compareTo_2__pSS 3
+[ TsUtil__m_compareTo_2__pSS this p_a p_b l_a l_b;
+    l_a = p_a;
+    l_b = p_b;
+    return jm_compareTo_1__hS(l_a, l_b);
+    return 0;
+    return 0;
+];
+! jfn TsUtil__m_equalIgnoreCase_2__pSS 3
+[ TsUtil__m_equalIgnoreCase_2__pSS this p_a p_b l_a l_b;
+    l_a = p_a;
+    l_b = p_b;
+    return jm_equalsIgnoreCase_1__hS(l_a, l_b);
+    return 0;
+    return 0;
+];
+! jfn TsUtil__m_equalsNotstring_2__pOO 3
+[ TsUtil__m_equalsNotstring_2__pOO this p_anyType p_object2 l_anyType l_object2;
+    l_anyType = p_anyType;
+    l_object2 = p_object2;
+    return jm_equals_1__hO(l_anyType, l_object2);
+    return 0;
+    return 0;
+];
+! jfn TsUtil__m_getClassClassLoader_1__pO 2
+[ TsUtil__m_getClassClassLoader_1__pO this p_anyType l_anyType;
+    l_anyType = p_anyType;
+    return jm_getClassLoader_0(jr_classNameOf(l_anyType));
+    return 0;
+    return 0;
+];
+! jfn TsUtil__m_toNumberFromChar_1__pC 2
+[ TsUtil__m_toNumberFromChar_1__pC this p_value l_value;
+    l_value = p_value;
+    return l_value;
+    return 0;
+    return 0;
+];
+! jfn TsUtil__m_toNumber_1__pI 2
+[ TsUtil__m_toNumber_1__pI this p_value l_value;
+    l_value = p_value;
+    return l_value;
+    return 0;
+    return 0;
+];
+! jfn TsUtil__m_getByteArray_1__pS 2
+[ TsUtil__m_getByteArray_1__pS this p_string l_string;
+    l_string = p_string;
+    return jm_getBytes_0(l_string);
+    return 0;
+    return 0;
+];
+! jfn TsUtil__m_isItemListener_1__pO 2
+[ TsUtil__m_isItemListener_1__pO this p_owner l_owner;
+    l_owner = p_owner;
+    if (jisa(jclass(l_owner), jcid_Form)) {
+        return 1;
+    }
+    else {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn TsUtil__m_gc_0 1
+[ TsUtil__m_gc_0 this;
+    System__s_gc_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall Double__s_longBitsToDouble_1__hL 1
+! jcall Float__s_intBitsToFloat_1__hI 1
+! jcall NullUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall System__s_gc_0 0
+! jcall TsUtil__clinit 0
+! jcall TsUtil__initFields 1
+! jcall TsUtil__init_0 1
+! jcall TsUtil__new_0 0
+! jcall TsUtil__sget_instance 0
+! jcall jclass 1
+! jcall jgetf_NULL_BYTE_ARRAY 1
+! jcall jisa 2
+! jcall jm_compareTo_1__hS 2
+! jcall jm_equalsIgnoreCase_1__hS 2
+! jcall jm_equals_1__hO 2
+! jcall jm_getBytes_0 1
+! jcall jm_getClassLoader_0 1
+! jcall jm_getRecordSize_1__hI 2
+! jcall jm_getRecord_3__hIAI 4
+! jcall jm_hashCode_0 1
+! jcall jm_wait_1__hL 2
+! jcall jnew 2
+! jcall jr_alen 1
+! jcall jr_classNameOf 1
+! jcall jr_newArray 1
+

@@ -1,0 +1,128 @@
+! jpackage org.allbinary.logic.io.file
+! jclass FileWrapperUtil extends Object
+Global FileWrapperUtil__sinit = 0;
+! jfn FileWrapperUtil__clinit 0
+[ FileWrapperUtil__clinit;
+    if ((FileWrapperUtil__sinit ~= 0)) {
+        return 0;
+    }
+    FileWrapperUtil__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn FileWrapperUtil__initFields 1
+[ FileWrapperUtil__initFields this;
+    return 0;
+    return 0;
+];
+! jfn FileWrapperUtil__init_0 1
+[ FileWrapperUtil__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return FileWrapperUtil__initFields(this);
+    return 0;
+];
+! jfn FileWrapperUtil__new_0 0
+[ FileWrapperUtil__new_0 this;
+    FileWrapperUtil__clinit();
+    this = jnew(jcid_FileWrapperUtil, jsize_FileWrapperUtil);
+    FileWrapperUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn FileWrapperUtil__s_wrapFiles_1__pA 1
+[ FileWrapperUtil__s_wrapFiles_1__pA p_files l_files l_abFileArray l_index jfirst_N67319 l_e;
+    FileWrapperUtil__clinit();
+    l_files = p_files;
+    while (1) {
+        l_abFileArray = jr_newArray(jr_alen(l_files));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_index = (jr_alen(l_files) - 1);
+        jfirst_N67319 = 1;
+        while (1) {
+            if ((~~ jfirst_N67319)) {
+                l_index = (l_index - 1);
+            }
+            jfirst_N67319 = 0;
+            if ((~~ (l_index >= 0))) {
+                break;
+            }
+            jr_aset(l_abFileArray, l_index, AbFile__new_1(jr_aget(l_files, l_index)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        if ((jexc ~= 0)) {
+            break;
+        }
+        return l_abFileArray;
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        PreLogUtil__s_putSE_4__hSSSU(jr_str(jr_lit(jls_d71f26b93d34e774)), jr_str(jr_lit(jls_11e1fe5e91b77aa9)), jr_str(jr_lit(jls_0892d2f105a83012)), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        return jr_newArray(0);
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn FileWrapperUtil__s_wrapFile_1__pO 1
+[ FileWrapperUtil__s_wrapFile_1__pO p_file l_file l_e;
+    FileWrapperUtil__clinit();
+    l_file = p_file;
+    while (1) {
+        return AbFile__new_1(l_file);
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        PreLogUtil__s_putSE_4__hSSSU(jr_str(jr_lit(jls_ad331f045da8e23d)), jr_str(jr_lit(jls_11e1fe5e91b77aa9)), jr_str(jr_lit(jls_051083eba19773ae)), l_e);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        return AbFile__sget_NULL_FILE();
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_051083eba19773ae 119 114 97 112 70 105 108 101
+! jstr jls_0892d2f105a83012 119 114 97 112 70 105 108 101 115
+! jstr jls_11e1fe5e91b77aa9 70 105 108 101 87 114 97 112 112 101 114 85 116 105 108
+! jstr jls_ad331f045da8e23d 69 120 99 101 112 116 105 111 110 32 87 114 97 112 112 105 110 103 32 70 105 108 101
+! jstr jls_d71f26b93d34e774 69 120 99 101 112 116 105 111 110 32 87 114 97 112 112 105 110 103 32 70 105 108 101 115
+! jcall AbFile__new_1 1
+! jcall AbFile__sget_NULL_FILE 0
+! jcall FileWrapperUtil__clinit 0
+! jcall FileWrapperUtil__initFields 1
+! jcall FileWrapperUtil__init_0 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall PreLogUtil__s_putSE_4__hSSSU 4
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_alen 1
+! jcall jr_aset 3
+! jcall jr_catch 1
+! jcall jr_lit 1
+! jcall jr_newArray 1
+! jcall jr_str 1
+

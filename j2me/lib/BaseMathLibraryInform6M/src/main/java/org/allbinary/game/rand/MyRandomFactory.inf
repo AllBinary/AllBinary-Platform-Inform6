@@ -1,0 +1,442 @@
+! jpackage org.allbinary.game.rand
+! jclass MyRandomFactory extends Object
+! jfield MyRandomFactory mathUtil rand
+Global MyRandomFactory__sinit = 0;
+Global MyRandomFactory__sv_instance = 0;
+! jfn MyRandomFactory__sget_instance 0
+[ MyRandomFactory__sget_instance;
+    MyRandomFactory__clinit();
+    return MyRandomFactory__sv_instance;
+    return 0;
+];
+! jfn MyRandomFactory__sset_instance 1
+[ MyRandomFactory__sset_instance v;
+    MyRandomFactory__clinit();
+    MyRandomFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn MyRandomFactory__clinit 0
+[ MyRandomFactory__clinit;
+    if ((MyRandomFactory__sinit ~= 0)) {
+        return 0;
+    }
+    MyRandomFactory__sinit = 1;
+    Object__clinit();
+    MyRandomFactory__sv_instance = MyRandomFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn MyRandomFactory__initFields 1
+[ MyRandomFactory__initFields this;
+    MyRandomFactory__uset_mathUtil(this, MathUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn MyRandomFactory__s_getInstance_0 0
+[ MyRandomFactory__s_getInstance_0;
+    MyRandomFactory__clinit();
+    return MyRandomFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn MyRandomFactory__init_0 1
+[ MyRandomFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    MyRandomFactory__initFields(this);
+    MyRandomFactory__uset_rand(this, Random__new_1(System__s_currentTimeMillis_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn MyRandomFactory__new_0 0
+[ MyRandomFactory__new_0 this;
+    MyRandomFactory__clinit();
+    this = jnew(jcid_MyRandomFactory, jsize_MyRandomFactory);
+    MyRandomFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn MyRandomFactory__m_setSeed_1__pL 2
+[ MyRandomFactory__m_setSeed_1__pL this p_seed l_seed;
+    l_seed = p_seed;
+    MyRandomFactory__uset_rand(this, Random__new_1(l_seed));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn MyRandomFactory__m_getNextInt_1__pI 2
+[ MyRandomFactory__m_getNextInt_1__pI this p_range l_range l_div;
+    l_range = p_range;
+    l_div = ((jidiv(Integer__sget_MAX_VALUE(), l_range)) + 1);
+    return (jidiv(jm_nextInt_0(MyRandomFactory__uget_rand(this)), l_div));
+    return 0;
+    return 0;
+];
+! jfn MyRandomFactory__m_getAbsoluteNextInt_1__pI 2
+[ MyRandomFactory__m_getAbsoluteNextInt_1__pI this p_range l_range;
+    l_range = p_range;
+    return jm_abs_1__hI(MyRandomFactory__uget_mathUtil(this), jm_getNextInt_1__hI(this, l_range));
+    return 0;
+    return 0;
+];
+! jfn MyRandomFactory__m_getAbsoluteNextIntAllowZero_1__pI 2
+[ MyRandomFactory__m_getAbsoluteNextIntAllowZero_1__pI this p_range l_range;
+    l_range = p_range;
+    if ((l_range == 0)) {
+        return 0;
+    }
+    else {
+        return jm_abs_1__hI(MyRandomFactory__uget_mathUtil(this), jm_getNextInt_1__hI(this, l_range));
+    }
+    return 0;
+    return 0;
+];
+! jfn MyRandomFactory__m_shuffle_1__pA 2
+[ MyRandomFactory__m_shuffle_1__pA this p_intArray l_intArray;
+    l_intArray = p_intArray;
+    jm_shuffleTotal_2__hAI(this, l_intArray, (jr_alen(l_intArray) * 7));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn MyRandomFactory__m_shuffleTotal_2__pAI 3
+[ MyRandomFactory__m_shuffleTotal_2__pAI this p_intArray p_shuffleTotal l_intArray l_shuffleTotal l_size l_randomIndex l_randomIndex2 l_value l_index jfirst_N68052;
+    l_intArray = p_intArray;
+    l_shuffleTotal = p_shuffleTotal;
+    l_size = jr_alen(l_intArray);
+    l_randomIndex = 0;
+    l_randomIndex2 = 0;
+    l_value = 0;
+    l_index = 0;
+    jfirst_N68052 = 1;
+    while (1) {
+        if ((~~ jfirst_N68052)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N68052 = 0;
+        if ((~~ (l_index < l_shuffleTotal))) {
+            break;
+        }
+        l_randomIndex = jm_getAbsoluteNextIntAllowZero_1__hI(this, l_size);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_randomIndex2 = jm_getAbsoluteNextIntAllowZero_1__hI(this, l_size);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_value = jr_aget(l_intArray, l_randomIndex);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jr_aset(l_intArray, l_randomIndex, jr_aget(l_intArray, l_randomIndex2));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jr_aset(l_intArray, l_randomIndex2, l_value);
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn MyRandomFactory__m_shuffle2_2__pAA 3
+[ MyRandomFactory__m_shuffle2_2__pAA this p_intArray p_intArray2 l_intArray l_intArray2;
+    l_intArray = p_intArray;
+    l_intArray2 = p_intArray2;
+    jm_shuffle2Total_3__hAAI(this, l_intArray, l_intArray2, (jr_alen(l_intArray) * 7));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn MyRandomFactory__m_shuffle2Total_3__pAAI 4
+[ MyRandomFactory__m_shuffle2Total_3__pAAI this p_intArray p_intArray2 p_shuffleTotal l_intArray l_intArray2 l_shuffleTotal l_size l_randomIndex l_randomIndex2 l_value l_value2 l_index jfirst_N68697;
+    l_intArray = p_intArray;
+    l_intArray2 = p_intArray2;
+    l_shuffleTotal = p_shuffleTotal;
+    l_size = jr_alen(l_intArray);
+    l_randomIndex = 0;
+    l_randomIndex2 = 0;
+    l_value = 0;
+    l_value2 = 0;
+    l_index = 0;
+    jfirst_N68697 = 1;
+    while (1) {
+        if ((~~ jfirst_N68697)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N68697 = 0;
+        if ((~~ (l_index < l_shuffleTotal))) {
+            break;
+        }
+        l_randomIndex = jm_getAbsoluteNextIntAllowZero_1__hI(this, l_size);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_randomIndex2 = jm_getAbsoluteNextIntAllowZero_1__hI(this, l_size);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_value = jr_aget(l_intArray, l_randomIndex);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_value2 = jr_aget(l_intArray2, l_randomIndex);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jr_aset(l_intArray, l_randomIndex, jr_aget(l_intArray, l_randomIndex2));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jr_aset(l_intArray, l_randomIndex2, l_value);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jr_aset(l_intArray2, l_randomIndex, jr_aget(l_intArray2, l_randomIndex2));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jr_aset(l_intArray2, l_randomIndex2, l_value2);
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn MyRandomFactory__s_main_1__pA 1
+[ MyRandomFactory__s_main_1__pA p_args l_args l_randomFactory l_stringBuilder l_commonSeps l_size2 l_index jfirst_N69384 l_intArray l_intArray2 l_size jfirst_N69775 jfirst_N69962 jfirst_N70196 l_found jfirst_N70414 l_index2 jfirst_N70443;
+    MyRandomFactory__clinit();
+    l_args = p_args;
+    l_randomFactory = MyRandomFactory__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_stringBuilder = StringMaker__new_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_commonSeps = CommonSeps__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_size2 = 100;
+    l_index = 0;
+    jfirst_N69384 = 1;
+    while (1) {
+        if ((~~ jfirst_N69384)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N69384 = 0;
+        if ((~~ (l_index < l_size2))) {
+            break;
+        }
+        jm_append_1__hS(jm_appendint_1__hI(l_stringBuilder, jm_getAbsoluteNextInt_1__hI(l_randomFactory, 3)), jgetf_COMMA(l_commonSeps));
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jr_println(jm_toString_0(l_stringBuilder));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_delete_2__hII(l_stringBuilder, 0, jm_length_0(l_stringBuilder));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_intArray = jr_newArray(52);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_intArray2 = jr_newArray(52);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_size = jr_alen(l_intArray);
+    l_index = 0;
+    jfirst_N69775 = 1;
+    while (1) {
+        if ((~~ jfirst_N69775)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N69775 = 0;
+        if ((~~ (l_index < l_size))) {
+            break;
+        }
+        jr_aset(l_intArray, l_index, l_index);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        jr_aset(l_intArray2, l_index, l_index);
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_shuffle2_2__hAA(l_randomFactory, l_intArray, l_intArray2);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_index = 0;
+    jfirst_N69962 = 1;
+    while (1) {
+        if ((~~ jfirst_N69962)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N69962 = 0;
+        if ((~~ (l_index < l_size))) {
+            break;
+        }
+        jm_append_1__hS(jm_appendint_1__hI(l_stringBuilder, jr_aget(l_intArray, l_index)), jgetf_COMMA(l_commonSeps));
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jr_println(jm_toString_0(l_stringBuilder));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_delete_2__hII(l_stringBuilder, 0, jm_length_0(l_stringBuilder));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_index = 0;
+    jfirst_N70196 = 1;
+    while (1) {
+        if ((~~ jfirst_N70196)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N70196 = 0;
+        if ((~~ (l_index < l_size))) {
+            break;
+        }
+        jm_append_1__hS(jm_appendint_1__hI(l_stringBuilder, jr_aget(l_intArray2, l_index)), jgetf_COMMA(l_commonSeps));
+        if ((jexc ~= 0)) {
+            break;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jr_println(jm_toString_0(l_stringBuilder));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_found = 0;
+    l_index = 0;
+    jfirst_N70414 = 1;
+    while (1) {
+        if ((~~ jfirst_N70414)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N70414 = 0;
+        if ((~~ (l_index < l_size))) {
+            break;
+        }
+        l_found = 0;
+        l_index2 = 0;
+        jfirst_N70443 = 1;
+        while (1) {
+            if ((~~ jfirst_N70443)) {
+                l_index2 = (l_index2 + 1);
+            }
+            jfirst_N70443 = 0;
+            if ((~~ (l_index2 < l_size))) {
+                break;
+            }
+            if ((jr_aget(l_intArray, l_index2) == l_index)) {
+                l_found = 1;
+            }
+        }
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if ((~~ l_found)) {
+            jthrow(RuntimeException__new_0());
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall CommonSeps__s_getInstance_0 0
+! jcall Integer__sget_MAX_VALUE 0
+! jcall MathUtil__s_getInstance_0 0
+! jcall MyRandomFactory__clinit 0
+! jcall MyRandomFactory__initFields 1
+! jcall MyRandomFactory__init_0 1
+! jcall MyRandomFactory__new_0 0
+! jcall MyRandomFactory__s_getInstance_0 0
+! jcall MyRandomFactory__sget_instance 0
+! jcall MyRandomFactory__uget_mathUtil 1
+! jcall MyRandomFactory__uget_rand 1
+! jcall MyRandomFactory__uset_mathUtil 2
+! jcall MyRandomFactory__uset_rand 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall Random__new_1 1
+! jcall RuntimeException__new_0 0
+! jcall StringMaker__new_0 0
+! jcall System__s_currentTimeMillis_0 0
+! jcall jgetf_COMMA 1
+! jcall jidiv 2
+! jcall jm_abs_1__hI 2
+! jcall jm_append_1__hS 2
+! jcall jm_appendint_1__hI 2
+! jcall jm_delete_2__hII 3
+! jcall jm_getAbsoluteNextIntAllowZero_1__hI 2
+! jcall jm_getAbsoluteNextInt_1__hI 2
+! jcall jm_getNextInt_1__hI 2
+! jcall jm_length_0 1
+! jcall jm_nextInt_0 1
+! jcall jm_shuffle2Total_3__hAAI 4
+! jcall jm_shuffle2_2__hAA 3
+! jcall jm_shuffleTotal_2__hAI 3
+! jcall jm_toString_0 1
+! jcall jnew 2
+! jcall jr_aget 2
+! jcall jr_alen 1
+! jcall jr_aset 3
+! jcall jr_newArray 1
+! jcall jr_println 1
+! jcall jthrow 1
+

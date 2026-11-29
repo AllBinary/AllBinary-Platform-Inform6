@@ -1,0 +1,73 @@
+! jpackage org.allbinary.media.audio
+! jclass ErrorSound extends CompositeSound
+Global ErrorSound__sinit = 0;
+Global ErrorSound__sv_soundInterface = 0;
+! jfn ErrorSound__sget_soundInterface 0
+[ ErrorSound__sget_soundInterface;
+    ErrorSound__clinit();
+    return ErrorSound__sv_soundInterface;
+    return 0;
+];
+! jfn ErrorSound__sset_soundInterface 1
+[ ErrorSound__sset_soundInterface v;
+    ErrorSound__clinit();
+    ErrorSound__sv_soundInterface = v;
+    return v;
+    return 0;
+];
+! jfn ErrorSound__clinit 0
+[ ErrorSound__clinit;
+    if ((ErrorSound__sinit ~= 0)) {
+        return 0;
+    }
+    ErrorSound__sinit = 1;
+    CompositeSound__clinit();
+    ErrorSound__sv_soundInterface = ErrorSound__new_0();
+    return 0;
+    return 0;
+];
+! jfn ErrorSound__initFields 1
+[ ErrorSound__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ErrorSound__init_0 1
+[ ErrorSound__init_0 this;
+    CompositeSound__init_1(this, jr_str(jr_lit(jls_d750da61f9e57155)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ErrorSound__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn ErrorSound__new_0 0
+[ ErrorSound__new_0 this;
+    ErrorSound__clinit();
+    this = jnew(jcid_ErrorSound, jsize_ErrorSound);
+    ErrorSound__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ErrorSound__s_getInstance_0 0
+[ ErrorSound__s_getInstance_0;
+    ErrorSound__clinit();
+    return ErrorSound__sget_soundInterface();
+    return 0;
+    return 0;
+];
+! jstr jls_d750da61f9e57155 114 101 115 111 117 114 99 101 58 47 119 97 118 47 101 114 114 111 114 46 119 97 118
+! jcall CompositeSound__clinit 0
+! jcall CompositeSound__init_1 2
+! jcall ErrorSound__clinit 0
+! jcall ErrorSound__initFields 1
+! jcall ErrorSound__init_0 1
+! jcall ErrorSound__new_0 0
+! jcall ErrorSound__sget_soundInterface 0
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

@@ -1,0 +1,86 @@
+! jpackage org.allbinary.logic.system
+! jclass PlatformAssetManager extends Object
+Global PlatformAssetManager__sinit = 0;
+Global PlatformAssetManager__sv_instance = 0;
+! jfn PlatformAssetManager__sget_instance 0
+[ PlatformAssetManager__sget_instance;
+    PlatformAssetManager__clinit();
+    return PlatformAssetManager__sv_instance;
+    return 0;
+];
+! jfn PlatformAssetManager__sset_instance 1
+[ PlatformAssetManager__sset_instance v;
+    PlatformAssetManager__clinit();
+    PlatformAssetManager__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn PlatformAssetManager__clinit 0
+[ PlatformAssetManager__clinit;
+    if ((PlatformAssetManager__sinit ~= 0)) {
+        return 0;
+    }
+    PlatformAssetManager__sinit = 1;
+    Object__clinit();
+    PlatformAssetManager__sv_instance = PlatformAssetManager__new_0();
+    return 0;
+    return 0;
+];
+! jfn PlatformAssetManager__initFields 1
+[ PlatformAssetManager__initFields this;
+    return 0;
+    return 0;
+];
+! jfn PlatformAssetManager__init_0 1
+[ PlatformAssetManager__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return PlatformAssetManager__initFields(this);
+    return 0;
+];
+! jfn PlatformAssetManager__new_0 0
+[ PlatformAssetManager__new_0 this;
+    PlatformAssetManager__clinit();
+    this = jnew(jcid_PlatformAssetManager, jsize_PlatformAssetManager);
+    PlatformAssetManager__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn PlatformAssetManager__s_getInstance_0 0
+[ PlatformAssetManager__s_getInstance_0;
+    PlatformAssetManager__clinit();
+    return PlatformAssetManager__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn PlatformAssetManager__m_getResourceAsStream_1__pS 2
+[ PlatformAssetManager__m_getResourceAsStream_1__pS this p_resource l_resource l_resourceUtil l_inputStream;
+    l_resource = p_resource;
+    l_resourceUtil = ResourceUtil__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_inputStream = jm_getResourceAsStream_1__hS(l_resourceUtil, l_resource);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_inputStream;
+    return 0;
+    return 0;
+];
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall PlatformAssetManager__clinit 0
+! jcall PlatformAssetManager__initFields 1
+! jcall PlatformAssetManager__init_0 1
+! jcall PlatformAssetManager__new_0 0
+! jcall PlatformAssetManager__sget_instance 0
+! jcall ResourceUtil__s_getInstance_0 0
+! jcall jm_getResourceAsStream_1__hS 2
+! jcall jnew 2
+

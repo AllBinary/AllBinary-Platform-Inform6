@@ -1,0 +1,178 @@
+! jpackage org.allbinary.media.image
+! jclass ImageScaleUtil extends Object
+Global ImageScaleUtil__sinit = 0;
+Global ImageScaleUtil__sv_instance = 0;
+! jfn ImageScaleUtil__sget_instance 0
+[ ImageScaleUtil__sget_instance;
+    ImageScaleUtil__clinit();
+    return ImageScaleUtil__sv_instance;
+    return 0;
+];
+! jfn ImageScaleUtil__sset_instance 1
+[ ImageScaleUtil__sset_instance v;
+    ImageScaleUtil__clinit();
+    ImageScaleUtil__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn ImageScaleUtil__clinit 0
+[ ImageScaleUtil__clinit;
+    if ((ImageScaleUtil__sinit ~= 0)) {
+        return 0;
+    }
+    ImageScaleUtil__sinit = 1;
+    Object__clinit();
+    ImageScaleUtil__sv_instance = ImageScaleUtil__new_0();
+    return 0;
+    return 0;
+];
+! jfn ImageScaleUtil__initFields 1
+[ ImageScaleUtil__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ImageScaleUtil__s_getInstance_0 0
+[ ImageScaleUtil__s_getInstance_0;
+    ImageScaleUtil__clinit();
+    return ImageScaleUtil__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn ImageScaleUtil__init_0 1
+[ ImageScaleUtil__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ImageScaleUtil__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn ImageScaleUtil__new_0 0
+[ ImageScaleUtil__new_0 this;
+    ImageScaleUtil__clinit();
+    this = jnew(jcid_ImageScaleUtil, jsize_ImageScaleUtil);
+    ImageScaleUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ImageScaleUtil__m_createImage2_7__pOODDDDZ 8
+[ ImageScaleUtil__m_createImage2_7__pOODDDDZ this p_imageCache p_originalImage p_scaleNominatorX p_scaleDenominatorX p_scaleNominatorY p_scaleDenominatorY p_cached l_imageCache l_originalImage l_scaleNominatorX l_scaleDenominatorX l_scaleNominatorY l_scaleDenominatorY l_cached;
+    l_imageCache = p_imageCache;
+    l_originalImage = p_originalImage;
+    l_scaleNominatorX = p_scaleNominatorX;
+    l_scaleDenominatorX = p_scaleDenominatorX;
+    l_scaleNominatorY = p_scaleNominatorY;
+    l_scaleDenominatorY = p_scaleDenominatorY;
+    l_cached = p_cached;
+    return jm_createImage3_8__hOODDDDZZ(this, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1);
+    return 0;
+    return 0;
+];
+! jfn ImageScaleUtil__m_createImage3_8__pOODDDDZZ 9
+[ ImageScaleUtil__m_createImage3_8__pOODDDDZZ this p_imageCache p_originalImage p_scaleNominatorX p_scaleDenominatorX p_scaleNominatorY p_scaleDenominatorY p_cached p_mutable l_imageCache l_originalImage l_scaleNominatorX l_scaleDenominatorX l_scaleNominatorY l_scaleDenominatorY l_cached l_mutable l_scaleX l_scaleY;
+    l_imageCache = p_imageCache;
+    l_originalImage = p_originalImage;
+    l_scaleNominatorX = p_scaleNominatorX;
+    l_scaleDenominatorX = p_scaleDenominatorX;
+    l_scaleNominatorY = p_scaleNominatorY;
+    l_scaleDenominatorY = p_scaleDenominatorY;
+    l_cached = p_cached;
+    l_mutable = p_mutable;
+    l_scaleX = jr_fdiv(l_scaleNominatorX, l_scaleDenominatorX);
+    l_scaleY = jr_fdiv(l_scaleNominatorY, l_scaleDenominatorY);
+    return jm_createImage_5__hOODDZ(this, l_imageCache, l_originalImage, l_scaleX, l_scaleY, l_cached);
+    return 0;
+    return 0;
+];
+! jfn ImageScaleUtil__m_createImage_5__pOODDZ 6
+[ ImageScaleUtil__m_createImage_5__pOODDZ this p_imageCache p_originalImage p_scaleX p_scaleY p_cached l_imageCache l_originalImage l_scaleX l_scaleY l_cached;
+    l_imageCache = p_imageCache;
+    l_originalImage = p_originalImage;
+    l_scaleX = p_scaleX;
+    l_scaleY = p_scaleY;
+    l_cached = p_cached;
+    return jm_createImageInternal_3__hODD(this, l_originalImage, l_scaleX, l_scaleY);
+    return 0;
+    return 0;
+];
+! jfn ImageScaleUtil__m_createImageInternal_3__pODD 4
+[ ImageScaleUtil__m_createImageInternal_3__pODD this p_originalImage p_scaleX p_scaleY l_originalImage l_scaleX l_scaleY l_image l_originalPlayNImage l_originalHTMLImage l_htmlImage l_canvasImage l_canvasSurface;
+    l_originalImage = p_originalImage;
+    l_scaleX = p_scaleX;
+    l_scaleY = p_scaleY;
+    l_image = jm_getInstance_2__hII(ImageCreationUtil__s_getInstance_0(), jr_d2i((jr_fmul(jr_itof(jm_getWidth_0(l_originalImage)), l_scaleX))), jr_d2i((jr_fmul(jr_itof(jm_getHeight_0(l_originalImage)), l_scaleY))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if (jm_isMutable_0(l_image)) {
+        l_originalPlayNImage = 0;
+        if (jm_isMutable_0(l_originalImage)) {
+            l_originalHTMLImage = l_originalImage;
+            l_originalPlayNImage = jm_getImage_0(l_originalHTMLImage);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        else {
+            l_originalHTMLImage = l_originalImage;
+            l_originalPlayNImage = jm_getImage_0(l_originalHTMLImage);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        l_htmlImage = l_image;
+        l_canvasImage = jm_getImage_0(l_htmlImage);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        l_canvasSurface = jm_getCanvasSurface_1__hO(l_htmlImage, l_canvasImage);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_drawImage_9__hOIIIIIIUU(l_canvasSurface, l_originalPlayNImage, 0, 0, jm_getWidth_0(l_image), jm_getHeight_0(l_image), 0, 0, jm_width_0(l_originalPlayNImage), jm_height_0(l_originalPlayNImage));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        return l_image;
+    }
+    else {
+        jthrow(Exception__new_1(jr_str(jr_lit(jls_5254bde1f0a29e13))));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_5254bde1f0a29e13 78 111 116 32 77 117 116 97 98 108 101
+! jcall Exception__new_1 1
+! jcall ImageCreationUtil__s_getInstance_0 0
+! jcall ImageScaleUtil__clinit 0
+! jcall ImageScaleUtil__initFields 1
+! jcall ImageScaleUtil__init_0 1
+! jcall ImageScaleUtil__new_0 0
+! jcall ImageScaleUtil__sget_instance 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jm_createImage3_8__hOODDDDZZ 9
+! jcall jm_createImageInternal_3__hODD 4
+! jcall jm_createImage_5__hOODDZ 6
+! jcall jm_drawImage_9__hOIIIIIIUU 10
+! jcall jm_getCanvasSurface_1__hO 2
+! jcall jm_getHeight_0 1
+! jcall jm_getImage_0 1
+! jcall jm_getInstance_2__hII 3
+! jcall jm_getWidth_0 1
+! jcall jm_height_0 1
+! jcall jm_isMutable_0 1
+! jcall jm_width_0 1
+! jcall jnew 2
+! jcall jr_d2i 1
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jthrow 1
+

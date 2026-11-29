@@ -1,0 +1,377 @@
+! jpackage org.allbinary.business.user.commerce.money.tax.modules
+! jclass SimpleStateTaxModule extends Object implements TaxModuleInterface
+! jfield SimpleStateTaxModule logUtil commonStrings streetAddress storeFrontInterface ALL STATETAXPATH STATETAXFILE document
+Global SimpleStateTaxModule__sinit = 0;
+! jfn SimpleStateTaxModule__clinit 0
+[ SimpleStateTaxModule__clinit;
+    if ((SimpleStateTaxModule__sinit ~= 0)) {
+        return 0;
+    }
+    SimpleStateTaxModule__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn SimpleStateTaxModule__initFields 1
+[ SimpleStateTaxModule__initFields this;
+    SimpleStateTaxModule__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    SimpleStateTaxModule__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    SimpleStateTaxModule__uset_ALL(this, jgetf_STAR(CommonPhoneStrings__s_getInstance_0()));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    SimpleStateTaxModule__uset_STATETAXPATH(this, jr_str(jr_lit(jls_8dcba5ba3259b0d3)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    SimpleStateTaxModule__uset_STATETAXFILE(this, jr_str(jr_lit(jls_645e911caaca99b4)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn SimpleStateTaxModule__init_0 1
+[ SimpleStateTaxModule__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    SimpleStateTaxModule__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn SimpleStateTaxModule__new_0 0
+[ SimpleStateTaxModule__new_0 this;
+    SimpleStateTaxModule__clinit();
+    this = jnew(jcid_SimpleStateTaxModule, jsize_SimpleStateTaxModule);
+    SimpleStateTaxModule__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn SimpleStateTaxModule__m_getTaxRate_2__pOO 3
+[ SimpleStateTaxModule__m_getTaxRate_2__pOO this p_streetAddress p_storeFrontInterface l_streetAddress l_storeFrontInterface l_fileAbPath l_data l_state l_country l_nodeList l_index jfirst_N72908 l_node l_taxNodeChildren l_streetAddressNode l_taxableStreetAddress l_stringValidationUtil l_rateNode l_taxRate l_taxRateFloat;
+    l_streetAddress = p_streetAddress;
+    l_storeFrontInterface = p_storeFrontInterface;
+    SimpleStateTaxModule__uset_streetAddress(this, l_streetAddress);
+    SimpleStateTaxModule__uset_storeFrontInterface(this, l_storeFrontInterface);
+    l_fileAbPath = AbPath__new_2(jr_concat(jr_concat(jr_concat(URLGLOBALS__s_getMainPath_0(), jgetf_XSLPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0())), jm_getName_0(SimpleStateTaxModule__uget_storeFrontInterface(this))), SimpleStateTaxModule__uget_STATETAXPATH(this)), SimpleStateTaxModule__uget_STATETAXFILE(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_data = jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0())), l_fileAbPath);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    SimpleStateTaxModule__uset_document(this, DomDocumentHelper__s_create_1__hS(l_data));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAX(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(SimpleStateTaxModule__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_0737cdf06c77b5d3)), XmlDocumentHelper__s_toString_1__hO(SimpleStateTaxModule__uget_document(this))), this, jr_str(jr_lit(jls_396174ffd63d7ed0)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    l_state = jm_getState_0(SimpleStateTaxModule__uget_streetAddress(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_country = jm_getCountry_0(SimpleStateTaxModule__uget_streetAddress(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_state = jm_toUpperCase_0(l_state);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_nodeList = jm_getElementsByTagName_1__hS(SimpleStateTaxModule__uget_document(this), TaxData__sget_NAME());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_index = 0;
+    jfirst_N72908 = 1;
+    while (1) {
+        if ((~~ jfirst_N72908)) {
+            l_index = (l_index + 1);
+        }
+        jfirst_N72908 = 0;
+        if ((~~ (l_index < jm_getLength_0(l_nodeList)))) {
+            break;
+        }
+        l_node = jm_item_1__hI(l_nodeList, l_index);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_taxNodeChildren = jm_getChildNodes_0(l_node);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_streetAddressNode = DomSearchHelper__s_getNode_2__hSO(StreetAddressData__sget_NAME(), l_taxNodeChildren);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_taxableStreetAddress = StreetAddress__new_1(l_streetAddressNode);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_stringValidationUtil = StringValidationUtil__s_getInstance_0();
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if ((((~~ jm_isEmpty_1__hS(l_stringValidationUtil, l_country)) && (~~ jm_isEmpty_1__hS(l_stringValidationUtil, jm_getCountry_0(l_taxableStreetAddress)))) && (jm_compareTo_1__hS(l_country, jm_getCountry_0(l_taxableStreetAddress)) == 0))) {
+            if ((((l_state ~= 0) && (jm_getState_0(l_taxableStreetAddress) ~= 0)) && (jm_compareTo_1__hS(l_state, jm_getState_0(l_taxableStreetAddress)) == 0))) {
+                l_rateNode = DomSearchHelper__s_getNode_2__hSO(TaxData__sget_RATE(), l_taxNodeChildren);
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                l_taxRate = DomNodeHelper__s_getTextNodeValue_1__hO(l_rateNode);
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                l_taxRateFloat = Float__new_1(jr_fmul(jm_floatValue_0(Float__new_1(l_taxRate)), $3C23D70A));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                return l_taxRateFloat;
+            }
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return Float__new_1(0);
+    return 0;
+    return 0;
+];
+! jfn SimpleStateTaxModule__m_isValid_2__pOO 3
+[ SimpleStateTaxModule__m_isValid_2__pOO this p_streetAddress p_storeFrontInterface l_streetAddress l_storeFrontInterface l_fileAbPath l_data l_country l_rootNode l_nodeList l_index jfirst_N74525 l_node l_taxNodeChildren l_streetAddressNode l_stringBuffer l_taxableStreetAddress l_stringValidationUtil l_state l_e;
+    l_streetAddress = p_streetAddress;
+    l_storeFrontInterface = p_storeFrontInterface;
+    while (1) {
+        SimpleStateTaxModule__uset_streetAddress(this, l_streetAddress);
+        SimpleStateTaxModule__uset_storeFrontInterface(this, l_storeFrontInterface);
+        l_fileAbPath = AbPath__new_2(jr_concat(jr_concat(jr_concat(URLGLOBALS__s_getMainPath_0(), jgetf_XSLPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0())), jm_getName_0(SimpleStateTaxModule__uget_storeFrontInterface(this))), SimpleStateTaxModule__uget_STATETAXPATH(this)), SimpleStateTaxModule__uget_STATETAXFILE(this));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_data = jm_get_1__hO(CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(TransformInfoObjectConfigData__s_getInstance_0())), l_fileAbPath);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        SimpleStateTaxModule__uset_document(this, DomDocumentHelper__s_create_1__hS(l_data));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAX(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(SimpleStateTaxModule__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_0737cdf06c77b5d3)), XmlDocumentHelper__s_toString_1__hO(SimpleStateTaxModule__uget_document(this))), this, jgetf_IS_VALID(SimpleStateTaxModule__uget_commonStrings(this)));
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        l_country = jm_getCountry_0(SimpleStateTaxModule__uget_streetAddress(this));
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_rootNode = jm_item_1__hI(jm_getElementsByTagName_1__hS(SimpleStateTaxModule__uget_document(this), jgetf_NAME(TransformInfoObjectConfigData__s_getInstance_0())), 0);
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_nodeList = jm_getElementsByTagName_1__hS(SimpleStateTaxModule__uget_document(this), TaxData__sget_NAME());
+        if ((jexc ~= 0)) {
+            break;
+        }
+        l_index = 0;
+        jfirst_N74525 = 1;
+        while (1) {
+            if ((~~ jfirst_N74525)) {
+                l_index = (l_index + 1);
+            }
+            jfirst_N74525 = 0;
+            if ((~~ (l_index < jm_getLength_0(l_nodeList)))) {
+                break;
+            }
+            l_node = jm_item_1__hI(l_nodeList, l_index);
+            if ((jexc ~= 0)) {
+                break;
+            }
+            l_taxNodeChildren = jm_getChildNodes_0(l_node);
+            if ((jexc ~= 0)) {
+                break;
+            }
+            l_streetAddressNode = DomSearchHelper__s_getNode_2__hSO(StreetAddressData__sget_NAME(), l_taxNodeChildren);
+            if ((jexc ~= 0)) {
+                break;
+            }
+            if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAX(LogConfigTypeFactory__s_getInstance_0()))) {
+                l_stringBuffer = StringMaker__new_0();
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_4785482568699075)));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                jm_append_1__hU(l_stringBuffer, jm_getNodeName_0(l_streetAddressNode));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_fd76f8f0567c8829)));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                jm_append_1__hU(l_stringBuffer, jm_getNodeValue_0(l_streetAddressNode));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                jm_append_1__hS(l_stringBuffer, jr_str(jr_lit(jls_d90b75ffef88b2bc)));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                jm_appendint_1__hU(l_stringBuffer, jm_getLength_0(jm_getChildNodes_0(l_streetAddressNode)));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                jm_putF_3__hSOS(SimpleStateTaxModule__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_IS_VALID(SimpleStateTaxModule__uget_commonStrings(this)));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+            }
+            l_taxableStreetAddress = StreetAddress__new_1(l_streetAddressNode);
+            if ((jexc ~= 0)) {
+                break;
+            }
+            l_stringValidationUtil = StringValidationUtil__s_getInstance_0();
+            if ((jexc ~= 0)) {
+                break;
+            }
+            if ((((~~ jm_isEmpty_1__hS(l_stringValidationUtil, l_country)) && (~~ jm_isEmpty_1__hS(l_stringValidationUtil, jm_getCountry_0(l_taxableStreetAddress)))) && (jm_compareTo_1__hS(jm_getCountry_0(l_taxableStreetAddress), SimpleStateTaxModule__uget_ALL(this)) == 0))) {
+                return 1;
+            }
+            if ((((~~ jm_isEmpty_1__hS(l_stringValidationUtil, l_country)) && (~~ jm_isEmpty_1__hS(l_stringValidationUtil, jm_getCountry_0(l_taxableStreetAddress)))) && (jm_compareTo_1__hS(l_country, jm_getCountry_0(l_taxableStreetAddress)) == 0))) {
+                l_state = jm_getState_0(SimpleStateTaxModule__uget_streetAddress(this));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+                if ((l_state ~= 0)) {
+                    return 1;
+                }
+            }
+        }
+        if ((jexc ~= 0)) {
+            break;
+        }
+        return 0;
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(SimpleStateTaxModule__uget_logUtil(this), jr_str(jr_lit(jls_fa7c2c1185ef4b84)), this, jgetf_IS_VALID(SimpleStateTaxModule__uget_commonStrings(this)), l_e);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        return 0;
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_0737cdf06c77b5d3 84 97 120 32 68 111 99 58 32
+! jstr jls_396174ffd63d7ed0 103 101 116 84 97 120 82 97 116 101
+! jstr jls_4785482568699075 83 116 114 101 101 116 65 100 100 114 101 115 115 32 78 111 100 101 58 32
+! jstr jls_645e911caaca99b4 115 116 97 116 101 84 97 120 97 116 105 111 110 46 120 109 108
+! jstr jls_8dcba5ba3259b0d3 47 103 101 110 101 114 105 99 47 116 97 120 101 115 47
+! jstr jls_d90b75ffef88b2bc 32 78 117 109 98 101 114 32 79 102 32 67 104 105 108 100 114 101 110 58 32
+! jstr jls_fa7c2c1185ef4b84 70 97 105 108 101 100 32 116 111 32 118 97 108 105 100 97 116 101
+! jstr jls_fd76f8f0567c8829 32 86 97 108 117 101 58 32
+! jcall AbPath__new_2 2
+! jcall CommonPhoneStrings__s_getInstance_0 0
+! jcall CommonStrings__s_getInstance_0 0
+! jcall CryptFileReader__new_2 2
+! jcall DomDocumentHelper__s_create_1__hS 1
+! jcall DomNodeHelper__s_getTextNodeValue_1__hO 1
+! jcall DomSearchHelper__s_getNode_2__hSO 2
+! jcall FREEBLISKET_PATH_GLOBALS__s_getInstance_0 0
+! jcall Float__new_1 1
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall SimpleStateTaxModule__clinit 0
+! jcall SimpleStateTaxModule__initFields 1
+! jcall SimpleStateTaxModule__init_0 1
+! jcall SimpleStateTaxModule__uget_ALL 1
+! jcall SimpleStateTaxModule__uget_STATETAXFILE 1
+! jcall SimpleStateTaxModule__uget_STATETAXPATH 1
+! jcall SimpleStateTaxModule__uget_commonStrings 1
+! jcall SimpleStateTaxModule__uget_document 1
+! jcall SimpleStateTaxModule__uget_logUtil 1
+! jcall SimpleStateTaxModule__uget_storeFrontInterface 1
+! jcall SimpleStateTaxModule__uget_streetAddress 1
+! jcall SimpleStateTaxModule__uset_ALL 2
+! jcall SimpleStateTaxModule__uset_STATETAXFILE 2
+! jcall SimpleStateTaxModule__uset_STATETAXPATH 2
+! jcall SimpleStateTaxModule__uset_commonStrings 2
+! jcall SimpleStateTaxModule__uset_document 2
+! jcall SimpleStateTaxModule__uset_logUtil 2
+! jcall SimpleStateTaxModule__uset_storeFrontInterface 2
+! jcall SimpleStateTaxModule__uset_streetAddress 2
+! jcall StreetAddressData__sget_NAME 0
+! jcall StreetAddress__new_1 1
+! jcall StringMaker__new_0 0
+! jcall StringValidationUtil__s_getInstance_0 0
+! jcall TaxData__sget_NAME 0
+! jcall TaxData__sget_RATE 0
+! jcall TransformInfoObjectConfigData__s_getInstance_0 0
+! jcall URLGLOBALS__s_getMainPath_0 0
+! jcall XmlDocumentHelper__s_toString_1__hO 1
+! jcall jgetf_ENCRYPTED_EXTENSION 1
+! jcall jgetf_IS_VALID 1
+! jcall jgetf_NAME 1
+! jcall jgetf_STAR 1
+! jcall jgetf_TAX 1
+! jcall jgetf_UNCRYPTED_EXTENSION 1
+! jcall jgetf_VIEWERROR 1
+! jcall jgetf_XSLPATH 1
+! jcall jm_append_1__hS 2
+! jcall jm_append_1__hU 2
+! jcall jm_appendint_1__hU 2
+! jcall jm_compareTo_1__hS 2
+! jcall jm_contains_1__hU 2
+! jcall jm_floatValue_0 1
+! jcall jm_getChildNodes_0 1
+! jcall jm_getCountry_0 1
+! jcall jm_getElementsByTagName_1__hS 2
+! jcall jm_getLength_0 1
+! jcall jm_getName_0 1
+! jcall jm_getNodeName_0 1
+! jcall jm_getNodeValue_0 1
+! jcall jm_getState_0 1
+! jcall jm_get_1__hO 2
+! jcall jm_isEmpty_1__hS 2
+! jcall jm_item_1__hI 2
+! jcall jm_putF_3__hSOS 4
+! jcall jm_put_4__hSOSU 5
+! jcall jm_toString_0 1
+! jcall jm_toUpperCase_0 1
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_concat 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

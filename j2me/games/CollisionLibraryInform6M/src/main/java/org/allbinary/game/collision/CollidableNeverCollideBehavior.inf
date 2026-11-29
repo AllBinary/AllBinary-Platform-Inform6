@@ -1,0 +1,77 @@
+! jpackage org.allbinary.game.collision
+! jclass CollidableNeverCollideBehavior extends CollidableBaseBehavior
+Global CollidableNeverCollideBehavior__sinit = 0;
+! jfn CollidableNeverCollideBehavior__clinit 0
+[ CollidableNeverCollideBehavior__clinit;
+    if ((CollidableNeverCollideBehavior__sinit ~= 0)) {
+        return 0;
+    }
+    CollidableNeverCollideBehavior__sinit = 1;
+    CollidableBaseBehavior__clinit();
+    return 0;
+    return 0;
+];
+! jfn CollidableNeverCollideBehavior__initFields 1
+[ CollidableNeverCollideBehavior__initFields this;
+    return 0;
+    return 0;
+];
+! jfn CollidableNeverCollideBehavior__init_1 2
+[ CollidableNeverCollideBehavior__init_1 this p_isCollidable l_isCollidable;
+    l_isCollidable = p_isCollidable;
+    CollidableBaseBehavior__init_1(this, l_isCollidable);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CollidableNeverCollideBehavior__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn CollidableNeverCollideBehavior__new_1 1
+[ CollidableNeverCollideBehavior__new_1 p_isCollidable this;
+    CollidableNeverCollideBehavior__clinit();
+    this = jnew(jcid_CollidableNeverCollideBehavior, jsize_CollidableNeverCollideBehavior);
+    CollidableNeverCollideBehavior__init_1(this, p_isCollidable);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn CollidableNeverCollideBehavior__m_isCollision_2__pOO 3
+[ CollidableNeverCollideBehavior__m_isCollision_2__pOO this p_ownerLayer p_allbinaryCollidableLayer l_ownerLayer l_allbinaryCollidableLayer;
+    l_ownerLayer = p_ownerLayer;
+    l_allbinaryCollidableLayer = p_allbinaryCollidableLayer;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn CollidableNeverCollideBehavior__m_collide_2__pOO 3
+[ CollidableNeverCollideBehavior__m_collide_2__pOO this p_ownerLayer p_allbinaryCollidableLayer l_ownerLayer l_allbinaryCollidableLayer;
+    l_ownerLayer = p_ownerLayer;
+    l_allbinaryCollidableLayer = p_allbinaryCollidableLayer;
+    return 0;
+    return 0;
+];
+! jfn CollidableNeverCollideBehavior__m_collideInterface_2__pOO 3
+[ CollidableNeverCollideBehavior__m_collideInterface_2__pOO this p_ownerLayer p_collidableInterfaceCompositeInterface l_ownerLayer l_collidableInterfaceCompositeInterface;
+    l_ownerLayer = p_ownerLayer;
+    l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface;
+    return 0;
+    return 0;
+];
+! jfn CollidableNeverCollideBehavior__m_isCollisionInterface_2__pOO 3
+[ CollidableNeverCollideBehavior__m_isCollisionInterface_2__pOO this p_ownerLayer p_collidableInterfaceCompositeInterface l_ownerLayer l_collidableInterfaceCompositeInterface;
+    l_ownerLayer = p_ownerLayer;
+    l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface;
+    return 0;
+    return 0;
+    return 0;
+];
+! jcall CollidableBaseBehavior__clinit 0
+! jcall CollidableBaseBehavior__init_1 2
+! jcall CollidableNeverCollideBehavior__clinit 0
+! jcall CollidableNeverCollideBehavior__initFields 1
+! jcall CollidableNeverCollideBehavior__init_1 2
+! jcall jnew 2
+

@@ -1,0 +1,52 @@
+! jpackage org.allbinary.graphics.displayable.screen
+! jclass ScreenRepaintUtil extends Object
+Global ScreenRepaintUtil__sinit = 0;
+! jfn ScreenRepaintUtil__clinit 0
+[ ScreenRepaintUtil__clinit;
+    if ((ScreenRepaintUtil__sinit ~= 0)) {
+        return 0;
+    }
+    ScreenRepaintUtil__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn ScreenRepaintUtil__initFields 1
+[ ScreenRepaintUtil__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ScreenRepaintUtil__init_0 1
+[ ScreenRepaintUtil__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return ScreenRepaintUtil__initFields(this);
+    return 0;
+];
+! jfn ScreenRepaintUtil__new_0 0
+[ ScreenRepaintUtil__new_0 this;
+    ScreenRepaintUtil__clinit();
+    this = jnew(jcid_ScreenRepaintUtil, jsize_ScreenRepaintUtil);
+    ScreenRepaintUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ScreenRepaintUtil__s_repaint_1__pO 1
+[ ScreenRepaintUtil__s_repaint_1__pO p_displayable l_displayable;
+    ScreenRepaintUtil__clinit();
+    l_displayable = p_displayable;
+    return 0;
+    return 0;
+];
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall ScreenRepaintUtil__clinit 0
+! jcall ScreenRepaintUtil__initFields 1
+! jcall ScreenRepaintUtil__init_0 1
+! jcall jnew 2
+

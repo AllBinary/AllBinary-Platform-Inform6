@@ -1,0 +1,94 @@
+! jpackage org.platform.opengl
+! jclass OpenGLTextureFactory extends PlatformTextureBaseFactory
+! jfield OpenGLTextureFactory gluUtils
+Global OpenGLTextureFactory__sinit = 0;
+Global OpenGLTextureFactory__sv_instance = 0;
+! jfn OpenGLTextureFactory__sget_instance 0
+[ OpenGLTextureFactory__sget_instance;
+    OpenGLTextureFactory__clinit();
+    return OpenGLTextureFactory__sv_instance;
+    return 0;
+];
+! jfn OpenGLTextureFactory__sset_instance 1
+[ OpenGLTextureFactory__sset_instance v;
+    OpenGLTextureFactory__clinit();
+    OpenGLTextureFactory__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn OpenGLTextureFactory__clinit 0
+[ OpenGLTextureFactory__clinit;
+    if ((OpenGLTextureFactory__sinit ~= 0)) {
+        return 0;
+    }
+    OpenGLTextureFactory__sinit = 1;
+    PlatformTextureBaseFactory__clinit();
+    OpenGLTextureFactory__sv_instance = OpenGLTextureFactory__new_0();
+    return 0;
+    return 0;
+];
+! jfn OpenGLTextureFactory__initFields 1
+[ OpenGLTextureFactory__initFields this;
+    OpenGLTextureFactory__uset_gluUtils(this, OpenGLGLUUtils__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn OpenGLTextureFactory__s_getInstance_0 0
+[ OpenGLTextureFactory__s_getInstance_0;
+    OpenGLTextureFactory__clinit();
+    return OpenGLTextureFactory__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn OpenGLTextureFactory__init_0 1
+[ OpenGLTextureFactory__init_0 this;
+    PlatformTextureBaseFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    OpenGLTextureFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn OpenGLTextureFactory__new_0 0
+[ OpenGLTextureFactory__new_0 this;
+    OpenGLTextureFactory__clinit();
+    this = jnew(jcid_OpenGLTextureFactory, jsize_OpenGLTextureFactory);
+    OpenGLTextureFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn OpenGLTextureFactory__m_load_6__pOIIOIZ 7
+[ OpenGLTextureFactory__m_load_6__pOIIOIZ this p_gl p_target p_level p_image p_border p_flip l_gl l_target l_level l_image l_border l_flip;
+    l_gl = p_gl;
+    l_target = p_target;
+    l_level = p_level;
+    l_image = p_image;
+    l_border = p_border;
+    l_flip = p_flip;
+    jthrow(RuntimeException__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall OpenGLGLUUtils__s_getInstance_0 0
+! jcall OpenGLTextureFactory__clinit 0
+! jcall OpenGLTextureFactory__initFields 1
+! jcall OpenGLTextureFactory__init_0 1
+! jcall OpenGLTextureFactory__new_0 0
+! jcall OpenGLTextureFactory__sget_instance 0
+! jcall OpenGLTextureFactory__uset_gluUtils 2
+! jcall PlatformTextureBaseFactory__clinit 0
+! jcall PlatformTextureBaseFactory__init_0 1
+! jcall RuntimeException__new_0 0
+! jcall jnew 2
+! jcall jthrow 1
+

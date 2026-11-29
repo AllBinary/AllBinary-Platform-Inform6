@@ -1,0 +1,99 @@
+! jpackage org.allbinary.logic.util.cache
+! jclass CachePolicy extends Object
+! jfield CachePolicy name maxTime maxSize
+Global CachePolicy__sinit = 0;
+! jfn CachePolicy__clinit 0
+[ CachePolicy__clinit;
+    if ((CachePolicy__sinit ~= 0)) {
+        return 0;
+    }
+    CachePolicy__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn CachePolicy__initFields 1
+[ CachePolicy__initFields this;
+    return 0;
+    return 0;
+];
+! jfn CachePolicy__init_3 4
+[ CachePolicy__init_3 this p_name p_maxTime p_maxSize l_name l_maxTime l_maxSize;
+    l_name = p_name;
+    l_maxTime = p_maxTime;
+    l_maxSize = p_maxSize;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CachePolicy__initFields(this);
+    CachePolicy__uset_name(this, l_name);
+    jm_setMaxTime_1__hL(this, l_maxTime);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setMaxSize_1__hL(this, l_maxSize);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn CachePolicy__new_3 3
+[ CachePolicy__new_3 p_name p_maxTime p_maxSize this;
+    CachePolicy__clinit();
+    this = jnew(jcid_CachePolicy, jsize_CachePolicy);
+    CachePolicy__init_3(this, p_name, p_maxTime, p_maxSize);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn CachePolicy__m_getMaxTime_0 1
+[ CachePolicy__m_getMaxTime_0 this;
+    return CachePolicy__uget_maxTime(this);
+    return 0;
+    return 0;
+];
+! jfn CachePolicy__m_setMaxTime_1__pL 2
+[ CachePolicy__m_setMaxTime_1__pL this p_maxTime l_maxTime;
+    l_maxTime = p_maxTime;
+    CachePolicy__uset_maxTime(this, l_maxTime);
+    return 0;
+    return 0;
+];
+! jfn CachePolicy__m_getMaxSize_0 1
+[ CachePolicy__m_getMaxSize_0 this;
+    return CachePolicy__uget_maxSize(this);
+    return 0;
+    return 0;
+];
+! jfn CachePolicy__m_setMaxSize_1__pL 2
+[ CachePolicy__m_setMaxSize_1__pL this p_maxSize l_maxSize;
+    l_maxSize = p_maxSize;
+    CachePolicy__uset_maxSize(this, l_maxSize);
+    return 0;
+    return 0;
+];
+! jfn CachePolicy__m_getName_0 1
+[ CachePolicy__m_getName_0 this;
+    return CachePolicy__uget_name(this);
+    return 0;
+    return 0;
+];
+! jcall CachePolicy__clinit 0
+! jcall CachePolicy__initFields 1
+! jcall CachePolicy__init_3 4
+! jcall CachePolicy__uget_maxSize 1
+! jcall CachePolicy__uget_maxTime 1
+! jcall CachePolicy__uget_name 1
+! jcall CachePolicy__uset_maxSize 2
+! jcall CachePolicy__uset_maxTime 2
+! jcall CachePolicy__uset_name 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jm_setMaxSize_1__hL 2
+! jcall jm_setMaxTime_1__hL 2
+! jcall jnew 2
+

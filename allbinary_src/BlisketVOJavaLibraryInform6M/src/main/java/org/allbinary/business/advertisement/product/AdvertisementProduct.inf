@@ -1,0 +1,75 @@
+! jpackage org.allbinary.business.advertisement.product
+! jclass AdvertisementProduct extends Object implements AdvertisementProductInterface
+! jfield AdvertisementProduct type link number constraint
+Global AdvertisementProduct__sinit = 0;
+! jfn AdvertisementProduct__clinit 0
+[ AdvertisementProduct__clinit;
+    if ((AdvertisementProduct__sinit ~= 0)) {
+        return 0;
+    }
+    AdvertisementProduct__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn AdvertisementProduct__initFields 1
+[ AdvertisementProduct__initFields this;
+    return 0;
+    return 0;
+];
+! jfn AdvertisementProduct__init_0 1
+[ AdvertisementProduct__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AdvertisementProduct__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn AdvertisementProduct__new_0 0
+[ AdvertisementProduct__new_0 this;
+    AdvertisementProduct__clinit();
+    this = jnew(jcid_AdvertisementProduct, jsize_AdvertisementProduct);
+    AdvertisementProduct__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AdvertisementProduct__m_getType_0 1
+[ AdvertisementProduct__m_getType_0 this;
+    return AdvertisementProduct__uget_type(this);
+    return 0;
+    return 0;
+];
+! jfn AdvertisementProduct__m_getLink_0 1
+[ AdvertisementProduct__m_getLink_0 this;
+    return AdvertisementProduct__uget_link(this);
+    return 0;
+    return 0;
+];
+! jfn AdvertisementProduct__m_getNumber_0 1
+[ AdvertisementProduct__m_getNumber_0 this;
+    return AdvertisementProduct__uget_number(this);
+    return 0;
+    return 0;
+];
+! jfn AdvertisementProduct__m_getTwoDimensionalConstraint_0 1
+[ AdvertisementProduct__m_getTwoDimensionalConstraint_0 this;
+    return AdvertisementProduct__uget_constraint(this);
+    return 0;
+    return 0;
+];
+! jcall AdvertisementProduct__clinit 0
+! jcall AdvertisementProduct__initFields 1
+! jcall AdvertisementProduct__init_0 1
+! jcall AdvertisementProduct__uget_constraint 1
+! jcall AdvertisementProduct__uget_link 1
+! jcall AdvertisementProduct__uget_number 1
+! jcall AdvertisementProduct__uget_type 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+

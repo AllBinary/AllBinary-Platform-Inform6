@@ -1,0 +1,45 @@
+! jpackage org.allbinary.util
+! jclass ABVector extends Vector
+Global ABVector__sinit = 0;
+! jfn ABVector__clinit 0
+[ ABVector__clinit;
+    if ((ABVector__sinit ~= 0)) {
+        return 0;
+    }
+    ABVector__sinit = 1;
+    Vector__clinit();
+    return 0;
+    return 0;
+];
+! jfn ABVector__initFields 1
+[ ABVector__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ABVector__init_0 1
+[ ABVector__init_0 this;
+    Vector__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return ABVector__initFields(this);
+    return 0;
+];
+! jfn ABVector__new_0 0
+[ ABVector__new_0 this;
+    ABVector__clinit();
+    this = jnew(jcid_ABVector, jsize_ABVector);
+    ABVector__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jcall ABVector__clinit 0
+! jcall ABVector__initFields 1
+! jcall ABVector__init_0 1
+! jcall Vector__clinit 0
+! jcall Vector__init_0 1
+! jcall jnew 2
+

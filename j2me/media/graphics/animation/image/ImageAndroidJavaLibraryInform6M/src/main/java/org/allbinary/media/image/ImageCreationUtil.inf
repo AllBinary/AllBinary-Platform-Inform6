@@ -1,0 +1,100 @@
+! jpackage org.allbinary.media.image
+! jclass ImageCreationUtil extends Object
+Global ImageCreationUtil__sinit = 0;
+Global ImageCreationUtil__sv_instance = 0;
+! jfn ImageCreationUtil__sget_instance 0
+[ ImageCreationUtil__sget_instance;
+    ImageCreationUtil__clinit();
+    return ImageCreationUtil__sv_instance;
+    return 0;
+];
+! jfn ImageCreationUtil__sset_instance 1
+[ ImageCreationUtil__sset_instance v;
+    ImageCreationUtil__clinit();
+    ImageCreationUtil__sv_instance = v;
+    return v;
+    return 0;
+];
+! jfn ImageCreationUtil__clinit 0
+[ ImageCreationUtil__clinit;
+    if ((ImageCreationUtil__sinit ~= 0)) {
+        return 0;
+    }
+    ImageCreationUtil__sinit = 1;
+    Object__clinit();
+    ImageCreationUtil__sv_instance = ImageCreationUtil__new_0();
+    return 0;
+    return 0;
+];
+! jfn ImageCreationUtil__initFields 1
+[ ImageCreationUtil__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ImageCreationUtil__s_getInstance_0 0
+[ ImageCreationUtil__s_getInstance_0;
+    ImageCreationUtil__clinit();
+    return ImageCreationUtil__sget_instance();
+    return 0;
+    return 0;
+];
+! jfn ImageCreationUtil__init_0 1
+[ ImageCreationUtil__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ImageCreationUtil__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn ImageCreationUtil__new_0 0
+[ ImageCreationUtil__new_0 this;
+    ImageCreationUtil__clinit();
+    this = jnew(jcid_ImageCreationUtil, jsize_ImageCreationUtil);
+    ImageCreationUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ImageCreationUtil__m_createImageWH_2__pII 3
+[ ImageCreationUtil__m_createImageWH_2__pII this p_width p_height l_width l_height l_image;
+    l_width = p_width;
+    l_height = p_height;
+    l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(this), l_width, l_height);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_image;
+    return 0;
+    return 0;
+];
+! jfn ImageCreationUtil__m_createImage_4__pIIDD 5
+[ ImageCreationUtil__m_createImage_4__pIIDD this p_width p_height p_maxScaleX p_maxScaleY l_width l_height l_maxScaleX l_maxScaleY l_image;
+    l_width = p_width;
+    l_height = p_height;
+    l_maxScaleX = p_maxScaleX;
+    l_maxScaleY = p_maxScaleY;
+    l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(this), (jr_d2i((jr_fmul(jr_itof(l_width), l_maxScaleX))) + 1), (jr_d2i((jr_fmul(jr_itof(l_height), l_maxScaleY))) + 1));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_image;
+    return 0;
+    return 0;
+];
+! jcall GameFeatureImageCacheFactory__s_getInstance_0 0
+! jcall ImageCreationUtil__clinit 0
+! jcall ImageCreationUtil__initFields 1
+! jcall ImageCreationUtil__init_0 1
+! jcall ImageCreationUtil__new_0 0
+! jcall ImageCreationUtil__sget_instance 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jm_get_3__hSII 4
+! jcall jnew 2
+! jcall jr_classNameOf 1
+! jcall jr_d2i 1
+

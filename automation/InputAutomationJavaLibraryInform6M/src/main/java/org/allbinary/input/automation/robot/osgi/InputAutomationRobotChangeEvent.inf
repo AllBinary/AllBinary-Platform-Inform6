@@ -1,0 +1,68 @@
+! jpackage org.allbinary.input.automation.robot.osgi
+! jclass InputAutomationRobotChangeEvent extends Object
+! jfield InputAutomationRobotChangeEvent inputAutomationRobotInterfaceWrapper
+Global InputAutomationRobotChangeEvent__sinit = 0;
+! jfn InputAutomationRobotChangeEvent__clinit 0
+[ InputAutomationRobotChangeEvent__clinit;
+    if ((InputAutomationRobotChangeEvent__sinit ~= 0)) {
+        return 0;
+    }
+    InputAutomationRobotChangeEvent__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn InputAutomationRobotChangeEvent__initFields 1
+[ InputAutomationRobotChangeEvent__initFields this;
+    return 0;
+    return 0;
+];
+! jfn InputAutomationRobotChangeEvent__init_1 2
+[ InputAutomationRobotChangeEvent__init_1 this p_inputAutomationRobotInterfaceWrapper l_inputAutomationRobotInterfaceWrapper;
+    l_inputAutomationRobotInterfaceWrapper = p_inputAutomationRobotInterfaceWrapper;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    InputAutomationRobotChangeEvent__initFields(this);
+    jm_setInputAutomationRobotInterfaceWrapper_1__hO(this, l_inputAutomationRobotInterfaceWrapper);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn InputAutomationRobotChangeEvent__new_1 1
+[ InputAutomationRobotChangeEvent__new_1 p_inputAutomationRobotInterfaceWrapper this;
+    InputAutomationRobotChangeEvent__clinit();
+    this = jnew(jcid_InputAutomationRobotChangeEvent, jsize_InputAutomationRobotChangeEvent);
+    InputAutomationRobotChangeEvent__init_1(this, p_inputAutomationRobotInterfaceWrapper);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn InputAutomationRobotChangeEvent__m_getInputAutomationRobotInterfaceWrapper_0 1
+[ InputAutomationRobotChangeEvent__m_getInputAutomationRobotInterfaceWrapper_0 this;
+    return InputAutomationRobotChangeEvent__uget_inputAutomationRobotInterfaceWrapper(this);
+    return 0;
+    return 0;
+];
+! jfn InputAutomationRobotChangeEvent__m_setInputAutomationRobotInterfaceWrapper_1__pO 2
+[ InputAutomationRobotChangeEvent__m_setInputAutomationRobotInterfaceWrapper_1__pO this p_inputAutomationRobotInterfaceWrapper l_inputAutomationRobotInterfaceWrapper;
+    l_inputAutomationRobotInterfaceWrapper = p_inputAutomationRobotInterfaceWrapper;
+    InputAutomationRobotChangeEvent__uset_inputAutomationRobotInterfaceWrapper(this, l_inputAutomationRobotInterfaceWrapper);
+    return 0;
+    return 0;
+];
+! jcall InputAutomationRobotChangeEvent__clinit 0
+! jcall InputAutomationRobotChangeEvent__initFields 1
+! jcall InputAutomationRobotChangeEvent__init_1 2
+! jcall InputAutomationRobotChangeEvent__uget_inputAutomationRobotInterfaceWrapper 1
+! jcall InputAutomationRobotChangeEvent__uset_inputAutomationRobotInterfaceWrapper 2
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jm_setInputAutomationRobotInterfaceWrapper_1__hO 2
+! jcall jnew 2
+

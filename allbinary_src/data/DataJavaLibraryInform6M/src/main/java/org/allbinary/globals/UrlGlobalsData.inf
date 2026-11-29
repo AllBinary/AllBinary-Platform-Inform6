@@ -1,0 +1,128 @@
+! jpackage org.allbinary.globals
+! jclass UrlGlobalsData extends Object
+Global UrlGlobalsData__sinit = 0;
+Global UrlGlobalsData__sv_NAME = 0;
+! jfn UrlGlobalsData__sget_NAME 0
+[ UrlGlobalsData__sget_NAME;
+    UrlGlobalsData__clinit();
+    return UrlGlobalsData__sv_NAME;
+    return 0;
+];
+! jfn UrlGlobalsData__sset_NAME 1
+[ UrlGlobalsData__sset_NAME v;
+    UrlGlobalsData__clinit();
+    UrlGlobalsData__sv_NAME = v;
+    return v;
+    return 0;
+];
+Global UrlGlobalsData__sv_WEBAPPPATH = 0;
+! jfn UrlGlobalsData__sget_WEBAPPPATH 0
+[ UrlGlobalsData__sget_WEBAPPPATH;
+    UrlGlobalsData__clinit();
+    return UrlGlobalsData__sv_WEBAPPPATH;
+    return 0;
+];
+! jfn UrlGlobalsData__sset_WEBAPPPATH 1
+[ UrlGlobalsData__sset_WEBAPPPATH v;
+    UrlGlobalsData__clinit();
+    UrlGlobalsData__sv_WEBAPPPATH = v;
+    return v;
+    return 0;
+];
+Global UrlGlobalsData__sv_TESTINGMODE = 0;
+! jfn UrlGlobalsData__sget_TESTINGMODE 0
+[ UrlGlobalsData__sget_TESTINGMODE;
+    UrlGlobalsData__clinit();
+    return UrlGlobalsData__sv_TESTINGMODE;
+    return 0;
+];
+! jfn UrlGlobalsData__sset_TESTINGMODE 1
+[ UrlGlobalsData__sset_TESTINGMODE v;
+    UrlGlobalsData__clinit();
+    UrlGlobalsData__sv_TESTINGMODE = v;
+    return v;
+    return 0;
+];
+Global UrlGlobalsData__sv_TESTINGHTMLPATH = 0;
+! jfn UrlGlobalsData__sget_TESTINGHTMLPATH 0
+[ UrlGlobalsData__sget_TESTINGHTMLPATH;
+    UrlGlobalsData__clinit();
+    return UrlGlobalsData__sv_TESTINGHTMLPATH;
+    return 0;
+];
+! jfn UrlGlobalsData__sset_TESTINGHTMLPATH 1
+[ UrlGlobalsData__sset_TESTINGHTMLPATH v;
+    UrlGlobalsData__clinit();
+    UrlGlobalsData__sv_TESTINGHTMLPATH = v;
+    return v;
+    return 0;
+];
+Global UrlGlobalsData__sv_MAINPATH = 0;
+! jfn UrlGlobalsData__sget_MAINPATH 0
+[ UrlGlobalsData__sget_MAINPATH;
+    UrlGlobalsData__clinit();
+    return UrlGlobalsData__sv_MAINPATH;
+    return 0;
+];
+! jfn UrlGlobalsData__sset_MAINPATH 1
+[ UrlGlobalsData__sset_MAINPATH v;
+    UrlGlobalsData__clinit();
+    UrlGlobalsData__sv_MAINPATH = v;
+    return v;
+    return 0;
+];
+! jfn UrlGlobalsData__clinit 0
+[ UrlGlobalsData__clinit;
+    if ((UrlGlobalsData__sinit ~= 0)) {
+        return 0;
+    }
+    UrlGlobalsData__sinit = 1;
+    Object__clinit();
+    UrlGlobalsData__sv_NAME = jr_str(jr_lit(jls_2dd58304010bd861));
+    UrlGlobalsData__sv_WEBAPPPATH = jr_str(jr_lit(jls_4c1d310f3c28e1f3));
+    UrlGlobalsData__sv_TESTINGMODE = jr_str(jr_lit(jls_2359b847531ec829));
+    UrlGlobalsData__sv_TESTINGHTMLPATH = jr_str(jr_lit(jls_1f0a334b63cf6c30));
+    UrlGlobalsData__sv_MAINPATH = jr_str(jr_lit(jls_c675a569ac483350));
+    return 0;
+    return 0;
+];
+! jfn UrlGlobalsData__initFields 1
+[ UrlGlobalsData__initFields this;
+    return 0;
+    return 0;
+];
+! jfn UrlGlobalsData__init_0 1
+[ UrlGlobalsData__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UrlGlobalsData__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn UrlGlobalsData__new_0 0
+[ UrlGlobalsData__new_0 this;
+    UrlGlobalsData__clinit();
+    this = jnew(jcid_UrlGlobalsData, jsize_UrlGlobalsData);
+    UrlGlobalsData__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jstr jls_1f0a334b63cf6c30 85 82 76 71 76 79 66 65 76 83 95 84 69 83 84 73 78 71 72 84 77 76 80 65 84 72
+! jstr jls_2359b847531ec829 85 82 76 71 76 79 66 65 76 83 95 84 69 83 84 73 78 71 77 79 68 69
+! jstr jls_2dd58304010bd861 85 82 76 71 76 79 66 65 76 83 95 78 65 77 69
+! jstr jls_4c1d310f3c28e1f3 85 82 76 71 76 79 66 65 76 83 95 87 69 66 65 80 80 80 65 84 72
+! jstr jls_c675a569ac483350 85 82 76 71 76 79 66 65 76 83 95 77 65 73 78 80 65 84 72
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall UrlGlobalsData__clinit 0
+! jcall UrlGlobalsData__initFields 1
+! jcall UrlGlobalsData__init_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

@@ -1,0 +1,193 @@
+! jpackage org.allbinary.input.automation.module.generic.configuration.profile.actions
+! jclass GenericProfileAction extends Object implements DomNodeInterface
+! jfield GenericProfileAction logUtil name genericProfileActionScript genericProfileActionJPanel
+Global GenericProfileAction__sinit = 0;
+! jfn GenericProfileAction__clinit 0
+[ GenericProfileAction__clinit;
+    if ((GenericProfileAction__sinit ~= 0)) {
+        return 0;
+    }
+    GenericProfileAction__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn GenericProfileAction__initFields 1
+[ GenericProfileAction__initFields this;
+    GenericProfileAction__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GenericProfileAction__init_2 3
+[ GenericProfileAction__init_2 this p_genericProfileActionJPanel p_node l_genericProfileActionJPanel l_node l_actionNameNode;
+    l_genericProfileActionJPanel = p_genericProfileActionJPanel;
+    l_node = p_node;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GenericProfileAction__initFields(this);
+    l_actionNameNode = DomSearchHelper__s_getNode_2__hSU(GenericProfileActionData__sget_NAME(), jm_getChildNodes_0(l_node));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((l_actionNameNode ~= 0)) {
+        GenericProfileAction__uset_name(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_actionNameNode));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    else {
+        jthrow(Exception__new_1(jr_str(jr_lit(jls_80f0cc70d1d5a3cb))));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    jm_setGenericProfileActionScript_1__hO(this, GenericProfileActionScript__new_2(GenericProfileAction__uget_genericProfileActionJPanel(this), l_node));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GenericProfileAction__new_2 2
+[ GenericProfileAction__new_2 p_genericProfileActionJPanel p_node this;
+    GenericProfileAction__clinit();
+    this = jnew(jcid_GenericProfileAction, jsize_GenericProfileAction);
+    GenericProfileAction__init_2(this, p_genericProfileActionJPanel, p_node);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn GenericProfileAction__init_1 2
+[ GenericProfileAction__init_1 this p_name l_name;
+    l_name = p_name;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GenericProfileAction__initFields(this);
+    GenericProfileAction__uset_name(this, l_name);
+    jm_setGenericProfileActionScript_1__hO(this, GenericProfileActionScript__new_1(GenericProfileAction__uget_genericProfileActionJPanel(this)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GenericProfileAction__new_1 1
+[ GenericProfileAction__new_1 p_name this;
+    GenericProfileAction__clinit();
+    this = jnew(jcid_GenericProfileAction, jsize_GenericProfileAction);
+    GenericProfileAction__init_1(this, p_name);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn GenericProfileAction__m_getName_0 1
+[ GenericProfileAction__m_getName_0 this;
+    return GenericProfileAction__uget_name(this);
+    return 0;
+    return 0;
+];
+! jfn GenericProfileAction__m_setName_1__pS 2
+[ GenericProfileAction__m_setName_1__pS this p_name l_name;
+    l_name = p_name;
+    GenericProfileAction__uset_name(this, l_name);
+    return 0;
+    return 0;
+];
+! jfn GenericProfileAction__m_toHashMap_0 1
+[ GenericProfileAction__m_toHashMap_0 this l_hashMap;
+    l_hashMap = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_put_2__hSS(l_hashMap, GenericProfileActionData__sget_NAME(), GenericProfileAction__uget_name(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_putF_3__hSOS(GenericProfileAction__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_7c65aed59cbd4d22)), jm_toString_0(l_hashMap)), this, jr_str(jr_lit(jls_dbbcf098f17cc70c)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_hashMap;
+    return 0;
+    return 0;
+];
+! jfn GenericProfileAction__m_toXmlNode_1__pO 2
+[ GenericProfileAction__m_toXmlNode_1__pO this p_document l_document l_node;
+    l_document = p_document;
+    l_node = ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, GenericProfileActionData__sget_NAME(), jm_toHashMap_0(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(GenericProfileAction__u_getGenericProfileActionScript_0(this), l_document));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return l_node;
+    return 0;
+    return 0;
+];
+! jfn GenericProfileAction__m_getGenericProfileActionScript_0 1
+[ GenericProfileAction__m_getGenericProfileActionScript_0 this;
+    return GenericProfileAction__uget_genericProfileActionScript(this);
+    return 0;
+    return 0;
+];
+! jfn GenericProfileAction__m_setGenericProfileActionScript_1__pO 2
+[ GenericProfileAction__m_setGenericProfileActionScript_1__pO this p_genericProfileActionScript l_genericProfileActionScript;
+    l_genericProfileActionScript = p_genericProfileActionScript;
+    GenericProfileAction__uset_genericProfileActionScript(this, l_genericProfileActionScript);
+    return 0;
+    return 0;
+];
+! jstr jls_7c65aed59cbd4d22 72 97 115 104 77 97 112 58 32
+! jstr jls_80f0cc70d1d5a3cb 80 114 111 102 105 108 101 32 65 99 116 105 111 110 32 78 97 109 101 32 78 111 100 101 32 78 117 108 108
+! jstr jls_dbbcf098f17cc70c 116 111 72 97 115 104 77 97 112 40 41
+! jcall DomNodeHelper__s_getTextNodeValue_1__hO 1
+! jcall DomSearchHelper__s_getNode_2__hSU 2
+! jcall Exception__new_1 1
+! jcall GenericProfileActionData__sget_NAME 0
+! jcall GenericProfileActionScript__new_1 1
+! jcall GenericProfileActionScript__new_2 2
+! jcall GenericProfileAction__clinit 0
+! jcall GenericProfileAction__initFields 1
+! jcall GenericProfileAction__init_1 2
+! jcall GenericProfileAction__init_2 3
+! jcall GenericProfileAction__u_getGenericProfileActionScript_0 1
+! jcall GenericProfileAction__uget_genericProfileActionJPanel 1
+! jcall GenericProfileAction__uget_genericProfileActionScript 1
+! jcall GenericProfileAction__uget_logUtil 1
+! jcall GenericProfileAction__uget_name 1
+! jcall GenericProfileAction__uset_genericProfileActionScript 2
+! jcall GenericProfileAction__uset_logUtil 2
+! jcall GenericProfileAction__uset_name 2
+! jcall LogUtil__s_getInstance_0 0
+! jcall ModDomHelper__s_createNodeWithValueNodes_3__hOSO 3
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StdUtil__s_getInstance_0 0
+! jcall jm_appendChild_1__hU 2
+! jcall jm_createHashMap_0 1
+! jcall jm_getChildNodes_0 1
+! jcall jm_putF_3__hSOS 4
+! jcall jm_put_2__hSS 3
+! jcall jm_setGenericProfileActionScript_1__hO 2
+! jcall jm_toHashMap_0 1
+! jcall jm_toString_0 1
+! jcall jm_toXmlNode_1__hO 2
+! jcall jnew 2
+! jcall jr_concat 2
+! jcall jr_lit 1
+! jcall jr_str 1
+! jcall jthrow 1
+

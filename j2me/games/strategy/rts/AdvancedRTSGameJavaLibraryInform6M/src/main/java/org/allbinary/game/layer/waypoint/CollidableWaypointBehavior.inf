@@ -1,0 +1,77 @@
+! jpackage org.allbinary.game.layer.waypoint
+! jclass CollidableWaypointBehavior extends CollidableRTSBehavior
+Global CollidableWaypointBehavior__sinit = 0;
+! jfn CollidableWaypointBehavior__clinit 0
+[ CollidableWaypointBehavior__clinit;
+    if ((CollidableWaypointBehavior__sinit ~= 0)) {
+        return 0;
+    }
+    CollidableWaypointBehavior__sinit = 1;
+    CollidableRTSBehavior__clinit();
+    return 0;
+    return 0;
+];
+! jfn CollidableWaypointBehavior__initFields 1
+[ CollidableWaypointBehavior__initFields this;
+    return 0;
+    return 0;
+];
+! jfn CollidableWaypointBehavior__init_1 2
+[ CollidableWaypointBehavior__init_1 this p_collidable l_collidable;
+    l_collidable = p_collidable;
+    CollidableRTSBehavior__init_1(this, l_collidable);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    CollidableWaypointBehavior__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn CollidableWaypointBehavior__new_1 1
+[ CollidableWaypointBehavior__new_1 p_collidable this;
+    CollidableWaypointBehavior__clinit();
+    this = jnew(jcid_CollidableWaypointBehavior, jsize_CollidableWaypointBehavior);
+    CollidableWaypointBehavior__init_1(this, p_collidable);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn CollidableWaypointBehavior__m_isCollision_2__pOO 3
+[ CollidableWaypointBehavior__m_isCollision_2__pOO this p_ownerLayer p_collisionLayer l_ownerLayer l_collisionLayer;
+    l_ownerLayer = p_ownerLayer;
+    l_collisionLayer = p_collisionLayer;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn CollidableWaypointBehavior__m_collide_2__pOO 3
+[ CollidableWaypointBehavior__m_collide_2__pOO this p_ownerLayer p_collisionLayer l_ownerLayer l_collisionLayer;
+    l_ownerLayer = p_ownerLayer;
+    l_collisionLayer = p_collisionLayer;
+    return 0;
+    return 0;
+];
+! jfn CollidableWaypointBehavior__m_isCollisionInterface_2__pOO 3
+[ CollidableWaypointBehavior__m_isCollisionInterface_2__pOO this p_ownerLayer p_collidableInterface l_ownerLayer l_collidableInterface;
+    l_ownerLayer = p_ownerLayer;
+    l_collidableInterface = p_collidableInterface;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn CollidableWaypointBehavior__m_collideInterface_2__pOO 3
+[ CollidableWaypointBehavior__m_collideInterface_2__pOO this p_ownerLayer p_collidableInterface l_ownerLayer l_collidableInterface;
+    l_ownerLayer = p_ownerLayer;
+    l_collidableInterface = p_collidableInterface;
+    return 0;
+    return 0;
+];
+! jcall CollidableRTSBehavior__clinit 0
+! jcall CollidableRTSBehavior__init_1 2
+! jcall CollidableWaypointBehavior__clinit 0
+! jcall CollidableWaypointBehavior__initFields 1
+! jcall CollidableWaypointBehavior__init_1 2
+! jcall jnew 2
+

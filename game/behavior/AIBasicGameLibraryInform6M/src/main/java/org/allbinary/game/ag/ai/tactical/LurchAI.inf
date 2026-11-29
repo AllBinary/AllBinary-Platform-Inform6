@@ -1,0 +1,185 @@
+! jpackage org.allbinary.game.ag.ai.tactical
+! jclass LurchAI extends BasicAI
+! jfield LurchAI currentRelativeAngle currentSpeed
+Global LurchAI__sinit = 0;
+! jfn LurchAI__clinit 0
+[ LurchAI__clinit;
+    if ((LurchAI__sinit ~= 0)) {
+        return 0;
+    }
+    LurchAI__sinit = 1;
+    BasicAI__clinit();
+    return 0;
+    return 0;
+];
+! jfn LurchAI__initFields 1
+[ LurchAI__initFields this;
+    LurchAI__uset_currentRelativeAngle(this, 0);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn LurchAI__init_2 3
+[ LurchAI__init_2 this p_ownerLayerInterface p_gameInput l_ownerLayerInterface l_gameInput;
+    l_ownerLayerInterface = p_ownerLayerInterface;
+    l_gameInput = p_gameInput;
+    BasicAI__init_2(this, l_ownerLayerInterface, l_gameInput);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    LurchAI__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn LurchAI__new_2 2
+[ LurchAI__new_2 p_ownerLayerInterface p_gameInput this;
+    LurchAI__clinit();
+    this = jnew(jcid_LurchAI, jsize_LurchAI);
+    LurchAI__init_2(this, p_ownerLayerInterface, p_gameInput);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn LurchAI__m_processAI_1__pO 2
+[ LurchAI__m_processAI_1__pO this p_allBinaryLayerManager l_allBinaryLayerManager l_ownerLayerInterface l_x;
+    l_allBinaryLayerManager = p_allBinaryLayerManager;
+    if ((LurchAI__uget_currentSpeed(this) == ($FFFFFFFF))) {
+        LurchAI__uset_currentSpeed(this, 5);
+    }
+    else {
+        LurchAI__uset_currentSpeed(this, ($FFFFFFFF));
+    }
+    l_ownerLayerInterface = jm_getOwnerLayerInterface_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_x = jm_getXP_0(l_ownerLayerInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if (((jm_getXP_0(l_ownerLayerInterface) - LurchAI__uget_currentSpeed(this)) <= 0)) {
+        jm_reverse_0(this);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_drop_0(this);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if (((jm_getX2_0(l_ownerLayerInterface) + LurchAI__uget_currentSpeed(this)) > jm_getLastWidth_0(DisplayInfoSingleton__s_getInstance_0()))) {
+        jm_reverse_0(this);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_accelerate_0(this);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_drop_0(this);
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((LurchAI__uget_currentRelativeAngle(this) == 0)) {
+        l_x = (l_x + LurchAI__uget_currentSpeed(this));
+    }
+    else if ((LurchAI__uget_currentRelativeAngle(this) == 180)) {
+        l_x = (l_x - LurchAI__uget_currentSpeed(this));
+    }
+    jm_setPosition_3__hIII(l_ownerLayerInterface, l_x, jm_getYP_0(l_ownerLayerInterface), jm_getZP_0(l_ownerLayerInterface));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if ((LurchAI__uget_currentRelativeAngle(this) == 0)) {
+        BasicAI__m_processKeyAI_1__hI(this, Canvas__sget_KEY_NUM0());
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    else if ((LurchAI__uget_currentRelativeAngle(this) == 180)) {
+        BasicAI__m_processKeyAI_1__hI(this, Canvas__sget_KEY_POUND());
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    return 0;
+    return 0;
+];
+! jfn LurchAI__m_reverse_0 1
+[ LurchAI__m_reverse_0 this;
+    if ((LurchAI__uget_currentRelativeAngle(this) == 180)) {
+        LurchAI__uset_currentRelativeAngle(this, 0);
+    }
+    else if ((LurchAI__uget_currentRelativeAngle(this) == 0)) {
+        LurchAI__uset_currentRelativeAngle(this, 180);
+    }
+    return 0;
+    return 0;
+];
+! jfn LurchAI__m_accelerate_0 1
+[ LurchAI__m_accelerate_0 this;
+    if ((LurchAI__uget_currentSpeed(this) < 20)) {
+        LurchAI__uset_currentSpeed(this, (LurchAI__uget_currentSpeed(this) + 1));
+    }
+    return 0;
+    return 0;
+];
+! jfn LurchAI__m_drop_0 1
+[ LurchAI__m_drop_0 this l_ownerLayerInterface l_y;
+    l_ownerLayerInterface = jm_getOwnerLayerInterface_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_y = jm_getYP_0(l_ownerLayerInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    if (((jm_getY2_0(l_ownerLayerInterface) + jm_getHeight_0(l_ownerLayerInterface)) > jm_getLastHeight_0(DisplayInfoSingleton__s_getInstance_0()))) {
+        l_y = 0;
+    }
+    else {
+        l_y = (l_y + (jm_getHeight_0(l_ownerLayerInterface) + 1));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    jm_setPosition_3__hIII(l_ownerLayerInterface, jm_getXP_0(l_ownerLayerInterface), l_y, jm_getZP_0(l_ownerLayerInterface));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall BasicAI__clinit 0
+! jcall BasicAI__init_2 3
+! jcall BasicAI__m_processKeyAI_1__hI 2
+! jcall Canvas__sget_KEY_NUM0 0
+! jcall Canvas__sget_KEY_POUND 0
+! jcall DisplayInfoSingleton__s_getInstance_0 0
+! jcall LurchAI__clinit 0
+! jcall LurchAI__initFields 1
+! jcall LurchAI__init_2 3
+! jcall LurchAI__uget_currentRelativeAngle 1
+! jcall LurchAI__uget_currentSpeed 1
+! jcall LurchAI__uset_currentRelativeAngle 2
+! jcall LurchAI__uset_currentSpeed 2
+! jcall jm_accelerate_0 1
+! jcall jm_drop_0 1
+! jcall jm_getHeight_0 1
+! jcall jm_getLastHeight_0 1
+! jcall jm_getLastWidth_0 1
+! jcall jm_getOwnerLayerInterface_0 1
+! jcall jm_getX2_0 1
+! jcall jm_getXP_0 1
+! jcall jm_getY2_0 1
+! jcall jm_getYP_0 1
+! jcall jm_getZP_0 1
+! jcall jm_reverse_0 1
+! jcall jm_setPosition_3__hIII 4
+! jcall jnew 2
+

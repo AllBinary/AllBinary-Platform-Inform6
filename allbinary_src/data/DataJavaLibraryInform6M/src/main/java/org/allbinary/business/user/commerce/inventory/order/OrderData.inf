@@ -1,0 +1,159 @@
+! jpackage org.allbinary.business.user.commerce.inventory.order
+! jclass OrderData extends Object
+Global OrderData__sinit = 0;
+Global OrderData__sv_ORDERS = 0;
+! jfn OrderData__sget_ORDERS 0
+[ OrderData__sget_ORDERS;
+    OrderData__clinit();
+    return OrderData__sv_ORDERS;
+    return 0;
+];
+! jfn OrderData__sset_ORDERS 1
+[ OrderData__sset_ORDERS v;
+    OrderData__clinit();
+    OrderData__sv_ORDERS = v;
+    return v;
+    return 0;
+];
+Global OrderData__sv_ORDER = 0;
+! jfn OrderData__sget_ORDER 0
+[ OrderData__sget_ORDER;
+    OrderData__clinit();
+    return OrderData__sv_ORDER;
+    return 0;
+];
+! jfn OrderData__sset_ORDER 1
+[ OrderData__sset_ORDER v;
+    OrderData__clinit();
+    OrderData__sv_ORDER = v;
+    return v;
+    return 0;
+];
+Global OrderData__sv_ID = 0;
+! jfn OrderData__sget_ID 0
+[ OrderData__sget_ID;
+    OrderData__clinit();
+    return OrderData__sv_ID;
+    return 0;
+];
+! jfn OrderData__sset_ID 1
+[ OrderData__sset_ID v;
+    OrderData__clinit();
+    OrderData__sv_ID = v;
+    return v;
+    return 0;
+];
+Global OrderData__sv_CUSTOMERCOMMENT = 0;
+! jfn OrderData__sget_CUSTOMERCOMMENT 0
+[ OrderData__sget_CUSTOMERCOMMENT;
+    OrderData__clinit();
+    return OrderData__sv_CUSTOMERCOMMENT;
+    return 0;
+];
+! jfn OrderData__sset_CUSTOMERCOMMENT 1
+[ OrderData__sset_CUSTOMERCOMMENT v;
+    OrderData__clinit();
+    OrderData__sv_CUSTOMERCOMMENT = v;
+    return v;
+    return 0;
+];
+Global OrderData__sv_CUSTOMERCANCELCOMMENT = 0;
+! jfn OrderData__sget_CUSTOMERCANCELCOMMENT 0
+[ OrderData__sget_CUSTOMERCANCELCOMMENT;
+    OrderData__clinit();
+    return OrderData__sv_CUSTOMERCANCELCOMMENT;
+    return 0;
+];
+! jfn OrderData__sset_CUSTOMERCANCELCOMMENT 1
+[ OrderData__sset_CUSTOMERCANCELCOMMENT v;
+    OrderData__clinit();
+    OrderData__sv_CUSTOMERCANCELCOMMENT = v;
+    return v;
+    return 0;
+];
+Global OrderData__sv_STORECOMMENT = 0;
+! jfn OrderData__sget_STORECOMMENT 0
+[ OrderData__sget_STORECOMMENT;
+    OrderData__clinit();
+    return OrderData__sv_STORECOMMENT;
+    return 0;
+];
+! jfn OrderData__sset_STORECOMMENT 1
+[ OrderData__sset_STORECOMMENT v;
+    OrderData__clinit();
+    OrderData__sv_STORECOMMENT = v;
+    return v;
+    return 0;
+];
+Global OrderData__sv_STORECANCELCOMMENT = 0;
+! jfn OrderData__sget_STORECANCELCOMMENT 0
+[ OrderData__sget_STORECANCELCOMMENT;
+    OrderData__clinit();
+    return OrderData__sv_STORECANCELCOMMENT;
+    return 0;
+];
+! jfn OrderData__sset_STORECANCELCOMMENT 1
+[ OrderData__sset_STORECANCELCOMMENT v;
+    OrderData__clinit();
+    OrderData__sv_STORECANCELCOMMENT = v;
+    return v;
+    return 0;
+];
+! jfn OrderData__clinit 0
+[ OrderData__clinit;
+    if ((OrderData__sinit ~= 0)) {
+        return 0;
+    }
+    OrderData__sinit = 1;
+    Object__clinit();
+    OrderData__sv_ORDERS = jr_str(jr_lit(jls_ab2fad6a9f7c58c2));
+    OrderData__sv_ORDER = jr_str(jr_lit(jls_6575d9a58f0b41a1));
+    OrderData__sv_ID = jr_str(jr_lit(jls_72d038332bc0c79d));
+    OrderData__sv_CUSTOMERCOMMENT = jr_str(jr_lit(jls_3132d00a87c09e99));
+    OrderData__sv_CUSTOMERCANCELCOMMENT = jr_str(jr_lit(jls_c6673e5966429c1a));
+    OrderData__sv_STORECOMMENT = jr_str(jr_lit(jls_83be726e4097bf8f));
+    OrderData__sv_STORECANCELCOMMENT = jr_str(jr_lit(jls_cd7aef9531d8c6d0));
+    return 0;
+    return 0;
+];
+! jfn OrderData__initFields 1
+[ OrderData__initFields this;
+    return 0;
+    return 0;
+];
+! jfn OrderData__init_0 1
+[ OrderData__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return OrderData__initFields(this);
+    return 0;
+];
+! jfn OrderData__new_0 0
+[ OrderData__new_0 this;
+    OrderData__clinit();
+    this = jnew(jcid_OrderData, jsize_OrderData);
+    OrderData__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jstr jls_3132d00a87c09e99 79 82 68 69 82 95 67 85 83 84 79 77 69 82 95 67 79 77 77 69 78 84
+! jstr jls_6575d9a58f0b41a1 79 82 68 69 82
+! jstr jls_72d038332bc0c79d 79 82 68 69 82 95 73 68
+! jstr jls_83be726e4097bf8f 79 82 68 69 82 95 83 84 79 82 69 95 67 79 77 77 69 78 84
+! jstr jls_ab2fad6a9f7c58c2 79 82 68 69 82 83
+! jstr jls_c6673e5966429c1a 79 82 68 69 82 95 67 85 83 84 79 77 69 82 95 67 65 78 67 69 76 95 67 79 77 77 69 78 84
+! jstr jls_cd7aef9531d8c6d0 79 82 68 69 82 95 83 84 79 82 69 95 67 65 78 67 69 76 95 67 79 77 77 69 78 84
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall OrderData__clinit 0
+! jcall OrderData__initFields 1
+! jcall OrderData__init_0 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

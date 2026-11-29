@@ -1,0 +1,97 @@
+! jpackage org.allbinary.business.user.modules.configuration
+! jclass UserConfigurationData extends Object
+Global UserConfigurationData__sinit = 0;
+Global UserConfigurationData__sv_NAME = 0;
+! jfn UserConfigurationData__sget_NAME 0
+[ UserConfigurationData__sget_NAME;
+    UserConfigurationData__clinit();
+    return UserConfigurationData__sv_NAME;
+    return 0;
+];
+! jfn UserConfigurationData__sset_NAME 1
+[ UserConfigurationData__sset_NAME v;
+    UserConfigurationData__clinit();
+    UserConfigurationData__sv_NAME = v;
+    return v;
+    return 0;
+];
+Global UserConfigurationData__sv_UNCRYPTED_EXTENSION = 0;
+! jfn UserConfigurationData__sget_UNCRYPTED_EXTENSION 0
+[ UserConfigurationData__sget_UNCRYPTED_EXTENSION;
+    UserConfigurationData__clinit();
+    return UserConfigurationData__sv_UNCRYPTED_EXTENSION;
+    return 0;
+];
+! jfn UserConfigurationData__sset_UNCRYPTED_EXTENSION 1
+[ UserConfigurationData__sset_UNCRYPTED_EXTENSION v;
+    UserConfigurationData__clinit();
+    UserConfigurationData__sv_UNCRYPTED_EXTENSION = v;
+    return v;
+    return 0;
+];
+Global UserConfigurationData__sv_ENCRYPTED_EXTENSION = 0;
+! jfn UserConfigurationData__sget_ENCRYPTED_EXTENSION 0
+[ UserConfigurationData__sget_ENCRYPTED_EXTENSION;
+    UserConfigurationData__clinit();
+    return UserConfigurationData__sv_ENCRYPTED_EXTENSION;
+    return 0;
+];
+! jfn UserConfigurationData__sset_ENCRYPTED_EXTENSION 1
+[ UserConfigurationData__sset_ENCRYPTED_EXTENSION v;
+    UserConfigurationData__clinit();
+    UserConfigurationData__sv_ENCRYPTED_EXTENSION = v;
+    return v;
+    return 0;
+];
+! jfn UserConfigurationData__clinit 0
+[ UserConfigurationData__clinit;
+    if ((UserConfigurationData__sinit ~= 0)) {
+        return 0;
+    }
+    UserConfigurationData__sinit = 1;
+    Object__clinit();
+    UserConfigurationData__sv_NAME = jr_str(jr_lit(jls_4657f0b7178f595c));
+    UserConfigurationData__sv_UNCRYPTED_EXTENSION = jgetf_UNCRYPTED_EXTENSION(CommonDataFileStrings__s_getInstance_0());
+    UserConfigurationData__sv_ENCRYPTED_EXTENSION = jgetf_ENCRYPTED_EXTENSION(CommonDataFileStrings__s_getInstance_0());
+    return 0;
+    return 0;
+];
+! jfn UserConfigurationData__initFields 1
+[ UserConfigurationData__initFields this;
+    return 0;
+    return 0;
+];
+! jfn UserConfigurationData__init_0 1
+[ UserConfigurationData__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    UserConfigurationData__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn UserConfigurationData__new_0 0
+[ UserConfigurationData__new_0 this;
+    UserConfigurationData__clinit();
+    this = jnew(jcid_UserConfigurationData, jsize_UserConfigurationData);
+    UserConfigurationData__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jstr jls_4657f0b7178f595c 85 83 69 82 95 67 79 78 70 73 71 85 82 65 84 73 79 78 95 78 65 77 69
+! jcall CommonDataFileStrings__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall UserConfigurationData__clinit 0
+! jcall UserConfigurationData__initFields 1
+! jcall UserConfigurationData__init_0 1
+! jcall jgetf_ENCRYPTED_EXTENSION 1
+! jcall jgetf_UNCRYPTED_EXTENSION 1
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

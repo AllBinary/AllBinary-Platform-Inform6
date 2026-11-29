@@ -1,0 +1,61 @@
+! jpackage org.allbinary.logic.system.security.licensing
+! jclass StoreAppClientInformation extends AbeClientInformation implements LongArrayIdentifierInterface
+! jfield StoreAppClientInformation longArrayIdentifier
+Global StoreAppClientInformation__sinit = 0;
+! jfn StoreAppClientInformation__clinit 0
+[ StoreAppClientInformation__clinit;
+    if ((StoreAppClientInformation__sinit ~= 0)) {
+        return 0;
+    }
+    StoreAppClientInformation__sinit = 1;
+    AbeClientInformation__clinit();
+    return 0;
+    return 0;
+];
+! jfn StoreAppClientInformation__initFields 1
+[ StoreAppClientInformation__initFields this;
+    return 0;
+    return 0;
+];
+! jfn StoreAppClientInformation__init_5 6
+[ StoreAppClientInformation__init_5 this p_name p_version p_specialName p_shortName p_longArrayIdentifier l_name l_version l_specialName l_shortName l_longArrayIdentifier;
+    l_name = p_name;
+    l_version = p_version;
+    l_specialName = p_specialName;
+    l_shortName = p_shortName;
+    l_longArrayIdentifier = p_longArrayIdentifier;
+    AbeClientInformation__init_4(this, l_name, l_version, l_specialName, l_shortName);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    StoreAppClientInformation__initFields(this);
+    StoreAppClientInformation__uset_longArrayIdentifier(this, l_longArrayIdentifier);
+    return 0;
+    return 0;
+];
+! jfn StoreAppClientInformation__new_5 5
+[ StoreAppClientInformation__new_5 p_name p_version p_specialName p_shortName p_longArrayIdentifier this;
+    StoreAppClientInformation__clinit();
+    this = jnew(jcid_StoreAppClientInformation, jsize_StoreAppClientInformation);
+    StoreAppClientInformation__init_5(this, p_name, p_version, p_specialName, p_shortName, p_longArrayIdentifier);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn StoreAppClientInformation__m_getLongArrayIdentifier_0 1
+[ StoreAppClientInformation__m_getLongArrayIdentifier_0 this;
+    return StoreAppClientInformation__uget_longArrayIdentifier(this);
+    return 0;
+    return 0;
+];
+! jcall AbeClientInformation__clinit 0
+! jcall AbeClientInformation__init_4 5
+! jcall StoreAppClientInformation__clinit 0
+! jcall StoreAppClientInformation__initFields 1
+! jcall StoreAppClientInformation__init_5 6
+! jcall StoreAppClientInformation__uget_longArrayIdentifier 1
+! jcall StoreAppClientInformation__uset_longArrayIdentifier 2
+! jcall jnew 2
+

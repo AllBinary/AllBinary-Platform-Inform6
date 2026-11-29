@@ -1,0 +1,204 @@
+! jpackage org.allbinary.media.audio
+! jclass PlayerQueue extends Object
+! jfield PlayerQueue commonStrings list max
+Global PlayerQueue__sinit = 0;
+Global PlayerQueue__sv_TOTAL = 0;
+! jfn PlayerQueue__sget_TOTAL 0
+[ PlayerQueue__sget_TOTAL;
+    PlayerQueue__clinit();
+    return PlayerQueue__sv_TOTAL;
+    return 0;
+];
+! jfn PlayerQueue__sset_TOTAL 1
+[ PlayerQueue__sset_TOTAL v;
+    PlayerQueue__clinit();
+    PlayerQueue__sv_TOTAL = v;
+    return v;
+    return 0;
+];
+! jfn PlayerQueue__clinit 0
+[ PlayerQueue__clinit;
+    if ((PlayerQueue__sinit ~= 0)) {
+        return 0;
+    }
+    PlayerQueue__sinit = 1;
+    Object__clinit();
+    PlayerQueue__sv_TOTAL = jr_str(jr_lit(jls_bbfb87893c632312));
+    return 0;
+    return 0;
+];
+! jfn PlayerQueue__initFields 1
+[ PlayerQueue__initFields this;
+    PlayerQueue__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PlayerQueue__uset_list(this, BasicArrayListD__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn PlayerQueue__init_1 2
+[ PlayerQueue__init_1 this p_max l_max;
+    l_max = p_max;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PlayerQueue__initFields(this);
+    PlayerQueue__uset_max(this, l_max);
+    return 0;
+    return 0;
+];
+! jfn PlayerQueue__new_1 1
+[ PlayerQueue__new_1 p_max this;
+    PlayerQueue__clinit();
+    this = jnew(jcid_PlayerQueue, jsize_PlayerQueue);
+    PlayerQueue__init_1(this, p_max);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn PlayerQueue__m_add_1__pO 2
+[ PlayerQueue__m_add_1__pO this p_sound l_sound l_e;
+    l_sound = p_sound;
+    while (1) {
+        if ((~~ jm_contains_1__hO(PlayerQueue__uget_list(this), l_sound))) {
+            jm_add_1__hO(PlayerQueue__uget_list(this), l_sound);
+            if ((jexc ~= 0)) {
+                break;
+            }
+        }
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        PreLogUtil__s_put_3__hSOS(jgetf_EXCEPTION(PlayerQueue__uget_commonStrings(this)), this, jgetf_ADD(PlayerQueue__uget_commonStrings(this)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn PlayerQueue__m_process_0 1
+[ PlayerQueue__m_process_0 this l_sound l_played l_e l_resource;
+    l_sound = NoSound__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    while (1) {
+        l_played = 0;
+        if ((jm_size_0(PlayerQueue__uget_list(this)) > 0)) {
+            l_sound = jm_removeAt_1__hI(PlayerQueue__uget_list(this), 0);
+            if ((jexc ~= 0)) {
+                break;
+            }
+            if ((l_sound ~= 0)) {
+                jm_start_0(jm_getPlayerP_0(l_sound));
+                if ((jexc ~= 0)) {
+                    break;
+                }
+            }
+            while ((jm_size_0(PlayerQueue__uget_list(this)) > PlayerQueue__uget_max(this))) {
+                jm_removeAt_1__hI(PlayerQueue__uget_list(this), 0);
+                if ((jexc ~= 0)) {
+                    break;
+                }
+            }
+            if ((jexc ~= 0)) {
+                break;
+            }
+            l_played = 1;
+        }
+        return l_played;
+        break;
+    }
+    if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
+        l_e = jexc;
+        jexc = 0;
+        l_resource = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        if ((l_sound ~= 0)) {
+            l_resource = jm_getResource_0(l_sound);
+            if ((jexc ~= 0)) {
+                return 0;
+            }
+        }
+        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(PlayerQueue__uget_commonStrings(this))), l_resource)), this, jgetf_PROCESS(PlayerQueue__uget_commonStrings(this)));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        return 0;
+    }
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn PlayerQueue__m_clear_0 1
+[ PlayerQueue__m_clear_0 this;
+    jm_clear_0(PlayerQueue__uget_list(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn PlayerQueue__m_toString_0 1
+[ PlayerQueue__m_toString_0 this;
+    return jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), PlayerQueue__sget_TOTAL()), jm_size_0(PlayerQueue__uget_list(this))));
+    return 0;
+    return 0;
+];
+! jstr jls_bbfb87893c632312 83 111 117 110 100 115 32 73 110 32 81 117 101 117 101 58 32
+! jcall BasicArrayListD__new_0 0
+! jcall CommonStrings__s_getInstance_0 0
+! jcall NoSound__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall PlayerQueue__clinit 0
+! jcall PlayerQueue__initFields 1
+! jcall PlayerQueue__init_1 2
+! jcall PlayerQueue__sget_TOTAL 0
+! jcall PlayerQueue__uget_commonStrings 1
+! jcall PlayerQueue__uget_list 1
+! jcall PlayerQueue__uget_max 1
+! jcall PlayerQueue__uset_commonStrings 2
+! jcall PlayerQueue__uset_list 2
+! jcall PlayerQueue__uset_max 2
+! jcall PreLogUtil__s_put_3__hSOS 3
+! jcall StringMaker__new_0 0
+! jcall StringUtil__s_getInstance_0 0
+! jcall jgetf_ADD 1
+! jcall jgetf_EMPTY_STRING 1
+! jcall jgetf_EXCEPTION 1
+! jcall jgetf_EXCEPTION_LABEL 1
+! jcall jgetf_PROCESS 1
+! jcall jm_add_1__hO 2
+! jcall jm_append_1__hS 2
+! jcall jm_appendint_1__hI 2
+! jcall jm_clear_0 1
+! jcall jm_contains_1__hO 2
+! jcall jm_getPlayerP_0 1
+! jcall jm_getResource_0 1
+! jcall jm_removeAt_1__hI 2
+! jcall jm_size_0 1
+! jcall jm_start_0 1
+! jcall jm_toString_0 1
+! jcall jnew 2
+! jcall jr_catch 1
+! jcall jr_lit 1
+! jcall jr_str 1
+

@@ -1,0 +1,57 @@
+! jpackage org.allbinary.game.layer.pickup
+! jclass PickedUpLayerType extends Object
+! jfield PickedUpLayerType name
+Global PickedUpLayerType__sinit = 0;
+! jfn PickedUpLayerType__clinit 0
+[ PickedUpLayerType__clinit;
+    if ((PickedUpLayerType__sinit ~= 0)) {
+        return 0;
+    }
+    PickedUpLayerType__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn PickedUpLayerType__initFields 1
+[ PickedUpLayerType__initFields this;
+    return 0;
+    return 0;
+];
+! jfn PickedUpLayerType__init_1 2
+[ PickedUpLayerType__init_1 this p_name l_name;
+    l_name = p_name;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PickedUpLayerType__initFields(this);
+    PickedUpLayerType__uset_name(this, l_name);
+    return 0;
+    return 0;
+];
+! jfn PickedUpLayerType__new_1 1
+[ PickedUpLayerType__new_1 p_name this;
+    PickedUpLayerType__clinit();
+    this = jnew(jcid_PickedUpLayerType, jsize_PickedUpLayerType);
+    PickedUpLayerType__init_1(this, p_name);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn PickedUpLayerType__m_toString_0 1
+[ PickedUpLayerType__m_toString_0 this;
+    return PickedUpLayerType__uget_name(this);
+    return 0;
+    return 0;
+];
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall PickedUpLayerType__clinit 0
+! jcall PickedUpLayerType__initFields 1
+! jcall PickedUpLayerType__init_1 2
+! jcall PickedUpLayerType__uget_name 1
+! jcall PickedUpLayerType__uset_name 2
+! jcall jnew 2
+

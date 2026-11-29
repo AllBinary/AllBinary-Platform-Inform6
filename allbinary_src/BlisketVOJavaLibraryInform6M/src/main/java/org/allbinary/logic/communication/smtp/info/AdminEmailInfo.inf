@@ -1,0 +1,104 @@
+! jpackage org.allbinary.logic.communication.smtp.info
+! jclass AdminEmailInfo extends BasicEmailInfo
+! jfield AdminEmailInfo logUtil
+Global AdminEmailInfo__sinit = 0;
+! jfn AdminEmailInfo__clinit 0
+[ AdminEmailInfo__clinit;
+    if ((AdminEmailInfo__sinit ~= 0)) {
+        return 0;
+    }
+    AdminEmailInfo__sinit = 1;
+    BasicEmailInfo__clinit();
+    return 0;
+    return 0;
+];
+! jfn AdminEmailInfo__initFields 1
+[ AdminEmailInfo__initFields this;
+    AdminEmailInfo__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AdminEmailInfo__init_2 3
+[ AdminEmailInfo__init_2 this p_subject p_textBody l_subject l_textBody l_commonStrings;
+    l_subject = p_subject;
+    l_textBody = p_textBody;
+    BasicEmailInfo__init_2(this, l_subject, l_textBody);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    AdminEmailInfo__initFields(this);
+    if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+        l_commonStrings = CommonStrings__s_getInstance_0();
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+        jm_putF_3__hSOS(AdminEmailInfo__uget_logUtil(this), jgetf_START(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings));
+        if ((jexc ~= 0)) {
+            return 0;
+        }
+    }
+    jm_init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn AdminEmailInfo__new_2 2
+[ AdminEmailInfo__new_2 p_subject p_textBody this;
+    AdminEmailInfo__clinit();
+    this = jnew(jcid_AdminEmailInfo, jsize_AdminEmailInfo);
+    AdminEmailInfo__init_2(this, p_subject, p_textBody);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn AdminEmailInfo__m_init_0 1
+[ AdminEmailInfo__m_init_0 this l_adminConfigurationInterface l_contextConfigurationInterface l_emailServerConfigurationInterface;
+    l_adminConfigurationInterface = AdminConfiguration__new_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_contextConfigurationInterface = jm_getContextConfigurationInterface_0(l_adminConfigurationInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_emailServerConfigurationInterface = jm_getEmailServerConfigurationInterface_0(l_contextConfigurationInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setEmailServerConfigurationInterface_1__hO(this, l_emailServerConfigurationInterface);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall AdminConfiguration__new_0 0
+! jcall AdminEmailInfo__clinit 0
+! jcall AdminEmailInfo__initFields 1
+! jcall AdminEmailInfo__init_2 3
+! jcall AdminEmailInfo__uget_logUtil 1
+! jcall AdminEmailInfo__uset_logUtil 2
+! jcall BasicEmailInfo__clinit 0
+! jcall BasicEmailInfo__init_2 3
+! jcall CommonStrings__s_getInstance_0 0
+! jcall LogConfigTypeFactory__s_getInstance_0 0
+! jcall LogConfigTypes__sget_LOGGING 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall jgetf_CONSTRUCTOR 1
+! jcall jgetf_EMAILLOGGING 1
+! jcall jgetf_START 1
+! jcall jm_contains_1__hU 2
+! jcall jm_getContextConfigurationInterface_0 1
+! jcall jm_getEmailServerConfigurationInterface_0 1
+! jcall jm_init_0 1
+! jcall jm_putF_3__hSOS 4
+! jcall jm_setEmailServerConfigurationInterface_1__hO 2
+! jcall jnew 2
+

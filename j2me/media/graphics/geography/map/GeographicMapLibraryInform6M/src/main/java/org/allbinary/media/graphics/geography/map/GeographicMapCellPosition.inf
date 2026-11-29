@@ -1,0 +1,101 @@
+! jpackage org.allbinary.media.graphics.geography.map
+! jclass GeographicMapCellPosition extends CellPosition
+! jfield GeographicMapCellPosition point midPoint
+Global GeographicMapCellPosition__sinit = 0;
+! jfn GeographicMapCellPosition__clinit 0
+[ GeographicMapCellPosition__clinit;
+    if ((GeographicMapCellPosition__sinit ~= 0)) {
+        return 0;
+    }
+    GeographicMapCellPosition__sinit = 1;
+    CellPosition__clinit();
+    return 0;
+    return 0;
+];
+! jfn GeographicMapCellPosition__initFields 1
+[ GeographicMapCellPosition__initFields this;
+    return 0;
+    return 0;
+];
+! jfn GeographicMapCellPosition__init_6 7
+[ GeographicMapCellPosition__init_6 this p_column p_row p_columns p_rows p_width p_height l_column l_row l_columns l_rows l_width l_height l_x l_y l_pointFactory;
+    l_column = p_column;
+    l_row = p_row;
+    l_columns = p_columns;
+    l_rows = p_rows;
+    l_width = p_width;
+    l_height = p_height;
+    CellPosition__init_4(this, l_column, l_row, l_columns, l_rows);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GeographicMapCellPosition__initFields(this);
+    l_x = (jm_getColumn_0(this) * l_width);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_y = (jm_getRow_0(this) * l_height);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_pointFactory = PointFactory__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GeographicMapCellPosition__uset_point(this, jm_createXY_2__hII(l_pointFactory, l_x, l_y));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    GeographicMapCellPosition__uset_midPoint(this, jm_createXY_2__hII(l_pointFactory, (l_x + (jishr(l_width, 1))), (l_y + (jishr(l_height, 1)))));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn GeographicMapCellPosition__new_6 6
+[ GeographicMapCellPosition__new_6 p_column p_row p_columns p_rows p_width p_height this;
+    GeographicMapCellPosition__clinit();
+    this = jnew(jcid_GeographicMapCellPosition, jsize_GeographicMapCellPosition);
+    GeographicMapCellPosition__init_6(this, p_column, p_row, p_columns, p_rows, p_width, p_height);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn GeographicMapCellPosition__m_getPoint_0 1
+[ GeographicMapCellPosition__m_getPoint_0 this;
+    return GeographicMapCellPosition__uget_point(this);
+    return 0;
+    return 0;
+];
+! jfn GeographicMapCellPosition__m_getMidPoint_0 1
+[ GeographicMapCellPosition__m_getMidPoint_0 this;
+    return GeographicMapCellPosition__uget_midPoint(this);
+    return 0;
+    return 0;
+];
+! jfn GeographicMapCellPosition__m_setMidPoint_1__pO 2
+[ GeographicMapCellPosition__m_setMidPoint_1__pO this p_midPoint l_midPoint;
+    l_midPoint = p_midPoint;
+    GeographicMapCellPosition__uset_midPoint(this, l_midPoint);
+    return 0;
+    return 0;
+];
+! jcall CellPosition__clinit 0
+! jcall CellPosition__init_4 5
+! jcall GeographicMapCellPosition__clinit 0
+! jcall GeographicMapCellPosition__initFields 1
+! jcall GeographicMapCellPosition__init_6 7
+! jcall GeographicMapCellPosition__uget_midPoint 1
+! jcall GeographicMapCellPosition__uget_point 1
+! jcall GeographicMapCellPosition__uset_midPoint 2
+! jcall GeographicMapCellPosition__uset_point 2
+! jcall PointFactory__s_getInstance_0 0
+! jcall jishr 2
+! jcall jm_createXY_2__hII 3
+! jcall jm_getColumn_0 1
+! jcall jm_getRow_0 1
+! jcall jnew 2
+

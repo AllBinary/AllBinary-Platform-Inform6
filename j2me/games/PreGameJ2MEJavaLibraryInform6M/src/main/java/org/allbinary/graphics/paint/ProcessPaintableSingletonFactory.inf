@@ -1,0 +1,70 @@
+! jpackage org.allbinary.graphics.paint
+! jclass ProcessPaintableSingletonFactory extends Object
+Global ProcessPaintableSingletonFactory__sinit = 0;
+Global ProcessPaintableSingletonFactory__sv_SINGLETON = 0;
+! jfn ProcessPaintableSingletonFactory__sget_SINGLETON 0
+[ ProcessPaintableSingletonFactory__sget_SINGLETON;
+    ProcessPaintableSingletonFactory__clinit();
+    return ProcessPaintableSingletonFactory__sv_SINGLETON;
+    return 0;
+];
+! jfn ProcessPaintableSingletonFactory__sset_SINGLETON 1
+[ ProcessPaintableSingletonFactory__sset_SINGLETON v;
+    ProcessPaintableSingletonFactory__clinit();
+    ProcessPaintableSingletonFactory__sv_SINGLETON = v;
+    return v;
+    return 0;
+];
+! jfn ProcessPaintableSingletonFactory__clinit 0
+[ ProcessPaintableSingletonFactory__clinit;
+    if ((ProcessPaintableSingletonFactory__sinit ~= 0)) {
+        return 0;
+    }
+    ProcessPaintableSingletonFactory__sinit = 1;
+    Object__clinit();
+    ProcessPaintableSingletonFactory__sv_SINGLETON = ProcessPaintable__new_0();
+    return 0;
+    return 0;
+];
+! jfn ProcessPaintableSingletonFactory__initFields 1
+[ ProcessPaintableSingletonFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ProcessPaintableSingletonFactory__init_0 1
+[ ProcessPaintableSingletonFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    ProcessPaintableSingletonFactory__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn ProcessPaintableSingletonFactory__new_0 0
+[ ProcessPaintableSingletonFactory__new_0 this;
+    ProcessPaintableSingletonFactory__clinit();
+    this = jnew(jcid_ProcessPaintableSingletonFactory, jsize_ProcessPaintableSingletonFactory);
+    ProcessPaintableSingletonFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ProcessPaintableSingletonFactory__s_getInstance_0 0
+[ ProcessPaintableSingletonFactory__s_getInstance_0;
+    ProcessPaintableSingletonFactory__clinit();
+    return ProcessPaintableSingletonFactory__sget_SINGLETON();
+    return 0;
+    return 0;
+];
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall ProcessPaintableSingletonFactory__clinit 0
+! jcall ProcessPaintableSingletonFactory__initFields 1
+! jcall ProcessPaintableSingletonFactory__init_0 1
+! jcall ProcessPaintableSingletonFactory__sget_SINGLETON 0
+! jcall ProcessPaintable__new_0 0
+! jcall jnew 2
+

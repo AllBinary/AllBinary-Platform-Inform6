@@ -1,0 +1,309 @@
+! jpackage org.allbinary.graphics.j2me.workarea.properties
+! jclass PropertiesJPanel extends JPanel
+! jfield PropertiesJPanel rotateJButton copyVerticalJButton leftJButton rotateJPanel angleJTextField workAreaPropertiesJPanel modifierJPanel upJButton jPanel8 downJButton jPanel7 rightJButton copyHorizontalJButton
+Global PropertiesJPanel__sinit = 0;
+! jfn PropertiesJPanel__clinit 0
+[ PropertiesJPanel__clinit;
+    if ((PropertiesJPanel__sinit ~= 0)) {
+        return 0;
+    }
+    PropertiesJPanel__sinit = 1;
+    JPanel__clinit();
+    return 0;
+    return 0;
+];
+! jfn PropertiesJPanel__initFields 1
+[ PropertiesJPanel__initFields this;
+    return 0;
+    return 0;
+];
+! jfn PropertiesJPanel__init_0 1
+[ PropertiesJPanel__init_0 this;
+    JPanel__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PropertiesJPanel__initFields(this);
+    jm_initComponents_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn PropertiesJPanel__new_0 0
+[ PropertiesJPanel__new_0 this;
+    PropertiesJPanel__clinit();
+    this = jnew(jcid_PropertiesJPanel, jsize_PropertiesJPanel);
+    PropertiesJPanel__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn PropertiesJPanel__m_set_1__pO 2
+[ PropertiesJPanel__m_set_1__pO this p_panel l_panel;
+    l_panel = p_panel;
+    jm_add_1__hO(PropertiesJPanel__uget_workAreaPropertiesJPanel(this), l_panel);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_repaint_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jfn PropertiesJPanel__m_initComponents_0 1
+[ PropertiesJPanel__m_initComponents_0 this;
+    PropertiesJPanel__uset_workAreaPropertiesJPanel(this, JPanel__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PropertiesJPanel__uset_modifierJPanel(this, JPanel__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PropertiesJPanel__uset_copyVerticalJButton(this, JButton__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PropertiesJPanel__uset_copyHorizontalJButton(this, JButton__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PropertiesJPanel__uset_rotateJPanel(this, JPanel__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PropertiesJPanel__uset_rotateJButton(this, JButton__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PropertiesJPanel__uset_angleJTextField(this, JTextField__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PropertiesJPanel__uset_jPanel7(this, JPanel__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PropertiesJPanel__uset_upJButton(this, JButton__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PropertiesJPanel__uset_downJButton(this, JButton__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PropertiesJPanel__uset_jPanel8(this, JPanel__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PropertiesJPanel__uset_leftJButton(this, JButton__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PropertiesJPanel__uset_rightJButton(this, JButton__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PropertiesJPanel__u_setLayout_1__hO(this, GridLayout__new_2(2, 1));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setLayout_1__hO(PropertiesJPanel__uget_workAreaPropertiesJPanel(this), GridLayout__new_0());
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PropertiesJPanel__u_add_1__hO(this, PropertiesJPanel__uget_workAreaPropertiesJPanel(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setLayout_1__hO(PropertiesJPanel__uget_modifierJPanel(this), GridLayout__new_2(6, 0));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setFont_1__hO(PropertiesJPanel__uget_copyVerticalJButton(this), Font__new_3(jr_str(jr_lit(jls_d2ab42830caa7a02)), 0, 10));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setText_1__hS(PropertiesJPanel__uget_copyVerticalJButton(this), jr_str(jr_lit(jls_282c9658181a0487)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_1__hO(PropertiesJPanel__uget_modifierJPanel(this), PropertiesJPanel__uget_copyVerticalJButton(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setFont_1__hO(PropertiesJPanel__uget_copyHorizontalJButton(this), Font__new_3(jr_str(jr_lit(jls_d2ab42830caa7a02)), 0, 10));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setText_1__hS(PropertiesJPanel__uget_copyHorizontalJButton(this), jr_str(jr_lit(jls_4cf44772452eb082)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_1__hO(PropertiesJPanel__uget_modifierJPanel(this), PropertiesJPanel__uget_copyHorizontalJButton(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setLayout_1__hO(PropertiesJPanel__uget_rotateJPanel(this), GridLayout__new_2(1, 2));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setFont_1__hO(PropertiesJPanel__uget_rotateJButton(this), Font__new_3(jr_str(jr_lit(jls_d2ab42830caa7a02)), 0, 10));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setText_1__hS(PropertiesJPanel__uget_rotateJButton(this), jr_str(jr_lit(jls_8d2de5368588552f)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_1__hO(PropertiesJPanel__uget_rotateJPanel(this), PropertiesJPanel__uget_rotateJButton(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setText_1__hS(PropertiesJPanel__uget_angleJTextField(this), jr_str(jr_lit(jls_45f4ce6c3306644b)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_1__hO(PropertiesJPanel__uget_rotateJPanel(this), PropertiesJPanel__uget_angleJTextField(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_1__hO(PropertiesJPanel__uget_modifierJPanel(this), PropertiesJPanel__uget_rotateJPanel(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setLayout_1__hO(PropertiesJPanel__uget_jPanel7(this), GridLayout__new_2(1, 2));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setFont_1__hO(PropertiesJPanel__uget_upJButton(this), Font__new_3(jr_str(jr_lit(jls_d2ab42830caa7a02)), 0, 10));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setText_1__hS(PropertiesJPanel__uget_upJButton(this), jr_str(jr_lit(jls_258f49887ef8d14a)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_1__hO(PropertiesJPanel__uget_jPanel7(this), PropertiesJPanel__uget_upJButton(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setFont_1__hO(PropertiesJPanel__uget_downJButton(this), Font__new_3(jr_str(jr_lit(jls_d2ab42830caa7a02)), 0, 10));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setText_1__hS(PropertiesJPanel__uget_downJButton(this), jr_str(jr_lit(jls_08a38277b0309070)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_1__hO(PropertiesJPanel__uget_jPanel7(this), PropertiesJPanel__uget_downJButton(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_1__hO(PropertiesJPanel__uget_modifierJPanel(this), PropertiesJPanel__uget_jPanel7(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setLayout_1__hO(PropertiesJPanel__uget_jPanel8(this), GridLayout__new_2(1, 2));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setFont_1__hO(PropertiesJPanel__uget_leftJButton(this), Font__new_3(jr_str(jr_lit(jls_d2ab42830caa7a02)), 0, 10));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setText_1__hS(PropertiesJPanel__uget_leftJButton(this), jr_str(jr_lit(jls_945d5e233cf7d624)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_1__hO(PropertiesJPanel__uget_jPanel8(this), PropertiesJPanel__uget_leftJButton(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setFont_1__hO(PropertiesJPanel__uget_rightJButton(this), Font__new_3(jr_str(jr_lit(jls_d2ab42830caa7a02)), 0, 10));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_setText_1__hS(PropertiesJPanel__uget_rightJButton(this), jr_str(jr_lit(jls_92b09c7c48c520c3)));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_1__hO(PropertiesJPanel__uget_jPanel8(this), PropertiesJPanel__uget_rightJButton(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_add_1__hO(PropertiesJPanel__uget_modifierJPanel(this), PropertiesJPanel__uget_jPanel8(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    PropertiesJPanel__u_add_1__hO(this, PropertiesJPanel__uget_modifierJPanel(this));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jstr jls_08a38277b0309070 68 111 119 110
+! jstr jls_258f49887ef8d14a 85 112
+! jstr jls_282c9658181a0487 67 111 112 121 32 86 101 114 116 105 99 97 108
+! jstr jls_45f4ce6c3306644b 65 110 103 108 101
+! jstr jls_4cf44772452eb082 67 111 112 121 32 72 111 114 105 122 111 110 116 97 108
+! jstr jls_8d2de5368588552f 82 111 116 97 116 101
+! jstr jls_92b09c7c48c520c3 82 105 103 104 116
+! jstr jls_945d5e233cf7d624 76 101 102 116
+! jstr jls_d2ab42830caa7a02 68 105 97 108 111 103
+! jcall Font__new_3 3
+! jcall GridLayout__new_0 0
+! jcall GridLayout__new_2 2
+! jcall JButton__new_0 0
+! jcall JPanel__clinit 0
+! jcall JPanel__init_0 1
+! jcall JPanel__new_0 0
+! jcall JTextField__new_0 0
+! jcall PropertiesJPanel__clinit 0
+! jcall PropertiesJPanel__initFields 1
+! jcall PropertiesJPanel__init_0 1
+! jcall PropertiesJPanel__u_add_1__hO 2
+! jcall PropertiesJPanel__u_setLayout_1__hO 2
+! jcall PropertiesJPanel__uget_angleJTextField 1
+! jcall PropertiesJPanel__uget_copyHorizontalJButton 1
+! jcall PropertiesJPanel__uget_copyVerticalJButton 1
+! jcall PropertiesJPanel__uget_downJButton 1
+! jcall PropertiesJPanel__uget_jPanel7 1
+! jcall PropertiesJPanel__uget_jPanel8 1
+! jcall PropertiesJPanel__uget_leftJButton 1
+! jcall PropertiesJPanel__uget_modifierJPanel 1
+! jcall PropertiesJPanel__uget_rightJButton 1
+! jcall PropertiesJPanel__uget_rotateJButton 1
+! jcall PropertiesJPanel__uget_rotateJPanel 1
+! jcall PropertiesJPanel__uget_upJButton 1
+! jcall PropertiesJPanel__uget_workAreaPropertiesJPanel 1
+! jcall PropertiesJPanel__uset_angleJTextField 2
+! jcall PropertiesJPanel__uset_copyHorizontalJButton 2
+! jcall PropertiesJPanel__uset_copyVerticalJButton 2
+! jcall PropertiesJPanel__uset_downJButton 2
+! jcall PropertiesJPanel__uset_jPanel7 2
+! jcall PropertiesJPanel__uset_jPanel8 2
+! jcall PropertiesJPanel__uset_leftJButton 2
+! jcall PropertiesJPanel__uset_modifierJPanel 2
+! jcall PropertiesJPanel__uset_rightJButton 2
+! jcall PropertiesJPanel__uset_rotateJButton 2
+! jcall PropertiesJPanel__uset_rotateJPanel 2
+! jcall PropertiesJPanel__uset_upJButton 2
+! jcall PropertiesJPanel__uset_workAreaPropertiesJPanel 2
+! jcall jm_add_1__hO 2
+! jcall jm_initComponents_0 1
+! jcall jm_repaint_0 1
+! jcall jm_setFont_1__hO 2
+! jcall jm_setLayout_1__hO 2
+! jcall jm_setText_1__hS 2
+! jcall jnew 2
+! jcall jr_lit 1
+! jcall jr_str 1
+

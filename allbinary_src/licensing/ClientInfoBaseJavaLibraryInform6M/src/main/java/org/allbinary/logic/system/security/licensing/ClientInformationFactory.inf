@@ -1,0 +1,75 @@
+! jpackage org.allbinary.logic.system.security.licensing
+! jclass ClientInformationFactory extends Object
+Global ClientInformationFactory__sinit = 0;
+! jfn ClientInformationFactory__clinit 0
+[ ClientInformationFactory__clinit;
+    if ((ClientInformationFactory__sinit ~= 0)) {
+        return 0;
+    }
+    ClientInformationFactory__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn ClientInformationFactory__initFields 1
+[ ClientInformationFactory__initFields this;
+    return 0;
+    return 0;
+];
+! jfn ClientInformationFactory__init_0 1
+[ ClientInformationFactory__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return ClientInformationFactory__initFields(this);
+    return 0;
+];
+! jfn ClientInformationFactory__new_0 0
+[ ClientInformationFactory__new_0 this;
+    ClientInformationFactory__clinit();
+    this = jnew(jcid_ClientInformationFactory, jsize_ClientInformationFactory);
+    ClientInformationFactory__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn ClientInformationFactory__m_getInstance_0 1
+[ ClientInformationFactory__m_getInstance_0 this l_logUtil l_commonStrings l_stringUtil;
+    l_logUtil = LogUtil__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_commonStrings = CommonStrings__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    jm_putF_3__hSOS(l_logUtil, jgetf_NOT_IMPLEMENTED(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings));
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    l_stringUtil = StringUtil__s_getInstance_0();
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return ClientInformation__new_4(jgetf_NULL_STRING(l_stringUtil), jgetf_NULL_STRING(l_stringUtil), jgetf_NULL_STRING(l_stringUtil), jgetf_NULL_STRING(l_stringUtil));
+    return 0;
+    return 0;
+];
+! jcall ClientInformationFactory__clinit 0
+! jcall ClientInformationFactory__initFields 1
+! jcall ClientInformationFactory__init_0 1
+! jcall ClientInformation__new_4 4
+! jcall CommonStrings__s_getInstance_0 0
+! jcall LogUtil__s_getInstance_0 0
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall StringUtil__s_getInstance_0 0
+! jcall jgetf_GET_INSTANCE 1
+! jcall jgetf_NOT_IMPLEMENTED 1
+! jcall jgetf_NULL_STRING 1
+! jcall jm_putF_3__hSOS 4
+! jcall jnew 2
+

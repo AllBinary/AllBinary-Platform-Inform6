@@ -1,0 +1,60 @@
+! jpackage org.allbinary.game.layer.special
+! jclass Special5GameInputInterfaceProcessor extends SpecialGameInputInterfaceProcessor
+Global Special5GameInputInterfaceProcessor__sinit = 0;
+! jfn Special5GameInputInterfaceProcessor__clinit 0
+[ Special5GameInputInterfaceProcessor__clinit;
+    if ((Special5GameInputInterfaceProcessor__sinit ~= 0)) {
+        return 0;
+    }
+    Special5GameInputInterfaceProcessor__sinit = 1;
+    SpecialGameInputInterfaceProcessor__clinit();
+    return 0;
+    return 0;
+];
+! jfn Special5GameInputInterfaceProcessor__initFields 1
+[ Special5GameInputInterfaceProcessor__initFields this;
+    return 0;
+    return 0;
+];
+! jfn Special5GameInputInterfaceProcessor__init_1 2
+[ Special5GameInputInterfaceProcessor__init_1 this p_collidableDestroyableDamageableLayer l_collidableDestroyableDamageableLayer;
+    l_collidableDestroyableDamageableLayer = p_collidableDestroyableDamageableLayer;
+    SpecialGameInputInterfaceProcessor__init_1(this, l_collidableDestroyableDamageableLayer);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    Special5GameInputInterfaceProcessor__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn Special5GameInputInterfaceProcessor__new_1 1
+[ Special5GameInputInterfaceProcessor__new_1 p_collidableDestroyableDamageableLayer this;
+    Special5GameInputInterfaceProcessor__clinit();
+    this = jnew(jcid_Special5GameInputInterfaceProcessor, jsize_Special5GameInputInterfaceProcessor);
+    Special5GameInputInterfaceProcessor__init_1(this, p_collidableDestroyableDamageableLayer);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn Special5GameInputInterfaceProcessor__m_processEvent_2__pOO 3
+[ Special5GameInputInterfaceProcessor__m_processEvent_2__pOO this p_allbinaryLayerManager p_gameKeyEvent l_allbinaryLayerManager l_gameKeyEvent;
+    l_allbinaryLayerManager = p_allbinaryLayerManager;
+    l_gameKeyEvent = p_gameKeyEvent;
+    jm_special5_2__hOO(Special5GameInputInterfaceProcessor__uget_specialGameInputInterface(this), l_allbinaryLayerManager, l_gameKeyEvent);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return 0;
+    return 0;
+];
+! jcall Special5GameInputInterfaceProcessor__clinit 0
+! jcall Special5GameInputInterfaceProcessor__initFields 1
+! jcall Special5GameInputInterfaceProcessor__init_1 2
+! jcall Special5GameInputInterfaceProcessor__uget_specialGameInputInterface 1
+! jcall SpecialGameInputInterfaceProcessor__clinit 0
+! jcall SpecialGameInputInterfaceProcessor__init_1 2
+! jcall jm_special5_2__hOO 3
+! jcall jnew 2
+

@@ -1,0 +1,108 @@
+! jpackage org.allbinary.animation.special
+! jclass SpecialAnimation extends IndexedAnimation implements SpecialAnimationInterface
+Global SpecialAnimation__sinit = 0;
+Global SpecialAnimation__sv_NULL_SPECIAL_ANIMATION = 0;
+! jfn SpecialAnimation__sget_NULL_SPECIAL_ANIMATION 0
+[ SpecialAnimation__sget_NULL_SPECIAL_ANIMATION;
+    SpecialAnimation__clinit();
+    return SpecialAnimation__sv_NULL_SPECIAL_ANIMATION;
+    return 0;
+];
+! jfn SpecialAnimation__sset_NULL_SPECIAL_ANIMATION 1
+[ SpecialAnimation__sset_NULL_SPECIAL_ANIMATION v;
+    SpecialAnimation__clinit();
+    SpecialAnimation__sv_NULL_SPECIAL_ANIMATION = v;
+    return v;
+    return 0;
+];
+! jfn SpecialAnimation__clinit 0
+[ SpecialAnimation__clinit;
+    if ((SpecialAnimation__sinit ~= 0)) {
+        return 0;
+    }
+    SpecialAnimation__sinit = 1;
+    IndexedAnimation__clinit();
+    SpecialAnimation__sv_NULL_SPECIAL_ANIMATION = SpecialAnimation__new_1(IndexedAnimationBehavior__new_2(1, 250));
+    return 0;
+    return 0;
+];
+! jfn SpecialAnimation__initFields 1
+[ SpecialAnimation__initFields this;
+    return 0;
+    return 0;
+];
+! jfn SpecialAnimation__s_getInstance_0 0
+[ SpecialAnimation__s_getInstance_0;
+    SpecialAnimation__clinit();
+    return SpecialAnimation__sget_NULL_SPECIAL_ANIMATION();
+    return 0;
+    return 0;
+];
+! jfn SpecialAnimation__init_1 2
+[ SpecialAnimation__init_1 this p_animationBehavior l_animationBehavior;
+    l_animationBehavior = p_animationBehavior;
+    IndexedAnimation__init_1(this, l_animationBehavior);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    SpecialAnimation__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn SpecialAnimation__new_1 1
+[ SpecialAnimation__new_1 p_animationBehavior this;
+    SpecialAnimation__clinit();
+    this = jnew(jcid_SpecialAnimation, jsize_SpecialAnimation);
+    SpecialAnimation__init_1(this, p_animationBehavior);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn SpecialAnimation__m_nextFrame_0 1
+[ SpecialAnimation__m_nextFrame_0 this l_indexedAnimationBehavior;
+    l_indexedAnimationBehavior = (SpecialAnimation__uget_animationBehaviorP(this));
+    jsetf_loopIndex(l_indexedAnimationBehavior, (jgetf_loopIndex(l_indexedAnimationBehavior) + 1));
+    return 0;
+    return 0;
+];
+! jfn SpecialAnimation__m_setLastFrame_0 1
+[ SpecialAnimation__m_setLastFrame_0 this;
+    return 0;
+    return 0;
+];
+! jfn SpecialAnimation__m_isComplete_0 1
+[ SpecialAnimation__m_isComplete_0 this;
+    return 0;
+    return 0;
+    return 0;
+];
+! jfn SpecialAnimation__m_open_0 1
+[ SpecialAnimation__m_open_0 this;
+    return 0;
+    return 0;
+];
+! jfn SpecialAnimation__m_close_0 1
+[ SpecialAnimation__m_close_0 this;
+    return 0;
+    return 0;
+];
+! jfn SpecialAnimation__m_process_0 1
+[ SpecialAnimation__m_process_0 this;
+    return 0;
+    return 0;
+];
+! jcall IndexedAnimationBehavior__new_2 2
+! jcall IndexedAnimation__clinit 0
+! jcall IndexedAnimation__init_1 2
+! jcall SpecialAnimation__clinit 0
+! jcall SpecialAnimation__initFields 1
+! jcall SpecialAnimation__init_1 2
+! jcall SpecialAnimation__new_1 1
+! jcall SpecialAnimation__sget_NULL_SPECIAL_ANIMATION 0
+! jcall SpecialAnimation__uget_animationBehaviorP 1
+! jcall jgetf_loopIndex 1
+! jcall jnew 2
+! jcall jsetf_loopIndex 2
+

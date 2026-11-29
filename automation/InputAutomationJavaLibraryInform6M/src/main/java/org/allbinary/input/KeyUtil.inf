@@ -1,0 +1,126 @@
+! jpackage org.allbinary.input
+! jclass KeyUtil extends Object
+Global KeyUtil__sinit = 0;
+! jfn KeyUtil__clinit 0
+[ KeyUtil__clinit;
+    if ((KeyUtil__sinit ~= 0)) {
+        return 0;
+    }
+    KeyUtil__sinit = 1;
+    Object__clinit();
+    return 0;
+    return 0;
+];
+! jfn KeyUtil__initFields 1
+[ KeyUtil__initFields this;
+    return 0;
+    return 0;
+];
+! jfn KeyUtil__init_0 1
+[ KeyUtil__init_0 this;
+    Object__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    KeyUtil__initFields(this);
+    return 0;
+    return 0;
+];
+! jfn KeyUtil__new_0 0
+[ KeyUtil__new_0 this;
+    KeyUtil__clinit();
+    this = jnew(jcid_KeyUtil, jsize_KeyUtil);
+    KeyUtil__init_0(this);
+    if ((jexc ~= 0)) {
+        return 0;
+    }
+    return this;
+    return 0;
+];
+! jfn KeyUtil__s_isNormallyDisplayed_1__pI 1
+[ KeyUtil__s_isNormallyDisplayed_1__pI p_keyCode l_keyCode jcont_N65655 jswitch_N65655;
+    KeyUtil__clinit();
+    l_keyCode = p_keyCode;
+    jcont_N65655 = 0;
+    while (1) {
+        jswitch_N65655 = l_keyCode;
+        if (((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((jswitch_N65655 == AwtKeyEvent__sget_VK_SPACE()) || (jswitch_N65655 == AwtKeyEvent__sget_VK_COMMA())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_MINUS())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_PERIOD())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_SLASH())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_0())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_1())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_2())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_3())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_4())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_5())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_6())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_7())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_8())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_9())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_SEMICOLON())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_EQUALS())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_A())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_B())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_C())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_D())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_E())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_F())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_G())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_H())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_I())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_J())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_K())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_L())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_M())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_N())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_O())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_P())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_Q())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_R())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_S())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_T())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_U())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_V())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_W())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_X())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_Y())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_Z())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_OPEN_BRACKET())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_BACK_SLASH())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_CLOSE_BRACKET())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_NUMPAD0())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_NUMPAD1())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_NUMPAD2())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_NUMPAD3())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_NUMPAD4())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_NUMPAD5())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_NUMPAD6())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_NUMPAD7())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_NUMPAD8())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_NUMPAD9())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_MULTIPLY())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_ADD())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_SEPARATER())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_SUBTRACT())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_DECIMAL())) || (jswitch_N65655 == AwtKeyEvent__sget_VK_DIVIDE()))) {
+            return 1;
+        }
+        else {
+            return 0;
+        }
+        break;
+    }
+    return 0;
+    return 0;
+];
+! jcall AwtKeyEvent__sget_VK_0 0
+! jcall AwtKeyEvent__sget_VK_1 0
+! jcall AwtKeyEvent__sget_VK_2 0
+! jcall AwtKeyEvent__sget_VK_3 0
+! jcall AwtKeyEvent__sget_VK_4 0
+! jcall AwtKeyEvent__sget_VK_5 0
+! jcall AwtKeyEvent__sget_VK_6 0
+! jcall AwtKeyEvent__sget_VK_7 0
+! jcall AwtKeyEvent__sget_VK_8 0
+! jcall AwtKeyEvent__sget_VK_9 0
+! jcall AwtKeyEvent__sget_VK_A 0
+! jcall AwtKeyEvent__sget_VK_ADD 0
+! jcall AwtKeyEvent__sget_VK_B 0
+! jcall AwtKeyEvent__sget_VK_BACK_SLASH 0
+! jcall AwtKeyEvent__sget_VK_C 0
+! jcall AwtKeyEvent__sget_VK_CLOSE_BRACKET 0
+! jcall AwtKeyEvent__sget_VK_COMMA 0
+! jcall AwtKeyEvent__sget_VK_D 0
+! jcall AwtKeyEvent__sget_VK_DECIMAL 0
+! jcall AwtKeyEvent__sget_VK_DIVIDE 0
+! jcall AwtKeyEvent__sget_VK_E 0
+! jcall AwtKeyEvent__sget_VK_EQUALS 0
+! jcall AwtKeyEvent__sget_VK_F 0
+! jcall AwtKeyEvent__sget_VK_G 0
+! jcall AwtKeyEvent__sget_VK_H 0
+! jcall AwtKeyEvent__sget_VK_I 0
+! jcall AwtKeyEvent__sget_VK_J 0
+! jcall AwtKeyEvent__sget_VK_K 0
+! jcall AwtKeyEvent__sget_VK_L 0
+! jcall AwtKeyEvent__sget_VK_M 0
+! jcall AwtKeyEvent__sget_VK_MINUS 0
+! jcall AwtKeyEvent__sget_VK_MULTIPLY 0
+! jcall AwtKeyEvent__sget_VK_N 0
+! jcall AwtKeyEvent__sget_VK_NUMPAD0 0
+! jcall AwtKeyEvent__sget_VK_NUMPAD1 0
+! jcall AwtKeyEvent__sget_VK_NUMPAD2 0
+! jcall AwtKeyEvent__sget_VK_NUMPAD3 0
+! jcall AwtKeyEvent__sget_VK_NUMPAD4 0
+! jcall AwtKeyEvent__sget_VK_NUMPAD5 0
+! jcall AwtKeyEvent__sget_VK_NUMPAD6 0
+! jcall AwtKeyEvent__sget_VK_NUMPAD7 0
+! jcall AwtKeyEvent__sget_VK_NUMPAD8 0
+! jcall AwtKeyEvent__sget_VK_NUMPAD9 0
+! jcall AwtKeyEvent__sget_VK_O 0
+! jcall AwtKeyEvent__sget_VK_OPEN_BRACKET 0
+! jcall AwtKeyEvent__sget_VK_P 0
+! jcall AwtKeyEvent__sget_VK_PERIOD 0
+! jcall AwtKeyEvent__sget_VK_Q 0
+! jcall AwtKeyEvent__sget_VK_R 0
+! jcall AwtKeyEvent__sget_VK_S 0
+! jcall AwtKeyEvent__sget_VK_SEMICOLON 0
+! jcall AwtKeyEvent__sget_VK_SEPARATER 0
+! jcall AwtKeyEvent__sget_VK_SLASH 0
+! jcall AwtKeyEvent__sget_VK_SPACE 0
+! jcall AwtKeyEvent__sget_VK_SUBTRACT 0
+! jcall AwtKeyEvent__sget_VK_T 0
+! jcall AwtKeyEvent__sget_VK_U 0
+! jcall AwtKeyEvent__sget_VK_V 0
+! jcall AwtKeyEvent__sget_VK_W 0
+! jcall AwtKeyEvent__sget_VK_X 0
+! jcall AwtKeyEvent__sget_VK_Y 0
+! jcall AwtKeyEvent__sget_VK_Z 0
+! jcall KeyUtil__clinit 0
+! jcall KeyUtil__initFields 1
+! jcall KeyUtil__init_0 1
+! jcall Object__clinit 0
+! jcall Object__init_0 1
+! jcall jnew 2
+
