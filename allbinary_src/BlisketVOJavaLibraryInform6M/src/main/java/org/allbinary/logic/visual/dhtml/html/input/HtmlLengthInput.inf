@@ -58,7 +58,7 @@ Global HtmlLengthInput__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    HtmlLengthInput__u_addAttribute_2__hSI(this, HtmlLengthInput__uget_MAXLENGTH(this), jr_alen(this));
+    HtmlLengthInput__u_addAttribute_2__hSI(this, HtmlLengthInput__uget_MAXLENGTH(this), HtmlLengthInput__uget_length(this));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -87,6 +87,7 @@ Global HtmlLengthInput__sinit = 0;
 ! jcall HtmlLengthInput__u_addAttribute_2__hSI 3
 ! jcall HtmlLengthInput__u_addAttribute_2__hSO 3
 ! jcall HtmlLengthInput__uget_MAXLENGTH 1
+! jcall HtmlLengthInput__uget_length 1
 ! jcall HtmlLengthInput__uget_size 1
 ! jcall HtmlLengthInput__uset_MAXLENGTH 2
 ! jcall HtmlLengthInput__uset_SIZE 2
@@ -96,7 +97,6 @@ Global HtmlLengthInput__sinit = 0;
 ! jcall HtmlValueInput__init_5 6
 ! jcall jm_toString_0 1
 ! jcall jnew 2
-! jcall jr_alen 1
 ! jcall jr_lit 1
 ! jcall jr_newString1 1
 ! jcall jr_str 1

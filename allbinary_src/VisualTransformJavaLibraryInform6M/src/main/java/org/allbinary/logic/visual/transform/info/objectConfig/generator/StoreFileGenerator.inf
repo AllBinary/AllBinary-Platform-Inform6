@@ -58,7 +58,7 @@ Global StoreFileGenerator__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    l_fileName = jm_get_1__hU(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jgetf_FILE(InputOutputTypeData__s_getInstance_0()));
+    l_fileName = jm_get_1__hS(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jgetf_FILE(InputOutputTypeData__s_getInstance_0()));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -273,7 +273,6 @@ Global StoreFileGenerator__sinit = 0;
 ! jcall jm_getPropertiesHashMap_0 1
 ! jcall jm_getStoreName_0 1
 ! jcall jm_get_1__hS 2
-! jcall jm_get_1__hU 2
 ! jcall jm_isEmpty_1__hS 2
 ! jcall jm_length_0 1
 ! jcall jm_putF_3__hSOS 4

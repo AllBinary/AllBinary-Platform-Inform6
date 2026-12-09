@@ -1322,7 +1322,7 @@ Global UnitLayer__sv_MOVE = 0;
         }
     }
     else {
-        jm_update_2__hUU(UnitLayer__uget_captionAnimationHelper(this), jgetf_FIRE(CommonPhoneStrings__s_getInstance_0()), jgetf_RED(UnitLayer__uget_basicColorFactory(this)));
+        jm_update_2__hSU(UnitLayer__uget_captionAnimationHelper(this), jgetf_FIRE(CommonPhoneStrings__s_getInstance_0()), jgetf_RED(UnitLayer__uget_basicColorFactory(this)));
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -2154,7 +2154,6 @@ Global UnitLayer__sv_MOVE = 0;
 ! jcall jm_turnTo_8__hOIIOIOZI 9
 ! jcall jm_updateSensorGeographicMapCellPositionList_0 1
 ! jcall jm_update_2__hSU 3
-! jcall jm_update_2__hUU 3
 ! jcall jm_vibrate_3__hUII 4
 ! jcall jm_visit_1__hO 2
 ! jcall jnew 2

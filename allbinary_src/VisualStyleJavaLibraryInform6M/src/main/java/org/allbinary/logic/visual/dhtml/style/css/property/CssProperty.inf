@@ -70,7 +70,7 @@ Global CssProperty__sinit = 0;
             return 0;
         }
     }
-    l_propertyValuesNode = DomSearchHelper__s_getNode_2__hUU(jgetf_VALUES(CssPropertyData__s_getInstance_0()), jm_getChildNodes_0(l_node));
+    l_propertyValuesNode = DomSearchHelper__s_getNode_2__hSU(jgetf_VALUES(CssPropertyData__s_getInstance_0()), jm_getChildNodes_0(l_node));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -157,7 +157,6 @@ Global CssProperty__sinit = 0;
 ! jcall DomData__sget_VALUE 0
 ! jcall DomNodeHelper__s_getTextNodeValue_1__hO 1
 ! jcall DomSearchHelper__s_getNode_2__hSU 2
-! jcall DomSearchHelper__s_getNode_2__hUU 2
 ! jcall LogConfigTypeFactory__s_getInstance_0 0
 ! jcall LogConfigTypes__sget_LOGGING 0
 ! jcall LogUtil__s_getInstance_0 0

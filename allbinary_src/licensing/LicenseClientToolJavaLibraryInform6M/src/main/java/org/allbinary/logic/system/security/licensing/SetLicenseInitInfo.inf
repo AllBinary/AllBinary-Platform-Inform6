@@ -37,7 +37,7 @@ Global SetLicenseInitInfo__sv_stdinput = 0;
     return 0;
 ];
 ! jfn SetLicenseInitInfo__init_1 2
-[ SetLicenseInitInfo__init_1 this p_options l_options l_index jfirst_N68804;
+[ SetLicenseInitInfo__init_1 this p_options l_options l_index jfirst_N68790;
     l_options = p_options;
     Object__init_0(this);
     if ((jexc ~= 0)) {
@@ -49,12 +49,12 @@ Global SetLicenseInitInfo__sv_stdinput = 0;
         return 0;
     }
     l_index = 1;
-    jfirst_N68804 = 1;
+    jfirst_N68790 = 1;
     while (1) {
-        if ((~~ jfirst_N68804)) {
+        if ((~~ jfirst_N68790)) {
             l_index = (l_index + 1);
         }
-        jfirst_N68804 = 0;
+        jfirst_N68790 = 0;
         if ((~~ (l_index < jr_alen(l_options)))) {
             break;
         }

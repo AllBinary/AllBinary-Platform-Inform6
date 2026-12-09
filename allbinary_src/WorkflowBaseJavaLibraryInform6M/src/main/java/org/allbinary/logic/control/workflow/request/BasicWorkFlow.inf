@@ -40,7 +40,7 @@ Global BasicWorkFlow__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    l_workFlowNode = jm_createElement_1__hU(BasicWorkFlow__uget_workFlowDoc(this), jgetf_WORKFLOW(WorkFlowData__s_getInstance_0()));
+    l_workFlowNode = jm_createElement_1__hS(BasicWorkFlow__uget_workFlowDoc(this), jgetf_WORKFLOW(WorkFlowData__s_getInstance_0()));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -241,7 +241,7 @@ Global BasicWorkFlow__sinit = 0;
         if ((jexc ~= 0)) {
             break;
         }
-        l_node = jm_createElement_1__hU(l_document, jgetf_WORKFLOW(WorkFlowData__s_getInstance_0()));
+        l_node = jm_createElement_1__hS(l_document, jgetf_WORKFLOW(WorkFlowData__s_getInstance_0()));
         if ((jexc ~= 0)) {
             break;
         }
@@ -449,7 +449,7 @@ Global BasicWorkFlow__sinit = 0;
 ! jcall jm_appendChild_1__hU 2
 ! jcall jm_append_1__hS 2
 ! jcall jm_contains_1__hU 2
-! jcall jm_createElement_1__hU 2
+! jcall jm_createElement_1__hS 2
 ! jcall jm_createHashMap_0 1
 ! jcall jm_getName_0 1
 ! jcall jm_getStoreName_0 1

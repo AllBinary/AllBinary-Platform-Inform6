@@ -65,11 +65,11 @@ Global TimeTypeTest__sinit = 0;
     return 0;
 ];
 ! jfn TimeTypeTest__m_isNight_returnsTrue_for_hours_less_than_6_0 1
-[ TimeTypeTest__m_isNight_returnsTrue_for_hours_less_than_6_0 this jiterable_N67060 jiterator_N67060 l_h l_util;
-    jiterable_N67060 = jr_arrayStatic(jca_bbfeadc006b62e3d);
-    jiterator_N67060 = jm_iterator_0(jiterable_N67060);
-    while (((jexc == 0) && (jm_hasNext_0(jiterator_N67060) ~= 0))) {
-        l_h = jm_next_0(jiterator_N67060);
+[ TimeTypeTest__m_isNight_returnsTrue_for_hours_less_than_6_0 this jiterable_N67050 jiterator_N67050 l_h l_util;
+    jiterable_N67050 = jr_arrayStatic(jca_bbfeadc006b62e3d);
+    jiterator_N67050 = jm_iterator_0(jiterable_N67050);
+    while (((jexc == 0) && (jm_hasNext_0(jiterator_N67050) ~= 0))) {
+        l_h = jm_next_0(jiterator_N67050);
         l_util = TestableTimeTypeUtil__new_1(l_h);
         if ((jexc ~= 0)) {
             break;
@@ -86,11 +86,11 @@ Global TimeTypeTest__sinit = 0;
     return 0;
 ];
 ! jfn TimeTypeTest__m_isNight_returnsTrue_for_hours_greater_than_18_0 1
-[ TimeTypeTest__m_isNight_returnsTrue_for_hours_greater_than_18_0 this jiterable_N67282 jiterator_N67282 l_h l_util;
-    jiterable_N67282 = jr_arrayStatic(jca_d05a6340a740f844);
-    jiterator_N67282 = jm_iterator_0(jiterable_N67282);
-    while (((jexc == 0) && (jm_hasNext_0(jiterator_N67282) ~= 0))) {
-        l_h = jm_next_0(jiterator_N67282);
+[ TimeTypeTest__m_isNight_returnsTrue_for_hours_greater_than_18_0 this jiterable_N67272 jiterator_N67272 l_h l_util;
+    jiterable_N67272 = jr_arrayStatic(jca_d05a6340a740f844);
+    jiterator_N67272 = jm_iterator_0(jiterable_N67272);
+    while (((jexc == 0) && (jm_hasNext_0(jiterator_N67272) ~= 0))) {
+        l_h = jm_next_0(jiterator_N67272);
         l_util = TestableTimeTypeUtil__new_1(l_h);
         if ((jexc ~= 0)) {
             break;
@@ -107,11 +107,11 @@ Global TimeTypeTest__sinit = 0;
     return 0;
 ];
 ! jfn TimeTypeTest__m_isNight_returnsFalse_for_boundary_hours_6_and_18_0 1
-[ TimeTypeTest__m_isNight_returnsFalse_for_boundary_hours_6_and_18_0 this jiterable_N67500 jiterator_N67500 l_h l_util;
-    jiterable_N67500 = jr_arrayStatic(jca_0b1dae900dd0a091);
-    jiterator_N67500 = jm_iterator_0(jiterable_N67500);
-    while (((jexc == 0) && (jm_hasNext_0(jiterator_N67500) ~= 0))) {
-        l_h = jm_next_0(jiterator_N67500);
+[ TimeTypeTest__m_isNight_returnsFalse_for_boundary_hours_6_and_18_0 this jiterable_N67490 jiterator_N67490 l_h l_util;
+    jiterable_N67490 = jr_arrayStatic(jca_0b1dae900dd0a091);
+    jiterator_N67490 = jm_iterator_0(jiterable_N67490);
+    while (((jexc == 0) && (jm_hasNext_0(jiterator_N67490) ~= 0))) {
+        l_h = jm_next_0(jiterator_N67490);
         l_util = TestableTimeTypeUtil__new_1(l_h);
         if ((jexc ~= 0)) {
             break;
@@ -149,15 +149,15 @@ Global TimeTypeTest__sinit = 0;
     return 0;
 ];
 ! jfn TimeTypeTest__m_getHourOfDay_long_converts_epoch_to_local_hour_0 1
-[ TimeTypeTest__m_getHourOfDay_long_converts_epoch_to_local_hour_0 this l_util jiterable_N67988 jiterator_N67988 l_h l_millis;
+[ TimeTypeTest__m_getHourOfDay_long_converts_epoch_to_local_hour_0 this l_util jiterable_N67978 jiterator_N67978 l_h l_millis;
     l_util = TimeTypeUtil__new_0();
     if ((jexc ~= 0)) {
         return 0;
     }
-    jiterable_N67988 = jr_arrayStatic(jca_286899459d986351);
-    jiterator_N67988 = jm_iterator_0(jiterable_N67988);
-    while (((jexc == 0) && (jm_hasNext_0(jiterator_N67988) ~= 0))) {
-        l_h = jm_next_0(jiterator_N67988);
+    jiterable_N67978 = jr_arrayStatic(jca_286899459d986351);
+    jiterator_N67978 = jm_iterator_0(jiterable_N67978);
+    while (((jexc == 0) && (jm_hasNext_0(jiterator_N67978) ~= 0))) {
+        l_h = jm_next_0(jiterator_N67978);
         l_millis = TimeTypeTest__s_millisForHourLocal_1__hI(l_h);
         if ((jexc ~= 0)) {
             break;
@@ -174,15 +174,15 @@ Global TimeTypeTest__sinit = 0;
     return 0;
 ];
 ! jfn TimeTypeTest__m_isNight_long_expected_ranges_0 1
-[ TimeTypeTest__m_isNight_long_expected_ranges_0 this l_util jiterable_N68264 jiterator_N68264 l_h l_millis jiterable_N68480 jiterator_N68480;
+[ TimeTypeTest__m_isNight_long_expected_ranges_0 this l_util jiterable_N68254 jiterator_N68254 l_h l_millis jiterable_N68470 jiterator_N68470;
     l_util = TimeTypeUtil__new_0();
     if ((jexc ~= 0)) {
         return 0;
     }
-    jiterable_N68264 = jr_arrayStatic(jca_9162c74757cb499a);
-    jiterator_N68264 = jm_iterator_0(jiterable_N68264);
-    while (((jexc == 0) && (jm_hasNext_0(jiterator_N68264) ~= 0))) {
-        l_h = jm_next_0(jiterator_N68264);
+    jiterable_N68254 = jr_arrayStatic(jca_9162c74757cb499a);
+    jiterator_N68254 = jm_iterator_0(jiterable_N68254);
+    while (((jexc == 0) && (jm_hasNext_0(jiterator_N68254) ~= 0))) {
+        l_h = jm_next_0(jiterator_N68254);
         l_millis = TimeTypeTest__s_millisForHourLocal_1__hI(l_h);
         if ((jexc ~= 0)) {
             break;
@@ -195,10 +195,10 @@ Global TimeTypeTest__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jiterable_N68480 = jr_arrayStatic(jca_1dc7311d92580220);
-    jiterator_N68480 = jm_iterator_0(jiterable_N68480);
-    while (((jexc == 0) && (jm_hasNext_0(jiterator_N68480) ~= 0))) {
-        l_h = jm_next_0(jiterator_N68480);
+    jiterable_N68470 = jr_arrayStatic(jca_1dc7311d92580220);
+    jiterator_N68470 = jm_iterator_0(jiterable_N68470);
+    while (((jexc == 0) && (jm_hasNext_0(jiterator_N68470) ~= 0))) {
+        l_h = jm_next_0(jiterator_N68470);
         l_millis = TimeTypeTest__s_millisForHourLocal_1__hI(l_h);
         if ((jexc ~= 0)) {
             break;
@@ -240,15 +240,15 @@ Global TimeTypeTest__sinit = 0;
     return 0;
 ];
 ! jfn TimeTypeTest__m_boundaries_day_for_long_based_api_0 1
-[ TimeTypeTest__m_boundaries_day_for_long_based_api_0 this l_util jiterable_N69052 jiterator_N69052 l_h l_millis;
+[ TimeTypeTest__m_boundaries_day_for_long_based_api_0 this l_util jiterable_N69042 jiterator_N69042 l_h l_millis;
     l_util = TimeTypeUtil__new_0();
     if ((jexc ~= 0)) {
         return 0;
     }
-    jiterable_N69052 = jr_arrayStatic(jca_0b1dae900dd0a091);
-    jiterator_N69052 = jm_iterator_0(jiterable_N69052);
-    while (((jexc == 0) && (jm_hasNext_0(jiterator_N69052) ~= 0))) {
-        l_h = jm_next_0(jiterator_N69052);
+    jiterable_N69042 = jr_arrayStatic(jca_0b1dae900dd0a091);
+    jiterator_N69042 = jm_iterator_0(jiterable_N69042);
+    while (((jexc == 0) && (jm_hasNext_0(jiterator_N69042) ~= 0))) {
+        l_h = jm_next_0(jiterator_N69042);
         l_millis = TimeTypeTest__s_millisForHourLocal_1__hI(l_h);
         if ((jexc ~= 0)) {
             break;

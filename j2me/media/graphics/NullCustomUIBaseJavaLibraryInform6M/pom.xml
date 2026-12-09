@@ -230,6 +230,60 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
+        <!-- Inform6 (as GNU Awk): MIDPUtil of J2MEOnlyJavaLibraryInform6 is used by a dependency (an optional dependency of a dependency is not transitive, and the Inform6 check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>J2MEOnlyJavaLibraryInform6</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Inform6 (as GNU Awk): ImageCache of ImageCacheJ2MEJavaLibraryInform6 is used by a dependency (an optional dependency of a dependency is not transitive, and the Inform6 check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ImageCacheJ2MEJavaLibraryInform6</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Inform6 (as GNU Awk): OpenGLFeatureUtil of OpenGLNoneOtherJavaLibraryInform6 is used by a dependency (an optional dependency of a dependency is not transitive, and the Inform6 check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>OpenGLNoneOtherJavaLibraryInform6</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Inform6 (as GNU Awk): PlayerGameInputCompositeInterface of GameInputLibraryInform6 is used by FormPlayerGameInputProcessor (getPlayerGameInput is called on it; without the interface the strict program generator reports jm_getPlayerGameInput_0 unresolved) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameInputLibraryInform6</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Inform6 (as GNU Awk): ResourceUtil of PCResourceLibraryInform6 is used by a dependency (an optional dependency of a dependency is not transitive, and the Inform6 check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>PCResourceLibraryInform6</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Inform6 (as GNU Awk): GDResources of GameResourceNoneJavaLibraryInform6 is used by a dependency (an optional dependency of a dependency is not transitive, and the Inform6 check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary.game</groupId>
+            <artifactId>GameResourceNoneJavaLibraryInform6</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
     </dependencies>
 
     <!-- Planned language build: PlannedLanguagePomBuildUpdater -->

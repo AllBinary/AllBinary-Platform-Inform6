@@ -1105,7 +1105,7 @@ Global MyFrame__sv_statusJLabel = 0;
     return 0;
 ];
 ! jfn MyFrame__m_onFiles_1__pA 2
-[ MyFrame__m_onFiles_1__pA this p_files l_files l_index jfirst_N92153 l_document l_workAreaJPanel l_e;
+[ MyFrame__m_onFiles_1__pA this p_files l_files l_index jfirst_N92139 l_document l_workAreaJPanel l_e;
     l_files = p_files;
     while (1) {
         jm_putF_3__hSOS(MyFrame__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_484690e97d96c0b3)), jr_strOf(l_files)), this, jr_str(jr_lit(jls_e48a6e75a07eae4a)));
@@ -1113,12 +1113,12 @@ Global MyFrame__sv_statusJLabel = 0;
             break;
         }
         l_index = 0;
-        jfirst_N92153 = 1;
+        jfirst_N92139 = 1;
         while (1) {
-            if ((~~ jfirst_N92153)) {
+            if ((~~ jfirst_N92139)) {
                 l_index = (l_index + 1);
             }
-            jfirst_N92153 = 0;
+            jfirst_N92139 = 0;
             if ((~~ (l_index < jr_alen(l_files)))) {
                 break;
             }
@@ -1316,18 +1316,18 @@ Global MyFrame__sv_statusJLabel = 0;
     return 0;
 ];
 ! jfn MyFrame__m_updateSelectedWorkArea_0 1
-[ MyFrame__m_updateSelectedWorkArea_0 this l_numberOfTabs l_index jfirst_N94496 l_workAreaJPanel;
+[ MyFrame__m_updateSelectedWorkArea_0 this l_numberOfTabs l_index jfirst_N94482 l_workAreaJPanel;
     l_numberOfTabs = jm_getTabCount_0(MyFrame__uget_jTabbedPane(this));
     if ((jexc ~= 0)) {
         return 0;
     }
     l_index = 0;
-    jfirst_N94496 = 1;
+    jfirst_N94482 = 1;
     while (1) {
-        if ((~~ jfirst_N94496)) {
+        if ((~~ jfirst_N94482)) {
             l_index = (l_index + 1);
         }
-        jfirst_N94496 = 0;
+        jfirst_N94482 = 0;
         if ((~~ (l_index < l_numberOfTabs))) {
             break;
         }

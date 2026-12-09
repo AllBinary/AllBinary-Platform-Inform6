@@ -63,7 +63,7 @@ Global GenericViewTag__sinit = 0;
 [ GenericViewTag__m_setFile_1__pS this p_value l_value;
     l_value = p_value;
     GenericViewTag__uset_file(this, l_value);
-    jm_put_2__hUS(jm_getPropertiesHashMap_0(this), jgetf_FILE(InputOutputTypeData__s_getInstance_0()), GenericViewTag__uget_file(this));
+    jm_put_2__hSS(jm_getPropertiesHashMap_0(this), jgetf_FILE(InputOutputTypeData__s_getInstance_0()), GenericViewTag__uget_file(this));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -95,6 +95,5 @@ Global GenericViewTag__sinit = 0;
 ! jcall jm_getPropertiesHashMap_0 1
 ! jcall jm_putF_3__hSOS 4
 ! jcall jm_put_2__hSS 3
-! jcall jm_put_2__hUS 3
 ! jcall jnew 2
 

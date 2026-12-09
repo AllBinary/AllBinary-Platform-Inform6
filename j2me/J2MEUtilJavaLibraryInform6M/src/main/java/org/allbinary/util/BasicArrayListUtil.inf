@@ -90,7 +90,7 @@ Global BasicArrayListUtil__sv_instance = 0;
     return 0;
 ];
 ! jfn BasicArrayListUtil__m_reverse_1__pO 2
-[ BasicArrayListUtil__m_reverse_1__pO this p_list l_list l_lastMinusOneIndex l_temp l_size l_secondSwapIndex l_index jfirst_N68128;
+[ BasicArrayListUtil__m_reverse_1__pO this p_list l_list l_lastMinusOneIndex l_temp l_size l_secondSwapIndex l_index jfirst_N68114;
     l_list = p_list;
     l_lastMinusOneIndex = (jm_size_0(l_list) - 2);
     if ((jexc ~= 0)) {
@@ -100,12 +100,12 @@ Global BasicArrayListUtil__sv_instance = 0;
     l_size = jidiv(l_lastMinusOneIndex, 2);
     l_secondSwapIndex = 0;
     l_index = 0;
-    jfirst_N68128 = 1;
+    jfirst_N68114 = 1;
     while (1) {
-        if ((~~ jfirst_N68128)) {
+        if ((~~ jfirst_N68114)) {
             l_index = (l_index + 1);
         }
-        jfirst_N68128 = 0;
+        jfirst_N68114 = 0;
         if ((~~ (l_index <= l_size))) {
             break;
         }
@@ -130,7 +130,7 @@ Global BasicArrayListUtil__sv_instance = 0;
     return 0;
 ];
 ! jfn BasicArrayListUtil__m_log_1__pO 2
-[ BasicArrayListUtil__m_log_1__pO this p_list l_list l_S_LABEL l_size l_stringBuffer l_index jfirst_N68654 l_usedList;
+[ BasicArrayListUtil__m_log_1__pO this p_list l_list l_S_LABEL l_size l_stringBuffer l_index jfirst_N68640 l_usedList;
     l_list = p_list;
     l_S_LABEL = jr_str(jr_lit(jls_4c456cc99bc5edac));
     l_size = jm_size_0(l_list);
@@ -150,12 +150,12 @@ Global BasicArrayListUtil__sv_instance = 0;
         return 0;
     }
     l_index = (l_size - 1);
-    jfirst_N68654 = 1;
+    jfirst_N68640 = 1;
     while (1) {
-        if ((~~ jfirst_N68654)) {
+        if ((~~ jfirst_N68640)) {
             l_index = (l_index - 1);
         }
-        jfirst_N68654 = 0;
+        jfirst_N68640 = 0;
         if ((~~ (l_index >= 0))) {
             break;
         }

@@ -123,7 +123,7 @@ Global CustomTextBox__sinit = 0;
     l_keyCode = p_keyCode;
     l_deviceId = p_deviceId;
     while (1) {
-        jm_putF_3__hSOU(CustomTextBox__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hU(StringMaker__new_0(), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_keyCode)), this, jgetf_KEY_PRESSED(CustomTextBox__uget_gameInputStrings(this)));
+        jm_putF_3__hSOU(CustomTextBox__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_SPACE(CommonSeps__s_getInstance_0())), l_keyCode)), this, jgetf_KEY_PRESSED(CustomTextBox__uget_gameInputStrings(this)));
         if ((jexc ~= 0)) {
             break;
         }
@@ -251,7 +251,6 @@ Global CustomTextBox__sinit = 0;
 ! jcall jgetf_SPACE 1
 ! jcall jgetf_START 1
 ! jcall jm_append_1__hS 2
-! jcall jm_append_1__hU 2
 ! jcall jm_appendint_1__hI 2
 ! jcall jm_drawString_4__hUIII 5
 ! jcall jm_fillRect_4__hIIII 5

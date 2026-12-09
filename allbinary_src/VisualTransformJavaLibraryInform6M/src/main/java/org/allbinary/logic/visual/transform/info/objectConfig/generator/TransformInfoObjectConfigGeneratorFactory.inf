@@ -84,7 +84,7 @@ Global TransformInfoObjectConfigGeneratorFactory__sv_instance = 0;
     if ((((l_type == 0) || (jm_compareTo_1__hS(l_type, jgetf_RESPONSE(InputOutputTypeData__s_getInstance_0())) == 0)) || jm_isChild_0(l_transformInfoInterface))) {
         return BasicGenerator__new_0();
     }
-    else if ((jm_compareTo_1__hU(l_type, jgetf_FILE(InputOutputTypeData__s_getInstance_0())) == 0)) {
+    else if ((jm_compareTo_1__hS(l_type, jgetf_FILE(InputOutputTypeData__s_getInstance_0())) == 0)) {
         return StoreFileGenerator__new_1(l_transformInfoInterface);
     }
     else {
@@ -120,7 +120,6 @@ Global TransformInfoObjectConfigGeneratorFactory__sv_instance = 0;
 ! jcall jgetf_RESPONSE 1
 ! jcall jgetf_VIEW 1
 ! jcall jm_compareTo_1__hS 2
-! jcall jm_compareTo_1__hU 2
 ! jcall jm_contains_1__hU 2
 ! jcall jm_getObjectConfigInterface_0 1
 ! jcall jm_getOutputTypeName_0 1

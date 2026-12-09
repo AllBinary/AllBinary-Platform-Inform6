@@ -662,7 +662,7 @@ Global TransformInfoObjectConfig__sinit = 0;
 ];
 ! jfn TransformInfoObjectConfig__m_getInputOutputTypeFile_0 1
 [ TransformInfoObjectConfig__m_getInputOutputTypeFile_0 this l_node;
-    l_node = DomSearchHelper__s_getNode_2__hUU(jgetf_FILE(InputOutputTypeData__s_getInstance_0()), jm_getChildNodes_0(jm_getRootNode_0(this)));
+    l_node = DomSearchHelper__s_getNode_2__hSU(jgetf_FILE(InputOutputTypeData__s_getInstance_0()), jm_getChildNodes_0(jm_getRootNode_0(this)));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -730,7 +730,6 @@ Global TransformInfoObjectConfig__sinit = 0;
 ! jcall DomSearchHelper__s_getAllNodes_2__hSU 2
 ! jcall DomSearchHelper__s_getNodeNoThrow_2__hSU 2
 ! jcall DomSearchHelper__s_getNode_2__hSU 2
-! jcall DomSearchHelper__s_getNode_2__hUU 2
 ! jcall InputOutputTypeData__s_getInstance_0 0
 ! jcall LogConfigTypeFactory__s_getInstance_0 0
 ! jcall LogConfigTypes__sget_LOGGING 0

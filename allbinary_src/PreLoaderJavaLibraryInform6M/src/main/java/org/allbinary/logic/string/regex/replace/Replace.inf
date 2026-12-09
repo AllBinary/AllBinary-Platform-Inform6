@@ -130,7 +130,7 @@ Global Replace__sinit = 0;
     return 0;
 ];
 ! jfn Replace__m_upTo_2__pSI 3
-[ Replace__m_upTo_2__pSI this p_replace p_total l_replace l_total l_newStringBuffer l_totalNumberOfReplaces l_keys l_values l_keyArray l_size l_index2 jfirst_N70836 l_foundTotal l_index l_nextKey l_end l_nextSecondKey l_begin2 l_begin l_end2;
+[ Replace__m_upTo_2__pSI this p_replace p_total l_replace l_total l_newStringBuffer l_totalNumberOfReplaces l_keys l_values l_keyArray l_size l_index2 jfirst_N70822 l_foundTotal l_index l_nextKey l_end l_nextSecondKey l_begin2 l_begin l_end2;
     l_replace = p_replace;
     l_total = p_total;
     l_newStringBuffer = StringMaker__new_0();
@@ -146,12 +146,12 @@ Global Replace__sinit = 0;
     }
     l_size = jr_alen(l_keyArray);
     l_index2 = 0;
-    jfirst_N70836 = 1;
+    jfirst_N70822 = 1;
     while (1) {
-        if ((~~ jfirst_N70836)) {
+        if ((~~ jfirst_N70822)) {
             l_index2 = (l_index2 + 1);
         }
-        jfirst_N70836 = 0;
+        jfirst_N70822 = 0;
         if ((~~ (l_index2 < l_size))) {
             break;
         }
@@ -283,7 +283,7 @@ Global Replace__sinit = 0;
     return 0;
 ];
 ! jfn Replace__m_line_1__pS 2
-[ Replace__m_line_1__pS this p_replace l_replace l_newStringBuffer l_totalNumberOfReplaces l_key l_value l_keyArray l_size l_index2 jfirst_N72844 l_index l_begin l_end;
+[ Replace__m_line_1__pS this p_replace l_replace l_newStringBuffer l_totalNumberOfReplaces l_key l_value l_keyArray l_size l_index2 jfirst_N72830 l_index l_begin l_end;
     l_replace = p_replace;
     l_newStringBuffer = StringMaker__new_0();
     if ((jexc ~= 0)) {
@@ -298,12 +298,12 @@ Global Replace__sinit = 0;
     }
     l_size = jr_alen(l_keyArray);
     l_index2 = 0;
-    jfirst_N72844 = 1;
+    jfirst_N72830 = 1;
     while (1) {
-        if ((~~ jfirst_N72844)) {
+        if ((~~ jfirst_N72830)) {
             l_index2 = (l_index2 + 1);
         }
-        jfirst_N72844 = 0;
+        jfirst_N72830 = 0;
         if ((~~ (l_index2 < l_size))) {
             break;
         }

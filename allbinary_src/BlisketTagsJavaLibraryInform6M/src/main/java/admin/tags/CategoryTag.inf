@@ -162,7 +162,7 @@ Global CategoryTag__sinit = 0;
                 if ((jexc ~= 0)) {
                     break;
                 }
-                if ((jm_compareTo_1__hU(jm_getCommand_0(this), jgetf_VIEW(CategoryData__s_getInstance_0())) == 0)) {
+                if ((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_VIEW(CategoryData__s_getInstance_0())) == 0)) {
                     l_output = jm_viewCategory_0(this);
                     if ((jexc ~= 0)) {
                         break;
@@ -174,7 +174,7 @@ Global CategoryTag__sinit = 0;
                         }
                     }
                 }
-                else if ((jm_compareTo_1__hU(jm_getCommand_0(this), jgetf_VIEW(CategoryData__s_getInstance_0())) == 0)) {
+                else if ((jm_compareTo_1__hS(jm_getCommand_0(this), jgetf_VIEW(CategoryData__s_getInstance_0())) == 0)) {
                     l_output = jm_viewCategories_0(this);
                     if ((jexc ~= 0)) {
                         break;
@@ -251,7 +251,7 @@ Global CategoryTag__sinit = 0;
 ! jcall jgetf_SQLTAGSERROR 1
 ! jcall jgetf_TEMPLATEFILENAME 1
 ! jcall jgetf_VIEW 1
-! jcall jm_compareTo_1__hU 2
+! jcall jm_compareTo_1__hS 2
 ! jcall jm_contains_1__hU 2
 ! jcall jm_getCommand_0 1
 ! jcall jm_getInstance_2__hUU 3

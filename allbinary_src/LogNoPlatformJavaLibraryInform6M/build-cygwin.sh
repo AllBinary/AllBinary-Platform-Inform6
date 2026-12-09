@@ -1,11 +1,21 @@
 #!/usr/bin/env bash
 
-# Compiles the Inform 6 files the Inform 6 converter generated with inform6 -G (Glulx). The Inform 6 files are the Goose
+# Own converter and runtime (2026-12): the Inform 6 files now come from the Inform 6 converter's own XSL (converter/inform6),
+# not from the Goose output translated as said below, and the runtime class files in workinform6 J2SEForInform6LibraryInform6M are
+# Inform 6 source (the Goose route that first made them is retired: planned_language_build/inform6/retired_goose_route).
+# When retired (ownconv b34 2026-12-07) a rerun of that route gave 122 of the 126 live class files byte for byte; the live
+# java/lang/String.inf, java/lang/Thread.inf and java/util/Calendar.inf differ and java/util/TimeZone.inf is not in live
+# (the live runtime predates later Goose runtime additions): the live files are hand owned as they are (Tier 3 added
+# java/util/TimeZone.inf and the Factor/Red/Ink runtime gap routines).
+# Tier 3 (2026-12-08): the generator gets -clinits and the story file is run by GlulxInterpreter (JDK only, LLMToolsJavaLibraryM
+# llmtools/inform6; no Glulx interpreter is installed): every static initializer runs, a reset line is printed for each one that
+# left an exception, and the module needs the count line "Inform 6 static initializers run: " and interpreter exit 0.
+# Compiles the Inform 6 files the Inform 6 converter generated with inform6 -G (Glulx). The Inform 6 files were once the Goose
 # converter's output translated to Inform 6, so a project is one program like Goose: the hand written runtime, the Inform 6
 # sources of the dependencies (META-INF/inform6/src of their jars) and this project are copied to one tree and
 # Inform6ProgramGenerator writes jprogram.inf (class ids, the runtime, every file, String literal arrays, method
 # dispatchers, field accessors, Main, and stubs for classes of dependencies Maven does not add, which are reported).
-# inform6 compiles it to a story file that is not run.
+# inform6 compiles it to a story file, which GlulxInterpreter runs (Tier 3, see above).
 # This project's sources are written to <output>/src.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
 
@@ -24,6 +34,7 @@ read -r -a compiler_flags <<< "$7"
 artifact="$8"
 fail_on_error="${9:-true}"
 generator="G:/mnt/bc/mydev/work/allbinary_src/JavaAsXmlToLanguageLibraryM/src/main/java/org/allbinary/converter/inform6/Inform6ProgramGenerator.java"
+runner="G:/mnt/bc/mydev/work/allbinary_src/LLMToolsJavaLibraryM/src/main/java/org/allbinary/llmtools/inform6/GlulxInterpreter.java"
 
 if [ ! -d "$source_dir" ]; then
     echo "No Inform 6 sources: $source_dir"
@@ -100,7 +111,7 @@ short_tree="$(mktemp -d /tmp/i6XXXXXX)"
 trap 'rm -rf "$short_tree"' EXIT
 cp -R "$tree/." "$short_tree/"
 cd "$short_tree" || exit 1
-generated="$(java "$generator" . jprogram.inf)" || { echo "$generated"; exit 1; }
+generated="$(java -Xmx2g "$generator" . jprogram.inf -clinits)" || { echo "$generated"; exit 1; }
 echo "$generated"
 # The classes the program has, so an optional dependency adder adds only classes no file defines
 grep -h -o -E "^! j(class|interface) [A-Za-z0-9_]+" -r --include='*.inf' . | sed 's/^.* //' | sort -u > "$object_dir/defined.txt"
@@ -120,7 +131,19 @@ stubbed="$(echo "$generated" | grep -c -E '^Inform6 (missing class|unresolved|ar
 errors=$((errors + stubbed))
 if [ "$status" = "0" ] && [ "$errors" = "0" ]; then
     echo "Inform 6 compiled: $artifact"
-    exit 0
+    # Run the story file: every static initializer (jclinitrun); a Glulx fatal error (exit 2) or a missing count line fails
+    run="$(timeout 1800 java -Xmx1g -Xss64m "$runner" jprogram.ulx 2>&1 < /dev/null)"
+    status=$?
+    echo "$run" > "$object_dir/run.out"
+    # Every reset line, then the other lines (at most 200; the count line is one of them)
+    echo "$run" | grep -E "^Inform 6 static initializer .* left exception "
+    echo "$run" | grep -v -E "^Inform 6 static initializer .* left exception " | head -200
+    echo "$run" | grep -q "^Inform 6 static initializers run: " || errors=1
+    if [ "$status" = "0" ] && [ "$errors" = "0" ]; then
+        echo "Inform 6 ran: $artifact"
+        exit 0
+    fi
+    echo "Inform 6 run errors: $errors (glulx exit $status)"
 fi
 echo "Inform 6 errors: $errors (inform6 exit $status)"
 echo "Inform 6 build failed: $artifact" >&2

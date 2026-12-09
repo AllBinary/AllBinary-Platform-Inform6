@@ -246,7 +246,7 @@ Global CssPropertyValues__sinit = 0;
             return 0;
         }
     }
-    return ModDomHelper__s_createNameValueIndexNodes_4__hOUSO(l_document, jgetf_VALUES(CssPropertyData__s_getInstance_0()), jgetf_NAME(CssPropertyValueData__s_getInstance_0()), CssPropertyValues__uget_propertyValueVector(this));
+    return ModDomHelper__s_createNameValueIndexNodes_4__hOSSO(l_document, jgetf_VALUES(CssPropertyData__s_getInstance_0()), jgetf_NAME(CssPropertyValueData__s_getInstance_0()), CssPropertyValues__uget_propertyValueVector(this));
     return 0;
     return 0;
 ];
@@ -276,7 +276,7 @@ Global CssPropertyValues__sinit = 0;
 ! jcall LogConfigTypeFactory__s_getInstance_0 0
 ! jcall LogConfigTypes__sget_LOGGING 0
 ! jcall LogUtil__s_getInstance_0 0
-! jcall ModDomHelper__s_createNameValueIndexNodes_4__hOUSO 4
+! jcall ModDomHelper__s_createNameValueIndexNodes_4__hOSSO 4
 ! jcall Object__clinit 0
 ! jcall Object__init_0 1
 ! jcall StdUtil__s_getInstance_0 0

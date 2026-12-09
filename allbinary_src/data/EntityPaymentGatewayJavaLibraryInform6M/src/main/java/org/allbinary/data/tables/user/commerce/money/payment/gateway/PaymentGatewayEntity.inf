@@ -496,7 +496,7 @@ Global PaymentGatewayEntity__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_append_1__hU(l_stringBuffer, jgetf_NAME(StoreFrontData__s_getInstance_0()));
+    jm_append_1__hS(l_stringBuffer, jgetf_NAME(StoreFrontData__s_getInstance_0()));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -885,7 +885,6 @@ Global PaymentGatewayEntity__sinit = 0;
 ! jcall jm_add_1__hO 2
 ! jcall jm_add_1__hS 2
 ! jcall jm_append_1__hS 2
-! jcall jm_append_1__hU 2
 ! jcall jm_contains_1__hU 2
 ! jcall jm_createHashMap_0 1
 ! jcall jm_createTableStatement_0 1

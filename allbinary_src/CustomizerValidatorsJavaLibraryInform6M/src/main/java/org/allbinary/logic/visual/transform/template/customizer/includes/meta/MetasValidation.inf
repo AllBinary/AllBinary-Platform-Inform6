@@ -172,7 +172,7 @@ Global MetasValidation__sinit = 0;
 ! jfn MetasValidation__m_toXmlNode_1__pO 2
 [ MetasValidation__m_toXmlNode_1__pO this p_document l_document l_node l_metaArray l_size l_i jfirst_N73285 l_metaValidation;
     l_document = p_document;
-    l_node = jm_createElement_1__hU(l_document, jgetf_NAME(HtmlMetasData__s_getInstance_0()));
+    l_node = jm_createElement_1__hS(l_document, jgetf_NAME(HtmlMetasData__s_getInstance_0()));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -250,7 +250,7 @@ Global MetasValidation__sinit = 0;
 ! jcall jm_add_1__hO 2
 ! jcall jm_appendChild_1__hU 2
 ! jcall jm_contains_1__hU 2
-! jcall jm_createElement_1__hU 2
+! jcall jm_createElement_1__hS 2
 ! jcall jm_getName_0 1
 ! jcall jm_put_4__hSOSU 5
 ! jcall jm_size_0 1

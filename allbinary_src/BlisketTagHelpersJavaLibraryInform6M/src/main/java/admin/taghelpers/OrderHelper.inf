@@ -36,7 +36,7 @@ Global OrderHelper__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    l_storeName = jm_get_1__hU(l_propertiesHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()));
+    l_storeName = jm_get_1__hS(l_propertiesHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0()));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -331,7 +331,7 @@ Global OrderHelper__sinit = 0;
 ! jcall jm_getStoreName_0 1
 ! jcall jm_getUserName_0 1
 ! jcall jm_get_1__hI 2
-! jcall jm_get_1__hU 2
+! jcall jm_get_1__hS 2
 ! jcall jm_isEmpty_1__hS 2
 ! jcall jm_process_2__hSO 3
 ! jcall jm_putF_3__hSOS 4

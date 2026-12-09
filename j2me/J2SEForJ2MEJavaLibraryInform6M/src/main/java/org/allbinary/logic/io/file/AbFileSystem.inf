@@ -113,7 +113,7 @@ Global AbFileSystem__sv_instance = 0;
     return 0;
 ];
 ! jfn AbFileSystem__m_readAsString_2__pSA 3
-[ AbFileSystem__m_readAsString_2__pSA this p_fileName p_bytes l_fileName l_bytes l_closeable l_idFile l_size l_e jsave_N70595;
+[ AbFileSystem__m_readAsString_2__pSA this p_fileName p_bytes l_fileName l_bytes l_closeable l_idFile l_size l_e jsave_N70581;
     l_fileName = p_fileName;
     l_bytes = p_bytes;
     l_closeable = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
@@ -143,14 +143,14 @@ Global AbFileSystem__sv_instance = 0;
             return 0;
         }
     }
-    jsave_N70595 = jexc;
+    jsave_N70581 = jexc;
     jexc = 0;
     jm_close_1__hO(this, l_closeable);
     if ((jexc ~= 0)) {
         return 0;
     }
     if ((jexc == 0)) {
-        jexc = jsave_N70595;
+        jexc = jsave_N70581;
     }
     if ((jexc ~= 0)) {
         return 0;

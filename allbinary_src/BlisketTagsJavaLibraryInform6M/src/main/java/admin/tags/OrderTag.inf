@@ -160,7 +160,7 @@ Global OrderTag__sinit = 0;
             if ((jexc ~= 0)) {
                 break;
             }
-            jm_put_2__hUS(OrderTag__uget_propertiesHashMap(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), OrderTag__uget_storeName(this));
+            jm_put_2__hSS(OrderTag__uget_propertiesHashMap(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), OrderTag__uget_storeName(this));
             if ((jexc ~= 0)) {
                 break;
             }
@@ -246,7 +246,7 @@ Global OrderTag__sinit = 0;
 ! jcall jm_getMethod_2__hSN 3
 ! jcall jm_invoke_2__hON 3
 ! jcall jm_process_0 1
-! jcall jm_put_2__hUS 3
+! jcall jm_put_2__hSS 3
 ! jcall jm_put_4__hSOSU 5
 ! jcall jm_setPaymentGateway_0 1
 ! jcall jm_toString_0 1

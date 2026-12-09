@@ -26,7 +26,7 @@ Global LicenseClientAndServerTest__sinit = 0;
     return 0;
 ];
 ! jfn LicenseClientAndServerTest__init_1 2
-[ LicenseClientAndServerTest__init_1 this p_options l_options l_index jfirst_N69582 l_file l_reader l_lineNumberReader;
+[ LicenseClientAndServerTest__init_1 this p_options l_options l_index jfirst_N69568 l_file l_reader l_lineNumberReader;
     l_options = p_options;
     Object__init_0(this);
     if ((jexc ~= 0)) {
@@ -38,12 +38,12 @@ Global LicenseClientAndServerTest__sinit = 0;
         return 0;
     }
     l_index = 1;
-    jfirst_N69582 = 1;
+    jfirst_N69568 = 1;
     while (1) {
-        if ((~~ jfirst_N69582)) {
+        if ((~~ jfirst_N69568)) {
             l_index = (l_index + 1);
         }
-        jfirst_N69582 = 0;
+        jfirst_N69568 = 0;
         if ((~~ (l_index < jr_alen(l_options)))) {
             break;
         }
@@ -93,7 +93,7 @@ Global LicenseClientAndServerTest__sinit = 0;
     return 0;
 ];
 ! jfn LicenseClientAndServerTest__m_test_0 1
-[ LicenseClientAndServerTest__m_test_0 this l_stringBuffer l_list l_TESTING l_PROCESSING l_END l_RESULT l_size l_index jfirst_N70331 l_serverName l_licenseInitInfo l_abeClientInformation l_xmlRpcAbeLicenseClient l_abeLicenseInterface l_e;
+[ LicenseClientAndServerTest__m_test_0 this l_stringBuffer l_list l_TESTING l_PROCESSING l_END l_RESULT l_size l_index jfirst_N70317 l_serverName l_licenseInitInfo l_abeClientInformation l_xmlRpcAbeLicenseClient l_abeLicenseInterface l_e;
     l_stringBuffer = StringMaker__new_0();
     if ((jexc ~= 0)) {
         return 0;
@@ -112,12 +112,12 @@ Global LicenseClientAndServerTest__sinit = 0;
             break;
         }
         l_index = 0;
-        jfirst_N70331 = 1;
+        jfirst_N70317 = 1;
         while (1) {
-            if ((~~ jfirst_N70331)) {
+            if ((~~ jfirst_N70317)) {
                 l_index = (l_index + 1);
             }
-            jfirst_N70331 = 0;
+            jfirst_N70317 = 0;
             if ((~~ (l_index < l_size))) {
                 break;
             }
