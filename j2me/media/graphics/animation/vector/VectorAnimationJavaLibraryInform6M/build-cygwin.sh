@@ -10,6 +10,13 @@
 # Tier 3 (2026-12-08): the generator gets -clinits and the story file is run by GlulxInterpreter (JDK only, LLMToolsJavaLibraryM
 # llmtools/inform6; no Glulx interpreter is installed): every static initializer runs, a reset line is printed for each one that
 # left an exception, and the module needs the count line "Inform 6 static initializers run: " and interpreter exit 0.
+# Integration s1 (2026-12-14, Factor/Wave/Sunder/Kit run check standard): the generator's output goes to a file and its own
+# exit status is checked; it prints the to-run count N and a random key; the module passes only when the generator, inform6
+# and GlulxInterpreter exit 0 (the interpreter exits 3 when the program quits: System.exit, an uncaught exception or the
+# runtime's fatal path; 2 on a Glulx fatal error) and the last two non-empty run lines (CR stripped) are exactly
+# "Inform 6 static initializers key: <key>" and "Inform 6 static initializers run: N (K left an exception)" with K = the
+# exception report lines printed; an inform6 error, an interpreter error or quit, a timeout or a missing or fake count line
+# fails it. No retries.
 # Compiles the Inform 6 files the Inform 6 converter generated with inform6 -G (Glulx). The Inform 6 files were once the Goose
 # converter's output translated to Inform 6, so a project is one program like Goose: the hand written runtime, the Inform 6
 # sources of the dependencies (META-INF/inform6/src of their jars) and this project are copied to one tree and
@@ -111,10 +118,23 @@ short_tree="$(mktemp -d /tmp/i6XXXXXX)"
 trap 'rm -rf "$short_tree"' EXIT
 cp -R "$tree/." "$short_tree/"
 cd "$short_tree" || exit 1
-generated="$(java -Xmx2g "$generator" . jprogram.inf -clinits)" || { echo "$generated"; exit 1; }
+# Integration s1: the generator's output to a file and its own exit status; it must print the to-run count and the key
+generator_status=0
+java -Xmx2g "$generator" . jprogram.inf -clinits > "$object_dir/generator.out" 2>&1 || generator_status=$?
+generated="$(tr -d '\r' < "$object_dir/generator.out")"
 echo "$generated"
+if [ "$generator_status" != "0" ]; then
+    echo "Inform 6 generator failed: exit $generator_status"
+    echo "Inform 6 build failed: $artifact" >&2
+    if [ "$fail_on_error" = "true" ]; then
+        exit 1
+    fi
+    exit 0
+fi
+to_run="$(echo "$generated" | grep -E '^Inform 6 static initializers to run: [0-9]+$' | grep -o -E '[0-9]+$' | head -1)"
+run_key="$(echo "$generated" | grep -E '^Inform 6 static initializers key: [0-9a-f]{32}$' | grep -o -E '[0-9a-f]{32}$' | head -1)"
 # The classes the program has, so an optional dependency adder adds only classes no file defines
-grep -h -o -E "^! j(class|interface) [A-Za-z0-9_]+" -r --include='*.inf' . | sed 's/^.* //' | sort -u > "$object_dir/defined.txt"
+grep -h -o -E "^! j(class|interface) [A-Za-z0-9_]+" -r --include='*.inf' . | grep -o -E '[A-Za-z0-9_]+$' | sort -u > "$object_dir/defined.txt"
 cp jprogram.inf "$object_dir/"
 
 # inform6 -G: a Glulx story file (32 bit words; the Z-machine is far too small); the flags add -w (the unused routine and
@@ -129,17 +149,38 @@ errors="$(echo "$output" | grep -c -E '(Error|Fatal error):')"
 # routine (Inform 6 does not check it): the module fails, so the dependency is added or the converter is fixed
 stubbed="$(echo "$generated" | grep -c -E '^Inform6 (missing class|unresolved|arity):')"
 errors=$((errors + stubbed))
+[ -n "$to_run" ] || { echo "Inform 6 generator printed no to-run count"; errors=$((errors + 1)); }
+[ -n "$run_key" ] || { echo "Inform 6 generator printed no run key"; errors=$((errors + 1)); }
 if [ "$status" = "0" ] && [ "$errors" = "0" ]; then
     echo "Inform 6 compiled: $artifact"
-    # Run the story file: every static initializer (jclinitrun); a Glulx fatal error (exit 2) or a missing count line fails
-    run="$(timeout 1800 java -Xmx1g -Xss64m "$runner" jprogram.ulx 2>&1 < /dev/null)"
+    # Run the story file: every static initializer (jclinitrun). The exit status is GlulxInterpreter's own (0 only when Main
+    # returned; 2 Glulx fatal error, 3 quit; timeout INFORM6_RUN_TIMEOUT, default 1800 s); stdout and stderr kept apart; no
+    # retries
+    timeout -k 10 "${INFORM6_RUN_TIMEOUT:-1800}" java -Xmx1g -Xss64m "$runner" jprogram.ulx > "$object_dir/run.raw" 2> "$object_dir/run.err" < /dev/null
     status=$?
-    echo "$run" > "$object_dir/run.out"
-    # Every reset line, then the other lines (at most 200; the count line is one of them)
-    echo "$run" | grep -E "^Inform 6 static initializer .* left exception "
-    echo "$run" | grep -v -E "^Inform 6 static initializer .* left exception " | head -200
-    echo "$run" | grep -q "^Inform 6 static initializers run: " || errors=1
+    tr -d '\r' < "$object_dir/run.raw" > "$object_dir/run.out"
+    # Every reset line, then the other lines (at most 200), then the interpreter's standard error
+    grep -E "^Inform 6 static initializer .* left exception " "$object_dir/run.out"
+    grep -v -E "^Inform 6 static initializer .* left exception " "$object_dir/run.out" | head -200
+    tr -d '\r' < "$object_dir/run.err" | head -50
+    problem() {
+        echo "Inform 6 $1"
+        errors=$((errors + 1))
+    }
+    [ "$status" = "0" ] || problem "interpreter exit $status (2 Glulx fatal error, 3 quit, 124 timeout)"
+    # Anything on the interpreter's standard error (a Glulx fatal error or quit message, a JVM error) fails the module
+    [ -s "$object_dir/run.err" ] && problem "interpreter wrote to standard error"
+    # The reports of Java throwables the initializers left (K: the first line of each report), and the last two non-empty
+    # lines: exactly the key line of this generation and the count line with N = to-run and K = the reports printed
+    reports="$(grep -c -E '^Inform 6 static initializer [A-Za-z0-9_]+ left exception ' "$object_dir/run.out")"
+    last_two="$(grep -v -E '^[[:space:]]*$' "$object_dir/run.out" | tail -2)"
+    expected_two="Inform 6 static initializers key: $run_key
+Inform 6 static initializers run: $to_run ($reports left an exception)"
+    if [ "$last_two" != "$expected_two" ]; then
+        problem "the last two run lines are not the key line and \"Inform 6 static initializers run: $to_run ($reports left an exception)\""
+    fi
     if [ "$status" = "0" ] && [ "$errors" = "0" ]; then
+        echo "Inform 6 run checked: $artifact $to_run ($reports left an exception)"
         echo "Inform 6 ran: $artifact"
         exit 0
     fi
