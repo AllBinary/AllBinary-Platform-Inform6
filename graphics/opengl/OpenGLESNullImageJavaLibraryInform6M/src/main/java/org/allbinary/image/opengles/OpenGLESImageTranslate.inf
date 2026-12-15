@@ -64,7 +64,7 @@ Global OpenGLESImageTranslate__sv_instance = 0;
     l_openGLESImage = p_openGLESImage;
     l_x = p_x;
     l_y = p_y;
-    jm_translate_3__hODD(jgetf_imageProcessor(l_openGLESImage), l_gl, l_x, l_y);
+    jm_translate_3__hODD__xGL10_float_float(jgetf_imageProcessor(l_openGLESImage), l_gl, l_x, l_y);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -86,6 +86,6 @@ Global OpenGLESImageTranslate__sv_instance = 0;
 ! jcall OpenGLESImageTranslate__new_0 0
 ! jcall OpenGLESImageTranslate__sget_instance 0
 ! jcall jgetf_imageProcessor 1
-! jcall jm_translate_3__hODD 4
+! jcall jm_translate_3__hODD__xGL10_float_float 4
 ! jcall jnew 2
 

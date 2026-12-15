@@ -45,7 +45,7 @@ Global AllBinarySpriteRotationAnimationFactory__sinit = 0;
     AllBinarySpriteRotationAnimationFactory__clinit();
     l_image = p_image;
     l_animationBehaviorFactory = p_animationBehaviorFactory;
-    return AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO(l_image, 0, 0, l_animationBehaviorFactory);
+    return AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO__xImage_int_int_AnimationBehaviorFactory(l_image, 0, 0, l_animationBehaviorFactory);
     return 0;
     return 0;
 ];
@@ -190,7 +190,7 @@ Global AllBinarySpriteRotationAnimationFactory__sinit = 0;
 ! jcall AllBinarySpriteRotationAnimationFactory__initFields 1
 ! jcall AllBinarySpriteRotationAnimationFactory__init_7 8
 ! jcall AllBinarySpriteRotationAnimationFactory__new_7 7
-! jcall AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO 4
+! jcall AllBinarySpriteRotationAnimationFactory__s_createWHDY_4__hOIIO__xImage_int_int_AnimationBehaviorFactory 4
 ! jcall AllBinarySpriteRotationAnimationFactory__uget_animationBehaviorFactory 1
 ! jcall AllBinarySpriteRotationAnimationFactory__uget_animationFactoryInitializationVisitor 1
 ! jcall AllBinarySpriteRotationAnimationFactory__uget_animationFactorySpriteScaleUtil 1

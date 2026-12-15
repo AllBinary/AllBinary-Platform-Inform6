@@ -50,7 +50,7 @@ Global PathFindingNodeCostInfoFactory__sinit = 0;
     l_geographicMapCellPosition = p_geographicMapCellPosition;
     l_costFromStart = p_costFromStart;
     l_costToEnd = p_costToEnd;
-    jm_getInstance_4__hOOLL(this, l_goingToGeographicMapCellPosition, l_geographicMapCellPosition, l_costFromStart, l_costToEnd);
+    jm_getInstance_4__hOOLL__xGeographicMapCellPosition_GeographicMapCellPosition_long_long(this, l_goingToGeographicMapCellPosition, l_geographicMapCellPosition, l_costFromStart, l_costToEnd);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -63,7 +63,7 @@ Global PathFindingNodeCostInfoFactory__sinit = 0;
     l_geographicMapCellPosition = p_geographicMapCellPosition;
     l_costFromStart = p_costFromStart;
     l_costToEnd = p_costToEnd;
-    l_pathFindingNodeCostInfo = jm_getInstance_2__hOO(this, l_goingToGeographicMapCellPosition, l_geographicMapCellPosition);
+    l_pathFindingNodeCostInfo = jm_getInstance_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(this, l_goingToGeographicMapCellPosition, l_geographicMapCellPosition);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -112,7 +112,7 @@ Global PathFindingNodeCostInfoFactory__sinit = 0;
     l_geographicMapInterface = p_geographicMapInterface;
     l_comingFromGeographicMapCellPosition = p_comingFromGeographicMapCellPosition;
     l_geographicMapCellPosition = p_geographicMapCellPosition;
-    return jgetf_totalCostP(jm_getInstance_2__hOO(this, l_comingFromGeographicMapCellPosition, l_geographicMapCellPosition));
+    return jgetf_totalCostP(jm_getInstance_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition(this, l_comingFromGeographicMapCellPosition, l_geographicMapCellPosition));
     return 0;
     return 0;
 ];
@@ -126,8 +126,8 @@ Global PathFindingNodeCostInfoFactory__sinit = 0;
 ! jcall PathFindingNodeCostInfo__new_2 2
 ! jcall jgetf_totalCostP 1
 ! jcall jm_getId_0 1
-! jcall jm_getInstance_2__hOO 3
-! jcall jm_getInstance_4__hOOLL 5
+! jcall jm_getInstance_2__hOO__xGeographicMapCellPosition_GeographicMapCellPosition 3
+! jcall jm_getInstance_4__hOOLL__xGeographicMapCellPosition_GeographicMapCellPosition_long_long 5
 ! jcall jm_setCalculatedTotalCost_0 1
 ! jcall jm_setCostFromStart_1__hL 2
 ! jcall jm_setCostToEnd_1__hL 2

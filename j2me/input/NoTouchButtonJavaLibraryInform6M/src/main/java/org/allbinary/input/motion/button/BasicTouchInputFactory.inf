@@ -142,27 +142,27 @@ Global BasicTouchInputFactory__sv_instance = 0;
         if ((jexc ~= 0)) {
             return 0;
         }
-        jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_TWO(this));
+        jm_add_1__hO__xTouchButtonInput(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_TWO(this));
         if ((jexc ~= 0)) {
             return 0;
         }
-        jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_FOUR(this));
+        jm_add_1__hO__xTouchButtonInput(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_FOUR(this));
         if ((jexc ~= 0)) {
             return 0;
         }
-        jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_THREE(this));
+        jm_add_1__hO__xTouchButtonInput(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_THREE(this));
         if ((jexc ~= 0)) {
             return 0;
         }
-        jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_ONE(this));
+        jm_add_1__hO__xTouchButtonInput(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_ONE(this));
         if ((jexc ~= 0)) {
             return 0;
         }
-        jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_FIVE(this));
+        jm_add_1__hO__xTouchButtonInput(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_FIVE(this));
         if ((jexc ~= 0)) {
             return 0;
         }
-        jm_add_1__hO(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_SIX(this));
+        jm_add_1__hO__xTouchButtonInput(BasicTouchInputFactory__uget_list(this), BasicTouchInputFactory__uget_SPECIAL_BUTTON_SIX(this));
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -206,7 +206,7 @@ Global BasicTouchInputFactory__sv_instance = 0;
         if ((jexc ~= 0)) {
             break;
         }
-        jm_update_1__hO(l_touchButtonInput, l_inputToGameKeyMapping);
+        jm_update_1__hO__xInputToGameKeyMapping(l_touchButtonInput, l_inputToGameKeyMapping);
         if ((jexc ~= 0)) {
             break;
         }
@@ -281,6 +281,7 @@ Global BasicTouchInputFactory__sv_instance = 0;
 ! jcall jgetf_NULL_OBJECT 1
 ! jcall jgetf_START 1
 ! jcall jm_add_1__hO 2
+! jcall jm_add_1__hO__xTouchButtonInput 2
 ! jcall jm_append_1__hS 2
 ! jcall jm_appendint_1__hI 2
 ! jcall jm_getList_0 1
@@ -289,7 +290,7 @@ Global BasicTouchInputFactory__sv_instance = 0;
 ! jcall jm_size_0 1
 ! jcall jm_toString_0 1
 ! jcall jm_updateAllList_2__hOO 3
-! jcall jm_update_1__hO 2
+! jcall jm_update_1__hO__xInputToGameKeyMapping 2
 ! jcall jnew 2
 ! jcall jr_lit 1
 ! jcall jr_str 1

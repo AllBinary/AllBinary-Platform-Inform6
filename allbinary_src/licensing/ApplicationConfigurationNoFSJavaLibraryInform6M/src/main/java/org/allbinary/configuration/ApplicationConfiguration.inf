@@ -138,7 +138,7 @@ Global ApplicationConfiguration__sv_instance = 0;
         if ((jexc ~= 0)) {
             return 0;
         }
-        if (jm_isFeature_1__hO(l_features, l_gameFeature)) {
+        if (jm_isFeature_1__hO__xFeature(l_features, l_gameFeature)) {
             if ((~~ jm_isFullscreen_0(this))) {
                 jm_setFullscreen_1__hZ(this, 1);
                 if ((jexc ~= 0)) {
@@ -272,7 +272,7 @@ Global ApplicationConfiguration__sv_instance = 0;
 ! jcall jgetf_NULL_OBJECT 1
 ! jcall jm_append_1__hS 2
 ! jcall jm_appendboolean_1__hZ 2
-! jcall jm_isFeature_1__hO 2
+! jcall jm_isFeature_1__hO__xFeature 2
 ! jcall jm_isFullscreen_0 1
 ! jcall jm_isProgressBarView_0 1
 ! jcall jm_isShowTitleBar_0 1

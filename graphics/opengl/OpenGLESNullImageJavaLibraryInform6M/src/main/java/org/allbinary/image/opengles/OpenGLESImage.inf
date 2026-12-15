@@ -88,7 +88,7 @@ Global OpenGLESImage__sv_TYPE = 0;
         return 0;
     }
     OpenGLESImage__initFields(this);
-    OpenGLESImage__uset_openGLBitmap(this, jm_createBitmap_1__hO(l_bitmapFactory, l_image));
+    OpenGLESImage__uset_openGLBitmap(this, jm_createBitmap_1__hO__xImage(l_bitmapFactory, l_image));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -177,7 +177,7 @@ Global OpenGLESImage__sv_TYPE = 0;
 ! jcall PlatformBitmapBaseFactory__sget_NULL_PLATFORM_BITMAP_BASE_FACTORY 0
 ! jcall PlatformTextureBaseFactory__sget_NULL_PLATFORM_TEXTURE_BASE_FACTORY 0
 ! jcall jgetf_NOT_IMPLEMENTED 1
-! jcall jm_createBitmap_1__hO 2
+! jcall jm_createBitmap_1__hO__xImage 2
 ! jcall jnew 2
 ! jcall jthrow 1
 

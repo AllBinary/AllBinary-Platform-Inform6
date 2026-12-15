@@ -49,7 +49,7 @@ Global CommonGameInitialization__sinit = 0;
     l_abeClientInformation = p_abeClientInformation;
     l_commandListener = p_commandListener;
     l_level = p_level;
-    BaseGameInitialization__m_init_3__hOOI(this, l_abeClientInformation, l_commandListener, l_level);
+    BaseGameInitialization__m_init_3__hOOI__xAbeClientInformationInterface_CommandListener_int(this, l_abeClientInformation, l_commandListener, l_level);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -121,7 +121,7 @@ Global CommonGameInitialization__sinit = 0;
 ! jcall AngleFactory__s_getInstance_0 0
 ! jcall BaseGameInitialization__clinit 0
 ! jcall BaseGameInitialization__init_2 3
-! jcall BaseGameInitialization__m_init_3__hOOI 4
+! jcall BaseGameInitialization__m_init_3__hOOI__xAbeClientInformationInterface_CommandListener_int 4
 ! jcall BaseGameInitialization__m_resourceInitialization_1__hI 2
 ! jcall CommonGameInitialization__clinit 0
 ! jcall CommonGameInitialization__initFields 1

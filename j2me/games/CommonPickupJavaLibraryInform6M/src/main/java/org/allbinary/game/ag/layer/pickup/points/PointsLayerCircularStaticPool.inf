@@ -25,7 +25,7 @@ Global PointsLayerCircularStaticPool__sinit = 0;
         return 0;
     }
     PointsLayerCircularStaticPool__initFields(this);
-    AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI(this, l_allbinaryLayerFactoryInterface, l_total);
+    AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI__xAllBinaryLayerFactoryInterface_int(this, l_allbinaryLayerFactoryInterface, l_total);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -51,7 +51,7 @@ Global PointsLayerCircularStaticPool__sinit = 0;
         return 0;
     }
     l_scoreableInterface = l_sourceLayerInterface;
-    jm_visit_1__hO(l_pointsLayer, l_scoreableInterface);
+    jm_visit_1__hO__xScoreableInterface(l_pointsLayer, l_scoreableInterface);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -60,11 +60,11 @@ Global PointsLayerCircularStaticPool__sinit = 0;
 ];
 ! jcall AllBinaryLayerCircularPool__clinit 0
 ! jcall AllBinaryLayerCircularPool__init_0 1
-! jcall AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI 3
+! jcall AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI__xAllBinaryLayerFactoryInterface_int 3
 ! jcall PointsLayerCircularStaticPool__clinit 0
 ! jcall PointsLayerCircularStaticPool__initFields 1
 ! jcall PointsLayerCircularStaticPool__init_2 3
 ! jcall jm_getNextInstance_0 1
-! jcall jm_visit_1__hO 2
+! jcall jm_visit_1__hO__xScoreableInterface 2
 ! jcall jnew 2
 

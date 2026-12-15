@@ -127,7 +127,7 @@ Global GameGraphicsResourceUtil__sv_instance = 0;
     else if (jm_isFeature_1__hU(l_features, jgetf_IMAGE_ROTATION_ON_THE_FLY(l_graphicsFeatureFactory))) {
         l_graphicsFeature = jgetf_IMAGE_ROTATION_ON_THE_FLY(l_graphicsFeatureFactory);
     }
-    return jm_getStringForFeature_1__hO(this, l_graphicsFeature);
+    return jm_getStringForFeature_1__hO__xGraphicsFeature(this, l_graphicsFeature);
     return 0;
     return 0;
 ];
@@ -244,7 +244,7 @@ Global GameGraphicsResourceUtil__sv_instance = 0;
 ! jcall jgetf_VECTOR_GRAPHICS 1
 ! jcall jm_append_1__hS 2
 ! jcall jm_delete_2__hII 3
-! jcall jm_getStringForFeature_1__hO 2
+! jcall jm_getStringForFeature_1__hO__xGraphicsFeature 2
 ! jcall jm_getString_0 1
 ! jcall jm_isAnyThreed_0 1
 ! jcall jm_isFeature_1__hU 2

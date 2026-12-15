@@ -54,7 +54,7 @@ Global AllBinaryAdjustedSpriteRotationAnimation__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_paint_1__hO(this, l_g);
+    jm_paint_1__hO__xGraphics(this, l_g);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -71,7 +71,7 @@ Global AllBinaryAdjustedSpriteRotationAnimation__sinit = 0;
 ! jcall AllBinaryAdjustedSpriteRotationAnimation__uset_dy 2
 ! jcall AllBinarySpriteRotationAnimation__clinit 0
 ! jcall AllBinarySpriteRotationAnimation__init_3 4
-! jcall jm_paint_1__hO 2
+! jcall jm_paint_1__hO__xGraphics 2
 ! jcall jm_setPosition_2__hII 3
 ! jcall jnew 2
 

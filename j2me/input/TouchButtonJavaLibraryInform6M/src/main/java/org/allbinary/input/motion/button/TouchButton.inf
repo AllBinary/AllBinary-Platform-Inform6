@@ -88,7 +88,7 @@ Global TouchButton__sinit = 0;
 ! jfn TouchButton__m_paintHint_1__pO 2
 [ TouchButton__m_paintHint_1__pO this p_graphics l_graphics;
     l_graphics = p_graphics;
-    jm_paintXY_3__hOII(TouchButton__uget_hintAnimationInterface(this), l_graphics, TouchButton__uget_animationX(this), TouchButton__uget_hintAnimationY(this));
+    jm_paintXY_3__hOII__xGraphics_int_int(TouchButton__uget_hintAnimationInterface(this), l_graphics, TouchButton__uget_animationX(this), TouchButton__uget_hintAnimationY(this));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -98,7 +98,7 @@ Global TouchButton__sinit = 0;
 ! jfn TouchButton__m_paint_1__pO 2
 [ TouchButton__m_paint_1__pO this p_graphics l_graphics;
     l_graphics = p_graphics;
-    jm_paintXY_3__hOII(TouchButton__uget_animationInterface(this), l_graphics, TouchButton__uget_animationX(this), TouchButton__uget_animationY(this));
+    jm_paintXY_3__hOII__xGraphics_int_int(TouchButton__uget_animationInterface(this), l_graphics, TouchButton__uget_animationX(this), TouchButton__uget_animationY(this));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -280,7 +280,7 @@ Global TouchButton__sinit = 0;
 ! jcall jm_getX_0 1
 ! jcall jm_getY_0 1
 ! jcall jm_get_1__hS 2
-! jcall jm_paintXY_3__hOII 4
+! jcall jm_paintXY_3__hOII__xGraphics_int_int 4
 ! jcall jm_putF_3__hSOS 4
 ! jcall jm_put_4__hSOSU 5
 ! jcall jm_toString_0 1

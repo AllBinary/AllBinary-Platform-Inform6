@@ -77,11 +77,11 @@ Global UpgradeDowngradeTouchButtonsBuilder__sinit = 0;
             if ((jexc ~= 0)) {
                 break;
             }
-            jm_add_1__hO(l_list, l_UP);
+            jm_add_1__hO__xTouchButton(l_list, l_UP);
             if ((jexc ~= 0)) {
                 break;
             }
-            jm_add_1__hO(l_list, l_DOWN);
+            jm_add_1__hO__xTouchButton(l_list, l_DOWN);
             if ((jexc ~= 0)) {
                 break;
             }
@@ -132,7 +132,7 @@ Global UpgradeDowngradeTouchButtonsBuilder__sinit = 0;
 ! jcall jgetf_SPECIAL_BUTTON_ONE 1
 ! jcall jgetf_SPECIAL_BUTTON_TWO 1
 ! jcall jgetf_START 1
-! jcall jm_add_1__hO 2
+! jcall jm_add_1__hO__xTouchButton 2
 ! jcall jm_getColumnsRemainderHalf_0 1
 ! jcall jm_getImmutableInstance_0 1
 ! jcall jm_getRowsRemainderHalf_0 1

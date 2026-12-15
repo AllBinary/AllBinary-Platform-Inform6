@@ -59,8 +59,8 @@ Global BasicPlatormGeographicMapCellTypeFactory__sinit = 0;
     l_idsWithTypeList = 0;
     l_key = 0;
     l_basicPlatormGeographicMapCellType = 0;
-    while (jm_hasMoreElements_1__hO(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this), l_enumeration)) {
-        l_key = jm_nextElement_1__hO(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this), l_enumeration);
+    while (jm_hasMoreElements_1__hO__xEnumeration(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this), l_enumeration)) {
+        l_key = jm_nextElement_1__hO__xEnumeration(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this), l_enumeration);
         if ((jexc ~= 0)) {
             break;
         }
@@ -168,9 +168,9 @@ Global BasicPlatormGeographicMapCellTypeFactory__sinit = 0;
 ! jcall jm_equals_1__hS 2
 ! jcall jm_getType_0 1
 ! jcall jm_get_1__hS 2
-! jcall jm_hasMoreElements_1__hO 2
+! jcall jm_hasMoreElements_1__hO__xEnumeration 2
 ! jcall jm_keys_0 1
-! jcall jm_nextElement_1__hO 2
+! jcall jm_nextElement_1__hO__xEnumeration 2
 ! jcall jm_putF_3__hSOS 4
 ! jcall jnew 2
 ! jcall jr_lit 1

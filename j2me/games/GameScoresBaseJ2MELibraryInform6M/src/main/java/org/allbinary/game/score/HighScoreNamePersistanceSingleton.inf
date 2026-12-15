@@ -118,7 +118,7 @@ Global HighScoreNamePersistanceSingleton__sv_SINGLETON = 0;
         if ((jexc ~= 0)) {
             break;
         }
-        jm_delete_3__hOOI(this, l_abeClientInformation, l_gameInfo, jm_intValue_0(l_integer));
+        jm_delete_3__hOOI__xAbeClientInformationInterface_GameInfo_int(this, l_abeClientInformation, l_gameInfo, jm_intValue_0(l_integer));
         if ((jexc ~= 0)) {
             break;
         }
@@ -136,7 +136,7 @@ Global HighScoreNamePersistanceSingleton__sv_SINGLETON = 0;
 ! jfn HighScoreNamePersistanceSingleton__m_getRecordId_1__pO 2
 [ HighScoreNamePersistanceSingleton__m_getRecordId_1__pO this p_abeClientInformation l_abeClientInformation;
     l_abeClientInformation = p_abeClientInformation;
-    return jm_getRecordId_2__hOS(HighScoreNamePersistanceSingleton__uget_platformRecordIdUtil(this), l_abeClientInformation, HighScoreNamePersistanceSingleton__uget_RECORD_ID(this));
+    return jm_getRecordId_2__hOS__xAbeClientInformationInterface_String(HighScoreNamePersistanceSingleton__uget_platformRecordIdUtil(this), l_abeClientInformation, HighScoreNamePersistanceSingleton__uget_RECORD_ID(this));
     return 0;
     return 0;
 ];
@@ -151,7 +151,7 @@ Global HighScoreNamePersistanceSingleton__sv_SINGLETON = 0;
         if ((jexc ~= 0)) {
             break;
         }
-        l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1);
+        l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1);
         if ((jexc ~= 0)) {
             break;
         }
@@ -204,7 +204,7 @@ Global HighScoreNamePersistanceSingleton__sv_SINGLETON = 0;
     while (1) {
         if ((HighScoreNamePersistanceSingleton__uget_name(this) == jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))) {
             l_LOADING_ID = jr_str(jr_lit(jls_abdba8b3292c7f9a));
-            l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1);
+            l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1);
             if ((jexc ~= 0)) {
                 break;
             }
@@ -228,7 +228,7 @@ Global HighScoreNamePersistanceSingleton__sv_SINGLETON = 0;
                 if ((jexc ~= 0)) {
                     break;
                 }
-                l_recordAsBytes = jm_getRecord_2__hOI(HighScoreNamePersistanceSingleton__uget_tsUtil(this), l_recordStore, l_id);
+                l_recordAsBytes = jm_getRecord_2__hOI__xRecordStore_int(HighScoreNamePersistanceSingleton__uget_tsUtil(this), l_recordStore, l_id);
                 if ((jexc ~= 0)) {
                     break;
                 }
@@ -263,7 +263,7 @@ Global HighScoreNamePersistanceSingleton__sv_SINGLETON = 0;
     if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc;
         jexc = 0;
-        jm_save_3__hOOS(this, l_abeClientInformation, l_gameInfo, HighScoreNamePersistanceSingleton__uget_name(this));
+        jm_save_3__hOOS__xAbeClientInformationInterface_GameInfo_String(this, l_abeClientInformation, l_gameInfo, HighScoreNamePersistanceSingleton__uget_name(this));
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -319,7 +319,7 @@ Global HighScoreNamePersistanceSingleton__sv_SINGLETON = 0;
         if ((jexc ~= 0)) {
             break;
         }
-        l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1);
+        l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1);
         if ((jexc ~= 0)) {
             break;
         }
@@ -448,12 +448,12 @@ Global HighScoreNamePersistanceSingleton__sv_SINGLETON = 0;
 ! jcall jm_clear_0 1
 ! jcall jm_closeRecordStore_0 1
 ! jcall jm_deleteRecord_1__hI 2
-! jcall jm_delete_3__hOOI 4
+! jcall jm_delete_3__hOOI__xAbeClientInformationInterface_GameInfo_int 4
 ! jcall jm_enumerateRecords_3__hUUZ 4
 ! jcall jm_getAt_1__hI 2
-! jcall jm_getRecordId_1__hO 2
-! jcall jm_getRecordId_2__hOS 3
-! jcall jm_getRecord_2__hOI 3
+! jcall jm_getRecordId_1__hO__xAbeClientInformationInterface 2
+! jcall jm_getRecordId_2__hOS__xAbeClientInformationInterface_String 3
+! jcall jm_getRecord_2__hOI__xRecordStore_int 3
 ! jcall jm_getStackTrace_1__hU 2
 ! jcall jm_hasNextElement_0 1
 ! jcall jm_intValue_0 1
@@ -461,7 +461,7 @@ Global HighScoreNamePersistanceSingleton__sv_SINGLETON = 0;
 ! jcall jm_putF_3__hSOS 4
 ! jcall jm_put_4__hSOSU 5
 ! jcall jm_readUTF_0 1
-! jcall jm_save_3__hOOS 4
+! jcall jm_save_3__hOOS__xAbeClientInformationInterface_GameInfo_String 4
 ! jcall jm_size_0 1
 ! jcall jm_toByteArray_0 1
 ! jcall jm_toString_0 1

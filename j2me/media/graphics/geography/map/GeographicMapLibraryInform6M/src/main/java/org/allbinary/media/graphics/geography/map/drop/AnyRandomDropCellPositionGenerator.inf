@@ -88,8 +88,8 @@ Global AnyRandomDropCellPositionGenerator__sinit = 0;
         if ((jexc ~= 0)) {
             break;
         }
-        if (jm_isDropAllowedAt_1__hO(this, l_geographicMapCellPosition)) {
-            jm_add_1__hO(AnyRandomDropCellPositionGenerator__uget_list(this), l_geographicMapCellPosition);
+        if (jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition(this, l_geographicMapCellPosition)) {
+            jm_add_1__hO__xGeographicMapCellPosition(AnyRandomDropCellPositionGenerator__uget_list(this), l_geographicMapCellPosition);
             if ((jexc ~= 0)) {
                 break;
             }
@@ -119,13 +119,13 @@ Global AnyRandomDropCellPositionGenerator__sinit = 0;
 ! jcall MyRandomFactory__s_getInstance_0 0
 ! jcall NullUtil__s_getInstance_0 0
 ! jcall jgetf_NULL_OBJECT 1
-! jcall jm_add_1__hO 2
+! jcall jm_add_1__hO__xGeographicMapCellPosition 2
 ! jcall jm_getAbsoluteNextInt_1__hI 2
 ! jcall jm_getAllBinaryTiledLayer_0 1
 ! jcall jm_getAt_2__hII 3
 ! jcall jm_getColumns_0 1
 ! jcall jm_getGeographicMapCellPositionFactory_0 1
 ! jcall jm_getRows_0 1
-! jcall jm_isDropAllowedAt_1__hO 2
+! jcall jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition 2
 ! jcall jnew 2
 

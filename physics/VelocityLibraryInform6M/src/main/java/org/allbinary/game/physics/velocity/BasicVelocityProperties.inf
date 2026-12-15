@@ -102,15 +102,15 @@ Global BasicVelocityProperties__sinit = 0;
     l_magnitudeBasicDecimal = p_magnitudeBasicDecimal;
     l_direction = p_direction;
     l_otherDirection = p_otherDirection;
-    l_angle = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_direction);
+    l_angle = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_direction);
     if ((jexc ~= 0)) {
         return 0;
     }
-    l_otherAngle = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection);
+    l_otherAngle = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection);
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_setVelocityWithBigDecimal_3__hOOO(this, l_magnitudeBasicDecimal, l_angle, l_otherAngle);
+    jm_setVelocityWithBigDecimal_3__hOOO__xBasicDecimal_Angle_Angle(this, l_magnitudeBasicDecimal, l_angle, l_otherAngle);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -122,15 +122,15 @@ Global BasicVelocityProperties__sinit = 0;
     l_magnitude = p_magnitude;
     l_direction = p_direction;
     l_otherDirection = p_otherDirection;
-    l_angle = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_direction);
+    l_angle = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_direction);
     if ((jexc ~= 0)) {
         return 0;
     }
-    l_otherAngle = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection);
+    l_otherAngle = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection);
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_setVelocity_3__hLOO(this, l_magnitude, l_angle, l_otherAngle);
+    jm_setVelocity_3__hLOO__xlong_Angle_Angle(this, l_magnitude, l_angle, l_otherAngle);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -142,15 +142,15 @@ Global BasicVelocityProperties__sinit = 0;
     l_magnitudeBasicDecimal = p_magnitudeBasicDecimal;
     l_direction = p_direction;
     l_otherDirection = p_otherDirection;
-    l_angle = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_direction);
+    l_angle = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_direction);
     if ((jexc ~= 0)) {
         return 0;
     }
-    l_otherAngle = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection);
+    l_otherAngle = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection);
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_addVelocityWithBigDecimal_3__hOOO(this, l_magnitudeBasicDecimal, l_angle, l_otherAngle);
+    jm_addVelocityWithBigDecimal_3__hOOO__xBasicDecimal_Angle_Angle(this, l_magnitudeBasicDecimal, l_angle, l_otherAngle);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -162,15 +162,15 @@ Global BasicVelocityProperties__sinit = 0;
     l_magnitude = p_magnitude;
     l_direction = p_direction;
     l_otherDirection = p_otherDirection;
-    l_angle = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_direction);
+    l_angle = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_direction);
     if ((jexc ~= 0)) {
         return 0;
     }
-    l_otherAngle = jm_getAngle_1__hO(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection);
+    l_otherAngle = jm_getAngle_1__hO__xDirection(BasicVelocityProperties__uget_directionUtil(this), l_otherDirection);
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_addVelocity_3__hLOO(this, l_magnitude, l_angle, l_otherAngle);
+    jm_addVelocity_3__hLOO__xlong_Angle_Angle(this, l_magnitude, l_angle, l_otherAngle);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -186,7 +186,7 @@ Global BasicVelocityProperties__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_setVelocity_3__hLOO(this, l_magnitude, l_angle, l_otherAngle);
+    jm_setVelocity_3__hLOO__xlong_Angle_Angle(this, l_magnitude, l_angle, l_otherAngle);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -202,7 +202,7 @@ Global BasicVelocityProperties__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_addVelocity_3__hLOO(this, l_magnitude, l_angle, l_otherAngle);
+    jm_addVelocity_3__hLOO__xlong_Angle_Angle(this, l_magnitude, l_angle, l_otherAngle);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -385,20 +385,20 @@ Global BasicVelocityProperties__sinit = 0;
 ! jcall jgetf_Y_LABEL 1
 ! jcall jgetf_Z_LABEL 1
 ! jcall jldiv 2
-! jcall jm_addVelocityWithBigDecimal_3__hOOO 4
-! jcall jm_addVelocity_3__hLOO 4
+! jcall jm_addVelocityWithBigDecimal_3__hOOO__xBasicDecimal_Angle_Angle 4
+! jcall jm_addVelocity_3__hLOO__xlong_Angle_Angle 4
 ! jcall jm_addVelocityi_3__hLII 4
 ! jcall jm_addlong_1__hL 2
 ! jcall jm_append_1__hS 2
 ! jcall jm_calculateX_2__hLI 3
 ! jcall jm_calculateY_2__hLI 3
 ! jcall jm_calculateZ_2__hLI 3
-! jcall jm_getAngle_1__hO 2
+! jcall jm_getAngle_1__hO__xDirection 2
 ! jcall jm_getScaledFactorValue_0 1
 ! jcall jm_getUnscaled_0 1
 ! jcall jm_getValue_0 1
-! jcall jm_setVelocityWithBigDecimal_3__hOOO 4
-! jcall jm_setVelocity_3__hLOO 4
+! jcall jm_setVelocityWithBigDecimal_3__hOOO__xBasicDecimal_Angle_Angle 4
+! jcall jm_setVelocity_3__hLOO__xlong_Angle_Angle 4
 ! jcall jm_setVelocityi_3__hLII 4
 ! jcall jm_setint_1__hI 2
 ! jcall jm_setlong_1__hL 2

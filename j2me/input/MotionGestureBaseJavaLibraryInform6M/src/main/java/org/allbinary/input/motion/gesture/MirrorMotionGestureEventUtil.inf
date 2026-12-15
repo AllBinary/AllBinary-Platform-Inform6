@@ -85,11 +85,11 @@ Global MirrorMotionGestureEventUtil__sv_instance = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_setPreviousPoint_1__hO(l_event, l_mirroredPreviousPoint);
+    jm_setPreviousPoint_1__hO__xGPoint(l_event, l_mirroredPreviousPoint);
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_setCurrentPoint_1__hO(l_event, l_mirroredCurrentPoint);
+    jm_setCurrentPoint_1__hO__xGPoint(l_event, l_mirroredCurrentPoint);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -139,7 +139,7 @@ Global MirrorMotionGestureEventUtil__sv_instance = 0;
 ! jcall jm_getPreviousPoint_0 1
 ! jcall jm_getX_0 1
 ! jcall jm_getY_0 1
-! jcall jm_setCurrentPoint_1__hO 2
-! jcall jm_setPreviousPoint_1__hO 2
+! jcall jm_setCurrentPoint_1__hO__xGPoint 2
+! jcall jm_setPreviousPoint_1__hO__xGPoint 2
 ! jcall jnew 2
 

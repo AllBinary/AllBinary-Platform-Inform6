@@ -26,7 +26,7 @@ Global RaceTrackGeographicMap__sinit = 0;
     l_geographicMapCellPositionBaseFactory = p_geographicMapCellPositionBaseFactory;
     l_geographicMapCellTypeFactory = p_geographicMapCellTypeFactory;
     l_customMapGeneratorBaseFactory = p_customMapGeneratorBaseFactory;
-    BaseRaceTrackGeographicMap__init_7(this, l_raceTrackInfo, l_raceTrackData, jm_getInstance_2__hOO(l_tiledLayerFactoryInterface, l_raceTrackInfo, l_raceTrackData), jm_getInstance_5__hOOOOO(BasicGeographicMapFactory__new_0(), l_raceTrackInfo, l_raceTrackData, l_tiledLayerFactoryInterface, l_geographicMapCellPositionFactoryInterface, l_geographicMapCellTypeFactory), l_geographicMapCellPositionFactoryInterface, l_geographicMapCellPositionBaseFactory, l_geographicMapCellTypeFactory);
+    BaseRaceTrackGeographicMap__init_7(this, l_raceTrackInfo, l_raceTrackData, jm_getInstance_2__hOO__xRaceTrackInfo_RaceTrackData(l_tiledLayerFactoryInterface, l_raceTrackInfo, l_raceTrackData), jm_getInstance_5__hOOOOO__xRaceTrackInfo_RaceTrackData_AllBinaryTiledLayerFactoryInterface_GeographicMapCellPositionFactoryInterface_GeographicMapCellTypeFactory(BasicGeographicMapFactory__new_0(), l_raceTrackInfo, l_raceTrackData, l_tiledLayerFactoryInterface, l_geographicMapCellPositionFactoryInterface, l_geographicMapCellTypeFactory), l_geographicMapCellPositionFactoryInterface, l_geographicMapCellPositionBaseFactory, l_geographicMapCellTypeFactory);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -150,8 +150,8 @@ Global RaceTrackGeographicMap__sinit = 0;
 ! jcall jm_create_1__hO 2
 ! jcall jm_getColumn_0 1
 ! jcall jm_getCustomMapArray_0 1
-! jcall jm_getInstance_2__hOO 3
-! jcall jm_getInstance_5__hOOOOO 6
+! jcall jm_getInstance_2__hOO__xRaceTrackInfo_RaceTrackData 3
+! jcall jm_getInstance_5__hOOOOO__xRaceTrackInfo_RaceTrackData_AllBinaryTiledLayerFactoryInterface_GeographicMapCellPositionFactoryInterface_GeographicMapCellTypeFactory 6
 ! jcall jm_getRow_0 1
 ! jcall jm_putF_3__hSOS 4
 ! jcall jm_toString_0 1

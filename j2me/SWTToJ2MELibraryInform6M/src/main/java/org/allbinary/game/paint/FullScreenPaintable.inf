@@ -86,7 +86,7 @@ Global FullScreenPaintable__sinit = 0;
 ! jfn FullScreenPaintable__m_paint_1__pO 2
 [ FullScreenPaintable__m_paint_1__pO this p_graphics l_graphics l_halfWidth l_height;
     l_graphics = p_graphics;
-    jm_process_1__hO(FullScreenPaintable__uget_myFontProcessor(this), l_graphics);
+    jm_process_1__hO__xGraphics(FullScreenPaintable__uget_myFontProcessor(this), l_graphics);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -134,7 +134,7 @@ Global FullScreenPaintable__sinit = 0;
 ! jcall jm_getHeight_0 1
 ! jcall jm_getLastHalfWidth_0 1
 ! jcall jm_getLastHeight_0 1
-! jcall jm_process_1__hO 2
+! jcall jm_process_1__hO__xGraphics 2
 ! jcall jm_stringWidth_1__hS 2
 ! jcall jnew 2
 ! jcall jr_lit 1

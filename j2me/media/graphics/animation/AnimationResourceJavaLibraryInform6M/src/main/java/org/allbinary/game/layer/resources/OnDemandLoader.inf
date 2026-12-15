@@ -57,7 +57,7 @@ Global OnDemandLoader__sinit = 0;
         if (jm_isInitialized_0(OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory(this))) {
             return 0;
         }
-        jm_initAll_2__hOS(this, l_imageCache, l_loadingString);
+        jm_initAll_2__hOS__xImageCache_String(this, l_imageCache, l_loadingString);
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -67,7 +67,7 @@ Global OnDemandLoader__sinit = 0;
         if ((jexc ~= 0)) {
             return 0;
         }
-        jm_initLevel_4__hOOIS(this, l_layerPlacementInterfaceBasicArrayListFactoryInterface, l_imageCache, l_level, l_loadingString);
+        jm_initLevel_4__hOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String(this, l_layerPlacementInterfaceBasicArrayListFactoryInterface, l_imageCache, l_level, l_loadingString);
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -76,16 +76,16 @@ Global OnDemandLoader__sinit = 0;
     return 0;
 ];
 ! jfn OnDemandLoader__m_initAll_2__pOS 3
-[ OnDemandLoader__m_initAll_2__pOS this p_imageCache p_loadingString l_imageCache l_loadingString l_index l_portion l_onDemandResources l_onDemandIndex jfirst_N70714;
+[ OnDemandLoader__m_initAll_2__pOS this p_imageCache p_loadingString l_imageCache l_loadingString l_index l_portion l_onDemandResources l_onDemandIndex jfirst_N70819;
     l_imageCache = p_imageCache;
     l_loadingString = p_loadingString;
     l_index = 0;
     l_portion = 120;
     l_onDemandResources = 0;
     l_onDemandIndex = jm_size_0(OnDemandLoader__uget_onDemandResourcesFactory(this));
-    jfirst_N70714 = 1;
+    jfirst_N70819 = 1;
     while (1) {
-        jfirst_N70714 = 0;
+        jfirst_N70819 = 0;
         if ((~~ ((--l_onDemandIndex) >= 0))) {
             break;
         }
@@ -107,7 +107,7 @@ Global OnDemandLoader__sinit = 0;
     return 0;
 ];
 ! jfn OnDemandLoader__m_initLevel_4__pOOIS 5
-[ OnDemandLoader__m_initLevel_4__pOOIS this p_layerPlacementInterfaceBasicArrayListFactoryInterface p_imageCache p_level p_loadingString l_layerPlacementInterfaceBasicArrayListFactoryInterface l_imageCache l_level l_loadingString l_commonStrings l_portion l_index l_onDemandArray l_onDemandResources l_onDemandIndex jfirst_N71338;
+[ OnDemandLoader__m_initLevel_4__pOOIS this p_layerPlacementInterfaceBasicArrayListFactoryInterface p_imageCache p_level p_loadingString l_layerPlacementInterfaceBasicArrayListFactoryInterface l_imageCache l_level l_loadingString l_commonStrings l_portion l_index l_onDemandArray l_onDemandResources l_onDemandIndex jfirst_N71443;
     l_layerPlacementInterfaceBasicArrayListFactoryInterface = p_layerPlacementInterfaceBasicArrayListFactoryInterface;
     l_imageCache = p_imageCache;
     l_level = p_level;
@@ -128,9 +128,9 @@ Global OnDemandLoader__sinit = 0;
     }
     l_onDemandResources = 0;
     l_onDemandIndex = jr_alen(l_onDemandArray);
-    jfirst_N71338 = 1;
+    jfirst_N71443 = 1;
     while (1) {
-        jfirst_N71338 = 0;
+        jfirst_N71443 = 0;
         if ((~~ ((--l_onDemandIndex) >= 0))) {
             break;
         }
@@ -177,9 +177,9 @@ Global OnDemandLoader__sinit = 0;
 ! jcall jm_getInstance_1__hI 2
 ! jcall jm_getLevel_0 1
 ! jcall jm_getOnDemandResources_0 1
-! jcall jm_initAll_2__hOS 3
+! jcall jm_initAll_2__hOS__xImageCache_String 3
 ! jcall jm_initAt_5__hOOISI 6
-! jcall jm_initLevel_4__hOOIS 5
+! jcall jm_initLevel_4__hOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String 5
 ! jcall jm_isFeature_1__hU 2
 ! jcall jm_isInitialized_0 1
 ! jcall jm_removeAt_1 2

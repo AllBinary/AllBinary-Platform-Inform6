@@ -64,7 +64,7 @@ Global BoundsChangeEventHandler__sv_SINGLETON = 0;
     l_eventObject = p_eventObject;
     l_eventListenerInterface = p_eventListenerInterface;
     l_boundsChangeEventListener = l_eventListenerInterface;
-    jm_onBoundsChangeEvent_1__hO(l_boundsChangeEventListener, l_eventObject);
+    jm_onBoundsChangeEvent_1__hO__xBoundsChangeEvent(l_boundsChangeEventListener, l_eventObject);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -78,6 +78,6 @@ Global BoundsChangeEventHandler__sv_SINGLETON = 0;
 ! jcall BoundsChangeEventHandler__init_0 1
 ! jcall BoundsChangeEventHandler__new_0 0
 ! jcall BoundsChangeEventHandler__sget_SINGLETON 0
-! jcall jm_onBoundsChangeEvent_1__hO 2
+! jcall jm_onBoundsChangeEvent_1__hO__xBoundsChangeEvent 2
 ! jcall jnew 2
 

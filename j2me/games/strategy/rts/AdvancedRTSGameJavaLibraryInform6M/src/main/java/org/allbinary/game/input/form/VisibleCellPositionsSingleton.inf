@@ -117,7 +117,7 @@ Global VisibleCellPositionsSingleton__sv_instance = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_setSimpleTiledLayer_1__hO(this, l_simpleTiledLayer);
+    jm_setSimpleTiledLayer_1__hO__xSimpleTiledLayer(this, l_simpleTiledLayer);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -379,7 +379,7 @@ Global VisibleCellPositionsSingleton__sv_instance = 0;
 ! jcall jm_moveDXY_2__hII 3
 ! jcall jm_move_2__hII 3
 ! jcall jm_paint_2__hOA 3
-! jcall jm_setSimpleTiledLayer_1__hO 2
+! jcall jm_setSimpleTiledLayer_1__hO__xSimpleTiledLayer 2
 ! jcall jm_size_0 1
 ! jcall jnew 2
 ! jcall jr_aget 2

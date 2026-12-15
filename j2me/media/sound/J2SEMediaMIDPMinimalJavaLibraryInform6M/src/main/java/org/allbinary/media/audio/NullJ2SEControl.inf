@@ -1,5 +1,5 @@
 ! jpackage org.allbinary.media.audio
-! jclass NullJ2SEControl extends Control
+! jclass NullJ2SEControl extends SoundControl
 Global NullJ2SEControl__sinit = 0;
 ! jfn NullJ2SEControl__clinit 0
 [ NullJ2SEControl__clinit;
@@ -7,7 +7,7 @@ Global NullJ2SEControl__sinit = 0;
         return 0;
     }
     NullJ2SEControl__sinit = 1;
-    Control__clinit();
+    SoundControl__clinit();
     return 0;
     return 0;
 ];
@@ -19,7 +19,7 @@ Global NullJ2SEControl__sinit = 0;
 ! jfn NullJ2SEControl__init_1 2
 [ NullJ2SEControl__init_1 this p_type l_type;
     l_type = p_type;
-    Control__init_1(this, l_type);
+    SoundControl__init_1(this, l_type);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -38,10 +38,10 @@ Global NullJ2SEControl__sinit = 0;
     return this;
     return 0;
 ];
-! jcall Control__clinit 0
-! jcall Control__init_1 2
 ! jcall NullJ2SEControl__clinit 0
 ! jcall NullJ2SEControl__initFields 1
 ! jcall NullJ2SEControl__init_1 2
+! jcall SoundControl__clinit 0
+! jcall SoundControl__init_1 2
 ! jcall jnew 2
 

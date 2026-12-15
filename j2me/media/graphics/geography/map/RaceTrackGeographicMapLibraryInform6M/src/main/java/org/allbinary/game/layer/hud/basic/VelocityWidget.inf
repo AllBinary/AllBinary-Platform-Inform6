@@ -85,15 +85,15 @@ Global VelocityWidget__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    BasicHud__m_updateMeasurement_1__hO(this, l_graphics);
+    BasicHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics);
     if ((jexc ~= 0)) {
         return 0;
     }
-    VelocityWidget__uset_offset(this, (MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, jm_getMaxDigits_0(VelocityWidget__uget_primitiveLongUtil(this))) + MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, 2)));
+    VelocityWidget__uset_offset(this, (MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, jm_getMaxDigits_0(VelocityWidget__uget_primitiveLongUtil(this))) + MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, 2)));
     if ((jexc ~= 0)) {
         return 0;
     }
-    VelocityWidget__uset_offset2(this, ((VelocityWidget__uget_offset(this) - MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, VelocityWidget__uget_totalDigits(this))) - MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, 2)));
+    VelocityWidget__uset_offset2(this, ((VelocityWidget__uget_offset(this) - MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, VelocityWidget__uget_totalDigits(this))) - MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, 2)));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -170,9 +170,9 @@ Global VelocityWidget__sinit = 0;
 ! jcall BasicHud__clinit 0
 ! jcall BasicHud__init_4 5
 ! jcall BasicHud__m_paintDXY_9__hOAIIAIIII 10
-! jcall BasicHud__m_updateMeasurement_1__hO 2
+! jcall BasicHud__m_updateMeasurement_1__hO__xGraphics 2
 ! jcall MathUtil__s_getInstance_0 0
-! jcall MyFontProcessor__s_defaultStringWidth_2__hOI 2
+! jcall MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int 2
 ! jcall OpenGLFeatureUtil__s_getInstance_0 0
 ! jcall PrimitiveLongSingleton__s_getInstance_0 0
 ! jcall PrimitiveLongUtil__s_createPowerOfTen_1__hI 1

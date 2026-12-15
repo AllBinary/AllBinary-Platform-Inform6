@@ -70,11 +70,11 @@ Global PreGameSelectorPaintable__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_paint_3__hOSI(PreGameSelectorPaintable__uget_canvasDrawLineString(this), l_graphics, PreGameSelectorPaintable__uget_title(this), 0);
+    jm_paint_3__hOSI__xGraphics_String_int(PreGameSelectorPaintable__uget_canvasDrawLineString(this), l_graphics, PreGameSelectorPaintable__uget_title(this), 0);
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_paint_1__hO(jm_getPreGameSelectionForm_0(this), l_graphics);
+    jm_paint_1__hO__xGraphics(jm_getPreGameSelectionForm_0(this), l_graphics);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -105,8 +105,8 @@ Global PreGameSelectorPaintable__sinit = 0;
 ! jcall jm_getLastHalfWidth_0 1
 ! jcall jm_getPreGameSelectionForm_0 1
 ! jcall jm_intValue_0 1
-! jcall jm_paint_1__hO 2
-! jcall jm_paint_3__hOSI 4
+! jcall jm_paint_1__hO__xGraphics 2
+! jcall jm_paint_3__hOSI__xGraphics_String_int 4
 ! jcall jm_setColor_1__hI 2
 ! jcall jnew 2
 

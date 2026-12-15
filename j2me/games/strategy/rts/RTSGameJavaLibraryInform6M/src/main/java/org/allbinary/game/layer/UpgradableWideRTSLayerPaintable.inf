@@ -46,7 +46,7 @@ Global UpgradableWideRTSLayerPaintable__sinit = 0;
 ! jfn UpgradableWideRTSLayerPaintable__m_update_1__pO 2
 [ UpgradableWideRTSLayerPaintable__m_update_1__pO this p_rtsLayer l_rtsLayer;
     l_rtsLayer = p_rtsLayer;
-    RTSLayerCompositePaintable__m_update_1__hO(this, l_rtsLayer);
+    RTSLayerCompositePaintable__m_update_1__hO__xRTSLayer(this, l_rtsLayer);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -83,7 +83,7 @@ Global UpgradableWideRTSLayerPaintable__sinit = 0;
 ! jcall CommonSeps__s_getInstance_0 0
 ! jcall RTSLayerCompositePaintable__clinit 0
 ! jcall RTSLayerCompositePaintable__init_1 2
-! jcall RTSLayerCompositePaintable__m_update_1__hO 2
+! jcall RTSLayerCompositePaintable__m_update_1__hO__xRTSLayer 2
 ! jcall StringMaker__new_0 0
 ! jcall StringUtil__s_getInstance_0 0
 ! jcall UpgradableWideRTSLayerPaintable__clinit 0

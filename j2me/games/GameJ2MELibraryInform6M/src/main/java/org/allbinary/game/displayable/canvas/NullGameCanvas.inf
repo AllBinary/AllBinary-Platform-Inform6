@@ -194,7 +194,7 @@ Global NullGameCanvas__sv_TYPE = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_setCommandListener_1__hO(this, l_cmdListener);
+    jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -282,7 +282,7 @@ Global NullGameCanvas__sv_TYPE = 0;
 ! jcall jm_put_4__hSOSU 5
 ! jcall jm_put_4__hSSSU 5
 ! jcall jm_removeAllCommands_0 1
-! jcall jm_setCommandListener_1__hO 2
+! jcall jm_setCommandListener_1__hO__xCommandListener 2
 ! jcall jm_setInitialized_1__hZ 2
 ! jcall jm_setPaused_1__hZ 2
 ! jcall jm_setTitle_1__hS 2

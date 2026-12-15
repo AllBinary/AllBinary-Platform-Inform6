@@ -144,7 +144,7 @@ Global WeaponProperties__sv_RELOAD = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_setSpeed_1__hO(this, BasicDecimal__new_1(l_speed));
+    jm_setSpeed_1__hO__xBasicDecimal(this, BasicDecimal__new_1(l_speed));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -339,7 +339,7 @@ Global WeaponProperties__sv_RELOAD = 0;
 ! jcall jm_setDissipation_1__hI 2
 ! jcall jm_setRange_1__hI 2
 ! jcall jm_setReloadTime_1__hL 2
-! jcall jm_setSpeed_1__hO 2
+! jcall jm_setSpeed_1__hO__xBasicDecimal 2
 ! jcall jm_setTargetingTime_1__hL 2
 ! jcall jm_toString_0 1
 ! jcall jnew 2

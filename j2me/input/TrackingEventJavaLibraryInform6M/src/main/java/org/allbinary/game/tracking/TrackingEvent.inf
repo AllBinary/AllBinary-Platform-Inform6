@@ -30,7 +30,7 @@ Global TrackingEvent__sinit = 0;
     }
     TrackingEvent__initFields(this);
     if ((l_allBinaryLayerInterface ~= TrackingEventHandler__s_getInstance_0())) {
-        jm_setLayerInterface_1__hO(this, l_allBinaryLayerInterface);
+        jm_setLayerInterface_1__hO__xAllBinaryLayer(this, l_allBinaryLayerInterface);
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -52,7 +52,7 @@ Global TrackingEvent__sinit = 0;
 ! jfn TrackingEvent__m_init_1__pO 2
 [ TrackingEvent__m_init_1__pO this p_anyType l_anyType;
     l_anyType = p_anyType;
-    jm_setSource_1__hO(this, l_anyType);
+    jm_setSource_1__hO__xAny(this, l_anyType);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -114,8 +114,8 @@ Global TrackingEvent__sinit = 0;
 ! jcall TrackingEvent__uget_layerInterface 1
 ! jcall TrackingEvent__uset_layerInterface 2
 ! jcall jm_append_1__hS 2
-! jcall jm_setLayerInterface_1__hO 2
-! jcall jm_setSource_1__hO 2
+! jcall jm_setLayerInterface_1__hO__xAllBinaryLayer 2
+! jcall jm_setSource_1__hO__xAny 2
 ! jcall jm_toString_0 1
 ! jcall jnew 2
 ! jcall jr_lit 1

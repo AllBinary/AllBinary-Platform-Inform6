@@ -60,7 +60,7 @@ Global AdjustedSpriteIndexedAnimation__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    SpriteIndexedAnimation__m_paint_1__hO(this, l_graphics);
+    SpriteIndexedAnimation__m_paint_1__hO__xGraphics(this, l_graphics);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -76,7 +76,7 @@ Global AdjustedSpriteIndexedAnimation__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    SpriteIndexedAnimation__m_paint_1__hO(this, l_g);
+    SpriteIndexedAnimation__m_paint_1__hO__xGraphics(this, l_g);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -90,7 +90,7 @@ Global AdjustedSpriteIndexedAnimation__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    SpriteIndexedAnimation__m_paint_1__hO(this, l_g);
+    SpriteIndexedAnimation__m_paint_1__hO__xGraphics(this, l_g);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -107,7 +107,7 @@ Global AdjustedSpriteIndexedAnimation__sinit = 0;
 ! jcall AdjustedSpriteIndexedAnimation__uset_dy 2
 ! jcall SpriteIndexedAnimation__clinit 0
 ! jcall SpriteIndexedAnimation__init_4 5
-! jcall SpriteIndexedAnimation__m_paint_1__hO 2
+! jcall SpriteIndexedAnimation__m_paint_1__hO__xGraphics 2
 ! jcall jm_setFrame_1__hI 2
 ! jcall jm_setPosition_2__hII 3
 ! jcall jnew 2

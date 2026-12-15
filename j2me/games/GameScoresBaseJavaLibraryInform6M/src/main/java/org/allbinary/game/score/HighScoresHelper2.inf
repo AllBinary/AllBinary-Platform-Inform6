@@ -104,7 +104,7 @@ Global HighScoresHelper2__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_setSelectedHighScores_1__hO(this, l_highScores);
+    jm_setSelectedHighScores_1__hO__xHighScores(this, l_highScores);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -128,7 +128,7 @@ Global HighScoresHelper2__sinit = 0;
 ! jcall jm_getTotal_0 1
 ! jcall jm_next_0 1
 ! jcall jm_selectHighScores_0 1
-! jcall jm_setSelectedHighScores_1__hO 2
+! jcall jm_setSelectedHighScores_1__hO__xHighScores 2
 ! jcall jm_setSelectedHighScores_1__hU 2
 ! jcall jm_setSize_1__hI 2
 ! jcall jnew 2

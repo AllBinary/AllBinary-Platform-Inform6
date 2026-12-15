@@ -77,7 +77,7 @@ Global SystemHardwareFactory__sv_instance = 0;
     l_operatingSystemInterface = p_operatingSystemInterface;
     while (1) {
         if ((SystemHardwareFactory__uget_hardwareInterface(this) == NoHardware__s_getInstance_0())) {
-            SystemHardwareFactory__uset_hardwareInterface(this, jm_getInstance_1__hO(HardwareFactory__s_getInstance_0(), l_operatingSystemInterface));
+            SystemHardwareFactory__uset_hardwareInterface(this, jm_getInstance_1__hO__xGenericOperatingSystem(HardwareFactory__s_getInstance_0(), l_operatingSystemInterface));
             if ((jexc ~= 0)) {
                 break;
             }
@@ -161,7 +161,7 @@ Global SystemHardwareFactory__sv_instance = 0;
 ! jcall jgetf_NULL_STRING 1
 ! jcall jgetf_hardwareInterface 1
 ! jcall jm_append_1__hS 2
-! jcall jm_getInstance_1__hO 2
+! jcall jm_getInstance_1__hO__xGenericOperatingSystem 2
 ! jcall jm_putF_3__hSOS 4
 ! jcall jm_put_4__hSOSU 5
 ! jcall jm_toString_0 1

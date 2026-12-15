@@ -64,7 +64,7 @@ Global BasicMotionGesturesHandler__sv_SINGLETON = 0;
     l_eventObject = p_eventObject;
     l_eventListenerInterface = p_eventListenerInterface;
     l_baseMotionGestureEventListener = l_eventListenerInterface;
-    jm_onMotionGestureEvent_1__hO(l_baseMotionGestureEventListener, l_eventObject);
+    jm_onMotionGestureEvent_1__hO__xMotionGestureEvent(l_baseMotionGestureEventListener, l_eventObject);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -78,6 +78,6 @@ Global BasicMotionGesturesHandler__sv_SINGLETON = 0;
 ! jcall BasicMotionGesturesHandler__init_0 1
 ! jcall BasicMotionGesturesHandler__new_0 0
 ! jcall BasicMotionGesturesHandler__sget_SINGLETON 0
-! jcall jm_onMotionGestureEvent_1__hO 2
+! jcall jm_onMotionGestureEvent_1__hO__xMotionGestureEvent 2
 ! jcall jnew 2
 

@@ -41,7 +41,7 @@ Global MotionEventCircularPool__sinit = 0;
         return 0;
     }
     MotionEventCircularPool__initFields(this);
-    jm_initAllBinaryEventCircularPool_1__hO(MotionEventCircularPool__uget_eventPool(this), MotionEventFactory__new_2(MotionEventCircularPool__uget_eventPool(this), l_id));
+    jm_initAllBinaryEventCircularPool_1__hO__xMotionEventFactory(MotionEventCircularPool__uget_eventPool(this), MotionEventFactory__new_2(MotionEventCircularPool__uget_eventPool(this), l_id));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -84,6 +84,6 @@ Global MotionEventCircularPool__sinit = 0;
 ! jcall jgetf_MAX 1
 ! jcall jm_getId_0 1
 ! jcall jm_getInstance_1__hI 2
-! jcall jm_initAllBinaryEventCircularPool_1__hO 2
+! jcall jm_initAllBinaryEventCircularPool_1__hO__xMotionEventFactory 2
 ! jcall jnew 2
 

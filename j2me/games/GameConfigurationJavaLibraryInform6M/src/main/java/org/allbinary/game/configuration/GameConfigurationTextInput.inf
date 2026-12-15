@@ -113,7 +113,7 @@ Global GameConfigurationTextInput__sv_SIMULATOR_PORT = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    l_gameConfigurationTextInput = jm_get_1__hO(GameConfigurationTextInput__sget_hashtable(), l_anyType);
+    l_gameConfigurationTextInput = jm_get_1__hO__xAny(GameConfigurationTextInput__sget_hashtable(), l_anyType);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -178,7 +178,7 @@ Global GameConfigurationTextInput__sv_SIMULATOR_PORT = 0;
 ! jcall jm_createHashtable_0 1
 ! jcall jm_getLabel_0 1
 ! jcall jm_getString_0 1
-! jcall jm_get_1__hO 2
+! jcall jm_get_1__hO__xAny 2
 ! jcall jm_put_2__hOO 3
 ! jcall jm_setLabel_1__hS 2
 ! jcall jm_setText_1__hS 2

@@ -60,7 +60,7 @@ Global EndLevelNoBuildingSelectedTouchButtonsBuilder__sinit = 0;
         if ((jexc ~= 0)) {
             break;
         }
-        jm_addList_1__hO(this, l_list);
+        jm_addList_1__hO__xBasicArrayList(this, l_list);
         if ((jexc ~= 0)) {
             break;
         }
@@ -99,7 +99,7 @@ Global EndLevelNoBuildingSelectedTouchButtonsBuilder__sinit = 0;
 ! jcall jgetf_EXCEPTION 1
 ! jcall jgetf_START 1
 ! jcall jm_addAllList_1__hU 2
-! jcall jm_addList_1__hO 2
+! jcall jm_addList_1__hO__xBasicArrayList 2
 ! jcall jm_getImmutableInstance_0 1
 ! jcall jm_getList_0 1
 ! jcall jm_putF_3__hSOS 4

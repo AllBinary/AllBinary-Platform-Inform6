@@ -50,7 +50,7 @@ Global SimpleGravityVelocityMovement__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    BasicConstantVelocityMovement__m_process_1__hO(this, l_layer);
+    BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(this, l_layer);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -59,7 +59,7 @@ Global SimpleGravityVelocityMovement__sinit = 0;
 ];
 ! jcall BasicConstantVelocityMovement__clinit 0
 ! jcall BasicConstantVelocityMovement__init_2 3
-! jcall BasicConstantVelocityMovement__m_process_1__hO 2
+! jcall BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer 2
 ! jcall GravityUtil__s_getInstance_0 0
 ! jcall SimpleGravityVelocityMovement__clinit 0
 ! jcall SimpleGravityVelocityMovement__initFields 1

@@ -99,8 +99,8 @@ Global GameFeatureItemStateListener__sv_toggleList = 0;
 [ GameFeatureItemStateListener__s_add_1__pO p_gameFeature l_gameFeature;
     GameFeatureItemStateListener__clinit();
     l_gameFeature = p_gameFeature;
-    if ((~~ jm_contains_1__hO(GameFeatureItemStateListener__sget_toggleList(), l_gameFeature))) {
-        jm_add_1__hO(GameFeatureItemStateListener__sget_toggleList(), l_gameFeature);
+    if ((~~ jm_contains_1__hO__xGameFeature(GameFeatureItemStateListener__sget_toggleList(), l_gameFeature))) {
+        jm_add_1__hO__xGameFeature(GameFeatureItemStateListener__sget_toggleList(), l_gameFeature);
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -132,13 +132,13 @@ Global GameFeatureItemStateListener__sv_toggleList = 0;
                 break;
             }
             if (jm_isExclusive_1__hS(l_gameFeatureUtil, l_itemLabel)) {
-                jm_updateExclusiveForChoiceGroup_1__hO(l_gameFeatureUtil, l_item);
+                jm_updateExclusiveForChoiceGroup_1__hO__xChoiceGroup(l_gameFeatureUtil, l_item);
                 if ((jexc ~= 0)) {
                     break;
                 }
             }
             else {
-                jm_updateMultiple_1__hO(l_gameFeatureUtil, l_item);
+                jm_updateMultiple_1__hO__xChoiceGroup(l_gameFeatureUtil, l_item);
                 if ((jexc ~= 0)) {
                     break;
                 }
@@ -196,17 +196,17 @@ Global GameFeatureItemStateListener__sv_toggleList = 0;
 ! jcall jgetf_SOUND 1
 ! jcall jgetf_TICKABLE_LAYER_PROCESSOR 1
 ! jcall jisa 2
-! jcall jm_add_1__hO 2
+! jcall jm_add_1__hO__xGameFeature 2
 ! jcall jm_append_1__hS 2
 ! jcall jm_change_2__hOO 3
-! jcall jm_contains_1__hO 2
+! jcall jm_contains_1__hO__xGameFeature 2
 ! jcall jm_getLabel_0 1
 ! jcall jm_isExclusive_1__hS 2
 ! jcall jm_putF_3__hSOS 4
 ! jcall jm_put_4__hSOSU 5
 ! jcall jm_toString_0 1
-! jcall jm_updateExclusiveForChoiceGroup_1__hO 2
-! jcall jm_updateMultiple_1__hO 2
+! jcall jm_updateExclusiveForChoiceGroup_1__hO__xChoiceGroup 2
+! jcall jm_updateMultiple_1__hO__xChoiceGroup 2
 ! jcall jnew 2
 ! jcall jr_catch 1
 ! jcall jr_lit 1

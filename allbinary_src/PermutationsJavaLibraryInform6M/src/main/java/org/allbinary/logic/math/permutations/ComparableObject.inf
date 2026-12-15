@@ -39,10 +39,10 @@ Global ComparableObject__sinit = 0;
 ! jfn ComparableObject__m_compareTo_1__pO 2
 [ ComparableObject__m_compareTo_1__pO this p_anyType l_anyType;
     l_anyType = p_anyType;
-    if ((jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this) < jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_anyType))) {
+    if ((jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this) < jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType))) {
         return ($FFFFFFFF);
     }
-    else if ((jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this) > jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_anyType))) {
+    else if ((jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this) > jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType))) {
         return 1;
     }
     return 0;
@@ -56,5 +56,6 @@ Global ComparableObject__sinit = 0;
 ! jcall Object__init_0 1
 ! jcall TsUtil__s_getInstance_0 0
 ! jcall jm_hashCode_1__hO 2
+! jcall jm_hashCode_1__hO__xAny 2
 ! jcall jnew 2
 

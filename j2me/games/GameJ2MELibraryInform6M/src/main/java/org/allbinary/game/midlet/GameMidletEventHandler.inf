@@ -64,7 +64,7 @@ Global GameMidletEventHandler__sv_gameKeyEventHandler = 0;
     l_eventObject = p_eventObject;
     l_eventListenerInterface = p_eventListenerInterface;
     l_gameMidletEventListener = l_eventListenerInterface;
-    jm_onGameEnd_1__hO(l_gameMidletEventListener, l_eventObject);
+    jm_onGameEnd_1__hO__xAllBinaryEventObject(l_gameMidletEventListener, l_eventObject);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -78,6 +78,6 @@ Global GameMidletEventHandler__sv_gameKeyEventHandler = 0;
 ! jcall GameMidletEventHandler__init_0 1
 ! jcall GameMidletEventHandler__new_0 0
 ! jcall GameMidletEventHandler__sget_gameKeyEventHandler 0
-! jcall jm_onGameEnd_1__hO 2
+! jcall jm_onGameEnd_1__hO__xAllBinaryEventObject 2
 ! jcall jnew 2
 

@@ -72,7 +72,7 @@ Global MyFormUtil__sv_instance = 0;
     return 0;
 ];
 ! jfn MyFormUtil__m_updateMeasurement_1__pO 2
-[ MyFormUtil__m_updateMeasurement_1__pO this p_graphics l_graphics l_font l_displayInfo l_features l_isOpenGL jq__0 l_TOTAL_CHAR_WIDTH l_width l_pointFactory;
+[ MyFormUtil__m_updateMeasurement_1__pO this p_graphics l_graphics l_font l_displayInfo l_features l_isOpenGL l_TOTAL_CHAR_WIDTH l_width l_pointFactory;
     l_graphics = p_graphics;
     l_font = jm_getFont_0(l_graphics);
     if ((jexc ~= 0)) {
@@ -90,11 +90,11 @@ Global MyFormUtil__sv_instance = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    l_TOTAL_CHAR_WIDTH = ((((jm_isJOGL_0(SWTJOGLProcessor__s_getInstance_0()) && l_isOpenGL)) && ((jq__0 = 2) | 1)) || ((jq__0 = 3) | 1), jq__0);
+    l_TOTAL_CHAR_WIDTH = jr_cv((((jm_isJOGL_0(SWTJOGLProcessor__s_getInstance_0()) && l_isOpenGL)) && ((jcv = 2) | 1)) || ((jcv = 3) | 1));
     if ((jexc ~= 0)) {
         return 0;
     }
-    l_width = MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, l_TOTAL_CHAR_WIDTH);
+    l_width = MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, l_TOTAL_CHAR_WIDTH);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -127,7 +127,7 @@ Global MyFormUtil__sv_instance = 0;
 ! jcall DisplayInfoSingleton__s_getInstance_0 0
 ! jcall Features__s_getInstance_0 0
 ! jcall LogUtil__s_getInstance_0 0
-! jcall MyFontProcessor__s_defaultStringWidth_2__hOI 2
+! jcall MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int 2
 ! jcall MyFormUtil__clinit 0
 ! jcall MyFormUtil__initFields 1
 ! jcall MyFormUtil__init_0 1
@@ -153,4 +153,5 @@ Global MyFormUtil__sv_instance = 0;
 ! jcall jm_isDefault_1__hU 2
 ! jcall jm_isJOGL_0 1
 ! jcall jnew 2
+! jcall jr_cv 1
 

@@ -88,7 +88,7 @@ Global InGameOptionsForm__sv_DEFAULT = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_initCommands_1__hO(this, l_commandListener);
+    jm_initCommands_1__hO__xCommandListener(this, l_commandListener);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -121,7 +121,7 @@ Global InGameOptionsForm__sv_DEFAULT = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_setCommandListener_1__hO(this, l_cmdListener);
+    jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -156,10 +156,10 @@ Global InGameOptionsForm__sv_DEFAULT = 0;
 ! jcall jm_addCommand_1__hO 2
 ! jcall jm_addCommand_1__hU 2
 ! jcall jm_get_0 1
-! jcall jm_initCommands_1__hO 2
+! jcall jm_initCommands_1__hO__xCommandListener 2
 ! jcall jm_putF_3__hSOS 4
 ! jcall jm_removeAllCommands_0 1
-! jcall jm_setCommandListener_1__hO 2
+! jcall jm_setCommandListener_1__hO__xCommandListener 2
 ! jcall jnew 2
 ! jcall jr_lit 1
 ! jcall jr_str 1

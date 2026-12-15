@@ -82,7 +82,7 @@ Global PreLogUtil__sv_LOG_SUCCESS = 0;
             return 0;
         }
     }
-    l_message = jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception);
+    l_message = jm_get_4__hSSSO__xString_String_String_Any(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -117,7 +117,7 @@ Global PreLogUtil__sv_LOG_SUCCESS = 0;
     l_className = p_className;
     l_functionName = p_functionName;
     l_exception = p_exception;
-    l_message = jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception);
+    l_message = jm_get_4__hSSSO__xString_String_String_Any(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -146,7 +146,7 @@ Global PreLogUtil__sv_LOG_SUCCESS = 0;
 ! jcall PreLogUtil__sget_LOG_SUCCESS 0
 ! jcall jgetf_EMPTY 1
 ! jcall jgetf_NULL_OBJECT 1
-! jcall jm_get_4__hSSSO 5
+! jcall jm_get_4__hSSSO__xString_String_String_Any 5
 ! jcall jnew 2
 ! jcall jr_classNameOf 1
 ! jcall jr_lit 1

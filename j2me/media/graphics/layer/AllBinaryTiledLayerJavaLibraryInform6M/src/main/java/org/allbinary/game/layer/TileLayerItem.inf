@@ -98,7 +98,7 @@ Global TileLayerItem__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_paint_1__hO(TileLayerItem__uget_tiledLayer(this), l_graphics);
+    jm_paint_1__hO__xGraphics(TileLayerItem__uget_tiledLayer(this), l_graphics);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -130,7 +130,7 @@ Global TileLayerItem__sinit = 0;
 ! jcall jm_getHeight_0 1
 ! jcall jm_getWidth_0 1
 ! jcall jm_getZP_0 1
-! jcall jm_paint_1__hO 2
+! jcall jm_paint_1__hO__xGraphics 2
 ! jcall jm_setPosition_3__hIII 4
 ! jcall jnew 2
 

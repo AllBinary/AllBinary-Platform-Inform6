@@ -35,7 +35,7 @@ Global PathFindingNode__sinit = 0;
     }
     PathFindingNode__initFields(this);
     PathFindingNode__uset_parent(this, l_parent);
-    jm_setGeographicMapCellPositionP_1__hO(this, l_geographicMapCellPosition);
+    jm_setGeographicMapCellPositionP_1__hO__xGeographicMapCellPosition(this, l_geographicMapCellPosition);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -142,7 +142,7 @@ Global PathFindingNode__sinit = 0;
 ! jcall jgetf_geographicMapCellPosition 1
 ! jcall jm_append_1__hS 2
 ! jcall jm_getParentP_0 1
-! jcall jm_setGeographicMapCellPositionP_1__hO 2
+! jcall jm_setGeographicMapCellPositionP_1__hO__xGeographicMapCellPosition 2
 ! jcall jm_toString_0 1
 ! jcall jnew 2
 ! jcall jr_classNameOf 1

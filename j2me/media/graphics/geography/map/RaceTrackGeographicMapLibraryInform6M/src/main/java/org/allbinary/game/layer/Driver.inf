@@ -50,11 +50,11 @@ Global Driver__sv_NULL_DRIVER = 0;
         return 0;
     }
     Driver__initFields(this);
-    jm_setTurnSpeed_1__hO(this, l_turnSpeed);
+    jm_setTurnSpeed_1__hO__xInteger(this, l_turnSpeed);
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_setTrackPathSelectionSkill_1__hO(this, l_trackPathSelectionSkill);
+    jm_setTrackPathSelectionSkill_1__hO__xInteger(this, l_trackPathSelectionSkill);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -127,7 +127,7 @@ Global Driver__sv_NULL_DRIVER = 0;
 ! jcall Object__init_0 1
 ! jcall SmallIntegerSingletonFactory__s_getInstance_0 0
 ! jcall jm_getAt_1__hI 2
-! jcall jm_setTrackPathSelectionSkill_1__hO 2
-! jcall jm_setTurnSpeed_1__hO 2
+! jcall jm_setTrackPathSelectionSkill_1__hO__xInteger 2
+! jcall jm_setTurnSpeed_1__hO__xInteger 2
 ! jcall jnew 2
 

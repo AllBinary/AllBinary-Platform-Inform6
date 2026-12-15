@@ -67,8 +67,8 @@ Global GeographicMapEventHandler__sv_instance = 0;
 ! jfn GeographicMapEventHandler__m_addListener_1__pO 2
 [ GeographicMapEventHandler__m_addListener_1__pO this p_gameLayer l_gameLayer;
     l_gameLayer = p_gameLayer;
-    if ((~~ jm_contains_1__hO(GeographicMapEventHandler__uget_list(this), l_gameLayer))) {
-        jm_add_1__hO(GeographicMapEventHandler__uget_list(this), l_gameLayer);
+    if ((~~ jm_contains_1__hO__xAllBinaryGameLayer(GeographicMapEventHandler__uget_list(this), l_gameLayer))) {
+        jm_add_1__hO__xAllBinaryGameLayer(GeographicMapEventHandler__uget_list(this), l_gameLayer);
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -92,11 +92,11 @@ Global GeographicMapEventHandler__sv_instance = 0;
 ! jfn GeographicMapEventHandler__m_removeListener_1__pO 2
 [ GeographicMapEventHandler__m_removeListener_1__pO this p_eventListenerInterface l_eventListenerInterface;
     l_eventListenerInterface = p_eventListenerInterface;
-    jm_remove_1__hO(GeographicMapEventHandler__uget_list(this), l_eventListenerInterface);
+    jm_remove_1__hO__xEventListenerInterface(GeographicMapEventHandler__uget_list(this), l_eventListenerInterface);
     if ((jexc ~= 0)) {
         return 0;
     }
-    BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface);
+    BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -104,11 +104,11 @@ Global GeographicMapEventHandler__sv_instance = 0;
     return 0;
 ];
 ! jfn GeographicMapEventHandler__m_fireEvent_0 1
-[ GeographicMapEventHandler__m_fireEvent_0 this l_index jfirst_N69961 l_gameLayer l_e;
+[ GeographicMapEventHandler__m_fireEvent_0 this l_index jfirst_N69976 l_gameLayer l_e;
     l_index = jm_size_0(GeographicMapEventHandler__uget_list(this));
-    jfirst_N69961 = 1;
+    jfirst_N69976 = 1;
     while (1) {
-        jfirst_N69961 = 0;
+        jfirst_N69976 = 0;
         if ((~~ ((--l_index) >= 0))) {
             break;
         }
@@ -145,7 +145,7 @@ Global GeographicMapEventHandler__sv_instance = 0;
 ! jcall BasicEventHandler__clinit 0
 ! jcall BasicEventHandler__init_0 1
 ! jcall BasicEventHandler__m_removeAllListeners_0 1
-! jcall BasicEventHandler__m_removeListener_1__hO 2
+! jcall BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface 2
 ! jcall EventStrings__s_getInstance_0 0
 ! jcall GeographicMapEventHandler__clinit 0
 ! jcall GeographicMapEventHandler__initFields 1
@@ -158,13 +158,13 @@ Global GeographicMapEventHandler__sv_instance = 0;
 ! jcall GeographicMapEventHandler__uset_list 2
 ! jcall jgetf_EXCEPTION 1
 ! jcall jgetf_FIRE_EVENT 1
-! jcall jm_add_1__hO 2
+! jcall jm_add_1__hO__xAllBinaryGameLayer 2
 ! jcall jm_clear_0 1
-! jcall jm_contains_1__hO 2
+! jcall jm_contains_1__hO__xAllBinaryGameLayer 2
 ! jcall jm_get_1__hI 2
 ! jcall jm_move_0 1
 ! jcall jm_put_4__hSOSU 5
-! jcall jm_remove_1__hO 2
+! jcall jm_remove_1__hO__xEventListenerInterface 2
 ! jcall jm_size_0 1
 ! jcall jnew 2
 ! jcall jr_catch 1

@@ -76,7 +76,7 @@ Global Feature__sv_hashtable = 0;
     Feature__clinit();
     l_name = p_name;
     l_gameFeature = p_gameFeature;
-    jm_put_2__hSO(Feature__sget_hashtable(), l_name, l_gameFeature);
+    jm_put_2__hSO__xString_Feature(Feature__sget_hashtable(), l_name, l_gameFeature);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -110,6 +110,6 @@ Global Feature__sv_hashtable = 0;
 ! jcall jm_createHashtable_0 1
 ! jcall jm_getName_0 1
 ! jcall jm_get_1__hS 2
-! jcall jm_put_2__hSO 3
+! jcall jm_put_2__hSO__xString_Feature 3
 ! jcall jnew 2
 

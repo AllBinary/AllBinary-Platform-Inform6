@@ -74,7 +74,7 @@ Global MotionGestureConfiguration__sinit = 0;
 [ MotionGestureConfiguration__m_addMotionGestureAction_2__pOO this p_list p_commandAction l_list l_commandAction;
     l_list = p_list;
     l_commandAction = p_commandAction;
-    jm_add_1__hO(MotionGestureConfiguration__uget_activeCommands(this), MotionGestureToMotionGestureActionAssociation__new_2(l_list, l_commandAction));
+    jm_add_1__hO__xMotionGestureToMotionGestureActionAssociation(MotionGestureConfiguration__uget_activeCommands(this), MotionGestureToMotionGestureActionAssociation__new_2(l_list, l_commandAction));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -214,7 +214,7 @@ Global MotionGestureConfiguration__sinit = 0;
 ! jcall StringUtil__s_getInstance_0 0
 ! jcall jgetf_BLUE 1
 ! jcall jgetf_EMPTY_STRING 1
-! jcall jm_add_1__hO 2
+! jcall jm_add_1__hO__xMotionGestureToMotionGestureActionAssociation 2
 ! jcall jm_clear_0 1
 ! jcall jnew 2
 

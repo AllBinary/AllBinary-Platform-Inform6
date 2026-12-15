@@ -112,7 +112,7 @@ Global IndexedBasicArrayListCache__sinit = 0;
 ! jfn IndexedBasicArrayListCache__m_addObject_1__pO 2
 [ IndexedBasicArrayListCache__m_addObject_1__pO this p_anyType l_anyType;
     l_anyType = p_anyType;
-    jm_add_1__hO(IndexedBasicArrayListCache__uget_list(this), l_anyType);
+    jm_add_1__hO__xAny(IndexedBasicArrayListCache__uget_list(this), l_anyType);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -122,7 +122,7 @@ Global IndexedBasicArrayListCache__sinit = 0;
 ! jfn IndexedBasicArrayListCache__m_add_1__pO 2
 [ IndexedBasicArrayListCache__m_add_1__pO this p_cacheableInterface l_cacheableInterface;
     l_cacheableInterface = p_cacheableInterface;
-    jm_add_1__hO(IndexedBasicArrayListCache__uget_list(this), l_cacheableInterface);
+    jm_add_1__hO__xCacheableInterface(IndexedBasicArrayListCache__uget_list(this), l_cacheableInterface);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -161,7 +161,8 @@ Global IndexedBasicArrayListCache__sinit = 0;
 ! jcall IndexedBasicArrayListCache__uset_size 2
 ! jcall jgetf_objectArray 1
 ! jcall jm_addDefault_0 1
-! jcall jm_add_1__hO 2
+! jcall jm_add_1__hO__xAny 2
+! jcall jm_add_1__hO__xCacheableInterface 2
 ! jcall jm_ensureCapacity_1__hI 2
 ! jcall jm_init_1__hI 2
 ! jcall jnew 2

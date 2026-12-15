@@ -77,7 +77,7 @@ Global TouchButtonsListBuilder__sinit = 0;
 ! jfn TouchButtonsListBuilder__m_add_1__pO 2
 [ TouchButtonsListBuilder__m_add_1__pO this p_baseTouchInput l_baseTouchInput;
     l_baseTouchInput = p_baseTouchInput;
-    jm_add_1__hO(TouchButtonsListBuilder__uget_baseTouchInputList(this), l_baseTouchInput);
+    jm_add_1__hO__xBaseTouchInput(TouchButtonsListBuilder__uget_baseTouchInputList(this), l_baseTouchInput);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -93,7 +93,7 @@ Global TouchButtonsListBuilder__sinit = 0;
 ! jcall TouchButtonsListBuilder__uget_baseTouchInputList 1
 ! jcall TouchButtonsListBuilder__uset_baseTouchInputList 2
 ! jcall jm_addAllList_1__hU 2
-! jcall jm_add_1__hO 2
+! jcall jm_add_1__hO__xBaseTouchInput 2
 ! jcall jm_getList_0 1
 ! jcall jm_get_1__hI 2
 ! jcall jm_size_0 1

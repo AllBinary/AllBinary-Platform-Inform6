@@ -151,7 +151,7 @@ Global Waypoint2SelectedLogHelper__sv_instanceC = 0;
     l_anotherTargetDistance = p_anotherTargetDistance;
     l_isShorterThanCurrentTargetDistance = p_isShorterThanCurrentTargetDistance;
     l_isCurrentTargetDestroyed = p_isCurrentTargetDestroyed;
-    if ((jm_isWaypointListEmptyOrOnlyTargets_0(l_waypointBehaviorBase) && jm_isInSensorRange_2__hOI(l_waypointBehaviorBase, l_layerInterface, l_anotherTargetDistance))) {
+    if ((jm_isWaypointListEmptyOrOnlyTargets_0(l_waypointBehaviorBase) && jm_isInSensorRange_2__hOI__xCollidableDestroyableDamageableLayer_int(l_waypointBehaviorBase, l_layerInterface, l_anotherTargetDistance))) {
         l_stringBuffer = StringMaker__new_0();
         if ((jexc ~= 0)) {
             return 0;
@@ -508,7 +508,7 @@ Global Waypoint2SelectedLogHelper__sv_instanceC = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(Waypoint2SelectedLogHelper__uget_stringUtil(this), l_geographicMapCellPosition));
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xGeographicMapCellPosition(Waypoint2SelectedLogHelper__uget_stringUtil(this), l_geographicMapCellPosition));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -708,7 +708,7 @@ Global Waypoint2SelectedLogHelper__sv_instanceC = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(Waypoint2SelectedLogHelper__uget_stringUtil(this), l_list));
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xBasicArrayList(Waypoint2SelectedLogHelper__uget_stringUtil(this), l_list));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -881,13 +881,14 @@ Global Waypoint2SelectedLogHelper__sv_instanceC = 0;
 ! jcall jm_getNextUnvisitedPathGeographicMapCellPosition_0 1
 ! jcall jm_getParentLayer_0 1
 ! jcall jm_getTracked_0 1
-! jcall jm_isInSensorRange_2__hOI 3
+! jcall jm_isInSensorRange_2__hOI__xCollidableDestroyableDamageableLayer_int 3
 ! jcall jm_isTrackingWaypoint_0 1
 ! jcall jm_isWaypointListEmptyOrOnlyTargets_0 1
 ! jcall jm_isWaypointOverridesAttacking_0 1
 ! jcall jm_putF_3__hSOS 4
 ! jcall jm_toString_0 1
-! jcall jm_toString_1__hO 2
+! jcall jm_toString_1__hO__xBasicArrayList 2
+! jcall jm_toString_1__hO__xGeographicMapCellPosition 2
 ! jcall jm_toString_1__hU 2
 ! jcall jnew 2
 ! jcall jr_lit 1

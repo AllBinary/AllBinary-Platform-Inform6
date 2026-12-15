@@ -60,7 +60,7 @@ Global HackRotationSpriteIndexedAnimation__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_paintXY_3__hOII(this, l_g, l_x, l_y);
+    jm_paintXY_3__hOII__xGraphics_int_int(this, l_g, l_x, l_y);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -76,7 +76,7 @@ Global HackRotationSpriteIndexedAnimation__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_paint_1__hO(this, l_g);
+    jm_paint_1__hO__xGraphics(this, l_g);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -86,7 +86,7 @@ Global HackRotationSpriteIndexedAnimation__sinit = 0;
 ! jfn HackRotationSpriteIndexedAnimation__m_paint_1__pO 2
 [ HackRotationSpriteIndexedAnimation__m_paint_1__pO this p_g l_g;
     l_g = p_g;
-    jm_paint_1__hO(HackRotationSpriteIndexedAnimation__uget_sprite(this), l_g);
+    jm_paint_1__hO__xGraphics(HackRotationSpriteIndexedAnimation__uget_sprite(this), l_g);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -162,8 +162,8 @@ Global HackRotationSpriteIndexedAnimation__sinit = 0;
 ! jcall jm_getRawFrameCount_0 1
 ! jcall jm_getSize_0 1
 ! jcall jm_nextFrame_0 1
-! jcall jm_paintXY_3__hOII 4
-! jcall jm_paint_1__hO 2
+! jcall jm_paintXY_3__hOII__xGraphics_int_int 4
+! jcall jm_paint_1__hO__xGraphics 2
 ! jcall jm_prevFrame_0 1
 ! jcall jm_setFrame_1__hI 2
 ! jcall jm_setPosition_2__hII 3

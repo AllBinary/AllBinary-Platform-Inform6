@@ -117,7 +117,7 @@ Global SmallBasicColorCacheFactory__sv_instance = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_add_1__hO(this, l_basicColor);
+    jm_add_1__hO__xBasicColor(this, l_basicColor);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -143,7 +143,7 @@ Global SmallBasicColorCacheFactory__sv_instance = 0;
 ! jcall SmallBasicColorCacheFactory__uset_colorIndex 2
 ! jcall StringUtil__s_getInstance_0 0
 ! jcall jgetf_EMPTY_STRING 1
-! jcall jm_add_1__hO 2
+! jcall jm_add_1__hO__xBasicColor 2
 ! jcall jm_createInstanceAN_3__hIIS 4
 ! jcall jm_intValue_0 1
 ! jcall jnew 2

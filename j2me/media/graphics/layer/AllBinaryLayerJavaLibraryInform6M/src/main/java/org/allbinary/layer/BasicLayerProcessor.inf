@@ -64,8 +64,8 @@ Global BasicLayerProcessor__sv_NULL_LAYER_PROCESSOR = 0;
 ! jfn BasicLayerProcessor__m_add_1__pO 2
 [ BasicLayerProcessor__m_add_1__pO this p_layerInterface l_layerInterface;
     l_layerInterface = p_layerInterface;
-    if ((~~ jm_contains_1__hO(BasicLayerProcessor__uget_list(this), l_layerInterface))) {
-        jm_add_1__hO(BasicLayerProcessor__uget_list(this), l_layerInterface);
+    if ((~~ jm_contains_1__hO__xAllBinaryLayer(BasicLayerProcessor__uget_list(this), l_layerInterface))) {
+        jm_add_1__hO__xAllBinaryLayer(BasicLayerProcessor__uget_list(this), l_layerInterface);
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -103,8 +103,8 @@ Global BasicLayerProcessor__sv_NULL_LAYER_PROCESSOR = 0;
 ! jcall Object__clinit 0
 ! jcall Object__init_0 1
 ! jcall jgetf_NOT_IMPLEMENTED 1
-! jcall jm_add_1__hO 2
-! jcall jm_contains_1__hO 2
+! jcall jm_add_1__hO__xAllBinaryLayer 2
+! jcall jm_contains_1__hO__xAllBinaryLayer 2
 ! jcall jnew 2
 ! jcall jthrow 1
 

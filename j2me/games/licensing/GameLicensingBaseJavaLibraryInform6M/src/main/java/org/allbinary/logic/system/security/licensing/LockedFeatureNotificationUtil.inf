@@ -83,7 +83,7 @@ Global LockedFeatureNotificationUtil__sv_instance = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_setBasicColorP_1__hO(LockedFeatureNotificationUtil__uget_gameNotificationEvent(this), l_basicColor);
+    jm_setBasicColorP_1__hO__xBasicColor(LockedFeatureNotificationUtil__uget_gameNotificationEvent(this), l_basicColor);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -117,6 +117,6 @@ Global LockedFeatureNotificationUtil__sv_instance = 0;
 ! jcall jm_add_1__hU 2
 ! jcall jm_fireEvent_1__hO 2
 ! jcall jm_getAt_1__hI 2
-! jcall jm_setBasicColorP_1__hO 2
+! jcall jm_setBasicColorP_1__hO__xBasicColor 2
 ! jcall jnew 2
 

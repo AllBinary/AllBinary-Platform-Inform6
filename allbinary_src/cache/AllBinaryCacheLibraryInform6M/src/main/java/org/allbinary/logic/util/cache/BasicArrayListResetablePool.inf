@@ -54,7 +54,7 @@ Global BasicArrayListResetablePool__sinit = 0;
         return jm_removeAt_1__hI(BasicArrayListResetablePool__uget_buffers(this), (l_size - 1));
     }
     else {
-        return jm_getInstance_1__hO(BasicArrayListResetablePool__uget_cacheableInterfaceFactoryInterface(this), l_key);
+        return jm_getInstance_1__hO__xAny(BasicArrayListResetablePool__uget_cacheableInterfaceFactoryInterface(this), l_key);
     }
     return 0;
     return 0;
@@ -66,7 +66,7 @@ Global BasicArrayListResetablePool__sinit = 0;
 ! jcall BasicArrayListResetablePool__init_1 2
 ! jcall BasicArrayListResetablePool__uget_buffers 1
 ! jcall BasicArrayListResetablePool__uget_cacheableInterfaceFactoryInterface 1
-! jcall jm_getInstance_1__hO 2
+! jcall jm_getInstance_1__hO__xAny 2
 ! jcall jm_removeAt_1__hI 2
 ! jcall jm_size_0 1
 ! jcall jnew 2

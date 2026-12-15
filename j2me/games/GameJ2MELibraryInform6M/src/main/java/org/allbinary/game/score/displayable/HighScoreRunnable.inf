@@ -77,7 +77,7 @@ Global HighScoreRunnable__sinit = 0;
         if ((jexc ~= 0)) {
             break;
         }
-        jm_onChangeRepaint_1__hO(jgetf_repaintBehavior(l_highScoresCanvas), l_highScoresCanvas);
+        jm_onChangeRepaint_1__hO__xHighScoresCanvas(jgetf_repaintBehavior(l_highScoresCanvas), l_highScoresCanvas);
         if ((jexc ~= 0)) {
             break;
         }
@@ -137,7 +137,7 @@ Global HighScoreRunnable__sinit = 0;
 ! jcall jm_delete_2__hII 3
 ! jcall jm_executeUpdate_0 1
 ! jcall jm_length_0 1
-! jcall jm_onChangeRepaint_1__hO 2
+! jcall jm_onChangeRepaint_1__hO__xHighScoresCanvas 2
 ! jcall jm_putF_3__hSOS 4
 ! jcall jm_put_4__hSOSU 5
 ! jcall jm_toString_0 1

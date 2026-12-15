@@ -40,7 +40,7 @@ Global DemoCanvasProgressUtil__sinit = 0;
 [ DemoCanvasProgressUtil__s_showProgress_1__pO p_demoCanvas l_demoCanvas;
     DemoCanvasProgressUtil__clinit();
     l_demoCanvas = p_demoCanvas;
-    DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__hOZ(l_demoCanvas, 0);
+    DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__hOZ__xDemoCanvas_boolean(l_demoCanvas, 0);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -72,7 +72,7 @@ Global DemoCanvasProgressUtil__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_setDefaultPaintableInterface_1__hO(l_demoCanvas, PaintableComposite__new_1(l_paintableArray));
+    jm_setDefaultPaintableInterface_1__hO__xPaintableComposite(l_demoCanvas, PaintableComposite__new_1(l_paintableArray));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -86,13 +86,13 @@ Global DemoCanvasProgressUtil__sinit = 0;
 ! jcall DemoCanvasProgressUtil__clinit 0
 ! jcall DemoCanvasProgressUtil__initFields 1
 ! jcall DemoCanvasProgressUtil__init_0 1
-! jcall DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__hOZ 2
+! jcall DemoCanvasProgressUtil__s_showProgressOptionallyInTheBackground_2__hOZ__xDemoCanvas_boolean 2
 ! jcall Object__clinit 0
 ! jcall Object__init_0 1
 ! jcall PaintableComposite__new_1 1
 ! jcall ProgressCanvasFactory__s_getInstance_0 0
 ! jcall jm_getDefaultPaintableInterface_0 1
-! jcall jm_setDefaultPaintableInterface_1__hO 2
+! jcall jm_setDefaultPaintableInterface_1__hO__xPaintableComposite 2
 ! jcall jm_setPaintableInterface_1__hU 2
 ! jcall jm_startBackground_1__hZ 2
 ! jcall jnew 2

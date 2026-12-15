@@ -62,7 +62,7 @@ Global RTSGameLayerPositionFinder__sv_instance = 0;
 ! jfn RTSGameLayerPositionFinder__m_getLayerInterface_1__pO 2
 [ RTSGameLayerPositionFinder__m_getLayerInterface_1__pO this p_geographicMapCellPosition l_geographicMapCellPosition;
     l_geographicMapCellPosition = p_geographicMapCellPosition;
-    return jm_getLayerInterface_1__hO(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition);
+    return jm_getLayerInterface_1__hO__xGeographicMapCellPosition(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition);
     return 0;
     return 0;
 ];
@@ -74,6 +74,6 @@ Global RTSGameLayerPositionFinder__sv_instance = 0;
 ! jcall RTSGameLayerPositionFinder__init_0 1
 ! jcall RTSGameLayerPositionFinder__new_0 0
 ! jcall RTSGameLayerPositionFinder__sget_instance 0
-! jcall jm_getLayerInterface_1__hO 2
+! jcall jm_getLayerInterface_1__hO__xGeographicMapCellPosition 2
 ! jcall jnew 2
 

@@ -45,11 +45,11 @@ Global BufferedIOUtil__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    l_tmpOut = BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO(l_backupFileBak)));
+    l_tmpOut = BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO__xAbFile(l_backupFileBak)));
     if ((jexc ~= 0)) {
         return 0;
     }
-    l_tmpIn = BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO(l_backupFile)));
+    l_tmpIn = BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO__xAbFile(l_backupFile)));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -77,7 +77,7 @@ Global BufferedIOUtil__sinit = 0;
     return 0;
     return 0;
 ];
-! jcall AbFileNativeUtil__s_get_1__hO 1
+! jcall AbFileNativeUtil__s_get_1__hO__xAbFile 1
 ! jcall BufferedIOUtil__clinit 0
 ! jcall BufferedIOUtil__initFields 1
 ! jcall BufferedIOUtil__init_0 1

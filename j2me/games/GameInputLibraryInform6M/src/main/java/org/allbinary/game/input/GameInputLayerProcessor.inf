@@ -43,7 +43,7 @@ Global GameInputLayerProcessor__sinit = 0;
     l_layerInterface = p_layerInterface;
     l_index = p_index;
     l_gameInputInterface = l_layerInterface;
-    jm_processInput_1__hO(l_gameInputInterface, l_allBinaryLayerManager);
+    jm_processInput_1__hO__xAllBinaryLayerManager(l_gameInputInterface, l_allBinaryLayerManager);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -69,6 +69,6 @@ Global GameInputLayerProcessor__sinit = 0;
 ! jcall LayerProcessor__clinit 0
 ! jcall LayerProcessor__init_1 2
 ! jcall jm_implmentsGameInputInterface_0 1
-! jcall jm_processInput_1__hO 2
+! jcall jm_processInput_1__hO__xAllBinaryLayerManager 2
 ! jcall jnew 2
 

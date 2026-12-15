@@ -66,14 +66,14 @@ Global ThreadFactoryUtil__sv_instance = 0;
 ! jfn ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO 2
 [ ThreadFactoryUtil__m_getInstanceGameCanvasRunnable_1__pO this p_runnable l_runnable;
     l_runnable = p_runnable;
-    return jm_getInstanceType_2__hOI(this, l_runnable, jm_getType_0(l_runnable));
+    return jm_getInstanceType_2__hOI__xGameCanvasRunnableInterface_int(this, l_runnable, jm_getType_0(l_runnable));
     return 0;
     return 0;
 ];
 ! jfn ThreadFactoryUtil__m_getInstanceForRunnable_1__pO 2
 [ ThreadFactoryUtil__m_getInstanceForRunnable_1__pO this p_runnable l_runnable;
     l_runnable = p_runnable;
-    return jm_getInstanceType_2__hOI(this, l_runnable, jm_getType_0(l_runnable));
+    return jm_getInstanceType_2__hOI__xABRunnable_int(this, l_runnable, jm_getType_0(l_runnable));
     return 0;
     return 0;
 ];
@@ -91,7 +91,7 @@ Global ThreadFactoryUtil__sv_instance = 0;
             if ((jexc ~= 0)) {
                 return 0;
             }
-            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_ba5fddd6845a2f22))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_runnable))), this, jgetf_CONSTRUCTOR(l_commonStrings));
+            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_ba5fddd6845a2f22))), jm_toString_1__hO__xRunnable(StringUtil__s_getInstance_0(), l_runnable))), this, jgetf_CONSTRUCTOR(l_commonStrings));
             if ((jexc ~= 0)) {
                 return 0;
             }
@@ -99,13 +99,13 @@ Global ThreadFactoryUtil__sv_instance = 0;
             if ((jexc ~= 0)) {
                 return 0;
             }
-            jm_runTask_1__hO(l_primaryThreadPool, l_demoGameSingleThreadStartRunnable);
+            jm_runTask_1__hO__xRunnableCanvasSingleThreadStartRunnable(l_primaryThreadPool, l_demoGameSingleThreadStartRunnable);
             if ((jexc ~= 0)) {
                 return 0;
             }
         }
         else {
-            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_a2be0f52501d0a61))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_runnable))), this, jgetf_CONSTRUCTOR(l_commonStrings));
+            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_a2be0f52501d0a61))), jm_toString_1__hO__xRunnable(StringUtil__s_getInstance_0(), l_runnable))), this, jgetf_CONSTRUCTOR(l_commonStrings));
             if ((jexc ~= 0)) {
                 return 0;
             }
@@ -113,7 +113,7 @@ Global ThreadFactoryUtil__sv_instance = 0;
             if ((jexc ~= 0)) {
                 return 0;
             }
-            jm_runTask_1__hO(l_primaryThreadPool, l_runnable);
+            jm_runTask_1__hO__xRunnable(l_primaryThreadPool, l_runnable);
             if ((jexc ~= 0)) {
                 return 0;
             }
@@ -165,13 +165,15 @@ Global ThreadFactoryUtil__sv_instance = 0;
 ! jcall Thread__new_2 2
 ! jcall jgetf_CONSTRUCTOR 1
 ! jcall jm_append_1__hS 2
-! jcall jm_getInstanceType_2__hOI 3
+! jcall jm_getInstanceType_2__hOI__xABRunnable_int 3
+! jcall jm_getInstanceType_2__hOI__xGameCanvasRunnableInterface_int 3
 ! jcall jm_getType_0 1
 ! jcall jm_putF_3__hSOS 4
-! jcall jm_runTask_1__hO 2
+! jcall jm_runTask_1__hO__xRunnable 2
+! jcall jm_runTask_1__hO__xRunnableCanvasSingleThreadStartRunnable 2
 ! jcall jm_start_0 1
 ! jcall jm_toString_0 1
-! jcall jm_toString_1__hO 2
+! jcall jm_toString_1__hO__xRunnable 2
 ! jcall jnew 2
 ! jcall jr_lit 1
 ! jcall jr_str 1

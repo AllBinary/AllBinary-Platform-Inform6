@@ -122,7 +122,7 @@ Global VectorMirrorGenerator__sv_instance = 0;
             if ((jexc ~= 0)) {
                 break;
             }
-            jm_add_1__hO(l_pointsBasicArrayList, l_pointBasicArrayList);
+            jm_add_1__hO__xBasicArrayList(l_pointsBasicArrayList, l_pointBasicArrayList);
             if ((jexc ~= 0)) {
                 break;
             }
@@ -140,7 +140,7 @@ Global VectorMirrorGenerator__sv_instance = 0;
             if ((~~ (l_index < jr_alen(l_points)))) {
                 break;
             }
-            jm_add_1__hU(l_pointsBasicArrayList, jm_getInstance_2__hOI(this, jr_aget(jgetf_objectArray(l_pointsBasicArrayList), l_index), l_width));
+            jm_add_1__hU(l_pointsBasicArrayList, jm_getInstance_2__hOI__xBasicArrayList_int(this, jr_aget(jgetf_objectArray(l_pointsBasicArrayList), l_index), l_width));
             if ((jexc ~= 0)) {
                 break;
             }
@@ -148,7 +148,7 @@ Global VectorMirrorGenerator__sv_instance = 0;
         if ((jexc ~= 0)) {
             break;
         }
-        l_newPoints = jm_toAnimationArrayFromListOfPointList_1__hO(VectorMirrorGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList);
+        l_newPoints = jm_toAnimationArrayFromListOfPointList_1__hO__xBasicArrayList(VectorMirrorGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList);
         if ((jexc ~= 0)) {
             break;
         }
@@ -216,15 +216,15 @@ Global VectorMirrorGenerator__sv_instance = 0;
 ! jcall jgetf_GET_INSTANCE 1
 ! jcall jgetf_NULL_INT_ARRAY_ARRAY_ARRAY 1
 ! jcall jgetf_objectArray 1
-! jcall jm_add_1__hO 2
+! jcall jm_add_1__hO__xBasicArrayList 2
 ! jcall jm_add_1__hU 2
 ! jcall jm_createMatrix_0 1
 ! jcall jm_createXY_2__hUU 3
-! jcall jm_getInstance_2__hOI 3
+! jcall jm_getInstance_2__hOI__xBasicArrayList_int 3
 ! jcall jm_getMatrix_0 1
 ! jcall jm_mirror_1__hI 2
 ! jcall jm_put_4__hSOSU 5
-! jcall jm_toAnimationArrayFromListOfPointList_1__hO 2
+! jcall jm_toAnimationArrayFromListOfPointList_1__hO__xBasicArrayList 2
 ! jcall jnew 2
 ! jcall jr_aget 2
 ! jcall jr_alen 1

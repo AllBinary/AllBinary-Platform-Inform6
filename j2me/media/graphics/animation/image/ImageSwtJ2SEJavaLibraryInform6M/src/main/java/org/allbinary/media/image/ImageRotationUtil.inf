@@ -76,7 +76,7 @@ Global ImageRotationUtil__sv_instance = 0;
     l_originalImage2 = l_originalImage;
     if (jm_isFeature_1__hU(ImageRotationUtil__uget_features(this), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))) {
         if ((jm_getType_0(l_image) >= OpenGLESImage__sget_TYPE())) {
-            l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_image);
+            l_openGLESImage = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_image);
             if ((jexc ~= 0)) {
                 return 0;
             }
@@ -106,7 +106,7 @@ Global ImageRotationUtil__sv_instance = 0;
         if ((jexc ~= 0)) {
             return 0;
         }
-        jm_rotateImage_4__hOOOI(ImageRotationUtil__uget_imageSwtRotationUtil(this), l_originalSwtImage, l_copySwtImage, l_gc, l_totalAngle);
+        jm_rotateImage_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(ImageRotationUtil__uget_imageSwtRotationUtil(this), l_originalSwtImage, l_copySwtImage, l_gc, l_totalAngle);
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -148,7 +148,7 @@ Global ImageRotationUtil__sv_instance = 0;
 ! jcall OpenGLESImage__sget_TYPE 0
 ! jcall OpenGLFeatureFactory__s_getInstance_0 0
 ! jcall PreLogUtil__s_put_3__hSOS 3
-! jcall SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO 1
+! jcall SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage 1
 ! jcall jgetf_OPENGL 1
 ! jcall jgetf_openGLESImageProperties 1
 ! jcall jm_getGc_0 1
@@ -156,7 +156,7 @@ Global ImageRotationUtil__sv_instance = 0;
 ! jcall jm_getType_0 1
 ! jcall jm_isFeature_1__hU 2
 ! jcall jm_isMutable_0 1
-! jcall jm_rotateImage_4__hOOOI 5
+! jcall jm_rotateImage_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int 5
 ! jcall jm_toString_0 1
 ! jcall jnew 2
 ! jcall jr_concat 2

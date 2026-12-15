@@ -94,11 +94,11 @@ Global MineCountedPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactor
     l_x = p_x;
     l_y = p_y;
     l_z = p_z;
-    l_sourceLayerInterface = jm_get_1__hO(l_hashtable, jm_getAt_1__hI(MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(this), 0));
+    l_sourceLayerInterface = jm_get_1__hO__xAny(l_hashtable, jm_getAt_1__hI(MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(this), 0));
     if ((jexc ~= 0)) {
         return 0;
     }
-    l_angle = jm_get_1__hO(l_hashtable, jm_getAt_1__hI(MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(this), 1));
+    l_angle = jm_get_1__hO__xAny(l_hashtable, jm_getAt_1__hI(MineCountedPickedUpLayerInterfaceFactory__uget_smallIntegerSingletonFactory(this), 1));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -135,7 +135,7 @@ Global MineCountedPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactor
 ! jcall jm_getAt_1__hI 2
 ! jcall jm_getInstanceWeaponLayer_8__hOIIIIIOO 9
 ! jcall jm_getInstance_1__hI 2
-! jcall jm_get_1__hO 2
+! jcall jm_get_1__hO__xAny 2
 ! jcall jm_get_1__hS 2
 ! jcall jm_intValue_0 1
 ! jcall jnew 2

@@ -71,7 +71,7 @@ Global PathGenerator__sv_SINGLETON = 0;
     l_geographicMapInterface = p_geographicMapInterface;
     l_pathFindingInfo = p_pathFindingInfo;
     l_totalPaths = p_totalPaths;
-    l_geographicMapCellPositionBasicArrayList = jm_create_3__hOOI(this, l_geographicMapInterface, l_pathFindingInfo, l_totalPaths);
+    l_geographicMapCellPositionBasicArrayList = jm_create_3__hOOI__xBasicGeographicMap_PathFindingInfo_int(this, l_geographicMapInterface, l_pathFindingInfo, l_totalPaths);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -109,7 +109,7 @@ Global PathGenerator__sv_SINGLETON = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    l_geographicMapCellPositionBasicArrayList = jm_searchTotalPath_3__hOOI(l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths);
+    l_geographicMapCellPositionBasicArrayList = jm_searchTotalPath_3__hOOI__xBasicArrayList_BasicArrayList_int(l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -135,7 +135,7 @@ Global PathGenerator__sv_SINGLETON = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    l_geographicMapCellPositionBasicArrayList = jm_searchTotalPathN_4__hOOIO(l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths, l_multipassState);
+    l_geographicMapCellPositionBasicArrayList = jm_searchTotalPathN_4__hOOIO__xBasicArrayList_BasicArrayList_int_MultipassState(l_geographicPathFinderInterface, l_startPathFindingNodeList, l_endPathFindingNodeList, l_totalPaths, l_multipassState);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -162,12 +162,12 @@ Global PathGenerator__sv_SINGLETON = 0;
 ! jcall PathGenerator__new_0 0
 ! jcall PathGenerator__sget_SINGLETON 0
 ! jcall RuntimeException__new_0 0
-! jcall jm_create_3__hOOI 4
+! jcall jm_create_3__hOOI__xBasicGeographicMap_PathFindingInfo_int 4
 ! jcall jm_getEndPathFindingNodeList_0 1
 ! jcall jm_getPathFinder_0 1
 ! jcall jm_getStartPathFindingNodeList_0 1
-! jcall jm_searchTotalPathN_4__hOOIO 5
-! jcall jm_searchTotalPath_3__hOOI 4
+! jcall jm_searchTotalPathN_4__hOOIO__xBasicArrayList_BasicArrayList_int_MultipassState 5
+! jcall jm_searchTotalPath_3__hOOI__xBasicArrayList_BasicArrayList_int 4
 ! jcall jnew 2
 ! jcall jthrow 1
 

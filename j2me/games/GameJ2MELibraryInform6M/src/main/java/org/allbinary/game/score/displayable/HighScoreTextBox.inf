@@ -96,7 +96,7 @@ Global HighScoreTextBox__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_setCommandListener_1__hO(this, l_cmdListener);
+    jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -182,11 +182,11 @@ Global HighScoreTextBox__sinit = 0;
 ! jfn HighScoreTextBox__m_paint_1__pO 2
 [ HighScoreTextBox__m_paint_1__pO this p_graphics l_graphics;
     l_graphics = p_graphics;
-    CustomTextBox__m_paint_1__hO(this, l_graphics);
+    CustomTextBox__m_paint_1__hO__xGraphics(this, l_graphics);
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_paint_1__hO(HighScoreTextBox__uget_paintable(this), l_graphics);
+    jm_paint_1__hO__xGraphics(HighScoreTextBox__uget_paintable(this), l_graphics);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -217,7 +217,7 @@ Global HighScoreTextBox__sinit = 0;
 ! jcall CustomTextBox__init_8 9
 ! jcall CustomTextBox__m_close_0 1
 ! jcall CustomTextBox__m_open_0 1
-! jcall CustomTextBox__m_paint_1__hO 2
+! jcall CustomTextBox__m_paint_1__hO__xGraphics 2
 ! jcall CustomTextBox__m_update_0 1
 ! jcall Font__s_getDefaultFont_0 0
 ! jcall HighScoreTextBox__clinit 0
@@ -256,11 +256,11 @@ Global HighScoreTextBox__sinit = 0;
 ! jcall jm_isOverScan_0 1
 ! jcall jm_onChangeRepaint_1__hO 2
 ! jcall jm_open_0 1
-! jcall jm_paint_1__hO 2
+! jcall jm_paint_1__hO__xGraphics 2
 ! jcall jm_removeAllCommands_0 1
 ! jcall jm_removeCommand_1__hU 2
 ! jcall jm_saveHighScore_0 1
-! jcall jm_setCommandListener_1__hO 2
+! jcall jm_setCommandListener_1__hO__xCommandListener 2
 ! jcall jm_setString_1__hS 2
 ! jcall jm_submit_1__hO 2
 ! jcall jm_update_0 1

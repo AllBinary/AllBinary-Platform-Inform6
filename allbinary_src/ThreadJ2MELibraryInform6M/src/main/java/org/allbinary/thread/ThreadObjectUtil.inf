@@ -87,7 +87,7 @@ Global ThreadObjectUtil__sv_instance = 0;
 [ ThreadObjectUtil__m_waitObjectFor_2__pOL this p_anyType p_delay l_anyType l_delay;
     l_anyType = p_anyType;
     l_delay = p_delay;
-    jm_waitFor_2__hOL(TsUtil__s_getInstance_0(), l_anyType, l_delay);
+    jm_waitFor_2__hOL__xAny_long(TsUtil__s_getInstance_0(), l_anyType, l_delay);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -121,7 +121,7 @@ Global ThreadObjectUtil__sv_instance = 0;
 ! jcall TsUtil__s_getInstance_0 0
 ! jcall jm_notify_0 1
 ! jcall jm_start_0 1
-! jcall jm_waitFor_2__hOL 3
+! jcall jm_waitFor_2__hOL__xAny_long 3
 ! jcall jm_wait_0 1
 ! jcall jnew 2
 

@@ -96,17 +96,17 @@ Global AnimationFactorySpriteScaleUtil__sv_instance = 0;
         l_scaleX = jr_fdiv((jr_itof(l_scaleWidth)), (jr_itof(l_width)));
         l_scaleY = jr_fdiv((jr_itof(l_scaleHeight)), (jr_itof(l_height)));
         if ((((jr_feq(l_scaleX, $3F800000) && jr_feq(l_scaleY, $3F800000))) || ((jr_feq(l_scaleX, $00000000) || jr_feq(l_scaleY, $00000000))))) {
-            l_scaledImage = jm_addImage_1__hO(AnimationFactorySpriteScaleUtil__uget_openGLUtil(this), l_image);
+            l_scaledImage = jm_addImage_1__hO__xImage(AnimationFactorySpriteScaleUtil__uget_openGLUtil(this), l_image);
             if ((jexc ~= 0)) {
                 return 0;
             }
-            l_sprite = jm_createSprite_3__hOII(l_spriteFactory, l_scaledImage, l_width, l_height);
+            l_sprite = jm_createSprite_3__hOII__xImage_int_int(l_spriteFactory, l_scaledImage, l_width, l_height);
             if ((jexc ~= 0)) {
                 return 0;
             }
         }
         else {
-            if (jm_isCustomScaling_1__hO(AnimationFactorySpriteScaleUtil__uget_openGLESImageExclusionUtil(this), l_image)) {
+            if (jm_isCustomScaling_1__hO__xImage(AnimationFactorySpriteScaleUtil__uget_openGLESImageExclusionUtil(this), l_image)) {
                 l_width2 = jm_round_1__hD(AnimationFactorySpriteScaleUtil__uget_j2seMath(this), jr_fsub(jr_itof((l_scaleWidth)), $3F000000));
                 if ((jexc ~= 0)) {
                     return 0;
@@ -132,18 +132,18 @@ Global AnimationFactorySpriteScaleUtil__sv_instance = 0;
             if ((jexc ~= 0)) {
                 return 0;
             }
-            l_sprite = jm_createSprite_3__hOII(l_spriteFactory, l_scaledImage, jr_d2i((jr_fmul(jr_itof(l_width), l_scaleX))), jr_d2i((jr_fmul(jr_itof(l_height), l_scaleY))));
+            l_sprite = jm_createSprite_3__hOII__xImage_int_int(l_spriteFactory, l_scaledImage, jr_d2i((jr_fmul(jr_itof(l_width), l_scaleX))), jr_d2i((jr_fmul(jr_itof(l_height), l_scaleY))));
             if ((jexc ~= 0)) {
                 return 0;
             }
         }
     }
     else {
-        l_scaledImage = jm_addImage_1__hO(AnimationFactorySpriteScaleUtil__uget_openGLUtil(this), l_image);
+        l_scaledImage = jm_addImage_1__hO__xImage(AnimationFactorySpriteScaleUtil__uget_openGLUtil(this), l_image);
         if ((jexc ~= 0)) {
             return 0;
         }
-        l_sprite = jm_createSprite_3__hOII(l_spriteFactory, l_scaledImage, l_width, l_height);
+        l_sprite = jm_createSprite_3__hOII__xImage_int_int(l_spriteFactory, l_scaledImage, l_width, l_height);
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -176,10 +176,10 @@ Global AnimationFactorySpriteScaleUtil__sv_instance = 0;
 ! jcall OpenGLUtil__s_getInstance_0 0
 ! jcall SpriteFactory__s_getInstance_0 0
 ! jcall jidiv 2
-! jcall jm_addImage_1__hO 2
+! jcall jm_addImage_1__hO__xImage 2
 ! jcall jm_createImage2_7__hOODDDDZ 8
-! jcall jm_createSprite_3__hOII 4
-! jcall jm_isCustomScaling_1__hO 2
+! jcall jm_createSprite_3__hOII__xImage_int_int 4
+! jcall jm_isCustomScaling_1__hO__xImage 2
 ! jcall jm_round_1__hD 2
 ! jcall jnew 2
 ! jcall jr_d2i 1

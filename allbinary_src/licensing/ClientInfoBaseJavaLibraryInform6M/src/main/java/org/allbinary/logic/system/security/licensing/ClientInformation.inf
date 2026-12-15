@@ -173,7 +173,7 @@ Global ClientInformation__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    l_hardwareInterface = jm_getInstance_1__hO(SystemHardwareFactory__s_getInstance_0(), l_genericOperatingSystem);
+    l_hardwareInterface = jm_getInstance_1__hO__xGenericOperatingSystem(SystemHardwareFactory__s_getInstance_0(), l_genericOperatingSystem);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -202,7 +202,7 @@ Global ClientInformation__sinit = 0;
     return 0;
 ];
 ! jfn ClientInformation__m_isLargerOrDifferentServerList_1__pO 2
-[ ClientInformation__m_isLargerOrDifferentServerList_1__pO this p_list l_list l_size l_currentSize l_index jfirst_N89900 l_newServerName l_index2 jfirst_N89982 l_nextOldServerName;
+[ ClientInformation__m_isLargerOrDifferentServerList_1__pO this p_list l_list l_size l_currentSize l_index jfirst_N89949 l_newServerName l_index2 jfirst_N90031 l_nextOldServerName;
     l_list = p_list;
     l_size = (jm_size_0(l_list) - 1);
     if ((jexc ~= 0)) {
@@ -216,12 +216,12 @@ Global ClientInformation__sinit = 0;
         return 1;
     }
     l_index = l_size;
-    jfirst_N89900 = 1;
+    jfirst_N89949 = 1;
     while (1) {
-        if ((~~ jfirst_N89900)) {
+        if ((~~ jfirst_N89949)) {
             l_index = (l_index - 1);
         }
-        jfirst_N89900 = 0;
+        jfirst_N89949 = 0;
         if ((~~ (l_index >= 0))) {
             break;
         }
@@ -230,12 +230,12 @@ Global ClientInformation__sinit = 0;
             break;
         }
         l_index2 = l_currentSize;
-        jfirst_N89982 = 1;
+        jfirst_N90031 = 1;
         while (1) {
-            if ((~~ jfirst_N89982)) {
+            if ((~~ jfirst_N90031)) {
                 l_index2 = (l_index2 - 1);
             }
-            jfirst_N89982 = 0;
+            jfirst_N90031 = 0;
             if ((~~ (l_index2 >= 0))) {
                 break;
             }
@@ -348,7 +348,7 @@ Global ClientInformation__sinit = 0;
 ! jcall jm_createHashtable_0 1
 ! jcall jm_getArch_0 1
 ! jcall jm_getImmutableInstance_0 1
-! jcall jm_getInstance_1__hO 2
+! jcall jm_getInstance_1__hO__xGenericOperatingSystem 2
 ! jcall jm_getLicenseId_0 1
 ! jcall jm_getName_0 1
 ! jcall jm_getOperatingSystemInterface_0 1

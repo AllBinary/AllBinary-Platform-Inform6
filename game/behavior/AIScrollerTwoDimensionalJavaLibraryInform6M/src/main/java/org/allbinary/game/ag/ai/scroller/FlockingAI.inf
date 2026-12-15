@@ -50,7 +50,7 @@ Global FlockingAI__sinit = 0;
     return 0;
 ];
 ! jfn FlockingAI__m_processAI_1__pO 2
-[ FlockingAI__m_processAI_1__pO this p_allBinaryLayerManager l_allBinaryLayerManager l_maxDistance l_farAllbinaryLayer l_groupLayerManagerListener l_list l_size l_allBinaryLayer l_ownerLayerInterface l_index jfirst_N80771 l_distance;
+[ FlockingAI__m_processAI_1__pO this p_allBinaryLayerManager l_allBinaryLayerManager l_maxDistance l_farAllbinaryLayer l_groupLayerManagerListener l_list l_size l_allBinaryLayer l_ownerLayerInterface l_index jfirst_N80907 l_distance;
     l_allBinaryLayerManager = p_allBinaryLayerManager;
     l_maxDistance = 0;
     l_farAllbinaryLayer = AllBinaryLayer__sget_NULL_ALLBINARY_LAYER();
@@ -69,12 +69,12 @@ Global FlockingAI__sinit = 0;
     l_allBinaryLayer = 0;
     l_ownerLayerInterface = 0;
     l_index = 0;
-    jfirst_N80771 = 1;
+    jfirst_N80907 = 1;
     while (1) {
-        if ((~~ jfirst_N80771)) {
+        if ((~~ jfirst_N80907)) {
             l_index = (l_index + 1);
         }
-        jfirst_N80771 = 0;
+        jfirst_N80907 = 0;
         if ((~~ (l_index < l_size))) {
             break;
         }
@@ -83,7 +83,7 @@ Global FlockingAI__sinit = 0;
             break;
         }
         if ((jm_getType_0(l_allBinaryLayer) ~= WeaponLayer__s_getStaticType_0())) {
-            l_distance = jm_getXYDistance_1__hO(this, l_allBinaryLayer);
+            l_distance = jm_getXYDistance_1__hO__xAllBinaryLayer(this, l_allBinaryLayer);
             if ((jexc ~= 0)) {
                 break;
             }
@@ -186,7 +186,7 @@ Global FlockingAI__sinit = 0;
 ! jcall jm_getOwnerLayerInterface_0 1
 ! jcall jm_getType_0 1
 ! jcall jm_getXP_0 1
-! jcall jm_getXYDistance_1__hO 2
+! jcall jm_getXYDistance_1__hO__xAllBinaryLayer 2
 ! jcall jm_getYP_0 1
 ! jcall jm_get_1__hI 2
 ! jcall jm_get_1__hU 2

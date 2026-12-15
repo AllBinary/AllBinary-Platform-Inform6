@@ -158,7 +158,7 @@ Global GameConfigurationCentral__sv_SINGLETON = 0;
         if ((jexc ~= 0)) {
             break;
         }
-        jm_loadAll_1__hO(l_keyValuePersistance, l_abeClientInformation);
+        jm_loadAll_1__hO__xAbeClientInformationInterface(l_keyValuePersistance, l_abeClientInformation);
         if ((jexc ~= 0)) {
             break;
         }
@@ -175,7 +175,7 @@ Global GameConfigurationCentral__sv_SINGLETON = 0;
             if ((jexc ~= 0)) {
                 break;
             }
-            l_value = jm_get_1__hO(l_hashtable, l_anyType);
+            l_value = jm_get_1__hO__xAny(l_hashtable, l_anyType);
             if ((jexc ~= 0)) {
                 break;
             }
@@ -519,9 +519,9 @@ Global GameConfigurationCentral__sv_SINGLETON = 0;
 ! jcall jm_getName_0 1
 ! jcall jm_getValue_0 1
 ! jcall jm_get_1__hI 2
-! jcall jm_get_1__hO 2
+! jcall jm_get_1__hO__xAny 2
 ! jcall jm_intValue_0 1
-! jcall jm_loadAll_1__hO 2
+! jcall jm_loadAll_1__hO__xAbeClientInformationInterface 2
 ! jcall jm_putF_3__hSOS 4
 ! jcall jm_put_4__hSOSU 5
 ! jcall jm_setValue_1__hU 2

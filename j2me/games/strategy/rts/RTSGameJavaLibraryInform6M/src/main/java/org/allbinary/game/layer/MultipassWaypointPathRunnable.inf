@@ -192,7 +192,7 @@ Global MultipassWaypointPathRunnable__sinit = 0;
                 break;
             }
         }
-        MultipassWaypointPathRunnable__uset_pathFindingInfo(this, jm_getPathFindingInfo_1__hO(jm_getWaypoint_0(jm_getWaypointBehavior_0(MultipassWaypointPathRunnable__uget_targetPathFindingLayer(this))), l_geographicMapCellPosition));
+        MultipassWaypointPathRunnable__uset_pathFindingInfo(this, jm_getPathFindingInfo_1__hO__xGeographicMapCellPosition(jm_getWaypoint_0(jm_getWaypointBehavior_0(MultipassWaypointPathRunnable__uget_targetPathFindingLayer(this))), l_geographicMapCellPosition));
         if ((jexc ~= 0)) {
             break;
         }
@@ -327,7 +327,7 @@ Global MultipassWaypointPathRunnable__sinit = 0;
     return 0;
     return 0;
 ];
-! jclass FirstRunnable extends WaypointPathRunnableBase
+! jclass FirstRunnable extends ARunnable
 ! jfield FirstRunnable jouter multipassWaypointPathRunnable
 ! jouter FirstRunnable MultipassWaypointPathRunnable
 Global FirstRunnable__sinit = 0;
@@ -337,7 +337,7 @@ Global FirstRunnable__sinit = 0;
         return 0;
     }
     FirstRunnable__sinit = 1;
-    WaypointPathRunnableBase__clinit();
+    ARunnable__clinit();
     return 0;
     return 0;
 ];
@@ -346,39 +346,40 @@ Global FirstRunnable__sinit = 0;
     return 0;
     return 0;
 ];
-! jfn MultipassWaypointPathRunnable__init_1 2
-[ MultipassWaypointPathRunnable__init_1 this p_multipassWaypointPathRunnable l_multipassWaypointPathRunnable;
+! jfn FirstRunnable__init_2 3
+[ FirstRunnable__init_2 this p_jouter p_multipassWaypointPathRunnable l_multipassWaypointPathRunnable;
+    FirstRunnable__uset_jouter(this, p_jouter);
     l_multipassWaypointPathRunnable = p_multipassWaypointPathRunnable;
-    WaypointPathRunnableBase__init_0(this);
+    ARunnable__init_0(this);
     if ((jexc ~= 0)) {
         return 0;
     }
-    MultipassWaypointPathRunnable__initFields(this);
-    MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable(this, l_multipassWaypointPathRunnable);
+    FirstRunnable__initFields(this);
+    FirstRunnable__uset_multipassWaypointPathRunnable(this, l_multipassWaypointPathRunnable);
     return 0;
     return 0;
 ];
-! jfn MultipassWaypointPathRunnable__new_1 1
-[ MultipassWaypointPathRunnable__new_1 p_multipassWaypointPathRunnable this;
-    MultipassWaypointPathRunnable__clinit();
-    this = jnew(jcid_MultipassWaypointPathRunnable, jsize_MultipassWaypointPathRunnable);
-    MultipassWaypointPathRunnable__init_1(this, p_multipassWaypointPathRunnable);
+! jfn FirstRunnable__new_2 2
+[ FirstRunnable__new_2 p_jouter p_multipassWaypointPathRunnable this;
+    FirstRunnable__clinit();
+    this = jnew(jcid_FirstRunnable, jsize_FirstRunnable);
+    FirstRunnable__init_2(this, p_jouter, p_multipassWaypointPathRunnable);
     if ((jexc ~= 0)) {
         return 0;
     }
     return this;
     return 0;
 ];
-! jfn MultipassWaypointPathRunnable__m_run_0 1
-[ MultipassWaypointPathRunnable__m_run_0 this;
-    jm_processFirstRunnable_0(MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable(this));
+! jfn FirstRunnable__m_run_0 1
+[ FirstRunnable__m_run_0 this;
+    jm_processFirstRunnable_0(FirstRunnable__uget_multipassWaypointPathRunnable(this));
     if ((jexc ~= 0)) {
         return 0;
     }
     return 0;
     return 0;
 ];
-! jclass SecondRunnable extends WaypointPathRunnableBase
+! jclass SecondRunnable extends ARunnable
 ! jfield SecondRunnable jouter multipassWaypointPathRunnable
 ! jouter SecondRunnable MultipassWaypointPathRunnable
 Global SecondRunnable__sinit = 0;
@@ -388,7 +389,7 @@ Global SecondRunnable__sinit = 0;
         return 0;
     }
     SecondRunnable__sinit = 1;
-    WaypointPathRunnableBase__clinit();
+    ARunnable__clinit();
     return 0;
     return 0;
 ];
@@ -397,39 +398,40 @@ Global SecondRunnable__sinit = 0;
     return 0;
     return 0;
 ];
-! jfn MultipassWaypointPathRunnable__init_1 2
-[ MultipassWaypointPathRunnable__init_1 this p_multipassWaypointPathRunnable l_multipassWaypointPathRunnable;
+! jfn SecondRunnable__init_2 3
+[ SecondRunnable__init_2 this p_jouter p_multipassWaypointPathRunnable l_multipassWaypointPathRunnable;
+    SecondRunnable__uset_jouter(this, p_jouter);
     l_multipassWaypointPathRunnable = p_multipassWaypointPathRunnable;
-    WaypointPathRunnableBase__init_0(this);
+    ARunnable__init_0(this);
     if ((jexc ~= 0)) {
         return 0;
     }
-    MultipassWaypointPathRunnable__initFields(this);
-    MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable(this, l_multipassWaypointPathRunnable);
+    SecondRunnable__initFields(this);
+    SecondRunnable__uset_multipassWaypointPathRunnable(this, l_multipassWaypointPathRunnable);
     return 0;
     return 0;
 ];
-! jfn MultipassWaypointPathRunnable__new_1 1
-[ MultipassWaypointPathRunnable__new_1 p_multipassWaypointPathRunnable this;
-    MultipassWaypointPathRunnable__clinit();
-    this = jnew(jcid_MultipassWaypointPathRunnable, jsize_MultipassWaypointPathRunnable);
-    MultipassWaypointPathRunnable__init_1(this, p_multipassWaypointPathRunnable);
+! jfn SecondRunnable__new_2 2
+[ SecondRunnable__new_2 p_jouter p_multipassWaypointPathRunnable this;
+    SecondRunnable__clinit();
+    this = jnew(jcid_SecondRunnable, jsize_SecondRunnable);
+    SecondRunnable__init_2(this, p_jouter, p_multipassWaypointPathRunnable);
     if ((jexc ~= 0)) {
         return 0;
     }
     return this;
     return 0;
 ];
-! jfn MultipassWaypointPathRunnable__m_run_0 1
-[ MultipassWaypointPathRunnable__m_run_0 this;
-    jm_processSecondRunnable_0(MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable(this));
+! jfn SecondRunnable__m_run_0 1
+[ SecondRunnable__m_run_0 this;
+    jm_processSecondRunnable_0(SecondRunnable__uget_multipassWaypointPathRunnable(this));
     if ((jexc ~= 0)) {
         return 0;
     }
     return 0;
     return 0;
 ];
-! jclass EndRunnable extends WaypointPathRunnableBase
+! jclass EndRunnable extends ARunnable
 ! jfield EndRunnable jouter multipassWaypointPathRunnable
 ! jouter EndRunnable MultipassWaypointPathRunnable
 Global EndRunnable__sinit = 0;
@@ -439,7 +441,7 @@ Global EndRunnable__sinit = 0;
         return 0;
     }
     EndRunnable__sinit = 1;
-    WaypointPathRunnableBase__clinit();
+    ARunnable__clinit();
     return 0;
     return 0;
 ];
@@ -448,32 +450,33 @@ Global EndRunnable__sinit = 0;
     return 0;
     return 0;
 ];
-! jfn MultipassWaypointPathRunnable__init_1 2
-[ MultipassWaypointPathRunnable__init_1 this p_multipassWaypointPathRunnable l_multipassWaypointPathRunnable;
+! jfn EndRunnable__init_2 3
+[ EndRunnable__init_2 this p_jouter p_multipassWaypointPathRunnable l_multipassWaypointPathRunnable;
+    EndRunnable__uset_jouter(this, p_jouter);
     l_multipassWaypointPathRunnable = p_multipassWaypointPathRunnable;
-    WaypointPathRunnableBase__init_0(this);
+    ARunnable__init_0(this);
     if ((jexc ~= 0)) {
         return 0;
     }
-    MultipassWaypointPathRunnable__initFields(this);
-    MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable(this, l_multipassWaypointPathRunnable);
+    EndRunnable__initFields(this);
+    EndRunnable__uset_multipassWaypointPathRunnable(this, l_multipassWaypointPathRunnable);
     return 0;
     return 0;
 ];
-! jfn MultipassWaypointPathRunnable__new_1 1
-[ MultipassWaypointPathRunnable__new_1 p_multipassWaypointPathRunnable this;
-    MultipassWaypointPathRunnable__clinit();
-    this = jnew(jcid_MultipassWaypointPathRunnable, jsize_MultipassWaypointPathRunnable);
-    MultipassWaypointPathRunnable__init_1(this, p_multipassWaypointPathRunnable);
+! jfn EndRunnable__new_2 2
+[ EndRunnable__new_2 p_jouter p_multipassWaypointPathRunnable this;
+    EndRunnable__clinit();
+    this = jnew(jcid_EndRunnable, jsize_EndRunnable);
+    EndRunnable__init_2(this, p_jouter, p_multipassWaypointPathRunnable);
     if ((jexc ~= 0)) {
         return 0;
     }
     return this;
     return 0;
 ];
-! jfn MultipassWaypointPathRunnable__m_run_0 1
-[ MultipassWaypointPathRunnable__m_run_0 this;
-    jm_processEndRunnable_0(MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable(this));
+! jfn EndRunnable__m_run_0 1
+[ EndRunnable__m_run_0 this;
+    jm_processEndRunnable_0(EndRunnable__uget_multipassWaypointPathRunnable(this));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -518,12 +521,25 @@ Global EndRunnable__sinit = 0;
     return 0;
 ];
 ! jstr jls_e2e492a3ba733437 83 104 111 117 108 100 32 110 101 118 101 114 32 98 101 32 114 117 110 110 105 110 103 32 104 101 114 101
+! jcall ARunnable__clinit 0
 ! jcall ARunnable__init_0 1
 ! jcall BasicArrayListUtil__s_getInstance_0 0
 ! jcall CommonStrings__s_getInstance_0 0
+! jcall EndRunnable__clinit 0
+! jcall EndRunnable__initFields 1
+! jcall EndRunnable__init_2 3
 ! jcall EndRunnable__new_2 2
+! jcall EndRunnable__uget_multipassWaypointPathRunnable 1
+! jcall EndRunnable__uset_jouter 2
+! jcall EndRunnable__uset_multipassWaypointPathRunnable 2
 ! jcall Exception__new_1 1
+! jcall FirstRunnable__clinit 0
+! jcall FirstRunnable__initFields 1
+! jcall FirstRunnable__init_2 3
 ! jcall FirstRunnable__new_2 2
+! jcall FirstRunnable__uget_multipassWaypointPathRunnable 1
+! jcall FirstRunnable__uset_jouter 2
+! jcall FirstRunnable__uset_multipassWaypointPathRunnable 2
 ! jcall LogUtil__s_getInstance_0 0
 ! jcall MultipassState__new_0 0
 ! jcall MultipassWaypointPathRunnable_1__initFields 1
@@ -532,7 +548,6 @@ Global EndRunnable__sinit = 0;
 ! jcall MultipassWaypointPathRunnable__clinit 0
 ! jcall MultipassWaypointPathRunnable__initFields 1
 ! jcall MultipassWaypointPathRunnable__init_0 1
-! jcall MultipassWaypointPathRunnable__init_1 2
 ! jcall MultipassWaypointPathRunnable__uget_ALREADY_ENDED_RUNNABLE 1
 ! jcall MultipassWaypointPathRunnable__uget_END_RUNNABLE 1
 ! jcall MultipassWaypointPathRunnable__uget_FIRST_RUNNABLE 1
@@ -543,7 +558,6 @@ Global EndRunnable__sinit = 0;
 ! jcall MultipassWaypointPathRunnable__uget_list 1
 ! jcall MultipassWaypointPathRunnable__uget_logUtil 1
 ! jcall MultipassWaypointPathRunnable__uget_multipassState 1
-! jcall MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable 1
 ! jcall MultipassWaypointPathRunnable__uget_pathFindingInfo 1
 ! jcall MultipassWaypointPathRunnable__uget_pathFindingLayer 1
 ! jcall MultipassWaypointPathRunnable__uget_runningP 1
@@ -558,12 +572,17 @@ Global EndRunnable__sinit = 0;
 ! jcall MultipassWaypointPathRunnable__uset_list 2
 ! jcall MultipassWaypointPathRunnable__uset_logUtil 2
 ! jcall MultipassWaypointPathRunnable__uset_multipassState 2
-! jcall MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable 2
 ! jcall MultipassWaypointPathRunnable__uset_pathFindingInfo 2
 ! jcall MultipassWaypointPathRunnable__uset_runningP 2
 ! jcall NullUtil__s_getInstance_0 0
 ! jcall RuntimeException__new_0 0
+! jcall SecondRunnable__clinit 0
+! jcall SecondRunnable__initFields 1
+! jcall SecondRunnable__init_2 3
 ! jcall SecondRunnable__new_2 2
+! jcall SecondRunnable__uget_multipassWaypointPathRunnable 1
+! jcall SecondRunnable__uset_jouter 2
+! jcall SecondRunnable__uset_multipassWaypointPathRunnable 2
 ! jcall WaypointPathRunnableBase__clinit 0
 ! jcall WaypointPathRunnableBase__init_0 1
 ! jcall jgetf_EXCEPTION 1
@@ -573,7 +592,7 @@ Global EndRunnable__sinit = 0;
 ! jcall jm_finish_0 1
 ! jcall jm_getCurrentGeographicMapCellPosition_0 1
 ! jcall jm_getImmutableInstance_0 1
-! jcall jm_getPathFindingInfo_1__hO 2
+! jcall jm_getPathFindingInfo_1__hO__xGeographicMapCellPosition 2
 ! jcall jm_getPathsList_3__hOOO 4
 ! jcall jm_getWaypointBehavior_0 1
 ! jcall jm_getWaypointRunnableLogHelper_0 1

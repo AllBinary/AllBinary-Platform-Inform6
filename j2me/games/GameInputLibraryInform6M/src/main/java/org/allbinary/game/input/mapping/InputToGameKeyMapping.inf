@@ -91,14 +91,14 @@ Global InputToGameKeyMapping__sv_instance = 0;
     return 0;
 ];
 ! jfn InputToGameKeyMapping__m_clear_0 1
-[ InputToGameKeyMapping__m_clear_0 this l_index jfirst_N75509;
+[ InputToGameKeyMapping__m_clear_0 this l_index jfirst_N75587;
     l_index = (jr_alen(InputToGameKeyMapping__uget_platformToGameKeyMapping(this)) - 1);
-    jfirst_N75509 = 1;
+    jfirst_N75587 = 1;
     while (1) {
-        if ((~~ jfirst_N75509)) {
+        if ((~~ jfirst_N75587)) {
             l_index = (l_index - 1);
         }
-        jfirst_N75509 = 0;
+        jfirst_N75587 = 0;
         if ((~~ (l_index >= 0))) {
             break;
         }
@@ -127,15 +127,15 @@ Global InputToGameKeyMapping__sv_instance = 0;
     return 0;
 ];
 ! jfn InputToGameKeyMapping__m_addMapping_1__pO 2
-[ InputToGameKeyMapping__m_addMapping_1__pO this p_inputToGameKeyMapping l_inputToGameKeyMapping l_index jfirst_N75745 l_input;
+[ InputToGameKeyMapping__m_addMapping_1__pO this p_inputToGameKeyMapping l_inputToGameKeyMapping l_index jfirst_N75823 l_input;
     l_inputToGameKeyMapping = p_inputToGameKeyMapping;
     l_index = (jm_getMaxMappable_0(l_inputToGameKeyMapping) - 1);
-    jfirst_N75745 = 1;
+    jfirst_N75823 = 1;
     while (1) {
-        if ((~~ jfirst_N75745)) {
+        if ((~~ jfirst_N75823)) {
             l_index = (l_index - 1);
         }
-        jfirst_N75745 = 0;
+        jfirst_N75823 = 0;
         if ((~~ (l_index >= 0))) {
             break;
         }
@@ -144,7 +144,7 @@ Global InputToGameKeyMapping__sv_instance = 0;
             break;
         }
         if ((l_input ~= jgetf_NONE(InputToGameKeyMapping__uget_gameKeyFactory(this)))) {
-            jm_addAll_2__hOU(this, l_input, jm_getMappedInput_1__hO(l_inputToGameKeyMapping, l_input));
+            jm_addAll_2__hOU(this, l_input, jm_getMappedInput_1__hO__xInput(l_inputToGameKeyMapping, l_input));
             if ((jexc ~= 0)) {
                 break;
             }
@@ -157,16 +157,16 @@ Global InputToGameKeyMapping__sv_instance = 0;
     return 0;
 ];
 ! jfn InputToGameKeyMapping__m_addAll_2__pOO 3
-[ InputToGameKeyMapping__m_addAll_2__pOO this p_input p_list l_input l_list l_index jfirst_N76064 l_mappedToInput;
+[ InputToGameKeyMapping__m_addAll_2__pOO this p_input p_list l_input l_list l_index jfirst_N76142 l_mappedToInput;
     l_input = p_input;
     l_list = p_list;
     l_index = (jm_size_0(l_list) - 1);
-    jfirst_N76064 = 1;
+    jfirst_N76142 = 1;
     while (1) {
-        if ((~~ jfirst_N76064)) {
+        if ((~~ jfirst_N76142)) {
             l_index = (l_index - 1);
         }
-        jfirst_N76064 = 0;
+        jfirst_N76142 = 0;
         if ((~~ (l_index >= 0))) {
             break;
         }
@@ -174,7 +174,7 @@ Global InputToGameKeyMapping__sv_instance = 0;
         if ((jexc ~= 0)) {
             break;
         }
-        jm_add_2__hOO(this, l_input, l_mappedToInput);
+        jm_add_2__hOO__xInput_Input(this, l_input, l_mappedToInput);
         if ((jexc ~= 0)) {
             break;
         }
@@ -189,11 +189,11 @@ Global InputToGameKeyMapping__sv_instance = 0;
 [ InputToGameKeyMapping__m_add_2__pOO this p_input p_mappedToInput l_input l_mappedToInput;
     l_input = p_input;
     l_mappedToInput = p_mappedToInput;
-    InputMapping__m_add_2__hOO(this, l_input, l_mappedToInput);
+    InputMapping__m_add_2__hOO__xInput_Input(this, l_input, l_mappedToInput);
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_set_2__hOO(this, l_input, l_mappedToInput);
+    jm_set_2__hOO__xInput_Input(this, l_input, l_mappedToInput);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -204,11 +204,11 @@ Global InputToGameKeyMapping__sv_instance = 0;
 [ InputToGameKeyMapping__m_remove_2__pOO this p_input p_mappedToInput l_input l_mappedToInput;
     l_input = p_input;
     l_mappedToInput = p_mappedToInput;
-    jm_putF_3__hSOS(InputToGameKeyMapping__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_input)), jr_str(jr_lit(jls_00a00d4ea91014b6))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_mappedToInput))), this, jr_str(jr_lit(jls_4afe12947cc89cdc)));
+    jm_putF_3__hSOS(InputToGameKeyMapping__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO__xInput(StringUtil__s_getInstance_0(), l_input)), jr_str(jr_lit(jls_00a00d4ea91014b6))), jm_toString_1__hO__xInput(StringUtil__s_getInstance_0(), l_mappedToInput))), this, jr_str(jr_lit(jls_4afe12947cc89cdc)));
     if ((jexc ~= 0)) {
         return 0;
     }
-    InputMapping__m_remove_2__hOO(this, l_input, l_mappedToInput);
+    InputMapping__m_remove_2__hOO__xInput_Input(this, l_input, l_mappedToInput);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -243,7 +243,7 @@ Global InputToGameKeyMapping__sv_instance = 0;
     return 0;
 ];
 ! jfn InputToGameKeyMapping__m_getReverseInstance_1__pI 2
-[ InputToGameKeyMapping__m_getReverseInstance_1__pI this p_id l_id l_list l_inputFactory l_index jfirst_N77178 l_input;
+[ InputToGameKeyMapping__m_getReverseInstance_1__pI this p_id l_id l_list l_inputFactory l_index jfirst_N77256 l_input;
     l_id = p_id;
     l_list = BasicArrayListD__new_0();
     if ((jexc ~= 0)) {
@@ -254,12 +254,12 @@ Global InputToGameKeyMapping__sv_instance = 0;
         return 0;
     }
     l_index = 0;
-    jfirst_N77178 = 1;
+    jfirst_N77256 = 1;
     while (1) {
-        if ((~~ jfirst_N77178)) {
+        if ((~~ jfirst_N77256)) {
             l_index = (l_index + 1);
         }
-        jfirst_N77178 = 0;
+        jfirst_N77256 = 0;
         if ((~~ (l_index < jr_alen(InputToGameKeyMapping__uget_platformToGameKeyMapping(this))))) {
             break;
         }
@@ -269,7 +269,7 @@ Global InputToGameKeyMapping__sv_instance = 0;
                 break;
             }
             if ((l_input ~= 0)) {
-                jm_add_1__hO(l_list, l_input);
+                jm_add_1__hO__xInput(l_list, l_input);
                 if ((jexc ~= 0)) {
                     break;
                 }
@@ -315,14 +315,14 @@ Global InputToGameKeyMapping__sv_instance = 0;
     return 0;
 ];
 ! jfn InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO 2
-[ InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO this p_canvas l_canvas l_nextKey l_smallestKey l_index jfirst_N78087;
+[ InputToGameKeyMapping__m_getSmallestCanvasGameKeyCode_1__pO this p_canvas l_canvas l_nextKey l_smallestKey l_index jfirst_N78165;
     l_canvas = p_canvas;
     l_nextKey = 0;
     l_smallestKey = 0;
     l_index = jr_alen(InputToGameKeyMapping__uget_mappedGameKeys(this));
-    jfirst_N78087 = 1;
+    jfirst_N78165 = 1;
     while (1) {
-        jfirst_N78087 = 0;
+        jfirst_N78165 = 0;
         if ((~~ ((--l_index) >= 0))) {
             break;
         }
@@ -342,14 +342,14 @@ Global InputToGameKeyMapping__sv_instance = 0;
     return 0;
 ];
 ! jfn InputToGameKeyMapping__m_init_1__pO 2
-[ InputToGameKeyMapping__m_init_1__pO this p_canvas l_canvas l_negativePlatformToGameKeyMapping l_smallestKey l_index jfirst_N78612 jfirst_N78762 l_t;
+[ InputToGameKeyMapping__m_init_1__pO this p_canvas l_canvas l_negativePlatformToGameKeyMapping l_smallestKey l_index jfirst_N78690 jfirst_N78840 l_t;
     l_canvas = p_canvas;
     while (1) {
         l_negativePlatformToGameKeyMapping = jr_newArray(0);
         if ((jexc ~= 0)) {
             break;
         }
-        l_smallestKey = jm_getSmallestCanvasGameKeyCode_1__hO(this, l_canvas);
+        l_smallestKey = jm_getSmallestCanvasGameKeyCode_1__hO__xCanvas(this, l_canvas);
         if ((jexc ~= 0)) {
             break;
         }
@@ -363,9 +363,9 @@ Global InputToGameKeyMapping__sv_instance = 0;
                 break;
             }
             l_index = jr_alen(l_negativePlatformToGameKeyMapping);
-            jfirst_N78612 = 1;
+            jfirst_N78690 = 1;
             while (1) {
-                jfirst_N78612 = 0;
+                jfirst_N78690 = 0;
                 if ((~~ ((--l_index) >= 0))) {
                     break;
                 }
@@ -380,9 +380,9 @@ Global InputToGameKeyMapping__sv_instance = 0;
             InputToGameKeyMapping__uset_negativePlatformToGameKeyMapping(this, l_negativePlatformToGameKeyMapping);
         }
         l_index = jr_alen(InputToGameKeyMapping__uget_mappedGameKeys(this));
-        jfirst_N78762 = 1;
+        jfirst_N78840 = 1;
         while (1) {
-            jfirst_N78762 = 0;
+            jfirst_N78840 = 0;
             if ((~~ ((--l_index) >= 0))) {
                 break;
             }
@@ -451,9 +451,9 @@ Global InputToGameKeyMapping__sv_instance = 0;
 ! jcall InputFactory__s_getInstance_0 0
 ! jcall InputMapping__clinit 0
 ! jcall InputMapping__init_0 1
-! jcall InputMapping__m_add_2__hOO 3
+! jcall InputMapping__m_add_2__hOO__xInput_Input 3
 ! jcall InputMapping__m_removeAll_0 1
-! jcall InputMapping__m_remove_2__hOO 3
+! jcall InputMapping__m_remove_2__hOO__xInput_Input 3
 ! jcall InputToGameKeyMapping__clinit 0
 ! jcall InputToGameKeyMapping__initFields 1
 ! jcall InputToGameKeyMapping__init_0 1
@@ -489,8 +489,8 @@ Global InputToGameKeyMapping__sv_instance = 0;
 ! jcall jgetf_UP 1
 ! jcall jgetf_objectArray 1
 ! jcall jm_addAll_2__hOU 3
-! jcall jm_add_1__hO 2
-! jcall jm_add_2__hOO 3
+! jcall jm_add_1__hO__xInput 2
+! jcall jm_add_2__hOO__xInput_Input 3
 ! jcall jm_append_1__hS 2
 ! jcall jm_appendint_1__hI 2
 ! jcall jm_clear_0 1
@@ -498,17 +498,17 @@ Global InputToGameKeyMapping__sv_instance = 0;
 ! jcall jm_getInstanceById_1__hI 2
 ! jcall jm_getInstance_1__hI 2
 ! jcall jm_getKeyCode_1__hI 2
-! jcall jm_getMappedInput_1__hO 2
+! jcall jm_getMappedInput_1__hO__xInput 2
 ! jcall jm_getMaxMappable_0 1
-! jcall jm_getSmallestCanvasGameKeyCode_1__hO 2
+! jcall jm_getSmallestCanvasGameKeyCode_1__hO__xCanvas 2
 ! jcall jm_initGameKey_2__hOO 3
 ! jcall jm_putF_3__hSOS 4
 ! jcall jm_put_4__hSOSU 5
-! jcall jm_set_2__hOO 3
+! jcall jm_set_2__hOO__xInput_Input 3
 ! jcall jm_set_2__hOU 3
 ! jcall jm_size_0 1
 ! jcall jm_toString_0 1
-! jcall jm_toString_1__hO 2
+! jcall jm_toString_1__hO__xInput 2
 ! jcall jnew 2
 ! jcall jr_aget 2
 ! jcall jr_ai4 6

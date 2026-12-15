@@ -42,7 +42,7 @@ Global GameDifficultyOptions__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_initCommands_1__hO(this, l_commandListener);
+    jm_initCommands_1__hO__xCommandListener(this, l_commandListener);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -118,7 +118,7 @@ Global GameDifficultyOptions__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_setCommandListener_1__hO(this, l_cmdListener);
+    jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -147,7 +147,7 @@ Global GameDifficultyOptions__sinit = 0;
     l_list = p_list;
     l_name = p_name;
     l_option = p_option;
-    l_choiceGroup = jm_getChoiceGroup_3__hOSI(this, l_list, l_name, l_option);
+    l_choiceGroup = jm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int(this, l_list, l_name, l_option);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -165,7 +165,7 @@ Global GameDifficultyOptions__sinit = 0;
     return 0;
 ];
 ! jfn GameDifficultyOptions__m_getChoiceGroup_3__pOSI 4
-[ GameDifficultyOptions__m_getChoiceGroup_3__pOSI this p_list p_name p_option l_list l_name l_option l_METHOD_NAME l_NAME_c1 l_choiceGroup l_size l_anyType l_index jfirst_N80069;
+[ GameDifficultyOptions__m_getChoiceGroup_3__pOSI this p_list p_name p_option l_list l_name l_option l_METHOD_NAME l_NAME_c1 l_choiceGroup l_size l_anyType l_index jfirst_N80178;
     l_list = p_list;
     l_name = p_name;
     l_option = p_option;
@@ -181,12 +181,12 @@ Global GameDifficultyOptions__sinit = 0;
     }
     l_anyType = 0;
     l_index = 0;
-    jfirst_N80069 = 1;
+    jfirst_N80178 = 1;
     while (1) {
-        if ((~~ jfirst_N80069)) {
+        if ((~~ jfirst_N80178)) {
             l_index = (l_index + 1);
         }
-        jfirst_N80069 = 0;
+        jfirst_N80178 = 0;
         if ((~~ (l_index < l_size))) {
             break;
         }
@@ -286,18 +286,18 @@ Global GameDifficultyOptions__sinit = 0;
 ! jcall jm_append_2__hSU 3
 ! jcall jm_deleteAll_0 1
 ! jcall jm_getArrayInstance_0 1
-! jcall jm_getChoiceGroup_3__hOSI 4
+! jcall jm_getChoiceGroup_3__hOSI__xBasicArrayList_String_int 4
 ! jcall jm_getLevel_0 1
 ! jcall jm_getSelectedId_0 1
 ! jcall jm_getSelectedIndex_0 1
 ! jcall jm_getString_1__hI 2
 ! jcall jm_get_1__hI 2
-! jcall jm_initCommands_1__hO 2
+! jcall jm_initCommands_1__hO__xCommandListener 2
 ! jcall jm_intValue_0 1
 ! jcall jm_putF_3__hSOS 4
 ! jcall jm_removeAllCommands_0 1
 ! jcall jm_save_0 1
-! jcall jm_setCommandListener_1__hO 2
+! jcall jm_setCommandListener_1__hO__xCommandListener 2
 ! jcall jm_setLevel_1__hI 2
 ! jcall jm_setSelectedId_1__hI 2
 ! jcall jm_setSelectedIndex_2__hIZ 3

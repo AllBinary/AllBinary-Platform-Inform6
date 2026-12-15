@@ -74,7 +74,7 @@ Global MotionGestureEvent__sv_HASHCODE = 0;
     }
     MotionGestureEvent__initFields(this);
     MotionGestureEvent__uset_id(this, l_id);
-    jm_setMotionGesture_1__hO(this, l_motionGesture);
+    jm_setMotionGesture_1__hO__xMotionGestureInput(this, l_motionGesture);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -210,7 +210,7 @@ Global MotionGestureEvent__sv_HASHCODE = 0;
 ! jcall jm_append_1__hS 2
 ! jcall jm_appendint_1__hI 2
 ! jcall jm_hashCode_1__hO 2
-! jcall jm_setMotionGesture_1__hO 2
+! jcall jm_setMotionGesture_1__hO__xMotionGestureInput 2
 ! jcall jm_toString_0 1
 ! jcall jm_toString_1__hO 2
 ! jcall jnew 2

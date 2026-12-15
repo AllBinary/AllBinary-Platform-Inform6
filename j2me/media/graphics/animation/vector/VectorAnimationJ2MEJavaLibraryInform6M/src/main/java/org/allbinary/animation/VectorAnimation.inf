@@ -76,7 +76,7 @@ Global VectorAnimation__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_setBasicColorP_1__hO(this, l_basicColor);
+    jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -101,7 +101,7 @@ Global VectorAnimation__sinit = 0;
     if (((jm_getBasicColorP_0(this) == 0) || (jm_intValue_0(jm_getBasicColorP_0(this)) ~= jm_intValue_0(l_basicColor)))) {
         l_changed = 1;
     }
-    IndexedAnimation__m_setBasicColorP_1__hO(this, l_basicColor);
+    IndexedAnimation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -121,7 +121,7 @@ Global VectorAnimation__sinit = 0;
     if (((jm_getChangeBasicColor_0(this) == 0) || (jm_intValue_0(jm_getChangeBasicColor_0(this)) ~= jm_intValue_0(l_basicColor)))) {
         l_changed = 1;
     }
-    IndexedAnimation__m_changeBasicColor_1__hO(this, l_basicColor);
+    IndexedAnimation__m_changeBasicColor_1__hO__xBasicColor(this, l_basicColor);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -286,7 +286,7 @@ Global VectorAnimation__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_paintVectors_3__hOII(this, l_graphics, l_x, l_y);
+    jm_paintVectors_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -337,10 +337,10 @@ Global VectorAnimation__sinit = 0;
 ! jcall CircularIndexUtil__s_createInstance_1__hI 1
 ! jcall IndexedAnimation__clinit 0
 ! jcall IndexedAnimation__init_1 2
-! jcall IndexedAnimation__m_changeBasicColor_1__hO 2
+! jcall IndexedAnimation__m_changeBasicColor_1__hO__xBasicColor 2
 ! jcall IndexedAnimation__m_getBasicColorP_0 1
 ! jcall IndexedAnimation__m_setAlpha_1__hI 2
-! jcall IndexedAnimation__m_setBasicColorP_1__hO 2
+! jcall IndexedAnimation__m_setBasicColorP_1__hO__xBasicColor 2
 ! jcall NullUtil__s_getInstance_0 0
 ! jcall PrimitiveIntUtil__s_getArrayInstance_0 0
 ! jcall VectorAnimation__clinit 0
@@ -365,10 +365,10 @@ Global VectorAnimation__sinit = 0;
 ! jcall jm_getSize_0 1
 ! jcall jm_intValue_0 1
 ! jcall jm_next_0 1
-! jcall jm_paintVectors_3__hOII 4
+! jcall jm_paintVectors_3__hOII__xGraphics_int_int 4
 ! jcall jm_previous_0 1
 ! jcall jm_put_4__hSOSU 5
-! jcall jm_setBasicColorP_1__hO 2
+! jcall jm_setBasicColorP_1__hO__xBasicColor 2
 ! jcall jm_setBasicColorP_2__hOU 3
 ! jcall jm_setIndex_1__hI 2
 ! jcall jm_setPoints_1__hA 2

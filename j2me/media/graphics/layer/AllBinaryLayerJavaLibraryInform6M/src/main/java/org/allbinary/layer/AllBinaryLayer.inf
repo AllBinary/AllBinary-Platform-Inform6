@@ -179,7 +179,7 @@ Global AllBinaryLayer__sv_TYPE = 0;
 ! jfn AllBinaryLayer__m_paint_1__pO 2
 [ AllBinaryLayer__m_paint_1__pO this p_graphics l_graphics;
     l_graphics = p_graphics;
-    Layer__m_paint_1__hO(this, l_graphics);
+    Layer__m_paint_1__hO__xGraphics(this, l_graphics);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -415,7 +415,7 @@ Global AllBinaryLayer__sv_TYPE = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_toStringAppend_1__hO(this, l_stringBuffer);
+    jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -451,7 +451,7 @@ Global AllBinaryLayer__sv_TYPE = 0;
 ! jcall Layer__m_getZP_0 1
 ! jcall Layer__m_isVisible_0 1
 ! jcall Layer__m_moveDXYZ_3__hIII 4
-! jcall Layer__m_paint_1__hO 2
+! jcall Layer__m_paint_1__hO__xGraphics 2
 ! jcall Layer__m_setPosition_3__hIII 4
 ! jcall Layer__m_setVisible_1__hZ 2
 ! jcall OpenGLFeatureUtil__s_getInstance_0 0
@@ -494,7 +494,7 @@ Global AllBinaryLayer__sv_TYPE = 0;
 ! jcall jm_setHalfHeight_1__hI 2
 ! jcall jm_setHalfWidth_1__hI 2
 ! jcall jm_setPosition_3__hIII 4
-! jcall jm_toStringAppend_1__hO 2
+! jcall jm_toStringAppend_1__hO__xStringMaker 2
 ! jcall jm_toString_0 1
 ! jcall jnew 2
 ! jcall jr_lit 1

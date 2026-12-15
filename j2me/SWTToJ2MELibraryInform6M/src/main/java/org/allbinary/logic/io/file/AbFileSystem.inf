@@ -145,7 +145,7 @@ Global AbFileSystem__sv_instance = 0;
     }
     jsave_N70261 = jexc;
     jexc = 0;
-    jm_close_1__hO(this, l_closeable);
+    jm_close_1__hO__xAny(this, l_closeable);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -211,7 +211,7 @@ Global AbFileSystem__sv_instance = 0;
 ! jcall jgetf_EXCEPTION 1
 ! jcall jgetf_NULL_OBJECT 1
 ! jcall jm_close_0 1
-! jcall jm_close_1__hO 2
+! jcall jm_close_1__hO__xAny 2
 ! jcall jm_exists_0 1
 ! jcall jm_getArrayInstance_0 1
 ! jcall jm_isDirectory_0 1

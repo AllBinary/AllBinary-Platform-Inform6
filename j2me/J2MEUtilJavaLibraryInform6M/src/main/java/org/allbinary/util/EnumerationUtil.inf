@@ -79,8 +79,8 @@ Global EnumerationUtil__sv_instance = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    while (jm_hasMoreElements_1__hO(this, l_enumeration)) {
-        jm_add_1__hO(l_basicArrayList, jm_nextElement_1__hO(this, l_enumeration));
+    while (jm_hasMoreElements_1__hO__xEnumeration(this, l_enumeration)) {
+        jm_add_1__hO(l_basicArrayList, jm_nextElement_1__hO__xEnumeration(this, l_enumeration));
         if ((jexc ~= 0)) {
             break;
         }
@@ -102,9 +102,9 @@ Global EnumerationUtil__sv_instance = 0;
 ! jcall Object__init_0 1
 ! jcall jm_add_1__hO 2
 ! jcall jm_hasMoreElements_0 1
-! jcall jm_hasMoreElements_1__hO 2
+! jcall jm_hasMoreElements_1__hO__xEnumeration 2
 ! jcall jm_nextElement_0 1
-! jcall jm_nextElement_1__hO 2
+! jcall jm_nextElement_1__hO__xEnumeration 2
 ! jcall jm_toArray_0 1
 ! jcall jnew 2
 

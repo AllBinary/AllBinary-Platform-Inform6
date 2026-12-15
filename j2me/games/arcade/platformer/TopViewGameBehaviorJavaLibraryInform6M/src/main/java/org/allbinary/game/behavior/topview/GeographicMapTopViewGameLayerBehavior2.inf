@@ -71,7 +71,7 @@ Global GeographicMapTopViewGameLayerBehavior2__sinit = 0;
             return 0;
         }
         if ((~~ l_hasSolidBlock)) {
-            jm_process_2__hOI(GeographicMapTopViewGameLayerBehavior2__uget_gravityUtil(this), l_velocityProperties, jgetf_GAME_GRAVITY_VELOCITY(GeographicMapTopViewGameLayerBehavior2__uget_gravityUtil(this)));
+            jm_process_2__hOI__xVelocityProperties_int(GeographicMapTopViewGameLayerBehavior2__uget_gravityUtil(this), l_velocityProperties, jgetf_GAME_GRAVITY_VELOCITY(GeographicMapTopViewGameLayerBehavior2__uget_gravityUtil(this)));
             if ((jexc ~= 0)) {
                 return 0;
             }
@@ -484,7 +484,7 @@ Global GeographicMapTopViewGameLayerBehavior2__sinit = 0;
 ! jcall jm_leftp_0 1
 ! jcall jm_limitXYToForwardAndReverseMaxVelocity_0 1
 ! jcall jm_moveAndLand_7__hAAOOOII 8
-! jcall jm_process_2__hOI 3
+! jcall jm_process_2__hOI__xVelocityProperties_int 3
 ! jcall jm_rightp_0 1
 ! jcall jm_setint_1__hI 2
 ! jcall jm_terrainMove_4__hAAII 5

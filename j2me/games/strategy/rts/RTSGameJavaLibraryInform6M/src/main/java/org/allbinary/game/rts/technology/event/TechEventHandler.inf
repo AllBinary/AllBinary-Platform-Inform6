@@ -64,7 +64,7 @@ Global TechEventHandler__sv_eventHandler = 0;
     l_eventObject = p_eventObject;
     l_eventListenerInterface = p_eventListenerInterface;
     l_techEventListenerInterface = (l_eventListenerInterface);
-    jm_onTechEvent_1__hO(l_techEventListenerInterface, l_eventObject);
+    jm_onTechEvent_1__hO__xAllBinaryEventObject(l_techEventListenerInterface, l_eventObject);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -78,6 +78,6 @@ Global TechEventHandler__sv_eventHandler = 0;
 ! jcall TechEventHandler__init_0 1
 ! jcall TechEventHandler__new_0 0
 ! jcall TechEventHandler__sget_eventHandler 0
-! jcall jm_onTechEvent_1__hO 2
+! jcall jm_onTechEvent_1__hO__xAllBinaryEventObject 2
 ! jcall jnew 2
 

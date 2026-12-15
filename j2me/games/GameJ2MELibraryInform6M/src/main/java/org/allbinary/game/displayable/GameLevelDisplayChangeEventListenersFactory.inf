@@ -66,11 +66,11 @@ Global GameLevelDisplayChangeEventListenersFactory__sv_instance = 0;
 ! jfn GameLevelDisplayChangeEventListenersFactory__m_add_1__pO 2
 [ GameLevelDisplayChangeEventListenersFactory__m_add_1__pO this p_displayChangeEventListener l_displayChangeEventListener;
     l_displayChangeEventListener = p_displayChangeEventListener;
-    jm_add_1__hO(GameLevelDisplayChangeEventListenersFactory__uget_list(this), l_displayChangeEventListener);
+    jm_add_1__hO__xDisplayChangeEventListener(GameLevelDisplayChangeEventListenersFactory__uget_list(this), l_displayChangeEventListener);
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_addListenerInterface_1__hO(DisplayChangeEventHandler__s_getInstance_0(), l_displayChangeEventListener);
+    jm_addListenerInterface_1__hO__xDisplayChangeEventListener(DisplayChangeEventHandler__s_getInstance_0(), l_displayChangeEventListener);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -95,7 +95,7 @@ Global GameLevelDisplayChangeEventListenersFactory__sv_instance = 0;
         if ((jexc ~= 0)) {
             break;
         }
-        jm_removeListener_1__hO(l_displayChangeEventHandler, l_displayChangeEventListener);
+        jm_removeListener_1__hO__xDisplayChangeEventListener(l_displayChangeEventHandler, l_displayChangeEventListener);
         if ((jexc ~= 0)) {
             break;
         }
@@ -122,10 +122,10 @@ Global GameLevelDisplayChangeEventListenersFactory__sv_instance = 0;
 ! jcall Object__clinit 0
 ! jcall Object__init_0 1
 ! jcall jgetf_objectArray 1
-! jcall jm_addListenerInterface_1__hO 2
-! jcall jm_add_1__hO 2
+! jcall jm_addListenerInterface_1__hO__xDisplayChangeEventListener 2
+! jcall jm_add_1__hO__xDisplayChangeEventListener 2
 ! jcall jm_clear_0 1
-! jcall jm_removeListener_1__hO 2
+! jcall jm_removeListener_1__hO__xDisplayChangeEventListener 2
 ! jcall jm_size_0 1
 ! jcall jnew 2
 ! jcall jr_aget 2

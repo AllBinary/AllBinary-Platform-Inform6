@@ -48,7 +48,7 @@ Global GameCanvasPaintHelper__sinit = 0;
 ! jfn GameCanvasPaintHelper__m_paint_1__pO 2
 [ GameCanvasPaintHelper__m_paint_1__pO this p_graphics l_graphics;
     l_graphics = p_graphics;
-    jm_draw_1__hO(GameCanvasPaintHelper__uget_gameCanvas(this), l_graphics);
+    jm_draw_1__hO__xGraphics(GameCanvasPaintHelper__uget_gameCanvas(this), l_graphics);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -62,6 +62,6 @@ Global GameCanvasPaintHelper__sinit = 0;
 ! jcall GameCanvasPaintHelper__uset_gameCanvas 2
 ! jcall ProcessPaintable__clinit 0
 ! jcall ProcessPaintable__init_0 1
-! jcall jm_draw_1__hO 2
+! jcall jm_draw_1__hO__xGraphics 2
 ! jcall jnew 2
 

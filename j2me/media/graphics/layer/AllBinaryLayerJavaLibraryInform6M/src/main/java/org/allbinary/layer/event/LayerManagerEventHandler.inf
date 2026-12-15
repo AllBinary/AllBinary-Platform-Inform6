@@ -75,8 +75,8 @@ Global LayerManagerEventHandler__sv_instance = 0;
 ! jfn LayerManagerEventHandler__m_addListener_1__pO 2
 [ LayerManagerEventHandler__m_addListener_1__pO this p_layerManagerEventListener l_layerManagerEventListener;
     l_layerManagerEventListener = p_layerManagerEventListener;
-    if ((~~ jm_contains_1__hO(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener))) {
-        jm_add_1__hO(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener);
+    if ((~~ jm_contains_1__hO__xLayerManagerEventListener(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener))) {
+        jm_add_1__hO__xLayerManagerEventListener(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener);
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -100,11 +100,11 @@ Global LayerManagerEventHandler__sv_instance = 0;
 ! jfn LayerManagerEventHandler__m_removeListener_1__pO 2
 [ LayerManagerEventHandler__m_removeListener_1__pO this p_eventListenerInterface l_eventListenerInterface;
     l_eventListenerInterface = p_eventListenerInterface;
-    jm_remove_1__hO(LayerManagerEventHandler__uget_list(this), l_eventListenerInterface);
+    jm_remove_1__hO__xEventListenerInterface(LayerManagerEventHandler__uget_list(this), l_eventListenerInterface);
     if ((jexc ~= 0)) {
         return 0;
     }
-    BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface);
+    BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -126,7 +126,7 @@ Global LayerManagerEventHandler__sv_instance = 0;
             if ((jexc ~= 0)) {
                 break;
             }
-            jm_onCreateLayerManagerEvent_1__hO(l_layerManagerEventListener, l_eventObject);
+            jm_onCreateLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListener, l_eventObject);
             if ((jexc ~= 0)) {
                 break;
             }
@@ -147,7 +147,7 @@ Global LayerManagerEventHandler__sv_instance = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject);
+    BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -169,7 +169,7 @@ Global LayerManagerEventHandler__sv_instance = 0;
             if ((jexc ~= 0)) {
                 break;
             }
-            jm_onDeleteLayerManagerEvent_1__hO(l_layerManagerEventListener, l_eventObject);
+            jm_onDeleteLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListener, l_eventObject);
             if ((jexc ~= 0)) {
                 break;
             }
@@ -201,7 +201,7 @@ Global LayerManagerEventHandler__sv_instance = 0;
                 break;
             }
             l_layerManagerEventListenerInterface = (l_eventListenerInterface);
-            jm_onDeleteLayerManagerEvent_1__hO(l_layerManagerEventListenerInterface, l_eventObject);
+            jm_onDeleteLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListenerInterface, l_eventObject);
             if ((jexc ~= 0)) {
                 break;
             }
@@ -231,7 +231,7 @@ Global LayerManagerEventHandler__sv_instance = 0;
     l_eventObject = p_eventObject;
     l_eventListenerInterface = p_eventListenerInterface;
     l_layerManagerEventListenerInterface = (l_eventListenerInterface);
-    jm_onCreateLayerManagerEvent_1__hO(l_layerManagerEventListenerInterface, l_eventObject);
+    jm_onCreateLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListenerInterface, l_eventObject);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -243,9 +243,9 @@ Global LayerManagerEventHandler__sv_instance = 0;
 ! jcall BasicArrayListD__new_0 0
 ! jcall BasicEventHandler__clinit 0
 ! jcall BasicEventHandler__init_0 1
-! jcall BasicEventHandler__m_fireEvent_1__hO 2
+! jcall BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject 2
 ! jcall BasicEventHandler__m_removeAllListeners_0 1
-! jcall BasicEventHandler__m_removeListener_1__hO 2
+! jcall BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface 2
 ! jcall EventStrings__s_getInstance_0 0
 ! jcall LayerManagerEventHandler__clinit 0
 ! jcall LayerManagerEventHandler__initFields 1
@@ -262,13 +262,13 @@ Global LayerManagerEventHandler__sv_instance = 0;
 ! jcall jgetf_EXCEPTION 1
 ! jcall jgetf_FIRE_EVENT 1
 ! jcall jgetf_objectArray 1
-! jcall jm_add_1__hO 2
+! jcall jm_add_1__hO__xLayerManagerEventListener 2
 ! jcall jm_clear_0 1
-! jcall jm_contains_1__hO 2
-! jcall jm_onCreateLayerManagerEvent_1__hO 2
-! jcall jm_onDeleteLayerManagerEvent_1__hO 2
+! jcall jm_contains_1__hO__xLayerManagerEventListener 2
+! jcall jm_onCreateLayerManagerEvent_1__hO__xLayerManagerEvent 2
+! jcall jm_onDeleteLayerManagerEvent_1__hO__xLayerManagerEvent 2
 ! jcall jm_put_4__hSOSU 5
-! jcall jm_remove_1__hO 2
+! jcall jm_remove_1__hO__xEventListenerInterface 2
 ! jcall jm_size_0 1
 ! jcall jnew 2
 ! jcall jr_aget 2

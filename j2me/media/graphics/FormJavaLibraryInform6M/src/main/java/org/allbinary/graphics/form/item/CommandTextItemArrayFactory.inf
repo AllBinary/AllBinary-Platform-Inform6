@@ -45,7 +45,7 @@ Global CommandTextItemArrayFactory__sinit = 0;
     return 0;
 ];
 ! jfn CommandTextItemArrayFactory__m_getInstance_3__pOOO 4
-[ CommandTextItemArrayFactory__m_getInstance_3__pOOO this p_vector p_backgroundBasicColor p_foregroundBasicColor l_vector l_backgroundBasicColor l_foregroundBasicColor l_vectorUtil l_size l_textItem l_priorityLimit l_displayInfo l_isLargeEnoughDisplayForBigMenu l_command l_index jfirst_N73682 l_aBoolean l_textItemArray l_size2 jfirst_N74217;
+[ CommandTextItemArrayFactory__m_getInstance_3__pOOO this p_vector p_backgroundBasicColor p_foregroundBasicColor l_vector l_backgroundBasicColor l_foregroundBasicColor l_vectorUtil l_size l_textItem l_priorityLimit l_displayInfo l_isLargeEnoughDisplayForBigMenu l_command l_index jfirst_N73899 l_aBoolean l_textItemArray l_size2 jfirst_N74434;
     l_vector = p_vector;
     l_backgroundBasicColor = p_backgroundBasicColor;
     l_foregroundBasicColor = p_foregroundBasicColor;
@@ -53,7 +53,7 @@ Global CommandTextItemArrayFactory__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    l_size = jm_getSize_1__hO(l_vectorUtil, l_vector);
+    l_size = jm_getSize_1__hO__xAny(l_vectorUtil, l_vector);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -76,21 +76,21 @@ Global CommandTextItemArrayFactory__sinit = 0;
     }
     l_command = 0;
     l_index = 0;
-    jfirst_N73682 = 1;
+    jfirst_N73899 = 1;
     while (1) {
-        if ((~~ jfirst_N73682)) {
+        if ((~~ jfirst_N73899)) {
             l_index = (l_index + 1);
         }
-        jfirst_N73682 = 0;
+        jfirst_N73899 = 0;
         if ((~~ (l_index < l_size))) {
             break;
         }
-        l_command = jm_elementAt_2__hOI(l_vectorUtil, l_vector, l_index);
+        l_command = jm_elementAt_2__hOI__xAny_int(l_vectorUtil, l_vector, l_index);
         if ((jexc ~= 0)) {
             break;
         }
         if ((jm_getPriority_0(l_command) < l_priorityLimit)) {
-            l_aBoolean = jm_visit_1__hO(CommandTextItemArrayFactory__uget_visitorInterface(this), l_command);
+            l_aBoolean = jm_visit_1__hO__xCommand(CommandTextItemArrayFactory__uget_visitorInterface(this), l_command);
             if ((jexc ~= 0)) {
                 break;
             }
@@ -99,7 +99,7 @@ Global CommandTextItemArrayFactory__sinit = 0;
                 if ((jexc ~= 0)) {
                     break;
                 }
-                jm_add_1__hO(CommandTextItemArrayFactory__uget_list(this), l_textItem);
+                jm_add_1__hO__xCommandTextItem(CommandTextItemArrayFactory__uget_list(this), l_textItem);
                 if ((jexc ~= 0)) {
                     break;
                 }
@@ -115,12 +115,12 @@ Global CommandTextItemArrayFactory__sinit = 0;
     }
     l_size2 = jr_alen(l_textItemArray);
     l_index = 0;
-    jfirst_N74217 = 1;
+    jfirst_N74434 = 1;
     while (1) {
-        if ((~~ jfirst_N74217)) {
+        if ((~~ jfirst_N74434)) {
             l_index = (l_index + 1);
         }
-        jfirst_N74217 = 0;
+        jfirst_N74434 = 0;
         if ((~~ (l_index < l_size2))) {
             break;
         }
@@ -155,17 +155,17 @@ Global CommandTextItemArrayFactory__sinit = 0;
 ! jcall jgetf_EMPTY_STRING 1
 ! jcall jgetf_MEDIUM_WIDTH 1
 ! jcall jgetf_objectArray 1
-! jcall jm_add_1__hO 2
+! jcall jm_add_1__hO__xCommandTextItem 2
 ! jcall jm_booleanValue_0 1
 ! jcall jm_clear_0 1
-! jcall jm_elementAt_2__hOI 3
+! jcall jm_elementAt_2__hOI__xAny_int 3
 ! jcall jm_getLastHeight_0 1
 ! jcall jm_getLastWidth_0 1
 ! jcall jm_getPriority_0 1
-! jcall jm_getSize_1__hO 2
+! jcall jm_getSize_1__hO__xAny 2
 ! jcall jm_isPortrait_0 1
 ! jcall jm_size_0 1
-! jcall jm_visit_1__hO 2
+! jcall jm_visit_1__hO__xCommand 2
 ! jcall jnew 2
 ! jcall jr_aget 2
 ! jcall jr_alen 1

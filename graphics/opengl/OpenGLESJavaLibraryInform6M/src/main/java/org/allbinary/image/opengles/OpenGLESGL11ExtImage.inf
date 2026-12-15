@@ -89,7 +89,7 @@ Global OpenGLESGL11ExtImage__sinit = 0;
         return 0;
     }
     l_gl11 = l_gl;
-    if (OpenGLESImage__m_initTexture_1__hO(this, l_gl11)) {
+    if (OpenGLESImage__m_initTexture_1__hO__xGL11(this, l_gl11)) {
         jm_load_6__hOIIOIZ(OpenGLESGL11ExtImage__uget_textureFactory(this), l_gl11, GL10__sget_GL_TEXTURE_2D(), 0, this, 0, 1);
         if ((jexc ~= 0)) {
             return 0;
@@ -155,7 +155,7 @@ Global OpenGLESGL11ExtImage__sinit = 0;
 ! jcall OpenGLESGL11ExtImage__uset_rectangle 2
 ! jcall OpenGLESImage__clinit 0
 ! jcall OpenGLESImage__init_3 4
-! jcall OpenGLESImage__m_initTexture_1__hO 2
+! jcall OpenGLESImage__m_initTexture_1__hO__xGL11 2
 ! jcall OpenGLLogUtil__s_getInstance_0 0
 ! jcall jgetf_EXCEPTION 1
 ! jcall jgetf_START 1

@@ -42,7 +42,7 @@ Global RTSFormInput__sinit = 0;
     return 0;
 ];
 ! jfn RTSFormInput__init_1 2
-[ RTSFormInput__init_1 this p_groupInterfaceArray l_groupInterfaceArray l_size l_index jfirst_N83598;
+[ RTSFormInput__init_1 this p_groupInterfaceArray l_groupInterfaceArray l_size l_index jfirst_N84405;
     l_groupInterfaceArray = p_groupInterfaceArray;
     Object__init_0(this);
     if ((jexc ~= 0)) {
@@ -51,12 +51,12 @@ Global RTSFormInput__sinit = 0;
     RTSFormInput__initFields(this);
     l_size = jr_alen(RTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this));
     l_index = 0;
-    jfirst_N83598 = 1;
+    jfirst_N84405 = 1;
     while (1) {
-        if ((~~ jfirst_N83598)) {
+        if ((~~ jfirst_N84405)) {
             l_index = (l_index + 1);
         }
-        jfirst_N83598 = 0;
+        jfirst_N84405 = 0;
         if ((~~ (l_index < l_size))) {
             break;
         }
@@ -105,7 +105,7 @@ Global RTSFormInput__sinit = 0;
     l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface;
     l_layerManager = p_layerManager;
     l_point = p_point;
-    l_index = jm_getIndexAt_2__hOO(this, l_rtsPlayerLayerInterface, l_point);
+    l_index = jm_getIndexAt_2__hOO__xRTSPlayerLayerInterface_GPoint(this, l_rtsPlayerLayerInterface, l_point);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -123,7 +123,7 @@ Global RTSFormInput__sinit = 0;
     if ((l_item == 0)) {
         return 0;
     }
-    jm_processGameSpecific_5__hOOOOI(this, l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index);
+    jm_processGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(this, l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -133,7 +133,7 @@ Global RTSFormInput__sinit = 0;
 ! jfn RTSFormInput__m_process_1__pO 2
 [ RTSFormInput__m_process_1__pO this p_layerManager l_layerManager;
     l_layerManager = p_layerManager;
-    jm_setAllBinaryGameLayerManager_1__hO(this, l_layerManager);
+    jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_layerManager);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -156,7 +156,7 @@ Global RTSFormInput__sinit = 0;
     l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface;
     l_layerManager = p_layerManager;
     l_point = p_point;
-    l_index = jm_getIndexAt_2__hOO(this, l_rtsPlayerLayerInterface, l_point);
+    l_index = jm_getIndexAt_2__hOO__xRTSPlayerLayerInterface_GPoint(this, l_rtsPlayerLayerInterface, l_point);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -174,7 +174,7 @@ Global RTSFormInput__sinit = 0;
     if ((l_item == 0)) {
         return 0;
     }
-    jm_processStickyGameSpecific_5__hOOOOI(this, l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index);
+    jm_processStickyGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(this, l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -196,7 +196,7 @@ Global RTSFormInput__sinit = 0;
 [ RTSFormInput__m_getItemAt_2__pOO this p_rtsPlayerLayerInterface p_point l_rtsPlayerLayerInterface l_point l_scrollSelectionForm;
     l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface;
     l_point = p_point;
-    jm_putF_3__hSOS(RTSFormInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_6211fafcf39bb03d))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_point))), this, jr_str(jr_lit(jls_f64a6acc83ee4041)));
+    jm_putF_3__hSOS(RTSFormInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_6211fafcf39bb03d))), jm_toString_1__hO__xGPoint(StringUtil__s_getInstance_0(), l_point))), this, jr_str(jr_lit(jls_f64a6acc83ee4041)));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -204,7 +204,7 @@ Global RTSFormInput__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    return jm_getSelectedItem_1__hO(l_scrollSelectionForm, l_point);
+    return jm_getSelectedItem_1__hO__xGPoint(l_scrollSelectionForm, l_point);
     return 0;
     return 0;
 ];
@@ -212,7 +212,7 @@ Global RTSFormInput__sinit = 0;
 [ RTSFormInput__m_getIndexAt_2__pOO this p_rtsPlayerLayerInterface p_point l_rtsPlayerLayerInterface l_point l_scrollSelectionForm;
     l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface;
     l_point = p_point;
-    jm_putF_3__hSOS(RTSFormInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_6211fafcf39bb03d))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_point))), this, jr_str(jr_lit(jls_f64a6acc83ee4041)));
+    jm_putF_3__hSOS(RTSFormInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_6211fafcf39bb03d))), jm_toString_1__hO__xGPoint(StringUtil__s_getInstance_0(), l_point))), this, jr_str(jr_lit(jls_f64a6acc83ee4041)));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -220,7 +220,7 @@ Global RTSFormInput__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    return jm_getSelectedIndexForPoint_1__hO(l_scrollSelectionForm, l_point);
+    return jm_getSelectedIndexForPoint_1__hO__xGPoint(l_scrollSelectionForm, l_point);
     return 0;
     return 0;
 ];
@@ -354,25 +354,25 @@ Global RTSFormInput__sinit = 0;
 ! jcall jm_createHashtable_0 1
 ! jcall jm_getCurrentScrollSelectionForm_0 1
 ! jcall jm_getHashtable_0 1
-! jcall jm_getIndexAt_2__hOO 3
+! jcall jm_getIndexAt_2__hOO__xRTSPlayerLayerInterface_GPoint 3
 ! jcall jm_getLayerInterfaceFactoryInterface_0 1
 ! jcall jm_getNextInstance_4__hOIII 5
 ! jcall jm_getPoint_0 1
-! jcall jm_getSelectedIndexForPoint_1__hO 2
-! jcall jm_getSelectedItem_1__hO 2
+! jcall jm_getSelectedIndexForPoint_1__hO__xGPoint 2
+! jcall jm_getSelectedItem_1__hO__xGPoint 2
 ! jcall jm_getX_0 1
 ! jcall jm_getY_0 1
 ! jcall jm_getZ_0 1
 ! jcall jm_get_1__hI 2
-! jcall jm_processGameSpecific_5__hOOOOI 6
-! jcall jm_processStickyGameSpecific_5__hOOOOI 6
+! jcall jm_processGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int 6
+! jcall jm_processStickyGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int 6
 ! jcall jm_putF_3__hSOS 4
 ! jcall jm_put_2__hSU 3
 ! jcall jm_put_2__hUA 3
 ! jcall jm_put_2__hUO 3
-! jcall jm_setAllBinaryGameLayerManager_1__hO 2
+! jcall jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager 2
 ! jcall jm_toString_0 1
-! jcall jm_toString_1__hO 2
+! jcall jm_toString_1__hO__xGPoint 2
 ! jcall jnew 2
 ! jcall jr_alen 1
 ! jcall jr_aset 3

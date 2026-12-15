@@ -46,13 +46,13 @@ Global CollidableCharacterNoDamageBehavior__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    l_collisionType = jm_getCollisionTypeWith_1__hO(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer);
+    l_collisionType = jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer);
     if ((jexc ~= 0)) {
         return 0;
     }
     if ((l_collisionType == jgetf_PICKUP(l_collisionTypeFactory))) {
         l_collidableDestroyableDamageableLayer = l_ownerLayer;
-        jm_doPickupLayer_1__hO(jm_getPickupBehavior_0(l_collidableDestroyableDamageableLayer), l_collidableInterfaceCompositeInterface);
+        jm_doPickupLayer_1__hO__xPickedUpLayerInterface(jm_getPickupBehavior_0(l_collidableDestroyableDamageableLayer), l_collidableInterfaceCompositeInterface);
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -83,9 +83,9 @@ Global CollidableCharacterNoDamageBehavior__sinit = 0;
 ! jcall ForcedLogUtil__s_log_2__hSO 2
 ! jcall jgetf_NOT_IMPLEMENTED 1
 ! jcall jgetf_PICKUP 1
-! jcall jm_doPickupLayer_1__hO 2
+! jcall jm_doPickupLayer_1__hO__xPickedUpLayerInterface 2
 ! jcall jm_getCollidableInferface_0 1
-! jcall jm_getCollisionTypeWith_1__hO 2
+! jcall jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer 2
 ! jcall jm_getPickupBehavior_0 1
 ! jcall jnew 2
 

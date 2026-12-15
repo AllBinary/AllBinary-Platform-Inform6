@@ -78,7 +78,7 @@ Global ImageFactory__sv_instance = 0;
 [ ImageFactory__m_createImageFromInputStream_2__pOO this p_key p_inputStream l_key l_inputStream l_image;
     l_key = p_key;
     l_inputStream = p_inputStream;
-    l_image = jm_createImageFromInputStream_1__hO(MIDPUtil__s_getInstance_0(), l_inputStream);
+    l_image = jm_createImageFromInputStream_1__hO__xInputStream(MIDPUtil__s_getInstance_0(), l_inputStream);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -89,7 +89,7 @@ Global ImageFactory__sv_instance = 0;
 ! jfn ImageFactory__m_createImageFromInputStream_1__pO 2
 [ ImageFactory__m_createImageFromInputStream_1__pO this p_inputStream l_inputStream;
     l_inputStream = p_inputStream;
-    return jm_createImageFromInputStream_1__hO(MIDPUtil__s_getInstance_0(), l_inputStream);
+    return jm_createImageFromInputStream_1__hO__xInputStream(MIDPUtil__s_getInstance_0(), l_inputStream);
     return 0;
     return 0;
 ];
@@ -102,7 +102,7 @@ Global ImageFactory__sv_instance = 0;
 ! jcall MIDPUtil__s_getInstance_0 0
 ! jcall Object__clinit 0
 ! jcall Object__init_0 1
-! jcall jm_createImageFromInputStream_1__hO 2
+! jcall jm_createImageFromInputStream_1__hO__xInputStream 2
 ! jcall jm_createImageWH_2__hII 3
 ! jcall jnew 2
 

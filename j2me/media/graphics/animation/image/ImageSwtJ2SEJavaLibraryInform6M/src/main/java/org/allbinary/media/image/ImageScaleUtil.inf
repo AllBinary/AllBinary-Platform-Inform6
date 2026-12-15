@@ -93,7 +93,7 @@ Global ImageScaleUtil__sv_instance = 0;
     l_scaleNominatorY = p_scaleNominatorY;
     l_scaleDenominatorY = p_scaleDenominatorY;
     l_cached = p_cached;
-    return jm_createImage3_8__hOODDDDZZ(this, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1);
+    return jm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean(this, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1);
     return 0;
     return 0;
 ];
@@ -124,7 +124,7 @@ Global ImageScaleUtil__sv_instance = 0;
     }
     l_scaleX = jr_fdiv(l_scaleNominatorX, l_scaleDenominatorX);
     l_scaleY = jr_fdiv(l_scaleNominatorY, l_scaleDenominatorY);
-    l_scaledImage = jm_createImageWH_4__hOIIZ(ImageScaleUtil__uget_imageCopyUtil(this), l_originalImage, jr_d2i((jr_fmul(l_scaleX, jr_itof(l_width)))), jr_d2i((jr_fmul(l_scaleY, jr_itof(l_height)))), l_mutable);
+    l_scaledImage = jm_createImageWH_4__hOIIZ__xImage_int_int_boolean(ImageScaleUtil__uget_imageCopyUtil(this), l_originalImage, jr_d2i((jr_fmul(l_scaleX, jr_itof(l_width)))), jr_d2i((jr_fmul(l_scaleY, jr_itof(l_height)))), l_mutable);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -168,7 +168,7 @@ Global ImageScaleUtil__sv_instance = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    l_scaledImage = jm_createImageWH_4__hOIIZ(ImageScaleUtil__uget_imageCopyUtil(this), l_originalImage, jr_d2i((jr_fmul(l_scaleX, jr_itof(l_width)))), jr_d2i((jr_fmul(l_scaleY, jr_itof(l_height)))), l_mutable);
+    l_scaledImage = jm_createImageWH_4__hOIIZ__xImage_int_int_boolean(ImageScaleUtil__uget_imageCopyUtil(this), l_originalImage, jr_d2i((jr_fmul(l_scaleX, jr_itof(l_width)))), jr_d2i((jr_fmul(l_scaleY, jr_itof(l_height)))), l_mutable);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -206,8 +206,8 @@ Global ImageScaleUtil__sv_instance = 0;
 ! jcall Object__init_0 1
 ! jcall jgetf_CONSTRUCTOR 1
 ! jcall jgetf_POST_IMAGE_LOADING_MODIFICATION 1
-! jcall jm_createImage3_8__hOODDDDZZ 9
-! jcall jm_createImageWH_4__hOIIZ 5
+! jcall jm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean 9
+! jcall jm_createImageWH_4__hOIIZ__xImage_int_int_boolean 5
 ! jcall jm_getHeight_0 1
 ! jcall jm_getWidth_0 1
 ! jcall jm_isFeature_1__hU 2

@@ -51,7 +51,7 @@ Global ImmediateCommandFormInputProcessor__sinit = 0;
 [ ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO this p_gameKeyEvent l_gameKeyEvent l_e;
     l_gameKeyEvent = p_gameKeyEvent;
     while (1) {
-        CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO(this, l_gameKeyEvent);
+        CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
         if ((jexc ~= 0)) {
             break;
         }
@@ -85,7 +85,7 @@ Global ImmediateCommandFormInputProcessor__sinit = 0;
 [ ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO this p_gameKeyEvent l_gameKeyEvent l_e;
     l_gameKeyEvent = p_gameKeyEvent;
     while (1) {
-        CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO(this, l_gameKeyEvent);
+        CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
         if ((jexc ~= 0)) {
             break;
         }
@@ -119,7 +119,7 @@ Global ImmediateCommandFormInputProcessor__sinit = 0;
 [ ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO this p_gameKeyEvent l_gameKeyEvent l_e;
     l_gameKeyEvent = p_gameKeyEvent;
     while (1) {
-        CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO(this, l_gameKeyEvent);
+        CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
         if ((jexc ~= 0)) {
             break;
         }
@@ -153,7 +153,7 @@ Global ImmediateCommandFormInputProcessor__sinit = 0;
 [ ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO this p_motionGestureEvent l_motionGestureEvent l_e;
     l_motionGestureEvent = p_motionGestureEvent;
     while (1) {
-        CommandFormInputProcessor__m_onMotionGestureEvent_1__hO(this, l_motionGestureEvent);
+        CommandFormInputProcessor__m_onMotionGestureEvent_1__hO__xMotionGestureEvent(this, l_motionGestureEvent);
         if ((jexc ~= 0)) {
             break;
         }
@@ -186,10 +186,10 @@ Global ImmediateCommandFormInputProcessor__sinit = 0;
 ! jstr jls_570fff28a163312d 111 110 77 111 116 105 111 110 71 101 115 116 117 114 101 69 118 101 110 116
 ! jcall CommandFormInputProcessor__clinit 0
 ! jcall CommandFormInputProcessor__init_4 5
-! jcall CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO 2
-! jcall CommandFormInputProcessor__m_onMotionGestureEvent_1__hO 2
-! jcall CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO 2
-! jcall CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO 2
+! jcall CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO__xGameKeyEvent 2
+! jcall CommandFormInputProcessor__m_onMotionGestureEvent_1__hO__xMotionGestureEvent 2
+! jcall CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO__xGameKeyEvent 2
+! jcall CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO__xGameKeyEvent 2
 ! jcall ImmediateCommandFormInputProcessor__clinit 0
 ! jcall ImmediateCommandFormInputProcessor__initFields 1
 ! jcall ImmediateCommandFormInputProcessor__init_4 5

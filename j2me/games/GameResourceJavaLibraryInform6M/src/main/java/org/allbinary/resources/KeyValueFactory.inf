@@ -66,10 +66,10 @@ Global KeyValueFactory__sv_instance = 0;
 ! jfn KeyValueFactory__m_get_1__pS 2
 [ KeyValueFactory__m_get_1__pS this p_key l_key;
     l_key = p_key;
-    if ((~~ jm_containsKey_1__hO(KeyValueFactory__uget_MAP(this), l_key))) {
+    if ((~~ jm_containsKey_1__hO__xAny(KeyValueFactory__uget_MAP(this), l_key))) {
         return l_key;
     }
-    return jm_get_1__hO(KeyValueFactory__uget_MAP(this), l_key);
+    return jm_get_1__hO__xAny(KeyValueFactory__uget_MAP(this), l_key);
     return 0;
     return 0;
 ];
@@ -83,8 +83,8 @@ Global KeyValueFactory__sv_instance = 0;
 ! jcall Object__clinit 0
 ! jcall Object__init_0 1
 ! jcall StdUtil__s_getInstance_0 0
-! jcall jm_containsKey_1__hO 2
+! jcall jm_containsKey_1__hO__xAny 2
 ! jcall jm_createHashtable_0 1
-! jcall jm_get_1__hO 2
+! jcall jm_get_1__hO__xAny 2
 ! jcall jnew 2
 

@@ -44,7 +44,7 @@ Global ColorLessVectorAnimation__sinit = 0;
     l_graphics = p_graphics;
     l_x = p_x;
     l_y = p_y;
-    jm_paintVectors_3__hOII(this, l_graphics, l_x, l_y);
+    jm_paintVectors_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -58,6 +58,6 @@ Global ColorLessVectorAnimation__sinit = 0;
 ! jcall VectorAnimation__clinit 0
 ! jcall VectorAnimation__init_3 4
 ! jcall jgetf_WHITE 1
-! jcall jm_paintVectors_3__hOII 4
+! jcall jm_paintVectors_3__hOII__xGraphics_int_int 4
 ! jcall jnew 2
 

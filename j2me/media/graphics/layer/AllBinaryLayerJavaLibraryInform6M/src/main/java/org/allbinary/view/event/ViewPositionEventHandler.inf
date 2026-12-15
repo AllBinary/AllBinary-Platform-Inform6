@@ -67,8 +67,8 @@ Global ViewPositionEventHandler__sv_SINGLETON = 0;
 ! jfn ViewPositionEventHandler__m_addListener_1__pO 2
 [ ViewPositionEventHandler__m_addListener_1__pO this p_layerInterface l_layerInterface;
     l_layerInterface = p_layerInterface;
-    if ((~~ jm_contains_1__hO(ViewPositionEventHandler__uget_list(this), l_layerInterface))) {
-        jm_add_1__hO(ViewPositionEventHandler__uget_list(this), l_layerInterface);
+    if ((~~ jm_contains_1__hO__xAllBinaryLayer(ViewPositionEventHandler__uget_list(this), l_layerInterface))) {
+        jm_add_1__hO__xAllBinaryLayer(ViewPositionEventHandler__uget_list(this), l_layerInterface);
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -92,11 +92,11 @@ Global ViewPositionEventHandler__sv_SINGLETON = 0;
 ! jfn ViewPositionEventHandler__m_removeListener_1__pO 2
 [ ViewPositionEventHandler__m_removeListener_1__pO this p_eventListenerInterface l_eventListenerInterface;
     l_eventListenerInterface = p_eventListenerInterface;
-    jm_remove_1__hO(ViewPositionEventHandler__uget_list(this), l_eventListenerInterface);
+    jm_remove_1__hO__xEventListenerInterface(ViewPositionEventHandler__uget_list(this), l_eventListenerInterface);
     if ((jexc ~= 0)) {
         return 0;
     }
-    BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface);
+    BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -104,12 +104,12 @@ Global ViewPositionEventHandler__sv_SINGLETON = 0;
     return 0;
 ];
 ! jfn ViewPositionEventHandler__m_fireEvent_1__pO 2
-[ ViewPositionEventHandler__m_fireEvent_1__pO this p_eventObject l_eventObject l_index jfirst_N69686 l_layerInterface l_e;
+[ ViewPositionEventHandler__m_fireEvent_1__pO this p_eventObject l_eventObject l_index jfirst_N69701 l_layerInterface l_e;
     l_eventObject = p_eventObject;
     l_index = jm_size_0(ViewPositionEventHandler__uget_list(this));
-    jfirst_N69686 = 1;
+    jfirst_N69701 = 1;
     while (1) {
-        jfirst_N69686 = 0;
+        jfirst_N69701 = 0;
         if ((~~ ((--l_index) >= 0))) {
             break;
         }
@@ -118,7 +118,7 @@ Global ViewPositionEventHandler__sv_SINGLETON = 0;
             if ((jexc ~= 0)) {
                 break;
             }
-            jm_onChangeEvent_1__hO(l_layerInterface, l_eventObject);
+            jm_onChangeEvent_1__hO__xViewPositionEvent(l_layerInterface, l_eventObject);
             if ((jexc ~= 0)) {
                 break;
             }
@@ -139,7 +139,7 @@ Global ViewPositionEventHandler__sv_SINGLETON = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject);
+    BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -151,7 +151,7 @@ Global ViewPositionEventHandler__sv_SINGLETON = 0;
     l_eventObject = p_eventObject;
     l_eventListenerInterface = p_eventListenerInterface;
     l_viewPositionEventListenerInterface = (l_eventListenerInterface);
-    jm_onChangeEvent_1__hO(l_viewPositionEventListenerInterface, l_eventObject);
+    jm_onChangeEvent_1__hO__xViewPositionEvent(l_viewPositionEventListenerInterface, l_eventObject);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -161,9 +161,9 @@ Global ViewPositionEventHandler__sv_SINGLETON = 0;
 ! jcall BasicArrayListD__new_0 0
 ! jcall BasicEventHandler__clinit 0
 ! jcall BasicEventHandler__init_0 1
-! jcall BasicEventHandler__m_fireEvent_1__hO 2
+! jcall BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject 2
 ! jcall BasicEventHandler__m_removeAllListeners_0 1
-! jcall BasicEventHandler__m_removeListener_1__hO 2
+! jcall BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface 2
 ! jcall EventStrings__s_getInstance_0 0
 ! jcall ViewPositionEventHandler__clinit 0
 ! jcall ViewPositionEventHandler__initFields 1
@@ -177,12 +177,12 @@ Global ViewPositionEventHandler__sv_SINGLETON = 0;
 ! jcall jgetf_EXCEPTION 1
 ! jcall jgetf_FIRE_EVENT 1
 ! jcall jgetf_objectArray 1
-! jcall jm_add_1__hO 2
+! jcall jm_add_1__hO__xAllBinaryLayer 2
 ! jcall jm_clear_0 1
-! jcall jm_contains_1__hO 2
-! jcall jm_onChangeEvent_1__hO 2
+! jcall jm_contains_1__hO__xAllBinaryLayer 2
+! jcall jm_onChangeEvent_1__hO__xViewPositionEvent 2
 ! jcall jm_put_4__hSOSU 5
-! jcall jm_remove_1__hO 2
+! jcall jm_remove_1__hO__xEventListenerInterface 2
 ! jcall jm_size_0 1
 ! jcall jnew 2
 ! jcall jr_aget 2

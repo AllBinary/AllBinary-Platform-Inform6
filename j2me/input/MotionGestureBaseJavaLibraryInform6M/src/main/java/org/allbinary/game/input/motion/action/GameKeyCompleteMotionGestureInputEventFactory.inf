@@ -70,7 +70,7 @@ Global GameKeyCompleteMotionGestureInputEventFactory__sv_SINGLETON = 0;
 ! jfn GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO 2
 [ GameKeyCompleteMotionGestureInputEventFactory__m_add_1__pO this p_gameKeyCompleteMotionGestureInputEvent l_gameKeyCompleteMotionGestureInputEvent;
     l_gameKeyCompleteMotionGestureInputEvent = p_gameKeyCompleteMotionGestureInputEvent;
-    jm_add_1__hO(GameKeyCompleteMotionGestureInputEventFactory__uget_eventList(this), l_gameKeyCompleteMotionGestureInputEvent);
+    jm_add_1__hO__xGameKeyCompleteMotionGestureInputEvent(GameKeyCompleteMotionGestureInputEventFactory__uget_eventList(this), l_gameKeyCompleteMotionGestureInputEvent);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -126,7 +126,7 @@ Global GameKeyCompleteMotionGestureInputEventFactory__sv_SINGLETON = 0;
 ! jcall StringMaker__new_0 0
 ! jcall jgetf_START_LABEL 1
 ! jcall jgetf_objectArray 1
-! jcall jm_add_1__hO 2
+! jcall jm_add_1__hO__xGameKeyCompleteMotionGestureInputEvent 2
 ! jcall jm_append_1__hS 2
 ! jcall jm_appendint_1__hI 2
 ! jcall jm_putF_3__hSOS 4

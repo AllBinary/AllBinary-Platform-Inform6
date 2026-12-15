@@ -62,7 +62,7 @@ Global InGameMenuBehavior__sv_instanceC = 0;
 [ InGameMenuBehavior__m_onDisplayChangeEvent_2__pOO this p_allBinaryGameCanvas p_displayChangeEvent l_allBinaryGameCanvas l_displayChangeEvent;
     l_allBinaryGameCanvas = p_allBinaryGameCanvas;
     l_displayChangeEvent = p_displayChangeEvent;
-    jm_updateMenuFromEvent_1__hO(l_allBinaryGameCanvas, l_displayChangeEvent);
+    jm_updateMenuFromEvent_1__hO__xDisplayChangeEvent(l_allBinaryGameCanvas, l_displayChangeEvent);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -72,7 +72,7 @@ Global InGameMenuBehavior__sv_instanceC = 0;
 ! jfn InGameMenuBehavior__m_initSpecialPaint_1__pO 2
 [ InGameMenuBehavior__m_initSpecialPaint_1__pO this p_allBinaryGameCanvas l_allBinaryGameCanvas;
     l_allBinaryGameCanvas = p_allBinaryGameCanvas;
-    jm_setNonBotPaintableP_1__hO(l_allBinaryGameCanvas, GameCanvasNonBotPaintable__new_1(l_allBinaryGameCanvas));
+    jm_setNonBotPaintableP_1__hO__xGameCanvasNonBotPaintable(l_allBinaryGameCanvas, GameCanvasNonBotPaintable__new_1(l_allBinaryGameCanvas));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -130,7 +130,7 @@ Global InGameMenuBehavior__sv_instanceC = 0;
 ! jcall jm_closeMenu2_0 1
 ! jcall jm_initMenu2_0 1
 ! jcall jm_popupMenu2_0 1
-! jcall jm_setNonBotPaintableP_1__hO 2
-! jcall jm_updateMenuFromEvent_1__hO 2
+! jcall jm_setNonBotPaintableP_1__hO__xGameCanvasNonBotPaintable 2
+! jcall jm_updateMenuFromEvent_1__hO__xDisplayChangeEvent 2
 ! jcall jnew 2
 

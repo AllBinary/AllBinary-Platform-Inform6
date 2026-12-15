@@ -155,7 +155,7 @@ Global OperatingSystemFactory__sv_instance = 0;
             if ((jexc ~= 0)) {
                 break;
             }
-            jm_putL_1__hO(OperatingSystemFactory__uget_logUtil(this), l_log);
+            jm_putL_1__hO__xLog(OperatingSystemFactory__uget_logUtil(this), l_log);
             if ((jexc ~= 0)) {
                 break;
             }
@@ -229,7 +229,7 @@ Global OperatingSystemFactory__sv_instance = 0;
 ! jcall jm_getVersion_0 1
 ! jcall jm_indexOf_1__hS 2
 ! jcall jm_putF_3__hSOS 4
-! jcall jm_putL_1__hO 2
+! jcall jm_putL_1__hO__xLog 2
 ! jcall jm_put_4__hSOSU 5
 ! jcall jm_toString_0 1
 ! jcall jm_toString_1__hO 2

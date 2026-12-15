@@ -165,7 +165,7 @@ Global BaseRaceTrackGeographicMap__sinit = 0;
 ! jfn BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO 2
 [ BaseRaceTrackGeographicMap__m_getCellTypeAt_1__pO this p_cellPosition l_cellPosition;
     l_cellPosition = p_cellPosition;
-    return BasicGeographicMap__m_getCellTypeAt_1__hO(this, l_cellPosition);
+    return BasicGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition(this, l_cellPosition);
     return 0;
     return 0;
 ];
@@ -199,7 +199,7 @@ Global BaseRaceTrackGeographicMap__sinit = 0;
 ! jcall BasicGeographicMap__init_9 10
 ! jcall BasicGeographicMap__m_getAllBinaryTiledLayer_0 1
 ! jcall BasicGeographicMap__m_getBackgroundBasicColor_0 1
-! jcall BasicGeographicMap__m_getCellTypeAt_1__hO 2
+! jcall BasicGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition 2
 ! jcall BasicGeographicMap__m_getCellTypeFromMapCellTypeInt_1__hI 2
 ! jcall BasicGeographicMap__m_getForegroundBasicColor_0 1
 ! jcall BasicGeographicMap__m_getId_0 1

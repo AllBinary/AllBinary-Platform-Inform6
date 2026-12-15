@@ -77,7 +77,7 @@ Global CombatGameCanvas__sv_basicLayerProcessor = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    AllBinaryGameCanvas__m_initApp_1__hO(this, l_abeClientInformation);
+    AllBinaryGameCanvas__m_initApp_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -131,15 +131,15 @@ Global CombatGameCanvas__sv_basicLayerProcessor = 0;
     return 0;
 ];
 ! jfn CombatGameCanvas__m_processPlayingGame_0 1
-[ CombatGameCanvas__m_processPlayingGame_0 this l_index jfirst_N84425;
+[ CombatGameCanvas__m_processPlayingGame_0 this l_index jfirst_N84503;
     AllBinaryGameCanvas__m_processPlayingGame_0(this);
     if ((jexc ~= 0)) {
         return 0;
     }
     l_index = jr_alen(CombatGameCanvas__sget_basicLayerProcessor());
-    jfirst_N84425 = 1;
+    jfirst_N84503 = 1;
     while (1) {
-        jfirst_N84425 = 0;
+        jfirst_N84503 = 0;
         if ((~~ ((--l_index) >= 0))) {
             break;
         }
@@ -155,15 +155,15 @@ Global CombatGameCanvas__sv_basicLayerProcessor = 0;
     return 0;
 ];
 ! jfn CombatGameCanvas__m_cleanupGame_0 1
-[ CombatGameCanvas__m_cleanupGame_0 this l_index jfirst_N84620;
+[ CombatGameCanvas__m_cleanupGame_0 this l_index jfirst_N84698;
     AllBinaryGameCanvas__m_cleanupGame_0(this);
     if ((jexc ~= 0)) {
         return 0;
     }
     l_index = jr_alen(CombatGameCanvas__sget_basicLayerProcessor());
-    jfirst_N84620 = 1;
+    jfirst_N84698 = 1;
     while (1) {
-        jfirst_N84620 = 0;
+        jfirst_N84698 = 0;
         if ((~~ ((--l_index) >= 0))) {
             break;
         }
@@ -208,7 +208,7 @@ Global CombatGameCanvas__sv_basicLayerProcessor = 0;
 ! jcall AllBinaryGameCanvas__clinit 0
 ! jcall AllBinaryGameCanvas__init_5 6
 ! jcall AllBinaryGameCanvas__m_cleanupGame_0 1
-! jcall AllBinaryGameCanvas__m_initApp_1__hO 2
+! jcall AllBinaryGameCanvas__m_initApp_1__hO__xAbeClientInformationInterface 2
 ! jcall AllBinaryGameCanvas__m_processPlayingGame_0 1
 ! jcall CombatGameCanvas__clinit 0
 ! jcall CombatGameCanvas__initFields 1

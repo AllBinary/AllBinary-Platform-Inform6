@@ -31,7 +31,7 @@ Global RectangleFilledAdjustedAnimation__sinit = 0;
     RectangleFilledAdjustedAnimation__initFields(this);
     RectangleFilledAdjustedAnimation__uset_offsetX(this, l_offsetX);
     RectangleFilledAdjustedAnimation__uset_offsetY(this, l_offsetY);
-    jm_setBasicColorP_1__hO(this, l_basicColor);
+    jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -63,7 +63,7 @@ Global RectangleFilledAdjustedAnimation__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    RectangleFilledAnimation__m_paintXY_3__hOII(this, l_graphics, (l_x + RectangleFilledAdjustedAnimation__uget_offsetX(this)), (l_y + RectangleFilledAdjustedAnimation__uget_offsetY(this)));
+    RectangleFilledAnimation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, (l_x + RectangleFilledAdjustedAnimation__uget_offsetX(this)), (l_y + RectangleFilledAdjustedAnimation__uget_offsetY(this)));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -93,7 +93,7 @@ Global RectangleFilledAdjustedAnimation__sinit = 0;
 ! jfn RectangleFilledAdjustedAnimation__m_setBasicColorP_1__pO 2
 [ RectangleFilledAdjustedAnimation__m_setBasicColorP_1__pO this p_basicColor l_basicColor;
     l_basicColor = p_basicColor;
-    RectangleFilledAnimation__m_setBasicColorP_1__hO(this, l_basicColor);
+    RectangleFilledAnimation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -111,11 +111,11 @@ Global RectangleFilledAdjustedAnimation__sinit = 0;
 ! jcall RectangleFilledAnimation__clinit 0
 ! jcall RectangleFilledAnimation__init_3 4
 ! jcall RectangleFilledAnimation__m_getBasicColorP_0 1
-! jcall RectangleFilledAnimation__m_paintXY_3__hOII 4
-! jcall RectangleFilledAnimation__m_setBasicColorP_1__hO 2
+! jcall RectangleFilledAnimation__m_paintXY_3__hOII__xGraphics_int_int 4
+! jcall RectangleFilledAnimation__m_setBasicColorP_1__hO__xBasicColor 2
 ! jcall jm_getBasicColorP_0 1
 ! jcall jm_getColor_0 1
 ! jcall jm_setBasicColorP3_3__hOOI 4
-! jcall jm_setBasicColorP_1__hO 2
+! jcall jm_setBasicColorP_1__hO__xBasicColor 2
 ! jcall jnew 2
 

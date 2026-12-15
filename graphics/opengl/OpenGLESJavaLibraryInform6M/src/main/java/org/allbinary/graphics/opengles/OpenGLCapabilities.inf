@@ -321,7 +321,7 @@ Global OpenGLCapabilities__sv_instance = 0;
         }
         if (jm_isDefault_1__hU(l_features, jgetf_OPENGL_AUTO_SELECT(l_openGLFeatureFactory))) {
             if (OpenGLCapabilities__uget_vertexBufferObjectSupport(this)) {
-                jm_setImageFactory_1__hO(l_openGLImageSpecificFactory, OpenGLESGL11VBOImageFactory__new_0());
+                jm_setImageFactory_1__hO__xOpenGLESGL11VBOImageFactory(l_openGLImageSpecificFactory, OpenGLESGL11VBOImageFactory__new_0());
                 if ((jexc ~= 0)) {
                     break;
                 }
@@ -343,7 +343,7 @@ Global OpenGLCapabilities__sv_instance = 0;
                 if ((jexc ~= 0)) {
                     break;
                 }
-                jm_setImageFactory_1__hO(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0());
+                jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0());
                 if ((jexc ~= 0)) {
                     break;
                 }
@@ -362,7 +362,7 @@ Global OpenGLCapabilities__sv_instance = 0;
             if ((jexc ~= 0)) {
                 break;
             }
-            jm_setImageFactory_1__hO(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0());
+            jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory(l_openGLImageSpecificFactory, OpenGLESGL10ImageFactory__new_0());
             if ((jexc ~= 0)) {
                 break;
             }
@@ -517,7 +517,7 @@ Global OpenGLCapabilities__sv_instance = 0;
     return 0;
 ];
 ! jfn OpenGLCapabilities__m_toString_0 1
-[ OpenGLCapabilities__m_toString_0 this l_commonSeps l_stringBuffer l_tokenizer l_list l_size l_index jfirst_N79144 l_e l_commonStrings;
+[ OpenGLCapabilities__m_toString_0 this l_commonSeps l_stringBuffer l_tokenizer l_list l_size l_index jfirst_N80327 l_e l_commonStrings;
     l_commonSeps = CommonSeps__s_getInstance_0();
     if ((jexc ~= 0)) {
         return 0;
@@ -607,7 +607,7 @@ Global OpenGLCapabilities__sv_instance = 0;
         if ((jexc ~= 0)) {
             break;
         }
-        l_list = jm_getTokensFromString_2__hSO(l_tokenizer, OpenGLCapabilities__uget_glExtensions(this), BasicArrayListD__new_0());
+        l_list = jm_getTokensFromString_2__hSO__xString_BasicArrayListD(l_tokenizer, OpenGLCapabilities__uget_glExtensions(this), BasicArrayListD__new_0());
         if ((jexc ~= 0)) {
             break;
         }
@@ -616,12 +616,12 @@ Global OpenGLCapabilities__sv_instance = 0;
             break;
         }
         l_index = 0;
-        jfirst_N79144 = 1;
+        jfirst_N80327 = 1;
         while (1) {
-            if ((~~ jfirst_N79144)) {
+            if ((~~ jfirst_N80327)) {
                 l_index = (l_index + 1);
             }
-            jfirst_N79144 = 0;
+            jfirst_N80327 = 0;
             if ((~~ (l_index < l_size))) {
                 break;
             }
@@ -786,7 +786,7 @@ Global OpenGLCapabilities__sv_instance = 0;
 ! jcall jm_appendboolean_1__hZ 2
 ! jcall jm_appendint_1__hI 2
 ! jcall jm_getName_0 1
-! jcall jm_getTokensFromString_2__hSO 3
+! jcall jm_getTokensFromString_2__hSO__xString_BasicArrayListD 3
 ! jcall jm_glGetIntegerv_3__hIAI 4
 ! jcall jm_glGetString_1__hI 2
 ! jcall jm_indexOf_1__hS 2
@@ -796,7 +796,8 @@ Global OpenGLCapabilities__sv_instance = 0;
 ! jcall jm_put_4__hSOSU 5
 ! jcall jm_replace_2__hSS 3
 ! jcall jm_requireInitialization_0 1
-! jcall jm_setImageFactory_1__hO 2
+! jcall jm_setImageFactory_1__hO__xOpenGLESGL10ImageFactory 2
+! jcall jm_setImageFactory_1__hO__xOpenGLESGL11VBOImageFactory 2
 ! jcall jm_size_0 1
 ! jcall jm_substring_1__hI 2
 ! jcall jm_toLowerCase_0 1

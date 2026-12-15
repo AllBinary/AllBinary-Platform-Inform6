@@ -52,7 +52,7 @@ Global FillAnimation__sinit = 0;
     if (((jm_getBasicColorP_0(this) == 0) || (jm_intValue_0(jm_getBasicColorP_0(this)) ~= jm_intValue_0(l_basicColor)))) {
         l_changed = 1;
     }
-    IndexedAnimation__m_setBasicColorP_1__hO(this, l_basicColor);
+    IndexedAnimation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -72,7 +72,7 @@ Global FillAnimation__sinit = 0;
     if (((jm_getChangeBasicColor_0(this) == 0) || (jm_intValue_0(jm_getChangeBasicColor_0(this)) ~= jm_intValue_0(l_basicColor)))) {
         l_changed = 1;
     }
-    IndexedAnimation__m_changeBasicColor_1__hO(this, l_basicColor);
+    IndexedAnimation__m_changeBasicColor_1__hO__xBasicColor(this, l_basicColor);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -146,9 +146,9 @@ Global FillAnimation__sinit = 0;
 ! jcall FillAnimation__uset_width 2
 ! jcall IndexedAnimation__clinit 0
 ! jcall IndexedAnimation__init_1 2
-! jcall IndexedAnimation__m_changeBasicColor_1__hO 2
+! jcall IndexedAnimation__m_changeBasicColor_1__hO__xBasicColor 2
 ! jcall IndexedAnimation__m_setAlpha_1__hI 2
-! jcall IndexedAnimation__m_setBasicColorP_1__hO 2
+! jcall IndexedAnimation__m_setBasicColorP_1__hO__xBasicColor 2
 ! jcall jm_drawRGB_8__hAIIIIIIZ 9
 ! jcall jm_getBasicColorP_0 1
 ! jcall jm_getChangeBasicColor_0 1

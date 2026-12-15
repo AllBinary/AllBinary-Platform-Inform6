@@ -44,7 +44,7 @@ Global CustomGameMenuUtil__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    if (AppletUtil__s_isAppletLoader_1__hO(l_canvas)) {
+    if (AppletUtil__s_isAppletLoader_1__hO__xMyCanvas(l_canvas)) {
     }
     else if (J2MEUtil__s_isHTML_0()) {
     }
@@ -57,7 +57,7 @@ Global CustomGameMenuUtil__sinit = 0;
     return 0;
     return 0;
 ];
-! jcall AppletUtil__s_isAppletLoader_1__hO 1
+! jcall AppletUtil__s_isAppletLoader_1__hO__xMyCanvas 1
 ! jcall CustomGameMenuUtil__clinit 0
 ! jcall CustomGameMenuUtil__initFields 1
 ! jcall CustomGameMenuUtil__init_0 1

@@ -87,11 +87,11 @@ Global TimeHudWidget__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    TimeHudWidget__uset_offset(this, (jm_stringWidth_1__hS(l_font, TimeHudWidget__uget_TIME_STRING(this)) + MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, 3)));
+    TimeHudWidget__uset_offset(this, (jm_stringWidth_1__hS(l_font, TimeHudWidget__uget_TIME_STRING(this)) + MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, 3)));
     if ((jexc ~= 0)) {
         return 0;
     }
-    BasicHud__m_updateMeasurement_1__hO(this, l_graphics);
+    BasicHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -145,8 +145,8 @@ Global TimeHudWidget__sinit = 0;
 ! jcall BasicHud__clinit 0
 ! jcall BasicHud__init_4 5
 ! jcall BasicHud__m_paintDX_8__hOAIIAIII 9
-! jcall BasicHud__m_updateMeasurement_1__hO 2
-! jcall MyFontProcessor__s_defaultStringWidth_2__hOI 2
+! jcall BasicHud__m_updateMeasurement_1__hO__xGraphics 2
+! jcall MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int 2
 ! jcall PrimitiveLongSingleton__s_getInstance_0 0
 ! jcall TimeHudWidget__clinit 0
 ! jcall TimeHudWidget__initFields 1

@@ -63,15 +63,15 @@ Global FixedPoint__sv_instance = 0;
     return 0;
     return 0;
 ];
-! jfn FixedPoint__m_toFixed_1__pD 2
-[ FixedPoint__m_toFixed_1__pD this p_val l_val;
+! jfn FixedPoint__m_toFixed_1__pD__xdouble 2
+[ FixedPoint__m_toFixed_1__pD__xdouble this p_val l_val;
     l_val = p_val;
     return jr_d2i((jr_fmul(l_val, $47800000)));
     return 0;
     return 0;
 ];
-! jfn FixedPoint__m_toFixed_1__pD 2
-[ FixedPoint__m_toFixed_1__pD this p_val l_val;
+! jfn FixedPoint__m_toFixed_1__pD__xfloat 2
+[ FixedPoint__m_toFixed_1__pD__xfloat this p_val l_val;
     l_val = p_val;
     return jr_d2i((jr_fmul(l_val, $47800000)));
     return 0;

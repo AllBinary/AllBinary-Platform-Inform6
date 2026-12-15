@@ -82,7 +82,7 @@ Global ThreadUtil__sv_instance = 0;
 ! jfn ThreadUtil__m_join_1__pO 2
 [ ThreadUtil__m_join_1__pO this p_thread l_thread;
     l_thread = p_thread;
-    if (jm_isRunning_1__hO(ThreadUtil__s_getInstance_0(), l_thread)) {
+    if (jm_isRunning_1__hO__xThread(ThreadUtil__s_getInstance_0(), l_thread)) {
         jm_putF_3__hSOS(ThreadUtil__uget_logUtil(this), jr_str(jr_lit(jls_039b53b99e655714)), this, ThreadUtil__uget_JOIN(this));
         if ((jexc ~= 0)) {
             return 0;
@@ -111,7 +111,7 @@ Global ThreadUtil__sv_instance = 0;
 ! jcall ThreadUtil__uset_JOIN 2
 ! jcall ThreadUtil__uset_logUtil 2
 ! jcall jm_isAlive_0 1
-! jcall jm_isRunning_1__hO 2
+! jcall jm_isRunning_1__hO__xThread 2
 ! jcall jm_join_0 1
 ! jcall jm_putF_3__hSOS 4
 ! jcall jnew 2

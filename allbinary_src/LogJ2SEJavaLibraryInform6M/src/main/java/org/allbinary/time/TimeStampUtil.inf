@@ -74,7 +74,7 @@ Global TimeStampUtil__sv_instance = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    return jm_format_1__hO(TimeStampUtil__uget_simpleDataFormat(this), l_date);
+    return jm_format_1__hO__xDate(TimeStampUtil__uget_simpleDataFormat(this), l_date);
     return 0;
     return 0;
 ];
@@ -90,7 +90,7 @@ Global TimeStampUtil__sv_instance = 0;
 ! jcall TimeStampUtil__sget_instance 0
 ! jcall TimeStampUtil__uget_simpleDataFormat 1
 ! jcall TimeStampUtil__uset_simpleDataFormat 2
-! jcall jm_format_1__hO 2
+! jcall jm_format_1__hO__xDate 2
 ! jcall jm_getTime_0 1
 ! jcall jnew 2
 ! jcall jr_lit 1

@@ -73,11 +73,11 @@ Global AllBinarySpriteRotationAnimation__sinit = 0;
 ! jfn AllBinarySpriteRotationAnimation__m_setFrameByDirection_1__pO 2
 [ AllBinarySpriteRotationAnimation__m_setFrameByDirection_1__pO this p_direction l_direction l_angle;
     l_direction = p_direction;
-    l_angle = jm_getFrameAngle_1__hO(AllBinarySpriteRotationAnimation__uget_directionUtil(this), l_direction);
+    l_angle = jm_getFrameAngle_1__hO__xDirection(AllBinarySpriteRotationAnimation__uget_directionUtil(this), l_direction);
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_adjustFrameToAngle_1__hO(this, l_angle);
+    jm_adjustFrameToAngle_1__hO__xAngle(this, l_angle);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -87,7 +87,7 @@ Global AllBinarySpriteRotationAnimation__sinit = 0;
 ! jfn AllBinarySpriteRotationAnimation__m_setFrameToAngle_1__pO 2
 [ AllBinarySpriteRotationAnimation__m_setFrameToAngle_1__pO this p_angle l_angle;
     l_angle = p_angle;
-    jm_adjustFrameToAngle_1__hO(this, l_angle);
+    jm_adjustFrameToAngle_1__hO__xAngle(this, l_angle);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -143,11 +143,11 @@ Global AllBinarySpriteRotationAnimation__sinit = 0;
 ! jcall jidiv 2
 ! jcall jm_adjustAngle_1__hI 2
 ! jcall jm_adjustAngle_1__hU 2
-! jcall jm_adjustFrameToAngle_1__hO 2
+! jcall jm_adjustFrameToAngle_1__hO__xAngle 2
 ! jcall jm_adjustFrame_1__hI 2
 ! jcall jm_getAngleIncrementInfo_0 1
 ! jcall jm_getAngleIncrement_0 1
-! jcall jm_getFrameAngle_1__hO 2
+! jcall jm_getFrameAngle_1__hO__xDirection 2
 ! jcall jm_getFrameForAngle_2__hII 3
 ! jcall jm_getFrame_0 1
 ! jcall jm_getRawFrameCount_0 1

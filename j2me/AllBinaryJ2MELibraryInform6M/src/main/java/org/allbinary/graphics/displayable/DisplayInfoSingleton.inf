@@ -446,7 +446,7 @@ Global DisplayInfoSingleton__sv_SINGLETON = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_putF_3__hOOS(DisplayInfoSingleton__uget_logUtil(this), jm_toStringAppend_1__hO(this, l_stringMaker), this, DisplayInfoSingleton__uget_FIRE_METHOD_NAME(this));
+    jm_putF_3__hOOS(DisplayInfoSingleton__uget_logUtil(this), jm_toStringAppend_1__hO__xStringMaker(this, l_stringMaker), this, DisplayInfoSingleton__uget_FIRE_METHOD_NAME(this));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -696,12 +696,12 @@ Global DisplayInfoSingleton__sv_SINGLETON = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    return jm_toStringAppend_1__hO(this, l_stringBuffer);
+    return jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer);
     return 0;
     return 0;
 ];
 ! jfn DisplayInfoSingleton__m_toStringAppend_1__pO 2
-[ DisplayInfoSingleton__m_toStringAppend_1__pO this p_stringBuffer l_stringBuffer jq__0;
+[ DisplayInfoSingleton__m_toStringAppend_1__pO this p_stringBuffer l_stringBuffer;
     l_stringBuffer = p_stringBuffer;
     jm_append_1__hS(l_stringBuffer, DisplayInfoSingleton__uget_DISPLAY_INFO(this));
     if ((jexc ~= 0)) {
@@ -803,7 +803,7 @@ Global DisplayInfoSingleton__sv_SINGLETON = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_append_1(l_stringBuffer, jr_strOf((((jm_isPortrait_0(this)) && ((jq__0 = DisplayInfoSingleton__uget_PORTRAIT(this)) | 1)) || ((jq__0 = DisplayInfoSingleton__uget_LANDSCAPE(this)) | 1), jq__0)));
+    jm_append_1(l_stringBuffer, jr_strOf(jr_cv(((jm_isPortrait_0(this)) && ((jcv = DisplayInfoSingleton__uget_PORTRAIT(this)) | 1)) || ((jcv = DisplayInfoSingleton__uget_LANDSCAPE(this)) | 1))));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -1092,13 +1092,14 @@ Global DisplayInfoSingleton__sv_SINGLETON = 0;
 ! jcall jm_setCustom_3__hIID 4
 ! jcall jm_setLastSizeForce_3__hIIS 4
 ! jcall jm_size_0 1
-! jcall jm_toStringAppend_1__hO 2
+! jcall jm_toStringAppend_1__hO__xStringMaker 2
 ! jcall jm_toString_0 1
 ! jcall jnew 2
 ! jcall jr_aget 2
 ! jcall jr_alen 1
 ! jcall jr_aset 3
 ! jcall jr_catch 1
+! jcall jr_cv 1
 ! jcall jr_d2i 1
 ! jcall jr_lit 1
 ! jcall jr_newArray 1

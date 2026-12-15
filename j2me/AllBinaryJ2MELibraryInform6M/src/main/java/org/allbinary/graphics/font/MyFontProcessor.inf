@@ -64,7 +64,7 @@ Global MyFontProcessor__sv_instance = 0;
     MyFontProcessor__clinit();
     l_font = p_font;
     l_size = p_size;
-    return (MyFontProcessor__s_defaultCharWidth_1__hO(l_font) * l_size);
+    return (MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font) * l_size);
     return 0;
     return 0;
 ];
@@ -85,7 +85,7 @@ Global MyFontProcessor__sv_instance = 0;
 ! jcall MyFontProcessor__initFields 1
 ! jcall MyFontProcessor__init_0 1
 ! jcall MyFontProcessor__new_0 0
-! jcall MyFontProcessor__s_defaultCharWidth_1__hO 1
+! jcall MyFontProcessor__s_defaultCharWidth_1__hO__xFont 1
 ! jcall MyFontProcessor__sget_instance 0
 ! jcall Object__clinit 0
 ! jcall Object__init_0 1

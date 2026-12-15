@@ -39,15 +39,15 @@ Global Aggression__sinit = 0;
         return 0;
     }
     Aggression__initFields(this);
-    jm_setRam_1__hO(this, l_ram);
+    jm_setRam_1__hO__xInteger(this, l_ram);
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_setProjectile_1__hO(this, l_projectile);
+    jm_setProjectile_1__hO__xInteger(this, l_projectile);
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_setDrops_1__hO(this, l_drops);
+    jm_setDrops_1__hO__xInteger(this, l_drops);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -117,8 +117,8 @@ Global Aggression__sinit = 0;
 ! jcall Object__init_0 1
 ! jcall SmallIntegerSingletonFactory__s_getInstance_0 0
 ! jcall jm_getAt_1__hI 2
-! jcall jm_setDrops_1__hO 2
-! jcall jm_setProjectile_1__hO 2
-! jcall jm_setRam_1__hO 2
+! jcall jm_setDrops_1__hO__xInteger 2
+! jcall jm_setProjectile_1__hO__xInteger 2
+! jcall jm_setRam_1__hO__xInteger 2
 ! jcall jnew 2
 

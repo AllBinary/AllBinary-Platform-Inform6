@@ -43,7 +43,7 @@ Global ArtificialIntelligenceLayerProcessor__sinit = 0;
     l_layerInterface = p_layerInterface;
     l_index = p_index;
     l_artificialIntelligenceCompositeInterface = l_layerInterface;
-    jm_processAI_1__hO(jm_getArtificialIntelligenceInterface_0(l_artificialIntelligenceCompositeInterface), l_allBinaryLayerManager);
+    jm_processAI_1__hO__xAllBinaryLayerManager(jm_getArtificialIntelligenceInterface_0(l_artificialIntelligenceCompositeInterface), l_allBinaryLayerManager);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -70,6 +70,6 @@ Global ArtificialIntelligenceLayerProcessor__sinit = 0;
 ! jcall LayerProcessor__init_1 2
 ! jcall jm_getArtificialIntelligenceInterface_0 1
 ! jcall jm_implmentsArtificialIntelligenceCompositeInterface_0 1
-! jcall jm_processAI_1__hO 2
+! jcall jm_processAI_1__hO__xAllBinaryLayerManager 2
 ! jcall jnew 2
 

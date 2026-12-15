@@ -48,9 +48,9 @@ Global BasicPaintablesCanvas__sinit = 0;
     return 0;
 ];
 ! jfn BasicPaintablesCanvas__m_paint_1__pO 2
-[ BasicPaintablesCanvas__m_paint_1__pO this p_graphics l_graphics l_index jfirst_N78999;
+[ BasicPaintablesCanvas__m_paint_1__pO this p_graphics l_graphics l_index jfirst_N79104;
     l_graphics = p_graphics;
-    jm_paint_1__hO(BasicPaintablesCanvas__uget_colorFillPaintable(this), l_graphics);
+    jm_paint_1__hO__xGraphics(BasicPaintablesCanvas__uget_colorFillPaintable(this), l_graphics);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -59,16 +59,16 @@ Global BasicPaintablesCanvas__sinit = 0;
         return 0;
     }
     l_index = (jr_alen(BasicPaintablesCanvas__uget_paintableArray(this)) - 1);
-    jfirst_N78999 = 1;
+    jfirst_N79104 = 1;
     while (1) {
-        if ((~~ jfirst_N78999)) {
+        if ((~~ jfirst_N79104)) {
             l_index = (l_index - 1);
         }
-        jfirst_N78999 = 0;
+        jfirst_N79104 = 0;
         if ((~~ (l_index >= 0))) {
             break;
         }
-        jm_paint_1__hO(jr_aget(BasicPaintablesCanvas__uget_paintableArray(this), l_index), l_graphics);
+        jm_paint_1__hO__xGraphics(jr_aget(BasicPaintablesCanvas__uget_paintableArray(this), l_index), l_graphics);
         if ((jexc ~= 0)) {
             break;
         }
@@ -76,7 +76,7 @@ Global BasicPaintablesCanvas__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    GameCommandCanvas__m_paint_1__hO(this, l_graphics);
+    GameCommandCanvas__m_paint_1__hO__xGraphics(this, l_graphics);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -94,11 +94,11 @@ Global BasicPaintablesCanvas__sinit = 0;
 ! jcall ColorFillPaintableFactory__s_getInstance_0 0
 ! jcall GameCommandCanvas__clinit 0
 ! jcall GameCommandCanvas__init_4 5
-! jcall GameCommandCanvas__m_paint_1__hO 2
+! jcall GameCommandCanvas__m_paint_1__hO__xGraphics 2
 ! jcall jm_getBackgroundBasicColor_0 1
 ! jcall jm_getForegroundBasicColor_0 1
 ! jcall jm_getInstance_2__hUZ 3
-! jcall jm_paint_1__hO 2
+! jcall jm_paint_1__hO__xGraphics 2
 ! jcall jm_setColor_1__hU 2
 ! jcall jnew 2
 ! jcall jr_aget 2

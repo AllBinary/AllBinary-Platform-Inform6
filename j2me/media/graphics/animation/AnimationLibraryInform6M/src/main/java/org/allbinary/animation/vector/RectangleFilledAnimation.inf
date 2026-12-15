@@ -29,7 +29,7 @@ Global RectangleFilledAnimation__sinit = 0;
     RectangleFilledAnimation__initFields(this);
     RectangleFilledAnimation__uset_widthP(this, l_width);
     RectangleFilledAnimation__uset_heightP(this, l_height);
-    jm_setBasicColorP_1__hO(this, l_basicColor);
+    jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -91,7 +91,7 @@ Global RectangleFilledAnimation__sinit = 0;
 ! jfn RectangleFilledAnimation__m_setBasicColorP_1__pO 2
 [ RectangleFilledAnimation__m_setBasicColorP_1__pO this p_basicColor l_basicColor;
     l_basicColor = p_basicColor;
-    Animation__m_setBasicColorP_1__hO(this, l_basicColor);
+    Animation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -101,7 +101,7 @@ Global RectangleFilledAnimation__sinit = 0;
 ! jcall Animation__clinit 0
 ! jcall Animation__init_0 1
 ! jcall Animation__m_getBasicColorP_0 1
-! jcall Animation__m_setBasicColorP_1__hO 2
+! jcall Animation__m_setBasicColorP_1__hO__xBasicColor 2
 ! jcall RectangleFilledAnimation__clinit 0
 ! jcall RectangleFilledAnimation__initFields 1
 ! jcall RectangleFilledAnimation__init_3 4
@@ -114,6 +114,6 @@ Global RectangleFilledAnimation__sinit = 0;
 ! jcall jm_getBasicColorP_0 1
 ! jcall jm_getColor_0 1
 ! jcall jm_setBasicColorP3_3__hOOI 4
-! jcall jm_setBasicColorP_1__hO 2
+! jcall jm_setBasicColorP_1__hO__xBasicColor 2
 ! jcall jnew 2
 

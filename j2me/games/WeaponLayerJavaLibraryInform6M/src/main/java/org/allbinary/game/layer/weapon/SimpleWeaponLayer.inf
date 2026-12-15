@@ -38,7 +38,7 @@ Global SimpleWeaponLayer__sinit = 0;
         return 0;
     }
     SimpleWeaponLayer__initFields(this);
-    jm_setCollidableInferface_1__hO(this, CollidableWeaponBehavior__new_1(1));
+    jm_setCollidableInferface_1__hO__xCollidableWeaponBehavior(this, CollidableWeaponBehavior__new_1(1));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -69,6 +69,6 @@ Global SimpleWeaponLayer__sinit = 0;
 ! jcall jm_getInstanceAnimation_1__hU 2
 ! jcall jm_getInstance_1__hI 2
 ! jcall jm_getProcedural_1__hS 2
-! jcall jm_setCollidableInferface_1__hO 2
+! jcall jm_setCollidableInferface_1__hO__xCollidableWeaponBehavior 2
 ! jcall jnew 2
 

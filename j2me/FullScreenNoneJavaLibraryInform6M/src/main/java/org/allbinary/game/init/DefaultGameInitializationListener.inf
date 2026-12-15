@@ -44,7 +44,7 @@ Global DefaultGameInitializationListener__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_addListenerInterface_1__hO(l_gameInitializedEventHandler, this);
+    jm_addListenerInterface_1__hO__xGameInitializedListenerInterface(l_gameInitializedEventHandler, this);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -151,7 +151,7 @@ Global DefaultGameInitializationListener__sinit = 0;
 ! jcall jgetf_PERFORMANCE_MESSAGE 1
 ! jcall jgetf_START 1
 ! jcall jgetf_UPDATE 1
-! jcall jm_addListenerInterface_1__hO 2
+! jcall jm_addListenerInterface_1__hO__xGameInitializedListenerInterface 2
 ! jcall jm_getLevel_0 1
 ! jcall jm_init_1__hI 2
 ! jcall jm_isHolderCreated_0 1

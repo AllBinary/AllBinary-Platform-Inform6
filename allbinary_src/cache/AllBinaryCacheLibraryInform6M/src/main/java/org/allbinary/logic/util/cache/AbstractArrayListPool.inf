@@ -70,7 +70,7 @@ Global AbstractArrayListPool__sinit = 0;
 ! jfn AbstractArrayListPool__m_add_1__pO 2
 [ AbstractArrayListPool__m_add_1__pO this p_cacheableInterface l_cacheableInterface;
     l_cacheableInterface = p_cacheableInterface;
-    jm_add_1__hO(AbstractArrayListPool__uget_buffers(this), l_cacheableInterface);
+    jm_add_1__hO__xCacheableInterface(AbstractArrayListPool__uget_buffers(this), l_cacheableInterface);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -116,6 +116,7 @@ Global AbstractArrayListPool__sinit = 0;
 ! jcall Object__init_0 1
 ! jcall jgetf_NOT_IMPLEMENTED 1
 ! jcall jm_add_1__hO 2
+! jcall jm_add_1__hO__xCacheableInterface 2
 ! jcall jnew 2
 ! jcall jr_aget 2
 ! jcall jr_alen 1

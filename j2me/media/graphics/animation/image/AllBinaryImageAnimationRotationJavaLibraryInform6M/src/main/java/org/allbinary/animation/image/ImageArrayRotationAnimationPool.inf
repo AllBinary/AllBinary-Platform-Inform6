@@ -63,7 +63,7 @@ Global ImageArrayRotationAnimationPool__sv_IMAGE_ROTATION_ANIMATION_POOL = 0;
 ! jfn ImageArrayRotationAnimationPool__m_remove_1__pO 2
 [ ImageArrayRotationAnimationPool__m_remove_1__pO this p_key l_key l_cacheableInterface l_allBinaryImageRotationAnimationInfo l_imageArrayRotationAnimationCacheable;
     l_key = p_key;
-    l_cacheableInterface = BasicArrayListResetablePool__m_remove_1__hO(this, l_key);
+    l_cacheableInterface = BasicArrayListResetablePool__m_remove_1__hO__xAny(this, l_key);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -79,7 +79,7 @@ Global ImageArrayRotationAnimationPool__sv_IMAGE_ROTATION_ANIMATION_POOL = 0;
 ];
 ! jcall BasicArrayListResetablePool__clinit 0
 ! jcall BasicArrayListResetablePool__init_1 2
-! jcall BasicArrayListResetablePool__m_remove_1__hO 2
+! jcall BasicArrayListResetablePool__m_remove_1__hO__xAny 2
 ! jcall ImageArrayRotationAnimationCacheableInterfaceFactory__new_0 0
 ! jcall ImageArrayRotationAnimationPool__clinit 0
 ! jcall ImageArrayRotationAnimationPool__initFields 1

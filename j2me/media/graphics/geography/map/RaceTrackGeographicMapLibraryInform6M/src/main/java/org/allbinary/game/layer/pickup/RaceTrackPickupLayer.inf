@@ -64,11 +64,11 @@ Global RaceTrackPickupLayer__sv_NAME = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_setTiledLayer_1__hO(l_viewPosition, l_tiledLayer);
+    jm_setTiledLayer_1__hO__xAllBinaryTiledLayer(l_viewPosition, l_tiledLayer);
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_addListener_1__hO(RaceTrackPickupLayer__uget_viewPositionEventHandler(this), this);
+    jm_addListener_1__hO__xAllBinaryLayer(RaceTrackPickupLayer__uget_viewPositionEventHandler(this), this);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -109,12 +109,12 @@ Global RaceTrackPickupLayer__sv_NAME = 0;
 ! jcall TileLayerPositionIntoViewPosition__new_0 0
 ! jcall ViewPositionEventHandler__s_getInstance_0 0
 ! jcall jgetf_ZERO_ZERO 1
-! jcall jm_addListener_1__hO 2
+! jcall jm_addListener_1__hO__xAllBinaryLayer 2
 ! jcall jm_getInstance_1__hI 2
 ! jcall jm_getViewPosition_0 1
 ! jcall jm_isDestroyed_0 1
 ! jcall jm_removeListener_1__hO 2
-! jcall jm_setTiledLayer_1__hO 2
+! jcall jm_setTiledLayer_1__hO__xAllBinaryTiledLayer 2
 ! jcall jnew 2
 ! jcall jr_lit 1
 ! jcall jr_str 1

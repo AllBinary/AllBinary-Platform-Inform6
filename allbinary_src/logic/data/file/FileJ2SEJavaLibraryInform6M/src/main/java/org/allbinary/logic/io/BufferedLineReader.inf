@@ -25,7 +25,7 @@ Global BufferedLineReader__sinit = 0;
         return 0;
     }
     BufferedLineReader__initFields(this);
-    BufferedLineReader__uset_tmpIn(this, BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO(l_file))));
+    BufferedLineReader__uset_tmpIn(this, BufferedReader__new_1(FileReader__new_1(AbFileNativeUtil__s_get_1__hO__xAbFile(l_file))));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -73,7 +73,7 @@ Global BufferedLineReader__sinit = 0;
     return 0;
     return 0;
 ];
-! jcall AbFileNativeUtil__s_get_1__hO 1
+! jcall AbFileNativeUtil__s_get_1__hO__xAbFile 1
 ! jcall BufferedLineReader__clinit 0
 ! jcall BufferedLineReader__initFields 1
 ! jcall BufferedLineReader__init_1 2

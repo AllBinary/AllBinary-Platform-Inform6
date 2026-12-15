@@ -132,7 +132,7 @@ Global AllBinaryMediaManager__sv_THIS = 0;
             if ((jexc ~= 0)) {
                 return 0;
             }
-            return jm_createPlayerFromInputStream_2__hOS(MIDPUtil__s_getInstance_0(), l_inputStream, jm_getName_0(jgetf_MIME_AUDIO_WAV(AudioContentTypeDataFactory__s_getInstance_0())));
+            return jm_createPlayerFromInputStream_2__hOS__xInputStream_String(MIDPUtil__s_getInstance_0(), l_inputStream, jm_getName_0(jgetf_MIME_AUDIO_WAV(AudioContentTypeDataFactory__s_getInstance_0())));
         }
     }
     else {
@@ -185,7 +185,7 @@ Global AllBinaryMediaManager__sv_THIS = 0;
 ! jcall jm_addNormalPortion_2__hIS 3
 ! jcall jm_closeAll_0 1
 ! jcall jm_compareTo_2__hSS 3
-! jcall jm_createPlayerFromInputStream_2__hOS 3
+! jcall jm_createPlayerFromInputStream_2__hOS__xInputStream_String 3
 ! jcall jm_gc_0 1
 ! jcall jm_getName_0 1
 ! jcall jm_getResourceAsStream_1__hS 2

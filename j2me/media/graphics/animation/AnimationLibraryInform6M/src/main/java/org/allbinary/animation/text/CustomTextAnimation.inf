@@ -63,7 +63,7 @@ Global CustomTextAnimation__sinit = 0;
     l_graphics = p_graphics;
     l_x = p_x;
     l_y = p_y;
-    jm_process_1__hO(CustomTextAnimation__uget_myFontProcessor(this), l_graphics);
+    jm_process_1__hO__xGraphics(CustomTextAnimation__uget_myFontProcessor(this), l_graphics);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -75,11 +75,11 @@ Global CustomTextAnimation__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    TextAnimation__m_paintXYNoUpdate_3__hOII(this, l_graphics, l_x, l_y);
+    TextAnimation__m_paintXYNoUpdate_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y);
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_setFont_2__hOO(CustomTextAnimation__uget_fontDebugFactory(this), l_existingFont, l_graphics);
+    jm_setFont_2__hOO__xFont_Graphics(CustomTextAnimation__uget_fontDebugFactory(this), l_existingFont, l_graphics);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -108,7 +108,7 @@ Global CustomTextAnimation__sinit = 0;
 [ CustomTextAnimation__m_setTextWithOnMeasure_2__pSO this p_text p_textChangeListener l_text l_textChangeListener;
     l_text = p_text;
     l_textChangeListener = p_textChangeListener;
-    TextAnimation__m_setTextWithOnMeasure_2__hSO(this, l_text, l_textChangeListener);
+    TextAnimation__m_setTextWithOnMeasure_2__hSO__xString_TextChangeListener(this, l_text, l_textChangeListener);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -179,14 +179,15 @@ Global CustomTextAnimation__sinit = 0;
 ! jcall StringUtil__s_getInstance_0 0
 ! jcall TextAnimation__clinit 0
 ! jcall TextAnimation__init_2 3
-! jcall TextAnimation__m_paintXYNoUpdate_3__hOII 4
-! jcall TextAnimation__m_setTextWithOnMeasure_2__hSO 3
+! jcall TextAnimation__m_paintXYNoUpdate_3__hOII__xGraphics_int_int 4
+! jcall TextAnimation__m_setTextWithOnMeasure_2__hSO__xString_TextChangeListener 3
 ! jcall TextAnimation__m_setText_1__hS 2
 ! jcall jgetf_INIT_STRING 1
 ! jcall jm_getFont_0 1
 ! jcall jm_getHeight_0 1
-! jcall jm_process_1__hO 2
+! jcall jm_process_1__hO__xGraphics 2
 ! jcall jm_setFont_2__hOO 3
+! jcall jm_setFont_2__hOO__xFont_Graphics 3
 ! jcall jm_stringWidth_1__hU 2
 ! jcall jnew 2
 ! jcall jr_aget 2

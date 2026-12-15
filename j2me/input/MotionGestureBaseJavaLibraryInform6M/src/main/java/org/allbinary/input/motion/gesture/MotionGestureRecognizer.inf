@@ -121,11 +121,11 @@ Global MotionGestureRecognizer__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_setCurrentPoint_1__hO(l_event, l_current);
+    jm_setCurrentPoint_1__hO__xGPoint(l_event, l_current);
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_fireEvent_1__hO(MotionGestureRecognizer__uget_motionGesturesHandler(this), l_event);
+    jm_fireEvent_1__hO__xMotionGestureEvent(MotionGestureRecognizer__uget_motionGesturesHandler(this), l_event);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -146,11 +146,11 @@ Global MotionGestureRecognizer__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_setCurrentPoint_1__hO(l_event, l_current);
+    jm_setCurrentPoint_1__hO__xGPoint(l_event, l_current);
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_fireEvent_1__hO(MotionGestureRecognizer__uget_motionGesturesHandler(this), l_event);
+    jm_fireEvent_1__hO__xMotionGestureEvent(MotionGestureRecognizer__uget_motionGesturesHandler(this), l_event);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -172,7 +172,7 @@ Global MotionGestureRecognizer__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_setP2_1__hO(MotionGestureRecognizer__uget_line(this), l_current);
+    jm_setP2_1__hO__xGPoint(MotionGestureRecognizer__uget_line(this), l_current);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -251,7 +251,7 @@ Global MotionGestureRecognizer__sinit = 0;
     }
     MotionGestureRecognizer__uset_previous(this, l_current);
     MotionGestureRecognizer__uset_intermediate(this, l_current);
-    l_event = jm_getInstance_1__hO(MotionGestureRecognizer__uget_motionEventCircularPool(this), l_newMotionGesture);
+    l_event = jm_getInstance_1__hO__xMotionGestureInput(MotionGestureRecognizer__uget_motionEventCircularPool(this), l_newMotionGesture);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -259,11 +259,11 @@ Global MotionGestureRecognizer__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_setCurrentPoint_1__hO(l_event, l_current);
+    jm_setCurrentPoint_1__hO__xGPoint(l_event, l_current);
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_fireEvent_1__hO(MotionGestureRecognizer__uget_motionGesturesHandler(this), l_event);
+    jm_fireEvent_1__hO__xMotionGestureEvent(MotionGestureRecognizer__uget_motionGesturesHandler(this), l_event);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -284,11 +284,11 @@ Global MotionGestureRecognizer__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_setCurrentPoint_1__hO(l_event, l_current);
+    jm_setCurrentPoint_1__hO__xGPoint(l_event, l_current);
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_fireEvent_1__hO(MotionGestureRecognizer__uget_movedMotionGesturesHandler(this), l_event);
+    jm_fireEvent_1__hO__xMotionGestureEvent(MotionGestureRecognizer__uget_movedMotionGesturesHandler(this), l_event);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -312,7 +312,7 @@ Global MotionGestureRecognizer__sinit = 0;
     else if ((l_button < 0)) {
         l_newMotionGesture = jgetf_SCROLL_DOWN(l_touchMotionGestureFactory);
     }
-    l_event = jm_getInstance_1__hO(MotionGestureRecognizer__uget_motionEventCircularPool(this), l_newMotionGesture);
+    l_event = jm_getInstance_1__hO__xMotionGestureInput(MotionGestureRecognizer__uget_motionEventCircularPool(this), l_newMotionGesture);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -320,11 +320,11 @@ Global MotionGestureRecognizer__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_setCurrentPoint_1__hO(l_event, l_current);
+    jm_setCurrentPoint_1__hO__xGPoint(l_event, l_current);
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_fireEvent_1__hO(MotionGestureRecognizer__uget_scrolledMotionGesturesHandler(this), l_event);
+    jm_fireEvent_1__hO__xMotionGestureEvent(MotionGestureRecognizer__uget_scrolledMotionGesturesHandler(this), l_event);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -394,19 +394,19 @@ Global MotionGestureRecognizer__sinit = 0;
 ! jcall jgetf_UP 1
 ! jcall jgetf_ZERO_ZERO 1
 ! jcall jm_abs_1__hD 2
-! jcall jm_fireEvent_1__hO 2
+! jcall jm_fireEvent_1__hO__xMotionGestureEvent 2
 ! jcall jm_getDeltaX_0 1
 ! jcall jm_getDeltaY_0 1
 ! jcall jm_getDiagonalTolerance_0 1
 ! jcall jm_getGradient_0 1
-! jcall jm_getInstance_1__hO 2
+! jcall jm_getInstance_1__hO__xMotionGestureInput 2
 ! jcall jm_getInstance_1__hU 2
 ! jcall jm_getMinimumMotionGesture_0 1
 ! jcall jm_isDiagonalMotionGestureAllowed_0 1
 ! jcall jm_put_4__hSOSU 5
-! jcall jm_setCurrentPoint_1__hO 2
+! jcall jm_setCurrentPoint_1__hO__xGPoint 2
 ! jcall jm_setP1_1__hO 2
-! jcall jm_setP2_1__hO 2
+! jcall jm_setP2_1__hO__xGPoint 2
 ! jcall jm_setPreviousPoint_1__hO 2
 ! jcall jnew 2
 ! jcall jr_catch 1

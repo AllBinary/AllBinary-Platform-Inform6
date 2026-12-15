@@ -64,7 +64,7 @@ Global ScoreHudWidget__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    NumberStringHud__m_updateMeasurement_1__hO(this, l_graphics);
+    NumberStringHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -75,7 +75,7 @@ Global ScoreHudWidget__sinit = 0;
 ! jcall BasicColorFactory__s_getInstance_0 0
 ! jcall NumberStringHud__clinit 0
 ! jcall NumberStringHud__init_6 7
-! jcall NumberStringHud__m_updateMeasurement_1__hO 2
+! jcall NumberStringHud__m_updateMeasurement_1__hO__xGraphics 2
 ! jcall ScoreHudWidget__clinit 0
 ! jcall ScoreHudWidget__initFields 1
 ! jcall ScoreHudWidget__init_5 6

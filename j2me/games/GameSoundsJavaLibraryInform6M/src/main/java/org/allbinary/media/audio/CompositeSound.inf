@@ -40,7 +40,7 @@ Global CompositeSound__sinit = 0;
 ];
 ! jfn CompositeSound__m_init_0 1
 [ CompositeSound__m_init_0 this;
-    jm_setPlayerP_1__hO(this, PlayerComposite__new_2(AllBinaryMediaManager__s_createPlayer_1__hU(jm_getResource_0(this)), 570));
+    jm_setPlayerP_1__hO__xPlayerComposite(this, PlayerComposite__new_2(AllBinaryMediaManager__s_createPlayer_1__hU(jm_getResource_0(this)), 570));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -55,6 +55,6 @@ Global CompositeSound__sinit = 0;
 ! jcall Sound__clinit 0
 ! jcall Sound__init_1 2
 ! jcall jm_getResource_0 1
-! jcall jm_setPlayerP_1__hO 2
+! jcall jm_setPlayerP_1__hO__xPlayerComposite 2
 ! jcall jnew 2
 

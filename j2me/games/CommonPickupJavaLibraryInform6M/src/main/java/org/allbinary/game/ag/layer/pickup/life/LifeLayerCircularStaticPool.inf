@@ -25,7 +25,7 @@ Global LifeLayerCircularStaticPool__sinit = 0;
         return 0;
     }
     LifeLayerCircularStaticPool__initFields(this);
-    AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI(this, l_allbinaryLayerFactoryInterface, l_total);
+    AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI__xAllBinaryLayerFactoryInterface_int(this, l_allbinaryLayerFactoryInterface, l_total);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -55,7 +55,7 @@ Global LifeLayerCircularStaticPool__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_visit_1__hO(l_lifeLayer, l_lifeInterface);
+    jm_visit_1__hO__xLife(l_lifeLayer, l_lifeInterface);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -64,12 +64,12 @@ Global LifeLayerCircularStaticPool__sinit = 0;
 ];
 ! jcall AllBinaryLayerCircularPool__clinit 0
 ! jcall AllBinaryLayerCircularPool__init_0 1
-! jcall AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI 3
+! jcall AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI__xAllBinaryLayerFactoryInterface_int 3
 ! jcall LifeLayerCircularStaticPool__clinit 0
 ! jcall LifeLayerCircularStaticPool__initFields 1
 ! jcall LifeLayerCircularStaticPool__init_2 3
 ! jcall jm_getLifeInterface_0 1
 ! jcall jm_getNextInstance_0 1
-! jcall jm_visit_1__hO 2
+! jcall jm_visit_1__hO__xLife 2
 ! jcall jnew 2
 

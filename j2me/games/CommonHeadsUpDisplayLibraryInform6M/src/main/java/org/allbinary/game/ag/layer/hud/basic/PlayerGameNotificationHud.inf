@@ -114,7 +114,7 @@ Global PlayerGameNotificationHud__sinit = 0;
 [ PlayerGameNotificationHud__m_updateMeasurement_1__pO this p_graphics l_graphics l_font l_e l_logUtil l_commonStrings;
     l_graphics = p_graphics;
     while (1) {
-        GameNotificationHud__m_updateMeasurement_1__hO(this, l_graphics);
+        GameNotificationHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics);
         if ((jexc ~= 0)) {
             break;
         }
@@ -192,7 +192,7 @@ Global PlayerGameNotificationHud__sinit = 0;
                 return 0;
             }
         }
-        jm_add_3__hSOO(PlayerGameNotificationHud__uget_permanentGameNotification(this), l_string, l_seconds, l_basicColor);
+        jm_add_3__hSOO__xString_Integer_BasicColor(PlayerGameNotificationHud__uget_permanentGameNotification(this), l_string, l_seconds, l_basicColor);
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -202,7 +202,7 @@ Global PlayerGameNotificationHud__sinit = 0;
         }
     }
     else {
-        jm_add_3__hSOO(PlayerGameNotificationHud__uget_gameNotification(this), l_string, l_seconds, l_basicColor);
+        jm_add_3__hSOO__xString_Integer_BasicColor(PlayerGameNotificationHud__uget_gameNotification(this), l_string, l_seconds, l_basicColor);
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -278,7 +278,7 @@ Global PlayerGameNotificationHud__sinit = 0;
         l_iTime = 500;
     }
     jsetf_delay(PlayerGameNotificationHud__uget_timeDelayHelper(this), l_iTime);
-    jm_setBasicColorP_1__hO(this, jm_removeAt_1__hI(jgetf_colorList(PlayerGameNotificationHud__uget_gameNotification(this)), 0));
+    jm_setBasicColorP_1__hO__xBasicColor(this, jm_removeAt_1__hI(jgetf_colorList(PlayerGameNotificationHud__uget_gameNotification(this)), 0));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -325,7 +325,7 @@ Global PlayerGameNotificationHud__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_setBasicColorP_1__hO(this, jr_aget(jgetf_objectArray(jgetf_colorList(PlayerGameNotificationHud__uget_permanentGameNotification(this))), l_index));
+    jm_setBasicColorP_1__hO__xBasicColor(this, jr_aget(jgetf_objectArray(jgetf_colorList(PlayerGameNotificationHud__uget_permanentGameNotification(this))), l_index));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -352,11 +352,11 @@ Global PlayerGameNotificationHud__sinit = 0;
 ! jfn PlayerGameNotificationHud__m_paint_1__pO 2
 [ PlayerGameNotificationHud__m_paint_1__pO this p_graphics l_graphics;
     l_graphics = p_graphics;
-    jm_process_1__hO(PlayerGameNotificationHud__uget_myFontProcessor(this), l_graphics);
+    jm_process_1__hO__xGraphics(PlayerGameNotificationHud__uget_myFontProcessor(this), l_graphics);
     if ((jexc ~= 0)) {
         return 0;
     }
-    GameNotificationHud__m_paintString_2__hOS(this, l_graphics, PlayerGameNotificationHud__uget_string(this));
+    GameNotificationHud__m_paintString_2__hOS__xGraphics_String(this, l_graphics, PlayerGameNotificationHud__uget_string(this));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -373,8 +373,8 @@ Global PlayerGameNotificationHud__sinit = 0;
 ! jcall GameNotificationEventHandler__s_getInstance_0 0
 ! jcall GameNotificationHud__clinit 0
 ! jcall GameNotificationHud__init_4 5
-! jcall GameNotificationHud__m_paintString_2__hOS 3
-! jcall GameNotificationHud__m_updateMeasurement_1__hO 2
+! jcall GameNotificationHud__m_paintString_2__hOS__xGraphics_String 3
+! jcall GameNotificationHud__m_updateMeasurement_1__hO__xGraphics 2
 ! jcall GameNotification__new_0 0
 ! jcall GameTickTimeDelayHelperFactory__s_getInstance_0 0
 ! jcall LogUtil__s_getInstance_0 0
@@ -432,7 +432,7 @@ Global PlayerGameNotificationHud__sinit = 0;
 ! jcall jgetf_timeList 1
 ! jcall jishr 2
 ! jcall jm_addListenerInterface_1__hO 2
-! jcall jm_add_3__hSOO 4
+! jcall jm_add_3__hSOO__xString_Integer_BasicColor 4
 ! jcall jm_append_1__hS 2
 ! jcall jm_booleanValue_0 1
 ! jcall jm_clear_0 1
@@ -449,13 +449,13 @@ Global PlayerGameNotificationHud__sinit = 0;
 ! jcall jm_isTime_1__hL 2
 ! jcall jm_next_0 1
 ! jcall jm_process_0 1
-! jcall jm_process_1__hO 2
+! jcall jm_process_1__hO__xGraphics 2
 ! jcall jm_putF_3__hSOS 4
 ! jcall jm_put_4__hSOSU 5
 ! jcall jm_removeAllListeners_0 1
 ! jcall jm_removeAt_1__hI 2
 ! jcall jm_setAndRemove_0 1
-! jcall jm_setBasicColorP_1__hO 2
+! jcall jm_setBasicColorP_1__hO__xBasicColor 2
 ! jcall jm_setNextUnremoveable_0 1
 ! jcall jm_setSize_1__hI 2
 ! jcall jm_setX_1__hI 2

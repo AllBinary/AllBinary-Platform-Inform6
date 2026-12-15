@@ -43,7 +43,7 @@ Global TickableLayerProcessor__sinit = 0;
     l_layerInterface = p_layerInterface;
     l_index = p_index;
     l_tickableInterface = l_layerInterface;
-    jm_processTick_1__hO(l_tickableInterface, l_allBinaryLayerManager);
+    jm_processTick_1__hO__xAllBinaryLayerManager(l_tickableInterface, l_allBinaryLayerManager);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -69,6 +69,6 @@ Global TickableLayerProcessor__sinit = 0;
 ! jcall TickableLayerProcessor__initFields 1
 ! jcall TickableLayerProcessor__init_0 1
 ! jcall jm_implmentsTickableInterface_0 1
-! jcall jm_processTick_1__hO 2
+! jcall jm_processTick_1__hO__xAllBinaryLayerManager 2
 ! jcall jnew 2
 

@@ -67,7 +67,7 @@ Global BasicPersitance__sinit = 0;
 ! jfn BasicPersitance__m_deleteRecoreStore_1__pO 2
 [ BasicPersitance__m_deleteRecoreStore_1__pO this p_abeClientInformation l_abeClientInformation;
     l_abeClientInformation = p_abeClientInformation;
-    RecordStore__s_deleteRecordStore_1__hO(jm_getRecordId_1__hO(this, l_abeClientInformation));
+    RecordStore__s_deleteRecordStore_1__hO(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -95,7 +95,7 @@ Global BasicPersitance__sinit = 0;
         if ((jexc ~= 0)) {
             break;
         }
-        jm_delete_2__hOI(this, l_abeClientInformation, jm_intValue_0(l_integer));
+        jm_delete_2__hOI__xAbeClientInformationInterface_int(this, l_abeClientInformation, jm_intValue_0(l_integer));
         if ((jexc ~= 0)) {
             break;
         }
@@ -120,7 +120,7 @@ Global BasicPersitance__sinit = 0;
         if ((jexc ~= 0)) {
             break;
         }
-        l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this, l_abeClientInformation), 1);
+        l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation), 1);
         if ((jexc ~= 0)) {
             break;
         }
@@ -162,7 +162,7 @@ Global BasicPersitance__sinit = 0;
 ! jfn BasicPersitance__m_getRecordId_1__pO 2
 [ BasicPersitance__m_getRecordId_1__pO this p_abeClientInformation l_abeClientInformation;
     l_abeClientInformation = p_abeClientInformation;
-    return jm_getRecordId_2__hOS(BasicPersitance__uget_platformRecordIdUtil(this), l_abeClientInformation, BasicPersitance__uget_recordId(this));
+    return jm_getRecordId_2__hOS__xAbeClientInformationInterface_String(BasicPersitance__uget_platformRecordIdUtil(this), l_abeClientInformation, BasicPersitance__uget_recordId(this));
     return 0;
     return 0;
 ];
@@ -229,9 +229,9 @@ Global BasicPersitance__sinit = 0;
 ! jcall jm_clear_0 1
 ! jcall jm_closeRecordStore_0 1
 ! jcall jm_deleteRecord_1__hI 2
-! jcall jm_delete_2__hOI 3
-! jcall jm_getRecordId_1__hO 2
-! jcall jm_getRecordId_2__hOS 3
+! jcall jm_delete_2__hOI__xAbeClientInformationInterface_int 3
+! jcall jm_getRecordId_1__hO__xAbeClientInformationInterface 2
+! jcall jm_getRecordId_2__hOS__xAbeClientInformationInterface_String 3
 ! jcall jm_intValue_0 1
 ! jcall jm_putF_3__hSOS 4
 ! jcall jm_size_0 1

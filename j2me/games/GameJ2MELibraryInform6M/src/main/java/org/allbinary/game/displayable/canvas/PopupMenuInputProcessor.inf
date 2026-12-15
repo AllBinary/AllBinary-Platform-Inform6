@@ -81,7 +81,7 @@ Global PopupMenuInputProcessor__sinit = 0;
     return 0;
 ];
 ! jfn PopupMenuInputProcessor__m_processInputList_0 1
-[ PopupMenuInputProcessor__m_processInputList_0 this l_motionInputsIndex l_list l_size l_key l_gameKeyEvent l_index jfirst_N82819 l_e;
+[ PopupMenuInputProcessor__m_processInputList_0 this l_motionInputsIndex l_list l_size l_key l_gameKeyEvent l_index jfirst_N82909 l_e;
     while (1) {
         l_motionInputsIndex = jm_processMotionInputs_0(this);
         if ((jexc ~= 0)) {
@@ -98,12 +98,12 @@ Global PopupMenuInputProcessor__sinit = 0;
         l_key = 0;
         l_gameKeyEvent = 0;
         l_index = 0;
-        jfirst_N82819 = 1;
+        jfirst_N82909 = 1;
         while (1) {
-            if ((~~ jfirst_N82819)) {
+            if ((~~ jfirst_N82909)) {
                 l_index = (l_index + 1);
             }
-            jfirst_N82819 = 0;
+            jfirst_N82909 = 0;
             if ((~~ (l_index < l_size))) {
                 break;
             }
@@ -162,7 +162,7 @@ Global PopupMenuInputProcessor__sinit = 0;
         if ((jexc ~= 0)) {
             return 0;
         }
-        jm_processMotionInput_1__hO(this, l_motionGestureEvent);
+        jm_processMotionInput_1__hO__xMotionGestureEvent(this, l_motionGestureEvent);
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -260,7 +260,7 @@ Global PopupMenuInputProcessor__sinit = 0;
 ! jcall jm_isInside_6__hIIIIII 7
 ! jcall jm_isTimeTNT_0 1
 ! jcall jm_processInput_1__hI 2
-! jcall jm_processMotionInput_1__hO 2
+! jcall jm_processMotionInput_1__hO__xMotionGestureEvent 2
 ! jcall jm_processMotionInputs_0 1
 ! jcall jm_putF_3__hSOS 4
 ! jcall jm_put_4__hSOSU 5

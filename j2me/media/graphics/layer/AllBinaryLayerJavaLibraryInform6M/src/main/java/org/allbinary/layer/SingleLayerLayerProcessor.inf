@@ -44,7 +44,7 @@ Global SingleLayerLayerProcessor__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_processAt_3__hOOI(this, l_allBinaryLayerManager, jm_getLayerAt_1__hI(l_layerManager, 0), 0);
+    jm_processAt_3__hOOI__xAllBinaryLayerManager_AllBinaryLayer_int(this, l_allBinaryLayerManager, jm_getLayerAt_1__hI(l_layerManager, 0), 0);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -59,6 +59,6 @@ Global SingleLayerLayerProcessor__sinit = 0;
 ! jcall SingleLayerLayerProcessor__init_0 1
 ! jcall jm_getLayerAt_1__hI 2
 ! jcall jm_getLayerManager_0 1
-! jcall jm_processAt_3__hOOI 4
+! jcall jm_processAt_3__hOOI__xAllBinaryLayerManager_AllBinaryLayer_int 4
 ! jcall jnew 2
 

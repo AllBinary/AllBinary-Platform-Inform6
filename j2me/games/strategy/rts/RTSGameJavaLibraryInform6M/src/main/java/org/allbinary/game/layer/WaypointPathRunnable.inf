@@ -63,7 +63,7 @@ Global WaypointPathRunnable__sinit = 0;
                 break;
             }
         }
-        jm_setWaypointPathsList_1__hU(l_waypointBehavior, jm_getPathsListRunnable_1__hO(jm_getWaypoint_0(jm_getWaypointBehavior_0(WaypointPathRunnable__uget_targetPathFindingLayer(this))), l_geographicMapCellPosition));
+        jm_setWaypointPathsList_1__hU(l_waypointBehavior, jm_getPathsListRunnable_1__hO__xGeographicMapCellPosition(jm_getWaypoint_0(jm_getWaypointBehavior_0(WaypointPathRunnable__uget_targetPathFindingLayer(this))), l_geographicMapCellPosition));
         if ((jexc ~= 0)) {
             break;
         }
@@ -124,7 +124,7 @@ Global WaypointPathRunnable__sinit = 0;
 ! jcall jgetf_RUN 1
 ! jcall jm_end_1__hU 2
 ! jcall jm_getCurrentGeographicMapCellPosition_0 1
-! jcall jm_getPathsListRunnable_1__hO 2
+! jcall jm_getPathsListRunnable_1__hO__xGeographicMapCellPosition 2
 ! jcall jm_getWaypointBehavior_0 1
 ! jcall jm_getWaypointRunnableLogHelper_0 1
 ! jcall jm_getWaypoint_0 1

@@ -96,7 +96,7 @@ Global CollidableBaseBehavior__sinit = 0;
 [ CollidableBaseBehavior__m_isCollision_2__pOO this p_ownerLayer p_collisionLayer l_ownerLayer l_collisionLayer;
     l_ownerLayer = p_ownerLayer;
     l_collisionLayer = p_collisionLayer;
-    return jm_isCollision_2__hOO(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collisionLayer);
+    return jm_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collisionLayer);
     return 0;
     return 0;
 ];
@@ -104,7 +104,7 @@ Global CollidableBaseBehavior__sinit = 0;
 [ CollidableBaseBehavior__m_isCollisionInterface_2__pOO this p_ownerLayer p_collidableInterfaceCompositeInterface l_ownerLayer l_collidableInterfaceCompositeInterface;
     l_ownerLayer = p_ownerLayer;
     l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface;
-    return jm_isCollision_2__hOO(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collidableInterfaceCompositeInterface);
+    return jm_isCollision_2__hOO__xCollidableCompositeLayer_AllBinaryLayer(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collidableInterfaceCompositeInterface);
     return 0;
     return 0;
 ];
@@ -156,7 +156,8 @@ Global CollidableBaseBehavior__sinit = 0;
 ! jcall jgetf_NONE 1
 ! jcall jgetf_NOT_IMPLEMENTED 1
 ! jcall jm_append_1__hS 2
-! jcall jm_isCollision_2__hOO 3
+! jcall jm_isCollision_2__hOO__xCollidableCompositeLayer_AllBinaryLayer 3
+! jcall jm_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer 3
 ! jcall jm_toString_0 1
 ! jcall jnew 2
 ! jcall jr_classNameOf 1

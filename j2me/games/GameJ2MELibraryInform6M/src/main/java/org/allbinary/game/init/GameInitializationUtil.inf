@@ -75,7 +75,7 @@ Global GameInitializationUtil__sv_instance = 0;
             return 0;
         }
         if (jm_isFeature_1__hU(l_features, jgetf_LOAD_ALL(l_mainFeatureFactory))) {
-            jm_initGame_3__hOOO(this, l_abeClientInformation, l_canvas, l_gameInitializationInterfaceFactoryInterface);
+            jm_initGame_3__hOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory(this, l_abeClientInformation, l_canvas, l_gameInitializationInterfaceFactoryInterface);
             if ((jexc ~= 0)) {
                 return 0;
             }
@@ -174,7 +174,7 @@ Global GameInitializationUtil__sv_instance = 0;
 ! jcall jm_getCustomCommandListener_0 1
 ! jcall jm_getInstance_0 1
 ! jcall jm_getLevel_0 1
-! jcall jm_initGame_3__hOOO 4
+! jcall jm_initGame_3__hOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory 4
 ! jcall jm_init_3__hOUI 4
 ! jcall jm_isChangedFeature_1__hU 2
 ! jcall jm_isFeature_1__hU 2

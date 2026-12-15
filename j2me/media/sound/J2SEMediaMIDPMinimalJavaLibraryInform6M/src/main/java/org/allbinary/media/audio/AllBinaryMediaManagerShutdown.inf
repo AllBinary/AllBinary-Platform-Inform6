@@ -63,11 +63,11 @@ Global AllBinaryMediaManagerShutdown__sv_instance = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_putF_3__hSOS(l_logUtil, jgetf_START(l_commonStrings), AllBinaryMediaManagerShutdown__uget_instance(0), jr_str(jr_lit(jls_5924f03a95ee6f72)));
+    jm_putF_3__hSOS__xString_AllBinaryMediaManagerShutdown_String(l_logUtil, jgetf_START(l_commonStrings), AllBinaryMediaManagerShutdown__uget_instance(0), jr_str(jr_lit(jls_5924f03a95ee6f72)));
     if ((jexc ~= 0)) {
         return 0;
     }
-    AllBinaryMediaManager__s_shutdown_1__hO(l_soundsFactoryInterface);
+    AllBinaryMediaManager__s_shutdown_1__hO__xSoundsFactoryInterface(l_soundsFactoryInterface);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -80,13 +80,13 @@ Global AllBinaryMediaManagerShutdown__sv_instance = 0;
 ! jcall AllBinaryMediaManagerShutdown__init_0 1
 ! jcall AllBinaryMediaManagerShutdown__new_0 0
 ! jcall AllBinaryMediaManagerShutdown__uget_instance 1
-! jcall AllBinaryMediaManager__s_shutdown_1__hO 1
+! jcall AllBinaryMediaManager__s_shutdown_1__hO__xSoundsFactoryInterface 1
 ! jcall CommonStrings__s_getInstance_0 0
 ! jcall LogUtil__s_getInstance_0 0
 ! jcall Object__clinit 0
 ! jcall Object__init_0 1
 ! jcall jgetf_START 1
-! jcall jm_putF_3__hSOS 4
+! jcall jm_putF_3__hSOS__xString_AllBinaryMediaManagerShutdown_String 4
 ! jcall jnew 2
 ! jcall jr_lit 1
 ! jcall jr_str 1

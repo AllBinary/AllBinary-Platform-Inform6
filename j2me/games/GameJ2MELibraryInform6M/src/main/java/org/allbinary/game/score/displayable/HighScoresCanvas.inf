@@ -112,7 +112,7 @@ Global HighScoresCanvas__sv_NAME = 0;
             return 0;
         }
     }
-    jm_runTask_1__hO(SecondaryThreadPool__s_getInstance_0(), HighScoreRunnable__new_1(this));
+    jm_runTask_1__hO__xHighScoreRunnable(SecondaryThreadPool__s_getInstance_0(), HighScoreRunnable__new_1(this));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -141,7 +141,7 @@ Global HighScoresCanvas__sv_NAME = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_setCommandListener_1__hO(this, l_cmdListener);
+    jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -177,21 +177,21 @@ Global HighScoresCanvas__sv_NAME = 0;
 ! jfn HighScoresCanvas__m_paint_1__pO 2
 [ HighScoresCanvas__m_paint_1__pO this p_graphics l_graphics;
     l_graphics = p_graphics;
-    jm_paint_1__hO(HighScoresCanvas__uget_colorFillPaintable(this), l_graphics);
+    jm_paint_1__hO__xGraphics(HighScoresCanvas__uget_colorFillPaintable(this), l_graphics);
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_paint_1__hO(HighScoresCanvas__uget_paintable(this), l_graphics);
+    jm_paint_1__hO__xGraphics(HighScoresCanvas__uget_paintable(this), l_graphics);
     if ((jexc ~= 0)) {
         return 0;
     }
     if ((HighScoresCanvas__uget_waitPaintable(this) ~= HighScoresCanvas__uget_paintable(this))) {
-        jm_paint_1__hO(HighScoresCanvas__uget_highScoresCanvasInputProcessor(this), l_graphics);
+        jm_paint_1__hO__xGraphics(HighScoresCanvas__uget_highScoresCanvasInputProcessor(this), l_graphics);
         if ((jexc ~= 0)) {
             return 0;
         }
     }
-    GameCommandCanvas__m_paint_1__hO(this, l_graphics);
+    GameCommandCanvas__m_paint_1__hO__xGraphics(this, l_graphics);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -275,7 +275,7 @@ Global HighScoresCanvas__sv_NAME = 0;
 ! jfn HighScoresCanvas__m_updateCommand_1__pO 2
 [ HighScoresCanvas__m_updateCommand_1__pO this p_command l_command l_gameCommandsFactory l_index l_nextIndex l_highScoresArray;
     l_command = p_command;
-    jm_putF_3__hSOS(HighScoresCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(HighScoresCanvas__uget_commonStrings(this))), jm_toString_1__hO(HighScoresCanvas__uget_stringUtil(this), l_command))), this, jgetf_UPDATE(HighScoresCanvas__uget_commonStrings(this)));
+    jm_putF_3__hSOS(HighScoresCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(HighScoresCanvas__uget_commonStrings(this))), jm_toString_1__hO__xCommand(HighScoresCanvas__uget_stringUtil(this), l_command))), this, jgetf_UPDATE(HighScoresCanvas__uget_commonStrings(this)));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -283,8 +283,8 @@ Global HighScoresCanvas__sv_NAME = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    if (jm_isHighScoreCommand_1__hO(HighScoresCanvas__uget_highScoreCommandsFactory(this), l_command)) {
-        l_index = jm_getIndex_1__hO(HighScoresCanvas__uget_highScoreCommandsFactory(this), l_command);
+    if (jm_isHighScoreCommand_1__hO__xCommand(HighScoresCanvas__uget_highScoreCommandsFactory(this), l_command)) {
+        l_index = jm_getIndex_1__hO__xCommand(HighScoresCanvas__uget_highScoreCommandsFactory(this), l_command);
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -370,7 +370,7 @@ Global HighScoresCanvas__sv_NAME = 0;
 ! jcall GameCommandCanvas__m_close_0 1
 ! jcall GameCommandCanvas__m_initMenu_0 1
 ! jcall GameCommandCanvas__m_open_0 1
-! jcall GameCommandCanvas__m_paint_1__hO 2
+! jcall GameCommandCanvas__m_paint_1__hO__xGraphics 2
 ! jcall GameCommandsFactory__s_getInstance_0 0
 ! jcall HighScoreCommandsFactory__s_getInstance_0 0
 ! jcall HighScoreRunnable__new_1 1
@@ -429,25 +429,25 @@ Global HighScoresCanvas__sv_NAME = 0;
 ! jcall jm_getGameInfo_0 1
 ! jcall jm_getHighScoresArray_0 1
 ! jcall jm_getHighScoresPaintable_0 1
-! jcall jm_getIndex_1__hO 2
+! jcall jm_getIndex_1__hO__xCommand 2
 ! jcall jm_getInstance_1__hO 2
 ! jcall jm_getInstance_2__hUZ 3
-! jcall jm_isHighScoreCommand_1__hO 2
+! jcall jm_isHighScoreCommand_1__hO__xCommand 2
 ! jcall jm_onChangeRepaint_1__hO 2
 ! jcall jm_open_0 1
-! jcall jm_paint_1__hO 2
+! jcall jm_paint_1__hO__xGraphics 2
 ! jcall jm_putF_3__hSOS 4
 ! jcall jm_put_4__hSOSU 5
 ! jcall jm_removeAllCommands_0 1
-! jcall jm_runTask_1__hO 2
+! jcall jm_runTask_1__hO__xHighScoreRunnable 2
 ! jcall jm_setBasicColorP_1__hU 2
-! jcall jm_setCommandListener_1__hO 2
+! jcall jm_setCommandListener_1__hO__xCommandListener 2
 ! jcall jm_setHighScoresArray_1__hA 2
 ! jcall jm_setHighScores_1__hO 2
 ! jcall jm_setHighScores_1__hU 2
 ! jcall jm_setPaintable_1__hO 2
 ! jcall jm_toString_0 1
-! jcall jm_toString_1__hO 2
+! jcall jm_toString_1__hO__xCommand 2
 ! jcall jm_updateCommand_1__hO 2
 ! jcall jnew 2
 ! jcall jr_aget 2

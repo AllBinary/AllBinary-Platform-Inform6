@@ -50,7 +50,7 @@ Global MultiGeographicMapBehavior__sinit = 0;
         if ((~~ ((--l_index) >= 0))) {
             break;
         }
-        l_cellType = jm_getCellTypeAt_1__hO(jr_aget(l_geographicMapInterfaceArray, l_index), l_geographicMapCellPosition);
+        l_cellType = jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(jr_aget(l_geographicMapInterfaceArray, l_index), l_geographicMapCellPosition);
         if ((jexc ~= 0)) {
             break;
         }
@@ -72,7 +72,7 @@ Global MultiGeographicMapBehavior__sinit = 0;
 ! jcall MultiGeographicMapBehavior__init_0 1
 ! jcall Object__clinit 0
 ! jcall Object__init_0 1
-! jcall jm_getCellTypeAt_1__hO 2
+! jcall jm_getCellTypeAt_1__hO__xGeographicMapCellPosition 2
 ! jcall jnew 2
 ! jcall jr_aget 2
 ! jcall jr_alen 1

@@ -44,7 +44,7 @@ Global NoCacheWaypoint__sinit = 0;
 ! jfn NoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO 2
 [ NoCacheWaypoint__m_setAllBinaryGameLayerManager_1__pO this p_allBinaryGameLayerManager l_allBinaryGameLayerManager;
     l_allBinaryGameLayerManager = p_allBinaryGameLayerManager;
-    WaypointBase__m_setAllBinaryGameLayerManager_1__hO(this, l_allBinaryGameLayerManager);
+    WaypointBase__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -66,29 +66,29 @@ Global NoCacheWaypoint__sinit = 0;
 ! jfn NoCacheWaypoint__m_getPathsListRunnable_1__pO 2
 [ NoCacheWaypoint__m_getPathsListRunnable_1__pO this p_geographicMapCellPosition l_geographicMapCellPosition;
     l_geographicMapCellPosition = p_geographicMapCellPosition;
-    return jm_createPaths_1__hO(this, l_geographicMapCellPosition);
+    return jm_createPaths_1__hO__xGeographicMapCellPosition(this, l_geographicMapCellPosition);
     return 0;
     return 0;
 ];
 ! jfn NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO 2
-[ NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO this p_startGeographicMapCellPosition l_startGeographicMapCellPosition l_endList l_endGeographicMapCellPosition l_index jfirst_N79718;
+[ NoCacheWaypoint__m_getEndGeographicMapCellPosition_1__pO this p_startGeographicMapCellPosition l_startGeographicMapCellPosition l_endList l_endGeographicMapCellPosition l_index jfirst_N79733;
     l_startGeographicMapCellPosition = p_startGeographicMapCellPosition;
     l_endList = jm_getEndGeographicMapCellPositionList_0(NoCacheWaypoint__uget_ownerLayer(this));
     if ((jexc ~= 0)) {
         return 0;
     }
-    l_endGeographicMapCellPosition = jm_getRandom_1__hO(BasicArrayListUtil__s_getInstance_0(), l_endList);
+    l_endGeographicMapCellPosition = jm_getRandom_1__hO__xBasicArrayList(BasicArrayListUtil__s_getInstance_0(), l_endList);
     if ((jexc ~= 0)) {
         return 0;
     }
     if ((l_startGeographicMapCellPosition == l_endGeographicMapCellPosition)) {
         l_index = (jm_size_0(l_endList) - 1);
-        jfirst_N79718 = 1;
+        jfirst_N79733 = 1;
         while (1) {
-            if ((~~ jfirst_N79718)) {
+            if ((~~ jfirst_N79733)) {
                 l_index = (l_index - 1);
             }
-            jfirst_N79718 = 0;
+            jfirst_N79733 = 0;
             if ((~~ (l_index >= 0))) {
                 break;
             }
@@ -111,7 +111,7 @@ Global NoCacheWaypoint__sinit = 0;
 ! jfn NoCacheWaypoint__m_createPaths_1__pO 2
 [ NoCacheWaypoint__m_createPaths_1__pO this p_startGeographicMapCellPosition l_startGeographicMapCellPosition l_endGeographicMapCellPosition l_geographicMapCompositeInterface l_geographicMapInterface l_raceTrackGeographicMap l_raceTrackGeographicMapCellTypeFactory l_customMapGenerator l_customMapArray l_pathFindingInfo l_list;
     l_startGeographicMapCellPosition = p_startGeographicMapCellPosition;
-    l_endGeographicMapCellPosition = jm_getEndGeographicMapCellPosition_1__hO(this, l_startGeographicMapCellPosition);
+    l_endGeographicMapCellPosition = jm_getEndGeographicMapCellPosition_1__hO__xGeographicMapCellPosition(this, l_startGeographicMapCellPosition);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -163,7 +163,7 @@ Global NoCacheWaypoint__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    l_list = jm_getInstanceNoCache_3__hOOI(PathGenerator__s_getInstance_0(), l_geographicMapInterface, l_pathFindingInfo, 2);
+    l_list = jm_getInstanceNoCache_3__hOOI__xBasicGeographicMap_PathFindingInfo_int(PathGenerator__s_getInstance_0(), l_geographicMapInterface, l_pathFindingInfo, 2);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -223,7 +223,7 @@ Global NoCacheWaypoint__sinit = 0;
                 break;
             }
             if (jm_isDestroyed_0(l_rtsLayer)) {
-                jm_remove_1__hO(jm_getConnectedWaypointList_0(this), l_rtsLayer);
+                jm_remove_1__hO__xCollidableDestroyableDamageableLayer(jm_getConnectedWaypointList_0(this), l_rtsLayer);
                 if ((jexc ~= 0)) {
                     break;
                 }
@@ -233,7 +233,7 @@ Global NoCacheWaypoint__sinit = 0;
                 if ((jexc ~= 0)) {
                     break;
                 }
-                jm_insertWaypoint_2__hIO(l_unitWaypointBehavior, 0, l_rtsLayer);
+                jm_insertWaypoint_2__hIO__xint_CollidableDestroyableDamageableLayer(l_unitWaypointBehavior, 0, l_rtsLayer);
                 if ((jexc ~= 0)) {
                     break;
                 }
@@ -263,33 +263,33 @@ Global NoCacheWaypoint__sinit = 0;
 ! jcall PathGenerator__s_getInstance_0 0
 ! jcall WaypointBase__clinit 0
 ! jcall WaypointBase__init_1 2
-! jcall WaypointBase__m_setAllBinaryGameLayerManager_1__hO 2
+! jcall WaypointBase__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager 2
 ! jcall jgetf_PERFORMANCE_MESSAGE 1
 ! jcall jm_clear_0 1
 ! jcall jm_copyMapIntoCustomMap_0 1
-! jcall jm_createPaths_1__hO 2
+! jcall jm_createPaths_1__hO__xGeographicMapCellPosition 2
 ! jcall jm_getColumn_0 1
 ! jcall jm_getConnectedWaypointList_0 1
 ! jcall jm_getCustomMapArray_0 1
 ! jcall jm_getCustomMapGenerator_0 1
 ! jcall jm_getEndGeographicMapCellPositionList_0 1
-! jcall jm_getEndGeographicMapCellPosition_1__hO 2
+! jcall jm_getEndGeographicMapCellPosition_1__hO__xGeographicMapCellPosition 2
 ! jcall jm_getEndType_0 1
 ! jcall jm_getGeographicMapCellTypeFactory_0 1
 ! jcall jm_getGeographicMapInterface_0 1
 ! jcall jm_getGroupInterface_0 1
 ! jcall jm_getImmutableInstance_0 1
-! jcall jm_getInstanceNoCache_3__hOOI 4
+! jcall jm_getInstanceNoCache_3__hOOI__xBasicGeographicMap_PathFindingInfo_int 4
 ! jcall jm_getInstancePathFindingInfo_2__hOA 3
-! jcall jm_getRandom_1__hO 2
+! jcall jm_getRandom_1__hO__xBasicArrayList 2
 ! jcall jm_getRow_0 1
 ! jcall jm_getStartType_0 1
 ! jcall jm_getWaypointBehavior_0 1
 ! jcall jm_get_1__hI 2
 ! jcall jm_handleCost_1__hO 2
-! jcall jm_insertWaypoint_2__hIO 3
+! jcall jm_insertWaypoint_2__hIO__xint_CollidableDestroyableDamageableLayer 3
 ! jcall jm_isDestroyed_0 1
-! jcall jm_remove_1__hO 2
+! jcall jm_remove_1__hO__xCollidableDestroyableDamageableLayer 2
 ! jcall jm_shouldHandleStartSameAsEnd_0 1
 ! jcall jm_size_0 1
 ! jcall jnew 2

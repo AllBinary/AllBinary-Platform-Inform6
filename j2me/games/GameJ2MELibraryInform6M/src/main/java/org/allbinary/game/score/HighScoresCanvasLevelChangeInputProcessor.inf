@@ -96,7 +96,7 @@ Global HighScoresCanvasLevelChangeInputProcessor__sinit = 0;
     return 0;
 ];
 ! jfn HighScoresCanvasLevelChangeInputProcessor__m_update_0 1
-[ HighScoresCanvasLevelChangeInputProcessor__m_update_0 this l_list l_size l_index jfirst_N79925 l_anyType l_key;
+[ HighScoresCanvasLevelChangeInputProcessor__m_update_0 this l_list l_size l_index jfirst_N80030 l_anyType l_key;
     l_list = jm_getGameKeyEventList_0(this);
     if ((jexc ~= 0)) {
         return 0;
@@ -106,12 +106,12 @@ Global HighScoresCanvasLevelChangeInputProcessor__sinit = 0;
         return 0;
     }
     l_index = 0;
-    jfirst_N79925 = 1;
+    jfirst_N80030 = 1;
     while (1) {
-        if ((~~ jfirst_N79925)) {
+        if ((~~ jfirst_N80030)) {
             l_index = (l_index + 1);
         }
-        jfirst_N79925 = 0;
+        jfirst_N80030 = 0;
         if ((~~ (l_index < l_size))) {
             break;
         }
@@ -119,7 +119,7 @@ Global HighScoresCanvasLevelChangeInputProcessor__sinit = 0;
         if ((jexc ~= 0)) {
             break;
         }
-        l_key = GameKeyEventUtil__s_getKey_1__hO(l_anyType);
+        l_key = GameKeyEventUtil__s_getKey_1__hO__xAny(l_anyType);
         if ((jexc ~= 0)) {
             break;
         }
@@ -153,7 +153,7 @@ Global HighScoresCanvasLevelChangeInputProcessor__sinit = 0;
 ! jfn HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO 2
 [ HighScoresCanvasLevelChangeInputProcessor__m_paint_1__pO this p_graphics l_graphics l_width l_topScoresWidth;
     l_graphics = p_graphics;
-    jm_process_1__hO(HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor(this), l_graphics);
+    jm_process_1__hO__xGraphics(HighScoresCanvasLevelChangeInputProcessor__uget_myFontProcessor(this), l_graphics);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -178,7 +178,7 @@ Global HighScoresCanvasLevelChangeInputProcessor__sinit = 0;
 ! jcall Canvas__sget_RIGHT 0
 ! jcall DisplayInfoSingleton__s_getInstance_0 0
 ! jcall GameKeyEventHandler__s_getInstance_0 0
-! jcall GameKeyEventUtil__s_getKey_1__hO 1
+! jcall GameKeyEventUtil__s_getKey_1__hO__xAny 1
 ! jcall HighScoresCanvasInputProcessor__clinit 0
 ! jcall HighScoresCanvasInputProcessor__init_1 2
 ! jcall HighScoresCanvasLevelChangeInputProcessor__clinit 0
@@ -210,7 +210,7 @@ Global HighScoresCanvasLevelChangeInputProcessor__sinit = 0;
 ! jcall jm_getLastWidth_0 1
 ! jcall jm_nextGameLevel_0 1
 ! jcall jm_previousGameLevel_0 1
-! jcall jm_process_1__hO 2
+! jcall jm_process_1__hO__xGraphics 2
 ! jcall jm_removeListener_1__hO 2
 ! jcall jm_size_0 1
 ! jcall jm_stringWidth_1__hS 2

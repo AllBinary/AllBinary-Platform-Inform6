@@ -134,7 +134,7 @@ Global AutoCompoundRotationAnimation__sinit = 0;
     l_graphics = p_graphics;
     l_x = p_x;
     l_y = p_y;
-    jm_paintXY_3__hOII(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this))), l_graphics, l_x, l_y);
+    jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this))), l_graphics, l_x, l_y);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -147,7 +147,7 @@ Global AutoCompoundRotationAnimation__sinit = 0;
     l_x = p_x;
     l_y = p_y;
     l_z = p_z;
-    jm_paintThreedXYZ_4__hOIII(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this))), l_graphics, l_x, l_y, l_z);
+    jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this))), l_graphics, l_x, l_y, l_z);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -215,7 +215,7 @@ Global AutoCompoundRotationAnimation__sinit = 0;
 ! jfn AutoCompoundRotationAnimation__m_setFrameByDirection_1__pO 2
 [ AutoCompoundRotationAnimation__m_setFrameByDirection_1__pO this p_direction l_direction;
     l_direction = p_direction;
-    jm_setFrameByDirection_1__hO(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this))), l_direction);
+    jm_setFrameByDirection_1__hO__xDirection(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this))), l_direction);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -225,7 +225,7 @@ Global AutoCompoundRotationAnimation__sinit = 0;
 ! jfn AutoCompoundRotationAnimation__m_setFrameToAngle_1__pO 2
 [ AutoCompoundRotationAnimation__m_setFrameToAngle_1__pO this p_angle l_angle;
     l_angle = p_angle;
-    jm_setFrameToAngle_1__hO(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this))), l_angle);
+    jm_setFrameToAngle_1__hO__xAngle(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(AutoCompoundRotationAnimation__uget_circularIndexUtil(this))), l_angle);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -281,7 +281,7 @@ Global AutoCompoundRotationAnimation__sinit = 0;
         if ((~~ ((--l_index) >= 0))) {
             break;
         }
-        jm_set_1__hO(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_gl);
+        jm_set_1__hO__xGL(jr_aget(AutoCompoundRotationAnimation__uget_animationInterfaceArray(this), l_index), l_gl);
         if ((jexc ~= 0)) {
             break;
         }
@@ -316,16 +316,16 @@ Global AutoCompoundRotationAnimation__sinit = 0;
 ! jcall jm_nextFrame_0 1
 ! jcall jm_nextRotation_0 1
 ! jcall jm_next_0 1
-! jcall jm_paintThreedXYZ_4__hOIII 5
-! jcall jm_paintXY_3__hOII 4
+! jcall jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int 5
+! jcall jm_paintXY_3__hOII__xGraphics_int_int 4
 ! jcall jm_previousFrame_0 1
 ! jcall jm_previousRotation_0 1
 ! jcall jm_previous_0 1
-! jcall jm_setFrameByDirection_1__hO 2
-! jcall jm_setFrameToAngle_1__hO 2
+! jcall jm_setFrameByDirection_1__hO__xDirection 2
+! jcall jm_setFrameToAngle_1__hO__xAngle 2
 ! jcall jm_setFrame_1__hI 2
 ! jcall jm_setIndex_1__hI 2
-! jcall jm_set_1__hO 2
+! jcall jm_set_1__hO__xGL 2
 ! jcall jnew 2
 ! jcall jr_aget 2
 ! jcall jr_alen 1

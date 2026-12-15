@@ -51,7 +51,7 @@ Global LockablePaintable__sinit = 0;
     l_x = p_x;
     l_y = p_y;
     if ((jm_isLocked_0(LockedUtil__s_getInstance_0()) && (l_currentIndex >= jm_getLockedIndex_0(this)))) {
-        jm_paintXY_3__hOII(jm_getAnimation_0(this), l_graphics, l_x, l_y);
+        jm_paintXY_3__hOII__xGraphics_int_int(jm_getAnimation_0(this), l_graphics, l_x, l_y);
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -89,6 +89,6 @@ Global LockablePaintable__sinit = 0;
 ! jcall jm_getLockedIndex_0 1
 ! jcall jm_get_1__hS 2
 ! jcall jm_isLocked_0 1
-! jcall jm_paintXY_3__hOII 4
+! jcall jm_paintXY_3__hOII__xGraphics_int_int 4
 ! jcall jnew 2
 

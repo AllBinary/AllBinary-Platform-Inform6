@@ -87,7 +87,7 @@ Global VectorAnimationUtil__sv_instance = 0;
         if ((jexc ~= 0)) {
             break;
         }
-        l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO(this, l_nextBasicArrayList);
+        l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO__xBasicArrayList(this, l_nextBasicArrayList);
         if ((jexc ~= 0)) {
             break;
         }
@@ -148,7 +148,7 @@ Global VectorAnimationUtil__sv_instance = 0;
         if ((jexc ~= 0)) {
             break;
         }
-        l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO(this, l_nextBasicArrayList);
+        l_framePoints = jm_toFrameArrayFromPointBasicArrayList_1__hO__xBasicArrayList(this, l_nextBasicArrayList);
         if ((jexc ~= 0)) {
             break;
         }
@@ -238,7 +238,7 @@ Global VectorAnimationUtil__sv_instance = 0;
 ! jcall jm_getX_0 1
 ! jcall jm_getY_0 1
 ! jcall jm_size_0 1
-! jcall jm_toFrameArrayFromPointBasicArrayList_1__hO 2
+! jcall jm_toFrameArrayFromPointBasicArrayList_1__hO__xBasicArrayList 2
 ! jcall jnew 2
 ! jcall jr_aget 2
 ! jcall jr_alen 1

@@ -127,7 +127,7 @@ Global BufferedWriterUtil__sv_instance = 0;
             }
         }
     }
-    jm_write_2__hOS(this, l_abFile, l_data);
+    jm_write_2__hOS__xAbFile_String(this, l_abFile, l_data);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -182,7 +182,7 @@ Global BufferedWriterUtil__sv_instance = 0;
             }
         }
     }
-    jm_write_2__hOS(this, l_abFile, l_data);
+    jm_write_2__hOS__xAbFile_String(this, l_abFile, l_data);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -193,7 +193,7 @@ Global BufferedWriterUtil__sv_instance = 0;
 [ BufferedWriterUtil__m_write_2__pOS this p_abFile p_data l_abFile l_data l_fileOut;
     l_abFile = p_abFile;
     l_data = p_data;
-    l_fileOut = BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO(l_abFile)));
+    l_fileOut = BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO__xAbFile(l_abFile)));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -213,7 +213,7 @@ Global BufferedWriterUtil__sv_instance = 0;
     return 0;
 ];
 ! jstr jls_1c709e2e68b49a08 82 101 109 111 118 101 32 111 108 100 32 102 111 114 32 111 118 101 114 119 114 105 116 105 110 103 58 32
-! jcall AbFileNativeUtil__s_get_1__hO 1
+! jcall AbFileNativeUtil__s_get_1__hO__xAbFile 1
 ! jcall AbFile__s_createAbFile_1__hS 1
 ! jcall AbPathData__s_getInstance_0 0
 ! jcall BufferedWriterUtil__clinit 0
@@ -254,7 +254,7 @@ Global BufferedWriterUtil__sv_instance = 0;
 ! jcall jm_putF_3__hSOS 4
 ! jcall jm_removeNameFromPath_1__hS 2
 ! jcall jm_toString_0 1
-! jcall jm_write_2__hOS 3
+! jcall jm_write_2__hOS__xAbFile_String 3
 ! jcall jm_write_3__hSII 4
 ! jcall jnew 2
 ! jcall jr_concat 2

@@ -48,7 +48,7 @@ Global CustomGravityConstantVelocityMovement__sinit = 0;
 ! jfn CustomGravityConstantVelocityMovement__m_process_1__pO 2
 [ CustomGravityConstantVelocityMovement__m_process_1__pO this p_layer l_layer l_velocityProperties;
     l_layer = p_layer;
-    BasicConstantVelocityMovement__m_process_1__hO(this, l_layer);
+    BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(this, l_layer);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -69,7 +69,7 @@ Global CustomGravityConstantVelocityMovement__sinit = 0;
 ];
 ! jcall BasicConstantVelocityMovement__clinit 0
 ! jcall BasicConstantVelocityMovement__init_2 3
-! jcall BasicConstantVelocityMovement__m_process_1__hO 2
+! jcall BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer 2
 ! jcall CustomGravityConstantVelocityMovement__clinit 0
 ! jcall CustomGravityConstantVelocityMovement__initFields 1
 ! jcall CustomGravityConstantVelocityMovement__init_2 3

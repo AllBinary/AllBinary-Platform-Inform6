@@ -146,11 +146,11 @@ Global CommandForm__sv_NULL_COMMAND_FORM = 0;
 ! jfn CommandForm__m_addCommand_1__pO 2
 [ CommandForm__m_addCommand_1__pO this p_command l_command;
     l_command = p_command;
-    jm_push_1__hO(CommandForm__uget_commandStack(this), l_command);
+    jm_push_1__hO__xCommand(CommandForm__uget_commandStack(this), l_command);
     if ((jexc ~= 0)) {
         return 0;
     }
-    Form__m_addCommand_1__hO(this, l_command);
+    Form__m_addCommand_1__hO__xCommand(this, l_command);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -158,22 +158,22 @@ Global CommandForm__sv_NULL_COMMAND_FORM = 0;
     return 0;
 ];
 ! jfn CommandForm__m_removeAllCommands_0 1
-[ CommandForm__m_removeAllCommands_0 this l_size l_index jfirst_N77903;
+[ CommandForm__m_removeAllCommands_0 this l_size l_index jfirst_N78666;
     l_size = jm_size_0(CommandForm__uget_commandStack(this));
     if ((jexc ~= 0)) {
         return 0;
     }
     l_index = 0;
-    jfirst_N77903 = 1;
+    jfirst_N78666 = 1;
     while (1) {
-        if ((~~ jfirst_N77903)) {
+        if ((~~ jfirst_N78666)) {
             l_index = (l_index + 1);
         }
-        jfirst_N77903 = 0;
+        jfirst_N78666 = 0;
         if ((~~ (l_index < l_size))) {
             break;
         }
-        Form__m_removeCommand_1__hO(this, jm_pop_0(CommandForm__uget_commandStack(this)));
+        Form__m_removeCommand_1__hO__xCommand(this, jm_pop_0(CommandForm__uget_commandStack(this)));
         if ((jexc ~= 0)) {
             break;
         }
@@ -203,8 +203,8 @@ Global CommandForm__sv_NULL_COMMAND_FORM = 0;
 ! jcall CommonStrings__s_getInstance_0 0
 ! jcall Form__clinit 0
 ! jcall Form__init_1 2
-! jcall Form__m_addCommand_1__hO 2
-! jcall Form__m_removeCommand_1__hO 2
+! jcall Form__m_addCommand_1__hO__xCommand 2
+! jcall Form__m_removeCommand_1__hO__xCommand 2
 ! jcall LogUtil__s_getInstance_0 0
 ! jcall NullCommandListener__sget_NULL_COMMAND_LISTENER 0
 ! jcall NullUtil__s_getInstance_0 0
@@ -223,7 +223,7 @@ Global CommandForm__sv_NULL_COMMAND_FORM = 0;
 ! jcall jm_create_1__hO 2
 ! jcall jm_pop_0 1
 ! jcall jm_process_0 1
-! jcall jm_push_1__hO 2
+! jcall jm_push_1__hO__xCommand 2
 ! jcall jm_putF_3__hSOS 4
 ! jcall jm_put_4__hSOSU 5
 ! jcall jm_size_0 1

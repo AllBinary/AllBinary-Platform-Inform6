@@ -80,7 +80,7 @@ Global AnimationFactoryImageScaleUtil__sv_instance = 0;
         else {
             l_scaledWidth = jr_d2i((jr_fmul(l_scaleX, jr_itof(l_width))));
             l_scaledHeight = jr_d2i((jr_fmul(l_scaleY, jr_itof(l_height))));
-            l_scaledImage = jm_scale_3__hOII(AnimationFactoryImageScaleUtil__uget_imageScaleUtil(this), l_image, l_scaledWidth, l_scaledHeight);
+            l_scaledImage = jm_scale_3__hOII__xImage_int_int(AnimationFactoryImageScaleUtil__uget_imageScaleUtil(this), l_image, l_scaledWidth, l_scaledHeight);
             if ((jexc ~= 0)) {
                 return 0;
             }
@@ -137,7 +137,7 @@ Global AnimationFactoryImageScaleUtil__sv_instance = 0;
 ! jcall jgetf_width 1
 ! jcall jm_getAnimationFactoryInitializationVisitorP_0 1
 ! jcall jm_getScalePropertiesP_0 1
-! jcall jm_scale_3__hOII 4
+! jcall jm_scale_3__hOII__xImage_int_int 4
 ! jcall jnew 2
 ! jcall jr_d2i 1
 ! jcall jsetf_dx 2

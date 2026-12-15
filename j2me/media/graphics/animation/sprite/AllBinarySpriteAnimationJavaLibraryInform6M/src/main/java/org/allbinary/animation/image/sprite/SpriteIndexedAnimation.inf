@@ -58,15 +58,15 @@ Global SpriteIndexedAnimation__sinit = 0;
     return 0;
 ];
 ! jfn SpriteIndexedAnimation__m_setBasicColorP_1__pO 2
-[ SpriteIndexedAnimation__m_setBasicColorP_1__pO this p_basicColor l_basicColor l_index jfirst_N73762;
+[ SpriteIndexedAnimation__m_setBasicColorP_1__pO this p_basicColor l_basicColor l_index jfirst_N73789;
     l_basicColor = p_basicColor;
     l_index = 0;
-    jfirst_N73762 = 1;
+    jfirst_N73789 = 1;
     while (1) {
-        if ((~~ jfirst_N73762)) {
+        if ((~~ jfirst_N73789)) {
             l_index = (l_index + 1);
         }
-        jfirst_N73762 = 0;
+        jfirst_N73789 = 0;
         if ((~~ (l_index < jr_alen(SpriteIndexedAnimation__uget_basicColorArray(this))))) {
             break;
         }
@@ -109,7 +109,7 @@ Global SpriteIndexedAnimation__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_paint_1__hO(SpriteIndexedAnimation__uget_sprite(this), l_graphics);
+    jm_paint_1__hO__xGraphics(SpriteIndexedAnimation__uget_sprite(this), l_graphics);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -125,7 +125,7 @@ Global SpriteIndexedAnimation__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_paint_1__hO(SpriteIndexedAnimation__uget_sprite(this), l_graphics);
+    jm_paint_1__hO__xGraphics(SpriteIndexedAnimation__uget_sprite(this), l_graphics);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -135,7 +135,7 @@ Global SpriteIndexedAnimation__sinit = 0;
 ! jfn SpriteIndexedAnimation__m_paint_1__pO 2
 [ SpriteIndexedAnimation__m_paint_1__pO this p_graphics l_graphics;
     l_graphics = p_graphics;
-    jm_paint_1__hO(SpriteIndexedAnimation__uget_sprite(this), l_graphics);
+    jm_paint_1__hO__xGraphics(SpriteIndexedAnimation__uget_sprite(this), l_graphics);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -245,7 +245,7 @@ Global SpriteIndexedAnimation__sinit = 0;
 ! jcall jm_getRawFrameCount_0 1
 ! jcall jm_getSize_0 1
 ! jcall jm_nextFrame_0 1
-! jcall jm_paint_1__hO 2
+! jcall jm_paint_1__hO__xGraphics 2
 ! jcall jm_prevFrame_0 1
 ! jcall jm_setFrame_1__hI 2
 ! jcall jm_setPosition_2__hII 3

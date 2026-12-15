@@ -116,7 +116,7 @@ Global StreamUtil__sv_instance = 0;
     }
     jsave_N69233 = jexc;
     jexc = 0;
-    jm_close_1__hO(this, l_outputStream);
+    jm_close_1__hO__xByteArrayOutputStream(this, l_outputStream);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -175,7 +175,7 @@ Global StreamUtil__sv_instance = 0;
 ! jcall jgetf_CLOSE 1
 ! jcall jgetf_EXCEPTION 1
 ! jcall jm_close_0 1
-! jcall jm_close_1__hO 2
+! jcall jm_close_1__hO__xByteArrayOutputStream 2
 ! jcall jm_get_3__hOOA 4
 ! jcall jm_put_4__hSOSU 5
 ! jcall jm_read_3__hAII 4

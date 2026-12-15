@@ -92,8 +92,8 @@ Global BasicPlayer__sv_CONTROL_TYPE = 0;
 ! jfn BasicPlayer__m_addPlayerListener_1__pO 2
 [ BasicPlayer__m_addPlayerListener_1__pO this p_playerListener l_playerListener;
     l_playerListener = p_playerListener;
-    if ((~~ jm_contains_1__hO(BasicPlayer__uget_listenersList(this), l_playerListener))) {
-        jm_add_1__hO(BasicPlayer__uget_listenersList(this), l_playerListener);
+    if ((~~ jm_contains_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this), l_playerListener))) {
+        jm_add_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this), l_playerListener);
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -104,7 +104,7 @@ Global BasicPlayer__sv_CONTROL_TYPE = 0;
 ! jfn BasicPlayer__m_removePlayerListener_1__pO 2
 [ BasicPlayer__m_removePlayerListener_1__pO this p_playerListener l_playerListener;
     l_playerListener = p_playerListener;
-    jm_remove_1__hO(BasicPlayer__uget_listenersList(this), l_playerListener);
+    jm_remove_1__hO__xPlayerListener(BasicPlayer__uget_listenersList(this), l_playerListener);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -230,9 +230,9 @@ Global BasicPlayer__sv_CONTROL_TYPE = 0;
 ! jcall Player__sget_UNREALIZED 0
 ! jcall StringUtil__s_getInstance_0 0
 ! jcall jgetf_EMPTY_STRING 1
-! jcall jm_add_1__hO 2
-! jcall jm_contains_1__hO 2
-! jcall jm_remove_1__hO 2
+! jcall jm_add_1__hO__xPlayerListener 2
+! jcall jm_contains_1__hO__xPlayerListener 2
+! jcall jm_remove_1__hO__xPlayerListener 2
 ! jcall jm_setLoopCount_1__hI 2
 ! jcall jm_setState_1__hI 2
 ! jcall jm_setState_1__hU 2

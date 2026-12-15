@@ -64,7 +64,7 @@ Global InputMappingEventHandler__sv_gameKeyEventHandler = 0;
     l_eventObject = p_eventObject;
     l_eventListenerInterface = p_eventListenerInterface;
     l_inputMappingEventListenerInterface = l_eventListenerInterface;
-    jm_onInputMappingEvent_1__hO(l_inputMappingEventListenerInterface, l_eventObject);
+    jm_onInputMappingEvent_1__hO__xInputMappingEvent(l_inputMappingEventListenerInterface, l_eventObject);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -78,6 +78,6 @@ Global InputMappingEventHandler__sv_gameKeyEventHandler = 0;
 ! jcall InputMappingEventHandler__init_0 1
 ! jcall InputMappingEventHandler__new_0 0
 ! jcall InputMappingEventHandler__sget_gameKeyEventHandler 0
-! jcall jm_onInputMappingEvent_1__hO 2
+! jcall jm_onInputMappingEvent_1__hO__xInputMappingEvent 2
 ! jcall jnew 2
 

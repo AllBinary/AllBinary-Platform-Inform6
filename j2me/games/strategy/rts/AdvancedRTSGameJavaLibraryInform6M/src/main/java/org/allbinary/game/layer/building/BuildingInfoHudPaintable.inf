@@ -143,7 +143,7 @@ Global BuildingInfoHudPaintable__sv_instance = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_setX_1__hU(BuildingInfoHudPaintable__uget_maxHealthHud(this), (BuildingInfoHudPaintable__uget_textX(this) + MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, l_totalLength)));
+    jm_setX_1__hU(BuildingInfoHudPaintable__uget_maxHealthHud(this), (BuildingInfoHudPaintable__uget_textX(this) + MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, l_totalLength)));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -157,23 +157,23 @@ Global BuildingInfoHudPaintable__sv_instance = 0;
 ! jfn BuildingInfoHudPaintable__m_setBasicColorP_1__pO 2
 [ BuildingInfoHudPaintable__m_setBasicColorP_1__pO this p_basicColor l_basicColor;
     l_basicColor = p_basicColor;
-    SelectionHudPaintable__m_setBasicColorP_1__hO(this, l_basicColor);
+    SelectionHudPaintable__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_setBasicColorP_1__hO(BuildingInfoHudPaintable__uget_productivityHud(this), l_basicColor);
+    jm_setBasicColorP_1__hO__xBasicColor(BuildingInfoHudPaintable__uget_productivityHud(this), l_basicColor);
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_setBasicColorP_1__hO(BuildingInfoHudPaintable__uget_efficiencyHud(this), l_basicColor);
+    jm_setBasicColorP_1__hO__xBasicColor(BuildingInfoHudPaintable__uget_efficiencyHud(this), l_basicColor);
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_setBasicColorP_1__hO(BuildingInfoHudPaintable__uget_healthHud(this), l_basicColor);
+    jm_setBasicColorP_1__hO__xBasicColor(BuildingInfoHudPaintable__uget_healthHud(this), l_basicColor);
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_setBasicColorP_1__hO(BuildingInfoHudPaintable__uget_maxHealthHud(this), l_basicColor);
+    jm_setBasicColorP_1__hO__xBasicColor(BuildingInfoHudPaintable__uget_maxHealthHud(this), l_basicColor);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -183,27 +183,27 @@ Global BuildingInfoHudPaintable__sv_instance = 0;
 ! jfn BuildingInfoHudPaintable__m_paint_1__pO 2
 [ BuildingInfoHudPaintable__m_paint_1__pO this p_graphics l_graphics;
     l_graphics = p_graphics;
-    SelectionHudPaintable__m_paint_1__hO(this, l_graphics);
+    SelectionHudPaintable__m_paint_1__hO__xGraphics(this, l_graphics);
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_process_1__hO(BuildingInfoHudPaintable__uget_myFontProcessor(this), l_graphics);
+    jm_process_1__hO__xGraphics(BuildingInfoHudPaintable__uget_myFontProcessor(this), l_graphics);
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_paint_1__hO(BuildingInfoHudPaintable__uget_productivityHud(this), l_graphics);
+    jm_paint_1__hO__xGraphics(BuildingInfoHudPaintable__uget_productivityHud(this), l_graphics);
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_paint_1__hO(BuildingInfoHudPaintable__uget_efficiencyHud(this), l_graphics);
+    jm_paint_1__hO__xGraphics(BuildingInfoHudPaintable__uget_efficiencyHud(this), l_graphics);
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_paint_1__hO(BuildingInfoHudPaintable__uget_healthHud(this), l_graphics);
+    jm_paint_1__hO__xGraphics(BuildingInfoHudPaintable__uget_healthHud(this), l_graphics);
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_paint_1__hO(BuildingInfoHudPaintable__uget_maxHealthHud(this), l_graphics);
+    jm_paint_1__hO__xGraphics(BuildingInfoHudPaintable__uget_maxHealthHud(this), l_graphics);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -256,7 +256,7 @@ Global BuildingInfoHudPaintable__sv_instance = 0;
     return 0;
     return 0;
 ];
-! jclass BuildingNumberHud extends SelectionHudPaintable
+! jclass BuildingNumberHud extends NumberStringHud
 ! jfield BuildingNumberHud baseTextX baseY row prefixLength positionBeforeMeasurement
 ! jouter BuildingNumberHud BuildingInfoHudPaintable
 Global BuildingNumberHud__sinit = 0;
@@ -266,7 +266,7 @@ Global BuildingNumberHud__sinit = 0;
         return 0;
     }
     BuildingNumberHud__sinit = 1;
-    SelectionHudPaintable__clinit();
+    NumberStringHud__clinit();
     return 0;
     return 0;
 ];
@@ -275,8 +275,8 @@ Global BuildingNumberHud__sinit = 0;
     return 0;
     return 0;
 ];
-! jfn BuildingInfoHudPaintable__init_9 10
-[ BuildingInfoHudPaintable__init_9 this p_label p_maximum p_basicHudFactory p_basicColor p_baseTextX p_baseY p_row p_prefixLength p_positionBeforeMeasurement l_label l_maximum l_basicHudFactory l_basicColor l_baseTextX l_baseY l_row l_prefixLength l_positionBeforeMeasurement;
+! jfn BuildingNumberHud__init_9 10
+[ BuildingNumberHud__init_9 this p_label p_maximum p_basicHudFactory p_basicColor p_baseTextX p_baseY p_row p_prefixLength p_positionBeforeMeasurement l_label l_maximum l_basicHudFactory l_basicColor l_baseTextX l_baseY l_row l_prefixLength l_positionBeforeMeasurement;
     l_label = p_label;
     l_maximum = p_maximum;
     l_basicHudFactory = p_basicHudFactory;
@@ -286,35 +286,35 @@ Global BuildingNumberHud__sinit = 0;
     l_row = p_row;
     l_prefixLength = p_prefixLength;
     l_positionBeforeMeasurement = p_positionBeforeMeasurement;
-    SelectionHudPaintable__init_6(this, l_label, l_maximum, jgetf_ABSOLUTE(l_basicHudFactory), jgetf_HORIZONTAL(l_basicHudFactory), 0, l_basicColor);
+    NumberStringHud__init_6(this, l_label, l_maximum, jgetf_ABSOLUTE(l_basicHudFactory), jgetf_HORIZONTAL(l_basicHudFactory), 0, l_basicColor);
     if ((jexc ~= 0)) {
         return 0;
     }
-    BuildingInfoHudPaintable__initFields(this);
-    BuildingInfoHudPaintable__uset_baseTextX(this, l_baseTextX);
-    BuildingInfoHudPaintable__uset_baseY(this, l_baseY);
-    BuildingInfoHudPaintable__uset_row(this, l_row);
-    BuildingInfoHudPaintable__uset_prefixLength(this, l_prefixLength);
-    BuildingInfoHudPaintable__uset_positionBeforeMeasurement(this, l_positionBeforeMeasurement);
+    BuildingNumberHud__initFields(this);
+    BuildingNumberHud__uset_baseTextX(this, l_baseTextX);
+    BuildingNumberHud__uset_baseY(this, l_baseY);
+    BuildingNumberHud__uset_row(this, l_row);
+    BuildingNumberHud__uset_prefixLength(this, l_prefixLength);
+    BuildingNumberHud__uset_positionBeforeMeasurement(this, l_positionBeforeMeasurement);
     return 0;
     return 0;
 ];
-! jfn BuildingInfoHudPaintable__new_9 9
-[ BuildingInfoHudPaintable__new_9 p_label p_maximum p_basicHudFactory p_basicColor p_baseTextX p_baseY p_row p_prefixLength p_positionBeforeMeasurement this;
-    BuildingInfoHudPaintable__clinit();
-    this = jnew(jcid_BuildingInfoHudPaintable, jsize_BuildingInfoHudPaintable);
-    BuildingInfoHudPaintable__init_9(this, p_label, p_maximum, p_basicHudFactory, p_basicColor, p_baseTextX, p_baseY, p_row, p_prefixLength, p_positionBeforeMeasurement);
+! jfn BuildingNumberHud__new_9 9
+[ BuildingNumberHud__new_9 p_label p_maximum p_basicHudFactory p_basicColor p_baseTextX p_baseY p_row p_prefixLength p_positionBeforeMeasurement this;
+    BuildingNumberHud__clinit();
+    this = jnew(jcid_BuildingNumberHud, jsize_BuildingNumberHud);
+    BuildingNumberHud__init_9(this, p_label, p_maximum, p_basicHudFactory, p_basicColor, p_baseTextX, p_baseY, p_row, p_prefixLength, p_positionBeforeMeasurement);
     if ((jexc ~= 0)) {
         return 0;
     }
     return this;
     return 0;
 ];
-! jfn BuildingInfoHudPaintable__m_updateMeasurement_1__pO 2
-[ BuildingInfoHudPaintable__m_updateMeasurement_1__pO this p_graphics l_graphics l_font;
+! jfn BuildingNumberHud__m_updateMeasurement_1__pO 2
+[ BuildingNumberHud__m_updateMeasurement_1__pO this p_graphics l_graphics l_font;
     l_graphics = p_graphics;
-    if ((~~ BuildingInfoHudPaintable__uget_positionBeforeMeasurement(this))) {
-        SelectionHudPaintable__m_updateMeasurement_1__hO(this, l_graphics);
+    if ((~~ BuildingNumberHud__uget_positionBeforeMeasurement(this))) {
+        NumberStringHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics);
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -323,16 +323,16 @@ Global BuildingNumberHud__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    BuildingInfoHudPaintable__uset_updateMaxWidth(this, (BuildingInfoHudPaintable__uget_baseTextX(this) + (BuildingInfoHudPaintable__uget_prefixLength(this) * jm_getHeight_0(l_font))));
+    BuildingNumberHud__uset_updateMaxWidth(this, (BuildingNumberHud__uget_baseTextX(this) + (BuildingNumberHud__uget_prefixLength(this) * jm_getHeight_0(l_font))));
     if ((jexc ~= 0)) {
         return 0;
     }
-    BuildingInfoHudPaintable__uset_updateMaxHeight(this, (BuildingInfoHudPaintable__uget_baseY(this) + (BuildingInfoHudPaintable__uget_row(this) * jm_getHeight_0(l_font))));
+    BuildingNumberHud__uset_updateMaxHeight(this, (BuildingNumberHud__uget_baseY(this) + (BuildingNumberHud__uget_row(this) * jm_getHeight_0(l_font))));
     if ((jexc ~= 0)) {
         return 0;
     }
-    if (BuildingInfoHudPaintable__uget_positionBeforeMeasurement(this)) {
-        SelectionHudPaintable__m_updateMeasurement_1__hO(this, l_graphics);
+    if (BuildingNumberHud__uget_positionBeforeMeasurement(this)) {
+        NumberStringHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics);
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -348,12 +348,9 @@ Global BuildingNumberHud__sinit = 0;
 ! jcall BuildingInfoHudPaintable__clinit 0
 ! jcall BuildingInfoHudPaintable__initFields 1
 ! jcall BuildingInfoHudPaintable__init_0 1
-! jcall BuildingInfoHudPaintable__init_9 10
 ! jcall BuildingInfoHudPaintable__new_0 0
 ! jcall BuildingInfoHudPaintable__sget_instance 0
 ! jcall BuildingInfoHudPaintable__uget_HEALTH 1
-! jcall BuildingInfoHudPaintable__uget_baseTextX 1
-! jcall BuildingInfoHudPaintable__uget_baseY 1
 ! jcall BuildingInfoHudPaintable__uget_currentHealth 1
 ! jcall BuildingInfoHudPaintable__uget_efficiencyHud 1
 ! jcall BuildingInfoHudPaintable__uget_healthHud 1
@@ -361,44 +358,50 @@ Global BuildingNumberHud__sinit = 0;
 ! jcall BuildingInfoHudPaintable__uget_logUtil 1
 ! jcall BuildingInfoHudPaintable__uget_maxHealthHud 1
 ! jcall BuildingInfoHudPaintable__uget_myFontProcessor 1
-! jcall BuildingInfoHudPaintable__uget_positionBeforeMeasurement 1
-! jcall BuildingInfoHudPaintable__uget_prefixLength 1
 ! jcall BuildingInfoHudPaintable__uget_productivityHud 1
-! jcall BuildingInfoHudPaintable__uget_row 1
 ! jcall BuildingInfoHudPaintable__uget_rtsLayer 1
 ! jcall BuildingInfoHudPaintable__uget_textX 1
 ! jcall BuildingInfoHudPaintable__uget_updateMyFontProcessor 1
 ! jcall BuildingInfoHudPaintable__uget_y 1
 ! jcall BuildingInfoHudPaintable__uset_HEALTH 2
-! jcall BuildingInfoHudPaintable__uset_baseTextX 2
-! jcall BuildingInfoHudPaintable__uset_baseY 2
 ! jcall BuildingInfoHudPaintable__uset_currentHealth 2
 ! jcall BuildingInfoHudPaintable__uset_efficiencyHud 2
 ! jcall BuildingInfoHudPaintable__uset_healthHud 2
 ! jcall BuildingInfoHudPaintable__uset_logUtil 2
 ! jcall BuildingInfoHudPaintable__uset_maxHealthHud 2
 ! jcall BuildingInfoHudPaintable__uset_myFontProcessor 2
-! jcall BuildingInfoHudPaintable__uset_positionBeforeMeasurement 2
-! jcall BuildingInfoHudPaintable__uset_prefixLength 2
 ! jcall BuildingInfoHudPaintable__uset_productivityHud 2
-! jcall BuildingInfoHudPaintable__uset_row 2
 ! jcall BuildingInfoHudPaintable__uset_rtsLayer 2
-! jcall BuildingInfoHudPaintable__uset_updateMaxHeight 2
-! jcall BuildingInfoHudPaintable__uset_updateMaxWidth 2
+! jcall BuildingNumberHud__clinit 0
+! jcall BuildingNumberHud__initFields 1
+! jcall BuildingNumberHud__init_9 10
 ! jcall BuildingNumberHud__new_9 9
+! jcall BuildingNumberHud__uget_baseTextX 1
+! jcall BuildingNumberHud__uget_baseY 1
+! jcall BuildingNumberHud__uget_positionBeforeMeasurement 1
+! jcall BuildingNumberHud__uget_prefixLength 1
+! jcall BuildingNumberHud__uget_row 1
+! jcall BuildingNumberHud__uset_baseTextX 2
+! jcall BuildingNumberHud__uset_baseY 2
+! jcall BuildingNumberHud__uset_positionBeforeMeasurement 2
+! jcall BuildingNumberHud__uset_prefixLength 2
+! jcall BuildingNumberHud__uset_row 2
+! jcall BuildingNumberHud__uset_updateMaxHeight 2
+! jcall BuildingNumberHud__uset_updateMaxWidth 2
 ! jcall CommonStrings__s_getInstance_0 0
 ! jcall LogUtil__s_getInstance_0 0
 ! jcall MathUtil__s_getInstance_0 0
-! jcall MyFontProcessor__s_defaultStringWidth_2__hOI 2
+! jcall MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int 2
 ! jcall MyFontProcessor__s_getInstance_0 0
 ! jcall NullPathFindingLayer__sget_NULL_PATH_FINDING_LAYER 0
 ! jcall NumberStringHudFactory__s_getInstance_0 0
+! jcall NumberStringHud__clinit 0
+! jcall NumberStringHud__init_6 7
+! jcall NumberStringHud__m_updateMeasurement_1__hO__xGraphics 2
 ! jcall SelectionHudPaintable__clinit 0
 ! jcall SelectionHudPaintable__init_0 1
-! jcall SelectionHudPaintable__init_6 7
-! jcall SelectionHudPaintable__m_paint_1__hO 2
-! jcall SelectionHudPaintable__m_setBasicColorP_1__hO 2
-! jcall SelectionHudPaintable__m_updateMeasurement_1__hO 2
+! jcall SelectionHudPaintable__m_paint_1__hO__xGraphics 2
+! jcall SelectionHudPaintable__m_setBasicColorP_1__hO__xBasicColor 2
 ! jcall jgetf_ABSOLUTE 1
 ! jcall jgetf_CONSTRUCTOR 1
 ! jcall jgetf_EXCEPTION 1
@@ -419,11 +422,11 @@ Global BuildingNumberHud__sinit = 0;
 ! jcall jm_getVerticleBuildAnimationInterface_0 1
 ! jcall jm_length_0 1
 ! jcall jm_paintXY_3__hOUU 4
-! jcall jm_paint_1__hO 2
-! jcall jm_process_1__hO 2
+! jcall jm_paint_1__hO__xGraphics 2
+! jcall jm_process_1__hO__xGraphics 2
 ! jcall jm_put_4__hSOSU 5
 ! jcall jm_setAnimationInterface_1__hU 2
-! jcall jm_setBasicColorP_1__hO 2
+! jcall jm_setBasicColorP_1__hO__xBasicColor 2
 ! jcall jm_setName_1__hS 2
 ! jcall jm_setX_1__hU 2
 ! jcall jm_set_1__hI 2

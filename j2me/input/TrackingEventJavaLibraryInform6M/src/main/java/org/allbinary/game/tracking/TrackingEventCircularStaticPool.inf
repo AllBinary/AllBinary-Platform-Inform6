@@ -65,7 +65,7 @@ Global TrackingEventCircularStaticPool__sv_instance = 0;
 ];
 ! jfn TrackingEventCircularStaticPool__m_init_0 1
 [ TrackingEventCircularStaticPool__m_init_0 this;
-    jm_initAllBinaryEventCircularPool_1__hO(TrackingEventCircularStaticPool__uget_EVENT_POOL(this), TrackingEventFactory__new_0());
+    jm_initAllBinaryEventCircularPool_1__hO__xTrackingEventFactory(TrackingEventCircularStaticPool__uget_EVENT_POOL(this), TrackingEventFactory__new_0());
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -79,7 +79,7 @@ Global TrackingEventCircularStaticPool__sv_instance = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_setLayerInterfaceForCircularStaticPool_1__hO(l_trackingEvent, l_layerInterface);
+    jm_setLayerInterfaceForCircularStaticPool_1__hO__xAllBinaryLayer(l_trackingEvent, l_layerInterface);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -99,7 +99,7 @@ Global TrackingEventCircularStaticPool__sv_instance = 0;
 ! jcall TrackingEventCircularStaticPool__uset_EVENT_POOL 2
 ! jcall TrackingEventFactory__new_0 0
 ! jcall jm_getNextInstance_0 1
-! jcall jm_initAllBinaryEventCircularPool_1__hO 2
-! jcall jm_setLayerInterfaceForCircularStaticPool_1__hO 2
+! jcall jm_initAllBinaryEventCircularPool_1__hO__xTrackingEventFactory 2
+! jcall jm_setLayerInterfaceForCircularStaticPool_1__hO__xAllBinaryLayer 2
 ! jcall jnew 2
 

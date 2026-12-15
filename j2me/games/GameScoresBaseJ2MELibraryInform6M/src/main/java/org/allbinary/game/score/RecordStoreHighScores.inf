@@ -99,7 +99,7 @@ Global RecordStoreHighScores__sv_hashTable = 0;
     l_heading = p_heading;
     l_columnTwoHeading = p_columnTwoHeading;
     l_recordComparatorInterface = p_recordComparatorInterface;
-    l_highScoresCanBeNull = jm_get_1__hO(RecordStoreHighScores__sget_hashTable(), l_highScoreName);
+    l_highScoresCanBeNull = jm_get_1__hO__xAny(RecordStoreHighScores__sget_hashTable(), l_highScoreName);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -108,7 +108,7 @@ Global RecordStoreHighScores__sv_hashTable = 0;
         if ((jexc ~= 0)) {
             return 0;
         }
-        jm_put_2__hSO(RecordStoreHighScores__sget_hashTable(), jm_getName_0(l_highScores), l_highScores);
+        jm_put_2__hSO__xString_HighScores(RecordStoreHighScores__sget_hashTable(), jm_getName_0(l_highScores), l_highScores);
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -121,12 +121,12 @@ Global RecordStoreHighScores__sv_hashTable = 0;
 ! jfn RecordStoreHighScores__m_getRecordId_1__pO 2
 [ RecordStoreHighScores__m_getRecordId_1__pO this p_abeClientInformation l_abeClientInformation;
     l_abeClientInformation = p_abeClientInformation;
-    return jm_getRecordId_2__hOS(RecordStoreHighScores__uget_platformRecordIdUtil(this), l_abeClientInformation, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), jm_getName_0(this)), RecordStoreHighScores__uget_RECORD_ID(this))));
+    return jm_getRecordId_2__hOS__xAbeClientInformationInterface_String(RecordStoreHighScores__uget_platformRecordIdUtil(this), l_abeClientInformation, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), jm_getName_0(this)), RecordStoreHighScores__uget_RECORD_ID(this))));
     return 0;
     return 0;
 ];
 ! jfn RecordStoreHighScores__m_addHighScore_1__pO 2
-[ RecordStoreHighScores__m_addHighScore_1__pO this p_newHighScore l_newHighScore l_recordStore l_highScoreBytes l_recordId l_e jsave_N74206;
+[ RecordStoreHighScores__m_addHighScore_1__pO this p_newHighScore l_newHighScore l_recordStore l_highScoreBytes l_recordId l_e jsave_N74249;
     l_newHighScore = p_newHighScore;
     l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE();
     while (1) {
@@ -186,7 +186,7 @@ Global RecordStoreHighScores__sv_hashTable = 0;
             return 0;
         }
     }
-    jsave_N74206 = jexc;
+    jsave_N74249 = jexc;
     jexc = 0;
     while (1) {
         if ((l_recordStore ~= 0)) {
@@ -213,7 +213,7 @@ Global RecordStoreHighScores__sv_hashTable = 0;
         return 0;
     }
     if ((jexc == 0)) {
-        jexc = jsave_N74206;
+        jexc = jsave_N74249;
     }
     if ((jexc ~= 0)) {
         return 0;
@@ -222,7 +222,7 @@ Global RecordStoreHighScores__sv_hashTable = 0;
     return 0;
 ];
 ! jfn RecordStoreHighScores__m_removeLowestHighScore_0 1
-[ RecordStoreHighScores__m_removeLowestHighScore_0 this l_recordStore l_recordEnum l_scoreComparator l_bestHighScore l_recordAsBytes l_byteArrayInputStream l_inputStream l_id l_name l_nextScore l_nextCurrentHighScore l_e jsave_N75288;
+[ RecordStoreHighScores__m_removeLowestHighScore_0 this l_recordStore l_recordEnum l_scoreComparator l_bestHighScore l_recordAsBytes l_byteArrayInputStream l_inputStream l_id l_name l_nextScore l_nextCurrentHighScore l_e jsave_N75331;
     l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE();
     while (1) {
         l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this, RecordStoreHighScores__uget_abeClientInformation(this)), 1);
@@ -246,7 +246,7 @@ Global RecordStoreHighScores__sv_hashTable = 0;
             if ((jexc ~= 0)) {
                 break;
             }
-            l_recordAsBytes = jm_getRecord_2__hOI(RecordStoreHighScores__uget_tsUtil(this), l_recordStore, l_id);
+            l_recordAsBytes = jm_getRecord_2__hOI__xRecordStore_int(RecordStoreHighScores__uget_tsUtil(this), l_recordStore, l_id);
             if ((jexc ~= 0)) {
                 break;
             }
@@ -307,7 +307,7 @@ Global RecordStoreHighScores__sv_hashTable = 0;
             return 0;
         }
     }
-    jsave_N75288 = jexc;
+    jsave_N75331 = jexc;
     jexc = 0;
     while (1) {
         if ((l_recordStore ~= 0)) {
@@ -334,7 +334,7 @@ Global RecordStoreHighScores__sv_hashTable = 0;
         return 0;
     }
     if ((jexc == 0)) {
-        jexc = jsave_N75288;
+        jexc = jsave_N75331;
     }
     if ((jexc ~= 0)) {
         return 0;
@@ -343,14 +343,14 @@ Global RecordStoreHighScores__sv_hashTable = 0;
     return 0;
 ];
 ! jfn RecordStoreHighScores__m_load_0 1
-[ RecordStoreHighScores__m_load_0 this l_recordStore l_recordEnum l_recordAsBytes l_byteArrayInputStream l_inputStream l_id l_name l_score l_newHighScore l_list l_size l_lastIndex l_index jfirst_N77882 l_highScore l_e jsave_N76851;
+[ RecordStoreHighScores__m_load_0 this l_recordStore l_recordEnum l_recordAsBytes l_byteArrayInputStream l_inputStream l_id l_name l_score l_newHighScore l_list l_size l_lastIndex l_index jfirst_N77925 l_highScore l_e jsave_N76894;
     l_recordStore = NullRecordStore__sget_NULL_RECORD_STORE();
     while (1) {
         l_recordStore = RecordStore__s_openRecordStore_2__hOZ(jm_getRecordId_1__hO(this, RecordStoreHighScores__uget_abeClientInformation(this)), 1);
         if ((jexc ~= 0)) {
             break;
         }
-        jm_setList_1__hO(this, BasicArrayListD__new_0());
+        jm_setList_1__hO__xBasicArrayListD(this, BasicArrayListD__new_0());
         if ((jexc ~= 0)) {
             break;
         }
@@ -366,7 +366,7 @@ Global RecordStoreHighScores__sv_hashTable = 0;
             if ((jexc ~= 0)) {
                 break;
             }
-            l_recordAsBytes = jm_getRecord_2__hOI(RecordStoreHighScores__uget_tsUtil(this), l_recordStore, l_id);
+            l_recordAsBytes = jm_getRecord_2__hOI__xRecordStore_int(RecordStoreHighScores__uget_tsUtil(this), l_recordStore, l_id);
             if ((jexc ~= 0)) {
                 break;
             }
@@ -402,12 +402,12 @@ Global RecordStoreHighScores__sv_hashTable = 0;
                     }
                     l_lastIndex = l_size;
                     l_index = 0;
-                    jfirst_N77882 = 1;
+                    jfirst_N77925 = 1;
                     while (1) {
-                        if ((~~ jfirst_N77882)) {
+                        if ((~~ jfirst_N77925)) {
                             l_index = (l_index + 1);
                         }
-                        jfirst_N77882 = 0;
+                        jfirst_N77925 = 0;
                         if ((~~ (l_index < l_size))) {
                             break;
                         }
@@ -423,7 +423,7 @@ Global RecordStoreHighScores__sv_hashTable = 0;
                     if ((jexc ~= 0)) {
                         break;
                     }
-                    jm_addAt_2__hIO(l_list, l_lastIndex, l_newHighScore);
+                    jm_addAt_2__hIO__xint_HighScore(l_list, l_lastIndex, l_newHighScore);
                     if ((jexc ~= 0)) {
                         break;
                     }
@@ -483,7 +483,7 @@ Global RecordStoreHighScores__sv_hashTable = 0;
             return 0;
         }
     }
-    jsave_N76851 = jexc;
+    jsave_N76894 = jexc;
     jexc = 0;
     while (1) {
         if ((l_recordStore ~= 0)) {
@@ -510,7 +510,7 @@ Global RecordStoreHighScores__sv_hashTable = 0;
         return 0;
     }
     if ((jexc == 0)) {
-        jexc = jsave_N76851;
+        jexc = jsave_N76894;
     }
     if ((jexc ~= 0)) {
         return 0;
@@ -534,7 +534,7 @@ Global RecordStoreHighScores__sv_hashTable = 0;
     return 0;
 ];
 ! jfn RecordStoreHighScores__m_isBestScore_1__pO 2
-[ RecordStoreHighScores__m_isBestScore_1__pO this p_newHighScore l_newHighScore l_list l_size l_index jfirst_N79105 l_highScore l_e;
+[ RecordStoreHighScores__m_isBestScore_1__pO this p_newHighScore l_newHighScore l_list l_size l_index jfirst_N79148 l_highScore l_e;
     l_newHighScore = p_newHighScore;
     while (1) {
         if ((~~ jm_isTooManyHighScores_0(this))) {
@@ -554,12 +554,12 @@ Global RecordStoreHighScores__sv_hashTable = 0;
                 break;
             }
             l_index = 0;
-            jfirst_N79105 = 1;
+            jfirst_N79148 = 1;
             while (1) {
-                if ((~~ jfirst_N79105)) {
+                if ((~~ jfirst_N79148)) {
                     l_index = (l_index + 1);
                 }
-                jfirst_N79105 = 0;
+                jfirst_N79148 = 0;
                 if ((~~ (l_index < l_size))) {
                     break;
                 }
@@ -605,7 +605,7 @@ Global RecordStoreHighScores__sv_hashTable = 0;
     return 0;
 ];
 ! jfn RecordStoreHighScores__m_toString_0 1
-[ RecordStoreHighScores__m_toString_0 this l_stringBuffer l_list l_size l_index jfirst_N79856 l_highScore;
+[ RecordStoreHighScores__m_toString_0 this l_stringBuffer l_list l_size l_index jfirst_N79899 l_highScore;
     l_stringBuffer = StringMaker__new_0();
     if ((jexc ~= 0)) {
         return 0;
@@ -623,12 +623,12 @@ Global RecordStoreHighScores__sv_hashTable = 0;
         return 0;
     }
     l_index = 0;
-    jfirst_N79856 = 1;
+    jfirst_N79899 = 1;
     while (1) {
-        if ((~~ jfirst_N79856)) {
+        if ((~~ jfirst_N79899)) {
             l_index = (l_index + 1);
         }
-        jfirst_N79856 = 0;
+        jfirst_N79899 = 0;
         if ((~~ (l_index < l_size))) {
             break;
         }
@@ -718,7 +718,7 @@ Global RecordStoreHighScores__sv_hashTable = 0;
 ! jcall jgetf_UNDERSCORE 1
 ! jcall jgetf_UNKNOWN 1
 ! jcall jgetf_objectArray 1
-! jcall jm_addAt_2__hIO 3
+! jcall jm_addAt_2__hIO__xint_HighScore 3
 ! jcall jm_addRecord_3__hAII 4
 ! jcall jm_append_1__hS 2
 ! jcall jm_appendint_1__hI 2
@@ -734,22 +734,22 @@ Global RecordStoreHighScores__sv_hashTable = 0;
 ! jcall jm_getList_0 1
 ! jcall jm_getName_0 1
 ! jcall jm_getRecordId_1__hO 2
-! jcall jm_getRecordId_2__hOS 3
-! jcall jm_getRecord_2__hOI 3
+! jcall jm_getRecordId_2__hOS__xAbeClientInformationInterface_String 3
+! jcall jm_getRecord_2__hOI__xRecordStore_int 3
 ! jcall jm_getScoreString_0 1
 ! jcall jm_getScore_0 1
-! jcall jm_get_1__hO 2
+! jcall jm_get_1__hO__xAny 2
 ! jcall jm_hasNextElement_0 1
 ! jcall jm_isTooManyHighScores_0 1
 ! jcall jm_load_0 1
 ! jcall jm_nextRecordId_0 1
 ! jcall jm_putF_3__hSOS 4
-! jcall jm_put_2__hSO 3
+! jcall jm_put_2__hSO__xString_HighScores 3
 ! jcall jm_put_4__hSOSU 5
 ! jcall jm_readLong_0 1
 ! jcall jm_readUTF_0 1
 ! jcall jm_removeLowestHighScore_0 1
-! jcall jm_setList_1__hO 2
+! jcall jm_setList_1__hO__xBasicArrayListD 2
 ! jcall jm_size_0 1
 ! jcall jm_toString_0 1
 ! jcall jnew 2

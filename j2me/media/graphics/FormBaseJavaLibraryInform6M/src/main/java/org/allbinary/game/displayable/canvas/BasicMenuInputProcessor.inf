@@ -53,7 +53,7 @@ Global BasicMenuInputProcessor__sinit = 0;
 ! jfn BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO 2
 [ BasicMenuInputProcessor__m_onMotionGestureEvent_1__pO this p_motionGestureEvent l_motionGestureEvent;
     l_motionGestureEvent = p_motionGestureEvent;
-    jm_add_1__hO(BasicMenuInputProcessor__uget_motionGestureEventList(this), l_motionGestureEvent);
+    jm_add_1__hO__xMotionGestureEvent(BasicMenuInputProcessor__uget_motionGestureEventList(this), l_motionGestureEvent);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -96,6 +96,6 @@ Global BasicMenuInputProcessor__sinit = 0;
 ! jcall NullCanvas__sget_NULL_CANVAS 0
 ! jcall PlayerGameInput__clinit 0
 ! jcall PlayerGameInput__init_3 4
-! jcall jm_add_1__hO 2
+! jcall jm_add_1__hO__xMotionGestureEvent 2
 ! jcall jnew 2
 

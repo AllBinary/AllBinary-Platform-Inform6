@@ -51,7 +51,7 @@ Global GameAdState__sinit = 0;
 ! jfn GameAdState__m_onEvent_1__pO 2
 [ GameAdState__m_onEvent_1__pO this p_eventObject l_eventObject;
     l_eventObject = p_eventObject;
-    GameAdStateBase__m_onEvent_1__hO(this, l_eventObject);
+    GameAdStateBase__m_onEvent_1__hO__xAllBinaryEventObject(this, l_eventObject);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -60,7 +60,7 @@ Global GameAdState__sinit = 0;
 ];
 ! jcall GameAdStateBase__clinit 0
 ! jcall GameAdStateBase__init_1 2
-! jcall GameAdStateBase__m_onEvent_1__hO 2
+! jcall GameAdStateBase__m_onEvent_1__hO__xAllBinaryEventObject 2
 ! jcall GameAdState__clinit 0
 ! jcall GameAdState__initFields 1
 ! jcall GameAdState__init_1 2

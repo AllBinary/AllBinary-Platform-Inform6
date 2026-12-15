@@ -67,7 +67,7 @@ Global CustomMapGenerator__sinit = 0;
     return 0;
 ];
 ! jfn CustomMapGenerator__m_copyMapIntoCustomMap_0 1
-[ CustomMapGenerator__m_copyMapIntoCustomMap_0 this l_mapArray l_startIndex2 l_index jfirst_N77438 l_index2 jfirst_N77446;
+[ CustomMapGenerator__m_copyMapIntoCustomMap_0 this l_mapArray l_startIndex2 l_index jfirst_N77453 l_index2 jfirst_N77461;
     l_mapArray = jm_getMapArray_0(jm_getRaceTrackData_0(CustomMapGenerator__uget_raceTrackGeographicMap(this)));
     if ((jexc ~= 0)) {
         return 0;
@@ -77,22 +77,22 @@ Global CustomMapGenerator__sinit = 0;
         return 0;
     }
     l_index = (jr_alen(l_mapArray) - 1);
-    jfirst_N77438 = 1;
+    jfirst_N77453 = 1;
     while (1) {
-        if ((~~ jfirst_N77438)) {
+        if ((~~ jfirst_N77453)) {
             l_index = (l_index - 1);
         }
-        jfirst_N77438 = 0;
+        jfirst_N77453 = 0;
         if ((~~ (l_index >= 0))) {
             break;
         }
         l_index2 = l_startIndex2;
-        jfirst_N77446 = 1;
+        jfirst_N77461 = 1;
         while (1) {
-            if ((~~ jfirst_N77446)) {
+            if ((~~ jfirst_N77461)) {
                 l_index2 = (l_index2 - 1);
             }
-            jfirst_N77446 = 0;
+            jfirst_N77461 = 0;
             if ((~~ (l_index2 >= 0))) {
                 break;
             }
@@ -128,8 +128,8 @@ Global CustomMapGenerator__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    if (jm_isCellPositionWithDrop_1__hO(CustomMapGenerator__uget_dropCellPositionHistory(this), l_cellPosition)) {
-        l_layer = jm_getLayerInterface_1__hO(CustomMapGenerator__uget_dropCellPositionHistory(this), l_cellPosition);
+    if (jm_isCellPositionWithDrop_1__hO__xCellPosition(CustomMapGenerator__uget_dropCellPositionHistory(this), l_cellPosition)) {
+        l_layer = jm_getLayerInterface_1__hO__xCellPosition(CustomMapGenerator__uget_dropCellPositionHistory(this), l_cellPosition);
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -174,11 +174,11 @@ Global CustomMapGenerator__sinit = 0;
 ! jcall jm_getEmptyType_0 1
 ! jcall jm_getGeographicMapCellPositionFactory_0 1
 ! jcall jm_getGeographicMapCellTypeFactory_0 1
-! jcall jm_getLayerInterface_1__hO 2
+! jcall jm_getLayerInterface_1__hO__xCellPosition 2
 ! jcall jm_getMapArray_0 1
 ! jcall jm_getRaceTrackData_0 1
 ! jcall jm_getType_0 1
-! jcall jm_isCellPositionWithDrop_1__hO 2
+! jcall jm_isCellPositionWithDrop_1__hO__xCellPosition 2
 ! jcall jnew 2
 ! jcall jr_aget 2
 ! jcall jr_alen 1

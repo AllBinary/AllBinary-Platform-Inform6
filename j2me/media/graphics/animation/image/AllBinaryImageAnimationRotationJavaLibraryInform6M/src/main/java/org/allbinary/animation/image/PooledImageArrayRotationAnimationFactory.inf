@@ -76,7 +76,7 @@ Global PooledImageArrayRotationAnimationFactory__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    l_imageArray = jm_generate_3__hOII(ImageToRotationImageArrayUtil__s_getInstance_0(), l_image, l_angleIncrement, l_totalAngle);
+    l_imageArray = jm_generate_3__hOII__xImage_int_int(ImageToRotationImageArrayUtil__s_getInstance_0(), l_image, l_angleIncrement, l_totalAngle);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -131,7 +131,7 @@ Global PooledImageArrayRotationAnimationFactory__sinit = 0;
 ! jcall jgetf_TOTAL_ANGLE 1
 ! jcall jidiv 2
 ! jcall jishr 2
-! jcall jm_generate_3__hOII 4
+! jcall jm_generate_3__hOII__xImage_int_int 4
 ! jcall jm_getGameControlFidelity_0 1
 ! jcall jm_getHeight_0 1
 ! jcall jm_getOrCreateInstance_0 1

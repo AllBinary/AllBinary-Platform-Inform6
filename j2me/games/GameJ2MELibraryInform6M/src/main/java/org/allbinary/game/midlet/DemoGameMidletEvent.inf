@@ -44,7 +44,7 @@ Global DemoGameMidletEvent__sinit = 0;
 ! jfn DemoGameMidletEvent__m_init_1__pO 2
 [ DemoGameMidletEvent__m_init_1__pO this p_anyType l_anyType;
     l_anyType = p_anyType;
-    jm_setSource_1__hO(this, l_anyType);
+    jm_setSource_1__hO__xAny(this, l_anyType);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -71,6 +71,6 @@ Global DemoGameMidletEvent__sinit = 0;
 ! jcall DemoGameMidletEvent__init_2 3
 ! jcall DemoGameMidletEvent__uget_demoGameMidletState 1
 ! jcall DemoGameMidletEvent__uset_demoGameMidletState 2
-! jcall jm_setSource_1__hO 2
+! jcall jm_setSource_1__hO__xAny 2
 ! jcall jnew 2
 

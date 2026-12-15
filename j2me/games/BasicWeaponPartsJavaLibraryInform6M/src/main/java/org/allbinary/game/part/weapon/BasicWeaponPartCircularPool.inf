@@ -72,7 +72,7 @@ Global BasicWeaponPartCircularPool__sv_NULL_BASIC_WEAPON_PART_CIRCULAR_POOL = 0;
     l_weaponProperties = p_weaponProperties;
     l_scoreableInterface = p_scoreableInterface;
     l_relativeRelationship = p_relativeRelationship;
-    jm_init_4__hOOOO(BasicWeaponPartCircularPool__uget_basicWeaponPart(this), l_sourceLayerInterface, l_weaponProperties, l_scoreableInterface, l_relativeRelationship);
+    jm_init_4__hOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship(BasicWeaponPartCircularPool__uget_basicWeaponPart(this), l_sourceLayerInterface, l_weaponProperties, l_scoreableInterface, l_relativeRelationship);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -90,6 +90,6 @@ Global BasicWeaponPartCircularPool__sv_NULL_BASIC_WEAPON_PART_CIRCULAR_POOL = 0;
 ! jcall Object__clinit 0
 ! jcall Object__init_0 1
 ! jcall jm_getInstance_0 1
-! jcall jm_init_4__hOOOO 5
+! jcall jm_init_4__hOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship 5
 ! jcall jnew 2
 

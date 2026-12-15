@@ -204,7 +204,7 @@ Global ApplicationConfiguration__sv_instance = 0;
     return 0;
 ];
 ! jfn ApplicationConfiguration__m_write_0 1
-[ ApplicationConfiguration__m_write_0 this l_closeable l_fileInputStreamFactory l_fileOutputStream l_dataOutputStream l_e jsave_N73076;
+[ ApplicationConfiguration__m_write_0 this l_closeable l_fileInputStreamFactory l_fileOutputStream l_dataOutputStream l_e jsave_N73196;
     l_closeable = NullCloseable__sget_NULL_CLOSEABLE();
     while (1) {
         jm_putF_3__hSOS(ApplicationConfiguration__uget_logUtil(this), jr_concat(jr_str(jr_lit(jls_eb34348b7bac344a)), jm_toString_0(this)), this, jr_str(jr_lit(jls_efb2a684e4afb7d5)));
@@ -274,14 +274,14 @@ Global ApplicationConfiguration__sv_instance = 0;
             return 0;
         }
     }
-    jsave_N73076 = jexc;
+    jsave_N73196 = jexc;
     jexc = 0;
-    jm_close_1__hO(StreamUtil__s_getInstance_0(), l_closeable);
+    jm_close_1__hO__xCloseable(StreamUtil__s_getInstance_0(), l_closeable);
     if ((jexc ~= 0)) {
         return 0;
     }
     if ((jexc == 0)) {
-        jexc = jsave_N73076;
+        jexc = jsave_N73196;
     }
     if ((jexc ~= 0)) {
         return 0;
@@ -297,7 +297,7 @@ Global ApplicationConfiguration__sv_instance = 0;
         if ((jexc ~= 0)) {
             return 0;
         }
-        if (jm_isFeature_1__hO(l_features, l_gameFeature)) {
+        if (jm_isFeature_1__hO__xFeature(l_features, l_gameFeature)) {
             if ((~~ jm_isFullscreen_0(this))) {
                 jm_setFullscreen_1__hZ(this, 1);
                 if ((jexc ~= 0)) {
@@ -448,11 +448,11 @@ Global ApplicationConfiguration__sv_instance = 0;
 ! jcall jgetf_NULL_OBJECT 1
 ! jcall jm_append_1__hS 2
 ! jcall jm_appendboolean_1__hZ 2
-! jcall jm_close_1__hO 2
+! jcall jm_close_1__hO__xCloseable 2
 ! jcall jm_flush_0 1
 ! jcall jm_getFileInputStreamInstance_2__hSS 3
 ! jcall jm_getFileOutputStreamInstance_2__hSS 3
-! jcall jm_isFeature_1__hO 2
+! jcall jm_isFeature_1__hO__xFeature 2
 ! jcall jm_isFile_1__hS 2
 ! jcall jm_isFullscreen_0 1
 ! jcall jm_isProgressBarView_0 1

@@ -74,7 +74,7 @@ Global LayerCoveringCellPositionsUtil__sv_instance = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    return jm_getAll_4__hOOOO(this, l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_layerInterface, l_reusableList);
+    return jm_getAll_4__hOOOO__xBasicGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayList(this, l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_layerInterface, l_reusableList);
     return 0;
     return 0;
 ];
@@ -102,7 +102,7 @@ Global LayerCoveringCellPositionsUtil__sv_instance = 0;
     if ((l_rows == 0)) {
         l_rows = 1;
     }
-    return jm_getAll_5__hOOIIO(LayerCoveringCellPositionsUtil__uget_cellPositionsUtil(this), l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_columns, l_rows, l_reusableList);
+    return jm_getAll_5__hOOIIO__xBasicGeographicMap_GeographicMapCellPosition_int_int_BasicArrayList(LayerCoveringCellPositionsUtil__uget_cellPositionsUtil(this), l_geographicMapInterface, l_topLeftGeographicMapCellPosition, l_columns, l_rows, l_reusableList);
     return 0;
     return 0;
 ];
@@ -119,8 +119,8 @@ Global LayerCoveringCellPositionsUtil__sv_instance = 0;
 ! jcall jidiv 2
 ! jcall jm_clear_0 1
 ! jcall jm_getAllBinaryTiledLayer_0 1
-! jcall jm_getAll_4__hOOOO 5
-! jcall jm_getAll_5__hOOIIO 6
+! jcall jm_getAll_4__hOOOO__xBasicGeographicMap_GeographicMapCellPosition_AllBinaryLayer_BasicArrayList 5
+! jcall jm_getAll_5__hOOIIO__xBasicGeographicMap_GeographicMapCellPosition_int_int_BasicArrayList 6
 ! jcall jm_getCellHeight_0 1
 ! jcall jm_getCellPositionAtXY_2__hII 3
 ! jcall jm_getCellWidth_0 1

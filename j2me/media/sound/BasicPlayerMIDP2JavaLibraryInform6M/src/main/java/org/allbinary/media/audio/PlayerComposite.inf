@@ -61,7 +61,7 @@ Global PlayerComposite__sinit = 0;
 ! jfn PlayerComposite__m_addPlayerListener_1__pO 2
 [ PlayerComposite__m_addPlayerListener_1__pO this p_playerListener l_playerListener;
     l_playerListener = p_playerListener;
-    jm_addPlayerListener_1__hO(PlayerComposite__uget_player(this), l_playerListener);
+    jm_addPlayerListener_1__hO__xPlayerListener(PlayerComposite__uget_player(this), l_playerListener);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -71,7 +71,7 @@ Global PlayerComposite__sinit = 0;
 ! jfn PlayerComposite__m_removePlayerListener_1__pO 2
 [ PlayerComposite__m_removePlayerListener_1__pO this p_playerListener l_playerListener;
     l_playerListener = p_playerListener;
-    jm_removePlayerListener_1__hO(PlayerComposite__uget_player(this), l_playerListener);
+    jm_removePlayerListener_1__hO__xPlayerListener(PlayerComposite__uget_player(this), l_playerListener);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -123,7 +123,7 @@ Global PlayerComposite__sinit = 0;
 ! jfn PlayerComposite__m_setTimeBase_1__pO 2
 [ PlayerComposite__m_setTimeBase_1__pO this p_timeBase l_timeBase;
     l_timeBase = p_timeBase;
-    jm_setTimeBase_1__hO((PlayerComposite__uget_player(this)), l_timeBase);
+    jm_setTimeBase_1__hO__xTimeBase((PlayerComposite__uget_player(this)), l_timeBase);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -323,7 +323,7 @@ Global PlayerComposite__sinit = 0;
 ! jcall jgetf_EXCEPTION 1
 ! jcall jgetf_START_METHOD_NAME 1
 ! jcall jgetf_startTime 1
-! jcall jm_addPlayerListener_1__hO 2
+! jcall jm_addPlayerListener_1__hO__xPlayerListener 2
 ! jcall jm_close_0 1
 ! jcall jm_deallocate_0 1
 ! jcall jm_getContentType_0 1
@@ -336,10 +336,10 @@ Global PlayerComposite__sinit = 0;
 ! jcall jm_prefetch_0 1
 ! jcall jm_put_4__hSOSU 5
 ! jcall jm_realize_0 1
-! jcall jm_removePlayerListener_1__hO 2
+! jcall jm_removePlayerListener_1__hO__xPlayerListener 2
 ! jcall jm_setLoopCount_1__hI 2
 ! jcall jm_setMediaTime_1__hL 2
-! jcall jm_setTimeBase_1__hO 2
+! jcall jm_setTimeBase_1__hO__xTimeBase 2
 ! jcall jm_setVolume_2__hII 3
 ! jcall jm_start_0 1
 ! jcall jm_stop_0 1

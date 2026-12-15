@@ -84,7 +84,7 @@ Global LayerCollisionUtil__sv_instance = 0;
 [ LayerCollisionUtil__m_isCollision_2__pOO this p_myLayer p_myLayer2 l_myLayer l_myLayer2;
     l_myLayer = p_myLayer;
     l_myLayer2 = p_myLayer2;
-    return jm_isCollision_2__hOO(LayerCollisionUtil__uget_collisionProcessor(this), l_myLayer, l_myLayer2);
+    return jm_isCollision_2__hOO__xAllBinaryLayer_AllBinaryLayer(LayerCollisionUtil__uget_collisionProcessor(this), l_myLayer, l_myLayer2);
     return 0;
     return 0;
 ];
@@ -104,7 +104,7 @@ Global LayerCollisionUtil__sv_instance = 0;
 ! jcall OpenGLFeatureUtil__s_getInstance_0 0
 ! jcall jgetf_COLLISIONS_FORCED_TWO_DIMENSIONAL 1
 ! jcall jm_isAnyThreed_0 1
-! jcall jm_isCollision_2__hOO 3
+! jcall jm_isCollision_2__hOO__xAllBinaryLayer_AllBinaryLayer 3
 ! jcall jm_isFeature_1__hU 2
 ! jcall jnew 2
 

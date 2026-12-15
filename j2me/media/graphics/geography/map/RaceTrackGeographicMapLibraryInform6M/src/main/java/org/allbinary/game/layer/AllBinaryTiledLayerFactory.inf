@@ -41,7 +41,7 @@ Global AllBinaryTiledLayerFactory__sinit = 0;
     l_raceTrackInfo = p_raceTrackInfo;
     l_raceTrackData = p_raceTrackData;
     l_allbinaryTiledLayer = 0;
-    l_tiledLayer = jm_getInstance_1__hO(TiledLayerFactory__new_0(), l_raceTrackData);
+    l_tiledLayer = jm_getInstance_1__hO__xRaceTrackData(TiledLayerFactory__new_0(), l_raceTrackData);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -64,7 +64,7 @@ Global AllBinaryTiledLayerFactory__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    l_tiledLayer = jm_getMiniInstance_1__hO(TiledLayerFactory__new_0(), l_raceTrackData);
+    l_tiledLayer = jm_getMiniInstance_1__hO__xRaceTrackData(TiledLayerFactory__new_0(), l_raceTrackData);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -92,9 +92,9 @@ Global AllBinaryTiledLayerFactory__sinit = 0;
 ! jcall jgetf_RED 1
 ! jcall jm_getAt_1__hI 2
 ! jcall jm_getId_0 1
-! jcall jm_getInstance_1__hO 2
+! jcall jm_getInstance_1__hO__xRaceTrackData 2
 ! jcall jm_getMapArray_0 1
-! jcall jm_getMiniInstance_1__hO 2
+! jcall jm_getMiniInstance_1__hO__xRaceTrackData 2
 ! jcall jm_intValue_0 1
 ! jcall jm_setCells_1__hU 2
 ! jcall jnew 2

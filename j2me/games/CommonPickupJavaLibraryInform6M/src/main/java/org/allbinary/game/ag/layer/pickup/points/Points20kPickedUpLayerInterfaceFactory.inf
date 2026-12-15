@@ -83,7 +83,7 @@ Global Points20kPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryI
 ! jfn Points20kPickedUpLayerInterfaceFactory__m_process_1__pO 2
 [ Points20kPickedUpLayerInterfaceFactory__m_process_1__pO this p_sourceLayerInterface l_sourceLayerInterface;
     l_sourceLayerInterface = p_sourceLayerInterface;
-    jm_visit_1__hO(Points20kPickedUpLayerInterfaceFactory__uget_pool(this), l_sourceLayerInterface);
+    jm_visit_1__hO__xAllBinaryLayer(Points20kPickedUpLayerInterfaceFactory__uget_pool(this), l_sourceLayerInterface);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -113,6 +113,6 @@ Global Points20kPickedUpLayerInterfaceFactory__sv_pickedUpLayerInterfaceFactoryI
 ! jcall jm_getCompetitionValue_0 1
 ! jcall jm_getInstance_1__hI 2
 ! jcall jm_get_1__hS 2
-! jcall jm_visit_1__hO 2
+! jcall jm_visit_1__hO__xAllBinaryLayer 2
 ! jcall jnew 2
 

@@ -64,7 +64,7 @@ Global GeologicalResourceInfoHudPaintable__sv_RESOURCES = 0;
 ! jfn GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO 2
 [ GeologicalResourceInfoHudPaintable__m_updateMeasurement_1__pO this p_graphics l_graphics l_font;
     l_graphics = p_graphics;
-    WaypointInfoHudPaintable__m_updateMeasurement_1__hO(this, l_graphics);
+    WaypointInfoHudPaintable__m_updateMeasurement_1__hO__xGraphics(this, l_graphics);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -80,7 +80,7 @@ Global GeologicalResourceInfoHudPaintable__sv_RESOURCES = 0;
     return 0;
 ];
 ! jfn GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0 1
-[ GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0 this l_rtsLayer l_list l_total l_index jfirst_N77123 l_geographicMapCellPosition;
+[ GeologicalResourceInfoHudPaintable__m_updateSelectionInfo_0 this l_rtsLayer l_list l_total l_index jfirst_N77138 l_geographicMapCellPosition;
     WaypointInfoHudPaintable__m_updateSelectionInfo_0(this);
     if ((jexc ~= 0)) {
         return 0;
@@ -92,9 +92,9 @@ Global GeologicalResourceInfoHudPaintable__sv_RESOURCES = 0;
     }
     l_total = 0;
     l_index = jm_size_0(l_list);
-    jfirst_N77123 = 1;
+    jfirst_N77138 = 1;
     while (1) {
-        jfirst_N77123 = 0;
+        jfirst_N77138 = 0;
         if ((~~ ((--l_index) >= 0))) {
             break;
         }
@@ -120,7 +120,7 @@ Global GeologicalResourceInfoHudPaintable__sv_RESOURCES = 0;
 ! jfn GeologicalResourceInfoHudPaintable__m_paint_1__pO 2
 [ GeologicalResourceInfoHudPaintable__m_paint_1__pO this p_graphics l_graphics;
     l_graphics = p_graphics;
-    WaypointInfoHudPaintable__m_paint_1__hO(this, l_graphics);
+    WaypointInfoHudPaintable__m_paint_1__hO__xGraphics(this, l_graphics);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -146,8 +146,8 @@ Global GeologicalResourceInfoHudPaintable__sv_RESOURCES = 0;
 ! jcall KeyValueDrawCharArray__new_2 2
 ! jcall WaypointInfoHudPaintable__clinit 0
 ! jcall WaypointInfoHudPaintable__init_0 1
-! jcall WaypointInfoHudPaintable__m_paint_1__hO 2
-! jcall WaypointInfoHudPaintable__m_updateMeasurement_1__hO 2
+! jcall WaypointInfoHudPaintable__m_paint_1__hO__xGraphics 2
+! jcall WaypointInfoHudPaintable__m_updateMeasurement_1__hO__xGraphics 2
 ! jcall WaypointInfoHudPaintable__m_updateSelectionInfo_0 1
 ! jcall jgetf_geographicMapCellPositionAreaBase 1
 ! jcall jm_getCharArray_1__hI 2

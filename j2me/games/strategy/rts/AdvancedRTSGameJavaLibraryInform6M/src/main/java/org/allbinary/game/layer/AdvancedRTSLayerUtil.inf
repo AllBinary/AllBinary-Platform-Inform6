@@ -61,7 +61,7 @@ Global AdvancedRTSLayerUtil__sv_instance = 0;
 ! jfn AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO 2
 [ AdvancedRTSLayerUtil__m_createFakeRTSLayerHashtable_1__pO this p_baseRaceTrackGeographicMap l_baseRaceTrackGeographicMap l_hashtable;
     l_baseRaceTrackGeographicMap = p_baseRaceTrackGeographicMap;
-    l_hashtable = jm_createFakeRTSLayerHashtable_1__hO(RTSLayerUtil__s_getInstance_0(), l_baseRaceTrackGeographicMap);
+    l_hashtable = jm_createFakeRTSLayerHashtable_1__hO__xBaseRaceTrackGeographicMap(RTSLayerUtil__s_getInstance_0(), l_baseRaceTrackGeographicMap);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -83,7 +83,7 @@ Global AdvancedRTSLayerUtil__sv_instance = 0;
 ! jcall RTSLayerUtil__s_getInstance_0 0
 ! jcall SmallIntegerSingletonFactory__s_getInstance_0 0
 ! jcall WorkWaypoint__sget_ID 0
-! jcall jm_createFakeRTSLayerHashtable_1__hO 2
+! jcall jm_createFakeRTSLayerHashtable_1__hO__xBaseRaceTrackGeographicMap 2
 ! jcall jm_getAt_1__hI 2
 ! jcall jm_put_2__hUU 3
 ! jcall jnew 2

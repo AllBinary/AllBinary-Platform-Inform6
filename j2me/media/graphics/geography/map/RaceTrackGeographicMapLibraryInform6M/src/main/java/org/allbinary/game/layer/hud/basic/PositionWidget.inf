@@ -68,7 +68,7 @@ Global PositionWidget__sinit = 0;
 ! jfn PositionWidget__m_paint_1__pO 2
 [ PositionWidget__m_paint_1__pO this p_graphics l_graphics;
     l_graphics = p_graphics;
-    BasicHud__m_paintString_2__hOS(this, l_graphics, PositionWidget__uget_positionString(this));
+    BasicHud__m_paintString_2__hOS__xGraphics_String(this, l_graphics, PositionWidget__uget_positionString(this));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -121,7 +121,7 @@ Global PositionWidget__sinit = 0;
 ! jstr jls_eeec033a2c4d56d7 114 100
 ! jcall BasicHud__clinit 0
 ! jcall BasicHud__init_4 5
-! jcall BasicHud__m_paintString_2__hOS 3
+! jcall BasicHud__m_paintString_2__hOS__xGraphics_String 3
 ! jcall PositionWidget__clinit 0
 ! jcall PositionWidget__initFields 1
 ! jcall PositionWidget__init_4 5

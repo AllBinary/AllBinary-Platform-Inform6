@@ -84,7 +84,7 @@ Global BaseChangedGameFeatureListener__sinit = 0;
 ! jfn BaseChangedGameFeatureListener__m_add_1__pO 2
 [ BaseChangedGameFeatureListener__m_add_1__pO this p_gameFeature l_gameFeature;
     l_gameFeature = p_gameFeature;
-    jm_add_1__hO(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature);
+    jm_add_1__hO__xFeature(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -94,7 +94,7 @@ Global BaseChangedGameFeatureListener__sinit = 0;
 ! jfn BaseChangedGameFeatureListener__m_remove_1__pO 2
 [ BaseChangedGameFeatureListener__m_remove_1__pO this p_gameFeature l_gameFeature;
     l_gameFeature = p_gameFeature;
-    jm_remove_1__hO(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature);
+    jm_remove_1__hO__xFeature(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -117,7 +117,7 @@ Global BaseChangedGameFeatureListener__sinit = 0;
 ! jfn BaseChangedGameFeatureListener__m_isChangedFeature_1__pO 2
 [ BaseChangedGameFeatureListener__m_isChangedFeature_1__pO this p_gameFeature l_gameFeature l_isChanged l_stringBuffer;
     l_gameFeature = p_gameFeature;
-    l_isChanged = jm_contains_1__hO(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature);
+    l_isChanged = jm_contains_1__hO__xFeature(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -129,7 +129,7 @@ Global BaseChangedGameFeatureListener__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), l_gameFeature));
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xFeature(StringUtil__s_getInstance_0(), l_gameFeature));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -137,7 +137,7 @@ Global BaseChangedGameFeatureListener__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_appendboolean_1__hZ(l_stringBuffer, jm_isFeature_1__hO(Features__s_getInstance_0(), l_gameFeature));
+    jm_appendboolean_1__hZ(l_stringBuffer, jm_isFeature_1__hO__xFeature(Features__s_getInstance_0(), l_gameFeature));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -191,21 +191,21 @@ Global BaseChangedGameFeatureListener__sinit = 0;
 ! jcall jgetf_GAME_FEATURE_CHANGED 1
 ! jcall jgetf_NOT_IMPLEMENTED 1
 ! jcall jgetf_ON_GAME_FEATURE_CHANGE 1
-! jcall jm_add_1__hO 2
+! jcall jm_add_1__hO__xFeature 2
 ! jcall jm_add_1__hU 2
 ! jcall jm_append_1__hS 2
 ! jcall jm_appendboolean_1__hZ 2
 ! jcall jm_clear_0 1
-! jcall jm_contains_1__hO 2
+! jcall jm_contains_1__hO__xFeature 2
 ! jcall jm_getGameOption_0 1
 ! jcall jm_getWhatChanged_0 1
 ! jcall jm_isChanged_0 1
-! jcall jm_isFeature_1__hO 2
+! jcall jm_isFeature_1__hO__xFeature 2
 ! jcall jm_putF_3__hSOS 4
-! jcall jm_remove_1__hO 2
+! jcall jm_remove_1__hO__xFeature 2
 ! jcall jm_setChanged_1__hZ 2
 ! jcall jm_toString_0 1
-! jcall jm_toString_1__hO 2
+! jcall jm_toString_1__hO__xFeature 2
 ! jcall jnew 2
 ! jcall jr_lit 1
 ! jcall jr_str 1

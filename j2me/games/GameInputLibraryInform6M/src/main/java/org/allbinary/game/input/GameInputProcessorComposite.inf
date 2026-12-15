@@ -53,7 +53,7 @@ Global GameInputProcessorComposite__sinit = 0;
         if ((jexc ~= 0)) {
             break;
         }
-        jm_onInput_1__hO(GameInputProcessorComposite__uget_gameInputProcessorInterface(this), l_list);
+        jm_onInput_1__hO__xBasicArrayList(GameInputProcessorComposite__uget_gameInputProcessorInterface(this), l_list);
         if ((jexc ~= 0)) {
             break;
         }
@@ -100,7 +100,7 @@ Global GameInputProcessorComposite__sinit = 0;
 ! jcall jgetf_UPDATE 1
 ! jcall jm_append_1__hS 2
 ! jcall jm_getGameKeyEventList_0 1
-! jcall jm_onInput_1__hO 2
+! jcall jm_onInput_1__hO__xBasicArrayList 2
 ! jcall jm_put_4__hSOSU 5
 ! jcall jm_toString_0 1
 ! jcall jnew 2

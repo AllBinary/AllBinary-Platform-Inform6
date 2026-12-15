@@ -55,7 +55,7 @@ Global BuildingAdvancedRTSFormInput__sinit = 0;
 ! jfn BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO 2
 [ BuildingAdvancedRTSFormInput__m_setAllBinaryGameLayerManager_1__pO this p_allBinaryGameLayerManager l_allBinaryGameLayerManager l_geographicMapCompositeInterface l_geographicMapInterface;
     l_allBinaryGameLayerManager = p_allBinaryGameLayerManager;
-    BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__hO(this, l_allBinaryGameLayerManager);
+    BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -108,7 +108,7 @@ Global BuildingAdvancedRTSFormInput__sinit = 0;
         }
         return 0;
     }
-    return BuildingRTSFormInput__m_isBuildAttemptValid_2__hOO(this, l_rtsPlayerLayerInterface, l_layerInterface);
+    return BuildingRTSFormInput__m_isBuildAttemptValid_2__hOO__xRTSPlayerLayerInterface_RTSLayer(this, l_rtsPlayerLayerInterface, l_layerInterface);
     return 0;
     return 0;
 ];
@@ -117,7 +117,7 @@ Global BuildingAdvancedRTSFormInput__sinit = 0;
     l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface;
     l_layerManager = p_layerManager;
     l_layerInterface = p_layerInterface;
-    jm_setRtsLayer_1__hO(BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT(this), l_layerInterface);
+    jm_setRtsLayer_1__hO__xRTSLayer(BuildingAdvancedRTSFormInput__uget_BUILD_BUILDING_RTS_LAYER_EVENT(this), l_layerInterface);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -131,7 +131,7 @@ Global BuildingAdvancedRTSFormInput__sinit = 0;
             return 0;
         }
     }
-    BuildingRTSFormInput__m_add_3__hOOO(this, l_rtsPlayerLayerInterface, l_layerManager, l_layerInterface);
+    BuildingRTSFormInput__m_add_3__hOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer(this, l_rtsPlayerLayerInterface, l_layerManager, l_layerInterface);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -152,9 +152,9 @@ Global BuildingAdvancedRTSFormInput__sinit = 0;
 ! jcall BuildingEventHandler__s_getInstance_0 0
 ! jcall BuildingRTSFormInput__clinit 0
 ! jcall BuildingRTSFormInput__init_2 3
-! jcall BuildingRTSFormInput__m_add_3__hOOO 4
-! jcall BuildingRTSFormInput__m_isBuildAttemptValid_2__hOO 3
-! jcall BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__hO 2
+! jcall BuildingRTSFormInput__m_add_3__hOOO__xRTSPlayerLayerInterface_AllBinaryLayerManager_RTSLayer 4
+! jcall BuildingRTSFormInput__m_isBuildAttemptValid_2__hOO__xRTSPlayerLayerInterface_RTSLayer 3
+! jcall BuildingRTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager 2
 ! jcall DropCellPositionHistory__s_getInstance_0 0
 ! jcall ErrorSound__s_getInstance_0 0
 ! jcall GameNotificationEventHandler__s_getInstance_0 0
@@ -180,7 +180,7 @@ Global BuildingAdvancedRTSFormInput__sinit = 0;
 ! jcall jm_isCellPositionWithDrop_1__hU 2
 ! jcall jm_isLocalPlayer_0 1
 ! jcall jm_setBasicColorP_1__hU 2
-! jcall jm_setRtsLayer_1__hO 2
+! jcall jm_setRtsLayer_1__hO__xRTSLayer 2
 ! jcall jm_size_0 1
 ! jcall jnew 2
 ! jcall jr_aget 2

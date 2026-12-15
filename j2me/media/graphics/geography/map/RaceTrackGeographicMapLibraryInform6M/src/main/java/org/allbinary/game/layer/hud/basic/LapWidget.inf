@@ -92,7 +92,7 @@ Global LapWidget__sinit = 0;
 ! jfn LapWidget__m_paint_1__pO 2
 [ LapWidget__m_paint_1__pO this p_graphics l_graphics;
     l_graphics = p_graphics;
-    BasicHud__m_paintString_2__hOS(this, l_graphics, LapWidget__uget_string(this));
+    BasicHud__m_paintString_2__hOS__xGraphics_String(this, l_graphics, LapWidget__uget_string(this));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -103,7 +103,7 @@ Global LapWidget__sinit = 0;
 ! jstr jls_7fcc95aa8b88f17d 76 97 112 32
 ! jcall BasicHud__clinit 0
 ! jcall BasicHud__init_4 5
-! jcall BasicHud__m_paintString_2__hOS 3
+! jcall BasicHud__m_paintString_2__hOS__xGraphics_String 3
 ! jcall LapWidget__clinit 0
 ! jcall LapWidget__initFields 1
 ! jcall LapWidget__init_3 4

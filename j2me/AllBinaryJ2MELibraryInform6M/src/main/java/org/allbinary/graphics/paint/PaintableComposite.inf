@@ -53,7 +53,7 @@ Global PaintableComposite__sinit = 0;
         if ((~~ (l_index >= 0))) {
             break;
         }
-        jm_paint_1__hO(jr_aget(PaintableComposite__uget_paintableArray(this), l_index), l_graphics);
+        jm_paint_1__hO__xGraphics(jr_aget(PaintableComposite__uget_paintableArray(this), l_index), l_graphics);
         if ((jexc ~= 0)) {
             break;
         }
@@ -77,7 +77,7 @@ Global PaintableComposite__sinit = 0;
         if ((~~ (l_index >= 0))) {
             break;
         }
-        jm_paintThreed_1__hO(jr_aget(PaintableComposite__uget_paintableArray(this), l_index), l_graphics);
+        jm_paintThreed_1__hO__xGraphics(jr_aget(PaintableComposite__uget_paintableArray(this), l_index), l_graphics);
         if ((jexc ~= 0)) {
             break;
         }
@@ -95,8 +95,8 @@ Global PaintableComposite__sinit = 0;
 ! jcall PaintableComposite__uset_paintableArray 2
 ! jcall Paintable__clinit 0
 ! jcall Paintable__init_0 1
-! jcall jm_paintThreed_1__hO 2
-! jcall jm_paint_1__hO 2
+! jcall jm_paintThreed_1__hO__xGraphics 2
+! jcall jm_paint_1__hO__xGraphics 2
 ! jcall jnew 2
 ! jcall jr_aget 2
 ! jcall jr_alen 1

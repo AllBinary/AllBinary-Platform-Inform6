@@ -141,11 +141,11 @@ Global TechnologyRTSInterfaceImageItem__sinit = 0;
     l_graphics = p_graphics;
     l_x = p_x;
     l_y = p_y;
-    jm_process_1__hO(TechnologyRTSInterfaceImageItem__uget_myFontProcessor(this), l_graphics);
+    jm_process_1__hO__xGraphics(TechnologyRTSInterfaceImageItem__uget_myFontProcessor(this), l_graphics);
     if ((jexc ~= 0)) {
         return 0;
     }
-    ABCustomImageItem__m_paintXY_3__hOII(this, l_graphics, l_x, l_y);
+    ABCustomImageItem__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -178,7 +178,7 @@ Global TechnologyRTSInterfaceImageItem__sinit = 0;
 ! jstr jls_c3e97dd6e97fb512 36
 ! jcall ABCustomImageItem__clinit 0
 ! jcall ABCustomImageItem__init_6 7
-! jcall ABCustomImageItem__m_paintXY_3__hOII 4
+! jcall ABCustomImageItem__m_paintXY_3__hOII__xGraphics_int_int 4
 ! jcall CharArrayFactory__s_getInstance_0 0
 ! jcall MyFontProcessor__s_getInstance_0 0
 ! jcall NullImage__sget_NULL_IMAGE 0
@@ -227,7 +227,7 @@ Global TechnologyRTSInterfaceImageItem__sinit = 0;
 ! jcall jm_getUpgradeCost_0 1
 ! jcall jm_getZeroCharArray_0 1
 ! jcall jm_length_0 1
-! jcall jm_process_1__hO 2
+! jcall jm_process_1__hO__xGraphics 2
 ! jcall jm_update_0 1
 ! jcall jnew 2
 ! jcall jr_lit 1

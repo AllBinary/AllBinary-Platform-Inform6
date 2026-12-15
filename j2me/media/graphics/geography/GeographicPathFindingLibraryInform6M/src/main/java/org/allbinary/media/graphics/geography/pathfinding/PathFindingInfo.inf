@@ -84,7 +84,7 @@ Global PathFindingInfo__sv_NULL_PATH_FINDING_INFO = 0;
 ! jfn PathFindingInfo__m_addStartPathFindingNode_1__pO 2
 [ PathFindingInfo__m_addStartPathFindingNode_1__pO this p_startPathFindingNode l_startPathFindingNode;
     l_startPathFindingNode = p_startPathFindingNode;
-    jm_add_1__hO(PathFindingInfo__uget_startPathFindingNodeList(this), l_startPathFindingNode);
+    jm_add_1__hO__xPathFindingNode(PathFindingInfo__uget_startPathFindingNodeList(this), l_startPathFindingNode);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -94,7 +94,7 @@ Global PathFindingInfo__sv_NULL_PATH_FINDING_INFO = 0;
 ! jfn PathFindingInfo__m_addEndPathFindingNode_1__pO 2
 [ PathFindingInfo__m_addEndPathFindingNode_1__pO this p_endPathFindingNode l_endPathFindingNode;
     l_endPathFindingNode = p_endPathFindingNode;
-    jm_add_1__hO(PathFindingInfo__uget_endPathFindingNodeList(this), l_endPathFindingNode);
+    jm_add_1__hO__xPathFindingNode(PathFindingInfo__uget_endPathFindingNodeList(this), l_endPathFindingNode);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -131,7 +131,7 @@ Global PathFindingInfo__sv_NULL_PATH_FINDING_INFO = 0;
 ! jcall PathFindingInfo__uset_pathFindingNodeCostInfoFactoryInterface 2
 ! jcall PathFindingInfo__uset_startPathFindingNodeList 2
 ! jcall PathFindingNodeCostInfoFactoryBase__sget_NULL_PATH_FINDING_NODE_COST_INFO_FACTORY_BASE 0
-! jcall jm_add_1__hO 2
+! jcall jm_add_1__hO__xPathFindingNode 2
 ! jcall jm_getImmutableInstance_0 1
 ! jcall jnew 2
 

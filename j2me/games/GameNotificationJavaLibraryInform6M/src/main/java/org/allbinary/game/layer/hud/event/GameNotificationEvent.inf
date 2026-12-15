@@ -42,7 +42,7 @@ Global GameNotificationEvent__sinit = 0;
         return 0;
     }
     GameNotificationEvent__uset_seconds(this, l_seconds);
-    jm_setBasicColorP_1__hO(this, l_basicColor);
+    jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -116,7 +116,7 @@ Global GameNotificationEvent__sinit = 0;
 ! jcall StringUtil__s_getInstance_0 0
 ! jcall jgetf_BLACK 1
 ! jcall jgetf_EMPTY_STRING 1
-! jcall jm_setBasicColorP_1__hO 2
+! jcall jm_setBasicColorP_1__hO__xBasicColor 2
 ! jcall jm_setString_1__hS 2
 ! jcall jnew 2
 

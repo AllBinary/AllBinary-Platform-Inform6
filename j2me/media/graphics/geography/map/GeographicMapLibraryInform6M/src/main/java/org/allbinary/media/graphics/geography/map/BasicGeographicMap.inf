@@ -169,7 +169,7 @@ Global BasicGeographicMap__sv_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY = 0;
         if ((~~ (l_index < 4))) {
             break;
         }
-        if ((l_newGeographicMapCellPosition == jm_getCellPositionNoThrow_2__hIO(this, l_index, l_oldGeographicMapCellPosition))) {
+        if ((l_newGeographicMapCellPosition == jm_getCellPositionNoThrow_2__hIO__xint_GeographicMapCellPosition(this, l_index, l_oldGeographicMapCellPosition))) {
             return 1;
         }
     }
@@ -397,7 +397,7 @@ Global BasicGeographicMap__sv_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    return jm_getCellTypeAt_1__hO(this, l_cellPosition);
+    return jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(this, l_cellPosition);
     return 0;
     return 0;
 ];
@@ -456,7 +456,7 @@ Global BasicGeographicMap__sv_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY = 0;
 ! jfn BasicGeographicMap__m_getCellTypeAt_1__pO 2
 [ BasicGeographicMap__m_getCellTypeAt_1__pO this p_cellPosition l_cellPosition;
     l_cellPosition = p_cellPosition;
-    return SimpleGeographicMap__m_getCellTypeAt_1__hO(this, l_cellPosition);
+    return SimpleGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition(this, l_cellPosition);
     return 0;
     return 0;
 ];
@@ -491,7 +491,7 @@ Global BasicGeographicMap__sv_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY = 0;
 ! jcall SimpleGeographicMap__init_6 7
 ! jcall SimpleGeographicMap__m_getAllBinaryTiledLayer_0 1
 ! jcall SimpleGeographicMap__m_getBackgroundBasicColor_0 1
-! jcall SimpleGeographicMap__m_getCellTypeAt_1__hO 2
+! jcall SimpleGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition 2
 ! jcall SimpleGeographicMap__m_getCellTypeFromMapCellTypeInt_1__hI 2
 ! jcall SimpleGeographicMap__m_getForegroundBasicColor_0 1
 ! jcall SimpleGeographicMap__m_getId_0 1
@@ -505,8 +505,8 @@ Global BasicGeographicMap__sv_NULL_BASIC_GEOGRAPHIC_MAP_ARRAY = 0;
 ! jcall jm_getAt_2__hII 3
 ! jcall jm_getCellHeight_0 1
 ! jcall jm_getCellPositionAtXY_2__hII 3
-! jcall jm_getCellPositionNoThrow_2__hIO 3
-! jcall jm_getCellTypeAt_1__hO 2
+! jcall jm_getCellPositionNoThrow_2__hIO__xint_GeographicMapCellPosition 3
+! jcall jm_getCellTypeAt_1__hO__xGeographicMapCellPosition 2
 ! jcall jm_getCellWidth_0 1
 ! jcall jm_getColumn_0 1
 ! jcall jm_getColumns_0 1

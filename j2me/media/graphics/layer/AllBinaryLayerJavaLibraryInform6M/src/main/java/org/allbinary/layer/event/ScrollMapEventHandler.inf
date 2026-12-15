@@ -64,7 +64,7 @@ Global ScrollMapEventHandler__sv_SINGLETON = 0;
     l_eventObject = p_eventObject;
     l_eventListenerInterface = p_eventListenerInterface;
     l_scrollMapEventListenerInterface = (l_eventListenerInterface);
-    jm_onMoveEvent_1__hO(l_scrollMapEventListenerInterface, l_eventObject);
+    jm_onMoveEvent_1__hO__xScrollMapEvent(l_scrollMapEventListenerInterface, l_eventObject);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -78,6 +78,6 @@ Global ScrollMapEventHandler__sv_SINGLETON = 0;
 ! jcall ScrollMapEventHandler__init_0 1
 ! jcall ScrollMapEventHandler__new_0 0
 ! jcall ScrollMapEventHandler__sget_SINGLETON 0
-! jcall jm_onMoveEvent_1__hO 2
+! jcall jm_onMoveEvent_1__hO__xScrollMapEvent 2
 ! jcall jnew 2
 

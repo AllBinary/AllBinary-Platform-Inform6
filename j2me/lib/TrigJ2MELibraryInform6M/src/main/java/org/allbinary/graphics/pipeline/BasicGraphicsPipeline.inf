@@ -94,7 +94,7 @@ Global BasicGraphicsPipeline__sinit = 0;
             }
         }
         else {
-            jm_add_1__hO(l_newBasicArrayList, l_secondPoint);
+            jm_add_1__hO__xGPoint(l_newBasicArrayList, l_secondPoint);
             if ((jexc ~= 0)) {
                 break;
             }
@@ -178,13 +178,13 @@ Global BasicGraphicsPipeline__sinit = 0;
             if ((jexc ~= 0)) {
                 break;
             }
-            jm_add_1__hO(l_newBasicArrayList, l_point);
+            jm_add_1__hO__xGPoint(l_newBasicArrayList, l_point);
             if ((jexc ~= 0)) {
                 break;
             }
         }
         else {
-            jm_add_1__hO(l_newBasicArrayList, l_secondPoint);
+            jm_add_1__hO__xGPoint(l_newBasicArrayList, l_secondPoint);
             if ((jexc ~= 0)) {
                 break;
             }
@@ -248,13 +248,13 @@ Global BasicGraphicsPipeline__sinit = 0;
             if ((jexc ~= 0)) {
                 break;
             }
-            jm_add_1__hO(l_newBasicArrayList, l_point);
+            jm_add_1__hO__xGPoint(l_newBasicArrayList, l_point);
             if ((jexc ~= 0)) {
                 break;
             }
         }
         else {
-            jm_add_1__hO(l_newBasicArrayList, l_secondPoint);
+            jm_add_1__hO__xGPoint(l_newBasicArrayList, l_secondPoint);
             if ((jexc ~= 0)) {
                 break;
             }
@@ -288,7 +288,7 @@ Global BasicGraphicsPipeline__sinit = 0;
 ! jcall jgetf_objectArray 1
 ! jcall jidiv 2
 ! jcall jishr 2
-! jcall jm_add_1__hO 2
+! jcall jm_add_1__hO__xGPoint 2
 ! jcall jm_add_1__hU 2
 ! jcall jm_cos_1__hI 2
 ! jcall jm_createXY_2__hII 3

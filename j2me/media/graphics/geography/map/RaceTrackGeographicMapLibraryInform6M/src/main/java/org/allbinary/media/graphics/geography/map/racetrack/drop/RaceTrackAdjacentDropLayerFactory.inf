@@ -92,7 +92,7 @@ Global RaceTrackAdjacentDropLayerFactory__sv_DROP_LAYER_FACTORY = 0;
 ! jfn RaceTrackAdjacentDropLayerFactory__m_add_1__pO 2
 [ RaceTrackAdjacentDropLayerFactory__m_add_1__pO this p_layerInterfaceFactoryInterface l_layerInterfaceFactoryInterface;
     l_layerInterfaceFactoryInterface = p_layerInterfaceFactoryInterface;
-    jm_add_1__hO(RaceTrackAdjacentDropLayerFactory__uget_list(this), l_layerInterfaceFactoryInterface);
+    jm_add_1__hO__xLayerInterfaceFactoryInterface(RaceTrackAdjacentDropLayerFactory__uget_list(this), l_layerInterfaceFactoryInterface);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -112,7 +112,7 @@ Global RaceTrackAdjacentDropLayerFactory__sv_DROP_LAYER_FACTORY = 0;
 ! jcall RaceTrackAdjacentDropLayerFactory__uget_list 1
 ! jcall RaceTrackAdjacentDropLayerFactory__uset_basicArrayListUtil 2
 ! jcall RaceTrackAdjacentDropLayerFactory__uset_list 2
-! jcall jm_add_1__hO 2
+! jcall jm_add_1__hO__xLayerInterfaceFactoryInterface 2
 ! jcall jm_clear_0 1
 ! jcall jm_getRandom_1__hO 2
 ! jcall jm_size_0 1

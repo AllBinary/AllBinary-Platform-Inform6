@@ -84,7 +84,7 @@ Global RaceTrackRandomDropCellPositionGenerator__sv_SINGLETON = 0;
 [ RaceTrackRandomDropCellPositionGenerator__m_update_2__pOO this p_allBinaryGameLayerManager p_geographicMapInterface l_allBinaryGameLayerManager l_geographicMapInterface l_tiledLayer;
     l_allBinaryGameLayerManager = p_allBinaryGameLayerManager;
     l_geographicMapInterface = p_geographicMapInterface;
-    RaceTrackDropCellPositionGenerator__m_update_2__hOO(this, l_allBinaryGameLayerManager, l_geographicMapInterface);
+    RaceTrackDropCellPositionGenerator__m_update_2__hOO__xAllBinaryGameLayerManager_BasicGeographicMap(this, l_allBinaryGameLayerManager, l_geographicMapInterface);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -143,11 +143,11 @@ Global RaceTrackRandomDropCellPositionGenerator__sv_SINGLETON = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    l_pickupLayer = jm_getInstanceXYZ_4__hOIII(PickupLayerCircularStaticPool__s_getInstance_0(), l_pickedUpLayerInterfaceFactory, l_x, l_y, (jm_getZP_0(l_tiledLayer) + 3));
+    l_pickupLayer = jm_getInstanceXYZ_4__hOIII__xPickedUpLayerInterfaceFactoryInterface_int_int_int(PickupLayerCircularStaticPool__s_getInstance_0(), l_pickedUpLayerInterfaceFactory, l_x, l_y, (jm_getZP_0(l_tiledLayer) + 3));
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_setTiledLayer_1__hO(l_pickupLayer, l_tiledLayer);
+    jm_setTiledLayer_1__hO__xAllBinaryTiledLayer(l_pickupLayer, l_tiledLayer);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -165,7 +165,7 @@ Global RaceTrackRandomDropCellPositionGenerator__sv_SINGLETON = 0;
 ! jcall PickupLayerCircularStaticPool__s_getInstance_0 0
 ! jcall RaceTrackDropCellPositionGenerator__clinit 0
 ! jcall RaceTrackDropCellPositionGenerator__init_0 1
-! jcall RaceTrackDropCellPositionGenerator__m_update_2__hOO 3
+! jcall RaceTrackDropCellPositionGenerator__m_update_2__hOO__xAllBinaryGameLayerManager_BasicGeographicMap 3
 ! jcall RaceTrackRandomDropCellPositionGenerator__clinit 0
 ! jcall RaceTrackRandomDropCellPositionGenerator__initFields 1
 ! jcall RaceTrackRandomDropCellPositionGenerator__init_0 1
@@ -193,14 +193,14 @@ Global RaceTrackRandomDropCellPositionGenerator__sv_SINGLETON = 0;
 ! jcall jm_getAllBinaryTiledLayer_0 1
 ! jcall jm_getCellHeight_0 1
 ! jcall jm_getCellWidth_0 1
-! jcall jm_getInstanceXYZ_4__hOIII 5
+! jcall jm_getInstanceXYZ_4__hOIII__xPickedUpLayerInterfaceFactoryInterface_int_int_int 5
 ! jcall jm_getPoint_0 1
 ! jcall jm_getRandomInstance_0 1
 ! jcall jm_getX_0 1
 ! jcall jm_getY_0 1
 ! jcall jm_getZP_0 1
 ! jcall jm_get_1__hI 2
-! jcall jm_setTiledLayer_1__hO 2
+! jcall jm_setTiledLayer_1__hO__xAllBinaryTiledLayer 2
 ! jcall jnew 2
 ! jcall jr_aget 2
 ! jcall jr_arrayStatic 1

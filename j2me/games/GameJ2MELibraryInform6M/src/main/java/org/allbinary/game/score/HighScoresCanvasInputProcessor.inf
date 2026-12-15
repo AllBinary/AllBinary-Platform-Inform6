@@ -53,7 +53,7 @@ Global HighScoresCanvasInputProcessor__sinit = 0;
 ! jfn HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO 2
 [ HighScoresCanvasInputProcessor__m_onPressGameKeyEvent_1__pO this p_gameKeyEvent l_gameKeyEvent;
     l_gameKeyEvent = p_gameKeyEvent;
-    PlayerGameInput__m_onPressGameKeyEvent_1__hO(this, l_gameKeyEvent);
+    PlayerGameInput__m_onPressGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -67,7 +67,7 @@ Global HighScoresCanvasInputProcessor__sinit = 0;
 ! jfn HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO 2
 [ HighScoresCanvasInputProcessor__m_onDownGameKeyEvent_1__pO this p_gameKeyEvent l_gameKeyEvent;
     l_gameKeyEvent = p_gameKeyEvent;
-    PlayerGameInput__m_onDownGameKeyEvent_1__hO(this, l_gameKeyEvent);
+    PlayerGameInput__m_onDownGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -81,7 +81,7 @@ Global HighScoresCanvasInputProcessor__sinit = 0;
 ! jfn HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO 2
 [ HighScoresCanvasInputProcessor__m_onUpGameKeyEvent_1__pO this p_gameKeyEvent l_gameKeyEvent;
     l_gameKeyEvent = p_gameKeyEvent;
-    PlayerGameInput__m_onUpGameKeyEvent_1__hO(this, l_gameKeyEvent);
+    PlayerGameInput__m_onUpGameKeyEvent_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -112,9 +112,9 @@ Global HighScoresCanvasInputProcessor__sinit = 0;
 ! jcall HighScoresCanvasInputProcessor__uset_highScoresCanvas 2
 ! jcall PlayerGameInput__clinit 0
 ! jcall PlayerGameInput__init_3 4
-! jcall PlayerGameInput__m_onDownGameKeyEvent_1__hO 2
-! jcall PlayerGameInput__m_onPressGameKeyEvent_1__hO 2
-! jcall PlayerGameInput__m_onUpGameKeyEvent_1__hO 2
+! jcall PlayerGameInput__m_onDownGameKeyEvent_1__hO__xGameKeyEvent 2
+! jcall PlayerGameInput__m_onPressGameKeyEvent_1__hO__xGameKeyEvent 2
+! jcall PlayerGameInput__m_onUpGameKeyEvent_1__hO__xGameKeyEvent 2
 ! jcall jm_update_0 1
 ! jcall jnew 2
 

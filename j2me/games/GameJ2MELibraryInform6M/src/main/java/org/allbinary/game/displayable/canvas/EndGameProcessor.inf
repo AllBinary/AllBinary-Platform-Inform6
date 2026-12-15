@@ -63,7 +63,7 @@ Global EndGameProcessor__sinit = 0;
                     if ((jexc ~= 0)) {
                         return 0;
                     }
-                    jm_setHighScores_1__hO(jm_getRealHighScoresPaintable_0(EndGameProcessor__uget_gameCanvas(this)), l_highScores);
+                    jm_setHighScores_1__hO__xHighScores(jm_getRealHighScoresPaintable_0(EndGameProcessor__uget_gameCanvas(this)), l_highScores);
                     if ((jexc ~= 0)) {
                         return 0;
                     }
@@ -118,6 +118,6 @@ Global EndGameProcessor__sinit = 0;
 ! jcall jm_selectHighScores_0 1
 ! jcall jm_setGameState_1__hU 2
 ! jcall jm_setHighScoresPaintable_1__hU 2
-! jcall jm_setHighScores_1__hO 2
+! jcall jm_setHighScores_1__hO__xHighScores 2
 ! jcall jnew 2
 

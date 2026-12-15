@@ -75,7 +75,7 @@ Global BasicGeographicMapExtractedPathsCacheFactory__sv_instance = 0;
             if ((~~ (l_index >= BasicGeographicMapExtractedPathsCacheFactory__uget_maxConcurrentPaths(this)))) {
                 break;
             }
-            jm_add_1__hO(BasicGeographicMapExtractedPathsCacheFactory__uget_list(this), BasicArrayListS__new_1(l_maxPaths));
+            jm_add_1__hO__xBasicArrayListS(BasicGeographicMapExtractedPathsCacheFactory__uget_list(this), BasicArrayListS__new_1(l_maxPaths));
             if ((jexc ~= 0)) {
                 break;
             }
@@ -113,7 +113,7 @@ Global BasicGeographicMapExtractedPathsCacheFactory__sv_instance = 0;
         if ((~~ (l_index >= 0))) {
             break;
         }
-        jm_release_1__hO(BasicGeographicMapExtractedPathCacheFactory__s_getInstance_0(), jm_get_1__hI(l_list, l_index));
+        jm_release_1__hO__xBasicArrayList(BasicGeographicMapExtractedPathCacheFactory__s_getInstance_0(), jm_get_1__hI(l_list, l_index));
         if ((jexc ~= 0)) {
             break;
         }
@@ -125,7 +125,7 @@ Global BasicGeographicMapExtractedPathsCacheFactory__sv_instance = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_add_1__hO(BasicGeographicMapExtractedPathsCacheFactory__uget_list(this), l_list);
+    jm_add_1__hO__xBasicArrayList(BasicGeographicMapExtractedPathsCacheFactory__uget_list(this), l_list);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -146,10 +146,11 @@ Global BasicGeographicMapExtractedPathsCacheFactory__sv_instance = 0;
 ! jcall BasicGeographicMapExtractedPathsCacheFactory__uget_maxPaths 1
 ! jcall BasicGeographicMapExtractedPathsCacheFactory__uset_maxConcurrentPaths 2
 ! jcall BasicGeographicMapExtractedPathsCacheFactory__uset_maxPaths 2
-! jcall jm_add_1__hO 2
+! jcall jm_add_1__hO__xBasicArrayList 2
+! jcall jm_add_1__hO__xBasicArrayListS 2
 ! jcall jm_clear_0 1
 ! jcall jm_get_1__hI 2
-! jcall jm_release_1__hO 2
+! jcall jm_release_1__hO__xBasicArrayList 2
 ! jcall jm_removeAt_1__hI 2
 ! jcall jm_size_0 1
 ! jcall jnew 2

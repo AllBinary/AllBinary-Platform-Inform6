@@ -110,7 +110,7 @@ Global AllBinaryMidlet__sv_NULL_ALLBINARY_MIDLET = 0;
         if ((jexc ~= 0)) {
             return 0;
         }
-        jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), AllBinaryMidlet__uget_SETTING_(this)), l_title), AllBinaryMidlet__uget__DISPLAY_(this)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_newDisplay))), this, AllBinaryMidlet__uget_SET_DISPLAY(this));
+        jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), AllBinaryMidlet__uget_SETTING_(this)), l_title), AllBinaryMidlet__uget__DISPLAY_(this)), jm_toString_1__hO__xDisplayable(StringUtil__s_getInstance_0(), l_newDisplay))), this, AllBinaryMidlet__uget_SET_DISPLAY(this));
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -119,7 +119,7 @@ Global AllBinaryMidlet__sv_NULL_ALLBINARY_MIDLET = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_setCurrent_1__hO(l_display, l_newDisplay);
+    jm_setCurrent_1__hO__xDisplayable(l_display, l_newDisplay);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -212,7 +212,7 @@ Global AllBinaryMidlet__sv_NULL_ALLBINARY_MIDLET = 0;
 ! jfn AllBinaryMidlet__m_setStartStateHashtable_1__pO 2
 [ AllBinaryMidlet__m_setStartStateHashtable_1__pO this p_hashtable l_hashtable;
     l_hashtable = p_hashtable;
-    jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_hashtable))), this, jr_str(jr_lit(jls_9b021bdb92734e2e)));
+    jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), l_hashtable))), this, jr_str(jr_lit(jls_9b021bdb92734e2e)));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -307,10 +307,12 @@ Global AllBinaryMidlet__sv_NULL_ALLBINARY_MIDLET = 0;
 ! jcall jm_getTitle_0 1
 ! jcall jm_putF_3__hSOS 4
 ! jcall jm_put_4__hSOSU 5
-! jcall jm_setCurrent_1__hO 2
+! jcall jm_setCurrent_1__hO__xDisplayable 2
 ! jcall jm_setDestroyed_1__hZ 2
 ! jcall jm_toString_0 1
 ! jcall jm_toString_1__hO 2
+! jcall jm_toString_1__hO__xABHashtable 2
+! jcall jm_toString_1__hO__xDisplayable 2
 ! jcall jnew 2
 ! jcall jr_catch 1
 ! jcall jr_lit 1

@@ -114,7 +114,7 @@ Global TestingInputSingleton__sv_instance = 0;
     return 0;
 ];
 ! jfn TestingInputSingleton__m_processInputList_2__pOO 3
-[ TestingInputSingleton__m_processInputList_2__pOO this p_allbinaryLayerManager p_list l_allbinaryLayerManager l_list l_key l_gameKeyEvent l_size l_index jfirst_N79115;
+[ TestingInputSingleton__m_processInputList_2__pOO this p_allbinaryLayerManager p_list l_allbinaryLayerManager l_list l_key l_gameKeyEvent l_size l_index jfirst_N79235;
     l_allbinaryLayerManager = p_allbinaryLayerManager;
     l_list = p_list;
     l_key = 0;
@@ -124,12 +124,12 @@ Global TestingInputSingleton__sv_instance = 0;
         return 0;
     }
     l_index = 0;
-    jfirst_N79115 = 1;
+    jfirst_N79235 = 1;
     while (1) {
-        if ((~~ jfirst_N79115)) {
+        if ((~~ jfirst_N79235)) {
             l_index = (l_index + 1);
         }
-        jfirst_N79115 = 0;
+        jfirst_N79235 = 0;
         if ((~~ (l_index < l_size))) {
             break;
         }
@@ -169,7 +169,7 @@ Global TestingInputSingleton__sv_instance = 0;
 ! jfn TestingInputSingleton__m_paint_1__pO 2
 [ TestingInputSingleton__m_paint_1__pO this p_graphics l_graphics;
     l_graphics = p_graphics;
-    jm_paint_1__hO(TestingInputSingleton__uget_testInputPaintable(this), l_graphics);
+    jm_paint_1__hO__xGraphics(TestingInputSingleton__uget_testInputPaintable(this), l_graphics);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -485,7 +485,7 @@ Global TestingInputSingleton__sv_instance = 0;
 ! jcall jm_getGameKeyEventList_0 1
 ! jcall jm_getKey_0 1
 ! jcall jm_left_0 1
-! jcall jm_paint_1__hO 2
+! jcall jm_paint_1__hO__xGraphics 2
 ! jcall jm_processEvent_2__hOU 3
 ! jcall jm_processInputList_2__hOU 3
 ! jcall jm_right_0 1

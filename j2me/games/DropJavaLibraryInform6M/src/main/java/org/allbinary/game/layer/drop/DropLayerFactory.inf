@@ -92,7 +92,7 @@ Global DropLayerFactory__sv_DROP_LAYER_FACTORY = 0;
 ! jfn DropLayerFactory__m_add_1__pO 2
 [ DropLayerFactory__m_add_1__pO this p_layerInterfaceFactoryInterface l_layerInterfaceFactoryInterface;
     l_layerInterfaceFactoryInterface = p_layerInterfaceFactoryInterface;
-    jm_add_1__hO(DropLayerFactory__uget_list(this), l_layerInterfaceFactoryInterface);
+    jm_add_1__hO__xPickedUpLayerInterfaceFactoryInterface(DropLayerFactory__uget_list(this), l_layerInterfaceFactoryInterface);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -118,7 +118,7 @@ Global DropLayerFactory__sv_DROP_LAYER_FACTORY = 0;
 ! jcall DropLayerFactory__uset_list 2
 ! jcall Object__clinit 0
 ! jcall Object__init_0 1
-! jcall jm_add_1__hO 2
+! jcall jm_add_1__hO__xPickedUpLayerInterfaceFactoryInterface 2
 ! jcall jm_clear_0 1
 ! jcall jm_getRandom_1__hO 2
 ! jcall jm_size_0 1

@@ -41,7 +41,7 @@ Global BasicRandomAIFactory__sinit = 0;
     l_hashtable = p_hashtable;
     l_ownerLayerInterface = p_ownerLayerInterface;
     l_gameInput = p_gameInput;
-    l_visitor = jm_get_1__hO(l_hashtable, BasicAI__sget_AI_VISITOR());
+    l_visitor = jm_get_1__hO__xAny(l_hashtable, BasicAI__sget_AI_VISITOR());
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -51,7 +51,7 @@ Global BasicRandomAIFactory__sinit = 0;
             return 0;
         }
     }
-    l_inputProbability = jm_get_1__hO(l_hashtable, InputProbability__sget_INPUT_PROBABILITY());
+    l_inputProbability = jm_get_1__hO__xAny(l_hashtable, InputProbability__sget_INPUT_PROBABILITY());
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -69,7 +69,7 @@ Global BasicRandomAIFactory__sinit = 0;
 ! jcall InputProbability__sget_INPUT_PROBABILITY 0
 ! jcall Object__clinit 0
 ! jcall Object__init_0 1
-! jcall jm_get_1__hO 2
+! jcall jm_get_1__hO__xAny 2
 ! jcall jnew 2
 ! jcall jr_lit 1
 ! jcall jr_str 1

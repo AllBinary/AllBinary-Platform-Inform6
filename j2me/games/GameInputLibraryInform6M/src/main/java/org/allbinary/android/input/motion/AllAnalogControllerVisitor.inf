@@ -59,7 +59,7 @@ Global AllAnalogControllerVisitor__sinit = 0;
         if ((jexc ~= 0)) {
             break;
         }
-        jm_process_2__hOO(l_analogLocationInputProcessor, l_allbinaryLayerManager, l_analogLocationInput);
+        jm_process_2__hOO__xAllBinaryLayerManager_AnalogLocationInput(l_analogLocationInputProcessor, l_allbinaryLayerManager, l_analogLocationInput);
         if ((jexc ~= 0)) {
             break;
         }
@@ -78,7 +78,7 @@ Global AllAnalogControllerVisitor__sinit = 0;
 ! jcall AnalogLocationInputFactory__s_getInstance_0 0
 ! jcall jm_getList_0 1
 ! jcall jm_get_1__hI 2
-! jcall jm_process_2__hOO 3
+! jcall jm_process_2__hOO__xAllBinaryLayerManager_AnalogLocationInput 3
 ! jcall jm_size_0 1
 ! jcall jnew 2
 

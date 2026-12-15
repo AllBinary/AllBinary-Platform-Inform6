@@ -48,7 +48,7 @@ Global GeographicMapCellPositionEvent__sinit = 0;
 ! jfn GeographicMapCellPositionEvent__m_init_1__pO 2
 [ GeographicMapCellPositionEvent__m_init_1__pO this p_anyType l_anyType;
     l_anyType = p_anyType;
-    jm_setSource_1__hO(this, l_anyType);
+    jm_setSource_1__hO__xAny(this, l_anyType);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -105,7 +105,7 @@ Global GeographicMapCellPositionEvent__sinit = 0;
 ! jcall jgetf_NONE 1
 ! jcall jm_append_1__hS 2
 ! jcall jm_getGeographicMapCellPosition_0 1
-! jcall jm_setSource_1__hO 2
+! jcall jm_setSource_1__hO__xAny 2
 ! jcall jm_toString_0 1
 ! jcall jm_toString_1__hO 2
 ! jcall jnew 2

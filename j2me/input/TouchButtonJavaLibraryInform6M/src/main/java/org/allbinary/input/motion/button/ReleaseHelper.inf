@@ -64,11 +64,11 @@ Global ReleaseHelper__sinit = 0;
         if ((jexc ~= 0)) {
             break;
         }
-        jm_fireEvent_1__hO(jgetf_upGameKeyEventHandler(ReleaseHelper__uget_touchButtonRecognizer(this)), l_gameKeyEvent);
+        jm_fireEvent_1__hO__xGameKeyEvent(jgetf_upGameKeyEventHandler(ReleaseHelper__uget_touchButtonRecognizer(this)), l_gameKeyEvent);
         if ((jexc ~= 0)) {
             break;
         }
-        jm_fireEvent_1__hO(jm_getInstanceForDevice_1__hI(jgetf_upGameKeyEventHandler(ReleaseHelper__uget_touchButtonRecognizer(this)), l_deviceId), l_gameKeyEvent);
+        jm_fireEvent_1__hO__xGameKeyEvent(jm_getInstanceForDevice_1__hI(jgetf_upGameKeyEventHandler(ReleaseHelper__uget_touchButtonRecognizer(this)), l_deviceId), l_gameKeyEvent);
         if ((jexc ~= 0)) {
             break;
         }
@@ -92,7 +92,7 @@ Global ReleaseHelper__sinit = 0;
 ! jcall ReleaseHelper__uset_touchButtonRecognizer 2
 ! jcall jgetf_currentlyPressedTouchButtonSingleton 1
 ! jcall jgetf_upGameKeyEventHandler 1
-! jcall jm_fireEvent_1__hO 2
+! jcall jm_fireEvent_1__hO__xGameKeyEvent 2
 ! jcall jm_getGameKeyEvent_0 1
 ! jcall jm_getInstanceForDevice_1__hI 2
 ! jcall jm_get_1__hI 2

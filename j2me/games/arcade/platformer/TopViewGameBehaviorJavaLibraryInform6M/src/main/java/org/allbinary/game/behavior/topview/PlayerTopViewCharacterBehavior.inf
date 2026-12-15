@@ -49,7 +49,7 @@ Global PlayerTopViewCharacterBehavior__sinit = 0;
     l_y = p_y;
     l_geographicMapInterfaceArray = p_geographicMapInterfaceArray;
     l_geographicMapCellPosition = p_geographicMapCellPosition;
-    jm_fireEvent_1__hU(TrackingEventHandler__s_getInstance_0(), jm_getNextInstance_1__hO(TrackingEventCircularStaticPool__s_getInstance_0(), l_layer));
+    jm_fireEvent_1__hU(TrackingEventHandler__s_getInstance_0(), jm_getNextInstance_1__hO__xAllBinaryLayer(TrackingEventCircularStaticPool__s_getInstance_0(), l_layer));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -103,7 +103,7 @@ Global PlayerTopViewCharacterBehavior__sinit = 0;
 ! jcall TrackingEventHandler__s_getInstance_0 0
 ! jcall jm_fireEvent_1__hU 2
 ! jcall jm_getLastWidth_0 1
-! jcall jm_getNextInstance_1__hO 2
+! jcall jm_getNextInstance_1__hO__xAllBinaryLayer 2
 ! jcall jm_getWidth_0 1
 ! jcall jm_getXP_0 1
 ! jcall jm_setPosition_3__hAII 4

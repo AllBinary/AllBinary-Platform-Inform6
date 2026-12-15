@@ -54,7 +54,7 @@ Global TechRTSFormInput__sinit = 0;
 ! jfn TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO 2
 [ TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO this p_allBinaryGameLayerManager l_allBinaryGameLayerManager l_geographicMapCompositeInterface l_geographicMapInterface;
     l_allBinaryGameLayerManager = p_allBinaryGameLayerManager;
-    RTSFormInput__m_setAllBinaryGameLayerManager_1__hO(this, l_allBinaryGameLayerManager);
+    RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -77,7 +77,7 @@ Global TechRTSFormInput__sinit = 0;
     l_layerManager = p_layerManager;
     l_item = p_item;
     l_itemIndex = p_itemIndex;
-    RTSFormInput__m_process_1__hO(this, l_layerManager);
+    RTSFormInput__m_process_1__hO__xAllBinaryLayerManager(this, l_layerManager);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -165,8 +165,8 @@ Global TechRTSFormInput__sinit = 0;
 ! jcall GameNotificationEvent__new_5 5
 ! jcall RTSFormInput__clinit 0
 ! jcall RTSFormInput__init_1 2
-! jcall RTSFormInput__m_process_1__hO 2
-! jcall RTSFormInput__m_setAllBinaryGameLayerManager_1__hO 2
+! jcall RTSFormInput__m_process_1__hO__xAllBinaryLayerManager 2
+! jcall RTSFormInput__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager 2
 ! jcall RTSGameStrings__s_getInstance_0 0
 ! jcall SmallIntegerSingletonFactory__s_getInstance_0 0
 ! jcall StringMaker__new_0 0

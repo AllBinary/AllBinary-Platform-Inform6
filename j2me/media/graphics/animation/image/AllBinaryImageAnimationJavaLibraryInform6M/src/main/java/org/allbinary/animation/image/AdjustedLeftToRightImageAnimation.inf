@@ -61,7 +61,7 @@ Global AdjustedLeftToRightImageAnimation__sinit = 0;
     l_graphics = p_graphics;
     l_x = p_x;
     l_y = p_y;
-    LeftToRightImageAnimation__m_paintXY_3__hOII(this, l_graphics, (l_x + AdjustedLeftToRightImageAnimation__uget_dx(this)), (l_y + AdjustedLeftToRightImageAnimation__uget_dy(this)));
+    LeftToRightImageAnimation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, (l_x + AdjustedLeftToRightImageAnimation__uget_dx(this)), (l_y + AdjustedLeftToRightImageAnimation__uget_dy(this)));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -77,7 +77,7 @@ Global AdjustedLeftToRightImageAnimation__sinit = 0;
 ! jcall AdjustedLeftToRightImageAnimation__uset_dy 2
 ! jcall LeftToRightImageAnimation__clinit 0
 ! jcall LeftToRightImageAnimation__init_3 4
-! jcall LeftToRightImageAnimation__m_paintXY_3__hOII 4
+! jcall LeftToRightImageAnimation__m_paintXY_3__hOII__xGraphics_int_int 4
 ! jcall jm_init_2__hII 3
 ! jcall jnew 2
 

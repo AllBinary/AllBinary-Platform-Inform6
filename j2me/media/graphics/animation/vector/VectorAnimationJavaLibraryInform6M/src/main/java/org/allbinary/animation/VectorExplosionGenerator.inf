@@ -133,7 +133,7 @@ Global VectorExplosionGenerator__sv_instance = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    l_newPoints = jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI(VectorExplosionGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList, jm_size_0(l_tempBasicArrayList));
+    l_newPoints = jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI__xBasicArrayList_int(VectorExplosionGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList, jm_size_0(l_tempBasicArrayList));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -168,7 +168,7 @@ Global VectorExplosionGenerator__sv_instance = 0;
             if ((jexc ~= 0)) {
                 break;
             }
-            jm_add_1__hO(l_pointsBasicArrayList, l_pointBasicArrayList);
+            jm_add_1__hO__xBasicArrayList(l_pointsBasicArrayList, l_pointBasicArrayList);
             if ((jexc ~= 0)) {
                 break;
             }
@@ -230,12 +230,12 @@ Global VectorExplosionGenerator__sv_instance = 0;
         if ((jexc ~= 0)) {
             break;
         }
-        l_sectionBasicArrayList = RandomTranslation__s_getInstance_2__hOI(l_sectionBasicArrayList, l_howMuch);
+        l_sectionBasicArrayList = RandomTranslation__s_getInstance_2__hOI__xBasicArrayList_int(l_sectionBasicArrayList, l_howMuch);
         if ((jexc ~= 0)) {
             break;
         }
         if ((l_type == VectorExplosionGenerator__uget_ROTATION(this))) {
-            l_sectionBasicArrayList = jm_getInstanceList_2__hOI(VectorExplosionGenerator__uget_randomRotationFactory(this), l_sectionBasicArrayList, l_howMuch);
+            l_sectionBasicArrayList = jm_getInstanceList_2__hOI__xBasicArrayList_int(VectorExplosionGenerator__uget_randomRotationFactory(this), l_sectionBasicArrayList, l_howMuch);
             if ((jexc ~= 0)) {
                 break;
             }
@@ -327,7 +327,7 @@ Global VectorExplosionGenerator__sv_instance = 0;
 ! jcall Object__init_0 1
 ! jcall PointFactory__s_getInstance_0 0
 ! jcall RandomRotationFactory__s_getInstance_0 0
-! jcall RandomTranslation__s_getInstance_2__hOI 2
+! jcall RandomTranslation__s_getInstance_2__hOI__xBasicArrayList_int 2
 ! jcall VectorAnimationUtil__s_getInstance_0 0
 ! jcall VectorExplosionGenerator__clinit 0
 ! jcall VectorExplosionGenerator__initFields 1
@@ -344,17 +344,18 @@ Global VectorExplosionGenerator__sv_instance = 0;
 ! jcall VectorExplosionType__new_0 0
 ! jcall jgetf_objectArray 1
 ! jcall jm_add_1__hO 2
+! jcall jm_add_1__hO__xBasicArrayList 2
 ! jcall jm_add_1__hU 2
 ! jcall jm_createListFromPoints_4__hOAIO 5
 ! jcall jm_createPointsBasicArrayList_1__hA 2
 ! jcall jm_createXY_2__hUU 3
-! jcall jm_getInstanceList_2__hOI 3
+! jcall jm_getInstanceList_2__hOI__xBasicArrayList_int 3
 ! jcall jm_getInstanceStartFrame_4__hAIOZ 5
 ! jcall jm_getX_0 1
 ! jcall jm_getY_0 1
 ! jcall jm_removeAt_1__hI 2
 ! jcall jm_size_0 1
-! jcall jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI 3
+! jcall jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI__xBasicArrayList_int 3
 ! jcall jnew 2
 ! jcall jr_aget 2
 ! jcall jr_alen 1

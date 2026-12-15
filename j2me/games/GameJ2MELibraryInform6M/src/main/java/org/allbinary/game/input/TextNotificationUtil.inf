@@ -120,7 +120,7 @@ Global TextNotificationUtil__sv_instance = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_fireEvent_1__hO(TextNotificationUtil__uget_gameNotificationEventHandler(this), l_gameNotificationEvent);
+    jm_fireEvent_1__hO__xGameNotificationEvent(TextNotificationUtil__uget_gameNotificationEventHandler(this), l_gameNotificationEvent);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -151,7 +151,7 @@ Global TextNotificationUtil__sv_instance = 0;
 ! jcall jgetf_FALSE 1
 ! jcall jgetf_RED 1
 ! jcall jm_add_1__hU 2
-! jcall jm_fireEvent_1__hO 2
+! jcall jm_fireEvent_1__hO__xGameNotificationEvent 2
 ! jcall jm_fire_1__hS 2
 ! jcall jm_getAt_1__hI 2
 ! jcall jnew 2

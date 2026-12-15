@@ -89,7 +89,7 @@ Global LicenseServerInitFileUtil__sinit = 0;
     return 0;
 ];
 ! jfn LicenseServerInitFileUtil__m_write_0 1
-[ LicenseServerInitFileUtil__m_write_0 this l_fileOutputStream l_resourceUtil l_filePath l_inputStream l_fileStreamFactory l_b l_index l_e jsave_N71670;
+[ LicenseServerInitFileUtil__m_write_0 this l_fileOutputStream l_resourceUtil l_filePath l_inputStream l_fileStreamFactory l_b l_index l_e jsave_N72461;
     l_fileOutputStream = LicenseServerInitFileUtil__uget_NULL_OUTPUT_STREAM(this);
     while (1) {
         l_resourceUtil = ResourceUtil__s_getInstance_0();
@@ -153,14 +153,14 @@ Global LicenseServerInitFileUtil__sinit = 0;
             return 0;
         }
     }
-    jsave_N71670 = jexc;
+    jsave_N72461 = jexc;
     jexc = 0;
-    jm_close_1__hO(StreamUtil__s_getInstance_0(), l_fileOutputStream);
+    jm_close_1__hO__xOutputStream(StreamUtil__s_getInstance_0(), l_fileOutputStream);
     if ((jexc ~= 0)) {
         return 0;
     }
     if ((jexc == 0)) {
-        jexc = jsave_N71670;
+        jexc = jsave_N72461;
     }
     if ((jexc ~= 0)) {
         return 0;
@@ -195,7 +195,7 @@ Global LicenseServerInitFileUtil__sinit = 0;
 ! jcall jgetf_EXCEPTION 1
 ! jcall jgetf_INIT 1
 ! jcall jgetf_INITFILENAME 1
-! jcall jm_close_1__hO 2
+! jcall jm_close_1__hO__xOutputStream 2
 ! jcall jm_flush_0 1
 ! jcall jm_getFileOutputStreamInstance_2__hSS 3
 ! jcall jm_getResourceAsStream_1__hS 2

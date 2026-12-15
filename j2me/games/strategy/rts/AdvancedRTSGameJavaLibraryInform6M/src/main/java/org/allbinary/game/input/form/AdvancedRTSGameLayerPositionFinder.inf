@@ -62,12 +62,12 @@ Global AdvancedRTSGameLayerPositionFinder__sv_instance = 0;
 ! jfn AdvancedRTSGameLayerPositionFinder__m_getLayerInterface_1__pO 2
 [ AdvancedRTSGameLayerPositionFinder__m_getLayerInterface_1__pO this p_geographicMapCellPosition l_geographicMapCellPosition l_layerInterface;
     l_geographicMapCellPosition = p_geographicMapCellPosition;
-    l_layerInterface = jm_getLayerInterface_1__hO(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition);
+    l_layerInterface = jm_getLayerInterface_1__hO__xGeographicMapCellPosition(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition);
     if ((jexc ~= 0)) {
         return 0;
     }
     if ((l_layerInterface == AllBinaryLayer__sget_NULL_ALLBINARY_LAYER())) {
-        l_layerInterface = jm_getLayerInterface_1__hO(WaypointCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition);
+        l_layerInterface = jm_getLayerInterface_1__hO__xGeographicMapCellPosition(WaypointCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition);
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -86,6 +86,6 @@ Global AdvancedRTSGameLayerPositionFinder__sv_instance = 0;
 ! jcall Object__clinit 0
 ! jcall Object__init_0 1
 ! jcall WaypointCellPositionHistory__s_getInstance_0 0
-! jcall jm_getLayerInterface_1__hO 2
+! jcall jm_getLayerInterface_1__hO__xGeographicMapCellPosition 2
 ! jcall jnew 2
 

@@ -73,7 +73,7 @@ Global BasicHighScoresFactory__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_fetchHighScoresPreload_3__hOOZ(this, l_gameInfo, l_highScoresResultsListener, 1);
+    jm_fetchHighScoresPreload_3__hOOZ__xGameInfo_HighScoresResultsListener_boolean(this, l_gameInfo, l_highScoresResultsListener, 1);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -157,7 +157,7 @@ Global BasicHighScoresFactory__sinit = 0;
 ! jcall RecordStoreHighScores__s_getInstance_6__hOOSSSO 6
 ! jcall ScoreComparator__new_1 1
 ! jcall jgetf_EXCEPTION 1
-! jcall jm_fetchHighScoresPreload_3__hOOZ 4
+! jcall jm_fetchHighScoresPreload_3__hOOZ__xGameInfo_HighScoresResultsListener_boolean 4
 ! jcall jm_putF_3__hSOS 4
 ! jcall jm_put_4__hSOSU 5
 ! jcall jm_setHighScoresArray_1__hA 2

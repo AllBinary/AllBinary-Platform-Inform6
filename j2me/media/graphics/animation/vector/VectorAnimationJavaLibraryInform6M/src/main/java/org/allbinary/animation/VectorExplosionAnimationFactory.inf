@@ -35,7 +35,7 @@ Global VectorExplosionAnimationFactory__sinit = 0;
     }
     VectorExplosionAnimationFactory__initFields(this);
     VectorExplosionAnimationFactory__uset_animationBehaviorFactory(this, l_animationBehaviorFactory);
-    jm_setBasicColorP_1__hO(this, l_basicColor);
+    jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -107,6 +107,6 @@ Global VectorExplosionAnimationFactory__sinit = 0;
 ! jcall jm_getInstance_3__hAIU 4
 ! jcall jm_getOrCreateInstance_0 1
 ! jcall jm_getPoints_1__hI 2
-! jcall jm_setBasicColorP_1__hO 2
+! jcall jm_setBasicColorP_1__hO__xBasicColor 2
 ! jcall jnew 2
 

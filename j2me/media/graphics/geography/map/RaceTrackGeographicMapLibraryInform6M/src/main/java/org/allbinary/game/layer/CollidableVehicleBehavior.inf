@@ -51,25 +51,25 @@ Global CollidableVehicleBehavior__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    l_collisionType = jm_getCollisionTypeWith_1__hO(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer);
+    l_collisionType = jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_ownerLayer);
     if ((jexc ~= 0)) {
         return 0;
     }
     if ((l_collisionType == jgetf_PICKUP(l_collisionTypeFactory))) {
         l_collidableDestroyableDamageableLayer = (l_ownerLayer);
-        jm_doPickupLayer_1__hO(jm_getPickupBehavior_0(l_collidableDestroyableDamageableLayer), l_collidableInterfaceCompositeInterface);
+        jm_doPickupLayer_1__hO__xPickedUpLayerInterface(jm_getPickupBehavior_0(l_collidableDestroyableDamageableLayer), l_collidableInterfaceCompositeInterface);
         if ((jexc ~= 0)) {
             return 0;
         }
     }
     else if ((l_collisionType == jgetf_COLLISION(l_collisionTypeFactory))) {
-        CollidableDestroyableDamageableBehavior__m_collide_2__hOO(this, l_ownerLayer, l_collidableInterfaceCompositeInterface);
+        CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(this, l_ownerLayer, l_collidableInterfaceCompositeInterface);
         if ((jexc ~= 0)) {
             return 0;
         }
     }
     else {
-        jm_collideVehicle_2__hOO(this, l_ownerLayer, l_collidableInterfaceCompositeInterface);
+        jm_collideVehicle_2__hOO__xCollidableCompositeLayer_VehiclePropertiesCompositeInterface(this, l_ownerLayer, l_collidableInterfaceCompositeInterface);
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -135,11 +135,11 @@ Global CollidableVehicleBehavior__sinit = 0;
     }
     else {
     }
-    jm_collideFriction_1__hO(this, l_ownerVehicleLayerInterface);
+    jm_collideFriction_1__hO__xVehiclePropertiesCompositeInterface(this, l_ownerVehicleLayerInterface);
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_collideFriction_1__hO(this, l_vehiclePropertiesCompositeInterface);
+    jm_collideFriction_1__hO__xVehiclePropertiesCompositeInterface(this, l_vehiclePropertiesCompositeInterface);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -164,7 +164,7 @@ Global CollidableVehicleBehavior__sinit = 0;
 ! jstr jls_315068d5406a39db 68 111 110 39 116 32 85 115 101 32 73 110 116 101 114 102 97 99 101 32 86 101 114 115 105 111 110 32 73 116 32 73 115 32 83 108 111 119 101 114
 ! jcall CollidableDestroyableDamageableBehavior__clinit 0
 ! jcall CollidableDestroyableDamageableBehavior__init_1 2
-! jcall CollidableDestroyableDamageableBehavior__m_collide_2__hOO 3
+! jcall CollidableDestroyableDamageableBehavior__m_collide_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer 3
 ! jcall CollidableVehicleBehavior__clinit 0
 ! jcall CollidableVehicleBehavior__initFields 1
 ! jcall CollidableVehicleBehavior__init_1 2
@@ -179,12 +179,12 @@ Global CollidableVehicleBehavior__sinit = 0;
 ! jcall jgetf_PICKUP 1
 ! jcall jlshr 2
 ! jcall jm_addlong_1__hL 2
-! jcall jm_collideFriction_1__hO 2
-! jcall jm_collideVehicle_2__hOO 3
-! jcall jm_doPickupLayer_1__hO 2
+! jcall jm_collideFriction_1__hO__xVehiclePropertiesCompositeInterface 2
+! jcall jm_collideVehicle_2__hOO__xCollidableCompositeLayer_VehiclePropertiesCompositeInterface 3
+! jcall jm_doPickupLayer_1__hO__xPickedUpLayerInterface 2
 ! jcall jm_friction_2__hUI 3
 ! jcall jm_getCollidableInferface_0 1
-! jcall jm_getCollisionTypeWith_1__hO 2
+! jcall jm_getCollisionTypeWith_1__hO__xCollidableCompositeLayer 2
 ! jcall jm_getCrashFrictionNominator_0 1
 ! jcall jm_getPickupBehavior_0 1
 ! jcall jm_getUnscaled_0 1

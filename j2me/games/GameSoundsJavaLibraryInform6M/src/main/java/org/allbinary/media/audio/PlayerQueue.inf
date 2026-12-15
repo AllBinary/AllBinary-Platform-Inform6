@@ -67,8 +67,8 @@ Global PlayerQueue__sv_TOTAL = 0;
 [ PlayerQueue__m_add_1__pO this p_sound l_sound l_e;
     l_sound = p_sound;
     while (1) {
-        if ((~~ jm_contains_1__hO(PlayerQueue__uget_list(this), l_sound))) {
-            jm_add_1__hO(PlayerQueue__uget_list(this), l_sound);
+        if ((~~ jm_contains_1__hO__xSound(PlayerQueue__uget_list(this), l_sound))) {
+            jm_add_1__hO__xSound(PlayerQueue__uget_list(this), l_sound);
             if ((jexc ~= 0)) {
                 break;
             }
@@ -186,11 +186,11 @@ Global PlayerQueue__sv_TOTAL = 0;
 ! jcall jgetf_EXCEPTION 1
 ! jcall jgetf_EXCEPTION_LABEL 1
 ! jcall jgetf_PROCESS 1
-! jcall jm_add_1__hO 2
+! jcall jm_add_1__hO__xSound 2
 ! jcall jm_append_1__hS 2
 ! jcall jm_appendint_1__hI 2
 ! jcall jm_clear_0 1
-! jcall jm_contains_1__hO 2
+! jcall jm_contains_1__hO__xSound 2
 ! jcall jm_getPlayerP_0 1
 ! jcall jm_getResource_0 1
 ! jcall jm_removeAt_1__hI 2

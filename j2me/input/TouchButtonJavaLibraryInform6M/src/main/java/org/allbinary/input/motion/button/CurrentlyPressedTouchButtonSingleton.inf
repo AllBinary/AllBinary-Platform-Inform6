@@ -80,7 +80,7 @@ Global CurrentlyPressedTouchButtonSingleton__sv_instance = 0;
 ! jfn CurrentlyPressedTouchButtonSingleton__m_remove_1__pO 2
 [ CurrentlyPressedTouchButtonSingleton__m_remove_1__pO this p_touchButtonInput l_touchButtonInput;
     l_touchButtonInput = p_touchButtonInput;
-    return jm_remove_1__hO(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput);
+    return jm_remove_1__hO__xTouchButtonInput(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput);
     return 0;
     return 0;
 ];
@@ -94,14 +94,14 @@ Global CurrentlyPressedTouchButtonSingleton__sv_instance = 0;
 ! jfn CurrentlyPressedTouchButtonSingleton__m_contains_1__pO 2
 [ CurrentlyPressedTouchButtonSingleton__m_contains_1__pO this p_touchButtonInput l_touchButtonInput;
     l_touchButtonInput = p_touchButtonInput;
-    return jm_contains_1__hO(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput);
+    return jm_contains_1__hO__xTouchButtonInput(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput);
     return 0;
     return 0;
 ];
 ! jfn CurrentlyPressedTouchButtonSingleton__m_add_1__pO 2
 [ CurrentlyPressedTouchButtonSingleton__m_add_1__pO this p_touchButtonInput l_touchButtonInput;
     l_touchButtonInput = p_touchButtonInput;
-    jm_add_1__hO(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput);
+    jm_add_1__hO__xTouchButtonInput(CurrentlyPressedTouchButtonSingleton__uget_list(this), l_touchButtonInput);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -119,10 +119,10 @@ Global CurrentlyPressedTouchButtonSingleton__sv_instance = 0;
 ! jcall Object__clinit 0
 ! jcall Object__init_0 1
 ! jcall jgetf_objectArray 1
-! jcall jm_add_1__hO 2
-! jcall jm_contains_1__hO 2
+! jcall jm_add_1__hO__xTouchButtonInput 2
+! jcall jm_contains_1__hO__xTouchButtonInput 2
 ! jcall jm_removeAt_1__hI 2
-! jcall jm_remove_1__hO 2
+! jcall jm_remove_1__hO__xTouchButtonInput 2
 ! jcall jm_size_0 1
 ! jcall jnew 2
 ! jcall jr_aget 2

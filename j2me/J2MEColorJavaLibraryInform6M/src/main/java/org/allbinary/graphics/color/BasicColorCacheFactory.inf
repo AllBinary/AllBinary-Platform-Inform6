@@ -67,7 +67,7 @@ Global BasicColorCacheFactory__sv_instance = 0;
 ! jfn BasicColorCacheFactory__m_add_1__pO 2
 [ BasicColorCacheFactory__m_add_1__pO this p_basicDefaultColor l_basicDefaultColor;
     l_basicDefaultColor = p_basicDefaultColor;
-    jm_put_2__hOO(BasicColorCacheFactory__uget_hashtable(this), Integer__new_1(jm_intValue_0(l_basicDefaultColor)), l_basicDefaultColor);
+    jm_put_2__hOO__xInteger_BasicColor(BasicColorCacheFactory__uget_hashtable(this), Integer__new_1(jm_intValue_0(l_basicDefaultColor)), l_basicDefaultColor);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -77,7 +77,7 @@ Global BasicColorCacheFactory__sv_instance = 0;
 ! jfn BasicColorCacheFactory__m_getAndOrCreate_1__pO 2
 [ BasicColorCacheFactory__m_getAndOrCreate_1__pO this p_integer l_integer l_basicColor;
     l_integer = p_integer;
-    l_basicColor = jm_get_1__hO(BasicColorCacheFactory__uget_hashtable(this), l_integer);
+    l_basicColor = jm_get_1__hO__xInteger(BasicColorCacheFactory__uget_hashtable(this), l_integer);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -86,7 +86,7 @@ Global BasicColorCacheFactory__sv_instance = 0;
         if ((jexc ~= 0)) {
             return 0;
         }
-        jm_put_2__hOO(BasicColorCacheFactory__uget_hashtable(this), l_integer, l_basicColor);
+        jm_put_2__hOO__xInteger_BasicColor(BasicColorCacheFactory__uget_hashtable(this), l_integer, l_basicColor);
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -109,8 +109,8 @@ Global BasicColorCacheFactory__sv_instance = 0;
 ! jcall StdUtil__s_getInstance_0 0
 ! jcall jm_createHashtable_0 1
 ! jcall jm_createInstance_1__hI 2
-! jcall jm_get_1__hO 2
+! jcall jm_get_1__hO__xInteger 2
 ! jcall jm_intValue_0 1
-! jcall jm_put_2__hOO 3
+! jcall jm_put_2__hOO__xInteger_BasicColor 3
 ! jcall jnew 2
 

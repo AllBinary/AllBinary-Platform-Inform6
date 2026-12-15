@@ -48,7 +48,7 @@ Global PCGameInputMapping__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    PersistentInputMapping__m_init_1__hO(this, l_abeClientInformation);
+    PersistentInputMapping__m_init_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -57,7 +57,7 @@ Global PCGameInputMapping__sinit = 0;
         if ((jexc ~= 0)) {
             return 0;
         }
-        jm_save_1__hO(this, l_abeClientInformation);
+        jm_save_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation);
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -93,7 +93,7 @@ Global PCGameInputMapping__sinit = 0;
 ! jcall PCKeyFactory__s_getInstance_0 0
 ! jcall PersistentInputMapping__clinit 0
 ! jcall PersistentInputMapping__init_1 2
-! jcall PersistentInputMapping__m_init_1__hO 2
+! jcall PersistentInputMapping__m_init_1__hO__xAbeClientInformationInterface 2
 ! jcall jgetf_DEL 1
 ! jcall jgetf_INIT 1
 ! jcall jgetf_SAVED_INPUT_CONFIGURATION_RECORD_ID 1
@@ -104,6 +104,6 @@ Global PCGameInputMapping__sinit = 0;
 ! jcall jm_getTotalMapped_0 1
 ! jcall jm_isDefaultNew_0 1
 ! jcall jm_putF_3__hSOS 4
-! jcall jm_save_1__hO 2
+! jcall jm_save_1__hO__xAbeClientInformationInterface 2
 ! jcall jnew 2
 

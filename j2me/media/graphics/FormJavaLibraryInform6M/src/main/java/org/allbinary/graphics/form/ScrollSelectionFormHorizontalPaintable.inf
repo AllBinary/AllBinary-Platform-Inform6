@@ -47,7 +47,7 @@ Global ScrollSelectionFormHorizontalPaintable__sinit = 0;
     l_item = p_item;
     l_dx = p_dx;
     l_dy = p_dy;
-    return jm_paintItemHorizontal_5__hOIOII(ScrollSelectionFormHorizontalPaintable__uget_scrollSelectionForm(this), l_graphics, l_index, l_item, l_dx, l_dy);
+    return jm_paintItemHorizontal_5__hOIOII__xGraphics_int_ABCustomItem_int_int(ScrollSelectionFormHorizontalPaintable__uget_scrollSelectionForm(this), l_graphics, l_index, l_item, l_dx, l_dy);
     return 0;
     return 0;
 ];
@@ -58,6 +58,6 @@ Global ScrollSelectionFormHorizontalPaintable__sinit = 0;
 ! jcall ScrollSelectionFormHorizontalPaintable__init_1 2
 ! jcall ScrollSelectionFormHorizontalPaintable__uget_scrollSelectionForm 1
 ! jcall ScrollSelectionFormHorizontalPaintable__uset_scrollSelectionForm 2
-! jcall jm_paintItemHorizontal_5__hOIOII 6
+! jcall jm_paintItemHorizontal_5__hOIOII__xGraphics_int_ABCustomItem_int_int 6
 ! jcall jnew 2
 

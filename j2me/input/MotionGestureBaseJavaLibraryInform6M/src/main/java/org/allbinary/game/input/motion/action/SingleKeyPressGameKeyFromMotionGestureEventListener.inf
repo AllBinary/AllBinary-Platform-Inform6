@@ -60,7 +60,7 @@ Global SingleKeyPressGameKeyFromMotionGestureEventListener__sinit = 0;
         if ((jexc ~= 0)) {
             break;
         }
-        jm_fireEvent_1__hO(PressGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent);
+        jm_fireEvent_1__hO__xGameKeyEvent(PressGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent);
         if ((jexc ~= 0)) {
             break;
         }
@@ -99,7 +99,7 @@ Global SingleKeyPressGameKeyFromMotionGestureEventListener__sinit = 0;
 ! jcall SingleKeyPressGameKeyFromMotionGestureEventListener__uset_logUtil 2
 ! jcall jgetf_EXCEPTION 1
 ! jcall jgetf_PERFORMANCE_MESSAGE 1
-! jcall jm_fireEvent_1__hO 2
+! jcall jm_fireEvent_1__hO__xGameKeyEvent 2
 ! jcall jm_getGameKeyEvent_0 1
 ! jcall jm_put_4__hSOSU 5
 ! jcall jnew 2

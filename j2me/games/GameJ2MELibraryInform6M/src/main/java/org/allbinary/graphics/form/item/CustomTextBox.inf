@@ -135,7 +135,7 @@ Global CustomTextBox__sinit = 0;
         if ((jexc ~= 0)) {
             break;
         }
-        if (jm_isSubmission_1__hO(l_platformKeyFactory, l_input)) {
+        if (jm_isSubmission_1__hO__xInput(l_platformKeyFactory, l_input)) {
             jm_submit_0(this);
             if ((jexc ~= 0)) {
                 break;
@@ -191,11 +191,11 @@ Global CustomTextBox__sinit = 0;
             return 0;
         }
     }
-    jm_paintXY_3__hOII(this, l_graphics, 8, (jm_getHeight_0(jm_getFont_0(l_graphics)) + 2));
+    jm_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, 8, (jm_getHeight_0(jm_getFont_0(l_graphics)) + 2));
     if ((jexc ~= 0)) {
         return 0;
     }
-    GameCommandCanvas__m_paint_1__hO(this, l_graphics);
+    GameCommandCanvas__m_paint_1__hO__xGraphics(this, l_graphics);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -207,7 +207,7 @@ Global CustomTextBox__sinit = 0;
     l_graphics = p_graphics;
     l_x = p_x;
     l_y = p_y;
-    jm_paintXY_3__hOII(CustomTextBox__uget_textFieldItem(this), l_graphics, l_x, l_y);
+    jm_paintXY_3__hOII__xGraphics_int_int(CustomTextBox__uget_textFieldItem(this), l_graphics, l_x, l_y);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -238,7 +238,7 @@ Global CustomTextBox__sinit = 0;
 ! jcall CustomTextBox__uset_textFieldItem 2
 ! jcall GameCommandCanvas__clinit 0
 ! jcall GameCommandCanvas__init_4 5
-! jcall GameCommandCanvas__m_paint_1__hO 2
+! jcall GameCommandCanvas__m_paint_1__hO__xGraphics 2
 ! jcall InputFactory__s_getInstance_0 0
 ! jcall J2MEUtil__s_isJ2ME_0 0
 ! jcall PlatformKeyFactory__s_getInstance_0 0
@@ -260,12 +260,12 @@ Global CustomTextBox__sinit = 0;
 ! jcall jm_getLastHeight_0 1
 ! jcall jm_getLastWidth_0 1
 ! jcall jm_getTitle_0 1
-! jcall jm_isSubmission_1__hO 2
+! jcall jm_isSubmission_1__hO__xInput 2
 ! jcall jm_keyPressedByDevice_2__hII 3
 ! jcall jm_keyPressed_1__hI 2
 ! jcall jm_keyReleasedByDevice_2__hII 3
 ! jcall jm_keyRepeatedByDevice_2__hII 3
-! jcall jm_paintXY_3__hOII 4
+! jcall jm_paintXY_3__hOII__xGraphics_int_int 4
 ! jcall jm_putF_3__hSOS 4
 ! jcall jm_putF_3__hSOU 4
 ! jcall jm_put_4__hSOUU 5

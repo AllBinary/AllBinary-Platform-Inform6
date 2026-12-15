@@ -107,7 +107,7 @@ Global PathFindingInfoFactory__sv_MAX = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_init_1__hO(PathFindingInfoFactory__uget_pathFinder(this), l_geographicMapInterface);
+    jm_init_1__hO__xBasicGeographicMap(PathFindingInfoFactory__uget_pathFinder(this), l_geographicMapInterface);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -228,7 +228,7 @@ Global PathFindingInfoFactory__sv_MAX = 0;
 ! jcall jm_getPathFindingNodeCostInfoFactoryInterface_0 1
 ! jcall jm_getRows_0 1
 ! jcall jm_init_0 1
-! jcall jm_init_1__hO 2
+! jcall jm_init_1__hO__xBasicGeographicMap 2
 ! jcall jm_init_3__hOOA 4
 ! jcall jm_setPathFinder_1__hO 2
 ! jcall jnew 2

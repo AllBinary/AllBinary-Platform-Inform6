@@ -69,7 +69,7 @@ Global FileFactory__sv_instance = 0;
 [ FileFactory__m_getInstance_2__pOS this p_file p_childFilePath l_file l_childFilePath;
     l_file = p_file;
     l_childFilePath = p_childFilePath;
-    return AbFile__s_createAbFileWithChild_2__hOS(l_file, l_childFilePath);
+    return AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String(l_file, l_childFilePath);
     return 0;
     return 0;
 ];
@@ -90,7 +90,7 @@ Global FileFactory__sv_instance = 0;
     return 0;
 ];
 ! jcall AbFile__s_createAbFileFromRawPath_1__hS 1
-! jcall AbFile__s_createAbFileWithChild_2__hOS 2
+! jcall AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String 2
 ! jcall AbFile__s_createAbFile_1__hS 1
 ! jcall FileFactory__clinit 0
 ! jcall FileFactory__initFields 1

@@ -109,7 +109,7 @@ Global DemoGameMidlet__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_runTask_1__hO(PrimaryThreadPool__s_getInstance_0(), DemoRunnable__new_1(this));
+    jm_runTask_1__hO__xDemoRunnable(PrimaryThreadPool__s_getInstance_0(), DemoRunnable__new_1(this));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -139,7 +139,7 @@ Global DemoGameMidlet__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_runTask_1__hO(PrimaryThreadPool__s_getInstance_0(), CreateGameRunnable__new_2(this, l_hashtable));
+    jm_runTask_1__hO__xCreateGameRunnable(PrimaryThreadPool__s_getInstance_0(), CreateGameRunnable__new_2(this, l_hashtable));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -181,7 +181,8 @@ Global DemoGameMidlet__sinit = 0;
 ! jcall jm_createGameLayerManager_0 1
 ! jcall jm_getStartStateHashtable_0 1
 ! jcall jm_putF_3__hSOS 4
-! jcall jm_runTask_1__hO 2
+! jcall jm_runTask_1__hO__xCreateGameRunnable 2
+! jcall jm_runTask_1__hO__xDemoRunnable 2
 ! jcall jm_setStartStateHashtable_1__hU 2
 ! jcall jm_size_0 1
 ! jcall jm_start_0 1

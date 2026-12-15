@@ -139,13 +139,13 @@ Global UnitWaypointBehavior__sinit = 0;
         return 0;
     }
     if (jm_isSelected_0(UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this))) {
-        jm_addWaypointFromUser_1__hO(this, l_advancedRTSGameLayer);
+        jm_addWaypointFromUser_1__hO__xAdvancedRTSGameLayer(this, l_advancedRTSGameLayer);
         if ((jexc ~= 0)) {
             return 0;
         }
     }
     else if (jm_shouldAddWaypointFromBuilding_0(l_advancedRTSGameLayer)) {
-        jm_addWaypointFromBuilding_1__hO(this, l_advancedRTSGameLayer);
+        jm_addWaypointFromBuilding_1__hO__xAdvancedRTSGameLayer(this, l_advancedRTSGameLayer);
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -163,7 +163,7 @@ Global UnitWaypointBehavior__sinit = 0;
 [ UnitWaypointBehavior__m_addWaypointFromBuilding_1__pO this p_advancedRTSGameLayer l_advancedRTSGameLayer;
     l_advancedRTSGameLayer = p_advancedRTSGameLayer;
     if (((l_advancedRTSGameLayer == jm_getWaypointLayer_0(PrimaryWaypointHelper__s_getInstance_0())) || (jm_getParentLayer_0(l_advancedRTSGameLayer) == jm_getParentLayer_0(UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this))))) {
-        if ((~~ jm_contains_1__hO(UnitWaypointBehavior__uget_targetList(this), l_advancedRTSGameLayer))) {
+        if ((~~ jm_contains_1__hO__xAdvancedRTSGameLayer(UnitWaypointBehavior__uget_targetList(this), l_advancedRTSGameLayer))) {
             jm_addWaypointFromBuilding_2__hOO(jgetf_waypointLogHelperP(UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this)), UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this), l_advancedRTSGameLayer);
             if ((jexc ~= 0)) {
                 return 0;
@@ -174,7 +174,7 @@ Global UnitWaypointBehavior__sinit = 0;
                     return 0;
                 }
             }
-            jm_add_1__hO(UnitWaypointBehavior__uget_targetList(this), l_advancedRTSGameLayer);
+            jm_add_1__hO__xAdvancedRTSGameLayer(UnitWaypointBehavior__uget_targetList(this), l_advancedRTSGameLayer);
             if ((jexc ~= 0)) {
                 return 0;
             }
@@ -197,7 +197,7 @@ Global UnitWaypointBehavior__sinit = 0;
 [ UnitWaypointBehavior__m_insertWaypoint_2__pIO this p_index p_rtsLayer l_index l_rtsLayer;
     l_index = p_index;
     l_rtsLayer = p_rtsLayer;
-    if (jm_canInsertWaypoint_2__hIO(this, l_index, l_rtsLayer)) {
+    if (jm_canInsertWaypoint_2__hIO__xint_CollidableDestroyableDamageableLayer(this, l_index, l_rtsLayer)) {
         jm_insertWaypoint_4__hOIOS(jgetf_waypointLogHelperP(UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this)), UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this), l_index, l_rtsLayer, jm_getName_0(this));
         if ((jexc ~= 0)) {
             return 0;
@@ -208,7 +208,7 @@ Global UnitWaypointBehavior__sinit = 0;
                 return 0;
             }
         }
-        jm_addAt_2__hIO(UnitWaypointBehavior__uget_targetList(this), l_index, l_rtsLayer);
+        jm_addAt_2__hIO__xint_CollidableDestroyableDamageableLayer(UnitWaypointBehavior__uget_targetList(this), l_index, l_rtsLayer);
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -255,11 +255,11 @@ Global UnitWaypointBehavior__sinit = 0;
         return 0;
     }
     if ((l_size > 0)) {
-        l_geographicMapCellPositionBasicArrayList = jm_getRandom_1__hO(BasicArrayListUtil__s_getInstance_0(), l_pathsList);
+        l_geographicMapCellPositionBasicArrayList = jm_getRandom_1__hO__xBasicArrayList(BasicArrayListUtil__s_getInstance_0(), l_pathsList);
         if ((jexc ~= 0)) {
             return 0;
         }
-        jm_setGeographicMapCellHistoryPath_1__hO(this, l_geographicMapCellPositionBasicArrayList);
+        jm_setGeographicMapCellHistoryPath_1__hO__xBasicArrayList(this, l_geographicMapCellPositionBasicArrayList);
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -302,7 +302,7 @@ Global UnitWaypointBehavior__sinit = 0;
     l_rtsLayer = p_rtsLayer;
     if ((jm_size_0(UnitWaypointBehavior__uget_targetList(this)) > 4)) {
     }
-    else if (jm_contains_1__hO(UnitWaypointBehavior__uget_targetList(this), l_rtsLayer)) {
+    else if (jm_contains_1__hO__xCollidableDestroyableDamageableLayer(UnitWaypointBehavior__uget_targetList(this), l_rtsLayer)) {
     }
     else {
         return 1;
@@ -329,21 +329,21 @@ Global UnitWaypointBehavior__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    if (jm_contains_1__hO(l_list, l_geographicMapCellPosition)) {
+    if (jm_contains_1__hO__xGeographicMapCellPosition(l_list, l_geographicMapCellPosition)) {
         if (jm_insertWaypoint_2__hIO(this, 0, UnitWaypointBehavior__uget_FAKE_WAYPOINT_LAYER(this))) {
             jm_moveAwayFromBuilding_1__hO(jgetf_waypointLogHelperP(UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this)), UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this));
             if ((jexc ~= 0)) {
                 return 0;
             }
-            jm_setCurrentTargetLayerInterface_1__hO(this, UnitWaypointBehavior__uget_FAKE_WAYPOINT_LAYER(this));
+            jm_setCurrentTargetLayerInterface_1__hO__xCollidableDestroyableDamageableLayer(this, UnitWaypointBehavior__uget_FAKE_WAYPOINT_LAYER(this));
             if ((jexc ~= 0)) {
                 return 0;
             }
-            l_pathsList = jm_getMoveOutOfBuildAreaPath_1__hO(l_buildingLayer, l_geographicMapCellPosition);
+            l_pathsList = jm_getMoveOutOfBuildAreaPath_1__hO__xGeographicMapCellPosition(l_buildingLayer, l_geographicMapCellPosition);
             if ((jexc ~= 0)) {
                 return 0;
             }
-            jm_setClosestGeographicMapCellHistory_1__hO(UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this), l_pathsList);
+            jm_setClosestGeographicMapCellHistory_1__hO__xBasicArrayList(UnitWaypointBehavior__uget_associatedAdvancedRTSGameLayer(this), l_pathsList);
             if ((jexc ~= 0)) {
                 return 0;
             }
@@ -642,29 +642,31 @@ Global UnitWaypointBehavior__sinit = 0;
 ! jcall jgetf_showMoreCaptionStates 1
 ! jcall jgetf_waypointLogHelperP 1
 ! jcall jidiv 2
-! jcall jm_addAt_2__hIO 3
+! jcall jm_addAt_2__hIO__xint_CollidableDestroyableDamageableLayer 3
 ! jcall jm_addWaypointFromBuildingList_3__hOOO 4
-! jcall jm_addWaypointFromBuilding_1__hO 2
+! jcall jm_addWaypointFromBuilding_1__hO__xAdvancedRTSGameLayer 2
 ! jcall jm_addWaypointFromBuilding_2__hOO 3
-! jcall jm_addWaypointFromUser_1__hO 2
-! jcall jm_add_1__hO 2
+! jcall jm_addWaypointFromUser_1__hO__xAdvancedRTSGameLayer 2
+! jcall jm_add_1__hO__xAdvancedRTSGameLayer 2
 ! jcall jm_append_1__hS 2
 ! jcall jm_appendboolean_1__hZ 2
 ! jcall jm_appendint_1__hI 2
-! jcall jm_canInsertWaypoint_2__hIO 3
-! jcall jm_contains_1__hO 2
+! jcall jm_canInsertWaypoint_2__hIO__xint_CollidableDestroyableDamageableLayer 3
+! jcall jm_contains_1__hO__xAdvancedRTSGameLayer 2
+! jcall jm_contains_1__hO__xCollidableDestroyableDamageableLayer 2
+! jcall jm_contains_1__hO__xGeographicMapCellPosition 2
 ! jcall jm_getCaptionAnimationHelper_0 1
 ! jcall jm_getCompleteTimeDelayHelper_0 1
 ! jcall jm_getCurrentGeographicMapCellPosition_0 1
 ! jcall jm_getCurrentTargetDistance_0 1
 ! jcall jm_getHalfHeight_0 1
 ! jcall jm_getImmutableInstance_0 1
-! jcall jm_getMoveOutOfBuildAreaPath_1__hO 2
+! jcall jm_getMoveOutOfBuildAreaPath_1__hO__xGeographicMapCellPosition 2
 ! jcall jm_getMovementLogicAsString_0 1
 ! jcall jm_getName_0 1
 ! jcall jm_getOccupyingGeographicMapCellPositionList_0 1
 ! jcall jm_getParentLayer_0 1
-! jcall jm_getRandom_1__hO 2
+! jcall jm_getRandom_1__hO__xBasicArrayList 2
 ! jcall jm_getRtsLayer_0 1
 ! jcall jm_getWaypointLayer_0 1
 ! jcall jm_init_0 1
@@ -680,9 +682,9 @@ Global UnitWaypointBehavior__sinit = 0;
 ! jcall jm_moveAwayFromBuilding_1__hO 2
 ! jcall jm_needToMove_2__hOO 3
 ! jcall jm_onWaypointEvent_2__hOO 3
-! jcall jm_setClosestGeographicMapCellHistory_1__hO 2
-! jcall jm_setCurrentTargetLayerInterface_1__hO 2
-! jcall jm_setGeographicMapCellHistoryPath_1__hO 2
+! jcall jm_setClosestGeographicMapCellHistory_1__hO__xBasicArrayList 2
+! jcall jm_setCurrentTargetLayerInterface_1__hO__xCollidableDestroyableDamageableLayer 2
+! jcall jm_setGeographicMapCellHistoryPath_1__hO__xBasicArrayList 2
 ! jcall jm_setMovingFromStopped_1__hZ 2
 ! jcall jm_setMoving_1__hZ 2
 ! jcall jm_setRandomGeographicMapCellHistoryList_2__hOO 3

@@ -71,7 +71,7 @@ Global DisposalUtil__sv_instance = 0;
     }
     if (jm_isMutable_0(l_image)) {
         l_mutableImage = l_image;
-        jm_disposeResource_1__hO(this, jm_getImage_0(l_mutableImage));
+        jm_disposeResource_1__hO__xResource(this, jm_getImage_0(l_mutableImage));
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -108,7 +108,7 @@ Global DisposalUtil__sv_instance = 0;
 ! jcall Object__clinit 0
 ! jcall Object__init_0 1
 ! jcall jgetf_CLOSE 1
-! jcall jm_disposeResource_1__hO 2
+! jcall jm_disposeResource_1__hO__xResource 2
 ! jcall jm_dispose_0 1
 ! jcall jm_getImage_0 1
 ! jcall jm_isDisposed_0 1

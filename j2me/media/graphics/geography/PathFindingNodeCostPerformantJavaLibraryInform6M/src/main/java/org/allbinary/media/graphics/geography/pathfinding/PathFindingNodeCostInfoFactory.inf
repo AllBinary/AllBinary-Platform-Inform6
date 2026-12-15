@@ -53,11 +53,11 @@ Global PathFindingNodeCostInfoFactory__sinit = 0;
     l_geographicMapInterface = p_geographicMapInterface;
     l_comingFromGeographicMapCellPosition = p_comingFromGeographicMapCellPosition;
     l_geographicMapCellPosition = p_geographicMapCellPosition;
-    l_geographicMapCellType = jm_getCellTypeAt_1__hO(l_geographicMapInterface, l_comingFromGeographicMapCellPosition);
+    l_geographicMapCellType = jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(l_geographicMapInterface, l_comingFromGeographicMapCellPosition);
     if ((jexc ~= 0)) {
         return 0;
     }
-    l_geographicMapCellType2 = jm_getCellTypeAt_1__hO(l_geographicMapInterface, l_geographicMapCellPosition);
+    l_geographicMapCellType2 = jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(l_geographicMapInterface, l_geographicMapCellPosition);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -72,7 +72,7 @@ Global PathFindingNodeCostInfoFactory__sinit = 0;
 ! jcall PathFindingNodeCostInfoFactory__clinit 0
 ! jcall PathFindingNodeCostInfoFactory__initFields 1
 ! jcall PathFindingNodeCostInfoFactory__init_1 2
-! jcall jm_getCellTypeAt_1__hO 2
+! jcall jm_getCellTypeAt_1__hO__xGeographicMapCellPosition 2
 ! jcall jm_getTravelCost_0 1
 ! jcall jnew 2
 

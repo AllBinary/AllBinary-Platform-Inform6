@@ -52,7 +52,7 @@ Global PreGameLockablePaintable__sinit = 0;
     l_x = p_x;
     l_y = p_y;
     if ((jm_isLocked_0(LockedUtil__s_getInstance_0()) && (jm_getSelectedIndex_0(jm_getPaintableForm_0(this)) >= jm_getLockedIndex_0(this)))) {
-        jm_paintXY_3__hOII(jm_getAnimation_0(this), l_graphics, (jm_getDx_0(jm_getPaintableForm_0(this)) - PreGameLockablePaintable__uget_halfWidth(this)), (jm_getDy_0(jm_getPaintableForm_0(this)) + 34));
+        jm_paintXY_3__hOII__xGraphics_int_int(jm_getAnimation_0(this), l_graphics, (jm_getDx_0(jm_getPaintableForm_0(this)) - PreGameLockablePaintable__uget_halfWidth(this)), (jm_getDy_0(jm_getPaintableForm_0(this)) + 34));
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -89,6 +89,6 @@ Global PreGameLockablePaintable__sinit = 0;
 ! jcall jm_getWidth_0 1
 ! jcall jm_getWithKey_1__hS 2
 ! jcall jm_isLocked_0 1
-! jcall jm_paintXY_3__hOII 4
+! jcall jm_paintXY_3__hOII__xGraphics_int_int 4
 ! jcall jnew 2
 

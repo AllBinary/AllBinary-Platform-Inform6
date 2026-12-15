@@ -88,7 +88,7 @@ Global BasicInputMappingHelpPaintable__sinit = 0;
         if ((jexc ~= 0)) {
             break;
         }
-        l_list = jm_getMappedInput_1__hO(jm_getInputMapping_0(l_gameKeyMapping), l_gameKey);
+        l_list = jm_getMappedInput_1__hO__xGameKey(jm_getInputMapping_0(l_gameKeyMapping), l_gameKey);
         if ((jexc ~= 0)) {
             break;
         }
@@ -96,7 +96,7 @@ Global BasicInputMappingHelpPaintable__sinit = 0;
         if ((jexc ~= 0)) {
             break;
         }
-        jr_aset(l_keyInfo, l_index, jm_toString_0(jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_getName_0(l_gameInputMapping)), l_EQUAL), jr_strOf(jm_get_1__hO(this, l_list)))));
+        jr_aset(l_keyInfo, l_index, jm_toString_0(jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_getName_0(l_gameInputMapping)), l_EQUAL), jr_strOf(jm_get_1__hO__xBasicArrayList(this, l_list)))));
         if ((jexc ~= 0)) {
             break;
         }
@@ -208,10 +208,10 @@ Global BasicInputMappingHelpPaintable__sinit = 0;
 ! jcall jm_delete_2__hII 3
 ! jcall jm_getGameKey_0 1
 ! jcall jm_getInputMapping_0 1
-! jcall jm_getMappedInput_1__hO 2
+! jcall jm_getMappedInput_1__hO__xGameKey 2
 ! jcall jm_getName_0 1
 ! jcall jm_getPersistentInputMappingInstance_0 1
-! jcall jm_get_1__hO 2
+! jcall jm_get_1__hO__xBasicArrayList 2
 ! jcall jm_length_0 1
 ! jcall jm_size_0 1
 ! jcall jm_toString_0 1

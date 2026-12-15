@@ -45,15 +45,15 @@ Global HighScoreCommandsBaseFactory__sinit = 0;
     return 0;
 ];
 ! jfn HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO 2
-[ HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO this p_command l_command l_index jfirst_N69092;
+[ HighScoreCommandsBaseFactory__m_isHighScoreCommand_1__pO this p_command l_command l_index jfirst_N69178;
     l_command = p_command;
     l_index = (jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this)) - 1);
-    jfirst_N69092 = 1;
+    jfirst_N69178 = 1;
     while (1) {
-        if ((~~ jfirst_N69092)) {
+        if ((~~ jfirst_N69178)) {
             l_index = (l_index - 1);
         }
-        jfirst_N69092 = 0;
+        jfirst_N69178 = 0;
         if ((~~ (l_index >= 0))) {
             break;
         }
@@ -69,15 +69,15 @@ Global HighScoreCommandsBaseFactory__sinit = 0;
     return 0;
 ];
 ! jfn HighScoreCommandsBaseFactory__m_getIndex_1__pO 2
-[ HighScoreCommandsBaseFactory__m_getIndex_1__pO this p_command l_command l_index jfirst_N69295;
+[ HighScoreCommandsBaseFactory__m_getIndex_1__pO this p_command l_command l_index jfirst_N69381;
     l_command = p_command;
     l_index = (jr_alen(HighScoreCommandsBaseFactory__uget_HIGH_SCORE_COMMANDS(this)) - 1);
-    jfirst_N69295 = 1;
+    jfirst_N69381 = 1;
     while (1) {
-        if ((~~ jfirst_N69295)) {
+        if ((~~ jfirst_N69381)) {
             l_index = (l_index - 1);
         }
-        jfirst_N69295 = 0;
+        jfirst_N69381 = 0;
         if ((~~ (l_index >= 0))) {
             break;
         }

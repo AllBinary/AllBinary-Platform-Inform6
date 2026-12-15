@@ -96,7 +96,7 @@ Global GLUtil__sv_instance = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_position_2__hOI(this, l_buffer, 0);
+    jm_position_2__hOI__xFloatBuffer_int(this, l_buffer, 0);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -138,7 +138,7 @@ Global GLUtil__sv_instance = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_position_2__hOI(this, l_buffer, 0);
+    jm_position_2__hOI__xFloatBuffer_int(this, l_buffer, 0);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -177,7 +177,7 @@ Global GLUtil__sv_instance = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_position_2__hOI(this, l_buffer, 0);
+    jm_position_2__hOI__xFloatBuffer_int(this, l_buffer, 0);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -270,7 +270,7 @@ Global GLUtil__sv_instance = 0;
 ! jcall jm_limit_0 1
 ! jcall jm_order_1__hU 2
 ! jcall jm_position_1__hI 2
-! jcall jm_position_2__hOI 3
+! jcall jm_position_2__hOI__xFloatBuffer_int 3
 ! jcall jm_put_1__hD 2
 ! jcall jnew 2
 ! jcall jr_aget 2

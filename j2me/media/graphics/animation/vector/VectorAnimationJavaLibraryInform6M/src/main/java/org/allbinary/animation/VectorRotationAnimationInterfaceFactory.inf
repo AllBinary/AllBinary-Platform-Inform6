@@ -36,7 +36,7 @@ Global VectorRotationAnimationInterfaceFactory__sinit = 0;
     }
     VectorRotationAnimationInterfaceFactory__initFields(this);
     VectorRotationAnimationInterfaceFactory__uset_currentPoints(this, l_currentPoints);
-    jm_setBasicColorP_1__hO(this, l_basicColor);
+    jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -99,6 +99,6 @@ Global VectorRotationAnimationInterfaceFactory__sinit = 0;
 ! jcall jgetf_WHITE 1
 ! jcall jm_getBasicColorP_0 1
 ! jcall jm_getOrCreateInstance_0 1
-! jcall jm_setBasicColorP_1__hO 2
+! jcall jm_setBasicColorP_1__hO__xBasicColor 2
 ! jcall jnew 2
 

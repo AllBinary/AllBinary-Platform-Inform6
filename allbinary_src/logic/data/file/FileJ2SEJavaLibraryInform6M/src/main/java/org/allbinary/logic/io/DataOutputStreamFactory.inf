@@ -61,7 +61,7 @@ Global DataOutputStreamFactory__sv_instance = 0;
 ! jfn DataOutputStreamFactory__m_getInstanceForAbFile_1__pO 2
 [ DataOutputStreamFactory__m_getInstanceForAbFile_1__pO this p_file l_file l_idFileOutputStream l_idOutData;
     l_file = p_file;
-    l_idFileOutputStream = AbFileOutputStream__s_createFromAbFile_1__hO(l_file);
+    l_idFileOutputStream = AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile(l_file);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -94,7 +94,7 @@ Global DataOutputStreamFactory__sv_instance = 0;
     return 0;
 ];
 ! jcall AbDataOutputStream__new_1 1
-! jcall AbFileOutputStream__s_createFromAbFile_1__hO 1
+! jcall AbFileOutputStream__s_createFromAbFile_1__hO__xAbFile 1
 ! jcall DataOutputStreamFactory__clinit 0
 ! jcall DataOutputStreamFactory__initFields 1
 ! jcall DataOutputStreamFactory__init_0 1

@@ -228,7 +228,7 @@ Global GeographicMapDirectionUtil__sv_instance = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    l_string = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, CellPosition__s_toStringCellPosition_1__hO(l_fromGeographicMapCellPosition)), jr_str(jr_lit(jls_00a00d4ea91014b6))), CellPosition__s_toStringCellPosition_1__hO(l_toGeographicMapCellPosition)));
+    l_string = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(l_fromGeographicMapCellPosition)), jr_str(jr_lit(jls_00a00d4ea91014b6))), CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(l_toGeographicMapCellPosition)));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -308,7 +308,7 @@ Global GeographicMapDirectionUtil__sv_instance = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_append_1__hS(l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO(l_fromGeographicMapCellPosition));
+    jm_append_1__hS(l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(l_fromGeographicMapCellPosition));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -316,7 +316,7 @@ Global GeographicMapDirectionUtil__sv_instance = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_append_1__hS(l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO(l_toGeographicMapCellPosition));
+    jm_append_1__hS(l_stringBuffer, CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition(l_toGeographicMapCellPosition));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -330,7 +330,7 @@ Global GeographicMapDirectionUtil__sv_instance = 0;
 ! jstr jls_00a00d4ea91014b6 32 61 61 32
 ! jstr jls_2d230d59ac52af87 67 101 108 108 32 80 111 115 105 116 105 111 110 32 115 104 111 117 108 100 32 104 97 118 101 32 98 101 101 110 32 99 97 99 104 101 100 33 33 33
 ! jstr jls_f97d2eb0a6698789 69 114 114 111 114 58 32
-! jcall CellPosition__s_toStringCellPosition_1__hO 1
+! jcall CellPosition__s_toStringCellPosition_1__hO__xGeographicMapCellPosition 1
 ! jcall DirectionFactory__s_getInstance_0 0
 ! jcall Exception__new_1 1
 ! jcall GeographicMapDirectionUtil__clinit 0

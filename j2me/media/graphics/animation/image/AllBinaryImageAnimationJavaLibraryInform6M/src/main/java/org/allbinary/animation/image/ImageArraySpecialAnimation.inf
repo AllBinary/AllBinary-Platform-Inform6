@@ -118,7 +118,7 @@ Global ImageArraySpecialAnimation__sinit = 0;
         return 0;
     }
     l_y = 5;
-    ImageArrayAnimation__m_paintXY_3__hOII(this, l_graphics, l_x, l_y);
+    ImageArrayAnimation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -129,7 +129,7 @@ Global ImageArraySpecialAnimation__sinit = 0;
 ! jcall GameTickTimeDelayHelperFactory__s_getInstance_0 0
 ! jcall ImageArrayAnimation__clinit 0
 ! jcall ImageArrayAnimation__init_2 3
-! jcall ImageArrayAnimation__m_paintXY_3__hOII 4
+! jcall ImageArrayAnimation__m_paintXY_3__hOII__xGraphics_int_int 4
 ! jcall ImageArraySpecialAnimation__clinit 0
 ! jcall ImageArraySpecialAnimation__initFields 1
 ! jcall ImageArraySpecialAnimation__init_2 3

@@ -22,7 +22,7 @@ Global AnimationDamageFloaters__sinit = 0;
     return 0;
 ];
 ! jfn AnimationDamageFloaters__init_4 5
-[ AnimationDamageFloaters__init_4 this p_layerInterface p_animationInterfaceArray p_dx p_dy l_layerInterface l_animationInterfaceArray l_dx l_dy l_index jfirst_N71420;
+[ AnimationDamageFloaters__init_4 this p_layerInterface p_animationInterfaceArray p_dx p_dy l_layerInterface l_animationInterfaceArray l_dx l_dy l_index jfirst_N71435;
     l_layerInterface = p_layerInterface;
     l_animationInterfaceArray = p_animationInterfaceArray;
     l_dx = p_dx;
@@ -34,12 +34,12 @@ Global AnimationDamageFloaters__sinit = 0;
     AnimationDamageFloaters__initFields(this);
     AnimationDamageFloaters__uset_animationInterfaceArray(this, l_animationInterfaceArray);
     l_index = (jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(this)) - 1);
-    jfirst_N71420 = 1;
+    jfirst_N71435 = 1;
     while (1) {
-        if ((~~ jfirst_N71420)) {
+        if ((~~ jfirst_N71435)) {
             l_index = (l_index - 1);
         }
-        jfirst_N71420 = 0;
+        jfirst_N71435 = 0;
         if ((~~ (l_index >= 0))) {
             break;
         }
@@ -91,7 +91,7 @@ Global AnimationDamageFloaters__sinit = 0;
     return 0;
 ];
 ! jfn AnimationDamageFloaters__m_paint_1__pO 2
-[ AnimationDamageFloaters__m_paint_1__pO this p_graphics l_graphics l_viewPosition l_x l_y l_index jfirst_N72148 l_animationInterface l_delta l_e l_commonStrings l_canvasStrings;
+[ AnimationDamageFloaters__m_paint_1__pO this p_graphics l_graphics l_viewPosition l_x l_y l_index jfirst_N72163 l_animationInterface l_delta l_e l_commonStrings l_canvasStrings;
     l_graphics = p_graphics;
     while (1) {
         l_viewPosition = jm_getViewPosition_0(AnimationDamageFloaters__uget_layerInterface(this));
@@ -107,12 +107,12 @@ Global AnimationDamageFloaters__sinit = 0;
             break;
         }
         l_index = 0;
-        jfirst_N72148 = 1;
+        jfirst_N72163 = 1;
         while (1) {
-            if ((~~ jfirst_N72148)) {
+            if ((~~ jfirst_N72163)) {
                 l_index = (l_index + 1);
             }
-            jfirst_N72148 = 0;
+            jfirst_N72163 = 0;
             if ((~~ (l_index < jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(this))))) {
                 break;
             }
@@ -125,7 +125,7 @@ Global AnimationDamageFloaters__sinit = 0;
                 if ((jexc ~= 0)) {
                     break;
                 }
-                jm_paintXY_3__hOII(l_animationInterface, l_graphics, (l_x + AnimationDamageFloaters__uget_dx(this)), ((l_y - l_delta) + AnimationDamageFloaters__uget_dy(this)));
+                jm_paintXY_3__hOII__xGraphics_int_int(l_animationInterface, l_graphics, (l_x + AnimationDamageFloaters__uget_dx(this)), ((l_y - l_delta) + AnimationDamageFloaters__uget_dy(this)));
                 if ((jexc ~= 0)) {
                     break;
                 }
@@ -194,7 +194,7 @@ Global AnimationDamageFloaters__sinit = 0;
 ! jcall jm_getY_0 1
 ! jcall jm_nextFrame_0 1
 ! jcall jm_next_0 1
-! jcall jm_paintXY_3__hOII 4
+! jcall jm_paintXY_3__hOII__xGraphics_int_int 4
 ! jcall jm_put_4__hSOSU 5
 ! jcall jm_setFrame_1__hI 2
 ! jcall jnew 2

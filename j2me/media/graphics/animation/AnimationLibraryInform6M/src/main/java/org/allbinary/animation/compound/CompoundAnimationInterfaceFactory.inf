@@ -106,7 +106,7 @@ Global CompoundAnimationInterfaceFactory__sinit = 0;
         if ((~~ (l_index < l_size))) {
             break;
         }
-        jm_setInitialScale_1__hO(jr_aget(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this), l_index), l_scaleProperties);
+        jm_setInitialScale_1__hO__xScaleProperties(jr_aget(CompoundAnimationInterfaceFactory__uget_basicAnimationInterfaceFactoryInterfaceArrayP(this), l_index), l_scaleProperties);
         if ((jexc ~= 0)) {
             break;
         }
@@ -130,7 +130,7 @@ Global CompoundAnimationInterfaceFactory__sinit = 0;
 ! jcall jm_createAnimation_1__hA 2
 ! jcall jm_createArray_1__hI 2
 ! jcall jm_getInstance_1__hI 2
-! jcall jm_setInitialScale_1__hO 2
+! jcall jm_setInitialScale_1__hO__xScaleProperties 2
 ! jcall jnew 2
 ! jcall jr_aget 2
 ! jcall jr_alen 1

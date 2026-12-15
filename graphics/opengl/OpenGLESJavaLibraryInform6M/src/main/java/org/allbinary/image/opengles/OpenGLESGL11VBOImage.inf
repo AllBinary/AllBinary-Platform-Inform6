@@ -122,7 +122,7 @@ Global OpenGLESGL11VBOImage__sinit = 0;
 [ OpenGLESGL11VBOImage__m_set_1__pO this p_gl l_gl l_gl10;
     l_gl = p_gl;
     l_gl10 = l_gl;
-    if (OpenGLESImage__m_initTexture_1__hO(this, l_gl10)) {
+    if (OpenGLESImage__m_initTexture_1__hO__xGL10(this, l_gl10)) {
         jm_load_6__hOIIOIZ(OpenGLESGL11VBOImage__uget_textureFactory(this), l_gl10, GL10__sget_GL_TEXTURE_2D(), 0, this, 0, 1);
         if ((jexc ~= 0)) {
             return 0;
@@ -384,7 +384,7 @@ Global OpenGLESGL11VBOImage__sinit = 0;
 ! jcall OpenGLESGL11VBOImage__uset_textureVertexFloatBuffer 2
 ! jcall OpenGLESImage__clinit 0
 ! jcall OpenGLESImage__init_3 4
-! jcall OpenGLESImage__m_initTexture_1__hO 2
+! jcall OpenGLESImage__m_initTexture_1__hO__xGL10 2
 ! jcall OpenGLLogUtil__s_getInstance_0 0
 ! jcall jgetf_textureID 1
 ! jcall jm_asFloatBuffer_0 1

@@ -49,11 +49,11 @@ Global PlayerGameInput__sinit = 0;
 ! jfn PlayerGameInput__m_onPressGameKeyEvent_1__pO 2
 [ PlayerGameInput__m_onPressGameKeyEvent_1__pO this p_gameKeyEvent l_gameKeyEvent;
     l_gameKeyEvent = p_gameKeyEvent;
-    jm_add_1__hO(this, l_gameKeyEvent);
+    jm_add_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_addForRemoval_1__hO(this, l_gameKeyEvent);
+    jm_addForRemoval_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -63,7 +63,7 @@ Global PlayerGameInput__sinit = 0;
 ! jfn PlayerGameInput__m_onDownGameKeyEvent_1__pO 2
 [ PlayerGameInput__m_onDownGameKeyEvent_1__pO this p_gameKeyEvent l_gameKeyEvent;
     l_gameKeyEvent = p_gameKeyEvent;
-    jm_add_1__hO(this, l_gameKeyEvent);
+    jm_add_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -73,11 +73,11 @@ Global PlayerGameInput__sinit = 0;
 ! jfn PlayerGameInput__m_onDownKeyEvent_1__pO 2
 [ PlayerGameInput__m_onDownKeyEvent_1__pO this p_gameKeyEvent l_gameKeyEvent;
     l_gameKeyEvent = p_gameKeyEvent;
-    jm_add_1__hO(this, l_gameKeyEvent);
+    jm_add_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_addForRemoval_1__hO(this, l_gameKeyEvent);
+    jm_addForRemoval_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -97,7 +97,7 @@ Global PlayerGameInput__sinit = 0;
 ! jfn PlayerGameInput__m_onUpGameKeyEvent_1__pO 2
 [ PlayerGameInput__m_onUpGameKeyEvent_1__pO this p_gameKeyEvent l_gameKeyEvent;
     l_gameKeyEvent = p_gameKeyEvent;
-    jm_addForRemoval_1__hO(this, l_gameKeyEvent);
+    jm_addForRemoval_1__hO__xGameKeyEvent(this, l_gameKeyEvent);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -144,8 +144,8 @@ Global PlayerGameInput__sinit = 0;
 ! jcall jgetf_ON_DOWN_GAME_KEY 1
 ! jcall jgetf_PERFORMANCE_MESSAGE 1
 ! jcall jgetf_START_LABEL 1
-! jcall jm_addForRemoval_1__hO 2
-! jcall jm_add_1__hO 2
+! jcall jm_addForRemoval_1__hO__xGameKeyEvent 2
+! jcall jm_add_1__hO__xGameKeyEvent 2
 ! jcall jm_append_1__hS 2
 ! jcall jm_toString_0 1
 ! jcall jnew 2

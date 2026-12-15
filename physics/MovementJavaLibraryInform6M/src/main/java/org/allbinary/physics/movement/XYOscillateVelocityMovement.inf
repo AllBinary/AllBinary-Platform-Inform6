@@ -46,7 +46,7 @@ Global XYOscillateVelocityMovement__sinit = 0;
 ! jfn XYOscillateVelocityMovement__m_process_1__pO 2
 [ XYOscillateVelocityMovement__m_process_1__pO this p_layer l_layer;
     l_layer = p_layer;
-    BasicConstantVelocityMovement__m_process_1__hO(this, l_layer);
+    BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(this, l_layer);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -83,7 +83,7 @@ Global XYOscillateVelocityMovement__sinit = 0;
 ];
 ! jcall BasicConstantVelocityMovement__clinit 0
 ! jcall BasicConstantVelocityMovement__init_2 3
-! jcall BasicConstantVelocityMovement__m_process_1__hO 2
+! jcall BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer 2
 ! jcall VelocityProperties__new_2 2
 ! jcall XYOscillateVelocityMovement__clinit 0
 ! jcall XYOscillateVelocityMovement__initFields 1

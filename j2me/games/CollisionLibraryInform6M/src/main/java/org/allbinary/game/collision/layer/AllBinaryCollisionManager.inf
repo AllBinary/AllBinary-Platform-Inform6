@@ -60,7 +60,7 @@ Global AllBinaryCollisionManager__sv_allBinaryCollisionManager = 0;
     return 0;
 ];
 ! jfn AllBinaryCollisionManager__m_process_3__pOOI 4
-[ AllBinaryCollisionManager__m_process_3__pOOI this p_layerManager p_collidableInterfaceCompositeInterface p_startIndex l_layerManager l_collidableInterfaceCompositeInterface l_startIndex l_size l_index jfirst_N69963 l_collidableInterfaceCompositeInterface2;
+[ AllBinaryCollisionManager__m_process_3__pOOI this p_layerManager p_collidableInterfaceCompositeInterface p_startIndex l_layerManager l_collidableInterfaceCompositeInterface l_startIndex l_size l_index jfirst_N69978 l_collidableInterfaceCompositeInterface2;
     l_layerManager = p_layerManager;
     l_collidableInterfaceCompositeInterface = p_collidableInterfaceCompositeInterface;
     l_startIndex = p_startIndex;
@@ -69,12 +69,12 @@ Global AllBinaryCollisionManager__sv_allBinaryCollisionManager = 0;
         return 0;
     }
     l_index = (l_startIndex + 1);
-    jfirst_N69963 = 1;
+    jfirst_N69978 = 1;
     while (1) {
-        if ((~~ jfirst_N69963)) {
+        if ((~~ jfirst_N69978)) {
             l_index = (l_index + 1);
         }
-        jfirst_N69963 = 0;
+        jfirst_N69978 = 0;
         if ((~~ (l_index < l_size))) {
             break;
         }
@@ -82,7 +82,7 @@ Global AllBinaryCollisionManager__sv_allBinaryCollisionManager = 0;
         if ((jexc ~= 0)) {
             break;
         }
-        jm_collide_3__hOOO(this, l_layerManager, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2);
+        jm_collide_3__hOOO__xLayerManager_CollidableInterfaceCompositeInterface_CollidableInterfaceCompositeInterface(this, l_layerManager, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2);
         if ((jexc ~= 0)) {
             break;
         }
@@ -106,13 +106,13 @@ Global AllBinaryCollisionManager__sv_allBinaryCollisionManager = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    if (jm_isCollidable_1__hO(l_collidableBase2, l_collidableInterfaceCompositeInterface)) {
-        if (jm_isCollisionInterface_2__hOO(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)) {
-            jm_collideInterface_2__hOO(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2);
+    if (jm_isCollidable_1__hO__xCollidableCompositeLayer(l_collidableBase2, l_collidableInterfaceCompositeInterface)) {
+        if (jm_isCollisionInterface_2__hOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2)) {
+            jm_collideInterface_2__hOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(l_collidableBase, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface2);
             if ((jexc ~= 0)) {
                 return 0;
             }
-            jm_collideInterface_2__hOO(l_collidableBase2, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface);
+            jm_collideInterface_2__hOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface(l_collidableBase2, l_collidableInterfaceCompositeInterface, l_collidableInterfaceCompositeInterface);
             if ((jexc ~= 0)) {
                 return 0;
             }
@@ -128,12 +128,12 @@ Global AllBinaryCollisionManager__sv_allBinaryCollisionManager = 0;
 ! jcall AllBinaryCollisionManager__sget_allBinaryCollisionManager 0
 ! jcall Object__clinit 0
 ! jcall Object__init_0 1
-! jcall jm_collideInterface_2__hOO 3
-! jcall jm_collide_3__hOOO 4
+! jcall jm_collideInterface_2__hOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface 3
+! jcall jm_collide_3__hOOO__xLayerManager_CollidableInterfaceCompositeInterface_CollidableInterfaceCompositeInterface 4
 ! jcall jm_getCollidableInferface_0 1
 ! jcall jm_getLayerAt_1__hI 2
 ! jcall jm_getSize_0 1
-! jcall jm_isCollidable_1__hO 2
-! jcall jm_isCollisionInterface_2__hOO 3
+! jcall jm_isCollidable_1__hO__xCollidableCompositeLayer 2
+! jcall jm_isCollisionInterface_2__hOO__xCollidableCompositeLayer_CollidableInterfaceCompositeInterface 3
 ! jcall jnew 2
 

@@ -262,7 +262,7 @@ Global DrawVerticalStringUtil__sv_instance = 0;
                         l_currentLength = l_linePortion;
                     }
                 }
-                jm_drawCenterString_6__hOSIIII(this, l_graphics, l_string, l_offset, l_currentLength, l_x, (l_y + ((((l_index + (l_extraLines++))) * DrawVerticalStringUtil__uget_charHeight(this)))));
+                jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int(this, l_graphics, l_string, l_offset, l_currentLength, l_x, (l_y + ((((l_index + (l_extraLines++))) * DrawVerticalStringUtil__uget_charHeight(this)))));
                 if ((jexc ~= 0)) {
                     break;
                 }
@@ -318,7 +318,7 @@ Global DrawVerticalStringUtil__sv_instance = 0;
 ! jcall jm_appendint_1__hI 2
 ! jcall jm_charAt_1__hI 2
 ! jcall jm_charWidth_1__hC 2
-! jcall jm_drawCenterString_6__hOSIIII 7
+! jcall jm_drawCenterString_6__hOSIIII__xGraphics_String_int_int_int_int 7
 ! jcall jm_drawChar_4__hCIII 5
 ! jcall jm_drawSubstring_6__hSIIIII 7
 ! jcall jm_getFont_0 1

@@ -162,7 +162,7 @@ Global UnitLayer__sv_MOVE = 0;
         return 0;
     }
     UnitLayer__initFields(this);
-    jm_setCollidableInferface_1__hO(this, CollidableUnitBehavior__new_1(1));
+    jm_setCollidableInferface_1__hO__xCollidableUnitBehavior(this, CollidableUnitBehavior__new_1(1));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -209,16 +209,16 @@ Global UnitLayer__sv_MOVE = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_setFrameByDirection_1__hO(UnitLayer__uget_initResourceAnimation(this), l_direction);
+    jm_setFrameByDirection_1__hO__xDirection(UnitLayer__uget_initResourceAnimation(this), l_direction);
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_setFrameByDirection_1__hO(UnitLayer__uget_decalAnimation(this), l_direction);
+    jm_setFrameByDirection_1__hO__xDirection(UnitLayer__uget_decalAnimation(this), l_direction);
     if ((jexc ~= 0)) {
         return 0;
     }
     UnitLayer__uset_rotationAnimationInterfaceP(this, UnitLayer__uget_indexedButShouldBeRotationAnimationInterface(this));
-    jm_setFrameByDirection_1__hO(UnitLayer__uget_rotationAnimationInterfaceP(this), l_direction);
+    jm_setFrameByDirection_1__hO__xDirection(UnitLayer__uget_rotationAnimationInterfaceP(this), l_direction);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -252,11 +252,11 @@ Global UnitLayer__sv_MOVE = 0;
 ! jfn UnitLayer__m_setAllBinaryGameLayerManager_1__pO 2
 [ UnitLayer__m_setAllBinaryGameLayerManager_1__pO this p_allBinaryGameLayerManager l_allBinaryGameLayerManager;
     l_allBinaryGameLayerManager = p_allBinaryGameLayerManager;
-    AdvancedRTSGameLayer__m_setAllBinaryGameLayerManager_1__hO(this, l_allBinaryGameLayerManager);
+    AdvancedRTSGameLayer__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_allBinaryGameLayerManager);
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_setAllBinaryGameLayerManager_1__hO(UnitLayer__uget_initPathAnimation(this), l_allBinaryGameLayerManager);
+    jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(UnitLayer__uget_initPathAnimation(this), l_allBinaryGameLayerManager);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -264,7 +264,7 @@ Global UnitLayer__sv_MOVE = 0;
     return 0;
 ];
 ! jfn UnitLayer__m_updateWaypointBehavior_1__pO 2
-[ UnitLayer__m_updateWaypointBehavior_1__pO this p_geographicMapInterface l_geographicMapInterface l_hashtable l_features jq__0 l_waypoint;
+[ UnitLayer__m_updateWaypointBehavior_1__pO this p_geographicMapInterface l_geographicMapInterface l_hashtable l_features l_waypoint;
     l_geographicMapInterface = p_geographicMapInterface;
     l_hashtable = jm_createHashtable_0(StdUtil__s_getInstance_0());
     if ((jexc ~= 0)) {
@@ -282,7 +282,7 @@ Global UnitLayer__sv_MOVE = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_setWaypointBehavior_1__hO(this, UnitWaypointBehavior2__new_2(this, jm_getNextInstance_4__hOUUU(UnitLayer__uget_waypointLayerInterfaceFactoryInterface(this), l_hashtable, UnitLayer__uget_x(this), UnitLayer__uget_y(this), UnitLayer__uget_z(this))));
+    jm_setWaypointBehavior_1__hO__xUnitWaypointBehavior2(this, UnitWaypointBehavior2__new_2(this, jm_getNextInstance_4__hOUUU(UnitLayer__uget_waypointLayerInterfaceFactoryInterface(this), l_hashtable, UnitLayer__uget_x(this), UnitLayer__uget_y(this), UnitLayer__uget_z(this))));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -290,15 +290,15 @@ Global UnitLayer__sv_MOVE = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    l_waypoint = (((J2MEUtil__s_isHTML_0()) && ((jq__0 = MultipassNoCacheWaypoint__new_2(this, AttackSound__s_getInstance_0())) | 1)) || ((jq__0 = NoCacheWaypoint__new_2(this, AttackSound__s_getInstance_0())) | 1), jq__0);
+    l_waypoint = jr_cv(((J2MEUtil__s_isHTML_0()) && ((jcv = MultipassNoCacheWaypoint__new_2(this, AttackSound__s_getInstance_0())) | 1)) || ((jcv = NoCacheWaypoint__new_2(this, AttackSound__s_getInstance_0())) | 1));
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_setWaypoint_1__hO(jm_getWaypointBehavior_0(this), l_waypoint);
+    jm_setWaypoint_1__hO__xWaypointBase(jm_getWaypointBehavior_0(this), l_waypoint);
     if ((jexc ~= 0)) {
         return 0;
     }
-    AdvancedRTSGameLayer__m_updateWaypointBehavior_1__hO(this, l_geographicMapInterface);
+    AdvancedRTSGameLayer__m_updateWaypointBehavior_1__hO__xBasicGeographicMap(this, l_geographicMapInterface);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -312,7 +312,7 @@ Global UnitLayer__sv_MOVE = 0;
 ! jfn UnitLayer__m_construct_1__pO 2
 [ UnitLayer__m_construct_1__pO this p_rtsPlayerLayerInterface l_rtsPlayerLayerInterface;
     l_rtsPlayerLayerInterface = p_rtsPlayerLayerInterface;
-    AdvancedRTSGameLayer__m_construct_1__hO(this, l_rtsPlayerLayerInterface);
+    AdvancedRTSGameLayer__m_construct_1__hO__xRTSPlayerLayerInterface(this, l_rtsPlayerLayerInterface);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -344,7 +344,7 @@ Global UnitLayer__sv_MOVE = 0;
     return 0;
 ];
 ! jfn UnitLayer__m_updateSensorGeographicMapCellPositionList_0 1
-[ UnitLayer__m_updateSensorGeographicMapCellPositionList_0 this l_currentGeographicMapCellPosition l_sensorRange l_geographicMapCompositeInterface l_geographicMapInterface l_tiledLayer l_totalCells l_geographicMapCellPositionFactory l_column l_row l_lastColumn l_lastRow l_firstColumn l_firstRow l_index jfirst_N105285 l_index2 jfirst_N105293 l_geographicMapCellPosition;
+[ UnitLayer__m_updateSensorGeographicMapCellPositionList_0 this l_currentGeographicMapCellPosition l_sensorRange l_geographicMapCompositeInterface l_geographicMapInterface l_tiledLayer l_totalCells l_geographicMapCellPositionFactory l_column l_row l_lastColumn l_lastRow l_firstColumn l_firstRow l_index jfirst_N106235 l_index2 jfirst_N106243 l_geographicMapCellPosition;
     if (jm_shouldProcess_0(VisibleCellPositionsSingleton__s_getInstance_0())) {
         l_currentGeographicMapCellPosition = jm_getCurrentGeographicMapCellPosition_0(this);
         if ((jexc ~= 0)) {
@@ -354,7 +354,7 @@ Global UnitLayer__sv_MOVE = 0;
         if ((jexc ~= 0)) {
             return 0;
         }
-        jm_add_1__hO(UnitLayer__uget_sensorGeographicMapCellPositionList(this), l_currentGeographicMapCellPosition);
+        jm_add_1__hO__xGeographicMapCellPosition(UnitLayer__uget_sensorGeographicMapCellPositionList(this), l_currentGeographicMapCellPosition);
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -407,22 +407,22 @@ Global UnitLayer__sv_MOVE = 0;
             l_firstRow = 0;
         }
         l_index = (l_lastColumn - 1);
-        jfirst_N105285 = 1;
+        jfirst_N106235 = 1;
         while (1) {
-            if ((~~ jfirst_N105285)) {
+            if ((~~ jfirst_N106235)) {
                 l_index = (l_index - 1);
             }
-            jfirst_N105285 = 0;
+            jfirst_N106235 = 0;
             if ((~~ (l_index >= l_firstColumn))) {
                 break;
             }
             l_index2 = (l_lastRow - 1);
-            jfirst_N105293 = 1;
+            jfirst_N106243 = 1;
             while (1) {
-                if ((~~ jfirst_N105293)) {
+                if ((~~ jfirst_N106243)) {
                     l_index2 = (l_index2 - 1);
                 }
-                jfirst_N105293 = 0;
+                jfirst_N106243 = 0;
                 if ((~~ (l_index2 >= l_firstRow))) {
                     break;
                 }
@@ -430,8 +430,8 @@ Global UnitLayer__sv_MOVE = 0;
                 if ((jexc ~= 0)) {
                     break;
                 }
-                if ((~~ jm_contains_1__hO(UnitLayer__uget_sensorGeographicMapCellPositionList(this), l_geographicMapCellPosition))) {
-                    jm_add_1__hO(UnitLayer__uget_sensorGeographicMapCellPositionList(this), l_geographicMapCellPosition);
+                if ((~~ jm_contains_1__hO__xGeographicMapCellPosition(UnitLayer__uget_sensorGeographicMapCellPositionList(this), l_geographicMapCellPosition))) {
+                    jm_add_1__hO__xGeographicMapCellPosition(UnitLayer__uget_sensorGeographicMapCellPositionList(this), l_geographicMapCellPosition);
                     if ((jexc ~= 0)) {
                         break;
                     }
@@ -512,7 +512,7 @@ Global UnitLayer__sv_MOVE = 0;
     return 0;
 ];
 ! jfn UnitLayer__m_setClosestGeographicMapCellHistory_1__pO 2
-[ UnitLayer__m_setClosestGeographicMapCellHistory_1__pO this p_pathsList l_pathsList l_closestIndex l_shortestDistance l_currentDistance l_index jfirst_N106319 l_geographicMapCellPositionBasicArrayList l_geographicMapCellPosition;
+[ UnitLayer__m_setClosestGeographicMapCellHistory_1__pO this p_pathsList l_pathsList l_closestIndex l_shortestDistance l_currentDistance l_index jfirst_N107269 l_geographicMapCellPositionBasicArrayList l_geographicMapCellPosition;
     l_pathsList = p_pathsList;
     jm_setClosestGeographicMapCellHistory_2__hOO(UnitLayer__uget_rtsLogHelper(this), this, l_pathsList);
     if ((jexc ~= 0)) {
@@ -522,12 +522,12 @@ Global UnitLayer__sv_MOVE = 0;
     l_shortestDistance = Integer__sget_MAX_VALUE();
     l_currentDistance = Integer__sget_MAX_VALUE();
     l_index = (jm_size_0(l_pathsList) - 1);
-    jfirst_N106319 = 1;
+    jfirst_N107269 = 1;
     while (1) {
-        if ((~~ jfirst_N106319)) {
+        if ((~~ jfirst_N107269)) {
             l_index = (l_index - 1);
         }
-        jfirst_N106319 = 0;
+        jfirst_N107269 = 0;
         if ((~~ (l_index >= 0))) {
             break;
         }
@@ -560,7 +560,7 @@ Global UnitLayer__sv_MOVE = 0;
         if ((jexc ~= 0)) {
             return 0;
         }
-        jm_teleportTo_1__hO(this, l_geographicMapCellPosition);
+        jm_teleportTo_1__hO__xGeographicMapCellPosition(this, l_geographicMapCellPosition);
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -572,7 +572,7 @@ Global UnitLayer__sv_MOVE = 0;
 [ UnitLayer__m_init_2__pOO this p_geographicMapCellHistory p_geographicMapCellPositionBasicArrayList l_geographicMapCellHistory l_geographicMapCellPositionBasicArrayList;
     l_geographicMapCellHistory = p_geographicMapCellHistory;
     l_geographicMapCellPositionBasicArrayList = p_geographicMapCellPositionBasicArrayList;
-    jm_trackAll_1__hO(l_geographicMapCellHistory, l_geographicMapCellPositionBasicArrayList);
+    jm_trackAll_1__hO__xBasicArrayList(l_geographicMapCellHistory, l_geographicMapCellPositionBasicArrayList);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -588,7 +588,7 @@ Global UnitLayer__sv_MOVE = 0;
             break;
         }
         if ((jr_aget(jm_getGroupInterface_0(l_layerInterface), 0) ~= jr_aget(jm_getGroupInterface_0(this), 0))) {
-            jm_add_1__hO(jm_getPossibleTargetList_0(jm_getUnitWaypointBehavior_0(this)), l_layerInterface);
+            jm_add_1__hO__xAdvancedRTSGameLayer(jm_getPossibleTargetList_0(jm_getUnitWaypointBehavior_0(this)), l_layerInterface);
             if ((jexc ~= 0)) {
                 break;
             }
@@ -621,7 +621,7 @@ Global UnitLayer__sv_MOVE = 0;
         return 0;
     }
     if ((jr_aget(jm_getGroupInterface_0(l_layerInterface), 0) ~= jr_aget(jm_getGroupInterface_0(this), 0))) {
-        jm_add_1__hO(jm_getPossibleTargetList_0(jm_getUnitWaypointBehavior_0(this)), l_layerInterface);
+        jm_add_1__hO__xAdvancedRTSGameLayer(jm_getPossibleTargetList_0(jm_getUnitWaypointBehavior_0(this)), l_layerInterface);
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -715,7 +715,7 @@ Global UnitLayer__sv_MOVE = 0;
         }
     }
     else {
-        AdvancedRTSGameLayer__m_processBuiltTick_1__hO(this, l_allBinaryLayerManager);
+        AdvancedRTSGameLayer__m_processBuiltTick_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager);
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -724,7 +724,7 @@ Global UnitLayer__sv_MOVE = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_processTick_1__hO(jm_getUnitWaypointBehavior_0(this), l_allBinaryLayerManager);
+    jm_processTick_1__hO__xAllBinaryLayerManager(jm_getUnitWaypointBehavior_0(this), l_allBinaryLayerManager);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -757,7 +757,7 @@ Global UnitLayer__sv_MOVE = 0;
         return 0;
     }
     l_raceTrackGeographicMap = l_geographicMapInterface;
-    if ((~~ jm_isValid_1__hO(l_raceTrackGeographicMap, l_geographicMapCellPosition))) {
+    if ((~~ jm_isValid_1__hO__xGeographicMapCellPosition(l_raceTrackGeographicMap, l_geographicMapCellPosition))) {
         jthrow(Exception__new_1(jr_concat(jr_str(jr_lit(jls_8b5e691c3115ec0e)), jr_strOf(l_geographicMapCellPosition))));
         if ((jexc ~= 0)) {
             return 0;
@@ -772,7 +772,7 @@ Global UnitLayer__sv_MOVE = 0;
     l_layerManager = p_layerManager;
     l_gameKeyEvent = p_gameKeyEvent;
     if (jm_isTimeTNT_0(UnitLayer__uget_fireTimeHelper(this))) {
-        jm_fireAll_1__hO(this, l_layerManager);
+        jm_fireAll_1__hO__xAllBinaryLayerManager(this, l_layerManager);
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -884,7 +884,7 @@ Global UnitLayer__sv_MOVE = 0;
     return 0;
 ];
 ! jfn UnitLayer__m_processInput_1__pO 2
-[ UnitLayer__m_processInput_1__pO this p_layerManager l_layerManager l_list l_size l_index jfirst_N110784 l_anyType l_key;
+[ UnitLayer__m_processInput_1__pO this p_layerManager l_layerManager l_list l_size l_index jfirst_N111734 l_anyType l_key;
     l_layerManager = p_layerManager;
     l_list = jm_getGameKeyEventList_0(this);
     if ((jexc ~= 0)) {
@@ -895,12 +895,12 @@ Global UnitLayer__sv_MOVE = 0;
         return 0;
     }
     l_index = 0;
-    jfirst_N110784 = 1;
+    jfirst_N111734 = 1;
     while (1) {
-        if ((~~ jfirst_N110784)) {
+        if ((~~ jfirst_N111734)) {
             l_index = (l_index + 1);
         }
-        jfirst_N110784 = 0;
+        jfirst_N111734 = 0;
         if ((~~ (l_index < l_size))) {
             break;
         }
@@ -908,7 +908,7 @@ Global UnitLayer__sv_MOVE = 0;
         if ((jexc ~= 0)) {
             break;
         }
-        l_key = GameKeyEventUtil__s_getKey_1__hO(l_anyType);
+        l_key = GameKeyEventUtil__s_getKey_1__hO__xAny(l_anyType);
         if ((jexc ~= 0)) {
             break;
         }
@@ -964,7 +964,7 @@ Global UnitLayer__sv_MOVE = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_process_3__hOII(l_salvoInterface, l_layerManager, jr_i16(l_angle), jr_i16(90));
+    jm_process_3__hOII__xAllBinaryLayerManager_short_short(l_salvoInterface, l_layerManager, jr_i16(l_angle), jr_i16(90));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -1248,7 +1248,7 @@ Global UnitLayer__sv_MOVE = 0;
     return 0;
 ];
 ! jfn UnitLayer__m_trackToDXYTargetAngle_3__pIII 4
-[ UnitLayer__m_trackToDXYTargetAngle_3__pIII this p_dx p_dy p_targetAngle l_dx l_dy l_targetAngle l_list l_index jfirst_N115749 l_steeringVisitor l_anyType;
+[ UnitLayer__m_trackToDXYTargetAngle_3__pIII this p_dx p_dy p_targetAngle l_dx l_dy l_targetAngle l_list l_index jfirst_N116699 l_steeringVisitor l_anyType;
     l_dx = p_dx;
     l_dy = p_dy;
     l_targetAngle = p_targetAngle;
@@ -1258,12 +1258,12 @@ Global UnitLayer__sv_MOVE = 0;
     }
     if ((jm_size_0(l_list) > 0)) {
         l_index = (jm_size_0(l_list) - 1);
-        jfirst_N115749 = 1;
+        jfirst_N116699 = 1;
         while (1) {
-            if ((~~ jfirst_N115749)) {
+            if ((~~ jfirst_N116699)) {
                 l_index = (l_index - 1);
             }
-            jfirst_N115749 = 0;
+            jfirst_N116699 = 0;
             if ((~~ (l_index >= 0))) {
                 break;
             }
@@ -1394,11 +1394,11 @@ Global UnitLayer__sv_MOVE = 0;
                 }
                 l_x = (UnitLayer__uget_x(this) + l_velocityXScaled);
                 l_y = (UnitLayer__uget_y(this) + l_velocityYScaled);
-                l_x = jm_keepOnMapX_3__hOII(l_tiledLayerUtil, l_tiledLayer, l_x, jm_getWidth_0(this));
+                l_x = jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int(l_tiledLayerUtil, l_tiledLayer, l_x, jm_getWidth_0(this));
                 if ((jexc ~= 0)) {
                     break;
                 }
-                l_y = jm_keepOnMapY_3__hOII(l_tiledLayerUtil, l_tiledLayer, l_y, jm_getHeight_0(this));
+                l_y = jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int(l_tiledLayerUtil, l_tiledLayer, l_y, jm_getHeight_0(this));
                 if ((jexc ~= 0)) {
                     break;
                 }
@@ -1408,7 +1408,7 @@ Global UnitLayer__sv_MOVE = 0;
                 }
             }
             else {
-                l_allbinaryLayer = jm_getLayerInterface_1__hO(DropCellPositionHistory__s_getInstance_0(), l_cellPosition);
+                l_allbinaryLayer = jm_getLayerInterface_1__hO__xGeographicMapCellPosition(DropCellPositionHistory__s_getInstance_0(), l_cellPosition);
                 if ((jexc ~= 0)) {
                     break;
                 }
@@ -1416,7 +1416,7 @@ Global UnitLayer__sv_MOVE = 0;
                 if ((jexc ~= 0)) {
                     break;
                 }
-                jm_addBuildingChase_2__hOO(jm_getUnitWaypointBehavior_0(this), l_allbinaryLayer, l_cellPosition);
+                jm_addBuildingChase_2__hOO__xAllBinaryLayer_GeographicMapCellPosition(jm_getUnitWaypointBehavior_0(this), l_allbinaryLayer, l_cellPosition);
                 if ((jexc ~= 0)) {
                     break;
                 }
@@ -1477,7 +1477,7 @@ Global UnitLayer__sv_MOVE = 0;
 [ UnitLayer__m_paint_1__pO this p_graphics l_graphics l_viewPosition l_viewX l_viewY;
     l_graphics = p_graphics;
     if (jm_isVisible_0(this)) {
-        AdvancedRTSGameLayer__m_paint_1__hO(this, l_graphics);
+        AdvancedRTSGameLayer__m_paint_1__hO__xGraphics(this, l_graphics);
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -1493,35 +1493,35 @@ Global UnitLayer__sv_MOVE = 0;
         if ((jexc ~= 0)) {
             return 0;
         }
-        jm_paintXY_3__hOII(UnitLayer__uget_decalAnimation(this), l_graphics, l_viewX, l_viewY);
+        jm_paintXY_3__hOII__xGraphics_int_int(UnitLayer__uget_decalAnimation(this), l_graphics, l_viewX, l_viewY);
         if ((jexc ~= 0)) {
             return 0;
         }
-        jm_paintXY_3__hOII(UnitLayer__uget_rangeAnimation(this), l_graphics, l_viewX, l_viewY);
+        jm_paintXY_3__hOII__xGraphics_int_int(UnitLayer__uget_rangeAnimation(this), l_graphics, l_viewX, l_viewY);
         if ((jexc ~= 0)) {
             return 0;
         }
-        jm_paintXY_3__hOII(UnitLayer__uget_sensorRangeAnimation(this), l_graphics, l_viewX, l_viewY);
+        jm_paintXY_3__hOII__xGraphics_int_int(UnitLayer__uget_sensorRangeAnimation(this), l_graphics, l_viewX, l_viewY);
         if ((jexc ~= 0)) {
             return 0;
         }
-        jm_paint_1__hO(UnitLayer__uget_damageFloatersPaintableInterface(this), l_graphics);
+        jm_paint_1__hO__xGraphics(UnitLayer__uget_damageFloatersPaintableInterface(this), l_graphics);
         if ((jexc ~= 0)) {
             return 0;
         }
-        jm_paint_1__hO(UnitLayer__uget_healthBar(this), l_graphics);
+        jm_paint_1__hO__xGraphics(UnitLayer__uget_healthBar(this), l_graphics);
         if ((jexc ~= 0)) {
             return 0;
         }
-        jm_paintXY_3__hOII(UnitLayer__uget_captionAnimationHelper(this), l_graphics, l_viewX, l_viewY);
+        jm_paintXY_3__hOII__xGraphics_int_int(UnitLayer__uget_captionAnimationHelper(this), l_graphics, l_viewX, l_viewY);
         if ((jexc ~= 0)) {
             return 0;
         }
-        jm_paintXY_3__hOII(UnitLayer__uget_pathAnimation(this), l_graphics, l_viewX, l_viewY);
+        jm_paintXY_3__hOII__xGraphics_int_int(UnitLayer__uget_pathAnimation(this), l_graphics, l_viewX, l_viewY);
         if ((jexc ~= 0)) {
             return 0;
         }
-        jm_paintXY_3__hOII(UnitLayer__uget_resourceAnimation(this), l_graphics, l_viewX, l_viewY);
+        jm_paintXY_3__hOII__xGraphics_int_int(UnitLayer__uget_resourceAnimation(this), l_graphics, l_viewX, l_viewY);
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -1536,7 +1536,7 @@ Global UnitLayer__sv_MOVE = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_moveAwayFromBuilding_1__hO(jm_getUnitWaypointBehavior_0(this), l_buildingLayer);
+    jm_moveAwayFromBuilding_1__hO__xBuildingLayer(jm_getUnitWaypointBehavior_0(this), l_buildingLayer);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -1791,18 +1791,18 @@ Global UnitLayer__sv_MOVE = 0;
 ! jcall AdjustedCircleAnimation__s_createW_4__hIIIU 4
 ! jcall AdvancedRTSGameLayer__clinit 0
 ! jcall AdvancedRTSGameLayer__init_18 19
-! jcall AdvancedRTSGameLayer__m_construct_1__hO 2
+! jcall AdvancedRTSGameLayer__m_construct_1__hO__xRTSPlayerLayerInterface 2
 ! jcall AdvancedRTSGameLayer__m_damage_2__hII 3
 ! jcall AdvancedRTSGameLayer__m_deselect_0 1
 ! jcall AdvancedRTSGameLayer__m_downgrade_0 1
 ! jcall AdvancedRTSGameLayer__m_initInputProcessors_0 1
-! jcall AdvancedRTSGameLayer__m_paint_1__hO 2
-! jcall AdvancedRTSGameLayer__m_processBuiltTick_1__hO 2
+! jcall AdvancedRTSGameLayer__m_paint_1__hO__xGraphics 2
+! jcall AdvancedRTSGameLayer__m_processBuiltTick_1__hO__xAllBinaryLayerManager 2
 ! jcall AdvancedRTSGameLayer__m_select_0 1
-! jcall AdvancedRTSGameLayer__m_setAllBinaryGameLayerManager_1__hO 2
+! jcall AdvancedRTSGameLayer__m_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager 2
 ! jcall AdvancedRTSGameLayer__m_setDestroyed_1__hZ 2
 ! jcall AdvancedRTSGameLayer__m_setSelected_1__hZ 2
-! jcall AdvancedRTSGameLayer__m_updateWaypointBehavior_1__hO 2
+! jcall AdvancedRTSGameLayer__m_updateWaypointBehavior_1__hO__xBasicGeographicMap 2
 ! jcall AdvancedRTSGameLayer__m_upgrade_0 1
 ! jcall AllBinaryGameLayerManager__sget_ID 0
 ! jcall AngleFactory__s_getInstance_0 0
@@ -1834,7 +1834,7 @@ Global UnitLayer__sv_MOVE = 0;
 ! jcall FrameUtil__s_getInstance_0 0
 ! jcall GameFeatureFactory__s_getInstance_0 0
 ! jcall GameKeyEventFactory__s_getInstance_0 0
-! jcall GameKeyEventUtil__s_getKey_1__hO 1
+! jcall GameKeyEventUtil__s_getKey_1__hO__xAny 1
 ! jcall GameKeyEvent__sget_NONE 0
 ! jcall GroupCommonFactory__s_getInstance_0 0
 ! jcall HealthBarTwodAnimation__new_2 2
@@ -1985,23 +1985,25 @@ Global UnitLayer__sv_MOVE = 0;
 ! jcall jgetf_UP 1
 ! jcall jidiv 2
 ! jcall jm_accelerate_1__hO 2
-! jcall jm_addBuildingChase_2__hOO 3
+! jcall jm_addBuildingChase_2__hOO__xAllBinaryLayer_GeographicMapCellPosition 3
 ! jcall jm_addListenerInterface_1__hO 2
 ! jcall jm_addVelocityi_3__hLII 4
 ! jcall jm_add_1__hI 2
 ! jcall jm_add_1__hO 2
+! jcall jm_add_1__hO__xAdvancedRTSGameLayer 2
+! jcall jm_add_1__hO__xGeographicMapCellPosition 2
 ! jcall jm_add_1__hU 2
 ! jcall jm_adjustAngleToFrameAngle_1__hI 2
 ! jcall jm_allStop_0 1
 ! jcall jm_clearResourceAnimation_0 1
 ! jcall jm_clear_0 1
-! jcall jm_contains_1__hO 2
+! jcall jm_contains_1__hO__xGeographicMapCellPosition 2
 ! jcall jm_createHashtable_0 1
 ! jcall jm_currentMoveEnded_1__hO 2
 ! jcall jm_damage_1__hI 2
 ! jcall jm_doneMoving_1__hO 2
 ! jcall jm_evade_1__hO 2
-! jcall jm_fireAll_1__hO 2
+! jcall jm_fireAll_1__hO__xAllBinaryLayerManager 2
 ! jcall jm_fireEvent_1__hO 2
 ! jcall jm_fireOrMove_0 1
 ! jcall jm_friction_2__hUI 3
@@ -2033,7 +2035,7 @@ Global UnitLayer__sv_MOVE = 0;
 ! jcall jm_getInstanceForKey_2__hOU 3
 ! jcall jm_getInstance_1__hI 2
 ! jcall jm_getLayerInterface_0 1
-! jcall jm_getLayerInterface_1__hO 2
+! jcall jm_getLayerInterface_1__hO__xGeographicMapCellPosition 2
 ! jcall jm_getLevel_0 1
 ! jcall jm_getLoad_0 1
 ! jcall jm_getMaxHealth_0 1
@@ -2086,11 +2088,11 @@ Global UnitLayer__sv_MOVE = 0;
 ! jcall jm_isReadyForExplosion_0 1
 ! jcall jm_isShowing_0 1
 ! jcall jm_isTimeTNT_0 1
-! jcall jm_isValid_1__hO 2
+! jcall jm_isValid_1__hO__xGeographicMapCellPosition 2
 ! jcall jm_isVisible_0 1
-! jcall jm_keepOnMapX_3__hOII 4
-! jcall jm_keepOnMapY_3__hOII 4
-! jcall jm_moveAwayFromBuilding_1__hO 2
+! jcall jm_keepOnMapX_3__hOII__xAllBinaryTiledLayer_int_int 4
+! jcall jm_keepOnMapY_3__hOII__xAllBinaryTiledLayer_int_int 4
+! jcall jm_moveAwayFromBuilding_1__hO__xBuildingLayer 2
 ! jcall jm_move_0 1
 ! jcall jm_movingDown_1__hO 2
 ! jcall jm_movingLeft_1__hO 2
@@ -2104,12 +2106,12 @@ Global UnitLayer__sv_MOVE = 0;
 ! jcall jm_onMediumShakeEvent_0 1
 ! jcall jm_onMovementFound_1__hO 2
 ! jcall jm_onSmallShakeEvent_0 1
-! jcall jm_paintXY_3__hOII 4
-! jcall jm_paint_1__hO 2
+! jcall jm_paintXY_3__hOII__xGraphics_int_int 4
+! jcall jm_paint_1__hO__xGraphics 2
 ! jcall jm_previousRotation_0 1
 ! jcall jm_processEvent_2__hOU 3
-! jcall jm_processTick_1__hO 2
-! jcall jm_process_3__hOII 4
+! jcall jm_processTick_1__hO__xAllBinaryLayerManager 2
+! jcall jm_process_3__hOII__xAllBinaryLayerManager_short_short 4
 ! jcall jm_putF_3__hSOS 4
 ! jcall jm_put_2__hUO 3
 ! jcall jm_put_2__hUU 3
@@ -2119,14 +2121,14 @@ Global UnitLayer__sv_MOVE = 0;
 ! jcall jm_removeListener_1__hO 2
 ! jcall jm_rotateLeft_1__hO 2
 ! jcall jm_rotateRight_1__hO 2
-! jcall jm_setAllBinaryGameLayerManager_1__hO 2
+! jcall jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager 2
 ! jcall jm_setAnimationInterface_1__hU 2
 ! jcall jm_setBasicColorP_1__hU 2
 ! jcall jm_setClosestGeographicMapCellHistory_2__hOO 3
-! jcall jm_setCollidableInferface_1__hO 2
+! jcall jm_setCollidableInferface_1__hO__xCollidableUnitBehavior 2
 ! jcall jm_setCurrentPathGeographicMapCellPosition_1__hO 2
 ! jcall jm_setDestroyed_1__hZ 2
-! jcall jm_setFrameByDirection_1__hO 2
+! jcall jm_setFrameByDirection_1__hO__xDirection 2
 ! jcall jm_setLastPathGeographicMapCellPosition_1__hU 2
 ! jcall jm_setLoad_1__hI 2
 ! jcall jm_setMaxLevel_1__hI 2
@@ -2136,17 +2138,17 @@ Global UnitLayer__sv_MOVE = 0;
 ! jcall jm_setReadyForExplosion_1__hZ 2
 ! jcall jm_setRtsLayer_1__hO 2
 ! jcall jm_setValue_1__hI 2
-! jcall jm_setWaypointBehavior_1__hO 2
-! jcall jm_setWaypoint_1__hO 2
+! jcall jm_setWaypointBehavior_1__hO__xUnitWaypointBehavior2 2
+! jcall jm_setWaypoint_1__hO__xWaypointBase 2
 ! jcall jm_setint_1__hI 2
 ! jcall jm_shortValue_0 1
 ! jcall jm_shouldProcess_0 1
 ! jcall jm_size_0 1
 ! jcall jm_steeringFireOrStop_1__hO 2
 ! jcall jm_steeringUp_1__hO 2
-! jcall jm_teleportTo_1__hO 2
+! jcall jm_teleportTo_1__hO__xGeographicMapCellPosition 2
 ! jcall jm_tick_0 1
-! jcall jm_trackAll_1__hO 2
+! jcall jm_trackAll_1__hO__xBasicArrayList 2
 ! jcall jm_trackToDXYTargetAngle_3__hIII 4
 ! jcall jm_trackToDXY_2__hII 3
 ! jcall jm_trackTo_5__hOOIIS 6
@@ -2161,6 +2163,7 @@ Global UnitLayer__sv_MOVE = 0;
 ! jcall jr_aset 3
 ! jcall jr_catch 1
 ! jcall jr_concat 2
+! jcall jr_cv 1
 ! jcall jr_i16 1
 ! jcall jr_iabs 1
 ! jcall jr_lit 1

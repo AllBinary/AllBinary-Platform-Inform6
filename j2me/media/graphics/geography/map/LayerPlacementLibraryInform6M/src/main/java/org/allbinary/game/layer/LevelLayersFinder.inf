@@ -81,12 +81,12 @@ Global LevelLayersFinder__sv_instance = 0;
     l_layerHashtableCanBeNull = 0;
     l_integerCanBeNull = 0;
     l_cachedIntegerCanBeNull = 0;
-    while (jm_hasMoreElements_1__hO(LevelLayersFinder__uget_enumerationUtil(this), l_enumeration)) {
-        l_layerHashtableCanBeNull = jm_get_1__hO(l_hashtable, jm_nextElement_1__hO(LevelLayersFinder__uget_enumerationUtil(this), l_enumeration));
+    while (jm_hasMoreElements_1__hO__xEnumeration(LevelLayersFinder__uget_enumerationUtil(this), l_enumeration)) {
+        l_layerHashtableCanBeNull = jm_get_1__hO__xAny(l_hashtable, jm_nextElement_1__hO__xEnumeration(LevelLayersFinder__uget_enumerationUtil(this), l_enumeration));
         if ((jexc ~= 0)) {
             break;
         }
-        l_integerCanBeNull = jm_get_1__hO(l_layerHashtableCanBeNull, Layer__sget_ID());
+        l_integerCanBeNull = jm_get_1__hO__xAny(l_layerHashtableCanBeNull, Layer__sget_ID());
         if ((jexc ~= 0)) {
             break;
         }
@@ -94,8 +94,8 @@ Global LevelLayersFinder__sv_instance = 0;
         if ((jexc ~= 0)) {
             break;
         }
-        if ((~~ jm_contains_1__hO(l_list, l_cachedIntegerCanBeNull))) {
-            jm_add_1__hO(l_list, l_cachedIntegerCanBeNull);
+        if ((~~ jm_contains_1__hO__xInteger(l_list, l_cachedIntegerCanBeNull))) {
+            jm_add_1__hO__xInteger(l_list, l_cachedIntegerCanBeNull);
             if ((jexc ~= 0)) {
                 break;
             }
@@ -121,13 +121,13 @@ Global LevelLayersFinder__sv_instance = 0;
 ! jcall Object__clinit 0
 ! jcall Object__init_0 1
 ! jcall SmallIntegerSingletonFactory__s_getInstance_0 0
-! jcall jm_add_1__hO 2
-! jcall jm_contains_1__hO 2
+! jcall jm_add_1__hO__xInteger 2
+! jcall jm_contains_1__hO__xInteger 2
 ! jcall jm_getAt_1__hI 2
-! jcall jm_get_1__hO 2
-! jcall jm_hasMoreElements_1__hO 2
+! jcall jm_get_1__hO__xAny 2
+! jcall jm_hasMoreElements_1__hO__xEnumeration 2
 ! jcall jm_intValue_0 1
 ! jcall jm_keys_0 1
-! jcall jm_nextElement_1__hO 2
+! jcall jm_nextElement_1__hO__xEnumeration 2
 ! jcall jnew 2
 

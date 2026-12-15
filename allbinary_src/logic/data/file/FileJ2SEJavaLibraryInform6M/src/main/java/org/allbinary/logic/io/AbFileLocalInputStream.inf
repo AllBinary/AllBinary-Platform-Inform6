@@ -19,7 +19,7 @@ Global AbFileLocalInputStream__sinit = 0;
 ! jfn AbFileLocalInputStream__init_1 2
 [ AbFileLocalInputStream__init_1 this p_file l_file;
     l_file = p_file;
-    AbFileInputStream__init_1(this, jm_getPath_0(AbFileNativeUtil__s_get_1__hO(l_file)));
+    AbFileInputStream__init_1(this, jm_getPath_0(AbFileNativeUtil__s_get_1__hO__xAbFile(l_file)));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -43,7 +43,7 @@ Global AbFileLocalInputStream__sinit = 0;
 ! jcall AbFileLocalInputStream__clinit 0
 ! jcall AbFileLocalInputStream__initFields 1
 ! jcall AbFileLocalInputStream__init_1 2
-! jcall AbFileNativeUtil__s_get_1__hO 1
+! jcall AbFileNativeUtil__s_get_1__hO__xAbFile 1
 ! jcall jm_getPath_0 1
 ! jcall jnew 2
 

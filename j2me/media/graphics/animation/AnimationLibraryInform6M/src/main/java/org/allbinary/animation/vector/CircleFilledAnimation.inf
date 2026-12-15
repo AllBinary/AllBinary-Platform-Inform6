@@ -29,7 +29,7 @@ Global CircleFilledAnimation__sinit = 0;
     CircleFilledAnimation__initFields(this);
     CircleFilledAnimation__uset_width(this, l_width);
     CircleFilledAnimation__uset_height(this, l_height);
-    jm_setBasicColorP_1__hO(this, l_basicColor);
+    jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -77,7 +77,7 @@ Global CircleFilledAnimation__sinit = 0;
 ! jfn CircleFilledAnimation__m_setBasicColorP_1__pO 2
 [ CircleFilledAnimation__m_setBasicColorP_1__pO this p_basicColor l_basicColor;
     l_basicColor = p_basicColor;
-    Animation__m_setBasicColorP_1__hO(this, l_basicColor);
+    Animation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -87,7 +87,7 @@ Global CircleFilledAnimation__sinit = 0;
 ! jcall Animation__clinit 0
 ! jcall Animation__init_0 1
 ! jcall Animation__m_getBasicColorP_0 1
-! jcall Animation__m_setBasicColorP_1__hO 2
+! jcall Animation__m_setBasicColorP_1__hO__xBasicColor 2
 ! jcall CircleFilledAnimation__clinit 0
 ! jcall CircleFilledAnimation__initFields 1
 ! jcall CircleFilledAnimation__init_3 4
@@ -100,6 +100,6 @@ Global CircleFilledAnimation__sinit = 0;
 ! jcall jm_getBasicColorP_0 1
 ! jcall jm_getColor_0 1
 ! jcall jm_setBasicColorP3_3__hOOI 4
-! jcall jm_setBasicColorP_1__hO 2
+! jcall jm_setBasicColorP_1__hO__xBasicColor 2
 ! jcall jnew 2
 

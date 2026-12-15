@@ -74,7 +74,7 @@ Global LayerUtil__sv_HASHTABLE = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), l_hashtable));
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), l_hashtable));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -136,7 +136,7 @@ Global LayerUtil__sv_HASHTABLE = 0;
 ! jcall jm_append_1__hS 2
 ! jcall jm_appendint_1__hI 2
 ! jcall jm_toString_0 1
-! jcall jm_toString_1__hO 2
+! jcall jm_toString_1__hO__xABHashtable 2
 ! jcall jnew 2
 ! jcall jr_lit 1
 ! jcall jr_str 1

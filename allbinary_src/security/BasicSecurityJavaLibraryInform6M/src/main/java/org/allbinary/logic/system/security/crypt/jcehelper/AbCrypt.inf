@@ -57,7 +57,7 @@ Global AbCrypt__sinit = 0;
     }
     while (1) {
         while (1) {
-            Security__s_addProvider_1__hO(BouncyCastleProvider__new_0());
+            Security__s_addProvider_1__hO__xBouncyCastleProvider(BouncyCastleProvider__new_0());
             if ((jexc ~= 0)) {
                 break;
             }
@@ -86,7 +86,7 @@ Global AbCrypt__sinit = 0;
         if ((jexc ~= 0)) {
             break;
         }
-        l_secretKey = jm_generateSecret_1__hO(l_keyFactory, l_keySpec);
+        l_secretKey = jm_generateSecret_1__hO__xKeySpec(l_keyFactory, l_keySpec);
         if ((jexc ~= 0)) {
             break;
         }
@@ -183,14 +183,14 @@ Global AbCrypt__sinit = 0;
 ! jcall PreLogUtil__s_putOE_4__hSOSU 4
 ! jcall SecretComposite__new_3 3
 ! jcall SecretKeyFactory__s_getInstance_1__hS 1
-! jcall Security__s_addProvider_1__hO 1
+! jcall Security__s_addProvider_1__hO__xBouncyCastleProvider 1
 ! jcall TsUtil__s_getInstance_0 0
 ! jcall jgetf_EXCEPTION 1
 ! jcall jgetf_INIT 1
 ! jcall jgetf_NULL_BYTE_ARRAY 1
 ! jcall jm_decrypt_1__hA 2
 ! jcall jm_encrypt_1__hA 2
-! jcall jm_generateSecret_1__hO 2
+! jcall jm_generateSecret_1__hO__xKeySpec 2
 ! jcall jm_getByteArray_1__hS 2
 ! jcall jm_getInstance_2__hSA 3
 ! jcall jnew 2

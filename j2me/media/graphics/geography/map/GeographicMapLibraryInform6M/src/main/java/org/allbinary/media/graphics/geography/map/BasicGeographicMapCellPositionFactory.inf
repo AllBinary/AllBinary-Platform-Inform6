@@ -160,7 +160,7 @@ Global BasicGeographicMapCellPositionFactory__sinit = 0;
                 if ((jexc ~= 0)) {
                     break;
                 }
-                jm_visit_2__hOO(l_geographicMapCelPositionFactoryInitVisitorInterface, l_tiledLayer, l_cellPosition);
+                jm_visit_2__hOO__xAllBinaryTiledLayer_GeographicMapCellPosition(l_geographicMapCelPositionFactoryInitVisitorInterface, l_tiledLayer, l_cellPosition);
                 if ((jexc ~= 0)) {
                     break;
                 }
@@ -288,7 +288,7 @@ Global BasicGeographicMapCellPositionFactory__sinit = 0;
 ! jcall jm_init_0 1
 ! jcall jm_put_4__hSOSU 5
 ! jcall jm_toString_0 1
-! jcall jm_visit_2__hOO 3
+! jcall jm_visit_2__hOO__xAllBinaryTiledLayer_GeographicMapCellPosition 3
 ! jcall jnew 2
 ! jcall jr_aget 2
 ! jcall jr_aset 3

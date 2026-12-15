@@ -48,7 +48,7 @@ Global ARectangleFilledAnimation__sinit = 0;
     l_graphics = p_graphics;
     l_unusedX = p_unusedX;
     l_unusedY = p_unusedY;
-    RectangleFilledAnimation__m_paintXY_3__hOII(this, l_graphics, ARectangleFilledAnimation__uget_x(this), ARectangleFilledAnimation__uget_y(this));
+    RectangleFilledAnimation__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, ARectangleFilledAnimation__uget_x(this), ARectangleFilledAnimation__uget_y(this));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -63,7 +63,7 @@ Global ARectangleFilledAnimation__sinit = 0;
 ! jcall BasicColorFactory__s_getInstance_0 0
 ! jcall RectangleFilledAnimation__clinit 0
 ! jcall RectangleFilledAnimation__init_3 4
-! jcall RectangleFilledAnimation__m_paintXY_3__hOII 4
+! jcall RectangleFilledAnimation__m_paintXY_3__hOII__xGraphics_int_int 4
 ! jcall jgetf_BLACK 1
 ! jcall jnew 2
 

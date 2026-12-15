@@ -42,7 +42,7 @@ Global WaypointEventHandler__sinit = 0;
     l_eventObject = p_eventObject;
     l_eventListenerInterface = p_eventListenerInterface;
     l_waypointEventListenerInterface = (l_eventListenerInterface);
-    jm_onWaypointEvent_1__hO(l_waypointEventListenerInterface, l_eventObject);
+    jm_onWaypointEvent_1__hO__xRTSLayerEvent(l_waypointEventListenerInterface, l_eventObject);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -54,6 +54,6 @@ Global WaypointEventHandler__sinit = 0;
 ! jcall WaypointEventHandler__clinit 0
 ! jcall WaypointEventHandler__initFields 1
 ! jcall WaypointEventHandler__init_0 1
-! jcall jm_onWaypointEvent_1__hO 2
+! jcall jm_onWaypointEvent_1__hO__xRTSLayerEvent 2
 ! jcall jnew 2
 

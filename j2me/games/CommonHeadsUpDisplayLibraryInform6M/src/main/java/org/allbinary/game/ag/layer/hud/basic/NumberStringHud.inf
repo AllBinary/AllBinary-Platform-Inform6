@@ -72,11 +72,11 @@ Global NumberStringHud__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    NumberStringHud__uset_offset(this, (jm_stringWidth_1__hS(l_font, NumberStringHud__uget_prependString(this)) + MyFontProcessor__s_defaultCharWidth_1__hO(l_font)));
+    NumberStringHud__uset_offset(this, (jm_stringWidth_1__hS(l_font, NumberStringHud__uget_prependString(this)) + MyFontProcessor__s_defaultCharWidth_1__hO__xFont(l_font)));
     if ((jexc ~= 0)) {
         return 0;
     }
-    BasicHud__m_updateMeasurement_1__hO(this, l_graphics);
+    BasicHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -142,7 +142,7 @@ Global NumberStringHud__sinit = 0;
     l_graphics = p_graphics;
     l_x = p_x;
     l_y = p_y;
-    jm_process_1__hO(NumberStringHud__uget_myFontProcessor(this), l_graphics);
+    jm_process_1__hO__xGraphics(NumberStringHud__uget_myFontProcessor(this), l_graphics);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -175,8 +175,8 @@ Global NumberStringHud__sinit = 0;
 ! jcall BasicHud__clinit 0
 ! jcall BasicHud__init_4 5
 ! jcall BasicHud__m_paintDX_8__hOAIIAIII 9
-! jcall BasicHud__m_updateMeasurement_1__hO 2
-! jcall MyFontProcessor__s_defaultCharWidth_1__hO 1
+! jcall BasicHud__m_updateMeasurement_1__hO__xGraphics 2
+! jcall MyFontProcessor__s_defaultCharWidth_1__hO__xFont 1
 ! jcall NumberStringHud__clinit 0
 ! jcall NumberStringHud__initFields 1
 ! jcall NumberStringHud__init_6 7
@@ -208,7 +208,7 @@ Global NumberStringHud__sinit = 0;
 ! jcall jm_getCharArray_1__hI 2
 ! jcall jm_getCurrentTotalDigits_0 1
 ! jcall jm_getFont_0 1
-! jcall jm_process_1__hO 2
+! jcall jm_process_1__hO__xGraphics 2
 ! jcall jm_setBasicColorP_2__hOU 3
 ! jcall jm_set_1__hI 2
 ! jcall jm_stringWidth_1__hS 2

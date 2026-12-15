@@ -116,7 +116,7 @@ Global RunnableCanvas__sinit = 0;
         return 0;
     }
     if ((l_commandListener ~= 0)) {
-        jm_initCommands_1__hO(this, l_commandListener);
+        jm_initCommands_1__hO__xCommandListener(this, l_commandListener);
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -524,7 +524,7 @@ Global RunnableCanvas__sinit = 0;
 ! jcall jm_delete_2__hII 3
 ! jcall jm_getCustomCommandListener_0 1
 ! jcall jm_getElapsedTNT_0 1
-! jcall jm_initCommands_1__hO 2
+! jcall jm_initCommands_1__hO__xCommandListener 2
 ! jcall jm_isPausable_0 1
 ! jcall jm_isPaused_0 1
 ! jcall jm_isRunning_0 1

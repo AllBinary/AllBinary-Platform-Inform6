@@ -73,7 +73,7 @@ Global LayerProcessor__sinit = 0;
     return 0;
 ];
 ! jfn LayerProcessor__m_process_1__pO 2
-[ LayerProcessor__m_process_1__pO this p_allBinaryLayerManager l_allBinaryLayerManager l_layerManager l_size l_index jfirst_N69925;
+[ LayerProcessor__m_process_1__pO this p_allBinaryLayerManager l_allBinaryLayerManager l_layerManager l_size l_index jfirst_N69940;
     l_allBinaryLayerManager = p_allBinaryLayerManager;
     l_layerManager = jm_getLayerManager_0(this);
     if ((jexc ~= 0)) {
@@ -84,16 +84,16 @@ Global LayerProcessor__sinit = 0;
         return 0;
     }
     l_index = 0;
-    jfirst_N69925 = 1;
+    jfirst_N69940 = 1;
     while (1) {
-        if ((~~ jfirst_N69925)) {
+        if ((~~ jfirst_N69940)) {
             l_index = (l_index + 1);
         }
-        jfirst_N69925 = 0;
+        jfirst_N69940 = 0;
         if ((~~ (l_index < l_size))) {
             break;
         }
-        jm_processAt_3__hOOI(this, l_allBinaryLayerManager, jm_getLayerAt_1__hI(l_layerManager, l_index), l_index);
+        jm_processAt_3__hOOI__xAllBinaryLayerManager_AllBinaryLayer_int(this, l_allBinaryLayerManager, jm_getLayerAt_1__hI(l_layerManager, l_index), l_index);
         if ((jexc ~= 0)) {
             break;
         }
@@ -119,7 +119,7 @@ Global LayerProcessor__sinit = 0;
 ! jcall jm_getLayerAt_1__hI 2
 ! jcall jm_getLayerManager_0 1
 ! jcall jm_getSize_0 1
-! jcall jm_processAt_3__hOOI 4
+! jcall jm_processAt_3__hOOI__xAllBinaryLayerManager_AllBinaryLayer_int 4
 ! jcall jnew 2
 ! jcall jthrow 1
 

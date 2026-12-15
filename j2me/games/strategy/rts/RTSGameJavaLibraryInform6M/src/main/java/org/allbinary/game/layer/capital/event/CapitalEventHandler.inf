@@ -42,7 +42,7 @@ Global CapitalEventHandler__sinit = 0;
     l_eventObject = p_eventObject;
     l_eventListenerInterface = p_eventListenerInterface;
     l_capitalEventListenerInterface = (l_eventListenerInterface);
-    jm_onCapitalChangeEvent_1__hO(l_capitalEventListenerInterface, l_eventObject);
+    jm_onCapitalChangeEvent_1__hO__xCapitalEvent(l_capitalEventListenerInterface, l_eventObject);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -54,6 +54,6 @@ Global CapitalEventHandler__sinit = 0;
 ! jcall CapitalEventHandler__clinit 0
 ! jcall CapitalEventHandler__initFields 1
 ! jcall CapitalEventHandler__init_0 1
-! jcall jm_onCapitalChangeEvent_1__hO 2
+! jcall jm_onCapitalChangeEvent_1__hO__xCapitalEvent 2
 ! jcall jnew 2
 

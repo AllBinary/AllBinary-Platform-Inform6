@@ -43,7 +43,7 @@ Global CompleteMotionGestureInputEvent__sinit = 0;
         return 0;
     }
     while (1) {
-        jm_setMotionGestureInput_1__hO(this, l_motionGestureInput);
+        jm_setMotionGestureInput_1__hO__xMotionGestureInput(this, l_motionGestureInput);
         if ((jexc ~= 0)) {
             break;
         }
@@ -124,7 +124,7 @@ Global CompleteMotionGestureInputEvent__sinit = 0;
 ! jcall jgetf_EXCEPTION 1
 ! jcall jgetf_NO_MOTION 1
 ! jcall jm_put_4__hSOSU 5
-! jcall jm_setMotionGestureInput_1__hO 2
+! jcall jm_setMotionGestureInput_1__hO__xMotionGestureInput 2
 ! jcall jm_setName_1__hS 2
 ! jcall jnew 2
 ! jcall jr_catch 1

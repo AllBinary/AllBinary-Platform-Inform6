@@ -68,7 +68,7 @@ Global ImageScaleUtil__sv_instance = 0;
     l_scaleNominatorY = p_scaleNominatorY;
     l_scaleDenominatorY = p_scaleDenominatorY;
     l_cached = p_cached;
-    return jm_createImage3_8__hOODDDDZZ(this, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1);
+    return jm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean(this, l_imageCache, l_originalImage, l_scaleNominatorX, l_scaleDenominatorX, l_scaleNominatorY, l_scaleDenominatorY, l_cached, 1);
     return 0;
     return 0;
 ];
@@ -93,6 +93,6 @@ Global ImageScaleUtil__sv_instance = 0;
 ! jcall ImageScaleUtil__sget_instance 0
 ! jcall Object__clinit 0
 ! jcall Object__init_0 1
-! jcall jm_createImage3_8__hOODDDDZZ 9
+! jcall jm_createImage3_8__hOODDDDZZ__xImageCache_Image_float_float_float_float_boolean_boolean 9
 ! jcall jnew 2
 

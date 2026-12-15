@@ -34,7 +34,7 @@ Global NoZBasicConstantVelocityMovement__sinit = 0;
         return 0;
     }
     NoZBasicConstantVelocityMovement__initFields(this);
-    jm_setSpeedBasicDecimal_1__hO(this, l_basicDecimal);
+    jm_setSpeedBasicDecimal_1__hO__xBasicDecimal(this, l_basicDecimal);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -169,7 +169,7 @@ Global NoZBasicConstantVelocityMovement__sinit = 0;
 ! jcall jm_getVelocityXBasicDecimalP_0 1
 ! jcall jm_getVelocityYBasicDecimalP_0 1
 ! jcall jm_moveDXYZ_3__hIII 4
-! jcall jm_setSpeedBasicDecimal_1__hO 2
+! jcall jm_setSpeedBasicDecimal_1__hO__xBasicDecimal 2
 ! jcall jm_setVelocityWithBigDecimal_3__hOUU 4
 ! jcall jm_toString_0 1
 ! jcall jm_zero_0 1

@@ -89,7 +89,7 @@ Global RaceTracksPathPrinter__sinit = 0;
         if ((jexc ~= 0)) {
             break;
         }
-        jm_printPath_1__hO(this, jm_get_1__hI(l_list, l_index));
+        jm_printPath_1__hO__xBasicArrayList(this, jm_get_1__hI(l_list, l_index));
         if ((jexc ~= 0)) {
             break;
         }
@@ -116,7 +116,7 @@ Global RaceTracksPathPrinter__sinit = 0;
 ! jcall jm_append_1__hS 2
 ! jcall jm_appendint_1__hI 2
 ! jcall jm_get_1__hI 2
-! jcall jm_printPath_1__hO 2
+! jcall jm_printPath_1__hO__xBasicArrayList 2
 ! jcall jm_size_0 1
 ! jcall jm_toString_0 1
 ! jcall jnew 2

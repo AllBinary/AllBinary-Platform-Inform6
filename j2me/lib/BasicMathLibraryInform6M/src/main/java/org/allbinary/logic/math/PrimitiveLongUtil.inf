@@ -42,7 +42,7 @@ Global PrimitiveLongUtil__sinit = 0;
         if ((jexc ~= 0)) {
             return 0;
         }
-        jm_put_4__hSOSO(l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_primitiveLongUtil, jgetf_CONSTRUCTOR(l_commonStrings), Exception__new_1(jr_str(jr_lit(jls_92c0befb64306f00))));
+        jm_put_4__hSOSO__xString_PrimitiveLongUtil_String_Exception(l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_primitiveLongUtil, jgetf_CONSTRUCTOR(l_commonStrings), Exception__new_1(jr_str(jr_lit(jls_92c0befb64306f00))));
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -184,7 +184,7 @@ Global PrimitiveLongUtil__sinit = 0;
 ! jcall jidiv 2
 ! jcall jirem 2
 ! jcall jm_getTotalDigits_1__hI 2
-! jcall jm_put_4__hSOSO 5
+! jcall jm_put_4__hSOSO__xString_PrimitiveLongUtil_String_Exception 5
 ! jcall jm_setCurrentTotalDigits_1__hI 2
 ! jcall jnew 2
 ! jcall jr_aget 2

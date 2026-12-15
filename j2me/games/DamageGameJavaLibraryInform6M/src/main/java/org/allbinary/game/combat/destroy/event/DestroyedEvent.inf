@@ -33,7 +33,7 @@ Global DestroyedEvent__sinit = 0;
         return 0;
     }
     DestroyedEvent__initFields(this);
-    jm_setAllBinaryGameCanvas_1__hO(this, l_combatGameCanvas);
+    jm_setAllBinaryGameCanvas_1__hO__xAllBinaryGameCanvas(this, l_combatGameCanvas);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -126,7 +126,7 @@ Global DestroyedEvent__sinit = 0;
 ! jcall StringUtil__s_getInstance_0 0
 ! jcall jm_append_1__hS 2
 ! jcall jm_getAllBinaryGameCanvas_0 1
-! jcall jm_setAllBinaryGameCanvas_1__hO 2
+! jcall jm_setAllBinaryGameCanvas_1__hO__xAllBinaryGameCanvas 2
 ! jcall jm_toString_0 1
 ! jcall jm_toString_1__hO 2
 ! jcall jnew 2

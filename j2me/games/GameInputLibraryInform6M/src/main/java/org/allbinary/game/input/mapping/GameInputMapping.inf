@@ -38,7 +38,7 @@ Global GameInputMapping__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_setGameKey_1__hO(this, l_gameKey);
+    jm_setGameKey_1__hO__xGameKey(this, l_gameKey);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -94,7 +94,7 @@ Global GameInputMapping__sinit = 0;
 ! jcall Object__init_0 1
 ! jcall StringUtil__s_getInstance_0 0
 ! jcall jgetf_EMPTY_STRING 1
-! jcall jm_setGameKey_1__hO 2
+! jcall jm_setGameKey_1__hO__xGameKey 2
 ! jcall jm_setName_1__hS 2
 ! jcall jnew 2
 

@@ -39,7 +39,7 @@ Global TerrainPatrolAI__sinit = 0;
         return 0;
     }
     TerrainPatrolAI__initFields(this);
-    jm_addListener_1__hO(TerrainEventHandler__s_getInstance_1__hO(l_ownerLayerInterface), TerrainPatrolAI__uget_terrainEventListener(this));
+    jm_addListener_1__hO(TerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer(l_ownerLayerInterface), TerrainPatrolAI__uget_terrainEventListener(this));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -75,7 +75,7 @@ Global TerrainPatrolAI__sinit = 0;
     return 0;
 ];
 ! jfn TerrainPatrolAI__m_changeDirectionIfCliffReached_0 1
-[ TerrainPatrolAI__m_changeDirectionIfCliffReached_0 this l_list l_size l_index jfirst_N71593 l_terrainEvent l_basicTerrainInfo l_angle;
+[ TerrainPatrolAI__m_changeDirectionIfCliffReached_0 this l_list l_size l_index jfirst_N71651 l_terrainEvent l_basicTerrainInfo l_angle;
     l_list = jm_getList_0(TerrainPatrolAI__uget_terrainEventListener(this));
     if ((jexc ~= 0)) {
         return 0;
@@ -85,12 +85,12 @@ Global TerrainPatrolAI__sinit = 0;
         return 0;
     }
     l_index = 0;
-    jfirst_N71593 = 1;
+    jfirst_N71651 = 1;
     while (1) {
-        if ((~~ jfirst_N71593)) {
+        if ((~~ jfirst_N71651)) {
             l_index = (l_index + 1);
         }
-        jfirst_N71593 = 0;
+        jfirst_N71651 = 0;
         if ((~~ (l_index < l_size))) {
             break;
         }
@@ -134,7 +134,7 @@ Global TerrainPatrolAI__sinit = 0;
 ! jcall PacePatrolAI__init_3 4
 ! jcall PacePatrolAI__m_update_0 1
 ! jcall TerrainEventCircularStaticPool__s_getInstance_0 0
-! jcall TerrainEventHandler__s_getInstance_1__hO 1
+! jcall TerrainEventHandler__s_getInstance_1__hO__xAllBinaryLayer 1
 ! jcall TerrainEventListener__new_0 0
 ! jcall TerrainPatrolAI__clinit 0
 ! jcall TerrainPatrolAI__initFields 1

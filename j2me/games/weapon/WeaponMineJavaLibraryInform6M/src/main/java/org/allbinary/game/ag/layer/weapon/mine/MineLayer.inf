@@ -67,7 +67,7 @@ Global MineLayer__sv_NAME = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_addListener_1__hO(MineLayer__uget_viewPositionEventHandler(this), this);
+    jm_addListener_1__hO__xAllBinaryLayer(MineLayer__uget_viewPositionEventHandler(this), this);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -140,7 +140,7 @@ Global MineLayer__sv_NAME = 0;
 ! jcall ViewPositionEventHandler__s_getInstance_0 0
 ! jcall jgetf_RESOURCE 1
 ! jcall jgetf_ZERO_ZERO 1
-! jcall jm_addListener_1__hO 2
+! jcall jm_addListener_1__hO__xAllBinaryLayer 2
 ! jcall jm_add_1__hU 2
 ! jcall jm_getInitDamage_0 1
 ! jcall jm_getInstance_1__hI 2

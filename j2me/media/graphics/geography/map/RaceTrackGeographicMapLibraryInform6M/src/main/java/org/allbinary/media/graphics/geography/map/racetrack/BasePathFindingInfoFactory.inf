@@ -46,7 +46,7 @@ Global BasePathFindingInfoFactory__sinit = 0;
     l_geographicMapInterface = p_geographicMapInterface;
     l_pathFindingInfo = p_pathFindingInfo;
     l_mapArray = p_mapArray;
-    jm_visit_1__hO(jm_getGeographicMapCellPositionFactory_0(l_geographicMapInterface), RaceTrackGeographicMapCellPositionFactoryInitVisitor__new_4(this, l_geographicMapInterface, l_pathFindingInfo, l_mapArray));
+    jm_visit_1__hO__xRaceTrackGeographicMapCellPositionFactoryInitVisitor(jm_getGeographicMapCellPositionFactory_0(l_geographicMapInterface), RaceTrackGeographicMapCellPositionFactoryInitVisitor__new_4(this, l_geographicMapInterface, l_pathFindingInfo, l_mapArray));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -57,7 +57,7 @@ Global BasePathFindingInfoFactory__sinit = 0;
 [ BasePathFindingInfoFactory__m_addStartPathFindingNode_2__pOO this p_pathFindingInfo p_startGeographicMapCellPosition l_pathFindingInfo l_startGeographicMapCellPosition;
     l_pathFindingInfo = p_pathFindingInfo;
     l_startGeographicMapCellPosition = p_startGeographicMapCellPosition;
-    jm_addStartPathFindingNode_1__hO(l_pathFindingInfo, PathFindingNode__new_2(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()), l_startGeographicMapCellPosition));
+    jm_addStartPathFindingNode_1__hO__xPathFindingNode(l_pathFindingInfo, PathFindingNode__new_2(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()), l_startGeographicMapCellPosition));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -68,7 +68,7 @@ Global BasePathFindingInfoFactory__sinit = 0;
 [ BasePathFindingInfoFactory__m_addEndPathFindingNode_2__pOO this p_pathFindingInfo p_endGeographicMapCellPosition l_pathFindingInfo l_endGeographicMapCellPosition;
     l_pathFindingInfo = p_pathFindingInfo;
     l_endGeographicMapCellPosition = p_endGeographicMapCellPosition;
-    jm_addEndPathFindingNode_1__hO(l_pathFindingInfo, PathFindingNode__new_2(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()), l_endGeographicMapCellPosition));
+    jm_addEndPathFindingNode_1__hO__xPathFindingNode(l_pathFindingInfo, PathFindingNode__new_2(jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()), l_endGeographicMapCellPosition));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -105,8 +105,8 @@ Global RaceTrackGeographicMapCellPositionFactoryInitVisitor__sinit = 0;
     return 0;
     return 0;
 ];
-! jfn BasePathFindingInfoFactory__init_4 5
-[ BasePathFindingInfoFactory__init_4 this p_pathFindingInfoFactory p_geographicMapInterface p_pathFindingInfo p_mapArray l_pathFindingInfoFactory l_geographicMapInterface l_pathFindingInfo l_mapArray l_raceTrackGeographicMapCellTypeFactory;
+! jfn RaceTrackGeographicMapCellPositionFactoryInitVisitor__init_4 5
+[ RaceTrackGeographicMapCellPositionFactoryInitVisitor__init_4 this p_pathFindingInfoFactory p_geographicMapInterface p_pathFindingInfo p_mapArray l_pathFindingInfoFactory l_geographicMapInterface l_pathFindingInfo l_mapArray l_raceTrackGeographicMapCellTypeFactory;
     l_pathFindingInfoFactory = p_pathFindingInfoFactory;
     l_geographicMapInterface = p_geographicMapInterface;
     l_pathFindingInfo = p_pathFindingInfo;
@@ -115,39 +115,39 @@ Global RaceTrackGeographicMapCellPositionFactoryInitVisitor__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    BasePathFindingInfoFactory__initFields(this);
-    BasePathFindingInfoFactory__uset_pathFindingInfoFactory(this, l_pathFindingInfoFactory);
-    BasePathFindingInfoFactory__uset_geographicMapInterface(this, l_geographicMapInterface);
-    BasePathFindingInfoFactory__uset_pathFindingInfo(this, l_pathFindingInfo);
-    BasePathFindingInfoFactory__uset_mapArray(this, l_mapArray);
+    RaceTrackGeographicMapCellPositionFactoryInitVisitor__initFields(this);
+    RaceTrackGeographicMapCellPositionFactoryInitVisitor__uset_pathFindingInfoFactory(this, l_pathFindingInfoFactory);
+    RaceTrackGeographicMapCellPositionFactoryInitVisitor__uset_geographicMapInterface(this, l_geographicMapInterface);
+    RaceTrackGeographicMapCellPositionFactoryInitVisitor__uset_pathFindingInfo(this, l_pathFindingInfo);
+    RaceTrackGeographicMapCellPositionFactoryInitVisitor__uset_mapArray(this, l_mapArray);
     l_raceTrackGeographicMapCellTypeFactory = jm_getGeographicMapCellTypeFactory_0(l_geographicMapInterface);
     if ((jexc ~= 0)) {
         return 0;
     }
-    BasePathFindingInfoFactory__uset_startLineId(this, jm_getStartType_0(l_raceTrackGeographicMapCellTypeFactory));
+    RaceTrackGeographicMapCellPositionFactoryInitVisitor__uset_startLineId(this, jm_getStartType_0(l_raceTrackGeographicMapCellTypeFactory));
     if ((jexc ~= 0)) {
         return 0;
     }
-    BasePathFindingInfoFactory__uset_finishLineId(this, jm_getEndType_0(l_raceTrackGeographicMapCellTypeFactory));
+    RaceTrackGeographicMapCellPositionFactoryInitVisitor__uset_finishLineId(this, jm_getEndType_0(l_raceTrackGeographicMapCellTypeFactory));
     if ((jexc ~= 0)) {
         return 0;
     }
     return 0;
     return 0;
 ];
-! jfn BasePathFindingInfoFactory__new_4 4
-[ BasePathFindingInfoFactory__new_4 p_pathFindingInfoFactory p_geographicMapInterface p_pathFindingInfo p_mapArray this;
-    BasePathFindingInfoFactory__clinit();
-    this = jnew(jcid_BasePathFindingInfoFactory, jsize_BasePathFindingInfoFactory);
-    BasePathFindingInfoFactory__init_4(this, p_pathFindingInfoFactory, p_geographicMapInterface, p_pathFindingInfo, p_mapArray);
+! jfn RaceTrackGeographicMapCellPositionFactoryInitVisitor__new_4 4
+[ RaceTrackGeographicMapCellPositionFactoryInitVisitor__new_4 p_pathFindingInfoFactory p_geographicMapInterface p_pathFindingInfo p_mapArray this;
+    RaceTrackGeographicMapCellPositionFactoryInitVisitor__clinit();
+    this = jnew(jcid_RaceTrackGeographicMapCellPositionFactoryInitVisitor, jsize_RaceTrackGeographicMapCellPositionFactoryInitVisitor);
+    RaceTrackGeographicMapCellPositionFactoryInitVisitor__init_4(this, p_pathFindingInfoFactory, p_geographicMapInterface, p_pathFindingInfo, p_mapArray);
     if ((jexc ~= 0)) {
         return 0;
     }
     return this;
     return 0;
 ];
-! jfn BasePathFindingInfoFactory__m_visit_2__pOO 3
-[ BasePathFindingInfoFactory__m_visit_2__pOO this p_tiledLayer p_cellPosition l_tiledLayer l_cellPosition l_row l_column l_cellTypeId l_geographicCellType l_raceTrackGeographicMapCellTypeFactory l_geographicMapCellTypeFactory l_e l_commonSeps;
+! jfn RaceTrackGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO 3
+[ RaceTrackGeographicMapCellPositionFactoryInitVisitor__m_visit_2__pOO this p_tiledLayer p_cellPosition l_tiledLayer l_cellPosition l_row l_column l_cellTypeId l_geographicCellType l_raceTrackGeographicMapCellTypeFactory l_geographicMapCellTypeFactory l_e l_commonSeps;
     l_tiledLayer = p_tiledLayer;
     l_cellPosition = p_cellPosition;
     l_row = jm_getRow_0(l_cellPosition);
@@ -159,35 +159,35 @@ Global RaceTrackGeographicMapCellPositionFactoryInitVisitor__sinit = 0;
         return 0;
     }
     while (1) {
-        l_cellTypeId = jr_aget(jr_aget(BasePathFindingInfoFactory__uget_mapArray(this), l_row), l_column);
+        l_cellTypeId = jr_aget(jr_aget(RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_mapArray(this), l_row), l_column);
         if ((jexc ~= 0)) {
             break;
         }
-        l_geographicCellType = jm_getCellTypeFromMapCellTypeInt_1__hI(BasePathFindingInfoFactory__uget_geographicMapInterface(this), l_cellTypeId);
+        l_geographicCellType = jm_getCellTypeFromMapCellTypeInt_1__hI(RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_geographicMapInterface(this), l_cellTypeId);
         if ((jexc ~= 0)) {
             break;
         }
-        if ((l_geographicCellType == BasePathFindingInfoFactory__uget_startLineId(this))) {
-            jm_addStartPathFindingNode_2__hOO(BasePathFindingInfoFactory__uget_pathFindingInfoFactory(this), BasePathFindingInfoFactory__uget_pathFindingInfo(this), l_cellPosition);
+        if ((l_geographicCellType == RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_startLineId(this))) {
+            jm_addStartPathFindingNode_2__hOO(RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_pathFindingInfoFactory(this), RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_pathFindingInfo(this), l_cellPosition);
             if ((jexc ~= 0)) {
                 break;
             }
         }
-        if ((l_geographicCellType == BasePathFindingInfoFactory__uget_finishLineId(this))) {
-            if ((l_geographicCellType == BasePathFindingInfoFactory__uget_startLineId(this))) {
-                jm_addEndPathFindingNode_2__hOU(BasePathFindingInfoFactory__uget_pathFindingInfoFactory(this), BasePathFindingInfoFactory__uget_pathFindingInfo(this), jm_getInstance_7__hOIIIIII(jm_getGeographicMapCellPositionFactoryInterface_0(BasePathFindingInfoFactory__uget_geographicMapInterface(this)), BasePathFindingInfoFactory__uget_geographicMapInterface(this), jm_getColumn_0(l_cellPosition), jm_getRow_0(l_cellPosition), jm_getColumns_0(l_tiledLayer), jm_getRows_0(l_tiledLayer), jm_getCellWidth_0(l_tiledLayer), jm_getCellHeight_0(l_tiledLayer)));
+        if ((l_geographicCellType == RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_finishLineId(this))) {
+            if ((l_geographicCellType == RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_startLineId(this))) {
+                jm_addEndPathFindingNode_2__hOU(RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_pathFindingInfoFactory(this), RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_pathFindingInfo(this), jm_getInstance_7__hOIIIIII(jm_getGeographicMapCellPositionFactoryInterface_0(RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_geographicMapInterface(this)), RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_geographicMapInterface(this), jm_getColumn_0(l_cellPosition), jm_getRow_0(l_cellPosition), jm_getColumns_0(l_tiledLayer), jm_getRows_0(l_tiledLayer), jm_getCellWidth_0(l_tiledLayer), jm_getCellHeight_0(l_tiledLayer)));
                 if ((jexc ~= 0)) {
                     break;
                 }
             }
             else {
-                jm_addEndPathFindingNode_2__hOO(BasePathFindingInfoFactory__uget_pathFindingInfoFactory(this), BasePathFindingInfoFactory__uget_pathFindingInfo(this), l_cellPosition);
+                jm_addEndPathFindingNode_2__hOO(RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_pathFindingInfoFactory(this), RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_pathFindingInfo(this), l_cellPosition);
                 if ((jexc ~= 0)) {
                     break;
                 }
             }
         }
-        l_raceTrackGeographicMapCellTypeFactory = jm_getGeographicMapCellTypeFactory_0(BasePathFindingInfoFactory__uget_geographicMapInterface(this));
+        l_raceTrackGeographicMapCellTypeFactory = jm_getGeographicMapCellTypeFactory_0(RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_geographicMapInterface(this));
         if ((jexc ~= 0)) {
             break;
         }
@@ -196,7 +196,7 @@ Global RaceTrackGeographicMapCellPositionFactoryInitVisitor__sinit = 0;
             break;
         }
         if (jm_isPath_1__hU(l_raceTrackGeographicMapCellTypeFactory, jm_get_1__hI(l_geographicMapCellTypeFactory, l_geographicCellType))) {
-            jm_track_1__hO(RaceTrackRoadsGeographicMapCellHistoryFactory__s_getInstance_0(), l_cellPosition);
+            jm_track_1__hO__xGeographicMapCellPosition(RaceTrackRoadsGeographicMapCellHistoryFactory__s_getInstance_0(), l_cellPosition);
             if ((jexc ~= 0)) {
                 break;
             }
@@ -212,7 +212,7 @@ Global RaceTrackGeographicMapCellPositionFactoryInitVisitor__sinit = 0;
         if ((jexc ~= 0)) {
             return 0;
         }
-        jm_put_4__hSOSU(jgetf_logUtil(BasePathFindingInfoFactory__uget_pathFindingInfoFactory(this)), jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_BRACKET_OPEN(l_commonSeps)), l_row), jgetf_BRACKET_CLOSE(l_commonSeps)), jgetf_BRACKET_OPEN(l_commonSeps)), l_column), jr_str(jr_lit(jls_54fe39b27f9ec04e))), jr_alen(BasePathFindingInfoFactory__uget_mapArray(this))), jgetf_BRACKET_CLOSE(l_commonSeps)), jgetf_BRACKET_OPEN(l_commonSeps)), jr_alen(jr_aget(BasePathFindingInfoFactory__uget_mapArray(this), 0))), jgetf_BRACKET_CLOSE(l_commonSeps))), this, jr_str(jr_lit(jls_9de70f6546b2452f)), l_e);
+        jm_put_4__hSOSU(jgetf_logUtil(RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_pathFindingInfoFactory(this)), jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_BRACKET_OPEN(l_commonSeps)), l_row), jgetf_BRACKET_CLOSE(l_commonSeps)), jgetf_BRACKET_OPEN(l_commonSeps)), l_column), jr_str(jr_lit(jls_54fe39b27f9ec04e))), jr_alen(RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_mapArray(this))), jgetf_BRACKET_CLOSE(l_commonSeps)), jgetf_BRACKET_OPEN(l_commonSeps)), jr_alen(jr_aget(RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_mapArray(this), 0))), jgetf_BRACKET_CLOSE(l_commonSeps))), this, jr_str(jr_lit(jls_9de70f6546b2452f)), l_e);
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -232,20 +232,7 @@ Global RaceTrackGeographicMapCellPositionFactoryInitVisitor__sinit = 0;
 ! jcall BasePathFindingInfoFactory__clinit 0
 ! jcall BasePathFindingInfoFactory__initFields 1
 ! jcall BasePathFindingInfoFactory__init_0 1
-! jcall BasePathFindingInfoFactory__init_4 5
-! jcall BasePathFindingInfoFactory__uget_finishLineId 1
-! jcall BasePathFindingInfoFactory__uget_geographicMapInterface 1
-! jcall BasePathFindingInfoFactory__uget_mapArray 1
-! jcall BasePathFindingInfoFactory__uget_pathFindingInfo 1
-! jcall BasePathFindingInfoFactory__uget_pathFindingInfoFactory 1
-! jcall BasePathFindingInfoFactory__uget_startLineId 1
-! jcall BasePathFindingInfoFactory__uset_finishLineId 2
-! jcall BasePathFindingInfoFactory__uset_geographicMapInterface 2
 ! jcall BasePathFindingInfoFactory__uset_logUtil 2
-! jcall BasePathFindingInfoFactory__uset_mapArray 2
-! jcall BasePathFindingInfoFactory__uset_pathFindingInfo 2
-! jcall BasePathFindingInfoFactory__uset_pathFindingInfoFactory 2
-! jcall BasePathFindingInfoFactory__uset_startLineId 2
 ! jcall CommonSeps__s_getInstance_0 0
 ! jcall GeographicMapCellTypeFactory__s_getInstance_0 0
 ! jcall LogUtil__s_getInstance_0 0
@@ -253,7 +240,22 @@ Global RaceTrackGeographicMapCellPositionFactoryInitVisitor__sinit = 0;
 ! jcall Object__clinit 0
 ! jcall Object__init_0 1
 ! jcall PathFindingNode__new_2 2
+! jcall RaceTrackGeographicMapCellPositionFactoryInitVisitor__clinit 0
+! jcall RaceTrackGeographicMapCellPositionFactoryInitVisitor__initFields 1
+! jcall RaceTrackGeographicMapCellPositionFactoryInitVisitor__init_4 5
 ! jcall RaceTrackGeographicMapCellPositionFactoryInitVisitor__new_4 4
+! jcall RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_finishLineId 1
+! jcall RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_geographicMapInterface 1
+! jcall RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_mapArray 1
+! jcall RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_pathFindingInfo 1
+! jcall RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_pathFindingInfoFactory 1
+! jcall RaceTrackGeographicMapCellPositionFactoryInitVisitor__uget_startLineId 1
+! jcall RaceTrackGeographicMapCellPositionFactoryInitVisitor__uset_finishLineId 2
+! jcall RaceTrackGeographicMapCellPositionFactoryInitVisitor__uset_geographicMapInterface 2
+! jcall RaceTrackGeographicMapCellPositionFactoryInitVisitor__uset_mapArray 2
+! jcall RaceTrackGeographicMapCellPositionFactoryInitVisitor__uset_pathFindingInfo 2
+! jcall RaceTrackGeographicMapCellPositionFactoryInitVisitor__uset_pathFindingInfoFactory 2
+! jcall RaceTrackGeographicMapCellPositionFactoryInitVisitor__uset_startLineId 2
 ! jcall RaceTrackRoadsGeographicMapCellHistoryFactory__s_getInstance_0 0
 ! jcall RuntimeException__new_0 0
 ! jcall StringMaker__new_0 0
@@ -261,10 +263,10 @@ Global RaceTrackGeographicMapCellPositionFactoryInitVisitor__sinit = 0;
 ! jcall jgetf_BRACKET_OPEN 1
 ! jcall jgetf_NULL_OBJECT 1
 ! jcall jgetf_logUtil 1
-! jcall jm_addEndPathFindingNode_1__hO 2
+! jcall jm_addEndPathFindingNode_1__hO__xPathFindingNode 2
 ! jcall jm_addEndPathFindingNode_2__hOO 3
 ! jcall jm_addEndPathFindingNode_2__hOU 3
-! jcall jm_addStartPathFindingNode_1__hO 2
+! jcall jm_addStartPathFindingNode_1__hO__xPathFindingNode 2
 ! jcall jm_addStartPathFindingNode_2__hOO 3
 ! jcall jm_append_1__hS 2
 ! jcall jm_appendint_1__hI 2
@@ -285,8 +287,8 @@ Global RaceTrackGeographicMapCellPositionFactoryInitVisitor__sinit = 0;
 ! jcall jm_isPath_1__hU 2
 ! jcall jm_put_4__hSOSU 5
 ! jcall jm_toString_0 1
-! jcall jm_track_1__hO 2
-! jcall jm_visit_1__hO 2
+! jcall jm_track_1__hO__xGeographicMapCellPosition 2
+! jcall jm_visit_1__hO__xRaceTrackGeographicMapCellPositionFactoryInitVisitor 2
 ! jcall jnew 2
 ! jcall jr_aget 2
 ! jcall jr_alen 1

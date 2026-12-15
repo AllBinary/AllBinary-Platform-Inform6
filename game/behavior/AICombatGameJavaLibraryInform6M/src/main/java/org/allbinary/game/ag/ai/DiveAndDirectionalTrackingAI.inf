@@ -122,7 +122,7 @@ Global DiveAndDirectionalTrackingAI__sinit = 0;
         }
     }
     if ((~~ DiveAndDirectionalTrackingAI__uget_diveP(this))) {
-        jm_target_1__hO(this, l_allBinaryLayerManager);
+        jm_target_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager);
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -244,7 +244,7 @@ Global DiveAndDirectionalTrackingAI__sinit = 0;
             }
         }
         else {
-            jm_processAI_1__hO(DiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface(this), l_allBinaryLayerManager);
+            jm_processAI_1__hO__xAllBinaryLayerManager(DiveAndDirectionalTrackingAI__uget_artificialIntelligenceInterface(this), l_allBinaryLayerManager);
             if ((jexc ~= 0)) {
                 return 0;
             }
@@ -478,7 +478,7 @@ Global DiveAndDirectionalTrackingAI__sinit = 0;
 ! jfn DiveAndDirectionalTrackingAI__m_onMovement_1__pO 2
 [ DiveAndDirectionalTrackingAI__m_onMovement_1__pO this p_trackingEvent l_trackingEvent;
     l_trackingEvent = p_trackingEvent;
-    jm_add_1__hO(DiveAndDirectionalTrackingAI__uget_list(this), l_trackingEvent);
+    jm_add_1__hO__xTrackingEvent(DiveAndDirectionalTrackingAI__uget_list(this), l_trackingEvent);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -649,7 +649,7 @@ Global DiveAndDirectionalTrackingAI__sinit = 0;
 ! jcall jgetf_startTime 1
 ! jcall jm_abs_1__hI 2
 ! jcall jm_addListenerInterface_1__hO 2
-! jcall jm_add_1__hO 2
+! jcall jm_add_1__hO__xTrackingEvent 2
 ! jcall jm_append_1__hS 2
 ! jcall jm_attack_0 1
 ! jcall jm_clear_0 1
@@ -675,14 +675,14 @@ Global DiveAndDirectionalTrackingAI__sinit = 0;
 ! jcall jm_moveLeft_0 1
 ! jcall jm_moveRight_0 1
 ! jcall jm_moveUp_0 1
-! jcall jm_processAI_1__hO 2
+! jcall jm_processAI_1__hO__xAllBinaryLayerManager 2
 ! jcall jm_removeAt_1__hI 2
 ! jcall jm_removeListener_1__hO 2
 ! jcall jm_setDive_0 1
 ! jcall jm_setFrameByDirection_1__hO 2
 ! jcall jm_setLastDirection_1__hU 2
 ! jcall jm_size_0 1
-! jcall jm_target_1__hO 2
+! jcall jm_target_1__hO__xAllBinaryLayerManager 2
 ! jcall jm_toString_0 1
 ! jcall jm_toString_1__hO 2
 ! jcall jm_verticalTargeting_1__hI 2

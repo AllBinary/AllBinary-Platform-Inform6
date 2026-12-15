@@ -72,7 +72,7 @@ Global ImageMiniMapLayer__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_paintDots_1__hO(this, l_graphics);
+    jm_paintDots_1__hO__xGraphics(this, l_graphics);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -97,6 +97,6 @@ Global ImageMiniMapLayer__sinit = 0;
 ! jcall jm_drawImage_4__hOUUI 5
 ! jcall jm_getHeight_0 1
 ! jcall jm_getWidth_0 1
-! jcall jm_paintDots_1__hO 2
+! jcall jm_paintDots_1__hO__xGraphics 2
 ! jcall jnew 2
 

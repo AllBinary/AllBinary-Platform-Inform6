@@ -74,7 +74,7 @@ Global PooledThread__sinit = 0;
                 break;
             }
             jsetf_runningTask(PooledThread__uget_threadPool(this), 1);
-            jm_startTask_1__hO(PooledThread__uget_threadPool(this), l_task2);
+            jm_startTask_1__hO__xRunnable(PooledThread__uget_threadPool(this), l_task2);
             if ((jexc ~= 0)) {
                 break;
             }
@@ -104,7 +104,7 @@ Global PooledThread__sinit = 0;
             if ((jexc ~= 0)) {
                 break;
             }
-            jm_completedTask_1__hO(PooledThread__uget_threadPool(this), l_task2);
+            jm_completedTask_1__hO__xRunnable(PooledThread__uget_threadPool(this), l_task2);
             if ((jexc ~= 0)) {
                 break;
             }
@@ -118,7 +118,7 @@ Global PooledThread__sinit = 0;
             if ((jexc ~= 0)) {
                 break;
             }
-            jm_put_4__hSOSU(l_logUtil, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(PooledThread__uget_commonStrings(this))), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_task2))), this, jgetf_RUN(PooledThread__uget_commonStrings(this)), l_e);
+            jm_put_4__hSOSU(l_logUtil, jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_EXCEPTION_LABEL(PooledThread__uget_commonStrings(this))), jm_toString_1__hO__xRunnable(StringUtil__s_getInstance_0(), l_task2))), this, jgetf_RUN(PooledThread__uget_commonStrings(this)), l_e);
             if ((jexc ~= 0)) {
                 break;
             }
@@ -163,17 +163,17 @@ Global PooledThread__sinit = 0;
 ! jcall jgetf_NULL_PRIORITY_RUNNABLE 1
 ! jcall jgetf_RUN 1
 ! jcall jm_append_1__hS 2
-! jcall jm_completedTask_1__hO 2
+! jcall jm_completedTask_1__hO__xRunnable 2
 ! jcall jm_createName_0 1
 ! jcall jm_getTask_0 1
 ! jcall jm_putF_3__hSOS 4
 ! jcall jm_put_4__hSOSU 5
 ! jcall jm_run_0 1
-! jcall jm_startTask_1__hO 2
+! jcall jm_startTask_1__hO__xRunnable 2
 ! jcall jm_threadStarted_0 1
 ! jcall jm_threadStopped_0 1
 ! jcall jm_toString_0 1
-! jcall jm_toString_1__hO 2
+! jcall jm_toString_1__hO__xRunnable 2
 ! jcall jnew 2
 ! jcall jr_catch 1
 ! jcall jr_lit 1

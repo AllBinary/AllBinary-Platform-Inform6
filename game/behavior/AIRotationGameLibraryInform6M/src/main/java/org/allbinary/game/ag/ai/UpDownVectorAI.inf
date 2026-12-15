@@ -95,7 +95,7 @@ Global UpDownVectorAI__sinit = 0;
     }
     else {
         UpDownVectorAI__uset_index(this, 0);
-        jm_processAI_1__hO(this, l_allBinaryLayerManager);
+        jm_processAI_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager);
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -117,7 +117,7 @@ Global UpDownVectorAI__sinit = 0;
 ! jcall jm_getOwnerLayerInterface_0 1
 ! jcall jm_getVelocityProperties_0 1
 ! jcall jm_getVelocityYBasicDecimalP_0 1
-! jcall jm_processAI_1__hO 2
+! jcall jm_processAI_1__hO__xAllBinaryLayerManager 2
 ! jcall jm_setint_1__hI 2
 ! jcall jm_subtractint_1__hI 2
 ! jcall jnew 2

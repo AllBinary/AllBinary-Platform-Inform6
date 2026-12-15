@@ -54,7 +54,7 @@ Global NumberLayersSequenceAI__sinit = 0;
             }
         }
     }
-    SequenceAI__m_processAI_1__hO(this, l_allBinaryLayerManager);
+    SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -68,7 +68,7 @@ Global NumberLayersSequenceAI__sinit = 0;
 ! jcall NumberLayersSequenceAI__uset_numberOfLayersLeft 2
 ! jcall SequenceAI__clinit 0
 ! jcall SequenceAI__init_3 4
-! jcall SequenceAI__m_processAI_1__hO 2
+! jcall SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager 2
 ! jcall jm_getIndex_0 1
 ! jcall jm_getSize_0 1
 ! jcall jm_setIndex_1__hI 2

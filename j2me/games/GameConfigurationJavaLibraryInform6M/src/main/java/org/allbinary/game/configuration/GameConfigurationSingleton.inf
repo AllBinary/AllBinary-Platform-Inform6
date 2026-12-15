@@ -84,7 +84,7 @@ Global GameConfigurationSingleton__sv_SINGLETON = 0;
 ! jfn GameConfigurationSingleton__m_add_1__pO 2
 [ GameConfigurationSingleton__m_add_1__pO this p_gameConfiguration l_gameConfiguration;
     l_gameConfiguration = p_gameConfiguration;
-    jm_add_1__hO(GameConfigurationSingleton__uget_list(this), l_gameConfiguration);
+    jm_add_1__hO__xGameConfiguration(GameConfigurationSingleton__uget_list(this), l_gameConfiguration);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -110,7 +110,7 @@ Global GameConfigurationSingleton__sv_SINGLETON = 0;
 ! jcall Object__clinit 0
 ! jcall Object__init_0 1
 ! jcall StdUtil__s_getInstance_0 0
-! jcall jm_add_1__hO 2
+! jcall jm_add_1__hO__xGameConfiguration 2
 ! jcall jm_createHashtable_0 1
 ! jcall jm_get_1__hS 2
 ! jcall jnew 2
