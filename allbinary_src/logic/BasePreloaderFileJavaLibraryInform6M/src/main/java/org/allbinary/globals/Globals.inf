@@ -104,11 +104,11 @@ Global Globals__sv_instance = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_append_1__hS(l_stringBuffer, jr_classNameOf(l_classLoader));
+    jm_append_1__hS(l_stringBuffer, jr_getName(jr_classNameOf(l_classLoader)));
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_putF_3__hSOS(Globals__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(l_commonStrings));
+    jm_putF_3__hSOU(Globals__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(l_commonStrings));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -129,15 +129,15 @@ Global Globals__sv_instance = 0;
         if ((jexc ~= 0)) {
             return 0;
         }
-        jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+        jm_append_1__hU(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
         if ((jexc ~= 0)) {
             return 0;
         }
-        jm_append_1__hS(l_stringBuffer, jgetf_EQUALS(CommonSeps__s_getInstance_0()));
+        jm_append_1__hU(l_stringBuffer, jgetf_EQUALS(CommonSeps__s_getInstance_0()));
         if ((jexc ~= 0)) {
             return 0;
         }
-        jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+        jm_append_1__hU(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -145,7 +145,7 @@ Global Globals__sv_instance = 0;
         if ((jexc ~= 0)) {
             return 0;
         }
-        jm_putF_3__hSOS(Globals__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(l_commonStrings));
+        jm_putF_3__hSOU(Globals__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(l_commonStrings));
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -162,7 +162,7 @@ Global Globals__sv_instance = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_putF_3__hSOS(Globals__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(l_commonStrings));
+    jm_putF_3__hSOU(Globals__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(l_commonStrings));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -195,14 +195,16 @@ Global Globals__sv_instance = 0;
 ! jcall jgetf_INIT 1
 ! jcall jgetf_SPACE 1
 ! jcall jm_append_1__hS 2
+! jcall jm_append_1__hU 2
 ! jcall jm_delete_2__hII 3
 ! jcall jm_isEmpty_1__hS 2
 ! jcall jm_length_0 1
-! jcall jm_putF_3__hSOS 4
+! jcall jm_putF_3__hSOU 4
 ! jcall jm_setWebappPath_1__hS 2
 ! jcall jm_toString_0 1
 ! jcall jnew 2
 ! jcall jr_classNameOf 1
+! jcall jr_getName 1
 ! jcall jr_lit 1
 ! jcall jr_str 1
 

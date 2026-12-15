@@ -51,8 +51,8 @@ Global ArcedMultiBeamWeaponPart__sinit = 0;
     return this;
     return 0;
 ];
-! jfn ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO 6
-[ ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO this p_allbinaryLayerManager p_angle p_otherAngle p_weaponProperties p_scoreableInterface l_allbinaryLayerManager l_angle l_otherAngle l_weaponProperties l_scoreableInterface l_increment l_minAngle l_next l_weaponLayer l_index jfirst_N73862;
+! jfn ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface 6
+[ ArcedMultiBeamWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface this p_allbinaryLayerManager p_angle p_otherAngle p_weaponProperties p_scoreableInterface l_allbinaryLayerManager l_angle l_otherAngle l_weaponProperties l_scoreableInterface l_increment l_minAngle l_next l_weaponLayer l_index jfirst_N71563;
     l_allbinaryLayerManager = p_allbinaryLayerManager;
     l_angle = p_angle;
     l_otherAngle = p_otherAngle;
@@ -63,12 +63,12 @@ Global ArcedMultiBeamWeaponPart__sinit = 0;
     l_next = 0;
     l_weaponLayer = 0;
     l_index = 0;
-    jfirst_N73862 = 1;
+    jfirst_N71563 = 1;
     while (1) {
-        if ((~~ jfirst_N73862)) {
+        if ((~~ jfirst_N71563)) {
             l_index = (l_index + 1);
         }
-        jfirst_N73862 = 0;
+        jfirst_N71563 = 0;
         if ((~~ (l_index < ArcedMultiBeamWeaponPart__uget_total(this)))) {
             break;
         }
@@ -76,7 +76,7 @@ Global ArcedMultiBeamWeaponPart__sinit = 0;
         if ((jexc ~= 0)) {
             break;
         }
-        jm_append_1(l_allbinaryLayerManager, jr_strOf(l_weaponLayer));
+        jm_append_1__hO__xWeaponLayer(l_allbinaryLayerManager, l_weaponLayer);
         if ((jexc ~= 0)) {
             break;
         }
@@ -104,12 +104,11 @@ Global ArcedMultiBeamWeaponPart__sinit = 0;
 ! jcall jgetf_TOTAL_ANGLE 1
 ! jcall jidiv 2
 ! jcall jishr 2
-! jcall jm_append_1 2
+! jcall jm_append_1__hO__xWeaponLayer 2
 ! jcall jm_getInstanceWeaponLayer_8__hUIIIIIOO 9
 ! jcall jm_getOwnerLayerInterface_0 1
 ! jcall jm_getX_0 1
 ! jcall jm_getY_0 1
 ! jcall jnew 2
 ! jcall jr_i16 1
-! jcall jr_strOf 1
 

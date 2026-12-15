@@ -66,7 +66,7 @@ Global AllBinaryLayer__sv_TYPE = 0;
     }
     AllBinaryLayer__initFields(this);
     l_localName = 0;
-    l_localName = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_name), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this))));
+    l_localName = jm_toString_0(jm_append_1__hU(jm_append_1__hU(jm_append_1__hS(StringMaker__new_0(), l_name), jgetf_COLON(CommonSeps__s_getInstance_0())), Integer__s_toHexString_1__hU(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this))));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -75,7 +75,7 @@ Global AllBinaryLayer__sv_TYPE = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_setPosition_3__hIII(this, jm_getX_0(l_point), jm_getY_0(l_point), jm_getZ_0(l_point));
+    jm_setPosition_3__hUUU(this, jm_getX_0(l_point), jm_getY_0(l_point), jm_getZ_0(l_point));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -176,8 +176,8 @@ Global AllBinaryLayer__sv_TYPE = 0;
     return 0;
     return 0;
 ];
-! jfn AllBinaryLayer__m_paint_1__pO 2
-[ AllBinaryLayer__m_paint_1__pO this p_graphics l_graphics;
+! jfn AllBinaryLayer__m_paint_1__pO__xGraphics 2
+[ AllBinaryLayer__m_paint_1__pO__xGraphics this p_graphics l_graphics;
     l_graphics = p_graphics;
     Layer__m_paint_1__hO__xGraphics(this, l_graphics);
     if ((jexc ~= 0)) {
@@ -186,14 +186,14 @@ Global AllBinaryLayer__sv_TYPE = 0;
     return 0;
     return 0;
 ];
-! jfn AllBinaryLayer__m_onChangeEvent_1__pO 2
-[ AllBinaryLayer__m_onChangeEvent_1__pO this p_layerManagerEvent l_layerManagerEvent;
+! jfn AllBinaryLayer__m_onChangeEvent_1__pO__xViewPositionEvent 2
+[ AllBinaryLayer__m_onChangeEvent_1__pO__xViewPositionEvent this p_layerManagerEvent l_layerManagerEvent;
     l_layerManagerEvent = p_layerManagerEvent;
     return 0;
     return 0;
 ];
-! jfn AllBinaryLayer__m_paintThreed_1__pO 2
-[ AllBinaryLayer__m_paintThreed_1__pO this p_graphics l_graphics;
+! jfn AllBinaryLayer__m_paintThreed_1__pO__xGraphics 2
+[ AllBinaryLayer__m_paintThreed_1__pO__xGraphics this p_graphics l_graphics;
     l_graphics = p_graphics;
     return 0;
     return 0;
@@ -260,8 +260,8 @@ Global AllBinaryLayer__sv_TYPE = 0;
     return 0;
     return 0;
 ];
-! jfn AllBinaryLayer__m_setViewPosition_1__pO 2
-[ AllBinaryLayer__m_setViewPosition_1__pO this p_viewPosition l_viewPosition;
+! jfn AllBinaryLayer__m_setViewPosition_1__pO__xViewPositionBase 2
+[ AllBinaryLayer__m_setViewPosition_1__pO__xViewPositionBase this p_viewPosition l_viewPosition;
     l_viewPosition = p_viewPosition;
     AllBinaryLayer__uset_viewPosition(this, l_viewPosition);
     return 0;
@@ -315,8 +315,8 @@ Global AllBinaryLayer__sv_TYPE = 0;
     return 0;
     return 0;
 ];
-! jfn AllBinaryLayer__m_toStringAppend_1__pO 2
-[ AllBinaryLayer__m_toStringAppend_1__pO this p_stringBuffer l_stringBuffer l_commonSeps l_positionStrings l_commonLabels;
+! jfn AllBinaryLayer__m_toStringAppend_1__pO__xStringMaker 2
+[ AllBinaryLayer__m_toStringAppend_1__pO__xStringMaker this p_stringBuffer l_stringBuffer l_commonSeps l_positionStrings l_commonLabels;
     l_stringBuffer = p_stringBuffer;
     l_commonSeps = CommonSeps__s_getInstance_0();
     if ((jexc ~= 0)) {
@@ -334,11 +334,11 @@ Global AllBinaryLayer__sv_TYPE = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_append_1__hS(l_stringBuffer, jgetf_COLON(l_commonSeps));
+    jm_append_1__hU(l_stringBuffer, jgetf_COLON(l_commonSeps));
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_append_1(l_stringBuffer, jr_strOf(AllBinaryLayer__sget_TYPE()));
+    jm_append_1__hO(l_stringBuffer, AllBinaryLayer__sget_TYPE());
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -346,11 +346,11 @@ Global AllBinaryLayer__sv_TYPE = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(l_commonSeps));
+    jm_append_1__hU(l_stringBuffer, jgetf_SPACE(l_commonSeps));
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_append_1__hS(l_stringBuffer, jgetf_X_LABEL(l_positionStrings));
+    jm_append_1__hU(l_stringBuffer, jgetf_X_LABEL(l_positionStrings));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -358,11 +358,11 @@ Global AllBinaryLayer__sv_TYPE = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(l_commonSeps));
+    jm_append_1__hU(l_stringBuffer, jgetf_SPACE(l_commonSeps));
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_append_1__hS(l_stringBuffer, jgetf_Y_LABEL(l_positionStrings));
+    jm_append_1__hU(l_stringBuffer, jgetf_Y_LABEL(l_positionStrings));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -370,11 +370,11 @@ Global AllBinaryLayer__sv_TYPE = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(l_commonSeps));
+    jm_append_1__hU(l_stringBuffer, jgetf_SPACE(l_commonSeps));
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_append_1__hS(l_stringBuffer, jgetf_Z_LABEL(l_positionStrings));
+    jm_append_1__hU(l_stringBuffer, jgetf_Z_LABEL(l_positionStrings));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -382,11 +382,11 @@ Global AllBinaryLayer__sv_TYPE = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(l_commonSeps));
+    jm_append_1__hU(l_stringBuffer, jgetf_SPACE(l_commonSeps));
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_append_1__hS(l_stringBuffer, jgetf_WIDTH_LABEL(l_commonLabels));
+    jm_append_1__hU(l_stringBuffer, jgetf_WIDTH_LABEL(l_commonLabels));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -394,11 +394,11 @@ Global AllBinaryLayer__sv_TYPE = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(l_commonSeps));
+    jm_append_1__hU(l_stringBuffer, jgetf_SPACE(l_commonSeps));
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_append_1__hS(l_stringBuffer, jgetf_HEIGHT_LABEL(l_commonLabels));
+    jm_append_1__hU(l_stringBuffer, jgetf_HEIGHT_LABEL(l_commonLabels));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -441,7 +441,7 @@ Global AllBinaryLayer__sv_TYPE = 0;
 ! jcall BasicGroupFactory__s_getInstance_0 0
 ! jcall CommonLabels__s_getInstance_0 0
 ! jcall CommonSeps__s_getInstance_0 0
-! jcall Integer__s_toHexString_1__hI 1
+! jcall Integer__s_toHexString_1__hU 1
 ! jcall Layer__clinit 0
 ! jcall Layer__init_2 3
 ! jcall Layer__m_getHeight_0 1
@@ -473,8 +473,9 @@ Global AllBinaryLayer__sv_TYPE = 0;
 ! jcall jgetf_Z_LABEL 1
 ! jcall jidiv 2
 ! jcall jishr 2
-! jcall jm_append_1 2
+! jcall jm_append_1__hO 2
 ! jcall jm_append_1__hS 2
+! jcall jm_append_1__hU 2
 ! jcall jm_appendint_1__hI 2
 ! jcall jm_getDepth_0 1
 ! jcall jm_getHeight_0 1
@@ -493,11 +494,10 @@ Global AllBinaryLayer__sv_TYPE = 0;
 ! jcall jm_setAllbinaryLayer_1__hO 2
 ! jcall jm_setHalfHeight_1__hI 2
 ! jcall jm_setHalfWidth_1__hI 2
-! jcall jm_setPosition_3__hIII 4
+! jcall jm_setPosition_3__hUUU 4
 ! jcall jm_toStringAppend_1__hO__xStringMaker 2
 ! jcall jm_toString_0 1
 ! jcall jnew 2
 ! jcall jr_lit 1
 ! jcall jr_str 1
-! jcall jr_strOf 1
 

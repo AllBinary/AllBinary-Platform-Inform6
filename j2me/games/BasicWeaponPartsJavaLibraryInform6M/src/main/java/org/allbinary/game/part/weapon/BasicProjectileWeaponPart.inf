@@ -54,8 +54,8 @@ Global BasicProjectileWeaponPart__sinit = 0;
     return this;
     return 0;
 ];
-! jfn BasicProjectileWeaponPart__m_processScore_5__pOIIOO 6
-[ BasicProjectileWeaponPart__m_processScore_5__pOIIOO this p_allbinaryLayerManager p_angle p_otherAngle p_weaponProperties p_scoreableInterface l_allbinaryLayerManager l_angle l_otherAngle l_weaponProperties l_scoreableInterface l_weaponLayer;
+! jfn BasicProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface 6
+[ BasicProjectileWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface this p_allbinaryLayerManager p_angle p_otherAngle p_weaponProperties p_scoreableInterface l_allbinaryLayerManager l_angle l_otherAngle l_weaponProperties l_scoreableInterface l_weaponLayer;
     l_allbinaryLayerManager = p_allbinaryLayerManager;
     l_angle = p_angle;
     l_otherAngle = p_otherAngle;
@@ -65,7 +65,7 @@ Global BasicProjectileWeaponPart__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_append_1(l_allbinaryLayerManager, jr_strOf(l_weaponLayer));
+    jm_append_1__hO__xWeaponLayer(l_allbinaryLayerManager, l_weaponLayer);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -85,12 +85,11 @@ Global BasicProjectileWeaponPart__sinit = 0;
 ! jcall NoScoreable__s_getInstance_0 0
 ! jcall RelativeRelationship__sget_NULL_RELATIVE_RELATIONSHIP 0
 ! jcall WeaponProperties__sget_NULL_WEAPON_PROPERTIES 0
-! jcall jm_append_1 2
+! jcall jm_append_1__hO__xWeaponLayer 2
 ! jcall jm_getInstanceWeaponLayer_8__hUIIIIIOO 9
 ! jcall jm_getOwnerLayerInterface_0 1
 ! jcall jm_getX_0 1
 ! jcall jm_getY_0 1
 ! jcall jm_getZ_0 1
 ! jcall jnew 2
-! jcall jr_strOf 1
 

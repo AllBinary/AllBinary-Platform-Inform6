@@ -76,8 +76,8 @@ Global PreLogUtil__sv_LOG_SUCCESS = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    if ((jr_classNameOf(l_anyType) ~= 0)) {
-        l_className = jr_newString1(jr_classNameOf(l_anyType));
+    if ((jr_getName(jr_classNameOf(l_anyType)) ~= 0)) {
+        l_className = jr_newString1(jr_getName(jr_classNameOf(l_anyType)));
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -149,6 +149,7 @@ Global PreLogUtil__sv_LOG_SUCCESS = 0;
 ! jcall jm_get_4__hSSSO__xString_String_String_Any 5
 ! jcall jnew 2
 ! jcall jr_classNameOf 1
+! jcall jr_getName 1
 ! jcall jr_lit 1
 ! jcall jr_newString1 1
 ! jcall jr_print 1

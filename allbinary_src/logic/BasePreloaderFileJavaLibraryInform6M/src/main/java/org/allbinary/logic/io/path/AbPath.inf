@@ -69,14 +69,16 @@ Global AbPath__sv_NETWORK_SEP = 0;
     return 0;
 ];
 ! jfn AbPath__s_createAbPath_0 0
-[ AbPath__s_createAbPath_0 l_EMPTY_STRING l_ex;
+[ AbPath__s_createAbPath_0 l_EMPTY_STRING jreturn_N66275 l_ex;
     AbPath__clinit();
     while (1) {
         l_EMPTY_STRING = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
         if ((jexc ~= 0)) {
             break;
         }
-        return AbPath__new_2(l_EMPTY_STRING, l_EMPTY_STRING);
+        jreturn_N66275 = AbPath__new_2(l_EMPTY_STRING, l_EMPTY_STRING);
+        if (jexc ~= 0) break;
+        return jreturn_N66275;
         break;
     }
     if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
@@ -154,7 +156,7 @@ Global AbPath__sv_NETWORK_SEP = 0;
 ! jfn AbPath__m_getSchema_1__pS 2
 [ AbPath__m_getSchema_1__pS this p_aPath l_aPath l_beginIndex;
     l_aPath = p_aPath;
-    l_beginIndex = jm_indexOf_1__hS(l_aPath, jgetf_COLON(AbPath__uget_commonSeps(this)));
+    l_beginIndex = jm_indexOf_1__hU(l_aPath, jgetf_COLON(AbPath__uget_commonSeps(this)));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -188,7 +190,7 @@ Global AbPath__sv_NETWORK_SEP = 0;
         }
     }
     else {
-        l_beginIndex = jm_indexOf_1__hS(l_tempPath, jgetf_COLON(AbPath__uget_commonSeps(this)));
+        l_beginIndex = jm_indexOf_1__hU(l_tempPath, jgetf_COLON(AbPath__uget_commonSeps(this)));
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -246,7 +248,7 @@ Global AbPath__sv_NETWORK_SEP = 0;
             return 0;
         }
     }
-    jm_append_1(l_stringBuffer, jr_strOf(jm_getPath_0(this)));
+    jm_append_1__hO(l_stringBuffer, jm_getPath_0(this));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -273,7 +275,7 @@ Global AbPath__sv_NETWORK_SEP = 0;
         if ((jexc ~= 0)) {
             return 0;
         }
-        jm_append_1__hS(l_stringBuffer, jgetf_COLON(AbPath__uget_commonSeps(this)));
+        jm_append_1__hU(l_stringBuffer, jgetf_COLON(AbPath__uget_commonSeps(this)));
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -355,14 +357,15 @@ Global AbPath__sv_NETWORK_SEP = 0;
 ! jcall jm_adjustEnd_1__hS 2
 ! jcall jm_adjustStart_1__hS 2
 ! jcall jm_adjust_1__hO 2
-! jcall jm_append_1 2
+! jcall jm_append_1__hO 2
 ! jcall jm_append_1__hS 2
+! jcall jm_append_1__hU 2
 ! jcall jm_charAt_1__hI 2
 ! jcall jm_getPathFromPath_1__hS 2
 ! jcall jm_getPath_0 1
 ! jcall jm_getSchema_1__hS 2
 ! jcall jm_hasSchema_0 1
-! jcall jm_indexOf_1__hS 2
+! jcall jm_indexOf_1__hU 2
 ! jcall jm_init_0 1
 ! jcall jm_isEmpty_1__hS 2
 ! jcall jm_length_0 1
@@ -374,6 +377,5 @@ Global AbPath__sv_NETWORK_SEP = 0;
 ! jcall jr_concat 2
 ! jcall jr_lit 1
 ! jcall jr_str 1
-! jcall jr_strOf 1
 ! jcall jthrow 1
 

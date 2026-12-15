@@ -93,7 +93,7 @@ Global ResourceUtil__sv_instance = 0;
 ! jfn ResourceUtil__m_setClassLoader_1__pO 2
 [ ResourceUtil__m_setClassLoader_1__pO this p_classLoader l_classLoader;
     l_classLoader = p_classLoader;
-    jm_putF_3__hSOS(ResourceUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_986e2fa346344272))), jr_classNameOf(l_classLoader))), this, jr_str(jr_lit(jls_10e41d24cb9bf59d)));
+    jm_putF_3__hSOS(ResourceUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_str(jr_lit(jls_986e2fa346344272))), jr_getName(jr_classNameOf(l_classLoader)))), this, jr_str(jr_lit(jls_10e41d24cb9bf59d)));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -208,6 +208,7 @@ Global ResourceUtil__sv_instance = 0;
 ! jcall jm_toString_0 1
 ! jcall jnew 2
 ! jcall jr_classNameOf 1
+! jcall jr_getName 1
 ! jcall jr_lit 1
 ! jcall jr_str 1
 ! jcall jthrow 1

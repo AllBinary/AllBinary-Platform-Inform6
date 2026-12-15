@@ -60,7 +60,7 @@ Global DamageableBaseBehavior__sv_instance = 0;
 ];
 ! jfn DamageableBaseBehavior__m_getName_0 1
 [ DamageableBaseBehavior__m_getName_0 this;
-    return jr_classNameOf(this);
+    return jr_getName(jr_classNameOf(this));
     return 0;
     return 0;
 ];
@@ -87,4 +87,5 @@ Global DamageableBaseBehavior__sv_instance = 0;
 ! jcall Object__init_0 1
 ! jcall jnew 2
 ! jcall jr_classNameOf 1
+! jcall jr_getName 1
 

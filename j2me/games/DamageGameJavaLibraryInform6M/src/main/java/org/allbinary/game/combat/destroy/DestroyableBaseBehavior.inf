@@ -60,7 +60,7 @@ Global DestroyableBaseBehavior__sv_instance = 0;
 ];
 ! jfn DestroyableBaseBehavior__m_getName_0 1
 [ DestroyableBaseBehavior__m_getName_0 this;
-    return jr_classNameOf(this);
+    return jr_getName(jr_classNameOf(this));
     return 0;
     return 0;
 ];
@@ -91,5 +91,6 @@ Global DestroyableBaseBehavior__sv_instance = 0;
 ! jcall jgetf_NOT_IMPLEMENTED 1
 ! jcall jnew 2
 ! jcall jr_classNameOf 1
+! jcall jr_getName 1
 ! jcall jthrow 1
 

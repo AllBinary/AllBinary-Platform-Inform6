@@ -101,7 +101,7 @@ Global TsUtil__sv_instance = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_getRecord_3__hIAI(l_recordStore, l_recordId, l_data, 0);
+    jm_getRecord_3__hIAI__xint_byteA_int(l_recordStore, l_recordId, l_data, 0);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -202,7 +202,7 @@ Global TsUtil__sv_instance = 0;
 ! jcall jm_getBytes_0 1
 ! jcall jm_getClassLoader_0 1
 ! jcall jm_getRecordSize_1__hI 2
-! jcall jm_getRecord_3__hIAI 4
+! jcall jm_getRecord_3__hIAI__xint_byteA_int 4
 ! jcall jm_hashCode_0 1
 ! jcall jm_wait_1__hL 2
 ! jcall jnew 2

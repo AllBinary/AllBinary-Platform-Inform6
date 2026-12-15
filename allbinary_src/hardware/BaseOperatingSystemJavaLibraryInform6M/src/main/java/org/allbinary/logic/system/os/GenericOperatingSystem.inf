@@ -53,7 +53,7 @@ Global GenericOperatingSystem__sinit = 0;
             return 0;
         }
     }
-    if (jm_isEmpty_1__hU(l_stringValidationUtil, jm_getArch_0(l_systemProperties))) {
+    if (jm_isEmpty_1__hU__xString(l_stringValidationUtil, jm_getArch_0(l_systemProperties))) {
         GenericOperatingSystem__uset_osArch(this, l_EMPTY_STRING);
     }
     else {
@@ -62,7 +62,7 @@ Global GenericOperatingSystem__sinit = 0;
             return 0;
         }
     }
-    if (jm_isEmpty_1__hU(l_stringValidationUtil, jm_getVersion_0(l_systemProperties))) {
+    if (jm_isEmpty_1__hU__xString(l_stringValidationUtil, jm_getVersion_0(l_systemProperties))) {
         GenericOperatingSystem__uset_osVersion(this, l_EMPTY_STRING);
     }
     else {
@@ -161,7 +161,7 @@ Global GenericOperatingSystem__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_append_1(l_osBuffer, jr_strOf(jm_getArch_0(this)));
+    jm_append_1__hO(l_osBuffer, jm_getArch_0(this));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -169,7 +169,7 @@ Global GenericOperatingSystem__sinit = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_append_1(l_osBuffer, jr_strOf(jm_getVersion_0(this)));
+    jm_append_1__hO(l_osBuffer, jm_getVersion_0(this));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -213,18 +213,17 @@ Global GenericOperatingSystem__sinit = 0;
 ! jcall SystemProperties__s_getInstance_0 0
 ! jcall jgetf_EMPTY_STRING 1
 ! jcall jgetf_NEW_LINE 1
-! jcall jm_append_1 2
+! jcall jm_append_1__hO 2
 ! jcall jm_append_1__hS 2
 ! jcall jm_getArch_0 1
 ! jcall jm_getCharacterSet_0 1
 ! jcall jm_getName_0 1
 ! jcall jm_getVersion_0 1
 ! jcall jm_isEmpty_1__hS 2
-! jcall jm_isEmpty_1__hU 2
+! jcall jm_isEmpty_1__hU__xString 2
 ! jcall jm_toString_0 1
 ! jcall jm_toString_1__hO 2
 ! jcall jnew 2
 ! jcall jr_lit 1
 ! jcall jr_str 1
-! jcall jr_strOf 1
 

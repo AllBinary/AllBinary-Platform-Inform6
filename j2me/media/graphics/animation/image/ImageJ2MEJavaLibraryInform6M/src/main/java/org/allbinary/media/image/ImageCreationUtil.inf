@@ -63,7 +63,7 @@ Global ImageCreationUtil__sv_instance = 0;
 [ ImageCreationUtil__m_createImageWH_2__pII this p_width p_height l_width l_height l_image;
     l_width = p_width;
     l_height = p_height;
-    l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(this), l_width, l_height);
+    l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_getName(jr_classNameOf(this)), l_width, l_height);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -77,7 +77,7 @@ Global ImageCreationUtil__sv_instance = 0;
     l_height = p_height;
     l_maxScaleX = p_maxScaleX;
     l_maxScaleY = p_maxScaleY;
-    l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(this), (jr_d2i((jr_fmul(jr_itof(l_width), l_maxScaleX))) + 1), (jr_d2i((jr_fmul(jr_itof(l_height), l_maxScaleY))) + 1));
+    l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_getName(jr_classNameOf(this)), (jr_d2i((jr_fmul(jr_itof(l_width), l_maxScaleX))) + 1), (jr_d2i((jr_fmul(jr_itof(l_height), l_maxScaleY))) + 1));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -97,4 +97,5 @@ Global ImageCreationUtil__sv_instance = 0;
 ! jcall jnew 2
 ! jcall jr_classNameOf 1
 ! jcall jr_d2i 1
+! jcall jr_getName 1
 

@@ -67,7 +67,7 @@ Global ImageUtil__sv_instance = 0;
     }
     ImageUtil__initFields(this);
     while (1) {
-        jm_putF_3__hSOS(ImageUtil__uget_logUtil(this), jgetf_START(ImageUtil__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(ImageUtil__uget_commonStrings(this)));
+        jm_putF_3__hUOU(ImageUtil__uget_logUtil(this), jgetf_START(ImageUtil__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(ImageUtil__uget_commonStrings(this)));
         if ((jexc ~= 0)) {
             break;
         }
@@ -76,7 +76,7 @@ Global ImageUtil__sv_instance = 0;
     if (((jexc ~= 0) && (jr_catch(jcid_Exception)))) {
         l_e = jexc;
         jexc = 0;
-        jm_put_4__hSOSU(ImageUtil__uget_logUtil(this), jgetf_EXCEPTION(ImageUtil__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(ImageUtil__uget_commonStrings(this)), l_e);
+        jm_put_4__hUOUU(ImageUtil__uget_logUtil(this), jgetf_EXCEPTION(ImageUtil__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(ImageUtil__uget_commonStrings(this)), l_e);
         if ((jexc ~= 0)) {
             return 0;
         }
@@ -110,8 +110,8 @@ Global ImageUtil__sv_instance = 0;
     return 0;
     return 0;
 ];
-! jfn ImageUtil__m_createBufferedImage_3__pAIZ 4
-[ ImageUtil__m_createBufferedImage_3__pAIZ this p_bufferedImageArray p_percent p_scale l_bufferedImageArray l_percent l_scale l_size l_scaledBufferedImageArray l_bufferedImage l_imageData l_index jfirst_N96644 l_newWidth l_newHeight;
+! jfn ImageUtil__m_createBufferedImage_3__pAIZ__xSwtGraphicsImageA_int_boolean 4
+[ ImageUtil__m_createBufferedImage_3__pAIZ__xSwtGraphicsImageA_int_boolean this p_bufferedImageArray p_percent p_scale l_bufferedImageArray l_percent l_scale l_size l_scaledBufferedImageArray l_bufferedImage l_imageData l_index jfirst_N69401 l_newWidth l_newHeight;
     l_bufferedImageArray = p_bufferedImageArray;
     l_percent = p_percent;
     l_scale = p_scale;
@@ -123,12 +123,12 @@ Global ImageUtil__sv_instance = 0;
     l_bufferedImage = 0;
     l_imageData = 0;
     l_index = 0;
-    jfirst_N96644 = 1;
+    jfirst_N69401 = 1;
     while (1) {
-        if ((~~ jfirst_N96644)) {
+        if ((~~ jfirst_N69401)) {
             l_index = (l_index + 1);
         }
-        jfirst_N96644 = 0;
+        jfirst_N69401 = 0;
         if ((~~ (l_index < l_size))) {
             break;
         }
@@ -154,8 +154,8 @@ Global ImageUtil__sv_instance = 0;
     return 0;
     return 0;
 ];
-! jfn ImageUtil__m_createBufferedImage2_3__pADZ 4
-[ ImageUtil__m_createBufferedImage2_3__pADZ this p_bufferedImageArray p_percent p_scale l_bufferedImageArray l_percent l_scale l_size l_scaledBufferedImageArray l_bufferedImage l_imageData l_index jfirst_N97319 l_newWidth l_newHeight;
+! jfn ImageUtil__m_createBufferedImage2_3__pADZ__xSwtGraphicsImageA_float_boolean 4
+[ ImageUtil__m_createBufferedImage2_3__pADZ__xSwtGraphicsImageA_float_boolean this p_bufferedImageArray p_percent p_scale l_bufferedImageArray l_percent l_scale l_size l_scaledBufferedImageArray l_bufferedImage l_imageData l_index jfirst_N70076 l_newWidth l_newHeight;
     l_bufferedImageArray = p_bufferedImageArray;
     l_percent = p_percent;
     l_scale = p_scale;
@@ -167,12 +167,12 @@ Global ImageUtil__sv_instance = 0;
     l_bufferedImage = 0;
     l_imageData = 0;
     l_index = 0;
-    jfirst_N97319 = 1;
+    jfirst_N70076 = 1;
     while (1) {
-        if ((~~ jfirst_N97319)) {
+        if ((~~ jfirst_N70076)) {
             l_index = (l_index + 1);
         }
-        jfirst_N97319 = 0;
+        jfirst_N70076 = 0;
         if ((~~ (l_index < l_size))) {
             break;
         }
@@ -198,8 +198,8 @@ Global ImageUtil__sv_instance = 0;
     return 0;
     return 0;
 ];
-! jfn ImageUtil__m_createBufferedImage3_4__pAIIZ 5
-[ ImageUtil__m_createBufferedImage3_4__pAIIZ this p_bufferedImageArray p_width p_height p_scale l_bufferedImageArray l_width l_height l_scale l_size l_scaledBufferedImageArray l_index jfirst_N97922;
+! jfn ImageUtil__m_createBufferedImage3_4__pAIIZ__xSwtGraphicsImageA_int_int_boolean 5
+[ ImageUtil__m_createBufferedImage3_4__pAIIZ__xSwtGraphicsImageA_int_int_boolean this p_bufferedImageArray p_width p_height p_scale l_bufferedImageArray l_width l_height l_scale l_size l_scaledBufferedImageArray l_index jfirst_N70679;
     l_bufferedImageArray = p_bufferedImageArray;
     l_width = p_width;
     l_height = p_height;
@@ -210,12 +210,12 @@ Global ImageUtil__sv_instance = 0;
         return 0;
     }
     l_index = 0;
-    jfirst_N97922 = 1;
+    jfirst_N70679 = 1;
     while (1) {
-        if ((~~ jfirst_N97922)) {
+        if ((~~ jfirst_N70679)) {
             l_index = (l_index + 1);
         }
-        jfirst_N97922 = 0;
+        jfirst_N70679 = 0;
         if ((~~ (l_index < l_size))) {
             break;
         }
@@ -231,8 +231,8 @@ Global ImageUtil__sv_instance = 0;
     return 0;
     return 0;
 ];
-! jfn ImageUtil__m_createBufferedImage4_3__pOII 4
-[ ImageUtil__m_createBufferedImage4_3__pOII this p_bufferedImage p_newWidth p_newHeight l_bufferedImage l_newWidth l_newHeight;
+! jfn ImageUtil__m_createBufferedImage4_3__pOII__xSwtGraphicsImage_int_int 4
+[ ImageUtil__m_createBufferedImage4_3__pOII__xSwtGraphicsImage_int_int this p_bufferedImage p_newWidth p_newHeight l_bufferedImage l_newWidth l_newHeight;
     l_bufferedImage = p_bufferedImage;
     l_newWidth = p_newWidth;
     l_newHeight = p_newHeight;
@@ -240,8 +240,8 @@ Global ImageUtil__sv_instance = 0;
     return 0;
     return 0;
 ];
-! jfn ImageUtil__m_createBufferedImage5_4__pOIIZ 5
-[ ImageUtil__m_createBufferedImage5_4__pOIIZ this p_bufferedImage p_newWidth p_newHeight p_scale l_bufferedImage l_newWidth l_newHeight l_scale;
+! jfn ImageUtil__m_createBufferedImage5_4__pOIIZ__xSwtGraphicsImage_int_int_boolean 5
+[ ImageUtil__m_createBufferedImage5_4__pOIIZ__xSwtGraphicsImage_int_int_boolean this p_bufferedImage p_newWidth p_newHeight p_scale l_bufferedImage l_newWidth l_newHeight l_scale;
     l_bufferedImage = p_bufferedImage;
     l_newWidth = p_newWidth;
     l_newHeight = p_newHeight;
@@ -250,8 +250,8 @@ Global ImageUtil__sv_instance = 0;
     return 0;
     return 0;
 ];
-! jfn ImageUtil__m_createBufferedImage6_5__pOIIZZ 6
-[ ImageUtil__m_createBufferedImage6_5__pOIIZZ this p_bufferedImage p_newWidth p_newHeight p_scale p_allowTranslate l_bufferedImage l_newWidth l_newHeight l_scale l_allowTranslate l_imageData l_width l_height l_d_newWidth l_d_newHeight l_widthRatio l_heightRatio l_ratioX l_ratioY l_dx l_dy l_newBufferedImage l_gc l_affineTransform;
+! jfn ImageUtil__m_createBufferedImage6_5__pOIIZZ__xSwtGraphicsImage_int_int_boolean_boolean 6
+[ ImageUtil__m_createBufferedImage6_5__pOIIZZ__xSwtGraphicsImage_int_int_boolean_boolean this p_bufferedImage p_newWidth p_newHeight p_scale p_allowTranslate l_bufferedImage l_newWidth l_newHeight l_scale l_allowTranslate l_imageData l_width l_height l_d_newWidth l_d_newHeight l_widthRatio l_heightRatio l_ratioX l_ratioY l_dx l_dy l_newBufferedImage l_gc l_affineTransform;
     l_bufferedImage = p_bufferedImage;
     l_newWidth = p_newWidth;
     l_newHeight = p_newHeight;
@@ -273,7 +273,7 @@ Global ImageUtil__sv_instance = 0;
         l_ratioX = l_widthRatio;
         l_ratioY = l_heightRatio;
     }
-    jm_putF_3__hSOS(ImageUtil__uget_logUtil(this), jm_toString_0(jm_appendfloat_1__hD(jm_append_1__hS(jm_appendfloat_1__hD(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendfloat_1__hD(jm_append_1__hS(jm_appendfloat_1__hD(StringMaker__new_0(), l_width), jgetf_FORWARD_SLASH(ImageUtil__uget_commonSeps(this))), l_height), jgetf_COLON(ImageUtil__uget_commonSeps(this))), l_newWidth), jgetf_FORWARD_SLASH(ImageUtil__uget_commonSeps(this))), l_newHeight), jgetf_COLON(ImageUtil__uget_commonSeps(this))), l_widthRatio), jgetf_FORWARD_SLASH(ImageUtil__uget_commonSeps(this))), l_heightRatio)), this, ImageUtil__uget_CREATE_BUFFERED_IMAGE(this));
+    jm_putF_3__hSOS(ImageUtil__uget_logUtil(this), jm_toString_0(jm_appendfloat_1__hD(jm_append_1__hU(jm_appendfloat_1__hD(jm_append_1__hU(jm_appendint_1__hI(jm_append_1__hU(jm_appendint_1__hI(jm_append_1__hU(jm_appendfloat_1__hD(jm_append_1__hU(jm_appendfloat_1__hD(StringMaker__new_0(), l_width), jgetf_FORWARD_SLASH(ImageUtil__uget_commonSeps(this))), l_height), jgetf_COLON(ImageUtil__uget_commonSeps(this))), l_newWidth), jgetf_FORWARD_SLASH(ImageUtil__uget_commonSeps(this))), l_newHeight), jgetf_COLON(ImageUtil__uget_commonSeps(this))), l_widthRatio), jgetf_FORWARD_SLASH(ImageUtil__uget_commonSeps(this))), l_heightRatio)), this, ImageUtil__uget_CREATE_BUFFERED_IMAGE(this));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -311,15 +311,15 @@ Global ImageUtil__sv_instance = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_setAntialias_1__hI(l_gc, SWT__sget_ON());
+    jm_setAntialias_1__hU(l_gc, SWT__sget_ON());
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_setInterpolation_1__hI(l_gc, SWT__sget_HIGH());
+    jm_setInterpolation_1__hU(l_gc, SWT__sget_HIGH());
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_drawImage_9__hOIIUUIIII(l_gc, l_bufferedImage, 0, 0, jgetf_width(jm_getBounds_0(l_bufferedImage)), jgetf_height(jm_getBounds_0(l_bufferedImage)), 0, 0, l_newWidth, l_newHeight);
+    jm_drawImage_9__hOIIIIIIII__xSwtGraphicsImage_int_int_int_int_int_int_int_int(l_gc, l_bufferedImage, 0, 0, jgetf_width(jm_getBounds_0(l_bufferedImage)), jgetf_height(jm_getBounds_0(l_bufferedImage)), 0, 0, l_newWidth, l_newHeight);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -331,8 +331,8 @@ Global ImageUtil__sv_instance = 0;
     return 0;
     return 0;
 ];
-! jfn ImageUtil__m_drawTransformedImage_6__pOOIIII 7
-[ ImageUtil__m_drawTransformedImage_6__pOOIIII this p_image p_parent p_dx p_dy p_width p_height l_image l_parent l_dx l_dy l_width l_height l_imageCanvas;
+! jfn ImageUtil__m_drawTransformedImage_6__pOOIIII__xSwtGraphicsImage_Composite_int_int_int_int 7
+[ ImageUtil__m_drawTransformedImage_6__pOOIIII__xSwtGraphicsImage_Composite_int_int_int_int this p_image p_parent p_dx p_dy p_width p_height l_image l_parent l_dx l_dy l_width l_height l_imageCanvas;
     l_image = p_image;
     l_parent = p_parent;
     l_dx = p_dx;
@@ -351,8 +351,8 @@ Global ImageUtil__sv_instance = 0;
     return 0;
     return 0;
 ];
-! jfn ImageUtil__m_toString_1__pO 2
-[ ImageUtil__m_toString_1__pO this p_bufferedImage l_bufferedImage l_commonLabels l_stringBuffer l_imageData;
+! jfn ImageUtil__m_toString_1__pO__xSwtGraphicsImage 2
+[ ImageUtil__m_toString_1__pO__xSwtGraphicsImage this p_bufferedImage l_bufferedImage l_commonLabels l_stringBuffer l_imageData;
     l_bufferedImage = p_bufferedImage;
     l_commonLabels = CommonLabels__s_getInstance_0();
     if ((jexc ~= 0)) {
@@ -370,7 +370,7 @@ Global ImageUtil__sv_instance = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_append_1__hS(l_stringBuffer, jgetf_WIDTH_LABEL(l_commonLabels));
+    jm_append_1__hU(l_stringBuffer, jgetf_WIDTH_LABEL(l_commonLabels));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -378,7 +378,7 @@ Global ImageUtil__sv_instance = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_append_1__hS(l_stringBuffer, jgetf_HEIGHT_LABEL(l_commonLabels));
+    jm_append_1__hU(l_stringBuffer, jgetf_HEIGHT_LABEL(l_commonLabels));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -390,7 +390,7 @@ Global ImageUtil__sv_instance = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_appendint_1__hI(l_stringBuffer, jgetf_type(l_imageData));
+    jm_appendint_1__hU(l_stringBuffer, jgetf_type(l_imageData));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -431,8 +431,8 @@ Global ImageUtil__sv_instance = 0;
     return this;
     return 0;
 ];
-! jfn ImageUtil_1__m_paintControl_1__pO 2
-[ ImageUtil_1__m_paintControl_1__pO this p_event l_event l_gc l_affineTransform;
+! jfn ImageUtil_1__m_paintControl_1__pO__xPaintEvent 2
+[ ImageUtil_1__m_paintControl_1__pO__xPaintEvent this p_event l_event l_gc l_affineTransform;
     l_event = p_event;
     l_gc = jgetf_gc(l_event);
     l_affineTransform = Transform__new_1(jm_getDevice_0(l_gc));
@@ -443,15 +443,15 @@ Global ImageUtil__sv_instance = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_setAntialias_1__hI(l_gc, SWT__sget_ON());
+    jm_setAntialias_1__hU(l_gc, SWT__sget_ON());
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_setInterpolation_1__hI(l_gc, SWT__sget_HIGH());
+    jm_setInterpolation_1__hU(l_gc, SWT__sget_HIGH());
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_drawImage_9__hOIIUUIIII(l_gc, ImageUtil_1__uget_c_image(this), 0, 0, jgetf_width(jm_getBounds_0(ImageUtil_1__uget_c_image(this))), jgetf_height(jm_getBounds_0(ImageUtil_1__uget_c_image(this))), 0, 0, ImageUtil_1__uget_c_width(this), ImageUtil_1__uget_c_height(this));
+    jm_drawImage_9__hOIIIIIIII__xSwtGraphicsImage_int_int_int_int_int_int_int_int(l_gc, ImageUtil_1__uget_c_image(this), 0, 0, jgetf_width(jm_getBounds_0(ImageUtil_1__uget_c_image(this))), jgetf_height(jm_getBounds_0(ImageUtil_1__uget_c_image(this))), 0, 0, ImageUtil_1__uget_c_width(this), ImageUtil_1__uget_c_height(this));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -521,22 +521,25 @@ Global ImageUtil__sv_instance = 0;
 ! jcall jidiv 2
 ! jcall jm_addPaintListener_1__hO__xPaintListener 2
 ! jcall jm_append_1__hS 2
+! jcall jm_append_1__hU 2
 ! jcall jm_appendfloat_1__hD 2
 ! jcall jm_appendint_1__hI 2
+! jcall jm_appendint_1__hU 2
 ! jcall jm_createBufferedImage5_4__hOIIZ 5
 ! jcall jm_createBufferedImage5_4__hOIIZ__xSwtGraphicsImage_int_int_boolean 5
 ! jcall jm_createBufferedImage6_5__hOIIZZ__xSwtGraphicsImage_int_int_boolean_boolean 6
 ! jcall jm_dispose_0 1
-! jcall jm_drawImage_9__hOIIUUIIII 10
+! jcall jm_drawImage_9__hOIIIIIIII__xSwtGraphicsImage_int_int_int_int_int_int_int_int 10
 ! jcall jm_getBounds_0 1
 ! jcall jm_getDevice_0 1
 ! jcall jm_getDisplay_0 1
 ! jcall jm_getImageData_0 1
 ! jcall jm_putF_3__hSOS 4
-! jcall jm_put_4__hSOSU 5
+! jcall jm_putF_3__hUOU 4
+! jcall jm_put_4__hUOUU 5
 ! jcall jm_scale_2__hDD 3
-! jcall jm_setAntialias_1__hI 2
-! jcall jm_setInterpolation_1__hI 2
+! jcall jm_setAntialias_1__hU 2
+! jcall jm_setInterpolation_1__hU 2
 ! jcall jm_setTransform_1__hO__xTransform 2
 ! jcall jm_toString_0 1
 ! jcall jm_translate_2__hDD 3

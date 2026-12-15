@@ -162,7 +162,7 @@ Global BaseResourceAnimationInterfaceFactoryInterfaceFactory__sinit = 0;
 [ BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA this p_resource p_rectangleArrayOfArrays l_resource l_rectangleArrayOfArrays;
     l_resource = p_resource;
     l_rectangleArrayOfArrays = p_rectangleArrayOfArrays;
-    jm_put_2__hSA(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(this), l_resource, l_rectangleArrayOfArrays);
+    jm_put_2__hSA__xString_RectangleAA(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(this), l_resource, l_rectangleArrayOfArrays);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -193,7 +193,7 @@ Global BaseResourceAnimationInterfaceFactoryInterfaceFactory__sinit = 0;
 ];
 ! jfn BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_toString_0 1
 [ BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_toString_0 this;
-    return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(this)), jgetf_SEMICOLON(CommonSeps__s_getInstance_0())), jgetf_SPACE(CommonSeps__s_getInstance_0())), BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_name(this)));
+    return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_getName(jr_classNameOf(this))), jgetf_SEMICOLON(CommonSeps__s_getInstance_0())), jgetf_SPACE(CommonSeps__s_getInstance_0())), BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_name(this)));
     return 0;
     return 0;
 ];
@@ -266,13 +266,14 @@ Global BaseResourceAnimationInterfaceFactoryInterfaceFactory__sinit = 0;
 ! jcall jm_getLevel_0 1
 ! jcall jm_get_1__hS 2
 ! jcall jm_putF_3__hSOS 4
-! jcall jm_put_2__hSA 3
+! jcall jm_put_2__hSA__xString_RectangleAA 3
 ! jcall jm_put_2__hSO__xString_BasicAnimationInterfaceFactoryInterface 3
 ! jcall jm_put_2__hSO__xString_Rectangle 3
 ! jcall jm_setInitialized_1__hZ 2
 ! jcall jm_toString_0 1
 ! jcall jnew 2
 ! jcall jr_classNameOf 1
+! jcall jr_getName 1
 ! jcall jr_lit 1
 ! jcall jr_str 1
 ! jcall jthrow 1

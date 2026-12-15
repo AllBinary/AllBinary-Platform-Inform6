@@ -137,7 +137,7 @@ Global BasicAI__sv_ID = 0;
 ];
 ! jfn BasicAI__m_getName_0 1
 [ BasicAI__m_getName_0 this;
-    return jr_classNameOf(this);
+    return jr_getName(jr_classNameOf(this));
     return 0;
     return 0;
 ];
@@ -159,7 +159,7 @@ Global BasicAI__sv_ID = 0;
     if ((jexc ~= 0)) {
         return 0;
     }
-    jm_append_1__hS(l_stringBuffer, CanvasUtil__s_getKeyName_1__hI(jm_getLastKey_0(this)));
+    jm_append_1__hU(l_stringBuffer, CanvasUtil__s_getKeyName_1__hI(jm_getLastKey_0(this)));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -202,6 +202,7 @@ Global BasicAI__sv_ID = 0;
 ! jcall jgetf_NOT_IMPLEMENTED 1
 ! jcall jm_add_1__hU 2
 ! jcall jm_append_1__hS 2
+! jcall jm_append_1__hU 2
 ! jcall jm_getAt_1__hI 2
 ! jcall jm_getInstanceForKey_2__hOI 3
 ! jcall jm_getLastKey_0 1
@@ -209,6 +210,7 @@ Global BasicAI__sv_ID = 0;
 ! jcall jm_toString_0 1
 ! jcall jnew 2
 ! jcall jr_classNameOf 1
+! jcall jr_getName 1
 ! jcall jr_lit 1
 ! jcall jr_str 1
 ! jcall jthrow 1

@@ -63,7 +63,7 @@ Global AnimationFrameToImageUtil__sv_instance = 0;
     l_width = p_width;
     l_height = p_height;
     l_animationInterface = p_animationInterface;
-    l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(AnimationFrameToImageUtil__sget_instance()), (jishr(((l_width * 3)), 1)), (jishr(((l_height * 3)), 1)));
+    l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_getName(jr_classNameOf(AnimationFrameToImageUtil__sget_instance())), (jishr(((l_width * 3)), 1)), (jishr(((l_height * 3)), 1)));
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -94,7 +94,7 @@ Global AnimationFrameToImageUtil__sv_instance = 0;
     l_width = p_width;
     l_height = p_height;
     l_animationInterface = p_animationInterface;
-    l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(AnimationFrameToImageUtil__sget_instance()), l_width, l_height);
+    l_image = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_getName(jr_classNameOf(AnimationFrameToImageUtil__sget_instance())), l_width, l_height);
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -125,4 +125,5 @@ Global AnimationFrameToImageUtil__sv_instance = 0;
 ! jcall jm_translate_2__hII 3
 ! jcall jnew 2
 ! jcall jr_classNameOf 1
+! jcall jr_getName 1
 
