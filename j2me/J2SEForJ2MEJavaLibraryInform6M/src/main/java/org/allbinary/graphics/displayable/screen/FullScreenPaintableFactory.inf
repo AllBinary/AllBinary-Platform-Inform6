@@ -29,7 +29,7 @@ Global FullScreenPaintableFactory__sv_instance = 0;
 ];
 ! jfn FullScreenPaintableFactory__initFields 1
 [ FullScreenPaintableFactory__initFields this;
-    FullScreenPaintableFactory__uset_paintable(this, NullPaintable__s_getInstance_0());
+    FullScreenPaintableFactory__uset_paintable(this, FullScreenPaintable__s_getInstance_0());
     if ((jexc ~= 0)) {
         return 0;
     }
@@ -69,7 +69,7 @@ Global FullScreenPaintableFactory__sv_instance = 0;
 ! jcall FullScreenPaintableFactory__new_0 0
 ! jcall FullScreenPaintableFactory__sget_instance 0
 ! jcall FullScreenPaintableFactory__uset_paintable 2
-! jcall NullPaintable__s_getInstance_0 0
+! jcall FullScreenPaintable__s_getInstance_0 0
 ! jcall Object__clinit 0
 ! jcall Object__init_0 1
 ! jcall jnew 2
